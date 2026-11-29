@@ -1,0 +1,493 @@
+{
+ "paperTitleZh": "全新模擬卷 — 試卷一",
+ "paperTitle": "Mock Examination — Paper 1",
+ "durationMinutes": 135,
+ "totalMarks": 105,
+ "questions": [
+  {
+   "questionNumber": 1,
+   "section": "甲部(1)",
+   "categoryZh": "平方差與完全平方之差的展開與化簡及由此求值",
+   "categoryEn": "Expanding a Difference of a Product and a Square and Hence Evaluating It",
+   "difficultyGrade": "B+",
+   "figureSpecId": null,
+   "totalMarks": 3,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "展開並化簡 $(x+3)(x-3)-(x-1)^{2}$ 。",
+     "questionTextEn": "Expand and simplify $(x+3)(x-3)-(x-1)^{2}$ .",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求當 $x=7$ 時該式的值。",
+     "questionTextEn": "Hence, find the value of the expression when $x=7$ .",
+     "totalMarks": 1
+    }
+   ]
+  },
+  {
+   "questionNumber": 2,
+   "section": "甲部(1)",
+   "categoryZh": "兩個倒數之差寫成單一分式及由此求值",
+   "categoryEn": "Expressing a Difference of Two Reciprocals as a Single Fraction",
+   "difficultyGrade": "B+",
+   "figureSpecId": null,
+   "totalMarks": 3,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "把 $\\dfrac{1}{x}-\\dfrac{1}{y}$ 寫成單一個分式，其中 $x$ 及 $y$ 皆不等於零。",
+     "questionTextEn": "Express $\\dfrac{1}{x}-\\dfrac{1}{y}$ as a single fraction, where $x$ and $y$ are both non-zero.",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求當 $x=4$ 及 $y=6$ 時該式的值。",
+     "questionTextEn": "Hence, find the value of the expression when $x=4$ and $y=6$ .",
+     "totalMarks": 1
+    }
+   ]
+  },
+  {
+   "questionNumber": 3,
+   "section": "甲部(1)",
+   "categoryZh": "二進制數化成十進制數再化成八進制數",
+   "categoryEn": "Converting a Binary Number into Decimal and then into Octal",
+   "difficultyGrade": "B+",
+   "figureSpecId": null,
+   "totalMarks": 3,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "把二進制數 $(10110)_{2}$ 化成十進制數。",
+     "questionTextEn": "Convert the binary number $(10110)_{2}$ into a decimal number.",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，把它化成八進制數。",
+     "questionTextEn": "Hence, convert it into an octal number.",
+     "totalMarks": 1
+    }
+   ]
+  },
+  {
+   "questionNumber": 4,
+   "section": "甲部(1)",
+   "categoryZh": "等腰三角形中由頂角及底邊上的中線求三個角",
+   "categoryEn": "Angles in an Isosceles Triangle Determined by the Median on the Base",
+   "difficultyGrade": "A-",
+   "figureSpecId": "F59-P1Q4",
+   "totalMarks": 4,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "圖中，$\\triangle ABC$ 中 $AB=AC$ ，而 $AD$ 是 $BC$ 上的中線。已知 $\\angle BAC=44^{\\circ}$ 。求 $\\angle ADB$ 及 $\\angle ABD$ 。",
+     "questionTextEn": "In the figure, $\\triangle ABC$ has $AB=AC$ and $AD$ is the median on $BC$ . It is given that $\\angle BAC=44^{\\circ}$ . Find $\\angle ADB$ and $\\angle ABD$ .",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求 $\\angle BAD$ 及 $\\angle DAC$ 。",
+     "questionTextEn": "Hence, find $\\angle BAD$ and $\\angle DAC$ .",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 5,
+   "section": "甲部(1)",
+   "categoryZh": "由成本及售價求利潤率並由此求指定利潤率下的新售價",
+   "categoryEn": "The Profit Percent from Cost and Price, and Hence a New Price",
+   "difficultyGrade": "A-",
+   "figureSpecId": null,
+   "totalMarks": 4,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "某貨品的成本為 $800$ 元，而售價為 $1000$ 元。求利潤率。",
+     "questionTextEn": "The cost of an article is $800$ dollars and its selling price is $1000$ dollars. Find the profit percent.",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "若店主希望把利潤率提高至 $40\\%$ 而成本不變，求新的售價。",
+     "questionTextEn": "If the shopkeeper wants to raise the profit percent to $40\\%$ while the cost remains unchanged, find the new selling price.",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 6,
+   "section": "甲部(1)",
+   "categoryZh": "由空心圓柱的內外半徑及長度求所用物料的體積",
+   "categoryEn": "The Volume of Material in a Hollow Cylinder",
+   "difficultyGrade": "A-",
+   "figureSpecId": "F59-P1Q6",
+   "totalMarks": 4,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "圖中的金屬水管是一個空心圓柱，它的外半徑為 $5$ cm 而內半徑為 $4$ cm。求水管的橫切面上金屬部分的面積（以 $\\pi$ 表示）。",
+     "questionTextEn": "The metal pipe in the figure is a hollow cylinder with outer radius $5$ cm and inner radius $4$ cm. Find the area of the metal part of the cross-section of the pipe in terms of $\\pi$ .",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "已知水管的長度為 $20$ cm。由此，求製造這段水管所用的金屬的體積（以 $\\pi$ 表示）。",
+     "questionTextEn": "The length of the pipe is $20$ cm. Hence, find the volume of metal used to make this pipe in terms of $\\pi$ .",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 7,
+   "section": "甲部(1)",
+   "categoryZh": "由二次函數的因式形式求兩個零點、對稱軸及最小值",
+   "categoryEn": "The Zeros, Axis of Symmetry and Minimum of a Quadratic in Factorized Form",
+   "difficultyGrade": "A-",
+   "figureSpecId": null,
+   "totalMarks": 4,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "已知 $y=(x-2)(x-8)$ 。求這個二次函數的圖像與 $x$ 軸的兩個交點的坐標及圖像的對稱軸。",
+     "questionTextEn": "It is given that $y=(x-2)(x-8)$ . Find the coordinates of the two intersection points of the graph of this quadratic function with the $x$-axis and the axis of symmetry of the graph.",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求 $y$ 的最小值。",
+     "questionTextEn": "Hence, find the minimum value of $y$ .",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 8,
+   "section": "甲部(1)",
+   "categoryZh": "部分變分中由兩組數值求固定成本及單位變動成本並由此反求產量",
+   "categoryEn": "A Partial Variation Model of Cost and Hence the Output",
+   "difficultyGrade": "A",
+   "figureSpecId": null,
+   "totalMarks": 5,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "某工廠的每月總成本 $C$ 元由一筆固定成本及一個與產量 $n$ 成正變的部分組成。已知當 $n=100$ 時 $C=26000$ ，而當 $n=250$ 時 $C=41000$ 。求 $C$ 與 $n$ 之間的關係式。",
+     "questionTextEn": "The monthly total cost $C$ dollars of a factory consists of a fixed cost and a part which varies directly as the output $n$ . When $n=100$ , $C=26000$ ; when $n=250$ , $C=41000$ . Find the relation between $C$ and $n$ .",
+     "totalMarks": 3
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求當某月的總成本為 $50000$ 元時該月的產量。",
+     "questionTextEn": "Hence, find the output in a month in which the total cost is $50000$ dollars.",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 9,
+   "section": "甲部(1)",
+   "categoryZh": "由平行四邊形的兩邊及一個內角求面積及較短的對角線",
+   "categoryEn": "The Area and the Shorter Diagonal of a Parallelogram",
+   "difficultyGrade": "A",
+   "figureSpecId": "F59-P1Q9",
+   "totalMarks": 5,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "圖中，$ABCD$ 是一個平行四邊形，其中 $AB=12$ cm、$AD=9$ cm 及 $\\angle DAB=60^{\\circ}$ 。求 $ABCD$ 的面積，答案準確至三位有效數字。",
+     "questionTextEn": "In the figure, $ABCD$ is a parallelogram in which $AB=12$ cm, $AD=9$ cm and $\\angle DAB=60^{\\circ}$ . Find the area of $ABCD$ , correct to $3$ significant figures.",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "以餘弦公式求較短的一條對角線 $BD$ 的長，答案準確至三位有效數字。",
+     "questionTextEn": "Use the cosine formula to find the length of the shorter diagonal $BD$ , correct to $3$ significant figures.",
+     "totalMarks": 3
+    }
+   ]
+  },
+  {
+   "questionNumber": 10,
+   "section": "甲部(2)",
+   "categoryZh": "堆疊的圓木每層遞增一根：最底層的根數、總根數及由總根數反求層數",
+   "categoryEn": "A Pile of Logs: the Bottom Row, the Total and the Number of Rows",
+   "difficultyGrade": "A",
+   "figureSpecId": null,
+   "totalMarks": 6,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "一堆圓木按層堆放，最上一層有 $5$ 根，而每一層都比它上面的一層多 $1$ 根。已知這堆圓木共有 $20$ 層。求最底一層的根數。",
+     "questionTextEn": "Logs are piled in rows. The top row has $5$ logs and each row has $1$ more log than the row above it. The pile has $20$ rows. Find the number of logs in the bottom row.",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求這堆圓木的總根數。",
+     "questionTextEn": "Hence, find the total number of logs in the pile.",
+     "totalMarks": 2
+    },
+    {
+     "label": "c",
+     "questionTextZh": "另一堆圓木同樣地最上一層有 $5$ 根而每層多 $1$ 根，但總根數為 $396$ 根。求這一堆共有多少層。",
+     "questionTextEn": "Another pile also has $5$ logs in the top row and $1$ more log in each row below, but its total is $396$ logs. Find the number of rows in this pile.",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 11,
+   "section": "甲部(2)",
+   "categoryZh": "一減餘弦除以正弦的恆等式的證明、由此求值及解一條三角方程",
+   "categoryEn": "Proving an Identity, Evaluating It and Solving a Trigonometric Equation",
+   "difficultyGrade": "A",
+   "figureSpecId": null,
+   "totalMarks": 7,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "證明 $\\dfrac{1-\\cos\\theta}{\\sin\\theta}=\\dfrac{\\sin\\theta}{1+\\cos\\theta}$ ，其中 $\\sin\\theta$ 不等於零。",
+     "questionTextEn": "Prove that $\\dfrac{1-\\cos\\theta}{\\sin\\theta}=\\dfrac{\\sin\\theta}{1+\\cos\\theta}$ , where $\\sin\\theta$ is non-zero.",
+     "totalMarks": 3
+    },
+    {
+     "label": "b",
+     "questionTextZh": "已知 $\\cos\\theta=\\dfrac{7}{25}$ ，其中 $\\theta$ 為一個銳角。由此，求 $\\dfrac{1-\\cos\\theta}{\\sin\\theta}$ 的值。",
+     "questionTextEn": "It is given that $\\cos\\theta=\\dfrac{7}{25}$ , where $\\theta$ is an acute angle. Hence, find the value of $\\dfrac{1-\\cos\\theta}{\\sin\\theta}$ .",
+     "totalMarks": 2
+    },
+    {
+     "label": "c",
+     "questionTextZh": "由此，解方程 $\\dfrac{1-\\cos\\theta}{\\sin\\theta}=1$ ，其中 $0^{\\circ}\\lt \\theta\\lt 180^{\\circ}$ 。",
+     "questionTextEn": "Hence, solve the equation $\\dfrac{1-\\cos\\theta}{\\sin\\theta}=1$ , where $0^{\\circ}\\lt \\theta\\lt 180^{\\circ}$ .",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 12,
+   "section": "甲部(2)",
+   "categoryZh": "由正三角錐的底邊及側棱求底面外接圓半徑、高及體積",
+   "categoryEn": "The Circumradius, Height and Volume of a Triangular Pyramid",
+   "difficultyGrade": "A",
+   "figureSpecId": "F59-P1Q12",
+   "totalMarks": 7,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "圖中，$VABC$ 是一個正三角錐，它的底 $ABC$ 是一個邊長為 $6$ cm 的等邊三角形，而三條側棱各長 $\\sqrt{39}$ cm。設 $O$ 為底面的中心。求 $OB$ 的長，答案準確至三位有效數字。",
+     "questionTextEn": "In the figure, $VABC$ is a regular triangular pyramid whose base $ABC$ is an equilateral triangle of side $6$ cm and whose three lateral edges are each $\\sqrt{39}$ cm long. Let $O$ be the centre of the base. Find the length of $OB$ , correct to $3$ significant figures.",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求角錐的高 $VO$ 的長，答案準確至三位有效數字。",
+     "questionTextEn": "Hence, find the length of the height $VO$ of the pyramid, correct to $3$ significant figures.",
+     "totalMarks": 2
+    },
+    {
+     "label": "c",
+     "questionTextZh": "由此，求這個正三角錐的體積，答案準確至三位有效數字。",
+     "questionTextEn": "Hence, find the volume of the regular triangular pyramid, correct to $3$ significant figures.",
+     "totalMarks": 3
+    }
+   ]
+  },
+  {
+   "questionNumber": 13,
+   "section": "甲部(2)",
+   "categoryZh": "連擲四次硬幣求恰好兩次正面、至少三次正面及指定次序的概率",
+   "categoryEn": "Probabilities for Four Tosses of a Fair Coin",
+   "difficultyGrade": "A",
+   "figureSpecId": null,
+   "totalMarks": 7,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "把一枚公正的硬幣連擲四次。在不畫出樹形圖的情況下，先寫出全部結果的數目，然後求恰好有兩次出現正面的概率。",
+     "questionTextEn": "A fair coin is tossed four times. Without drawing a tree diagram, write down the total number of outcomes and then find the probability of getting exactly two heads.",
+     "totalMarks": 3
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求至少有三次出現正面的概率。",
+     "questionTextEn": "Hence, find the probability of getting at least three heads.",
+     "totalMarks": 2
+    },
+    {
+     "label": "c",
+     "questionTextZh": "求首兩次皆出現正面而其餘兩次皆出現反面的概率。",
+     "questionTextEn": "Find the probability that the first two tosses are both heads and the other two are both tails.",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 14,
+   "section": "甲部(2)",
+   "categoryZh": "由兩科的平均分及標準差求標準分、比較相對表現並判斷加分後標準分的變化",
+   "categoryEn": "Standard Scores in Two Subjects and the Effect of Adding a Constant",
+   "difficultyGrade": "A",
+   "figureSpecId": null,
+   "totalMarks": 8,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "標準分是一個不帶單位的數值，用來比較一個數據在它所屬的一組數據之中的相對位置。某班在甲科測驗的平均分為 $60$ 分而標準差為 $8$ 分。小明在甲科取得 $76$ 分。求他在甲科的標準分。",
+     "questionTextEn": "A standard score is a number without unit which compares the relative position of a datum within the set of data it belongs to. In subject A, the mean score of a class is $60$ marks and the standard deviation is $8$ marks. Siu Ming scores $76$ marks in subject A. Find his standard score in subject A.",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "該班在乙科測驗的平均分為 $70$ 分而標準差為 $5$ 分。小明在乙科取得 $78$ 分。由於兩科的平均分及標準差並不相同，故不可以直接比較兩科的分數。求他在乙科的標準分，並指出他在哪一科的相對表現較佳。",
+     "questionTextEn": "In subject B, the mean score of the class is $70$ marks and the standard deviation is $5$ marks. Siu Ming scores $78$ marks in subject B. Since the two subjects have different means and standard deviations, the raw scores cannot be compared directly. Find his standard score in subject B and state in which subject his relative performance is better.",
+     "totalMarks": 3
+    },
+    {
+     "label": "c",
+     "questionTextZh": "小強在甲科的標準分為 $-0.5$ 。求他在甲科的分數。若其後全班每人在甲科的分數都加 $5$ 分，求小強的新標準分。",
+     "questionTextEn": "Siu Keung's standard score in subject A is $-0.5$ . Find his score in subject A. If every student in the class is then given $5$ extra marks in subject A, find Siu Keung's new standard score.",
+     "totalMarks": 3
+    }
+   ]
+  },
+  {
+   "questionNumber": 15,
+   "section": "乙部",
+   "categoryZh": "一對共軛複數之積及由此求一個商",
+   "categoryEn": "The Product of a Pair of Conjugate Complex Numbers and Hence a Quotient",
+   "difficultyGrade": "A-",
+   "figureSpecId": null,
+   "totalMarks": 4,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "求 $(3+2i)(3-2i)$ 的值，其中 $i$ 為虛數單位。",
+     "questionTextEn": "Find the value of $(3+2i)(3-2i)$ , where $i$ is the imaginary unit.",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求 $\\dfrac{26}{3+2i}$ ，答案以 $a+bi$ 的形式表示，其中 $a$ 及 $b$ 為實數。",
+     "questionTextEn": "Hence, find $\\dfrac{26}{3+2i}$ , giving the answer in the form $a+bi$ , where $a$ and $b$ are real numbers.",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 16,
+   "section": "乙部",
+   "categoryZh": "由等比數列的首兩項求通項公式並由此求指定項",
+   "categoryEn": "The General Term of a Geometric Sequence from Its First Two Terms",
+   "difficultyGrade": "A-",
+   "figureSpecId": null,
+   "totalMarks": 4,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "某等比數列的首兩項分別為 $48$ 及 $24$ 。求這個數列的第 $n$ 項，答案以 $n$ 表示。",
+     "questionTextEn": "The first two terms of a geometric sequence are $48$ and $24$ respectively. Find the $n$th term of the sequence in terms of $n$ .",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求這個數列的第 $8$ 項。",
+     "questionTextEn": "Hence, find the $8$th term of the sequence.",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 17,
+   "section": "乙部",
+   "categoryZh": "由三角形兩邊求第三邊的取值範圍及可能的整數值的數目",
+   "categoryEn": "The Range of the Third Side of a Triangle and the Number of Integral Values",
+   "difficultyGrade": "A",
+   "figureSpecId": null,
+   "totalMarks": 5,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "一個三角形的其中兩邊分別長 $7$ cm 及 $11$ cm，而第三邊長 $x$ cm。利用三角形任何兩邊之和大於第三邊，寫出 $x$ 須滿足的兩條不等式，並由此求 $x$ 的取值範圍。",
+     "questionTextEn": "Two sides of a triangle are $7$ cm and $11$ cm long and the third side is $x$ cm long. Using the fact that the sum of any two sides of a triangle is greater than the third side, write down the two inequalities that $x$ must satisfy and hence find the range of values of $x$ .",
+     "totalMarks": 3
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求 $x$ 的可能整數值的數目。",
+     "questionTextEn": "Hence, find the number of possible integral values of $x$ .",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 18,
+   "section": "乙部",
+   "categoryZh": "由圓的一般式求圓心半徑、與一條斜直線的兩個交點、弦長及弦的中點",
+   "categoryEn": "The Centre, Radius, Intersections with a Line, Chord Length and Mid-point",
+   "difficultyGrade": "A",
+   "figureSpecId": null,
+   "totalMarks": 9,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "在坐標平面上，圓 $C$ 的方程為 $x^{2}+y^{2}-6x-8y=0$ 。求 $C$ 的圓心的坐標及半徑。",
+     "questionTextEn": "In the rectangular coordinate plane, the equation of the circle $C$ is $x^{2}+y^{2}-6x-8y=0$ . Find the coordinates of the centre and the radius of $C$ .",
+     "totalMarks": 3
+    },
+    {
+     "label": "b",
+     "questionTextZh": "求 $C$ 與直線 $y=x$ 的兩個交點的坐標。",
+     "questionTextEn": "Find the coordinates of the two intersection points of $C$ and the line $y=x$ .",
+     "totalMarks": 3
+    },
+    {
+     "label": "c",
+     "questionTextZh": "由此，求這條弦的長（答案準確至三位有效數字）及它的中點的坐標。",
+     "questionTextEn": "Hence, find the length of this chord, correct to $3$ significant figures, and the coordinates of its mid-point.",
+     "totalMarks": 3
+    }
+   ]
+  },
+  {
+   "questionNumber": 19,
+   "section": "乙部",
+   "categoryZh": "到兩個定點的距離之比為定值的動點的軌跡：方程的證明、圓心半徑、與橫軸的交點及一個關於兩定點位置的宣稱",
+   "categoryEn": "The Locus of a Point whose Distances to Two Fixed Points Are in a Given Ratio",
+   "difficultyGrade": "A+",
+   "figureSpecId": "F59-P1Q19",
+   "totalMarks": 13,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "某公園的設計圖以米為單位的直角坐標平面表示。$A$ 及 $B$ 分別為兩座涼亭的位置，它們的坐標為 $(-3,0)$ 及 $(3,0)$ 。設計師要沿着一條小徑鋪設路燈，而小徑上每一點 $P$ 至 $A$ 的距離恆為它至 $B$ 的距離的 $2$ 倍，即 $PA:PB=2:1$ 。設 $P$ 的坐標為 $(x,y)$ 。先以兩點間的距離公式寫出 $PA^{2}$ 及 $PB^{2}$ ，再把條件寫成 $PA^{2}=4PB^{2}$ 以除去根號，然後證明 $P$ 的軌跡的方程為 $x^{2}+y^{2}-10x+9=0$ 。",
+     "questionTextEn": "The plan of a park is represented by a rectangular coordinate plane with metre as unit. $A$ and $B$ are two pavilions whose coordinates are $(-3,0)$ and $(3,0)$ respectively. A designer is to install lamps along a path on which every point $P$ is always at a distance from $A$ equal to $2$ times its distance from $B$ , i.e. $PA:PB=2:1$ . Let the coordinates of $P$ be $(x,y)$ . Write down $PA^{2}$ and $PB^{2}$ by the distance formula, write the condition as $PA^{2}=4PB^{2}$ to remove the square roots, and then prove that the equation of the locus of $P$ is $x^{2}+y^{2}-10x+9=0$ .",
+     "totalMarks": 4
+    },
+    {
+     "label": "b(i)",
+     "questionTextZh": "由此，把該方程配方，求這條小徑所成的圓的圓心的坐標及半徑。",
+     "questionTextEn": "Hence, complete the square in the equation and find the coordinates of the centre and the radius of the circle formed by the path.",
+     "totalMarks": 3
+    },
+    {
+     "label": "b(ii)",
+     "questionTextZh": "公園的東西大道沿着 $x$ 軸而建。由此，求這條小徑與東西大道的兩個交點的坐標。",
+     "questionTextEn": "The main avenue of the park runs along the $x$-axis. Hence, find the coordinates of the two intersection points of the path with the avenue.",
+     "totalMarks": 3
+    },
+    {
+     "label": "b(iii)",
+     "questionTextZh": "某人在設計圖上量度兩座涼亭的位置後宣稱：$A$ 及 $B$ 兩座涼亭都在這條小徑所圍成的圓的內部。該宣稱是否正確？試解釋你的答案。",
+     "questionTextEn": "After measuring the positions of the two pavilions on the plan, someone claims that both pavilions $A$ and $B$ lie inside the circle enclosed by the path. Is the claim correct? Explain your answer.",
+     "totalMarks": 3
+    }
+   ]
+  }
+ ]
+}

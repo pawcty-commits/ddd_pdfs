@@ -1,0 +1,632 @@
+[
+ {
+  "questionNumber": 1,
+  "section": "sectionA",
+  "category": "兩個變數的二次齊次式的十字相乘分解/Factorizing a Homogeneous Quadratic in Two Variables by the Cross Method",
+  "questionText": "在不使用公式的情況下，以十字相乘法因式分解 $3x^{2}-5xy-2y^{2}$ 。\nWithout using any formula, factorize $3x^{2}-5xy-2y^{2}$ by the cross method.",
+  "imageUrl": "q1.png",
+  "options": {
+   "A": "$(3x-y)(x+2y)$",
+   "B": "$(3x+y)(x-2y)$",
+   "C": "$(3x-2y)(x+y)$",
+   "D": "$(x-y)(3x+2y)$"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 2,
+  "section": "sectionA",
+  "category": "兩個二次根式之積為完全平方數時的求值/Evaluating a Product of Two Surds Which Is a Perfect Square",
+  "questionText": "在不使用計算器的情況下，求 $\\sqrt{6}\\times\\sqrt{24}$ 的值。\nWithout using a calculator, find the value of $\\sqrt{6}\\times\\sqrt{24}$ .",
+  "imageUrl": "q2.png",
+  "options": {
+   "A": "$12$",
+   "B": "$14$",
+   "C": "$18$",
+   "D": "$144$"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 3,
+  "section": "sectionA",
+  "category": "由正多邊形的一個外角求它的邊數並由此求內角和/The Number of Sides and the Sum of Interior Angles from One Exterior Angle",
+  "questionText": "圖中的地磚是一個正多邊形，而它的一個外角為 $40^{\\circ}$ 。求這個正多邊形的內角和。\nThe tile in the figure is a regular polygon one of whose exterior angles is $40^{\\circ}$ . Find the sum of the interior angles of the polygon.",
+  "imageUrl": "q3.png",
+  "options": {
+   "A": "$720^{\\circ}$",
+   "B": "$900^{\\circ}$",
+   "C": "$1080^{\\circ}$",
+   "D": "$1260^{\\circ}$"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 4,
+  "section": "sectionA",
+  "category": "由正方形邊長的量度值及準確度求面積的上限/The Upper Limit of the Area of a Square from a Measured Side",
+  "questionText": "一個正方形的邊長量得為 $8$ cm，準確至最接近的 cm。求該正方形面積的上限。\nThe side of a square is measured as $8$ cm, correct to the nearest cm. Find the upper limit of the area of the square.",
+  "imageUrl": "q4.png",
+  "options": {
+   "A": "$64$ $\\text{cm}^{2}$",
+   "B": "$70.5$ $\\text{cm}^{2}$",
+   "C": "$72.25$ $\\text{cm}^{2}$",
+   "D": "$81$ $\\text{cm}^{2}$"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 5,
+  "section": "sectionA",
+  "category": "把華氏與攝氏的換算公式中的攝氏溫度變為主項並由此求值/Making the Celsius Temperature the Subject of the Conversion Formula",
+  "questionText": "華氏溫度 $F$ 與攝氏溫度 $C$ 的關係為 $F=\\dfrac{9}{5}C+32$ 。把 $C$ 變為主項，並由此求當 $F=95$ 時 $C$ 的值。\nThe Fahrenheit temperature $F$ and the Celsius temperature $C$ satisfy $F=\\dfrac{9}{5}C+32$ . Make $C$ the subject of the formula and hence find the value of $C$ when $F=95$ .",
+  "imageUrl": "q5.png",
+  "options": {
+   "A": "$19$",
+   "B": "$21$",
+   "C": "$35$",
+   "D": "$63$"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 6,
+  "section": "sectionA",
+  "category": "由一個含未知數字的八進制數等於一個十進制數求該數字/Finding an Unknown Digit in an Octal Numeral",
+  "questionText": "已知 $(3a2)_{8}=234$ ，其中 $a$ 為一個八進制的數字。在不逐一試值的情況下，利用位值求 $a$ 的值。\nIt is given that $(3a2)_{8}=234$ , where $a$ is an octal digit. Without trying values one by one, use place values to find the value of $a$ .",
+  "imageUrl": "q6.png",
+  "options": {
+   "A": "$4$",
+   "B": "$5$",
+   "C": "$6$",
+   "D": "$7$"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 7,
+  "section": "sectionA",
+  "category": "由圓的周界求它的內接正方形的面積/The Area of the Inscribed Square of a Circle from Its Circumference",
+  "questionText": "圖中的正方形內接於一個周界為 $20\\pi$ cm 的圓。求這個正方形的面積。\nThe square in the figure is inscribed in a circle whose circumference is $20\\pi$ cm. Find the area of the square.",
+  "imageUrl": "q7.png",
+  "options": {
+   "A": "$200$ $\\text{cm}^{2}$",
+   "B": "$314$ $\\text{cm}^{2}$",
+   "C": "$400$ $\\text{cm}^{2}$",
+   "D": "$628$ $\\text{cm}^{2}$"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 8,
+  "section": "sectionA",
+  "category": "由二次方程的兩根互為倒數求常數項/Finding a Constant Given That the Roots Are Reciprocals",
+  "questionText": "已知方程 $2x^{2}-7x+k=0$ 的兩根互為倒數，其中 $k$ 為常數。在不解方程的情況下，利用兩根之積求 $k$ 的值。\nThe two roots of the equation $2x^{2}-7x+k=0$ are reciprocals of each other, where $k$ is a constant. Without solving the equation, use the product of the roots to find the value of $k$ .",
+  "imageUrl": "q8.png",
+  "options": {
+   "A": "$-2$",
+   "B": "$1$",
+   "C": "$2$",
+   "D": "$3$"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 9,
+  "section": "sectionA",
+  "category": "由一數比另一數多指定百分率求後者比前者少的百分率/The Percentage by which One Quantity Is Less than Another",
+  "questionText": "已知 $A$ 比 $B$ 多 $25\\%$ 。求 $B$ 比 $A$ 少百分之幾。\nIt is given that $A$ is $25\\%$ more than $B$ . Find the percentage by which $B$ is less than $A$ .",
+  "imageUrl": "q9.png",
+  "options": {
+   "A": "$16\\%$",
+   "B": "$18.75\\%$",
+   "C": "$19\\%$",
+   "D": "$20\\%$"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 10,
+  "section": "sectionA",
+  "category": "由兩位數的數字和及調換數字後的差求原數/A Two-digit Number from Its Digit Sum and the Difference after Reversing",
+  "questionText": "一個兩位數的數字和為 $11$ ，而把它的兩個數字調換後所得的數比原數大 $27$ 。求原數。\nThe sum of the digits of a two-digit number is $11$ , and the number obtained by reversing its digits is $27$ greater than the original number. Find the original number.",
+  "imageUrl": "q10.png",
+  "options": {
+   "A": "$45$",
+   "B": "$47$",
+   "C": "$74$",
+   "D": "$83$"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 11,
+  "section": "sectionA",
+  "category": "由同弓形內的圓周角相等求兩條相交弦所成的角/The Angle between Two Intersecting Chords from Angles in the Same Segment",
+  "questionText": "圖中，$A$ 、 $B$ 、 $C$ 及 $D$ 皆在圓上，而弦 $AC$ 與 $BD$ 相交於 $E$ 。已知 $\\angle ABD=55^{\\circ}$ 及 $\\angle BDC=40^{\\circ}$ 。先利用同弓形內的圓周角相等求 $\\angle BAE$ ，然後求 $\\angle AEB$ 。\nIn the figure, $A$ , $B$ , $C$ and $D$ all lie on the circle, and the chords $AC$ and $BD$ intersect at $E$ . It is given that $\\angle ABD=55^{\\circ}$ and $\\angle BDC=40^{\\circ}$ . Find $\\angle BAE$ using angles in the same segment, and then find $\\angle AEB$ .",
+  "imageUrl": "q11.png",
+  "options": {
+   "A": "$40^{\\circ}$",
+   "B": "$55^{\\circ}$",
+   "C": "$80^{\\circ}$",
+   "D": "$85^{\\circ}$"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 12,
+  "section": "sectionA",
+  "category": "由正方體的體積求它的總表面積/The Total Surface Area of a Cube from Its Volume",
+  "questionText": "圖中的木塊是一個正方體，它的體積為 $343$ $\\text{cm}^{3}$。求這個木塊的總表面積。\nThe wooden block in the figure is a cube whose volume is $343$ $\\text{cm}^{3}$. Find the total surface area of the block.",
+  "imageUrl": "q12.png",
+  "options": {
+   "A": "$294$ $\\text{cm}^{2}$",
+   "B": "$343$ $\\text{cm}^{2}$",
+   "C": "$392$ $\\text{cm}^{2}$",
+   "D": "$2058$ $\\text{cm}^{2}$"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 13,
+  "section": "sectionA",
+  "category": "由等差數列的通項公式求指定數值是第幾項/Which Term of an Arithmetic Sequence Equals a Given Value",
+  "questionText": "已知某等差數列的第 $n$ 項為 $5n-3$ 。求 $147$ 是這個數列的第幾項。\nThe $n$th term of an arithmetic sequence is $5n-3$ . Find which term of the sequence is $147$ .",
+  "imageUrl": "q13.png",
+  "options": {
+   "A": "$30$",
+   "B": "$31$",
+   "C": "$32$",
+   "D": "$33$"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 14,
+  "section": "sectionA",
+  "category": "由線段的兩個端點及定比求內分點的坐標/The Point Dividing a Segment in a Given Ratio",
+  "questionText": "在以米為單位的直角坐標平面上，一段直路的兩端為 $A(-2,1)$ 及 $B(6,9)$ 。現要在路上豎立一支分界樁 $P$ ，使 $AP:PB=1:3$ 。求 $P$ 的坐標。\nIn a rectangular coordinate plane with metre as unit, a straight road has end points $A(-2,1)$ and $B(6,9)$ . A marker $P$ is to be set up on the road so that $AP:PB=1:3$ . Find the coordinates of $P$ .",
+  "imageUrl": "q14.png",
+  "options": {
+   "A": "$(0,3)$",
+   "B": "$(-1,2)$",
+   "C": "$(2,5)$",
+   "D": "$(4,7)$"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 15,
+  "section": "sectionA",
+  "category": "沿一條水平直線反射後像的坐標/The Image after a Reflection in a Horizontal Line",
+  "questionText": "點 $P(3,5)$ 沿直線 $y=2$ 反射至 $P'$ 。求 $P'$ 的坐標。\nThe point $P(3,5)$ is reflected in the line $y=2$ to $P'$ . Find the coordinates of $P'$ .",
+  "imageUrl": "q15.png",
+  "options": {
+   "A": "$(3,-5)$",
+   "B": "$(-3,5)$",
+   "C": "$(1,5)$",
+   "D": "$(3,-1)$"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 16,
+  "section": "sectionA",
+  "category": "由三角形的面積及兩邊求它們的夾角/The Included Angle from the Area and Two Sides of a Triangle",
+  "questionText": "圖中的三角形帆布的面積為 $24$ $\\text{cm}^{2}$，兩邊長 $8$ cm 及 $10$ cm。求這兩邊的銳夾角，準確至三位有效數字。\nThe area of the triangular canvas in the figure is $24$ $\\text{cm}^{2}$ and two of its sides are $8$ cm and $10$ cm. Find the acute angle between these two sides, correct to $3$ significant figures.",
+  "imageUrl": "q16.png",
+  "options": {
+   "A": "$36.9^{\\circ}$",
+   "B": "$53.1^{\\circ}$",
+   "C": "$60^{\\circ}$",
+   "D": "$73.7^{\\circ}$"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 17,
+  "section": "sectionA",
+  "category": "由數據經線性變換後的平均數反求原來的平均數/The Original Mean from the Mean after a Linear Transformation",
+  "questionText": "把某 $10$ 個數據各乘以 $3$ 後再減 $4$ ，所得新數據的平均數為 $35$ 。求原來數據的平均數。\nEach of $10$ data is multiplied by $3$ and then decreased by $4$ . The mean of the new data is $35$ . Find the mean of the original data.",
+  "imageUrl": "q17.png",
+  "options": {
+   "A": "$10.3$",
+   "B": "$11$",
+   "C": "$13$",
+   "D": "$17$"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 18,
+  "section": "sectionA",
+  "category": "伸長量與原長及溫升之積成正變：由一組數值求另一組/A Joint Variation of Extension with Length and Temperature Rise",
+  "questionText": "一條金屬棒受熱後的伸長量 $e$ 與它的原長 $L$ 及溫度上升值 $\\Delta T$ 的積成正變。已知當 $L=2$ m 及 $\\Delta T=50^{\\circ}$C 時 $e=1.2$ mm。先求比例常數 $k$ ，然後求當 $L=5$ m 及 $\\Delta T=30^{\\circ}$C 時 $e$ 的值。\nThe extension $e$ of a heated metal rod varies directly as the product of its original length $L$ and the temperature rise $\\Delta T$ . When $L=2$ m and $\\Delta T=50^{\\circ}$C, $e=1.2$ mm. Find the variation constant $k$ and then find the value of $e$ when $L=5$ m and $\\Delta T=30^{\\circ}$C.",
+  "imageUrl": "q18.png",
+  "options": {
+   "A": "$0.36$ mm",
+   "B": "$0.72$ mm",
+   "C": "$1.2$ mm",
+   "D": "$1.8$ mm"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 19,
+  "section": "sectionA",
+  "category": "長方形內減去兩個以短邊為直徑的半圓後的陰影面積/The Shaded Area of a Rectangle less Two Semi-circles on Its Shorter Sides",
+  "questionText": "圖中的長方形鐵片 $20$ cm $\\times$ $10$ cm 減去兩個以短邊為直徑的半圓。求陰影面積，準確至三位有效數字。\nIn the figure, two semi-circles with the shorter sides as diameters are removed from a $20$ cm $\\times$ $10$ cm rectangular metal sheet. Find the shaded area, correct to $3$ significant figures.",
+  "imageUrl": "q19.png",
+  "options": {
+   "A": "$100$ $\\text{cm}^{2}$",
+   "B": "$121$ $\\text{cm}^{2}$",
+   "C": "$157$ $\\text{cm}^{2}$",
+   "D": "$200$ $\\text{cm}^{2}$"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 20,
+  "section": "sectionA",
+  "category": "以餘角關係求兩個正弦平方之和的值/Evaluating a Sum of Squares of Sines by Complementary Angles",
+  "questionText": "在不使用計算器的情況下，利用餘角關係求 $\\sin^{2}20^{\\circ}+\\sin^{2}70^{\\circ}$ 的值。\nWithout using a calculator, use complementary angles to find the value of $\\sin^{2}20^{\\circ}+\\sin^{2}70^{\\circ}$ .",
+  "imageUrl": "q20.png",
+  "options": {
+   "A": "$1$",
+   "B": "$1.5$",
+   "C": "$1.88$",
+   "D": "$2$"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 21,
+  "section": "sectionA",
+  "category": "關於三條對數定律的真偽的三項陳述/Three Statements on the Laws of Logarithms",
+  "questionText": "設 $a$ 及 $b$ 皆為正數。在不代入任何數值的情況下，考慮以下三項關於常用對數的陳述：\n　I． $\\log (a+b)=\\log a+\\log b$\n　II． $\\log \\dfrac{a}{b}=\\log a-\\log b$\n　III． $\\log a^{3}=3\\log a$\n下列哪一項／哪些項正確？\nLet $a$ and $b$ be positive numbers. Without substituting any values, consider the following three statements about common logarithms:\n　I． $\\log (a+b)=\\log a+\\log b$\n　II． $\\log \\dfrac{a}{b}=\\log a-\\log b$\n　III． $\\log a^{3}=3\\log a$\nWhich of the above is/are correct?",
+  "imageUrl": "q21.png",
+  "options": {
+   "A": "只有 I 及 II",
+   "B": "只有 I 及 III",
+   "C": "只有 II 及 III",
+   "D": "I、II 及 III"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 22,
+  "section": "sectionA",
+  "category": "由二次式對所有實數皆為正求滿足條件的整數參數的數目/The Number of Integral Values of a Parameter Making a Quadratic Always Positive",
+  "questionText": "已知 $x^{2}+kx+9\\gt 0$ 對所有實數 $x$ 都成立，其中 $k$ 為整數。在不逐一試值的情況下，先由判別式寫出 $k$ 的範圍，然後求這樣的整數 $k$ 的數目。\nIt is given that $x^{2}+kx+9\\gt 0$ holds for all real numbers $x$ , where $k$ is an integer. Without trying values one by one, write down the range of $k$ from the discriminant and then find the number of such integers $k$ .",
+  "imageUrl": "q22.png",
+  "options": {
+   "A": "$10$",
+   "B": "$11$",
+   "C": "$12$",
+   "D": "$13$"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 23,
+  "section": "sectionA",
+  "category": "由平行四邊形的一組底與高求面積並由此求另一條底上的高/The Other Altitude of a Parallelogram from Its Area",
+  "questionText": "圖中的平行四邊形紙樣的一邊長 $12$ cm，該邊上的高為 $5$ cm。已知鄰邊長 $8$ cm，求鄰邊上的高。\nOne side of the parallelogram paper pattern in the figure is $12$ cm long and the altitude on that side is $5$ cm. The adjacent side is $8$ cm long. Find the altitude on the adjacent side.",
+  "imageUrl": "q23.png",
+  "options": {
+   "A": "$7.5$ cm",
+   "B": "$9.6$ cm",
+   "C": "$12$ cm",
+   "D": "$20$ cm"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 24,
+  "section": "sectionA",
+  "category": "由兩個連續的比判斷三項關於三個量之比的陳述/Three Statements on a Continued Ratio",
+  "questionText": "已知 $a:b=2:3$ 及 $b:c=4:5$ ，其中 $a$ 、 $b$ 及 $c$ 皆為正數。在把兩個比中的 $b$ 化成相同的數而接成連比之後，考慮以下三項陳述：\n　I． $a:c=8:15$\n　II． $a:b:c=2:3:5$\n　III． $\\dfrac{a+c}{b}=\\dfrac{23}{12}$\n下列哪一項／哪些項正確？\nIt is given that $a:b=2:3$ and $b:c=4:5$ , where $a$ , $b$ and $c$ are positive. After making the two values of $b$ equal and joining them into a continued ratio, consider the following three statements:\n　I． $a:c=8:15$\n　II． $a:b:c=2:3:5$\n　III． $\\dfrac{a+c}{b}=\\dfrac{23}{12}$\nWhich of the above is/are correct?",
+  "imageUrl": "q24.png",
+  "options": {
+   "A": "只有 III",
+   "B": "只有 I 及 II",
+   "C": "只有 I 及 III",
+   "D": "只有 II 及 III"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 25,
+  "section": "sectionA",
+  "category": "由兩個獨立事件的概率求兩者都不發生的概率/The Probability that Neither of Two Independent Events Occurs",
+  "questionText": "兩部機器當天發生故障的概率分別為 $0.4$ 及 $0.25$ ，兩者互相獨立。求兩部都沒有故障的概率。\nThe probabilities that two machines break down on a certain day are $0.4$ and $0.25$ respectively and the two events are independent. Find the probability that neither of them breaks down.",
+  "imageUrl": "q25.png",
+  "options": {
+   "A": "$0.45$",
+   "B": "$0.5$",
+   "C": "$0.55$",
+   "D": "$0.7$"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 26,
+  "section": "sectionA",
+  "category": "關於切線、弦心距及圓心角與圓周角關係的三項陳述/Three Statements on Tangents, Perpendiculars to Chords and Angles",
+  "questionText": "考慮以下三項陳述：\n　I． 圓的切線垂直於經過切點的半徑。\n　II． 由圓心向一條弦所作的垂線平分該弦。\n　III． 同一條弧所對的圓心角等於它所對的圓周角。\n下列哪一項／哪些項正確？\nConsider the following three statements:\n　I． A tangent to a circle is perpendicular to the radius through the point of contact.\n　II． The perpendicular from the centre of a circle to a chord bisects the chord.\n　III． The angle at the centre subtended by an arc is equal to the angle at the circumference subtended by the same arc.\nWhich of the above is/are correct?",
+  "imageUrl": "q26.png",
+  "options": {
+   "A": "只有 III",
+   "B": "只有 I 及 II",
+   "C": "只有 I 及 III",
+   "D": "只有 II 及 III"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 27,
+  "section": "sectionA",
+  "category": "由累積頻數多邊形求一組數據的中位數/The Median Read from a Cumulative Frequency Polygon",
+  "questionText": "圖中的累積頻數多邊形顯示 $40$ 名學生在一次測驗中的分數。圖中橫軸表示分數，縱軸表示累積頻數。在不重新列出各組頻數的情況下，由圖求這組分數的中位數。\nThe cumulative frequency polygon in the figure shows the scores of $40$ students in a test. In the figure, the horizontal axis represents the score and the vertical axis represents the cumulative frequency. Without listing the class frequencies again, find the median of the scores from the graph.",
+  "imageUrl": "q27.png",
+  "options": {
+   "A": "$25$ 分",
+   "B": "$30$ 分",
+   "C": "$32.5$ 分",
+   "D": "$35$ 分"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 28,
+  "section": "sectionA",
+  "category": "關於五個數據的全距、平均數及標準差的三項陳述/Three Statements on the Range, Mean and Standard Deviation of Five Data",
+  "questionText": "已知五個數據為 $2$ 、 $4$ 、 $4$ 、 $6$ 及 $9$ 。在計算有關的統計量之後，考慮以下三項陳述：\n　I． 這組數據的全距是 $7$ 。\n　II． 這組數據的平均數是 $6$ 。\n　III． 這組數據的標準差是 $2$ 。\n下列哪一項／哪些項正確？\nThe five data are $2$ , $4$ , $4$ , $6$ and $9$ . After computing the relevant statistics, consider the following three statements:\n　I． The range of the data is $7$ .\n　II． The mean of the data is $6$ .\n　III． The standard deviation of the data is $2$ .\nWhich of the above is/are correct?",
+  "imageUrl": "q28.png",
+  "options": {
+   "A": "只有 I",
+   "B": "只有 II",
+   "C": "只有 III",
+   "D": "只有 I 及 II"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 29,
+  "section": "sectionA",
+  "category": "由圓的一般式求圓上的點的縱坐標的最大值/The Greatest y-coordinate of a Point on a Circle",
+  "questionText": "在坐標平面上，圓 $C$ 的方程為 $x^{2}+y^{2}-6x+4y-12=0$ 。設 $P$ 為 $C$ 上的動點。在不畫出該圓的情況下，先求 $C$ 的圓心及半徑，然後求 $P$ 的縱坐標的最大值。\nIn the rectangular coordinate plane, the equation of the circle $C$ is $x^{2}+y^{2}-6x+4y-12=0$ . Let $P$ be a moving point on $C$ . Without drawing the circle, find the centre and the radius of $C$ and then find the greatest value of the $y$-coordinate of $P$ .",
+  "imageUrl": "q29.png",
+  "options": {
+   "A": "$-7$",
+   "B": "$-2$",
+   "C": "$1$",
+   "D": "$3$"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 30,
+  "section": "sectionA",
+  "category": "由本金及三年後的本利和反求複利的年利率/The Interest Rate from the Principal and the Amount after Three Years",
+  "questionText": "某人把 $8000$ 元存入一個以年利率 $r$ 每年複利計息的戶口。$3$ 年後的本利和為 $9261$ 元。在不使用試算表的情況下，求 $r$ 的值。\nA person deposits $8000$ dollars in an account which pays interest at a rate of $r$ per annum compounded yearly. The amount after $3$ years is $9261$ dollars. Without using a spreadsheet, find the value of $r$ .",
+  "imageUrl": "q30.png",
+  "options": {
+   "A": "$4.5\\%$",
+   "B": "$5\\%$",
+   "C": "$5.5\\%$",
+   "D": "$6\\%$"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 31,
+  "section": "sectionB",
+  "category": "對一條定線段所張的角為直角的動點的軌跡/The Locus of a Point Subtending a Right Angle at a Fixed Segment",
+  "questionText": "在平面上，$A$ 及 $B$ 是兩個固定的點，而 $P$ 是一個動點，使 $\\angle APB$ 恆等於 $90^{\\circ}$ 。在不使用任何坐標的情況下，描述 $P$ 的軌跡，並說明它是否包括 $A$ 及 $B$ 。\nIn a plane, $A$ and $B$ are two fixed points and $P$ is a moving point such that $\\angle APB$ is always $90^{\\circ}$ . Without using any coordinates, describe the locus of $P$ and state whether it includes $A$ and $B$ .",
+  "imageUrl": "q31.png",
+  "options": {
+   "A": "$AB$ 的垂直平分線",
+   "B": "以 $A$ 為圓心而 $AB$ 為半徑的圓",
+   "C": "以 $AB$ 為直徑的圓（除去 $A$ 及 $B$ 兩點）",
+   "D": "一對與 $AB$ 平行的直線"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 32,
+  "section": "sectionB",
+  "category": "由圓的方程及一條直線求它們的交點的數目/The Number of Intersections of a Circle and a Line",
+  "questionText": "圖中，圓 $C$ 的方程為 $x^{2}+y^{2}=20$ ，而直線 $L$ 的方程為 $y=x+6$ 。在不量度圖形的情況下，以代數方法求 $C$ 與 $L$ 的交點的數目，並指出屬於哪一種位置關係。\nIn the figure, the equation of the circle $C$ is $x^{2}+y^{2}=20$ and the equation of the straight line $L$ is $y=x+6$ . Without measuring the figure, find algebraically the number of intersection points of $C$ and $L$ and state which relative position they are in.",
+  "imageUrl": "q32.png",
+  "options": {
+   "A": "$1$",
+   "B": "$2$",
+   "C": "$3$",
+   "D": "$4$"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 33,
+  "section": "sectionB",
+  "category": "由兩點的極坐標求它們之間的距離/The Distance between Two Points Given in Polar Coordinates",
+  "questionText": "在極坐標平面上，$A$ 及 $B$ 兩點的極坐標分別為 $(6,20^{\\circ})$ 及 $(6,80^{\\circ})$ 。在不把它們化成直角坐標的情況下，求 $A$ 與 $B$ 之間的距離。\nIn the polar coordinate plane, the polar coordinates of $A$ and $B$ are $(6,20^{\\circ})$ and $(6,80^{\\circ})$ respectively. Without converting them into rectangular coordinates, find the distance between $A$ and $B$ .",
+  "imageUrl": "q33.png",
+  "options": {
+   "A": "$4.24$",
+   "B": "$5.2$",
+   "C": "$6$",
+   "D": "$8.49$"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 34,
+  "section": "sectionB",
+  "category": "以無窮等比級數把一個循環小數化成最簡分數並求分子與分母之和/Converting a Recurring Decimal into a Fraction by an Infinite Geometric Series",
+  "questionText": "把循環小數 $0.\\dot{2}\\dot{7}$ 寫成一個無窮等比級數之和，這個級數的首項為 $0.27$ 而公比為 $0.01$ 。由此把它化成最簡分數 $\\dfrac{a}{b}$ ，其中 $a$ 及 $b$ 為正整數。求 $a+b$ 的值。\nExpress the recurring decimal $0.\\dot{2}\\dot{7}$ as the sum of an infinite geometric series whose first term is $0.27$ and common ratio is $0.01$ . Hence convert it into a fraction $\\dfrac{a}{b}$ in its simplest form, where $a$ and $b$ are positive integers, and find the value of $a+b$ .",
+  "imageUrl": "q34.png",
+  "options": {
+   "A": "$11$",
+   "B": "$13$",
+   "C": "$14$",
+   "D": "$15$"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 35,
+  "section": "sectionB",
+  "category": "由平行四邊形的三個頂點求第四個頂點的坐標/The Fourth Vertex of a Parallelogram",
+  "questionText": "圖中，$ABCD$ 是一個平行四邊形，其中 $A(1,2)$ 、 $B(5,4)$ 及 $C(7,8)$ 。在不量度圖形的情況下，利用兩條對角線互相平分這個性質，求 $D$ 的坐標。\nIn the figure, $ABCD$ is a parallelogram where $A(1,2)$ , $B(5,4)$ and $C(7,8)$ . Without measuring the figure, use the property that the diagonals bisect each other to find the coordinates of $D$ .",
+  "imageUrl": "q35.png",
+  "options": {
+   "A": "$(-1,-2)$",
+   "B": "$(3,6)$",
+   "C": "$(6,10)$",
+   "D": "$(11,10)$"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 36,
+  "section": "sectionB",
+  "category": "由正切的值求正弦與餘弦的和與差之商/A Quotient of Sine and Cosine Evaluated from the Tangent",
+  "questionText": "已知 $\\tan\\theta=3$ ，其中 $\\theta$ 為一個銳角。這個分式的分子及分母都是一次齊次式。在不求出 $\\theta$ 的情況下，把分子及分母同除以 $\\cos\\theta$ ，由此求 $\\dfrac{\\sin\\theta+\\cos\\theta}{\\sin\\theta-\\cos\\theta}$ 的值。\nIt is given that $\\tan\\theta=3$ , where $\\theta$ is an acute angle. Both the numerator and the denominator of the fraction below are homogeneous of degree one. Without finding $\\theta$ , divide both of them by $\\cos\\theta$ and hence find the value of $\\dfrac{\\sin\\theta+\\cos\\theta}{\\sin\\theta-\\cos\\theta}$ .",
+  "imageUrl": "q36.png",
+  "options": {
+   "A": "$2$",
+   "B": "$2.5$",
+   "C": "$3$",
+   "D": "$4$"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 37,
+  "section": "sectionB",
+  "category": "由成本及運費之和與目標利潤率求售價/The Selling Price from the Total Cost and a Target Profit Percent",
+  "questionText": "某店主以 $600$ 元購入一件貨品，另付 $80$ 元運費。他希望賺取相當於成本連運費總額 $25\\%$ 的利潤。求這件貨品的售價。\nA shopkeeper buys an article for $600$ dollars and pays a further $80$ dollars for delivery. He wants to make a profit equal to $25\\%$ of the total of the cost and the delivery charge. Find the selling price of the article.",
+  "imageUrl": "q37.png",
+  "options": {
+   "A": "$780$ 元",
+   "B": "$800$ 元",
+   "C": "$850$ 元",
+   "D": "$875$ 元"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 38,
+  "section": "sectionB",
+  "category": "關於虛數單位的冪的三項陳述/Three Statements on the Powers of the Imaginary Unit",
+  "questionText": "設 $i$ 為虛數單位，即 $i^{2}=-1$ 。虛數單位的正整數冪以 $4$ 為週期循環，這四個值依次為 $i$ 、 $-1$ 、 $-i$ 及 $1$ ，而以下三項陳述分別涉及第四、第十及第十五個冪。在不逐一相乘的情況下，利用這個週期性，考慮以下三項陳述：\n　I． $i^{4}=-1$\n　II． $i^{10}=-1$\n　III． $i^{15}=i$\n下列哪一項／哪些項正確？\nLet $i$ be the imaginary unit, i.e. $i^{2}=-1$ . The positive integral powers of the imaginary unit repeat with a period of $4$ , the four values being $i$ , $-1$ , $-i$ and $1$ in order, and the three statements below concern the $4$th, the $10$th and the $15$th powers. Using this periodicity and without multiplying term by term, consider the following three statements:\n　I． $i^{4}=-1$\n　II． $i^{10}=-1$\n　III． $i^{15}=i$\nWhich of the above is/are correct?",
+  "imageUrl": "q38.png",
+  "options": {
+   "A": "只有 I",
+   "B": "只有 II",
+   "C": "只有 III",
+   "D": "只有 I 及 II"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 39,
+  "section": "sectionB",
+  "category": "由圓的半徑及弦長求該弦所對的圓心角/The Angle at the Centre Subtended by a Chord",
+  "questionText": "圖中，$AB$ 是一個半徑為 $10$ cm 的圓的弦，而 $AB=12$ cm。先由圓心向 $AB$ 作垂線，它平分 $AB$ 。由此求 $AB$ 所對的圓心角，答案準確至三位有效數字。\nIn the figure, $AB$ is a chord of a circle of radius $10$ cm, where $AB=12$ cm. Draw the perpendicular from the centre to $AB$ , which bisects $AB$ . Hence find the angle at the centre subtended by $AB$ , correct to $3$ significant figures.",
+  "imageUrl": "q39.png",
+  "options": {
+   "A": "$36.9^{\\circ}$",
+   "B": "$53.1^{\\circ}$",
+   "C": "$67.4^{\\circ}$",
+   "D": "$73.7^{\\circ}$"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 40,
+  "section": "sectionB",
+  "category": "求一個範圍內某個數的所有倍數之和/The Sum of All Multiples of a Number within a Range",
+  "questionText": "求所有介乎 $1$ 與 $100$ 之間而又是 $7$ 的倍數的整數之和。在計算之前須先定出這個等差數列的首項、末項及項數。\nFind the sum of all the integers between $1$ and $100$ which are multiples of $7$ . Determine the first term, the last term and the number of terms of the arithmetic sequence before computing.",
+  "imageUrl": "q40.png",
+  "options": {
+   "A": "$644$",
+   "B": "$700$",
+   "C": "$728$",
+   "D": "$735$"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 41,
+  "section": "sectionB",
+  "category": "由圓錐的底半徑及斜高求它的高並由此求體積/The Height and Volume of a Cone from Its Base Radius and Slant Height",
+  "questionText": "圖中的紙帽是一個圓錐，它的底半徑為 $5$ cm 而斜高為 $13$ cm。先以畢氏定理求它的高，然後求它的體積（以 $\\pi$ 表示）。\nThe paper hat in the figure is a cone whose base radius is $5$ cm and slant height is $13$ cm. Find its height by Pythagoras' theorem and then find its volume in terms of $\\pi$ .",
+  "imageUrl": "q41.png",
+  "options": {
+   "A": "$25\\pi$ $\\text{cm}^{3}$",
+   "B": "$60\\pi$ $\\text{cm}^{3}$",
+   "C": "$78\\pi$ $\\text{cm}^{3}$",
+   "D": "$100\\pi$ $\\text{cm}^{3}$"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 42,
+  "section": "sectionB",
+  "category": "關於零指數與負指數的值的三項陳述/Three Statements on Zero and Negative Indices",
+  "questionText": "以下三項陳述分別涉及一個分數的負一次方、一個零次方與負一次方之和，以及一個負指數冪的負指數次方。負指數表示取倒數。在不使用計算器的情況下，考慮以下三項陳述：\n　I． $\\left(\\dfrac{2}{3}\\right)^{-1}=\\dfrac{2}{3}$\n　II． $5^{0}+5^{-1}=\\dfrac{1}{5}$\n　III． $\\left(2^{-2}\\right)^{-3}=64$\n下列哪一項／哪些項正確？\nThe following three statements concern respectively the power $-1$ of a fraction, the sum of a zeroth power and a power $-1$ , and a negative power of a negative power. A negative index means taking the reciprocal. Without using a calculator, consider the following three statements:\n　I． $\\left(\\dfrac{2}{3}\\right)^{-1}=\\dfrac{2}{3}$\n　II． $5^{0}+5^{-1}=\\dfrac{1}{5}$\n　III． $\\left(2^{-2}\\right)^{-3}=64$\nWhich of the above is/are correct?",
+  "imageUrl": "q42.png",
+  "options": {
+   "A": "只有 II",
+   "B": "只有 III",
+   "C": "只有 I 及 II",
+   "D": "只有 I 及 III"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 43,
+  "section": "sectionB",
+  "category": "兩人輪流不放回抽籤時後抽者抽中的概率/The Probability that the Second Person Draws a Winning Ticket",
+  "questionText": "一個袋中有 $5$ 支籤，其中 $2$ 支是中獎籤。甲先由袋中隨機抽出一支而不放回，然後乙再由餘下的籤中隨機抽出一支。在不畫出樹形圖的情況下，把乙抽中的情況分成兩個互斥的情況，由此求乙抽中中獎籤的概率。\nA bag contains $5$ tickets, of which $2$ are winning tickets. A first draws a ticket at random from the bag without replacement and then B draws a ticket at random from the remaining tickets. Without drawing a tree diagram, split the event that B wins into two mutually exclusive cases and hence find the probability that B draws a winning ticket.",
+  "imageUrl": "q43.png",
+  "options": {
+   "A": "$\\dfrac{1}{5}$",
+   "B": "$\\dfrac{2}{5}$",
+   "C": "$\\dfrac{3}{5}$",
+   "D": "$\\dfrac{4}{5}$"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 44,
+  "section": "sectionB",
+  "category": "由斜坡的斜距及傾角求垂直高度/The Vertical Height of a Slope from Its Slant Distance and Inclination",
+  "questionText": "圖中，一段山路的斜坡與水平面成 $18^{\\circ}$ 角，而沿斜面量得的斜距為 $50$ m。求這段斜坡的垂直高度，答案準確至三位有效數字。\nIn the figure, a slope on a mountain path makes an angle of $18^{\\circ}$ with the horizontal, and the slant distance measured along the slope is $50$ m. Find the vertical height of the slope, correct to $3$ significant figures.",
+  "imageUrl": "q44.png",
+  "options": {
+   "A": "$12.5$ m",
+   "B": "$14.2$ m",
+   "C": "$15.5$ m",
+   "D": "$16.2$ m"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 45,
+  "section": "sectionB",
+  "category": "關於一個扇形的弧長、面積及周界的三項陳述/Three Statements on the Arc Length, Area and Perimeter of a Sector",
+  "questionText": "一個扇形的半徑為 $6$ cm，而它的圓心角為 $120^{\\circ}$ 。這個圓心角佔周角的三分之一。在不使用近似值的情況下，考慮以下三項陳述：\n　I． 這個扇形的弧長是 $4\\pi$ cm。\n　II． 這個扇形的面積是 $12\\pi$ $\\text{cm}^{2}$。\n　III． 這個扇形的周界是 $(4\\pi+12)$ cm。\n下列哪一項／哪些項正確？\nThe radius of a sector is $6$ cm and the angle at its centre is $120^{\\circ}$ , which is one third of a complete revolution. Without using approximations, consider the following three statements:\n　I． The arc length of the sector is $4\\pi$ cm.\n　II． The area of the sector is $12\\pi$ $\\text{cm}^{2}$.\n　III． The perimeter of the sector is $(4\\pi+12)$ cm.\nWhich of the above is/are correct?",
+  "imageUrl": "q45.png",
+  "options": {
+   "A": "只有 I 及 II",
+   "B": "只有 I 及 III",
+   "C": "只有 II 及 III",
+   "D": "I、II 及 III"
+  },
+  "correctAnswer": "D"
+ }
+]

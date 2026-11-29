@@ -1,0 +1,632 @@
+[
+ {
+  "questionNumber": 1,
+  "section": "sectionA",
+  "category": "三個一次二項式之積的展開式中的常數項/The Constant Term in the Expansion of a Product of Three Linear Factors",
+  "questionText": "求 $(x-1)(x+2)(x-3)$ 的展開式中的常數項。\nFind the constant term in the expansion of $(x-1)(x+2)(x-3)$ .",
+  "imageUrl": "q1.png",
+  "options": {
+   "A": "$2$",
+   "B": "$6$",
+   "C": "$8$",
+   "D": "$12$"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 2,
+  "section": "sectionA",
+  "category": "由一個正方形及一個以它的一邊為底的等邊三角形組成的圖形的周界/The Perimeter of a Square with an Equilateral Triangle on One Side",
+  "questionText": "圖中的正方形邊長 $8$ cm，而等邊三角形以它的上邊為底。求整個圖形的周界。\nIn the figure, the square has side $8$ cm and the equilateral triangle has the upper side of the square as its base. Find the perimeter of the whole figure.",
+  "imageUrl": "q2.png",
+  "options": {
+   "A": "$24$ cm",
+   "B": "$32$ cm",
+   "C": "$36$ cm",
+   "D": "$40$ cm"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 3,
+  "section": "sectionA",
+  "category": "由量度值及準確度求量度的下限/The Lower Limit of a Measurement",
+  "questionText": "長度量得為 $25$ cm，準確至最接近的 cm。求它的下限。\nA length is measured as $25$ cm, correct to the nearest cm. Find its lower limit.",
+  "imageUrl": "q3.png",
+  "options": {
+   "A": "$24$ cm",
+   "B": "$24.45$ cm",
+   "C": "$24.5$ cm",
+   "D": "$25$ cm"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 4,
+  "section": "sectionA",
+  "category": "把含二項根式的分母有理化/Rationalizing a Denominator Containing a Binomial Surd",
+  "questionText": "把 $\\dfrac{4}{\\sqrt{5}-1}$ 的分子及分母同乘以分母的共軛式，由此把分母有理化，答案須為最簡形式。\nMultiply both the numerator and the denominator of $\\dfrac{4}{\\sqrt{5}-1}$ by the conjugate of the denominator to rationalize the denominator, giving the answer in its simplest form.",
+  "imageUrl": "q4.png",
+  "options": {
+   "A": "$\\sqrt{5}+1$",
+   "B": "$\\sqrt{5}-1$",
+   "C": "$4\\sqrt{5}+4$",
+   "D": "$\\dfrac{\\sqrt{5}+1}{4}$"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 5,
+  "section": "sectionA",
+  "category": "先後兩次平移後像的坐標/The Image after Two Successive Translations",
+  "questionText": "點 $P(-2,5)$ 先後向右及向下平移 $4$ 及 $7$ 個單位。求像的坐標。\nThe point $P(-2,5)$ is translated $4$ units to the right and then $7$ units downwards. Find the coordinates of the image.",
+  "imageUrl": "q5.png",
+  "options": {
+   "A": "$(-6,-2)$",
+   "B": "$(2,-2)$",
+   "C": "$(2,12)$",
+   "D": "$(-6,12)$"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 6,
+  "section": "sectionA",
+  "category": "由四邊形四個內角之比求最大的內角/The Greatest Interior Angle of a Quadrilateral from the Ratio of Its Angles",
+  "questionText": "圖中的四邊形地皮的四個內角之比為 $1:2:3:4$ 。求這塊地皮最大的一個內角。\nThe four interior angles of the quadrilateral plot of land in the figure are in the ratio $1:2:3:4$ . Find the greatest interior angle of the plot.",
+  "imageUrl": "q6.png",
+  "options": {
+   "A": "$36^{\\circ}$",
+   "B": "$72^{\\circ}$",
+   "C": "$108^{\\circ}$",
+   "D": "$144^{\\circ}$"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 7,
+  "section": "sectionA",
+  "category": "把單擺週期公式中的擺長變為公式的主項/Making the Length the Subject of the Pendulum Formula",
+  "questionText": "單擺的週期為 $T=2\\pi\\sqrt{\\dfrac{L}{g}}$ ，其中 $L$ 為擺長而 $g$ 為常數。把 $L$ 變為這條公式的主項。\nThe period of a pendulum is $T=2\\pi\\sqrt{\\dfrac{L}{g}}$ , where $L$ is the length and $g$ is a constant. Make $L$ the subject of the formula.",
+  "imageUrl": "q7.png",
+  "options": {
+   "A": "$L=\\dfrac{T^{2}}{4\\pi^{2}g}$",
+   "B": "$L=\\dfrac{gT^{2}}{2\\pi}$",
+   "C": "$L=\\dfrac{gT^{2}}{4\\pi^{2}}$",
+   "D": "$L=\\dfrac{g T}{4\\pi^{2}}$"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 8,
+  "section": "sectionA",
+  "category": "由一類人所佔的百分率及另一類人的數目求總人數/The Total Number from a Percentage and the Count of the Other Group",
+  "questionText": "某班男生佔全班的 $60\\%$ ，而女生有 $14$ 人。求全班人數。\nIn a class, boys account for $60\\%$ of the class and there are $14$ girls. Find the number of students in the class.",
+  "imageUrl": "q8.png",
+  "options": {
+   "A": "$20$",
+   "B": "$23$",
+   "C": "$28$",
+   "D": "$35$"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 9,
+  "section": "sectionA",
+  "category": "由圓內接四邊形一組對角的代數式求未知數並由此求其中一個角/An Unknown and an Angle from Opposite Angles of a Cyclic Quadrilateral",
+  "questionText": "圖中，$A$ 、 $B$ 、 $C$ 及 $D$ 依次在圓上，而 $ABCD$ 是一個圓內接四邊形。已知 $\\angle BAD=(3x+20)^{\\circ}$ 及 $\\angle BCD=(2x-10)^{\\circ}$ 。先利用對角互補求 $x$ ，然後求 $\\angle BAD$ 。\nIn the figure, $A$ , $B$ , $C$ and $D$ lie on the circle in this order so that $ABCD$ is a cyclic quadrilateral. It is given that $\\angle BAD=(3x+20)^{\\circ}$ and $\\angle BCD=(2x-10)^{\\circ}$ . Find $x$ using the fact that opposite angles are supplementary, and then find $\\angle BAD$ .",
+  "imageUrl": "q9.png",
+  "options": {
+   "A": "$98^{\\circ}$",
+   "B": "$122^{\\circ}$",
+   "C": "$136^{\\circ}$",
+   "D": "$146^{\\circ}$"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 10,
+  "section": "sectionA",
+  "category": "由成等差的三個連續項的代數式求未知數/An Unknown from Three Consecutive Terms of an Arithmetic Sequence",
+  "questionText": "已知 $x-3$ 、 $2x+1$ 及 $4x-3$ 依次成等差數列。利用中間項的兩倍等於首尾兩項之和，求 $x$ 的值。\nIt is given that $x-3$ , $2x+1$ and $4x-3$ are three consecutive terms of an arithmetic sequence. Using the fact that twice the middle term equals the sum of the other two, find the value of $x$ .",
+  "imageUrl": "q10.png",
+  "options": {
+   "A": "$2$",
+   "B": "$4.5$",
+   "C": "$6$",
+   "D": "$8$"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 11,
+  "section": "sectionA",
+  "category": "由二次方程的一個已知根求常數及另一個根/The Other Root of a Quadratic Equation from a Known Root",
+  "questionText": "已知 $x=3$ 是方程 $2x^{2}+kx-15=0$ 的一個根，其中 $k$ 為常數。求這條方程的另一個根。\nIt is given that $x=3$ is a root of the equation $2x^{2}+kx-15=0$ , where $k$ is a constant. Find the other root of the equation.",
+  "imageUrl": "q11.png",
+  "options": {
+   "A": "$-5$",
+   "B": "$-3$",
+   "C": "$-2.5$",
+   "D": "$1.5$"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 12,
+  "section": "sectionA",
+  "category": "由兩數之和及之差求兩數之積/The Product of Two Numbers from Their Sum and Difference",
+  "questionText": "兩數之和為 $17$ ，而兩數之差為 $5$ 。求這兩數之積。\nThe sum of two numbers is $17$ and their difference is $5$ . Find the product of the two numbers.",
+  "imageUrl": "q12.png",
+  "options": {
+   "A": "$66$",
+   "B": "$72$",
+   "C": "$85$",
+   "D": "$88$"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 13,
+  "section": "sectionA",
+  "category": "由實心半球的半徑求它的總表面積/The Total Surface Area of a Solid Hemisphere",
+  "questionText": "圖中的鎮紙是一個半徑為 $6$ cm 的實心半球。求它的總表面積（以 $\\pi$ 表示）。\nThe paperweight in the figure is a solid hemisphere of radius $6$ cm. Find its total surface area in terms of $\\pi$ .",
+  "imageUrl": "q13.png",
+  "options": {
+   "A": "$72\\pi$ $\\text{cm}^{2}$",
+   "B": "$96\\pi$ $\\text{cm}^{2}$",
+   "C": "$108\\pi$ $\\text{cm}^{2}$",
+   "D": "$144\\pi$ $\\text{cm}^{2}$"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 14,
+  "section": "sectionA",
+  "category": "以正弦公式由兩個角及其夾邊求另一條邊/A Side Found by the Sine Formula from Two Angles and the Included Side",
+  "questionText": "圖中，$\\triangle ABC$ 中 $\\angle A=50^{\\circ}$ 、 $\\angle B=60^{\\circ}$ 及 $AB=12$ cm。先由內角和求 $\\angle C$ ，然後以正弦公式求 $BC$ 的長，答案準確至三位有效數字。\nIn the figure, $\\triangle ABC$ has $\\angle A=50^{\\circ}$ , $\\angle B=60^{\\circ}$ and $AB=12$ cm. Find $\\angle C$ from the angle sum and then use the sine formula to find the length of $BC$ , correct to $3$ significant figures.",
+  "imageUrl": "q14.png",
+  "options": {
+   "A": "$8.13$ cm",
+   "B": "$9.19$ cm",
+   "C": "$9.78$ cm",
+   "D": "$10.6$ cm"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 15,
+  "section": "sectionA",
+  "category": "由頻數分佈表求一組數據的平均數/The Mean of a Frequency Distribution",
+  "questionText": "某調查中，子女數目為 $1$ 、 $2$ 、 $3$ 及 $4$ 的家庭分別有 $3$ 、 $5$ 、 $8$ 及 $4$ 個。求每個家庭子女數目的平均數。\nIn a survey, the numbers of families with $1$ , $2$ , $3$ and $4$ children are $3$ , $5$ , $8$ and $4$ respectively. Find the mean number of children per family.",
+  "imageUrl": "q15.png",
+  "options": {
+   "A": "$2.65$",
+   "B": "$2.7$",
+   "C": "$3$",
+   "D": "$3.5$"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 16,
+  "section": "sectionA",
+  "category": "由三角形的三個頂點求它的外心的坐標/The Circumcentre of a Triangle from Its Vertices",
+  "questionText": "在直角坐標平面上，一個三角形花園的三個頂點為 $A(-1,3)$ 、 $B(8,6)$ 及 $C(7,-1)$ 。園丁要在與三個頂點等距的一點裝設噴水器。求該點的坐標。\nIn the rectangular coordinate plane, the three vertices of a triangular garden are $A(-1,3)$ , $B(8,6)$ and $C(7,-1)$ . A gardener installs a sprinkler at the point equidistant from the three vertices. Find the coordinates of that point.",
+  "imageUrl": "q16.png",
+  "options": {
+   "A": "$\\left(\\dfrac{14}{3},\\dfrac{8}{3}\\right)$",
+   "B": "$(3,4)$",
+   "C": "$(4,3)$",
+   "D": "$(4.5,2.5)$"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 17,
+  "section": "sectionA",
+  "category": "平方正變下由因變數之比求自變數之比/The Ratio of the Independent Variable from the Ratio of the Dependent One",
+  "questionText": "已知 $y$ 與 $x^{2}$ 成正變，而 $x$ 及 $y$ 皆為正數。當 $y$ 由 $18$ 變為 $50$ 時，求新的 $x$ 與原來的 $x$ 之比。\nIt is given that $y$ varies directly as $x^{2}$ , where $x$ and $y$ are positive. When $y$ changes from $18$ to $50$ , find the ratio of the new $x$ to the original $x$ .",
+  "imageUrl": "q17.png",
+  "options": {
+   "A": "$3:5$",
+   "B": "$9:25$",
+   "C": "$5:3$",
+   "D": "$25:9$"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 18,
+  "section": "sectionA",
+  "category": "正方形內減去四個以頂點為圓心的四分之一圓後的陰影面積/The Shaded Area of a Square less Four Quadrants at Its Corners",
+  "questionText": "圖中的正方形瓷磚邊長 $10$ cm，四角各減去一個半徑 $5$ cm 的四分之一圓。求陰影面積（三位有效數）。\nThe square tile in the figure has side $10$ cm and a quadrant of radius $5$ cm is removed at each of its four corners. Find the shaded area, correct to $3$ significant figures.",
+  "imageUrl": "q18.png",
+  "options": {
+   "A": "$21.5$ $\\text{cm}^{2}$",
+   "B": "$25$ $\\text{cm}^{2}$",
+   "C": "$78.5$ $\\text{cm}^{2}$",
+   "D": "$100$ $\\text{cm}^{2}$"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 19,
+  "section": "sectionA",
+  "category": "解一次不等式組並求最小的整數解/Solving a System of Linear Inequalities and the Least Integral Solution",
+  "questionText": "已知 $x$ 同時滿足 $3x-5\\gt 7$ 及 $2x+1\\le 19$ 。在不逐一試值的情況下，先分別解這兩條不等式並寫出它們的交集，然後求滿足兩者的最小整數 $x$ 。\nIt is given that $x$ satisfies both $3x-5\\gt 7$ and $2x+1\\le 19$ . Without trying values one by one, solve the two inequalities separately, write down their intersection and then find the least integer $x$ satisfying both.",
+  "imageUrl": "q19.png",
+  "options": {
+   "A": "$5$",
+   "B": "$6$",
+   "C": "$9$",
+   "D": "$10$"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 20,
+  "section": "sectionA",
+  "category": "正弦、餘弦與正切之積的化簡/Simplifying a Product of Sine, Cosine and Tangent",
+  "questionText": "在不使用計算器的情況下，化簡 $\\sin\\theta\\cos\\theta\\tan\\theta$ ，其中 $\\theta$ 為銳角。\nWithout using a calculator, simplify $\\sin\\theta\\cos\\theta\\tan\\theta$ , where $\\theta$ is an acute angle.",
+  "imageUrl": "q20.png",
+  "options": {
+   "A": "$\\cos^{2}\\theta$",
+   "B": "$\\sin^{2}\\theta$",
+   "C": "$\\tan^{2}\\theta$",
+   "D": "$\\sin\\theta\\cos\\theta$"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 21,
+  "section": "sectionA",
+  "category": "由頻數分佈直方圖判斷眾數組、中位數所在的組及數據總數的三項陳述/Three Statements Read from a Frequency Histogram",
+  "questionText": "圖中的頻數分佈直方圖顯示一組學生在一次測驗中的分數，其中橫軸表示分數，縱軸表示頻數。考慮以下三項陳述：\n　I． 眾數組是 $20-30$ 分這一組。\n　II． 中位數落在 $20-30$ 分這一組之內。\n　III． 數據的總數是 $28$ 。\n下列哪一項／哪些項正確？\nThe frequency histogram in the figure shows the scores of a group of students in a test, where the horizontal axis shows the score and the vertical axis shows the frequency. Consider the following three statements:\n　I． The modal class is the class $20-30$ marks.\n　II． The median lies in the class $20-30$ marks.\n　III． The total number of data is $28$ .\nWhich of the above is/are correct?",
+  "imageUrl": "q21.png",
+  "options": {
+   "A": "只有 I",
+   "B": "只有 II",
+   "C": "只有 III",
+   "D": "只有 I 及 II"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 22,
+  "section": "sectionA",
+  "category": "擲兩個骰子求第二個點數大於第一個的概率/The Probability that the Second Die Shows a Greater Number",
+  "questionText": "把一個公正的骰子擲兩次。利用「兩數相同」與「一大一小」的對稱性，求第二次所得的點數大於第一次所得的點數的概率。\nA fair die is thrown twice. Using the symmetry between the cases of equal numbers and unequal numbers, find the probability that the number obtained in the second throw is greater than that in the first throw.",
+  "imageUrl": "q22.png",
+  "options": {
+   "A": "$\\dfrac{1}{12}$",
+   "B": "$\\dfrac{5}{12}$",
+   "C": "$\\dfrac{7}{12}$",
+   "D": "$\\dfrac{11}{12}$"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 23,
+  "section": "sectionA",
+  "category": "由包裝的重量及售價求每指定重量的單價/The Unit Price per Given Weight from the Package Weight and Price",
+  "questionText": "某品牌的奶粉有兩種包裝：$500$ g 裝售 $36$ 元，而 $800$ g 裝售 $56$ 元。求 $800$ g 裝每 $100$ g 的價錢。\nA brand of milk powder comes in two packs: a $500$ g pack costs $36$ dollars and an $800$ g pack costs $56$ dollars. Find the price per $100$ g of the $800$ g pack.",
+  "imageUrl": "q23.png",
+  "options": {
+   "A": "$7$ 元",
+   "B": "$7.2$ 元",
+   "C": "$8$ 元",
+   "D": "$11.2$ 元"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 24,
+  "section": "sectionA",
+  "category": "關於三個二次式能否分解為兩個實係數一次因式的三項陳述/Three Statements on Whether Quadratics Factorize over the Reals",
+  "questionText": "以下三項陳述都涉及在實數範圍內的分解。考慮以下三項陳述：\n　I． $x^{2}-9$ 可分解為兩個一次因式。\n　II． $x^{2}+4$ 可分解為兩個一次因式。\n　III． $x^{2}+5x+6$ 可分解為兩個一次因式。\n下列哪一項／哪些項正確？\nThe following three statements all concern factorization over the real numbers. Consider the following three statements:\n　I． $x^{2}-9$ can be factorized into two linear factors.\n　II． $x^{2}+4$ can be factorized into two linear factors.\n　III． $x^{2}+5x+6$ can be factorized into two linear factors.\nWhich of the above is/are correct?",
+  "imageUrl": "q24.png",
+  "options": {
+   "A": "只有 I 及 II",
+   "B": "只有 I 及 III",
+   "C": "只有 II 及 III",
+   "D": "I、II 及 III"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 25,
+  "section": "sectionA",
+  "category": "由扇形的面積及半徑求它的弧長/The Arc Length of a Sector from Its Area and Radius",
+  "questionText": "圖中的扇形鐵片的半徑為 $8$ cm，而它的面積為 $24\\pi$ $\\text{cm}^{2}$。求這個扇形的弧長（以 $\\pi$ 表示）。\nThe sector-shaped metal sheet in the figure has radius $8$ cm and area $24\\pi$ $\\text{cm}^{2}$. Find the arc length of the sector in terms of $\\pi$ .",
+  "imageUrl": "q25.png",
+  "options": {
+   "A": "$3\\pi$ cm",
+   "B": "$4\\pi$ cm",
+   "C": "$5\\pi$ cm",
+   "D": "$6\\pi$ cm"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 26,
+  "section": "sectionA",
+  "category": "關於三條二次方程的實根數目的三項陳述/Three Statements on the Number of Real Roots of Three Quadratic Equations",
+  "questionText": "以下三項陳述涉及三條二次方程的實根數目。在不解方程的情況下，考慮以下三項陳述：\n　I． $x^{2}+2x+5=0$ 有兩個相異的實根。\n　II． $x^{2}-6x+9=0$ 有兩個相等的實根。\n　III． $2x^{2}+3x-4=0$ 沒有實根。\n下列哪一項／哪些項正確？\nThe following three statements concern the number of real roots of three quadratic equations. Without solving the equations, consider the following three statements:\n　I． $x^{2}+2x+5=0$ has two distinct real roots.\n　II． $x^{2}-6x+9=0$ has two equal real roots.\n　III． $2x^{2}+3x-4=0$ has no real roots.\nWhich of the above is/are correct?",
+  "imageUrl": "q26.png",
+  "options": {
+   "A": "只有 I",
+   "B": "只有 II",
+   "C": "只有 III",
+   "D": "只有 I 及 II"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 27,
+  "section": "sectionA",
+  "category": "由一個數據的標準分及平均數反求標準差/The Standard Deviation from a Standard Score and the Mean",
+  "questionText": "某次測驗的分數的平均數為 $60$ 分。已知其中一名學生取得 $75$ 分，而他的標準分為 $1.5$ 。求這組分數的標準差。\nThe mean of the scores in a test is $60$ marks. One student scores $75$ marks and his standard score is $1.5$ . Find the standard deviation of the scores.",
+  "imageUrl": "q27.png",
+  "options": {
+   "A": "$10$",
+   "B": "$12.5$",
+   "C": "$15$",
+   "D": "$22.5$"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 28,
+  "section": "sectionA",
+  "category": "由對數的線性關係求兩個變數之間的冪函數關係/A Power Relation from a Linear Relation between Logarithms",
+  "questionText": "已知 $\\log y=2\\log x+1$ ，其中 $x$ 及 $y$ 皆為正數。在不代入任何數值的情況下，先把 $2\\log x$ 寫成一個對數，再把常數 $1$ 寫成 $\\log 10$ ，然後把右邊合併成單一個對數，由此以 $x$ 表示 $y$ 。\nIt is given that $\\log y=2\\log x+1$ , where $x$ and $y$ are positive. Without substituting any values, express $2\\log x$ as a single logarithm, write the constant $1$ as $\\log 10$ , combine the right-hand side into a single logarithm and hence express $y$ in terms of $x$ .",
+  "imageUrl": "q28.png",
+  "options": {
+   "A": "$y=x^{2}+10$",
+   "B": "$y=10x^{2}$",
+   "C": "$y=2x+10$",
+   "D": "$y=100x^{2}$"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 29,
+  "section": "sectionA",
+  "category": "由圓與兩條坐標軸相切及半徑求圓的方程/The Equation of a Circle Touching Both Axes",
+  "questionText": "圖中，圓 $C$ 位於第一象限，它與 $x$ 軸及 $y$ 軸都相切，而它的半徑為 $5$ 。在不量度圖形的情況下，先寫出圓心的坐標，然後求 $C$ 的方程。\nIn the figure, the circle $C$ lies in the first quadrant and touches both the $x$-axis and the $y$-axis, with radius $5$ . Without measuring the figure, write down the coordinates of the centre and then find the equation of $C$ .",
+  "imageUrl": "q29.png",
+  "options": {
+   "A": "$(x-5)^{2}+(y-5)^{2}=5$",
+   "B": "$x^{2}+y^{2}=25$",
+   "C": "$(x-5)^{2}+(y-5)^{2}=25$",
+   "D": "$(x+5)^{2}+(y+5)^{2}=25$"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 30,
+  "section": "sectionA",
+  "category": "關於無窮等比級數是否有和的三項陳述/Three Statements on the Convergence of Infinite Geometric Series",
+  "questionText": "考慮以下三項陳述：\n　I． 公比為 $\\dfrac{3}{2}$ 的無窮等比級數有和。\n　II． 公比為 $-\\dfrac{3}{2}$ 的無窮等比級數有和。\n　III． 首項為 $8$ 而公比為 $\\dfrac{1}{4}$ 的無窮等比級數之和為 $\\dfrac{32}{3}$ 。\n下列哪一項／哪些項正確？\nConsider the following three statements:\n　I． An infinite geometric series with common ratio $\\dfrac{3}{2}$ has a sum.\n　II． An infinite geometric series with common ratio $-\\dfrac{3}{2}$ has a sum.\n　III． The infinite geometric series with first term $8$ and common ratio $\\dfrac{1}{4}$ has sum $\\dfrac{32}{3}$ .\nWhich of the above is/are correct?",
+  "imageUrl": "q30.png",
+  "options": {
+   "A": "只有 I",
+   "B": "只有 II",
+   "C": "只有 III",
+   "D": "只有 I 及 II"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 31,
+  "section": "sectionB",
+  "category": "由三個獨立事件至少有一個發生的概率反求其中一個的概率/An Unknown Probability from That of At Least One of Three Independent Events",
+  "questionText": "三部機器在某天運作正常的概率分別為 $0.5$ 、 $0.4$ 及 $p$ ，而三者互相獨立。已知該天至少有一部機器運作正常的概率為 $0.94$ 。求 $p$ 的值。\nThe probabilities that three machines work properly on a certain day are $0.5$ , $0.4$ and $p$ respectively, and the three events are independent. The probability that at least one of them works properly on that day is $0.94$ . Find the value of $p$ .",
+  "imageUrl": "q31.png",
+  "options": {
+   "A": "$0.2$",
+   "B": "$0.5$",
+   "C": "$0.6$",
+   "D": "$0.8$"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 32,
+  "section": "sectionB",
+  "category": "由三角形的三個頂點求一條中線的長/The Length of a Median of a Triangle",
+  "questionText": "圖中，$\\triangle ABC$ 的三個頂點為 $A(1,2)$ 、 $B(4,16)$ 及 $C(10,4)$ 。設 $M$ 為 $BC$ 的中點，而 $AM$ 是由 $A$ 向 $BC$ 所作的中線。先以中點公式求 $M$ 的坐標，然後以距離公式求 $AM$ 的長。\nIn the figure, the vertices of $\\triangle ABC$ are $A(1,2)$ , $B(4,16)$ and $C(10,4)$ . Let $M$ be the mid-point of $BC$ , so that $AM$ is the median drawn from $A$ to $BC$ . Use the mid-point formula to find the coordinates of $M$ and then use the distance formula to find the length of $AM$ .",
+  "imageUrl": "q32.png",
+  "options": {
+   "A": "$8$",
+   "B": "$10$",
+   "C": "$12$",
+   "D": "$13$"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 33,
+  "section": "sectionB",
+  "category": "由一個複數的平方等於已知複數求它的實部與虛部/The Real and Imaginary Parts of a Square Root of a Complex Number",
+  "questionText": "已知 $(a+bi)^{2}=5+12i$ ，其中 $a$ 及 $b$ 皆為正數而 $i$ 為虛數單位。先比較實部與虛部列出兩條方程，再由其中的乘積關係試值，然後求 $a+b$ 的值。\nIt is given that $(a+bi)^{2}=5+12i$ , where $a$ and $b$ are positive and $i$ is the imaginary unit. Compare the real and imaginary parts to set up two equations, try values using the product relation among them and then find the value of $a+b$ .",
+  "imageUrl": "q33.png",
+  "options": {
+   "A": "$2$",
+   "B": "$3$",
+   "C": "$5$",
+   "D": "$6$"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 34,
+  "section": "sectionB",
+  "category": "與一個定圓的圓周相距定值的點的軌跡/The Locus of Points at a Given Distance from a Circle",
+  "questionText": "在平面上，$C$ 是一個半徑為 $6$ cm 的定圓，而動點 $P$ 與 $C$ 的圓周的最短距離恆為 $2$ cm。在不使用任何坐標的情況下，描述 $P$ 的軌跡。\nIn a plane, $C$ is a fixed circle of radius $6$ cm and $P$ is a moving point whose shortest distance from the circumference of $C$ is always $2$ cm. Without using any coordinates, describe the locus of $P$ .",
+  "imageUrl": "q34.png",
+  "options": {
+   "A": "兩個與 $C$ 同心而半徑分別為 $4$ cm 及 $8$ cm 的圓",
+   "B": "一個與 $C$ 同心而半徑為 $8$ cm 的圓",
+   "C": "一個與 $C$ 同心而半徑為 $4$ cm 的圓",
+   "D": "兩個與 $C$ 同心而半徑分別為 $2$ cm 及 $6$ cm 的圓"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 35,
+  "section": "sectionB",
+  "category": "由一點的極坐標求它關於極軸的對稱點的極坐標/The Polar Coordinates of the Reflection in the Polar Axis",
+  "questionText": "在極坐標平面上，點 $P$ 的極坐標為 $(8,50^{\\circ})$ 。設 $P'$ 為 $P$ 關於極軸的反射像。在不化成直角坐標的情況下，求 $P'$ 的極坐標，其中極角介乎 $0^{\\circ}$ 與 $360^{\\circ}$ 之間。\nIn the polar coordinate plane, the polar coordinates of $P$ are $(8,50^{\\circ})$ . Let $P'$ be the reflection of $P$ in the polar axis. Without converting to rectangular coordinates, find the polar coordinates of $P'$ with the polar angle between $0^{\\circ}$ and $360^{\\circ}$ .",
+  "imageUrl": "q35.png",
+  "options": {
+   "A": "$(8,130^{\\circ})$",
+   "B": "$(8,230^{\\circ})$",
+   "C": "$(8,310^{\\circ})$",
+   "D": "$(-8,50^{\\circ})$"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 36,
+  "section": "sectionB",
+  "category": "由等腰三角形的底邊及腰長求頂角/The Vertical Angle of an Isosceles Triangle from Its Base and Legs",
+  "questionText": "圖中的衣架是一個等腰三角形，它的底邊長 $10$ cm 而兩腰各長 $13$ cm。求這個等腰三角形的頂角，答案準確至三位有效數字。\nThe clothes hanger in the figure is an isosceles triangle whose base is $10$ cm and whose two legs are each $13$ cm. Find the vertical angle of the triangle, correct to $3$ significant figures.",
+  "imageUrl": "q36.png",
+  "options": {
+   "A": "$45.2^{\\circ}$",
+   "B": "$50^{\\circ}$",
+   "C": "$67.4^{\\circ}$",
+   "D": "$89.6^{\\circ}$"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 37,
+  "section": "sectionB",
+  "category": "兩個二進制數之和的十進制值/The Decimal Value of the Sum of Two Binary Numbers",
+  "questionText": "已知兩個二進制數為 $(1011)_{2}$ 及 $(1101)_{2}$ 。在不直接在二進制下相加的情況下，先按位值把它們化成十進制數，然後求兩者之和的十進制值。\nTwo binary numbers are $(1011)_{2}$ and $(1101)_{2}$ . Without adding them directly in base two, convert each of them into a decimal number by place values and then find the decimal value of their sum.",
+  "imageUrl": "q37.png",
+  "options": {
+   "A": "$11$",
+   "B": "$13$",
+   "C": "$22$",
+   "D": "$24$"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 38,
+  "section": "sectionB",
+  "category": "關於三個二次根式的運算結果的三項陳述/Three Statements on Operations with Surds",
+  "questionText": "以下三項陳述分別涉及兩個二次根式之和、一個二次根式的化簡，以及兩個二次根式之積。加法與乘法對根號的處理方式並不相同。在不使用計算器的情況下，考慮以下三項陳述：\n　I． $\\sqrt{8}+\\sqrt{18}=\\sqrt{26}$\n　II． $\\sqrt{48}=4\\sqrt{3}$\n　III． $\\sqrt{2}\\times\\sqrt{50}=10$\n下列哪一項／哪些項正確？\nThe following three statements concern respectively the sum of two surds, the simplification of a surd and the product of two surds. Addition and multiplication do not treat the radical sign in the same way. Without using a calculator, consider the following three statements:\n　I． $\\sqrt{8}+\\sqrt{18}=\\sqrt{26}$\n　II． $\\sqrt{48}=4\\sqrt{3}$\n　III． $\\sqrt{2}\\times\\sqrt{50}=10$\nWhich of the above is/are correct?",
+  "imageUrl": "q38.png",
+  "options": {
+   "A": "只有 I 及 II",
+   "B": "只有 I 及 III",
+   "C": "只有 II 及 III",
+   "D": "I、II 及 III"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 39,
+  "section": "sectionB",
+  "category": "由正切的值及角所在的象限求正弦/The Sine from the Tangent and the Quadrant of the Angle",
+  "questionText": "已知 $\\tan\\theta=-\\dfrac{3}{4}$ ，而 $\\theta$ 位於第二象限。在不求出 $\\theta$ 的情況下，利用一個三邊為 $3$ 、 $4$ 及 $5$ 的直角三角形，並注意該象限內正弦為正而餘弦為負，求 $\\sin\\theta$ 的值。\nIt is given that $\\tan\\theta=-\\dfrac{3}{4}$ and $\\theta$ lies in the second quadrant. Without finding $\\theta$ , use a right-angled triangle with sides $3$ , $4$ and $5$ and note that the sine is positive while the cosine is negative in the second quadrant, to find the value of $\\sin\\theta$ .",
+  "imageUrl": "q39.png",
+  "options": {
+   "A": "$-\\dfrac{4}{5}$",
+   "B": "$-\\dfrac{3}{5}$",
+   "C": "$\\dfrac{1}{5}$",
+   "D": "$\\dfrac{3}{5}$"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 40,
+  "section": "sectionB",
+  "category": "由圓外一點所引的兩條切線的夾角求兩個切點所對的圓心角/The Angle at the Centre from the Angle between Two Tangents",
+  "questionText": "圖中，$PA$ 及 $PB$ 是一個圓心為 $O$ 的圓的兩條切線，切點分別為 $A$ 及 $B$ 。已知 $\\angle APB=56^{\\circ}$ 。切線垂直於經過切點的半徑，故 $OAPB$ 中有兩個直角。求 $\\angle AOB$ 。\nIn the figure, $PA$ and $PB$ are two tangents to the circle with centre $O$ , touching it at $A$ and $B$ respectively. It is given that $\\angle APB=56^{\\circ}$ . A tangent is perpendicular to the radius through the point of contact, so $OAPB$ contains two right angles. Find $\\angle AOB$ .",
+  "imageUrl": "q40.png",
+  "options": {
+   "A": "$124^{\\circ}$",
+   "B": "$146^{\\circ}$",
+   "C": "$152^{\\circ}$",
+   "D": "$180^{\\circ}$"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 41,
+  "section": "sectionB",
+  "category": "由等差數列的第五項及前五項和求公差/The Common Difference from the Fifth Term and the Sum of Five Terms",
+  "questionText": "某等差數列的第 $5$ 項為 $23$ ，而它的前 $5$ 項之和為 $85$ 。在不求出首項的情況下，先由前五項之和求出第 $3$ 項，然後求公差。\nThe $5$th term of an arithmetic sequence is $23$ and the sum of its first $5$ terms is $85$ . Without finding the first term, obtain the $3$rd term from the sum of the first five terms and then find the common difference.",
+  "imageUrl": "q41.png",
+  "options": {
+   "A": "$2$",
+   "B": "$3$",
+   "C": "$4$",
+   "D": "$5$"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 42,
+  "section": "sectionB",
+  "category": "由固定時段的衰減倍數求指定時間後餘下的百分率/The Remaining Percentage after a Given Time under Repeated Decay",
+  "questionText": "某種藥物注入人體後，每經過 $4$ 小時，體內餘下的藥量便減至該時段開始時的 $\\dfrac{3}{4}$ 。設注射時體內的藥量為 $100\\%$ 。先求 $24$ 小時內共經過多少個這樣的時段，然後求注射後 $24$ 小時體內餘下的藥量佔注射時的百分率，答案準確至三位有效數字。\nAfter a drug is injected into the body, the amount remaining is reduced to $\\dfrac{3}{4}$ of the amount at the start of each $4$-hour period. Take the amount at injection as $100\\%$ . Find how many such periods there are in $24$ hours and then find the percentage of the original amount remaining $24$ hours after the injection, correct to $3$ significant figures.",
+  "imageUrl": "q42.png",
+  "options": {
+   "A": "$17.8\\%$",
+   "B": "$25\\%$",
+   "C": "$42.2\\%$",
+   "D": "$75\\%$"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 43,
+  "section": "sectionB",
+  "category": "由正方體內接於球求球與正方體的體積之比/The Ratio of the Volume of a Sphere to That of Its Inscribed Cube",
+  "questionText": "圖中的球形玻璃鎮紙內嵌有一個正方體，正方體的八個頂點都在球面上。設正方體的棱長為 $a$ 。先以 $a$ 表示正方體的空間對角線，這條空間對角線正是球的直徑。由此求球的體積與正方體的體積之比，答案準確至三位有效數字。\nA cube is embedded in the spherical glass paperweight in the figure, with all eight vertices of the cube on the sphere. Let the edge of the cube be $a$ . Express the space diagonal of the cube in terms of $a$ ; this diagonal is exactly the diameter of the sphere. Hence find the ratio of the volume of the sphere to that of the cube, correct to $3$ significant figures.",
+  "imageUrl": "q43.png",
+  "options": {
+   "A": "$2.72$",
+   "B": "$3.63$",
+   "C": "$5.44$",
+   "D": "$7.85$"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 44,
+  "section": "sectionB",
+  "category": "由兩間商店不同的折扣次序求較便宜的售價/The Cheaper Price under Two Different Discount Schemes",
+  "questionText": "某貨品的標價為 $2400$ 元。甲店先按標價打 $8$ 折，然後再減 $100$ 元；乙店先減 $200$ 元，然後再按餘額打 $85$ 折。求兩間商店之中較便宜的售價。\nThe marked price of an article is $2400$ dollars. Shop A first gives a $20\\%$ discount on the marked price and then deducts a further $100$ dollars; shop B first deducts $200$ dollars and then gives a $15\\%$ discount on the remainder. Find the cheaper of the two selling prices.",
+  "imageUrl": "q44.png",
+  "options": {
+   "A": "$1800$ 元",
+   "B": "$1820$ 元",
+   "C": "$1870$ 元",
+   "D": "$1920$ 元"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 45,
+  "section": "sectionB",
+  "category": "關於圓的半徑增加一倍後周界與面積的變化的三項陳述/Three Statements on Doubling the Radius of a Circle",
+  "questionText": "一個圓的半徑由 $r$ 增加至 $2r$ 。以下三項陳述分別涉及周界的變化、面積的變化，以及面積增加的百分率。在不代入任何數值的情況下，考慮以下三項陳述：\n　I． 新的周界是原來的 $2$ 倍。\n　II． 新的面積是原來的 $4$ 倍。\n　III． 面積增加了 $300\\%$ 。\n下列哪一項／哪些項正確？\nThe radius of a circle is increased from $r$ to $2r$ . The following three statements concern respectively the change in the circumference, the change in the area and the percentage increase in the area. Without substituting any values, consider the following three statements:\n　I． The new circumference is $2$ times the original one.\n　II． The new area is $4$ times the original one.\n　III． The area is increased by $300\\%$ .\nWhich of the above is/are correct?",
+  "imageUrl": "q45.png",
+  "options": {
+   "A": "只有 I 及 II",
+   "B": "只有 I 及 III",
+   "C": "只有 II 及 III",
+   "D": "I、II 及 III"
+  },
+  "correctAnswer": "D"
+ }
+]

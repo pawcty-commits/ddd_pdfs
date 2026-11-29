@@ -1,0 +1,481 @@
+{
+ "paperTitleZh": "全新模擬卷 — 試卷一",
+ "paperTitle": "Mock Examination — Paper 1",
+ "durationMinutes": 135,
+ "totalMarks": 105,
+ "questions": [
+  {
+   "questionNumber": 1,
+   "section": "甲部(1)",
+   "categoryZh": "二次三項式的因式分解及由此化簡一個分式",
+   "categoryEn": "Factorizing a Quadratic Trinomial and Hence Simplifying a Fraction",
+   "difficultyGrade": "B+",
+   "figureSpecId": null,
+   "totalMarks": 3,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "因式分解 $x^{2}-7x+12$ 。",
+     "questionTextEn": "Factorize $x^{2}-7x+12$ .",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，化簡 $\\dfrac{x^{2}-7x+12}{x-3}$ ，其中 $x$ 不等於 $3$ 。",
+     "questionTextEn": "Hence, simplify $\\dfrac{x^{2}-7x+12}{x-3}$ , where $x$ is not $3$ .",
+     "totalMarks": 1
+    }
+   ]
+  },
+  {
+   "questionNumber": 2,
+   "section": "甲部(1)",
+   "categoryZh": "兩個二次根式之和除以另一個二次根式的化簡及由此求它的平方",
+   "categoryEn": "Simplifying a Sum of Surds Divided by a Surd and Hence Squaring It",
+   "difficultyGrade": "B+",
+   "figureSpecId": null,
+   "totalMarks": 3,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "化簡 $\\dfrac{\\sqrt{18}+\\sqrt{32}}{\\sqrt{2}}$ 。",
+     "questionTextEn": "Simplify $\\dfrac{\\sqrt{18}+\\sqrt{32}}{\\sqrt{2}}$ .",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求 $\\left(\\dfrac{\\sqrt{18}+\\sqrt{32}}{\\sqrt{2}}\\right)^{2}$ 的值。",
+     "questionTextEn": "Hence, find the value of $\\left(\\dfrac{\\sqrt{18}+\\sqrt{32}}{\\sqrt{2}}\\right)^{2}$ .",
+     "totalMarks": 1
+    }
+   ]
+  },
+  {
+   "questionNumber": 3,
+   "section": "甲部(1)",
+   "categoryZh": "兩個分式之差的化簡及由此求值",
+   "categoryEn": "Simplifying a Difference of Two Fractions and Hence Evaluating It",
+   "difficultyGrade": "B+",
+   "figureSpecId": null,
+   "totalMarks": 3,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "化簡 $\\dfrac{1}{x-2}-\\dfrac{1}{x+2}$ ，其中 $x$ 不等於 $2$ 及 $-2$ 。",
+     "questionTextEn": "Simplify $\\dfrac{1}{x-2}-\\dfrac{1}{x+2}$ , where $x$ is neither $2$ nor $-2$ .",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求當 $x=4$ 時該式的值。",
+     "questionTextEn": "Hence, find the value of the expression when $x=4$ .",
+     "totalMarks": 1
+    }
+   ]
+  },
+  {
+   "questionNumber": 4,
+   "section": "甲部(1)",
+   "categoryZh": "由等腰梯形的一個底角求其餘三個內角",
+   "categoryEn": "The Other Three Interior Angles of an Isosceles Trapezium",
+   "difficultyGrade": "B+",
+   "figureSpecId": "F58-P1Q4",
+   "totalMarks": 3,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "圖中，$ABCD$ 是一個等腰梯形，其中 $AB$ // $DC$ 、 $AD=BC$ 及 $\\angle BAD=72^{\\circ}$ 。求 $\\angle ABC$ 及 $\\angle ADC$ 。",
+     "questionTextEn": "In the figure, $ABCD$ is an isosceles trapezium in which $AB$ // $DC$ , $AD=BC$ and $\\angle BAD=72^{\\circ}$ . Find $\\angle ABC$ and $\\angle ADC$ .",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求 $\\angle BCD$ 。",
+     "questionTextEn": "Hence, find $\\angle BCD$ .",
+     "totalMarks": 1
+    }
+   ]
+  },
+  {
+   "questionNumber": 5,
+   "section": "甲部(1)",
+   "categoryZh": "由年利率及以月為單位的存期求單利利息並由此求續存期的利息",
+   "categoryEn": "Simple Interest over a Period in Months and Hence over a Further Period",
+   "difficultyGrade": "A-",
+   "figureSpecId": null,
+   "totalMarks": 4,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "某人把 $50000$ 元存入銀行，年利率為 $3\\%$ ，以單利計算，存期為 $8$ 個月。求到期時所得的利息。",
+     "questionTextEn": "A person deposits $50000$ dollars in a bank at an interest rate of $3\\%$ per annum, calculated at simple interest, for a period of $8$ months. Find the interest obtained on maturity.",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "到期後，他把本金連同利息全數再存 $6$ 個月，年利率及計息方式不變。求第二期所得的利息。",
+     "questionTextEn": "On maturity, he deposits the whole amount, including the interest, for a further $6$ months at the same rate and in the same way. Find the interest obtained in the second period.",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 6,
+   "section": "甲部(1)",
+   "categoryZh": "由梯形的面積及兩條平行邊求高並由此求一個同高三角形的面積",
+   "categoryEn": "The Height of a Trapezium from Its Area and Hence the Area of a Triangle",
+   "difficultyGrade": "A-",
+   "figureSpecId": "F58-P1Q6",
+   "totalMarks": 4,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "圖中的梯形花圃的面積為 $84$ $\\text{m}^{2}$，而兩條平行邊的長分別為 $10$ m 及 $18$ m。求這個梯形的高。",
+     "questionTextEn": "The area of the trapezium-shaped flower bed in the figure is $84$ $\\text{m}^{2}$ and the lengths of its two parallel sides are $10$ m and $18$ m. Find the height of the trapezium.",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "圖中的三角形與該梯形等高，而它的底的長等於梯形較長的那條平行邊。由此，求這個三角形的面積。",
+     "questionTextEn": "The triangle in the figure has the same height as the trapezium and its base is as long as the longer parallel side of the trapezium. Hence, find the area of the triangle.",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 7,
+   "section": "甲部(1)",
+   "categoryZh": "由一名學生退出後的平均分求該生的分數並由此求改正後的平均分",
+   "categoryEn": "A Student's Score from the Mean after Withdrawal and the Corrected Mean",
+   "difficultyGrade": "A",
+   "figureSpecId": null,
+   "totalMarks": 5,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "某 $9$ 名學生在一次測驗中的平均分為 $62$ 分。其後其中一名學生退出，而餘下 $8$ 名學生的平均分為 $61$ 分。求退出的那名學生的分數。",
+     "questionTextEn": "The mean score of $9$ students in a test is $62$ marks. One of them then withdraws and the mean score of the remaining $8$ students is $61$ marks. Find the score of the student who withdrew.",
+     "totalMarks": 3
+    },
+    {
+     "label": "b",
+     "questionTextZh": "其後發現退出的那名學生的分數應為 $79$ 分。由此，求原來 $9$ 名學生改正後的平均分。",
+     "questionTextEn": "It is later found that the score of the student who withdrew should be $79$ marks. Hence, find the corrected mean score of the original $9$ students.",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 8,
+   "section": "甲部(1)",
+   "categoryZh": "由直角三角形兩條直角邊之差及斜邊求兩邊並由此求面積及周界",
+   "categoryEn": "The Legs of a Right-angled Triangle from Their Difference and the Hypotenuse",
+   "difficultyGrade": "A",
+   "figureSpecId": null,
+   "totalMarks": 5,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "一個直角三角形鐵架的兩條直角邊相差 $7$ cm，而斜邊的長為 $13$ cm。設較短的直角邊的長為 $x$ cm，列出一條關於 $x$ 的二次方程並求兩條直角邊的長。",
+     "questionTextEn": "The two legs of a right-angled triangular frame differ by $7$ cm and its hypotenuse is $13$ cm long. Let the shorter leg be $x$ cm. Set up a quadratic equation in $x$ and find the lengths of the two legs.",
+     "totalMarks": 3
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求這個三角形的面積及周界。",
+     "questionTextEn": "Hence, find the area and the perimeter of the triangle.",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 9,
+   "section": "甲部(1)",
+   "categoryZh": "由線段的一個端點及中點求另一個端點並由此求線段的長",
+   "categoryEn": "The Other End Point of a Segment from One End Point and the Mid-point",
+   "difficultyGrade": "A",
+   "figureSpecId": null,
+   "totalMarks": 5,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "在以米為單位的直角坐標平面上，一段直水管的一個端點為 $A(-3,5)$ ，而它的中點為 $M(1,2)$ 。求另一個端點 $B$ 的坐標。",
+     "questionTextEn": "In a rectangular coordinate plane with metre as unit, one end point of a straight pipe is $A(-3,5)$ and its mid-point is $M(1,2)$ . Find the coordinates of the other end point $B$ .",
+     "totalMarks": 3
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求這段水管的長度。",
+     "questionTextEn": "Hence, find the length of the pipe.",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 10,
+   "section": "甲部(2)",
+   "categoryZh": "與自變數減去一個常數成正變：求關係式並由此反求自變數",
+   "categoryEn": "Direct Variation with a Shifted Variable: the Relation and the Inverse Problem",
+   "difficultyGrade": "A-",
+   "figureSpecId": null,
+   "totalMarks": 5,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "已知 $y$ 與 $x-2$ 成正變。當 $x=5$ 時 $y=12$ 。求 $y$ 與 $x$ 之間的關係式。",
+     "questionTextEn": "It is given that $y$ varies directly as $x-2$ . When $x=5$ , $y=12$ . Find the relation between $y$ and $x$ .",
+     "totalMarks": 3
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求當 $y=36$ 時 $x$ 的值。",
+     "questionTextEn": "Hence, find the value of $x$ when $y=36$ .",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 11,
+   "section": "甲部(2)",
+   "categoryZh": "由兩船的航向與速率求定時後兩船之間的距離",
+   "categoryEn": "The Distance between Two Ships from Their Bearings and Speeds",
+   "difficultyGrade": "A",
+   "figureSpecId": "F58-P1Q11",
+   "totalMarks": 6,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "甲船以 $18$ km/h 的速率沿正東方向航行，而乙船同時由同一港口出發，以 $24$ km/h 的速率沿與正東成 $60^{\\circ}$ 的方向航行。求 $2$ 小時後兩船各自的航程。",
+     "questionTextEn": "Ship A sails due east at $18$ km/h while ship B leaves the same harbour at the same time at $24$ km/h in a direction making an angle of $60^{\\circ}$ with due east. Find the distance travelled by each ship after $2$ hours.",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，以餘弦公式求 $2$ 小時後兩船之間的距離，答案準確至三位有效數字。",
+     "questionTextEn": "Hence, use the cosine formula to find the distance between the two ships after $2$ hours, correct to $3$ significant figures.",
+     "totalMarks": 4
+    }
+   ]
+  },
+  {
+   "questionNumber": 12,
+   "section": "甲部(2)",
+   "categoryZh": "正切平方與正弦平方之差的恆等式的證明、由此求值及解一條三角方程",
+   "categoryEn": "Proving an Identity on the Difference of Squares of Tangent and Sine",
+   "difficultyGrade": "A",
+   "figureSpecId": null,
+   "totalMarks": 7,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "證明 $\\tan^{2}\\theta-\\sin^{2}\\theta=\\tan^{2}\\theta\\sin^{2}\\theta$ ，其中 $\\cos\\theta$ 不等於零。",
+     "questionTextEn": "Prove that $\\tan^{2}\\theta-\\sin^{2}\\theta=\\tan^{2}\\theta\\sin^{2}\\theta$ , where $\\cos\\theta$ is non-zero.",
+     "totalMarks": 3
+    },
+    {
+     "label": "b",
+     "questionTextZh": "已知 $\\sin\\theta=\\dfrac{3}{5}$ ，其中 $\\theta$ 為一個銳角。由此，求 $\\tan^{2}\\theta-\\sin^{2}\\theta$ 的值。",
+     "questionTextEn": "It is given that $\\sin\\theta=\\dfrac{3}{5}$ , where $\\theta$ is an acute angle. Hence, find the value of $\\tan^{2}\\theta-\\sin^{2}\\theta$ .",
+     "totalMarks": 2
+    },
+    {
+     "label": "c",
+     "questionTextZh": "由此，解方程 $\\tan^{2}\\theta-\\sin^{2}\\theta=0$ ，其中 $0^{\\circ}\\lt \\theta\\lt 360^{\\circ}$ 而 $\\cos\\theta$ 不等於零。",
+     "questionTextEn": "Hence, solve the equation $\\tan^{2}\\theta-\\sin^{2}\\theta=0$ , where $0^{\\circ}\\lt \\theta\\lt 360^{\\circ}$ and $\\cos\\theta$ is non-zero.",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 13,
+   "section": "甲部(2)",
+   "categoryZh": "由直徑上的圓周角及一條弦求另一條弦、面積及點至直徑的距離，並判斷一個關於面積的聲稱",
+   "categoryEn": "A Chord, the Area and a Distance from the Angle in a Semi-circle, with a Claim",
+   "difficultyGrade": "A+",
+   "figureSpecId": "F58-P1Q13",
+   "totalMarks": 8,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "圖中，$AB$ 是一個圓的直徑，而 $C$ 是圓上的一點。已知 $AB=13$ cm 及 $AC=5$ cm。求 $\\angle ACB$ 及 $BC$ 的長。",
+     "questionTextEn": "In the figure, $AB$ is a diameter of a circle and $C$ is a point on the circle. It is given that $AB=13$ cm and $AC=5$ cm. Find $\\angle ACB$ and the length of $BC$ .",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求 $\\triangle ABC$ 的面積及 $C$ 至 $AB$ 的距離，答案準確至三位有效數字。",
+     "questionTextEn": "Hence, find the area of $\\triangle ABC$ and the distance from $C$ to $AB$ , correct to $3$ significant figures.",
+     "totalMarks": 3
+    },
+    {
+     "label": "c",
+     "questionTextZh": "有人聲稱：在這個圓上所有使 $AC=5$ cm 的點 $C$ 之中，$\\triangle ABC$ 的面積都相同。你是否同意？試解釋你的答案。",
+     "questionTextEn": "Someone claims that among all the points $C$ on this circle with $AC=5$ cm, the area of $\\triangle ABC$ is always the same. Do you agree? Explain your answer.",
+     "totalMarks": 3
+    }
+   ]
+  },
+  {
+   "questionNumber": 14,
+   "section": "甲部(2)",
+   "categoryZh": "由圓錐形紙杯的扇形展開圖求弧長、底半徑、高及容量",
+   "categoryEn": "The Base Radius, Height and Capacity of a Cone from Its Sector Net",
+   "difficultyGrade": "A",
+   "figureSpecId": "F58-P1Q14",
+   "totalMarks": 9,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "某飲品店以一張圓形紙剪出一個扇形，再把這個扇形捲成一個沒有蓋的圓錐形紙杯，而扇形的兩條半徑剛好接合在一起，接合處不重疊亦不計紙的厚度。圖中左方的扇形就是這個展開圖，它的半徑為 $12$ cm 而圓心角為 $240^{\\circ}$ ，即佔整個圓的三分之二。求這個扇形的弧長，答案以 $\\pi$ 表示。",
+     "questionTextEn": "A drink shop cuts a sector out of a circular sheet of paper and then rolls the sector into a conical paper cup without a lid, the two radii of the sector being joined together without overlapping and the thickness of the paper being negligible. The sector on the left of the figure is this net. Its radius is $12$ cm and the angle at its centre is $240^{\\circ}$ , which is two thirds of a complete circle. Find the arc length of the sector in terms of $\\pi$ .",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "捲成紙杯後，扇形的弧變成底圓的周界，而扇形的半徑變成紙杯的斜高。由此，求這個紙杯的底半徑及高，答案準確至三位有效數字。",
+     "questionTextEn": "After rolling, the arc of the sector becomes the circumference of the base and the radius of the sector becomes the slant height of the cup. Hence, find the base radius and the height of the paper cup, correct to $3$ significant figures.",
+     "totalMarks": 3
+    },
+    {
+     "label": "c",
+     "questionTextZh": "由此，求這個紙杯盛滿飲品時的容量，答案準確至三位有效數字。",
+     "questionTextEn": "Hence, find the capacity of the paper cup when it is filled to the brim, correct to $3$ significant figures.",
+     "totalMarks": 4
+    }
+   ]
+  },
+  {
+   "questionNumber": 15,
+   "section": "乙部",
+   "categoryZh": "由一個複數的平方求它的八次方",
+   "categoryEn": "The Eighth Power of a Complex Number from Its Square",
+   "difficultyGrade": "A-",
+   "figureSpecId": null,
+   "totalMarks": 4,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "求 $(1+i)^{2}$ 的值，其中 $i$ 為虛數單位。",
+     "questionTextEn": "Find the value of $(1+i)^{2}$ , where $i$ is the imaginary unit.",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求 $(1+i)^{8}$ 的值。",
+     "questionTextEn": "Hence, find the value of $(1+i)^{8}$ .",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 16,
+   "section": "乙部",
+   "categoryZh": "由等比級數的前三項和與前六項和求公比並由此求首項及指定項",
+   "categoryEn": "The Common Ratio from Two Partial Sums of a Geometric Series",
+   "difficultyGrade": "A-",
+   "figureSpecId": null,
+   "totalMarks": 5,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "某等比級數的前 $3$ 項之和為 $7$ ，而前 $6$ 項之和為 $63$ 。求這個級數的公比。",
+     "questionTextEn": "The sum of the first $3$ terms of a geometric series is $7$ and the sum of the first $6$ terms is $63$ . Find the common ratio of the series.",
+     "totalMarks": 3
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求這個級數的首項及第 $7$ 項。",
+     "questionTextEn": "Hence, find the first term and the $7$th term of the series.",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 17,
+   "section": "乙部",
+   "categoryZh": "由三條線性約束求目標式的最大值並判斷一個關於最大值位置的聲稱",
+   "categoryEn": "The Greatest Value of a Linear Objective Function and a Claim about Where It Occurs",
+   "difficultyGrade": "A+",
+   "figureSpecId": null,
+   "totalMarks": 6,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "已知實數 $x$ 及 $y$ 滿足 $2x+3y\\le 24$ 、 $x\\ge 2$ 及 $y\\ge 0$ 。求可行區域的三個頂點的坐標，並由此求 $P=x+y$ 的最大值。",
+     "questionTextEn": "The real numbers $x$ and $y$ satisfy $2x+3y\\le 24$ , $x\\ge 2$ and $y\\ge 0$ . Find the coordinates of the three vertices of the feasible region and hence find the greatest value of $P=x+y$ .",
+     "totalMarks": 3
+    },
+    {
+     "label": "b",
+     "questionTextZh": "有人聲稱：$P$ 的最大值在 $y$ 取得最大值的那一點達到。你是否同意？試解釋你的答案。",
+     "questionTextEn": "Someone claims that the greatest value of $P$ is attained at the point where $y$ attains its greatest value. Do you agree? Explain your answer.",
+     "totalMarks": 3
+    }
+   ]
+  },
+  {
+   "questionNumber": 18,
+   "section": "乙部",
+   "categoryZh": "由圓經過原點及兩條坐標軸上各一點求圓的方程、圓心半徑及被一條水平直線所截的弦長",
+   "categoryEn": "The Equation of a Circle through the Origin and Two Axis Points, and a Chord",
+   "difficultyGrade": "A",
+   "figureSpecId": null,
+   "totalMarks": 8,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "在坐標平面上，圓 $C$ 經過 $O(0,0)$ 、 $A(8,0)$ 及 $B(0,6)$ 。求 $C$ 的方程，答案以一般式表示。",
+     "questionTextEn": "In the rectangular coordinate plane, the circle $C$ passes through $O(0,0)$ , $A(8,0)$ and $B(0,6)$ . Find the equation of $C$ in general form.",
+     "totalMarks": 3
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求 $C$ 的圓心的坐標及半徑。",
+     "questionTextEn": "Hence, find the coordinates of the centre and the radius of $C$ .",
+     "totalMarks": 2
+    },
+    {
+     "label": "c",
+     "questionTextZh": "由此，求 $C$ 被直線 $y=7$ 所截的弦的長。",
+     "questionTextEn": "Hence, find the length of the chord cut off on $C$ by the line $y=7$ .",
+     "totalMarks": 3
+    }
+   ]
+  },
+  {
+   "questionNumber": 19,
+   "section": "乙部",
+   "categoryZh": "有下限的冷卻指數模型：模型的證明、指定時刻的水溫、達到指定水溫的時間及一個關於室溫的宣稱",
+   "categoryEn": "Proving a Bounded Cooling Model, Evaluating It and a Claim about the Room Temperature",
+   "difficultyGrade": "A+",
+   "figureSpecId": "F58-P1Q19",
+   "totalMarks": 12,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "某科學課的實驗中，學生把一杯剛煮沸的熱水放在一個室溫保持為 $25^{\\circ}$C 的房間內讓它自然冷卻，並每隔一段時間量度一次水溫。設由實驗開始計起 $t$ 分鐘後水溫為 $T$ $^{\\circ}$C。根據冷卻定律，水溫與室溫之差按指數遞減，故可設 $T=25+Ab^{t}$ ，其中 $A$ 及 $b$ 皆為正的常數而 $b$ 小於 $1$ 。圖中的曲線顯示 $T$ 隨 $t$ 的變化。已知開始時（即 $t=0$ 時）水溫為 $100^{\\circ}$C，而 $10$ 分鐘後水溫為 $70^{\\circ}$C。先由這兩個條件分別求出 $A$ 及 $b^{10}$ 的值，然後證明 $T=25+75\\left(\\dfrac{3}{5}\\right)^{\\frac{t}{10}}$ 。",
+     "questionTextEn": "In a science lesson, students leave a cup of freshly boiled water to cool naturally in a room kept at $25^{\\circ}$C and measure its temperature at regular intervals. Let the temperature of the water be $T$ $^{\\circ}$C at $t$ minutes after the start of the experiment. By the law of cooling, the difference between the temperature of the water and the room temperature decreases exponentially, so we may write $T=25+Ab^{t}$ , where $A$ and $b$ are positive constants with $b$ less than $1$ . The curve in the figure shows how $T$ varies with $t$ . At the beginning (i.e. when $t=0$ ) the temperature is $100^{\\circ}$C, and after $10$ minutes it is $70^{\\circ}$C. Find the values of $A$ and $b^{10}$ from these two conditions and then prove that $T=25+75\\left(\\dfrac{3}{5}\\right)^{\\frac{t}{10}}$ .",
+     "totalMarks": 3
+    },
+    {
+     "label": "b(i)",
+     "questionTextZh": "由此，求由實驗開始計起 $20$ 分鐘後的水溫。",
+     "questionTextEn": "Hence, find the temperature of the water $20$ minutes after the start of the experiment.",
+     "totalMarks": 3
+    },
+    {
+     "label": "b(ii)",
+     "questionTextZh": "實驗規定當水溫下降至 $40^{\\circ}$C 時便停止量度。由此，求由實驗開始計起至停止量度所需的時間，答案準確至三位有效數字。",
+     "questionTextEn": "The experiment stops when the temperature of the water drops to $40^{\\circ}$C. Hence, find the time needed from the start of the experiment until the measuring stops, correct to $3$ significant figures.",
+     "totalMarks": 3
+    },
+    {
+     "label": "b(iii)",
+     "questionTextZh": "一名學生觀察到圖中的曲線不斷下降而愈來愈接近那條水平的虛線。他宣稱：只要時間足夠長，這杯水的溫度最終會下降至 $25^{\\circ}$C 以下。該宣稱是否正確？試解釋你的答案。",
+     "questionTextEn": "A student observes that the curve in the figure keeps falling and gets closer and closer to the horizontal dotted line. He claims that if enough time is allowed, the temperature of the water will eventually drop below $25^{\\circ}$C. Is the claim correct? Explain your answer.",
+     "totalMarks": 3
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,632 @@
+[
+ {
+  "questionNumber": 1,
+  "section": "sectionA",
+  "category": "以分組分解法分解一個四項式/Factorizing a Four-term Expression by Grouping",
+  "questionText": "因式分解 $xy-3x+2y-6$ ，答案須為完全因式分解的形式。\nFactorize $xy-3x+2y-6$ , giving the answer in fully factorized form.",
+  "imageUrl": "q1.png",
+  "options": {
+   "A": "$(y-3)(x-2)$",
+   "B": "$(y-3)(x+2)$",
+   "C": "$(y+3)(x+2)$",
+   "D": "$(x-3)(y+2)$"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 2,
+  "section": "sectionA",
+  "category": "由兩個量度值的準確度求兩者之和的最大絕對誤差/The Maximum Absolute Error of a Sum of Two Measurements",
+  "questionText": "$4.2$ kg 及 $2.7$ kg 皆準確至 $0.1$ kg。求兩者之和的最大絕對誤差。\nBoth $4.2$ kg and $2.7$ kg are correct to the nearest $0.1$ kg. Find the maximum absolute error of their sum.",
+  "imageUrl": "q2.png",
+  "options": {
+   "A": "$0.1$ kg",
+   "B": "$0.15$ kg",
+   "C": "$0.2$ kg",
+   "D": "$0.5$ kg"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 3,
+  "section": "sectionA",
+  "category": "繞原點逆時針旋轉 90 度後像的坐標/The Image after a Rotation of 90 Degrees Anticlockwise about the Origin",
+  "questionText": "點 $P(4,-7)$ 繞原點逆時針旋轉 $90^{\\circ}$ 至 $P'$ 。求 $P'$ 的坐標。\nThe point $P(4,-7)$ is rotated anticlockwise about the origin through $90^{\\circ}$ to $P'$ . Find the coordinates of $P'$ .",
+  "imageUrl": "q3.png",
+  "options": {
+   "A": "$(7,4)$",
+   "B": "$(-7,-4)$",
+   "C": "$(-7,4)$",
+   "D": "$(7,-4)$"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 4,
+  "section": "sectionA",
+  "category": "與自變數的平方根成正變並由一組數值求另一組/Direct Variation as a Square Root",
+  "questionText": "已知 $y$ 與 $\\sqrt{x}$ 成正變。當 $x=9$ 時 $y=12$ 。求當 $x=25$ 時 $y$ 的值。\nIt is given that $y$ varies directly as $\\sqrt{x}$ . When $x=9$ , $y=12$ . Find the value of $y$ when $x=25$ .",
+  "imageUrl": "q4.png",
+  "options": {
+   "A": "$16$",
+   "B": "$20$",
+   "C": "$24$",
+   "D": "$36$"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 5,
+  "section": "sectionA",
+  "category": "正八邊形中求一條對角線與一邊所成的角及相鄰的角/Angles Made by a Diagonal of a Regular Octagon",
+  "questionText": "圖中，$ABCDEFGH$ 是一塊正八邊形的地磚，而 $AC$ 是它的一條對角線。求 $\\angle ACD$ 。\nIn the figure, $ABCDEFGH$ is a regular octagonal tile and $AC$ is one of its diagonals. Find $\\angle ACD$ .",
+  "imageUrl": "q5.png",
+  "options": {
+   "A": "$22.5^{\\circ}$",
+   "B": "$45^{\\circ}$",
+   "C": "$67.5^{\\circ}$",
+   "D": "$112.5^{\\circ}$"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 6,
+  "section": "sectionA",
+  "category": "把圓錐體積公式中的高變為公式的主項並由此求值/Making the Height the Subject of the Volume Formula of a Cone",
+  "questionText": "已知圓錐的體積為 $V=\\dfrac{1}{3}\\pi r^{2}h$ 。把 $h$ 變為這條公式的主項，並由此求當 $V=96\\pi$ 及 $r=4$ 時 $h$ 的值。\nThe volume of a cone is $V=\\dfrac{1}{3}\\pi r^{2}h$ . Make $h$ the subject of the formula and hence find the value of $h$ when $V=96\\pi$ and $r=4$ .",
+  "imageUrl": "q6.png",
+  "options": {
+   "A": "$6$",
+   "B": "$8$",
+   "C": "$12$",
+   "D": "$18$"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 7,
+  "section": "sectionA",
+  "category": "由二次方程的一個根是另一個根的兩倍求常數項/Finding a Constant Given That One Root Is Twice the Other",
+  "questionText": "已知方程 $x^{2}-9x+k=0$ 的一個根是另一個根的 $2$ 倍，其中 $k$ 為常數。求 $k$ 的值。\nOne root of the equation $x^{2}-9x+k=0$ is twice the other root, where $k$ is a constant. Find the value of $k$ .",
+  "imageUrl": "q7.png",
+  "options": {
+   "A": "$9$",
+   "B": "$12$",
+   "C": "$18$",
+   "D": "$20$"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 8,
+  "section": "sectionA",
+  "category": "解一條含平方根的方程並捨去不合的根/Solving an Equation Involving a Square Root",
+  "questionText": "已知 $\\sqrt{x+5}=x-1$ ，其中 $x$ 為實數。把兩邊平方後解所得的方程，並檢驗所得的根。求 $x$ 的值。\nIt is given that $\\sqrt{x+5}=x-1$ , where $x$ is a real number. Square both sides, solve the resulting equation and check the roots obtained. Find the value of $x$ .",
+  "imageUrl": "q8.png",
+  "options": {
+   "A": "$-1$",
+   "B": "$1$",
+   "C": "$4$",
+   "D": "$5$"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 9,
+  "section": "sectionA",
+  "category": "由扇形的弧長及半徑求它的圓心角/The Angle at the Centre of a Sector from Its Arc Length and Radius",
+  "questionText": "圖中的扇形是一把紙扇的形狀，它的半徑為 $24$ cm 而弧長為 $10\\pi$ cm。求這個扇形的圓心角。\nThe sector in the figure is the shape of a paper fan. Its radius is $24$ cm and its arc length is $10\\pi$ cm. Find the angle at the centre of the sector.",
+  "imageUrl": "q9.png",
+  "options": {
+   "A": "$37.5^{\\circ}$",
+   "B": "$60^{\\circ}$",
+   "C": "$72^{\\circ}$",
+   "D": "$75^{\\circ}$"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 10,
+  "section": "sectionA",
+  "category": "由圓外一點的兩條割線求其中一條的內段/A Chord Found from Two Secants Drawn from an External Point",
+  "questionText": "圖中，$PAB$ 及 $PCD$ 是同一個圓的兩條割線，而它們相交於圓外的一點 $P$ 。已知 $PA=4$ cm、$AB=5$ cm 及 $PC=3$ cm。求 $CD$ 的長。\nIn the figure, $PAB$ and $PCD$ are two secants of the same circle meeting at the point $P$ outside the circle. It is given that $PA=4$ cm, $AB=5$ cm and $PC=3$ cm. Find the length of $CD$ .",
+  "imageUrl": "q10.png",
+  "options": {
+   "A": "$6$ cm",
+   "B": "$7.5$ cm",
+   "C": "$9$ cm",
+   "D": "$12$ cm"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 11,
+  "section": "sectionA",
+  "category": "由折扣後所節省的款額反求原價/Finding the Original Price from the Amount Saved in a Discount",
+  "questionText": "某貨品以 $85$ 折出售後，比原價便宜了 $96$ 元。求原價。\nAfter a discount of $15\\%$ , an article is $96$ dollars cheaper than its original price. Find the original price.",
+  "imageUrl": "q11.png",
+  "options": {
+   "A": "$640$ 元",
+   "B": "$736$ 元",
+   "C": "$800$ 元",
+   "D": "$1440$ 元"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 12,
+  "section": "sectionA",
+  "category": "由等差級數的前十項和及前二十項和求前三十項和/The Sum of the First Thirty Terms from Two Partial Sums",
+  "questionText": "某等差級數的前 $10$ 項之和為 $100$ ，而前 $20$ 項之和為 $300$ 。求它的前 $30$ 項之和。\nThe sum of the first $10$ terms of an arithmetic series is $100$ and the sum of the first $20$ terms is $300$ . Find the sum of the first $30$ terms.",
+  "imageUrl": "q12.png",
+  "options": {
+   "A": "$450$",
+   "B": "$500$",
+   "C": "$600$",
+   "D": "$700$"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 13,
+  "section": "sectionA",
+  "category": "一減正弦平方與一加正切平方之積的化簡/Simplifying a Product Involving Squares of Sine and Tangent",
+  "questionText": "在不使用計算器的情況下，化簡 $\\left(1-\\sin^{2}\\theta\\right)\\left(1+\\tan^{2}\\theta\\right)$ ，其中 $\\theta$ 為一個銳角。答案須為一個不含三角比的常數。\nWithout using a calculator, simplify $\\left(1-\\sin^{2}\\theta\\right)\\left(1+\\tan^{2}\\theta\\right)$ , where $\\theta$ is an acute angle. The answer should be a constant free of trigonometric ratios.",
+  "imageUrl": "q13.png",
+  "options": {
+   "A": "$\\cos^{2}\\theta$",
+   "B": "$\\sin^{2}\\theta$",
+   "C": "$1$",
+   "D": "$\\tan^{2}\\theta$"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 14,
+  "section": "sectionA",
+  "category": "由圓柱的底半徑及總表面積求它的高/The Height of a Cylinder from Its Base Radius and Total Surface Area",
+  "questionText": "圖中的圓柱形罐頭的底半徑為 $5$ cm，而它的總表面積為 $150\\pi$ $\\text{cm}^{2}$。求這個罐頭的高。\nThe base radius of the cylindrical can in the figure is $5$ cm and its total surface area is $150\\pi$ $\\text{cm}^{2}$. Find the height of the can.",
+  "imageUrl": "q14.png",
+  "options": {
+   "A": "$8$ cm",
+   "B": "$10$ cm",
+   "C": "$12$ cm",
+   "D": "$15$ cm"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 15,
+  "section": "sectionA",
+  "category": "由兩組的人數及各自的平均數求合併後的平均數/The Combined Mean of Two Groups",
+  "questionText": "甲組有 $12$ 名學生，平均分為 $75$ 分；乙組有 $18$ 名學生，平均分為 $85$ 分。求這 $30$ 名學生的平均分。\nGroup A has $12$ students with a mean score of $75$ marks while group B has $18$ students with a mean score of $85$ marks. Find the mean score of the $30$ students.",
+  "imageUrl": "q15.png",
+  "options": {
+   "A": "$81$ 分",
+   "B": "$82$ 分",
+   "C": "$83$ 分",
+   "D": "$84$ 分"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 16,
+  "section": "sectionA",
+  "category": "由三角形的三個頂點求它的重心的坐標/The Centroid of a Triangle from Its Vertices",
+  "questionText": "在以米為單位的直角坐標平面上，一塊三角形草地的三個頂點為 $A(-2,5)$ 、 $B(4,-1)$ 及 $C(7,8)$ 。園丁打算在 $\\triangle ABC$ 的重心處種一棵樹。求該點的坐標。\nIn a rectangular coordinate plane with metre as unit, the three vertices of a triangular lawn are $A(-2,5)$ , $B(4,-1)$ and $C(7,8)$ . A gardener plans to plant a tree at the centroid of $\\triangle ABC$ . Find the coordinates of that point.",
+  "imageUrl": "q16.png",
+  "options": {
+   "A": "$(3,4)$",
+   "B": "$(2.5,3.5)$",
+   "C": "$(3,6)$",
+   "D": "$(4.5,6)$"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 17,
+  "section": "sectionA",
+  "category": "按固定年利率複利增長時使本利和達到本金的指定倍數所需的最少年數/The Least Number of Years for an Amount to Reach a Given Multiple",
+  "questionText": "某戶口以年利率 $6\\%$ 每年複利計息。求使本利和不少於本金的 $1.5$ 倍所需的最少年數。\nAn account pays interest at $6\\%$ per annum compounded yearly. Find the least number of years needed for the amount to be at least $1.5$ times the principal.",
+  "imageUrl": "q17.png",
+  "options": {
+   "A": "$5$",
+   "B": "$6$",
+   "C": "$6.5$",
+   "D": "$7$"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 18,
+  "section": "sectionA",
+  "category": "由三角形的兩邊及其夾角求面積並由此求第三邊上的高/The Area of a Triangle and Hence the Altitude on the Third Side",
+  "questionText": "圖中，$\\triangle ABC$ 是一塊三角形的玻璃飾板，其中 $AB=10$ cm、$AC=14$ cm 及 $\\angle BAC=50^{\\circ}$ 。先求 $\\triangle ABC$ 的面積及 $BC$ 的長，然後求 $BC$ 上的高，答案準確至三位有效數字。\nIn the figure, $\\triangle ABC$ is a triangular glass plate in which $AB=10$ cm, $AC=14$ cm and $\\angle BAC=50^{\\circ}$ . Find first the area of $\\triangle ABC$ and the length of $BC$ , and then find the altitude on $BC$ , correct to $3$ significant figures.",
+  "imageUrl": "q18.png",
+  "options": {
+   "A": "$5.36$ cm",
+   "B": "$7.66$ cm",
+   "C": "$8.75$ cm",
+   "D": "$9.96$ cm"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 19,
+  "section": "sectionA",
+  "category": "以換底公式求一個對數的值/Evaluating a Logarithm by the Change of Base Formula",
+  "questionText": "在不使用計算器的情況下，求 $\\log_{4}8$ 的值。\nWithout using a calculator, find the value of $\\log_{4}8$ .",
+  "imageUrl": "q19.png",
+  "options": {
+   "A": "$1$",
+   "B": "$1.5$",
+   "C": "$2$",
+   "D": "$2.5$"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 20,
+  "section": "sectionA",
+  "category": "由七張編號的卡求抽得的數字並非指定倍數的概率/The Probability that the Number Drawn Is Not a Multiple of a Given Number",
+  "questionText": "一個袋中有 $7$ 張卡，分別標上 $1$ 至 $7$ 。現隨機抽出一張卡。求卡上的數字並非 $3$ 的倍數的概率。\nA bag contains $7$ cards marked $1$ to $7$ respectively. A card is randomly drawn from the bag. Find the probability that the number on the card drawn is not a multiple of $3$ .",
+  "imageUrl": "q20.png",
+  "options": {
+   "A": "$\\dfrac{2}{7}$",
+   "B": "$\\dfrac{3}{7}$",
+   "C": "$\\dfrac{4}{7}$",
+   "D": "$\\dfrac{5}{7}$"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 21,
+  "section": "sectionA",
+  "category": "同一點在三種變換下的像的坐標的三項陳述/Three Statements on the Images of a Point under Three Transformations",
+  "questionText": "在坐標平面上，$P$ 是點 $(-5,3)$ 。在不畫圖的情況下，考慮以下三項關於 $P$ 的像的陳述：\n　I． $P$ 沿 $x$ 軸反射後的像是 $(-5,-3)$ 。\n　II． $P$ 向右平移 $2$ 個單位後的像是 $(-5,5)$ 。\n　III． $P$ 繞原點旋轉 $180^{\\circ}$ 後的像是 $(5,-3)$ 。\n下列哪一項／哪些項正確？\nIn the rectangular coordinate plane, $P$ is the point $(-5,3)$ . Without drawing the figure, consider the following three statements about the images of $P$ :\n　I． The image of $P$ reflected in the $x$-axis is $(-5,-3)$ .\n　II． The image of $P$ translated $2$ units to the right is $(-5,5)$ .\n　III． The image of $P$ rotated through $180^{\\circ}$ about the origin is $(5,-3)$ .\nWhich of the above is/are correct?",
+  "imageUrl": "q21.png",
+  "options": {
+   "A": "只有 I 及 II",
+   "B": "只有 I 及 III",
+   "C": "只有 II 及 III",
+   "D": "I、II 及 III"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 22,
+  "section": "sectionA",
+  "category": "兩個同心圓之間的扇環的面積/The Area of an Annular Sector between Two Concentric Circles",
+  "questionText": "圖中的陰影部分是一個扇環，它的圓心角為 $72^{\\circ}$ ，而兩個半徑為 $10$ cm 及 $6$ cm。求它的面積（以 $\\pi$ 表示）。\nIn the figure, the shaded region is an annular sector whose angle at the centre is $72^{\\circ}$ and whose two radii are $10$ cm and $6$ cm. Find its area in terms of $\\pi$ .",
+  "imageUrl": "q22.png",
+  "options": {
+   "A": "$12.8\\pi$ cm$^{2}$",
+   "B": "$20\\pi$ cm$^{2}$",
+   "C": "$32\\pi$ cm$^{2}$",
+   "D": "$64\\pi$ cm$^{2}$"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 23,
+  "section": "sectionA",
+  "category": "關於一條二元一次聯立方程的解的三項陳述/Three Statements on the Solution of a System of Linear Equations",
+  "questionText": "已知 $x$ 及 $y$ 同時滿足 $2x+3y=19$ 及 $3x-y=12$ 這兩條方程。在以消元法解出 $x$ 及 $y$ 的值之後，在不代入選項逐一檢驗的情況下，考慮以下三項陳述：\n　I． $x=2$ 。\n　II． $y=3$ 。\n　III． $x+y=9$ 。\n下列哪一項／哪些項正確？\nIt is given that $x$ and $y$ satisfy both of the equations $2x+3y=19$ and $3x-y=12$ . After solving for the values of $x$ and $y$ by the method of elimination, and without checking the options one by one, consider the following three statements:\n　I． $x=2$ .\n　II． $y=3$ .\n　III． $x+y=9$ .\nWhich of the above is/are correct?",
+  "imageUrl": "q23.png",
+  "options": {
+   "A": "只有 I",
+   "B": "只有 II",
+   "C": "只有 III",
+   "D": "只有 I 及 II"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 24,
+  "section": "sectionA",
+  "category": "由正三角柱的底邊及高求它的體積/The Volume of a Right Prism with an Equilateral Triangular Base",
+  "questionText": "圖中的擺設是一個正三角柱，它的底是一個邊長為 $6$ cm 的等邊三角形，而柱高為 $10$ cm。求它的體積，答案準確至三位有效數字。\nThe ornament in the figure is a right prism whose base is an equilateral triangle of side $6$ cm and whose height is $10$ cm. Find its volume, correct to $3$ significant figures.",
+  "imageUrl": "q24.png",
+  "options": {
+   "A": "$90.0$ $\\text{cm}^{3}$",
+   "B": "$104$ $\\text{cm}^{3}$",
+   "C": "$156$ $\\text{cm}^{3}$",
+   "D": "$180$ $\\text{cm}^{3}$"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 25,
+  "section": "sectionA",
+  "category": "由地圖的比例尺及圖上的距離求實際距離/The Actual Distance from a Map Scale and a Distance on the Map",
+  "questionText": "某地圖的比例尺為 $1:25000$ 。圖上兩地之間的距離為 $7.2$ cm。求兩地之間的實際距離，答案以 km 為單位。\nThe scale of a map is $1:25000$ . The distance between two places on the map is $7.2$ cm. Find the actual distance between the two places in km.",
+  "imageUrl": "q25.png",
+  "options": {
+   "A": "$0.18$ km",
+   "B": "$0.288$ km",
+   "C": "$1.44$ km",
+   "D": "$1.8$ km"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 26,
+  "section": "sectionA",
+  "category": "關於一個複數的實部、虛部及共軛複數的三項陳述/Three Statements on the Real Part, Imaginary Part and Conjugate",
+  "questionText": "設 $z=(3-i)(2+5i)$ ，其中 $i$ 為虛數單位而 $i^{2}=-1$ 。在把 $z$ 寫成 $a+bi$ 的形式後，考慮以下三項陳述：\n　I． $z$ 的實部是 $1$ 。\n　II． $z$ 的虛部是 $13i$ 。\n　III． $z$ 的共軛複數是 $11-13i$ 。\n下列哪一項／哪些項正確？\nLet $z=(3-i)(2+5i)$ , where $i$ is the imaginary unit and $i^{2}=-1$ . After expressing $z$ in the form $a+bi$ , consider the following three statements:\n　I． The real part of $z$ is $1$ .\n　II． The imaginary part of $z$ is $13i$ .\n　III． The conjugate of $z$ is $11-13i$ .\nWhich of the above is/are correct?",
+  "imageUrl": "q26.png",
+  "options": {
+   "A": "只有 III",
+   "B": "只有 I 及 II",
+   "C": "只有 I 及 III",
+   "D": "只有 II 及 III"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 27,
+  "section": "sectionA",
+  "category": "由可分解的二次不等式求整數解的數目/The Number of Integral Solutions of a Quadratic Inequality",
+  "questionText": "已知 $x$ 為整數且滿足不等式 $x^{2}+2x-15\\lt 0$ 。在不逐一代入檢驗的情況下，先把該二次式分解為兩個一次因式，然後求所有這樣的 $x$ 的數目。\nIt is given that $x$ is an integer satisfying the inequality $x^{2}+2x-15\\lt 0$ . Without checking values one by one, factorize the quadratic expression into two linear factors and then find the number of such integers $x$ .",
+  "imageUrl": "q27.png",
+  "options": {
+   "A": "$5$",
+   "B": "$6$",
+   "C": "$7$",
+   "D": "$8$"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 28,
+  "section": "sectionA",
+  "category": "由箱形圖判斷中位數、四分位數間距及全距的三項陳述/Three Statements Read from a Box-and-whisker Diagram",
+  "questionText": "圖中的箱形圖顯示某班學生的體育測試成績。考慮以下三項陳述：\n　I． 這組成績的中位數是 $56$ 。\n　II． 這組成績的四分位數間距是 $18$ 。\n　III． 這組成績的全距是 $45$ 。\n下列哪一項／哪些項正確？\nThe box-and-whisker diagram in the figure shows the physical fitness test scores of a class of students. Consider the following three statements:\n　I． The median of the scores is $56$ .\n　II． The inter-quartile range of the scores is $18$ .\n　III． The range of the scores is $45$ .\nWhich of the above is/are correct?",
+  "imageUrl": "q28.png",
+  "options": {
+   "A": "只有 I 及 II",
+   "B": "只有 I 及 III",
+   "C": "只有 II 及 III",
+   "D": "I、II 及 III"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 29,
+  "section": "sectionA",
+  "category": "由二次函數的圖像與橫軸只有一個交點求常數/Finding a Constant When a Parabola Touches the x-axis",
+  "questionText": "已知二次函數 $y=x^{2}-6x+k$ 的圖像與 $x$ 軸只有一個交點，其中 $k$ 為一個常數。在不畫出該圖像亦不逐一試值的情況下，先寫出相應二次方程的判別式，然後求 $k$ 的值。\nThe graph of the quadratic function $y=x^{2}-6x+k$ has only one intersection point with the $x$-axis, where $k$ is a constant. Without drawing the graph and without trying values one by one, write down the discriminant of the corresponding quadratic equation and then find the value of $k$ .",
+  "imageUrl": "q29.png",
+  "options": {
+   "A": "$3$",
+   "B": "$9$",
+   "C": "$12$",
+   "D": "$18$"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 30,
+  "section": "sectionA",
+  "category": "由等差數列的首項及公差判斷指定項、前 n 項和及首個負項的三項陳述/Three Statements on an Arithmetic Sequence Given Its First Term and Common Difference",
+  "questionText": "某等差數列的首項為 $38$ ，而公差為 $-5$ 。考慮以下三項陳述：\n　I． 該數列的第 $8$ 項是 $3$ 。\n　II． 該數列的前 $10$ 項之和是 $170$ 。\n　III． 該數列的第 $8$ 項是首個負數的項。\n下列哪一項／哪些項正確？\nThe first term of an arithmetic sequence is $38$ and the common difference is $-5$ . Consider the following three statements:\n　I． The $8$th term of the sequence is $3$ .\n　II． The sum of the first $10$ terms of the sequence is $170$ .\n　III． The $8$th term is the first negative term of the sequence.\nWhich of the above is/are correct?",
+  "imageUrl": "q30.png",
+  "options": {
+   "A": "只有 I",
+   "B": "只有 II",
+   "C": "只有 III",
+   "D": "只有 I 及 II"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 31,
+  "section": "sectionB",
+  "category": "與兩條平行線等距且與一個定點相距定值的點的數目/The Number of Points Equidistant from Two Parallel Lines and at a Given Distance from a Point",
+  "questionText": "圖中，$L_{1}$ 及 $L_{2}$ 是木板上兩條相距 $8$ cm 的平行界線，而 $A$ 是 $L_{1}$ 上的一點。求木板上同時與 $L_{1}$ 及 $L_{2}$ 等距而又與 $A$ 相距 $6$ cm 的點的數目。\nIn the figure, $L_{1}$ and $L_{2}$ are two parallel lines on a board at a distance of $8$ cm apart, and $A$ is a point on $L_{1}$ . Find the number of points on the board which are equidistant from $L_{1}$ and $L_{2}$ and at a distance of $6$ cm from $A$ .",
+  "imageUrl": "q31.png",
+  "options": {
+   "A": "$1$",
+   "B": "$2$",
+   "C": "$3$",
+   "D": "$4$"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 32,
+  "section": "sectionB",
+  "category": "由圓的方程及圓上一點求該點處的切線的方程/The Tangent to a Circle at a Given Point on It",
+  "questionText": "在坐標平面上，圓 $C$ 的方程為 $x^{2}+y^{2}=25$ ，而 $P(3,4)$ 是 $C$ 上的一點。先求經過圓心及 $P$ 的半徑的斜率，然後求 $C$ 在 $P$ 處的切線的方程（一般式）。\nIn the rectangular coordinate plane, the equation of the circle $C$ is $x^{2}+y^{2}=25$ and $P(3,4)$ is a point on $C$ . Find the slope of the radius through the centre and $P$ , and then find the equation of the tangent to $C$ at $P$ in general form.",
+  "imageUrl": "q32.png",
+  "options": {
+   "A": "$3x+4y-7=0$",
+   "B": "$4x+3y-24=0$",
+   "C": "$4x-3y=0$",
+   "D": "$3x+4y-25=0$"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 33,
+  "section": "sectionB",
+  "category": "由一條可化成正切的三角方程求一周內所有解之和/The Sum of All Solutions of an Equation Reducible to a Tangent Equation",
+  "questionText": "已知 $\\sqrt{3}\\sin\\theta=\\cos\\theta$ ，其中 $0^{\\circ}\\le\\theta\\le 360^{\\circ}$ 。在不使用任何圖像的情況下，先把這條方程化成一條關於 $\\tan\\theta$ 的方程，然後求它在上述範圍內所有解之和。\nIt is given that $\\sqrt{3}\\sin\\theta=\\cos\\theta$ , where $0^{\\circ}\\le\\theta\\le 360^{\\circ}$ . Without using any graph, reduce the equation to one involving $\\tan\\theta$ and then find the sum of all its solutions in the above range.",
+  "imageUrl": "q33.png",
+  "options": {
+   "A": "$120^{\\circ}$",
+   "B": "$210^{\\circ}$",
+   "C": "$240^{\\circ}$",
+   "D": "$270^{\\circ}$"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 34,
+  "section": "sectionB",
+  "category": "由等比級數的前四項和與前兩項和之比求公比/The Common Ratio from the Ratio of Two Partial Sums",
+  "questionText": "某等比級數的前 $4$ 項之和是它的前 $2$ 項之和的 $5$ 倍，而它的公比為正數。在不求出首項的情況下，求這個級數的公比。\nThe sum of the first $4$ terms of a geometric series is $5$ times the sum of its first $2$ terms, and its common ratio is positive. Without finding the first term, find the common ratio of the series.",
+  "imageUrl": "q34.png",
+  "options": {
+   "A": "$0.5$",
+   "B": "$1.5$",
+   "C": "$1.8$",
+   "D": "$2$"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 35,
+  "section": "sectionB",
+  "category": "由三角形的三個頂點求一條高所在直線的方程/The Equation of an Altitude of a Triangle Given Its Vertices",
+  "questionText": "圖中，$\\triangle ABC$ 的三個頂點為 $A(1,7)$ 、 $B(-3,1)$ 及 $C(5,3)$ 。先求 $BC$ 的斜率，然後利用兩條垂直直線的斜率關係，求由 $A$ 向 $BC$ 所作的高所在直線的方程（一般式）。\nIn the figure, the vertices of $\\triangle ABC$ are $A(1,7)$ , $B(-3,1)$ and $C(5,3)$ . Find the slope of $BC$ and then, using the relation between the slopes of two perpendicular lines, find the equation of the straight line containing the altitude drawn from $A$ to $BC$ in general form.",
+  "imageUrl": "q35.png",
+  "options": {
+   "A": "$x-4y+27=0$",
+   "B": "$4x-y+3=0$",
+   "C": "$4x+y-11=0$",
+   "D": "$x+4y-29=0$"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 36,
+  "section": "sectionB",
+  "category": "由兩個相似三角形的周界之比及其中一個的面積求另一個的面積/The Area of a Similar Triangle from the Ratio of Perimeters",
+  "questionText": "圖中的兩塊三角形紙樣互相相似，它們的周界之比為 $3:5$ 。已知較小的一塊的面積為 $27$ $\\text{cm}^{2}$。求較大的一塊的面積。\nThe two triangular paper patterns in the figure are similar and the ratio of their perimeters is $3:5$ . The area of the smaller one is $27$ $\\text{cm}^{2}$. Find the area of the larger one.",
+  "imageUrl": "q36.png",
+  "options": {
+   "A": "$60$ $\\text{cm}^{2}$",
+   "B": "$75$ $\\text{cm}^{2}$",
+   "C": "$81$ $\\text{cm}^{2}$",
+   "D": "$125$ $\\text{cm}^{2}$"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 37,
+  "section": "sectionB",
+  "category": "由先加價後減價相同百分率的最終售價反求原價/The Original Price after an Increase and a Decrease of the Same Percentage",
+  "questionText": "某貨品的售價先上調 $25\\%$ ，其後再按新售價下調 $25\\%$ 。已知最終的售價為 $1875$ 元。在不假設原價的情況下，求該貨品的原價。\nThe price of an article is first increased by $25\\%$ and then decreased by $25\\%$ of the new price. The final price is $1875$ dollars. Without assuming the original price, find the original price of the article.",
+  "imageUrl": "q37.png",
+  "options": {
+   "A": "$2000$ 元",
+   "B": "$2344$ 元",
+   "C": "$2500$ 元",
+   "D": "$3000$ 元"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 38,
+  "section": "sectionB",
+  "category": "關於三條分式運算法則的真偽的三項陳述/Three Statements on the Rules of Operations with Algebraic Fractions",
+  "questionText": "設 $a$ 、 $b$ 、 $c$ 、 $d$ 及 $x$ 皆為實數，而所有出現在分母的式子都不等於零。以下三項陳述分別涉及兩個分式相加、一個分式的約簡及兩個倒數之和。在不代入任何數值的情況下，考慮以下三項陳述：\n　I． $\\dfrac{a}{b}+\\dfrac{c}{d}=\\dfrac{a+c}{b+d}$\n　II． $\\dfrac{x^{2}-9}{x-3}=x+3$ ，其中 $x$ 不等於 $3$ 。\n　III． $\\dfrac{1}{a}+\\dfrac{1}{b}=\\dfrac{a+b}{ab}$\n下列哪一項／哪些項正確？\nLet $a$ , $b$ , $c$ , $d$ and $x$ be real numbers such that every expression appearing in a denominator is non-zero. The following three statements concern respectively the addition of two fractions, the reduction of a fraction and the sum of two reciprocals. Without substituting any values, consider the following three statements:\n　I． $\\dfrac{a}{b}+\\dfrac{c}{d}=\\dfrac{a+c}{b+d}$\n　II． $\\dfrac{x^{2}-9}{x-3}=x+3$ , where $x$ is not $3$ .\n　III． $\\dfrac{1}{a}+\\dfrac{1}{b}=\\dfrac{a+b}{ab}$\nWhich of the above is/are correct?",
+  "imageUrl": "q38.png",
+  "options": {
+   "A": "只有 III",
+   "B": "只有 I 及 II",
+   "C": "只有 I 及 III",
+   "D": "只有 II 及 III"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 39,
+  "section": "sectionB",
+  "category": "由二元一次聯立方程的解互為相反數求未知的常數/Finding a Constant Given That the Solution Satisfies x = -y",
+  "questionText": "已知 $x$ 及 $y$ 同時滿足 $x+5y=16$ 及 $3x+ky=8$ ，其中 $k$ 為一個常數。若 $x$ 及 $y$ 互為相反數，則先由第一條方程求出 $x$ 及 $y$ 的值，然後求 $k$ 的值。\nIt is given that $x$ and $y$ satisfy both $x+5y=16$ and $3x+ky=8$ , where $k$ is a constant. If $x$ and $y$ are negatives of each other, find the values of $x$ and $y$ from the first equation and then find the value of $k$ .",
+  "imageUrl": "q39.png",
+  "options": {
+   "A": "$-1$",
+   "B": "$2$",
+   "C": "$5$",
+   "D": "$8$"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 40,
+  "section": "sectionB",
+  "category": "由三角形的三邊以餘弦公式求最大的角/The Largest Angle of a Triangle Found by the Cosine Formula",
+  "questionText": "圖中的三角形支架的三邊長分別為 $7$ cm、$9$ cm 及 $12$ cm。求這個三角形最大的一個內角，答案準確至三位有效數字。\nThe lengths of the three sides of the triangular support in the figure are $7$ cm, $9$ cm and $12$ cm. Find the largest interior angle of the triangle, correct to $3$ significant figures.",
+  "imageUrl": "q40.png",
+  "options": {
+   "A": "$49.2^{\\circ}$",
+   "B": "$83.6^{\\circ}$",
+   "C": "$96.4^{\\circ}$",
+   "D": "$101^{\\circ}$"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 41,
+  "section": "sectionB",
+  "category": "由八個數據求四分位數間距/The Inter-quartile Range of Eight Data",
+  "questionText": "已知八個數據為 $3$ 、 $5$ 、 $7$ 、 $8$ 、 $11$ 、 $13$ 、 $16$ 及 $20$ ，它們已按由小至大排列。先求這組數據的下四分位數及上四分位數，然後求它的四分位數間距。\nThe eight data $3$ , $5$ , $7$ , $8$ , $11$ , $13$ , $16$ and $20$ are arranged in ascending order. Find the lower quartile and the upper quartile of the data, and then find its inter-quartile range.",
+  "imageUrl": "q41.png",
+  "options": {
+   "A": "$2.5$",
+   "B": "$6$",
+   "C": "$8$",
+   "D": "$8.5$"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 42,
+  "section": "sectionB",
+  "category": "關於三個特殊角的三角比的值的三項陳述/Three Statements on the Trigonometric Ratios of Special Angles",
+  "questionText": "以下三項陳述都涉及特殊角的三角比。這些陳述分別涉及正弦與餘弦之和、正切的定義以及互餘角的三角比的關係。在不使用計算器亦不查表的情況下，考慮以下三項陳述：\n　I． $\\sin 30^{\\circ}+\\cos 60^{\\circ}=1$\n　II． $\\tan 45^{\\circ}=\\dfrac{\\sin 45^{\\circ}}{\\cos 45^{\\circ}}$\n　III． $\\cos 30^{\\circ}=\\sin 60^{\\circ}$\n下列哪一項／哪些項正確？\nThe following three statements all involve the trigonometric ratios of special angles. They concern respectively the sum of a sine and a cosine, the definition of the tangent and the relation between the ratios of complementary angles. Without using a calculator or any table, consider the following three statements:\n　I． $\\sin 30^{\\circ}+\\cos 60^{\\circ}=1$\n　II． $\\tan 45^{\\circ}=\\dfrac{\\sin 45^{\\circ}}{\\cos 45^{\\circ}}$\n　III． $\\cos 30^{\\circ}=\\sin 60^{\\circ}$\nWhich of the above is/are correct?",
+  "imageUrl": "q42.png",
+  "options": {
+   "A": "只有 I 及 II",
+   "B": "只有 I 及 III",
+   "C": "只有 II 及 III",
+   "D": "I、II 及 III"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 43,
+  "section": "sectionB",
+  "category": "由兩條生產線的產量佔比及各自的次品率求抽得次品的概率/The Probability of Drawing a Defective Part from Two Production Lines",
+  "questionText": "某工廠的零件由甲、乙兩條生產線生產。甲線的產量佔全廠的 $60\\%$ ，而乙線佔 $40\\%$ 。已知甲線的次品率為 $3\\%$ ，而乙線的次品率為 $5\\%$ 。兩條生產線的零件在包裝前已完全混合。現從全廠的零件中隨機抽出一個。求抽得的零件是次品的概率。\nThe parts of a factory are produced by two production lines A and B. Line A accounts for $60\\%$ of the output of the factory while line B accounts for $40\\%$ . The defective rate of line A is $3\\%$ and that of line B is $5\\%$ . The parts of the two lines are thoroughly mixed before packing. A part is randomly drawn from the output of the factory. Find the probability that the part drawn is defective.",
+  "imageUrl": "q43.png",
+  "options": {
+   "A": "$0.038$",
+   "B": "$0.04$",
+   "C": "$0.05$",
+   "D": "$0.08$"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 44,
+  "section": "sectionB",
+  "category": "由兩個相似圓錐的高之比及其中一個的體積求另一個的體積/The Volume of a Similar Cone from the Ratio of Heights",
+  "questionText": "圖中的兩個圓錐形量杯互相相似，它們的高之比為 $2:3$ 。已知較小的一個的容量為 $40\\pi$ $\\text{cm}^{3}$。求較大的一個的容量（以 $\\pi$ 表示）。\nThe two conical measuring cups in the figure are similar and the ratio of their heights is $2:3$ . The capacity of the smaller one is $40\\pi$ $\\text{cm}^{3}$. Find the capacity of the larger one in terms of $\\pi$ .",
+  "imageUrl": "q44.png",
+  "options": {
+   "A": "$120\\pi$ $\\text{cm}^{3}$",
+   "B": "$135\\pi$ $\\text{cm}^{3}$",
+   "C": "$160\\pi$ $\\text{cm}^{3}$",
+   "D": "$180\\pi$ $\\text{cm}^{3}$"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 45,
+  "section": "sectionB",
+  "category": "由袋中兩色球判斷三個概率的三項陳述/Three Statements on the Probabilities of Drawing Balls from a Bag",
+  "questionText": "一個袋中有 $4$ 個紅球及 $6$ 個藍球。考慮以下三項陳述：\n　I． 隨機抽出一個球，它是紅色的概率是 $\\dfrac{2}{5}$ 。\n　II． 不放回地隨機抽出兩個球，兩球皆為紅色的概率是 $\\dfrac{4}{25}$ 。\n　III． 有放回地隨機抽出兩個球，兩球皆為藍色的概率是 $\\dfrac{9}{25}$ 。\n下列哪一項／哪些項正確？\nA bag contains $4$ red balls and $6$ blue balls. Consider the following three statements:\n　I． If one ball is randomly drawn, the probability that it is red is $\\dfrac{2}{5}$ .\n　II． If two balls are randomly drawn without replacement, the probability that both are red is $\\dfrac{4}{25}$ .\n　III． If two balls are randomly drawn with replacement, the probability that both are blue is $\\dfrac{9}{25}$ .\nWhich of the above is/are correct?",
+  "imageUrl": "q45.png",
+  "options": {
+   "A": "只有 III",
+   "B": "只有 I 及 II",
+   "C": "只有 I 及 III",
+   "D": "只有 II 及 III"
+  },
+  "correctAnswer": "C"
+ }
+]

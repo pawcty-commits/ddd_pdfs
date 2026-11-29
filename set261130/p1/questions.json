@@ -1,0 +1,493 @@
+{
+ "paperTitleZh": "全新模擬卷 — 試卷一",
+ "paperTitle": "Mock Examination — Paper 1",
+ "durationMinutes": 135,
+ "totalMarks": 105,
+ "questions": [
+  {
+   "questionNumber": 1,
+   "section": "甲部(1)",
+   "categoryZh": "以因式定理求三次多項式中的未知常數並由此完全分解",
+   "categoryEn": "Using the Factor Theorem to Find an Unknown Constant and Hence Factorizing Completely",
+   "difficultyGrade": "B+",
+   "figureSpecId": null,
+   "totalMarks": 3,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "已知 $x-2$ 是多項式 $f(x)=x^{3}+ax^{2}-5x-6$ 的因式，其中 $a$ 為一個常數。求 $a$ 的值。",
+     "questionTextEn": "It is given that $x-2$ is a factor of the polynomial $f(x)=x^{3}+ax^{2}-5x-6$ , where $a$ is a constant. Find the value of $a$ .",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，把 $f(x)$ 完全分解。",
+     "questionTextEn": "Hence, factorize $f(x)$ completely.",
+     "totalMarks": 1
+    }
+   ]
+  },
+  {
+   "questionNumber": 2,
+   "section": "甲部(1)",
+   "categoryZh": "含負指數的分式的化簡及由此求值",
+   "categoryEn": "Simplifying a Fraction with Negative Indices and Hence Evaluating It",
+   "difficultyGrade": "B+",
+   "figureSpecId": null,
+   "totalMarks": 3,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "化簡 $\\dfrac{\\left(x^{3}y^{-2}\\right)^{2}}{x^{4}y^{-3}}$ ，答案須只含正指數。",
+     "questionTextEn": "Simplify $\\dfrac{\\left(x^{3}y^{-2}\\right)^{2}}{x^{4}y^{-3}}$ and express the answer with positive indices only.",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求當 $x=5$ 及 $y=2$ 時該式的值。",
+     "questionTextEn": "Hence, find the value of the expression when $x=5$ and $y=2$ .",
+     "totalMarks": 1
+    }
+   ]
+  },
+  {
+   "questionNumber": 3,
+   "section": "甲部(1)",
+   "categoryZh": "把透鏡公式中的像距變為公式的主項並由此求值",
+   "categoryEn": "Making the Image Distance the Subject of the Lens Formula and Hence Evaluating It",
+   "difficultyGrade": "B+",
+   "figureSpecId": null,
+   "totalMarks": 3,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "已知 $\\dfrac{1}{f}=\\dfrac{1}{u}+\\dfrac{1}{v}$ ，其中 $f$ 、 $u$ 及 $v$ 皆為正數而 $u$ 大於 $f$ 。把 $v$ 變為這條公式的主項。",
+     "questionTextEn": "It is given that $\\dfrac{1}{f}=\\dfrac{1}{u}+\\dfrac{1}{v}$ , where $f$ , $u$ and $v$ are positive numbers and $u$ is greater than $f$ . Make $v$ the subject of the formula.",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求當 $f=12$ 及 $u=20$ 時 $v$ 的值。",
+     "questionTextEn": "Hence, find the value of $v$ when $f=12$ and $u=20$ .",
+     "totalMarks": 1
+    }
+   ]
+  },
+  {
+   "questionNumber": 4,
+   "section": "甲部(1)",
+   "categoryZh": "由共用底邊的兩個等腰三角形的頂角求兩個頂點與底邊端點所成的角",
+   "categoryEn": "Angles Formed by Two Isosceles Triangles on a Common Base",
+   "difficultyGrade": "A-",
+   "figureSpecId": "F57-P1Q4",
+   "totalMarks": 4,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "圖中，$C$ 及 $D$ 分別在 $AB$ 的上方及下方，其中 $AC=BC$ 、 $AD=BD$ 、 $\\angle ACB=80^{\\circ}$ 及 $\\angle ADB=120^{\\circ}$ 。求 $\\angle CAB$ 及 $\\angle DAB$ 。",
+     "questionTextEn": "In the figure, $C$ and $D$ lie above and below $AB$ respectively, where $AC=BC$ , $AD=BD$ , $\\angle ACB=80^{\\circ}$ and $\\angle ADB=120^{\\circ}$ . Find $\\angle CAB$ and $\\angle DAB$ .",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求 $\\angle CAD$ 及 $\\angle CBD$ 。",
+     "questionTextEn": "Hence, find $\\angle CAD$ and $\\angle CBD$ .",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 5,
+   "section": "甲部(1)",
+   "categoryZh": "由一個正方形及四個以它的邊為直徑的半圓組成的圖形的面積",
+   "categoryEn": "The Area of a Figure Formed by a Square and Four Semi-circles on Its Sides",
+   "difficultyGrade": "A-",
+   "figureSpecId": "F57-P1Q5",
+   "totalMarks": 4,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "圖中的圖形由一個邊長為 $10$ cm 的正方形及四個分別以它的四條邊為直徑的半圓組成。求其中一個半圓的面積（以 $\\pi$ 表示）。",
+     "questionTextEn": "The figure is formed by a square of side $10$ cm and four semi-circles with the four sides of the square as diameters. Find the area of one of the semi-circles in terms of $\\pi$ .",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求整個圖形的面積，答案準確至三位有效數字。",
+     "questionTextEn": "Hence, find the area of the whole figure, correct to $3$ significant figures.",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 6,
+   "section": "甲部(1)",
+   "categoryZh": "由同一本金在單利與複利下的利息之差反求本金",
+   "categoryEn": "Finding the Principal from the Difference between Simple and Compound Interest",
+   "difficultyGrade": "A-",
+   "figureSpecId": null,
+   "totalMarks": 4,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "某人把 $P$ 元存入銀行 $2$ 年，年利率為 $8\\%$ 。以 $P$ 表示在單利及在每年複利兩種計息方式下所得的利息。",
+     "questionTextEn": "A person deposits $P$ dollars in a bank for $2$ years at an interest rate of $8\\%$ per annum. Express, in terms of $P$ , the interest obtained under simple interest and under interest compounded yearly.",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "已知在單利下所得的利息比在複利下所得的利息少 $64$ 元。由此，求 $P$ 的值。",
+     "questionTextEn": "The interest under simple interest is $64$ dollars less than that under compound interest. Hence, find the value of $P$ .",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 7,
+   "section": "甲部(1)",
+   "categoryZh": "由一個數據被誤記後的平均數求改正後的平均數",
+   "categoryEn": "The Corrected Mean after a Datum Has Been Wrongly Recorded",
+   "difficultyGrade": "A-",
+   "figureSpecId": null,
+   "totalMarks": 4,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "某 $8$ 個數據的平均數為 $21$ 。求這 $8$ 個數據之和。",
+     "questionTextEn": "The mean of $8$ data is $21$ . Find the sum of these $8$ data.",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "其後發現其中一個數據 $15$ 被誤記為 $51$ ，而其餘七個數據皆記錄正確。求改正後這 $8$ 個數據的平均數。",
+     "questionTextEn": "It is later found that one of the data, $15$ , was wrongly recorded as $51$ while the other seven data were recorded correctly. Find the mean of the $8$ data after the correction.",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 8,
+   "section": "甲部(1)",
+   "categoryZh": "由長方形的長是闊的兩倍及對角線的長求兩邊及一個關於周界的聲稱",
+   "categoryEn": "The Sides of a Rectangle from Its Diagonal and a Claim about Its Perimeter",
+   "difficultyGrade": "A",
+   "figureSpecId": null,
+   "totalMarks": 5,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "一個長方形廣告牌的長是它的闊的 $2$ 倍，而它的一條對角線的長為 $10\\sqrt{5}$ cm。求這個長方形的長及闊。",
+     "questionTextEn": "The length of a rectangular signboard is $2$ times its width and one of its diagonals is $10\\sqrt{5}$ cm long. Find the length and the width of the rectangle.",
+     "totalMarks": 3
+    },
+    {
+     "label": "b",
+     "questionTextZh": "有人聲稱：這個長方形的周界大於 $62$ cm。你是否同意？試解釋你的答案。",
+     "questionTextEn": "Someone claims that the perimeter of the rectangle is greater than $62$ cm. Do you agree? Explain your answer.",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 9,
+   "section": "甲部(1)",
+   "categoryZh": "由直線與兩條坐標軸所成三角形的面積求截距式中的未知數並由此求一般式及斜率",
+   "categoryEn": "An Unknown in the Intercept Form of a Line from the Area of the Triangle It Forms with the Axes",
+   "difficultyGrade": "A",
+   "figureSpecId": "F57-P1Q9",
+   "totalMarks": 5,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "圖中，直線 $L$ 的方程為 $\\dfrac{x}{a}+\\dfrac{y}{6}=1$ ，其中 $a$ 為一個正數。已知 $L$ 與兩條坐標軸所圍成的三角形的面積為 $24$ 。求 $a$ 的值。（圖中並非按比例繪製。）",
+     "questionTextEn": "In the figure, the equation of the straight line $L$ is $\\dfrac{x}{a}+\\dfrac{y}{6}=1$ , where $a$ is a positive number. The area of the triangle enclosed by $L$ and the two coordinate axes is $24$ . Find the value of $a$ . (The figure is not drawn to scale.)",
+     "totalMarks": 3
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求 $L$ 的方程的一般式及 $L$ 的斜率。",
+     "questionTextEn": "Hence, find the equation of $L$ in general form and the slope of $L$ .",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 10,
+   "section": "甲部(2)",
+   "categoryZh": "部分變分中由兩組數值求兩個常數並由此反求自變數",
+   "categoryEn": "Two Constants in a Partial Variation and Hence Finding the Independent Variable",
+   "difficultyGrade": "A-",
+   "figureSpecId": null,
+   "totalMarks": 5,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "已知 $y=a+bx^{2}$ ，其中 $a$ 及 $b$ 皆為常數。當 $x=1$ 時 $y=11$ ，而當 $x=3$ 時 $y=43$ 。求 $a$ 及 $b$ 的值。",
+     "questionTextEn": "It is given that $y=a+bx^{2}$ , where $a$ and $b$ are constants. When $x=1$ , $y=11$ ; when $x=3$ , $y=43$ . Find the values of $a$ and $b$ .",
+     "totalMarks": 3
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求當 $y=71$ 時 $x$ 的正值。",
+     "questionTextEn": "Hence, find the positive value of $x$ when $y=71$ .",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 11,
+   "section": "甲部(2)",
+   "categoryZh": "由等差數列的首項及負公差求第 n 項、首個負項的項數及前 n 項和的最大值",
+   "categoryEn": "The General Term, the First Negative Term and the Greatest Partial Sum of an Arithmetic Sequence",
+   "difficultyGrade": "A",
+   "figureSpecId": null,
+   "totalMarks": 6,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "某等差數列的首項為 $60$ ，而公差為 $-7$ 。求這個數列的第 $n$ 項，答案以 $n$ 表示。",
+     "questionTextEn": "The first term of an arithmetic sequence is $60$ and the common difference is $-7$ . Find the $n$th term of the sequence in terms of $n$ .",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "求這個數列中首個為負數的項是第幾項。",
+     "questionTextEn": "Find which term of the sequence is the first negative term.",
+     "totalMarks": 2
+    },
+    {
+     "label": "c",
+     "questionTextZh": "由此，求這個數列的前 $n$ 項之和的最大值。",
+     "questionTextEn": "Hence, find the greatest value of the sum of the first $n$ terms of the sequence.",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 12,
+   "section": "甲部(2)",
+   "categoryZh": "兩個轉盤的數字之和與積的概率及一個關於和的奇偶性的聲稱",
+   "categoryEn": "Probabilities of the Sum and the Product of Two Spinners and a Claim on the Parity of the Sum",
+   "difficultyGrade": "A+",
+   "figureSpecId": null,
+   "totalMarks": 7,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "轉盤 $A$ 分成 $3$ 個相等的扇形，分別標上 $1$ 、 $2$ 及 $3$ ；轉盤 $B$ 分成 $4$ 個相等的扇形，分別標上 $1$ 、 $2$ 、 $3$ 及 $4$ 。各轉動一次。求兩個數字之和為 $5$ 的概率。",
+     "questionTextEn": "Spinner $A$ is divided into $3$ equal sectors marked $1$ , $2$ and $3$ while spinner $B$ is divided into $4$ equal sectors marked $1$ , $2$ , $3$ and $4$ . Each spinner is spun once. Find the probability that the sum of the two numbers obtained is $5$ .",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "求兩個數字之積為偶數的概率。",
+     "questionTextEn": "Find the probability that the product of the two numbers obtained is even.",
+     "totalMarks": 2
+    },
+    {
+     "label": "c",
+     "questionTextZh": "有人聲稱：兩個數字之和為偶數的概率大於它為奇數的概率。你是否同意？試解釋你的答案。",
+     "questionTextEn": "Someone claims that the probability that the sum of the two numbers is even is greater than the probability that it is odd. Do you agree? Explain your answer.",
+     "totalMarks": 3
+    }
+   ]
+  },
+  {
+   "questionNumber": 13,
+   "section": "甲部(2)",
+   "categoryZh": "餘弦除以一減正弦的恆等式的證明、由此求值及解一條三角方程",
+   "categoryEn": "Proving an Identity Involving Cosine and Sine, Hence Evaluating It and Solving an Equation",
+   "difficultyGrade": "A",
+   "figureSpecId": null,
+   "totalMarks": 8,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "證明 $\\dfrac{\\cos\\theta}{1-\\sin\\theta}=\\dfrac{1+\\sin\\theta}{\\cos\\theta}$ ，其中 $\\cos\\theta$ 不等於零。",
+     "questionTextEn": "Prove that $\\dfrac{\\cos\\theta}{1-\\sin\\theta}=\\dfrac{1+\\sin\\theta}{\\cos\\theta}$ , where $\\cos\\theta$ is non-zero.",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "已知 $\\sin\\theta=\\dfrac{5}{13}$ ，其中 $\\theta$ 為一個銳角。由此，求 $\\dfrac{\\cos\\theta}{1-\\sin\\theta}$ 的值。",
+     "questionTextEn": "It is given that $\\sin\\theta=\\dfrac{5}{13}$ , where $\\theta$ is an acute angle. Hence, find the value of $\\dfrac{\\cos\\theta}{1-\\sin\\theta}$ .",
+     "totalMarks": 3
+    },
+    {
+     "label": "c",
+     "questionTextZh": "解方程 $\\dfrac{\\cos\\theta}{1-\\sin\\theta}=3$ ，其中 $0^{\\circ}\\le\\theta\\le 360^{\\circ}$ 而 $\\sin\\theta$ 不等於 $1$ 。答案準確至三位有效數字。",
+     "questionTextEn": "Solve the equation $\\dfrac{\\cos\\theta}{1-\\sin\\theta}=3$ , where $0^{\\circ}\\le\\theta\\le 360^{\\circ}$ and $\\sin\\theta$ is not $1$ . Give the answer correct to $3$ significant figures.",
+     "totalMarks": 3
+    }
+   ]
+  },
+  {
+   "questionNumber": 14,
+   "section": "甲部(2)",
+   "categoryZh": "由弦切角及圓內接四邊形的一個內角求三個圓周角及兩個圓心角",
+   "categoryEn": "Three Inscribed Angles and Two Angles at the Centre from a Tangent-chord Angle",
+   "difficultyGrade": "A",
+   "figureSpecId": "F57-P1Q14",
+   "totalMarks": 9,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "圖中，$A$ 、 $B$ 、 $C$ 及 $D$ 皆在圓心為 $O$ 的圓上，而 $TA$ 是該圓在 $A$ 處的切線。已知 $\\angle BAT=58^{\\circ}$ 及 $\\angle ADC=104^{\\circ}$ 。求 $\\angle ACB$ 。",
+     "questionTextEn": "In the figure, $A$ , $B$ , $C$ and $D$ all lie on the circle with centre $O$ , and $TA$ is the tangent to the circle at $A$ . It is given that $\\angle BAT=58^{\\circ}$ and $\\angle ADC=104^{\\circ}$ . Find $\\angle ACB$ .",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "求 $\\angle ABC$ 。",
+     "questionTextEn": "Find $\\angle ABC$ .",
+     "totalMarks": 2
+    },
+    {
+     "label": "c",
+     "questionTextZh": "由此，求 $\\angle BAC$ 。",
+     "questionTextEn": "Hence, find $\\angle BAC$ .",
+     "totalMarks": 2
+    },
+    {
+     "label": "d",
+     "questionTextZh": "由此，求 $\\angle AOB$ 及 $\\angle BOC$ 。",
+     "questionTextEn": "Hence, find $\\angle AOB$ and $\\angle BOC$ .",
+     "totalMarks": 3
+    }
+   ]
+  },
+  {
+   "questionNumber": 15,
+   "section": "乙部",
+   "categoryZh": "由一個複數與已知複數之積等於一個實數求該複數並由此求一個商",
+   "categoryEn": "A Complex Number whose Product with a Given One Is Real, and Hence a Quotient",
+   "difficultyGrade": "A-",
+   "figureSpecId": null,
+   "totalMarks": 4,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "已知 $(2+3i)(a+bi)=13$ ，其中 $a$ 及 $b$ 皆為實數而 $i$ 為虛數單位。求 $a$ 及 $b$ 的值。",
+     "questionTextEn": "It is given that $(2+3i)(a+bi)=13$ , where $a$ and $b$ are real numbers and $i$ is the imaginary unit. Find the values of $a$ and $b$ .",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求 $\\dfrac{13}{2+3i}$ ，答案以 $a+bi$ 的形式表示。",
+     "questionTextEn": "Hence, find $\\dfrac{13}{2+3i}$ , giving the answer in the form $a+bi$ .",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 16,
+   "section": "乙部",
+   "categoryZh": "由等比數列的首項及第四項求公比並由此求前四項之和",
+   "categoryEn": "The Common Ratio from the First and Fourth Terms and Hence the Sum of the First Four Terms",
+   "difficultyGrade": "A-",
+   "figureSpecId": null,
+   "totalMarks": 4,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "某等比數列的首項為 $2$ ，而第 $4$ 項為 $54$ 。求這個數列的公比。",
+     "questionTextEn": "The first term of a geometric sequence is $2$ and the $4$th term is $54$ . Find the common ratio of the sequence.",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "由此，求這個數列的前 $4$ 項之和。",
+     "questionTextEn": "Hence, find the sum of the first $4$ terms of the sequence.",
+     "totalMarks": 2
+    }
+   ]
+  },
+  {
+   "questionNumber": 17,
+   "section": "乙部",
+   "categoryZh": "由兩個圓的方程求其中一個的圓心與半徑並判斷一個關於兩圓外切的宣稱",
+   "categoryEn": "The Centre and Radius of a Circle and a Claim that Two Circles Touch Externally",
+   "difficultyGrade": "A+",
+   "figureSpecId": null,
+   "totalMarks": 6,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "在坐標平面上，圓 $C_{1}$ 的方程為 $x^{2}+y^{2}=9$ ，而圓 $C_{2}$ 的方程為 $x^{2}+y^{2}-16x-12y+51=0$ 。求 $C_{2}$ 的圓心的坐標及半徑。",
+     "questionTextEn": "In the rectangular coordinate plane, the equation of the circle $C_{1}$ is $x^{2}+y^{2}=9$ and the equation of the circle $C_{2}$ is $x^{2}+y^{2}-16x-12y+51=0$ . Find the coordinates of the centre and the radius of $C_{2}$ .",
+     "totalMarks": 3
+    },
+    {
+     "label": "b",
+     "questionTextZh": "某人宣稱：$C_{1}$ 與 $C_{2}$ 互相外切。該宣稱是否正確？試解釋你的答案。",
+     "questionTextEn": "Someone claims that $C_{1}$ and $C_{2}$ touch each other externally. Is the claim correct? Explain your answer.",
+     "totalMarks": 3
+    }
+   ]
+  },
+  {
+   "questionNumber": 18,
+   "section": "乙部",
+   "categoryZh": "藥物濃度的對數模型：初始濃度、達到指定濃度的時間及濃度減半所需的時間",
+   "categoryEn": "A Logarithmic Model of Drug Concentration: Initial Value, a Given Level and the Halving Time",
+   "difficultyGrade": "A+",
+   "figureSpecId": null,
+   "totalMarks": 8,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "某醫院為一名病人注射一種藥物。注射後，病人血液中的藥物濃度 $C$（單位：mg/L）與注射後所經過的時間 $t$（單位：小時）滿足關係 $\\log C=2.4-0.08t$ ，其中 $\\log$ 表示以 $10$ 為底的常用對數，而這個關係在注射後的首 $24$ 小時內皆成立。求注射的一刻（即 $t=0$ 時）病人血液中的藥物濃度，答案準確至三位有效數字。",
+     "questionTextEn": "A drug is injected into a patient in a hospital. After the injection, the concentration $C$ (in mg/L) of the drug in the blood of the patient and the time $t$ (in hours) elapsed since the injection satisfy the relation $\\log C=2.4-0.08t$ , where $\\log$ denotes the common logarithm to the base $10$ and the relation holds for the first $24$ hours after the injection. Find the concentration of the drug in the blood of the patient at the moment of injection (i.e. when $t=0$ ), correct to $3$ significant figures.",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "醫生指出當血液中的藥物濃度降至 $40$ mg/L 時便須為該病人注射第二劑。求由第一次注射起至須注射第二劑所需的時間，答案準確至三位有效數字。",
+     "questionTextEn": "The doctor points out that a second dose must be given to the patient when the concentration of the drug in the blood drops to $40$ mg/L. Find the time needed from the first injection until the second dose must be given, correct to $3$ significant figures.",
+     "totalMarks": 3
+    },
+    {
+     "label": "c",
+     "questionTextZh": "證明在每一段長度相同的時間內，藥物濃度都會減少相同的百分率；並由此求藥物濃度減至一半所需的時間，答案準確至三位有效數字。",
+     "questionTextEn": "Prove that the concentration of the drug decreases by the same percentage in every time interval of the same length, and hence find the time needed for the concentration to drop to one half of its value, correct to $3$ significant figures.",
+     "totalMarks": 3
+    }
+   ]
+  },
+  {
+   "questionNumber": 19,
+   "section": "乙部",
+   "categoryZh": "圓錐截頭體體積公式的證明、容量、斜高與側面面積及一個關於容量的宣稱",
+   "categoryEn": "Proving the Volume Formula of a Frustum of a Cone, Its Capacity, Slant Height, Lateral Surface Area and a Claim",
+   "difficultyGrade": "A+",
+   "figureSpecId": "F57-P1Q19",
+   "totalMarks": 13,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "某工場以鐵片製造水桶。製造時先造一個圓錐，然後用一個平行於底面的平面把它的頂部截去，餘下的部分便是一個圓錐截頭體。設該截頭體的上底半徑為 $r$ 、下底半徑為 $R$ 及高為 $h$ ，其中 $R$ 大於 $r$ ，而被截去的小圓錐與原來的圓錐相似。先利用相似圖形的性質把原來圓錐的高以 $R$ 、 $r$ 及 $h$ 表示，然後證明該截頭體的體積 $V=\\dfrac{\\pi h}{3}\\left(R^{2}+Rr+r^{2}\\right)$ 。",
+     "questionTextEn": "A workshop makes pails out of metal sheets. A cone is first made and then its top is cut off by a plane parallel to its base, so that the remaining part is a frustum of a cone. Let the upper base radius, the lower base radius and the height of the frustum be $r$ , $R$ and $h$ respectively, where $R$ is greater than $r$ , and the small cone cut off is similar to the original cone. Express the height of the original cone in terms of $R$ , $r$ and $h$ by the properties of similar figures, and then prove that the volume of the frustum is $V=\\dfrac{\\pi h}{3}\\left(R^{2}+Rr+r^{2}\\right)$ .",
+     "totalMarks": 3
+    },
+    {
+     "label": "b(i)",
+     "questionTextZh": "由此，求這個水桶的容量（以 $\\pi$ 表示）。",
+     "questionTextEn": "Hence, find the capacity of the pail in terms of $\\pi$ .",
+     "totalMarks": 3
+    },
+    {
+     "label": "b(ii)",
+     "questionTextZh": "水桶的側面須塗上一層防鏽漆。求這個水桶的斜高，並由此求它的側面面積（即不包括上底及下底這兩個圓面的面積），答案以 $\\pi$ 表示。",
+     "questionTextEn": "The lateral surface of the pail is to be painted with a layer of anti-rust paint. Find the slant height of the pail and hence find its lateral surface area (i.e. excluding the areas of the two circular faces, namely the upper base and the lower base) in terms of $\\pi$ .",
+     "totalMarks": 4
+    },
+    {
+     "label": "b(iii)",
+     "questionTextZh": "某人宣稱：這個水桶的容量多於一個底半徑為 $16$ cm 而高為 $15$ cm 的圓柱的容量的一半。該宣稱是否正確？試解釋你的答案。",
+     "questionTextEn": "Someone claims that the capacity of the pail is greater than one half of the capacity of a cylinder with base radius $16$ cm and height $15$ cm. Is the claim correct? Explain your answer.",
+     "totalMarks": 3
+    }
+   ]
+  }
+ ]
+}
