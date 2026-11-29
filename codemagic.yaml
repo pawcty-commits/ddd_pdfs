@@ -1,0 +1,38 @@
+# 開考 8:30 · iOS 上架（Codemagic 雲端 Mac）
+# 放喺專案根目錄（同 pubspec.yaml 同一層），commit 上 GitHub。
+workflows:
+  ios-release:
+    name: iOS → TestFlight / App Store
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    integrations:
+      app_store_connect: Exam830 ASC Key        # Codemagic → Team integrations 入面改嘅名，要一模一樣
+    environment:
+      flutter: 3.29.1                           # 同你 Windows 一樣；如果 Xcode 報錯，改做 stable（見步驟說明）
+      xcode: latest
+      cocoapods: default
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.exam830.app
+      vars:
+        APP_STORE_APPLE_ID: 0000000000          # App Store Connect → App 資訊 → Apple ID（一串數字）
+    scripts:
+      - name: 設定簽名
+        script: xcode-project use-profiles
+      - name: 安裝套件
+        script: |
+          flutter pub get
+          cd ios && pod install --repo-update
+      - name: 生成 iPhone 圖示
+        script: dart run flutter_launcher_icons
+      - name: Build IPA
+        script: |
+          BUILD=$(($(app-store-connect get-latest-app-store-build-number "$APP_STORE_APPLE_ID") + 1))
+          flutter build ipa --release --build-number=$BUILD \
+            --export-options-plist=/Users/builder/export_options.plist
+    artifacts:
+      - build/ios/ipa/*.ipa
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true
