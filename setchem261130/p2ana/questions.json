@@ -1,0 +1,67 @@
+{
+  "paperTitleZh": "化學 全新模擬卷 — 卷二 丙部 分析化學",
+  "paperTitle": "Chemistry Mock — Paper 2 Section C Analytical Chemistry",
+  "durationMinutes": 60,
+  "totalMarks": 20,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "P2ANA",
+      "categoryZh": "分析化學",
+      "categoryEn": "Analytical Chemistry",
+      "difficultyGrade": "難",
+      "figureSpecId": "C2-P2ANA",
+      "totalMarks": 20,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "提出一個化學測試以辨別氯化鎂溶液和氯化鋁溶液，並寫出預期的觀察。",
+          "questionTextEn": "Suggest a chemical test to distinguish between magnesium chloride solution and aluminium chloride solution, and state the expected observations.",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "提出一個化學測試以辨別己醛和己-3-酮，並寫出預期的觀察。",
+          "questionTextEn": "Suggest a chemical test to distinguish between hexanal and hexan-3-one, and state the expected observations.",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(iii)",
+          "questionTextZh": "把 2,4-二硝基苯肼溶液分別加進己醛和己-3-酮。預期會觀察到什麼？",
+          "questionTextEn": "2,4-Dinitrophenylhydrazine solution is added separately to hexanal and hexan-3-one. What would be observed?",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "描述怎樣用液-液萃取法從茶的水溶液中取得咖啡因，並解釋為什麼用數份少量的二氯甲烷萃取，較用一份大量的二氯甲烷萃取有效。",
+          "questionTextEn": "Describe how caffeine can be obtained from the aqueous tea solution by liquid-liquid extraction, and explain why extracting with several small portions of dichloromethane is more effective than with one large portion.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "實驗室把用過的溶劑（二氯甲烷，沸點 40 °C，與甲苯，沸點 111 °C 的混合物）回收，所用的分餾裝置如下圖所示。\n(1) 解釋分餾柱的作用。\n(2) 溫度計的水銀球應放在位置 X 還是位置 Y？解釋你的答案。\n(3) 指出首先收集到的餾出物，並說明怎樣知道它已收集完畢。",
+          "questionTextEn": "A laboratory recovers used solvent (a mixture of dichloromethane, b.p. 40 °C, and methylbenzene, b.p. 111 °C) using the fractional distillation set-up shown below.\n(1) Explain the function of the fractionating column.\n(2) Should the bulb of the thermometer be placed at position X or position Y? Explain your answer.\n(3) State the distillate collected first, and how one would know that its collection is complete.",
+          "totalMarks": 4
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "計算與阿士匹靈反應的氫氧化鈉的摩爾數。",
+          "questionTextEn": "Calculate the number of moles of sodium hydroxide that reacted with aspirin.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "解釋為什麼要用返滴定法，而不直接用氫氧化鈉溶液滴定阿士匹靈。",
+          "questionTextEn": "Explain why back titration is used instead of titrating aspirin directly with sodium hydroxide solution.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(iii)",
+          "questionTextZh": "計算藥片中阿士匹靈的質量百分率，並判斷這藥片的阿士匹靈含量是否與標籤相符（容許誤差 ±5%）。",
+          "questionTextEn": "Calculate the percentage by mass of aspirin in the tablet, and judge whether the aspirin content of the tablet agrees with the label (allowed error ±5%).",
+          "totalMarks": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "paperTitleZh": "資訊及通訊科技 全新模擬卷 — 卷二",
+  "paperTitle": "",
+  "durationMinutes": 90,
+  "totalMarks": 60,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "A",
+      "categoryZh": "數據庫",
+      "categoryEn": "Databases",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 15,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "晴峰中學的服務學習組以數據庫表 VOLREC 記錄學生參與義工活動的情況。表 1 顯示 VOLREC 的部分樣本數據。\n已知：\n• 每名學生只屬一個班別。\n• 每項活動只在一天舉行，並只由一個機構舉辦；一個機構可舉辦多項活動。\n• 學生每參與一項活動，便記錄一次服務時數 HOURS（整數）；同一名學生不會重複參與同一項活動。\n\n表 1：VOLREC 的樣本數據\nSID | SNAME | CLASS | EVENTID | EVENTNAME | ORGID | ORGNAME | EDATE | HOURS\nS2301 | Ho Ka Yan | 5A | E01 | Elderly Visit | G1 | Joyful Elderly Centre | 2025-10-04 | 3\nS2301 | Ho Ka Yan | 5A | E02 | Beach Clean-up | G2 | Blue Sea Green Group | 2025-10-18 | 4\nS2302 | Wong Chun Kit | 5B | E01 | Elderly Visit | G1 | Joyful Elderly Centre | 2025-10-04 | 3\nS2302 | Wong Chun Kit | 5B | E03 | Community Tutoring | G3 | Young Shoots Society | 2025-11-01 | 6\nS2303 | Lam Hiu Tung | 5A | E02 | Beach Clean-up | G2 | Blue Sea Green Group | 2025-10-18 | 4\nS2303 | Lam Hiu Tung | 5A | E04 | Computer Class for Elderly | G1 | Joyful Elderly Centre | 2025-11-08 | 5\nS2304 | Cheng Tsz Long | 5C | E03 | Community Tutoring | G3 | Young Shoots Society | 2025-11-01 | 6\nS2304 | Cheng Tsz Long | 5C | E05 | Homework Club | G3 | Young Shoots Society | 2025-11-15 | 2\n\n（圖 1：部分實體關係圖：見題目圖）\n寫出 VOLREC 的主關鍵碼。（1 分）",
+          "questionTextEn": "The service-learning team of Ching Fung Secondary School uses the database table VOLREC to record students' participation in volunteer events. Table 1 shows some sample data of VOLREC.\nIt is known that:\n• Each student belongs to one class only.\n• Each event is held on one day only and is organised by one organisation only; an organisation may organise many events.\n• Each time a student joins an event, the service hours HOURS (an integer) are recorded once; a student never joins the same event twice.\n\nTable 1: Sample data of VOLREC\nSID | SNAME | CLASS | EVENTID | EVENTNAME | ORGID | ORGNAME | EDATE | HOURS\nS2301 | Ho Ka Yan | 5A | E01 | Elderly Visit | G1 | Joyful Elderly Centre | 2025-10-04 | 3\nS2301 | Ho Ka Yan | 5A | E02 | Beach Clean-up | G2 | Blue Sea Green Group | 2025-10-18 | 4\nS2302 | Wong Chun Kit | 5B | E01 | Elderly Visit | G1 | Joyful Elderly Centre | 2025-10-04 | 3\nS2302 | Wong Chun Kit | 5B | E03 | Community Tutoring | G3 | Young Shoots Society | 2025-11-01 | 6\nS2303 | Lam Hiu Tung | 5A | E02 | Beach Clean-up | G2 | Blue Sea Green Group | 2025-10-18 | 4\nS2303 | Lam Hiu Tung | 5A | E04 | Computer Class for Elderly | G1 | Joyful Elderly Centre | 2025-11-08 | 5\nS2304 | Cheng Tsz Long | 5C | E03 | Community Tutoring | G3 | Young Shoots Society | 2025-11-01 | 6\nS2304 | Cheng Tsz Long | 5C | E05 | Homework Club | G3 | Young Shoots Society | 2025-11-15 | 2\n\n(Figure 1: Partial ER diagram: see the question image)\nState the primary key of VOLREC. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "參考表 1 的樣本數據，解釋 VOLREC 的一個更新異常。（1 分）",
+          "questionTextEn": "With reference to the sample data in Table 1, explain one update anomaly of VOLREC. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "把 VOLREC 正規化至第三範式 (3NF)。寫出每個表的結構，並標示每個表的主關鍵碼及外鍵碼。（4 分）",
+          "questionTextEn": "Normalise VOLREC into Third Normal Form (3NF). Write the structure of each table, and indicate the primary key and the foreign keys of each table. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "組長建議在儲存學生資料的表中加入欄位 TOTALHR，記錄每名學生的服務時數總和。解釋這建議的一項缺點。（2 分）",
+          "questionTextEn": "The team leader suggests adding a field TOTALHR to the table storing student data, to record the total service hours of each student. Explain one disadvantage of this suggestion. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "圖 1 只顯示實體 STUDENT。根據你在 (b)(i) 的設計及以下規則，完成實體關係圖，顯示所有實體、關係、最大基數、參與限制及屬性 HOURS 的位置（其他實體只須顯示主要屬性）：\n• 每項活動必須由一個機構舉辦；機構可以暫時未舉辦任何活動。\n• 學生可以未參與任何活動；活動亦可以在未有學生參與前先被記錄。（4 分）",
+          "questionTextEn": "Figure 1 shows the entity STUDENT only. Based on your design in (b)(i) and the following rules, complete the ER diagram, showing all entities, relationships, maximum cardinalities, participation constraints and the position of the attribute HOURS (only the key attribute is needed for the other entities):\n• Each event must be organised by one organisation; an organisation may have organised no events yet.\n• A student may have joined no events; an event may also be recorded before any student joins it. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "d",
+          "questionTextZh": "在數據庫正規化之前，組長直接在 VOLREC 上查詢。編寫 SQL 指令，列出服務時數總和多於學生 S2301 的服務時數總和，並曾在最少兩個不同機構服務的學生的 SID 及 SNAME。（3 分）",
+          "questionTextEn": "Before the database is normalised, the team leader queries VOLREC directly. Write an SQL statement to list the SID and SNAME of the students whose total service hours are more than the total service hours of student S2301, and who have served in at least two different organisations. (3 marks)",
+          "totalMarks": 3
+        }
+      ],
+      "marks": 15,
+      "topicCode": "DB",
+      "imagePages": [
+        "p1q1_1.png",
+        "p1q1_2.png"
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "section": "A",
+      "categoryZh": "數據庫",
+      "categoryEn": "Databases",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 15,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "「綠點」回收計劃讓會員把可回收物品交到回收站，並按重量賺取積分。計劃的數據庫有以下三個表（樣本數據見表 2 至表 4）：\nMEMBER(MID, MNAME, DISTRICT, JOINYR)：會員編號（主關鍵碼）、姓名、所屬地區、入會年份（整數）\nITEM(ICODE, INAME, PTS)：物品類別編號（主關鍵碼）、類別名稱、每公斤可得積分（整數）\nDROPOFF(DID, MID, ICODE, DDATE, KG)：交收編號（主關鍵碼）、會員編號、物品類別編號、交收日期、重量（公斤）\nDROPOFF 的 MID 參照 MEMBER 的 MID，ICODE 參照 ITEM 的 ICODE。DDATE 以 'YYYY-MM-DD' 格式的字串儲存。\n\n表 2：MEMBER\nMID | MNAME | DISTRICT | JOINYR\nM001 | Chan Siu Ling | Sha Tin | 2023\nM002 | Lee Ka Wai | Tai Po | 2024\nM003 | Wong Tsz Ching | Sha Tin | 2024\nM004 | Ng Hoi Yan | Kwun Tong | 2022\nM005 | Cheung Pak Hei | Sha Tin | 2025\nM006 | Yip Wing Sze | Tai Po | 2024\n\n表 3：ITEM\nICODE | INAME | PTS\nPA | Paper | 2\nPL | Plastic | 5\nME | Metal | 4\nGL | Glass | 3\n\n表 4：DROPOFF\nDID | MID | ICODE | DDATE | KG\nD001 | M001 | PA | 2024-12-20 | 3\nD002 | M001 | PL | 2025-11-03 | 2.5\nD003 | M002 | PA | 2025-11-05 | 6\nD004 | M003 | ME | 2025-10-28 | 4\nD005 | M003 | PL | 2025-11-12 | 3\nD006 | M001 | GL | 2025-11-21 | 5\nD007 | M004 | PL | 2025-11-30 | 1.5\nD008 | M002 | PL | 2025-12-02 | 2\nD009 | M003 | PA | 2025-11-15 | 10\nD010 | M006 | PA | 2024-06-11 | 8\nD011 | M004 | ME | 2025-03-09 | 6.5\nD012 | M002 | GL | 2025-08-17 | 4\n編寫 SQL 指令，列出地區為 'Sha Tin' 而入會年份為 2024 或以後的會員的 MID 及 MNAME，並按 MNAME 以升序排列。（2 分）",
+          "questionTextEn": "The 'Green Points' recycling scheme lets members hand in recyclable items at recycling stations and earn points according to the weight. The database of the scheme has the following three tables (sample data in Tables 2 to 4):\nMEMBER(MID, MNAME, DISTRICT, JOINYR): member ID (primary key), name, district, year of joining (integer)\nITEM(ICODE, INAME, PTS): item type code (primary key), type name, points earned per kg (integer)\nDROPOFF(DID, MID, ICODE, DDATE, KG): drop-off ID (primary key), member ID, item type code, drop-off date, weight (kg)\nMID of DROPOFF references MID of MEMBER, and ICODE references ICODE of ITEM. DDATE is stored as a string in the format 'YYYY-MM-DD'.\n\nTable 2: MEMBER\nMID | MNAME | DISTRICT | JOINYR\nM001 | Chan Siu Ling | Sha Tin | 2023\nM002 | Lee Ka Wai | Tai Po | 2024\nM003 | Wong Tsz Ching | Sha Tin | 2024\nM004 | Ng Hoi Yan | Kwun Tong | 2022\nM005 | Cheung Pak Hei | Sha Tin | 2025\nM006 | Yip Wing Sze | Tai Po | 2024\n\nTable 3: ITEM\nICODE | INAME | PTS\nPA | Paper | 2\nPL | Plastic | 5\nME | Metal | 4\nGL | Glass | 3\n\nTable 4: DROPOFF\nDID | MID | ICODE | DDATE | KG\nD001 | M001 | PA | 2024-12-20 | 3\nD002 | M001 | PL | 2025-11-03 | 2.5\nD003 | M002 | PA | 2025-11-05 | 6\nD004 | M003 | ME | 2025-10-28 | 4\nD005 | M003 | PL | 2025-11-12 | 3\nD006 | M001 | GL | 2025-11-21 | 5\nD007 | M004 | PL | 2025-11-30 | 1.5\nD008 | M002 | PL | 2025-12-02 | 2\nD009 | M003 | PA | 2025-11-15 | 10\nD010 | M006 | PA | 2024-06-11 | 8\nD011 | M004 | ME | 2025-03-09 | 6.5\nD012 | M002 | GL | 2025-08-17 | 4\nWrite an SQL statement to list the MID and MNAME of the members whose district is 'Sha Tin' and whose year of joining is 2024 or later, in ascending order of MNAME. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "膠類物品的 ICODE 為 'PL'。編寫 SQL 指令，找出在 2025-11-01 至 2025-11-30（包括首尾兩日）期間交收的膠類物品的總重量。（2 分）",
+          "questionTextEn": "The ICODE of plastic items is 'PL'. Write an SQL statement to find the total weight of plastic items handed in from 2025-11-01 to 2025-11-30 (both dates inclusive). (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "每次交收所得的積分 = KG × 該類物品的 PTS。編寫 SQL 指令，列出累積積分最少為 34 的會員的 MID、MNAME 及累積積分，並按累積積分以降序排列。（3 分）",
+          "questionTextEn": "The points earned in each drop-off = KG × PTS of that item type. Write an SQL statement to list the MID, MNAME and total points of the members whose total points are at least 34, in descending order of total points. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "d(i)",
+          "questionTextZh": "每年年底，管理員把當年沒有任何交收記錄的會員複製到表 INACTIVE(MID, MNAME)。2025 年使用的 SQL 指令如下：\n完成 ______(1)______ 及 ______(2)______。（2 分）",
+          "questionTextEn": "At the end of each year, the administrator copies the members who have no drop-off records in that year to the table INACTIVE(MID, MNAME). The SQL statement used for 2025 is as follows:\nComplete ______(1)______ and ______(2)______. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "d(ii)",
+          "questionTextZh": "管理員其後嘗試從 MEMBER 刪除 INACTIVE 內的所有會員，但數據庫管理系統拒絕刪除其中一名會員。參考樣本數據，寫出該會員的 MID，並解釋原因。（2 分）",
+          "questionTextEn": "The administrator then tries to delete all the members in INACTIVE from MEMBER, but the DBMS refuses to delete one of them. With reference to the sample data, state the MID of this member and explain why. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "e(i)",
+          "questionTextZh": "管理員要建立檢視 DKG(DISTRICT, TOTALKG)，顯示每個地區的會員在 2025 年交收物品的總重量。\n編寫 SQL 指令建立檢視 DKG。（2 分）",
+          "questionTextEn": "The administrator wants to create a view DKG(DISTRICT, TOTALKG) showing the total weight of items handed in by the members of each district in 2025.\nWrite an SQL statement to create the view DKG. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "e(ii)",
+          "questionTextZh": "利用檢視 DKG，編寫 SQL 指令，列出 2025 年總重量高於各地區平均總重量的地區。（2 分）",
+          "questionTextEn": "Using the view DKG, write an SQL statement to list the districts whose total weight in 2025 is higher than the average total weight of all the districts. (2 marks)",
+          "totalMarks": 2
+        }
+      ],
+      "marks": 15,
+      "topicCode": "DB",
+      "imagePages": [
+        "p1q2_1.png",
+        "p1q2_2.png",
+        "p1q2_3.png"
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "section": "B",
+      "categoryZh": "網絡應用程式開發",
+      "categoryEn": "Web Application Development",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 15,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "悠揚音樂中心設有接待處、辦公室及三間練習室。圖 1 顯示中心的網絡。\n• 寬頻數據機連接互聯網服務供應商；路由器的 WAN 埠獲分配公眾 IP 位址 203.0.113.45。\n• 路由器具備 DHCP 伺服器、NAT 及無線網絡接達點功能，並提供兩個無線網絡（SSID）：\n　– Melody-Staff：供導師在練習室使用平板電腦。網絡位址 10.8.30.0，子網絡遮罩 255.255.255.0，路由器位址 10.8.30.1，DHCP 位址池為 10.8.30.100 至 10.8.30.199。\n　– Melody-Guest：供家長的手機使用，與 Melody-Staff 隔離。網絡位址 10.8.31.0，子網絡遮罩 255.255.255.0，路由器位址 10.8.31.1，DHCP 位址池為 10.8.31.20 至 10.8.31.69（包括首尾兩個位址），租約時間為 8 小時。\n• 接待處電腦、辦公室電腦、網絡打印機及網絡儲存設備 (NAS) 以網線連接交換器，交換器連接路由器；這些有線裝置與 Melody-Staff 屬同一網絡（網絡位址 10.8.30.0）。網絡打印機使用固定 IP 位址 10.8.30.10。\n\n（圖 1：悠揚音樂中心的網絡：見題目圖）\nNAS 需要使用固定 IP 位址，方便其他裝置存取。建議 NAS 的 IP 位址、子網絡遮罩及預設閘道。（3 分）",
+          "questionTextEn": "Melody Music Centre has a reception, an office and three practice rooms. Figure 1 shows the network of the centre.\n• The broadband modem connects to the Internet service provider; the WAN port of the router is assigned the public IP address 203.0.113.45.\n• The router provides a DHCP server, NAT and a wireless access point, and offers two wireless networks (SSIDs):\n  – Melody-Staff: for the tutors' tablet computers used in the practice rooms. Network address 10.8.30.0, subnet mask 255.255.255.0, router address 10.8.30.1, DHCP address pool 10.8.30.100 to 10.8.30.199.\n  – Melody-Guest: for the parents' mobile phones, isolated from Melody-Staff. Network address 10.8.31.0, subnet mask 255.255.255.0, router address 10.8.31.1, DHCP address pool 10.8.31.20 to 10.8.31.69 (both addresses inclusive), lease time 8 hours.\n• The reception computer, the office computer, the network printer and the network attached storage (NAS) are connected to the switch with network cables. The switch is connected to the router; these wired devices are in the same network as Melody-Staff (network address 10.8.30.0). The network printer uses the static IP address 10.8.30.10.\n\n(Figure 1: The network of Melody Music Centre: see the question image)\nThe NAS needs a static IP address so that other devices can access it easily. Suggest the IP address, the subnet mask and the default gateway of the NAS. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "路由器為 Melody-Staff 提供以下保安模式：開放（不加密）、WPA2-Personal、WPA3-Personal 及 WPA2/WPA3 混合模式。\n與 WPA2-Personal 比較，寫出把 Melody-Staff 設為開放模式的一項風險。（1 分）",
+          "questionTextEn": "The router offers the following security modes for Melody-Staff: Open (no encryption), WPA2-Personal, WPA3-Personal and WPA2/WPA3 mixed mode.\nCompared with WPA2-Personal, state one risk of setting Melody-Staff to Open mode. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "寫出 WPA3-Personal 較 WPA2-Personal 優勝的一項保安特點。（1 分）",
+          "questionTextEn": "State one security feature in which WPA3-Personal is better than WPA2-Personal. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "部分導師的舊平板電腦只支援 WPA2。比較 Melody-Staff 使用 WPA2/WPA3 混合模式與只使用 WPA3-Personal 的分別。（2 分）",
+          "questionTextEn": "Some tutors' old tablet computers support WPA2 only. Compare using WPA2/WPA3 mixed mode with using WPA3-Personal only for Melody-Staff. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "一名導師用平板電腦瀏覽互聯網上的網站。解釋 NAT 如何讓中心內的所有裝置共用同一個公眾 IP 位址 203.0.113.45 接達互聯網。（2 分）",
+          "questionTextEn": "A tutor browses a website on the Internet with a tablet computer. Explain how NAT allows all devices in the centre to share the same public IP address 203.0.113.45 to access the Internet. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "某星期六，接待處職員發現很多家長已經離開中心，但他們的手機仍然佔用 Melody-Guest 的 IP 位址。參考 DHCP 的運作，解釋原因。（2 分）",
+          "questionTextEn": "On a Saturday, the receptionist finds that many parents have already left the centre, but their mobile phones are still occupying IP addresses of Melody-Guest. With reference to how DHCP works, explain why. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "d(i)",
+          "questionTextZh": "假設該星期六 09:00、10:00、11:00……每個整點都有 14 部從未連接過的家長手機同時向 Melody-Guest 要求 IP 位址。每部手機只連接一次，在中心逗留不多於 1 小時，離開時不會通知路由器釋放位址；路由器只會分配未被租用的位址，而當天 09:00 前位址池內的所有位址均未被租用。\n計算在 12:00 要求 IP 位址的 14 部手機中，有多少部未能取得 IP 位址。列出計算步驟。（2 分）",
+          "questionTextEn": "Assume that on that Saturday, at 09:00, 10:00, 11:00, … (every o'clock), 14 parents' mobile phones that have never connected before request IP addresses from Melody-Guest at the same time. Each phone connects only once, stays in the centre for not more than 1 hour, and does not tell the router to release its address when leaving. The router assigns only addresses that are not leased, and no address in the pool is leased before 09:00 on that day.\nCalculate how many of the 14 phones requesting IP addresses at 12:00 cannot obtain an IP address. Show your working. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "d(ii)",
+          "questionTextZh": "職員把租約時間改為 2 小時，其他情況不變。解釋 Melody-Guest 是否仍會出現手機未能取得 IP 位址的情況。（2 分）",
+          "questionTextEn": "The receptionist changes the lease time to 2 hours, with everything else unchanged. Explain whether there will still be phones that cannot obtain an IP address from Melody-Guest. (2 marks)",
+          "totalMarks": 2
+        }
+      ],
+      "marks": 15,
+      "topicCode": "WA"
+    },
+    {
+      "questionNumber": 4,
+      "section": "B",
+      "categoryZh": "網絡應用程式開發",
+      "categoryEn": "Web Application Development",
+      "difficultyGrade": 5,
+      "figureSpecId": null,
+      "totalMarks": 15,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "翠峰苑管理處設立網上維修報告表格（圖 1）。住戶按「Submit」後，客戶端的 JavaScript 函數 validate() 先檢查輸入；表格提交後，伺服器端的 PHP 程式 submit.php 把報告加入 MySQL 數據庫表 REPAIR（表 1），新報告的 STATUS 為 'Pending'，維修完成後改為 'Done'。RID 由數據庫自動產生。\n輸入規則：\n• 電話：剛好 8 個字符，全部為數字 0 至 9，而第一個數字為 2、3、5、6、7 或 9。\n• 描述：10 至 200 個字符（包括 10 及 200）。\n• 樓層：1 至 30 的整數（包括 1 及 30）。\n表格的 HTML 如下：\n\n表 1：REPAIR 的部分記錄\nRID | BLOCK | FLOOR | UNIT | CAT | DESCR | PHONE | RDATE | STATUS\n1001 | B | 12 | C | W | Water pipe leaking under sink | 91234567 | 2025-11-20 | Done\n1002 | A | 3 | F | D | Main door lock is broken | 62345678 | 2025-11-24 | Pending\n1003 | B | 12 | C | W | Toilet flush not working | 91234567 | 2025-11-27 | Pending\n1004 | D | 28 | A | P | Corridor light not on | 53456789 | 2025-11-28 | Pending\n\n<form name=\"rf\" action=\"submit.php\" method=\"post\" onsubmit=\"return validate()\">\n  Block: <select name=\"block\">\n           <option value=\"A\">A</option> <option value=\"B\">B</option>\n           <option value=\"C\">C</option> <option value=\"D\">D</option>\n         </select>\n  Floor: <input type=\"text\" name=\"floor\" id=\"floor\">\n  Unit:  <input type=\"text\" name=\"unit\" id=\"unit\" maxlength=\"1\">\n  Category:\n    <input type=\"radio\" name=\"cat\" value=\"W\"> Water / Electricity\n    <input type=\"radio\" name=\"cat\" value=\"D\"> Door / Window\n    <input type=\"radio\" name=\"cat\" value=\"P\"> Public Area\n  Description: <textarea name=\"descr\" id=\"descr\"></textarea>\n  Phone: <input type=\"text\" name=\"phone\" id=\"phone\">\n  <input type=\"submit\" value=\"Submit\">\n</form>\n\n（圖 1：網上維修報告表格：見題目圖）\n解釋為何管理處除了在客戶端以 JavaScript 檢查輸入外，仍要在伺服器端以 PHP 再次檢查。（2 分）",
+          "questionTextEn": "The management office of Tsui Fung Court sets up an online repair report form (Figure 1). When a resident clicks 'Submit', the client-side JavaScript function validate() checks the input first; after the form is submitted, the server-side PHP program submit.php adds the report to the MySQL database table REPAIR (Table 1). The STATUS of a new report is 'Pending', and it is changed to 'Done' after the repair is completed. RID is generated automatically by the database.\nInput rules:\n• Phone: exactly 8 characters, all digits 0 to 9, and the first digit is 2, 3, 5, 6, 7 or 9.\n• Description: 10 to 200 characters (10 and 200 inclusive).\n• Floor: an integer from 1 to 30 (1 and 30 inclusive).\nThe HTML of the form is as follows:\n\nTable 1: Some records of REPAIR\nRID | BLOCK | FLOOR | UNIT | CAT | DESCR | PHONE | RDATE | STATUS\n1001 | B | 12 | C | W | Water pipe leaking under sink | 91234567 | 2025-11-20 | Done\n1002 | A | 3 | F | D | Main door lock is broken | 62345678 | 2025-11-24 | Pending\n1003 | B | 12 | C | W | Toilet flush not working | 91234567 | 2025-11-27 | Pending\n1004 | D | 28 | A | P | Corridor light not on | 53456789 | 2025-11-28 | Pending\n\n<form name=\"rf\" action=\"submit.php\" method=\"post\" onsubmit=\"return validate()\">\n  Block: <select name=\"block\">\n           <option value=\"A\">A</option> <option value=\"B\">B</option>\n           <option value=\"C\">C</option> <option value=\"D\">D</option>\n         </select>\n  Floor: <input type=\"text\" name=\"floor\" id=\"floor\">\n  Unit:  <input type=\"text\" name=\"unit\" id=\"unit\" maxlength=\"1\">\n  Category:\n    <input type=\"radio\" name=\"cat\" value=\"W\"> Water / Electricity\n    <input type=\"radio\" name=\"cat\" value=\"D\"> Door / Window\n    <input type=\"radio\" name=\"cat\" value=\"P\"> Public Area\n  Description: <textarea name=\"descr\" id=\"descr\"></textarea>\n  Phone: <input type=\"text\" name=\"phone\" id=\"phone\">\n  <input type=\"submit\" value=\"Submit\">\n</form>\n\n(Figure 1: Online repair report form: see the question image)\nExplain why the management office checks the input again on the server side with PHP, in addition to checking it on the client side with JavaScript. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "函數 validate() 如下：\n完成 ______(1)______ 及 ______(2)______。（2 分）",
+          "questionTextEn": "The function validate() is as follows:\nComplete ______(1)______ and ______(2)______. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "住戶輸入以下兩組數據後按「Submit」。寫出每組數據的結果（顯示的訊息，或表格會被提交）。\n第一組：電話 61234567，描述 Leaking，樓層 0\n第二組：電話 28765432，描述 Window glass cracked，樓層 30（2 分）",
+          "questionTextEn": "A resident enters each of the following two sets of data and clicks 'Submit'. Write down the result of each set (the message shown, or that the form is submitted).\nSet 1: Phone 61234567, Description Leaking, Floor 0\nSet 2: Phone 28765432, Description Window glass cracked, Floor 30 (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "建議以另一種表格控制項輸入樓層，以減少輸入錯誤。（1 分）",
+          "questionTextEn": "Suggest another form control for entering the floor, so as to reduce input errors. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "submit.php 如下：\n表格使用 method=\"post\"。比較使用 POST 與 GET 傳送這表格數據的分別，並說明哪一種較合適。（2 分）",
+          "questionTextEn": "submit.php is as follows:\nThe form uses method=\"post\". Compare sending the data of this form with POST and with GET, and state which one is more suitable. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "完成 ______(3)______、______(4)______ 及 ______(5)______，其中 ______(4)______ 用以檢查維修類別 $cat 是否有效。（3 分）",
+          "questionTextEn": "Complete ______(3)______, ______(4)______ and ______(5)______, where ______(4)______ checks whether the repair category $cat is valid. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "d(i)",
+          "questionTextZh": "舊版本的 submit.php 以下列語句加入報告：\n解釋這寫法的保安問題，並以一個「描述」的輸入作例子說明。（2 分）",
+          "questionTextEn": "An old version of submit.php added a report with the following statements:\nExplain the security problem of this method, using an input of 'Description' as an example. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "d(ii)",
+          "questionTextZh": "管理處職員的網頁會顯示所有報告的描述，並在輸出前使用 PHP 函數 htmlspecialchars()。解釋原因。（1 分）",
+          "questionTextEn": "The staff web page of the management office shows the descriptions of all reports, and uses the PHP function htmlspecialchars() before output. Explain why. (1 mark)",
+          "totalMarks": 1
+        }
+      ],
+      "marks": 15,
+      "topicCode": "WA",
+      "codeLang": "html",
+      "imagePages": [
+        "p1q4_1.png",
+        "p1q4_2.png",
+        "p1q4_3.png",
+        "p1q4_4.png"
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "section": "C",
+      "categoryZh": "算法與程式編寫",
+      "categoryEn": "Algorithm and Programming",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 15,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "豐記麵家的廚房以環形隊列記錄待處理的訂單編號。隊列儲存在陣列 Q[0..5]（下標由 0 開始），並使用全程變量 H（隊首訂單的下標）及 N（隊列內訂單的數目）。子程式 Join、Serve 及 Cancel 如下（左方數字為行號）。\nA mod B 表示 A 除以 B 的餘數。在「設 j 由 a 至 b 執行」中，若 a 大於 b，循環內的語句不會執行。\n\n表 1：陣列 Q 的內容（H = 4，N = 3）\nIndex | 0 | 1 | 2 | 3 | 4 | 5\nQ | 33 | 27 | 28 | 30 | 31 | 32\n\n表 2：陣列 Q 的內容（H = 4，N = 4）\nIndex | 0 | 1 | 2 | 3 | 4 | 5\nQ | 43 | 44 | 39 | 40 | 41 | 42\n\n// 全程變量：陣列 Q[0..5]（下標由 0 開始）、H、N\n子程式 Join(x)\n 1   如果 N = 6 則\n 2       傳回 假\n 3   Q[(H + N) mod 6] ← x\n 4   N ← N + 1\n 5   傳回 真\n\n子程式 Serve()\n 6   如果 N = 0 則\n 7       傳回 −1\n 8   x ← Q[H]\n 9   H ← (H + 1) mod 6\n10   N ← N − 1\n11   傳回 x\n\n子程式 Cancel(x)\n12   k ← 0\n13   當 (k < N) 且 (Q[(H + k) mod 6] ≠ x) 執行\n14       k ← k + 1\n15   如果 k = N 則\n16       傳回 假\n17   設 j 由 k 至 N − 2 執行\n18       Q[(H + j) mod 6] ← Q[(H + j + 1) mod 6]\n19   N ← N − 1\n20   傳回 真\n陣列 Q 的內容如表 1 所示，H = 4，N = 3。\n執行 Join(34)。寫出 34 會儲存在 Q 的哪一個下標。（1 分）",
+          "questionTextEn": "The kitchen of Fung Kee Noodle Shop uses a circular queue to keep the numbers of the orders waiting to be prepared. The queue is stored in the array Q[0..5] (index starts from 0), with the global variables H (index of the order at the front) and N (number of orders in the queue). The subprograms Join, Serve and Cancel are shown below (the numbers on the left are line numbers).\nA mod B gives the remainder of A divided by B. In 'for j from a to b do', the statements in the loop are not executed if a is greater than b.\n\nTable 1: Contents of array Q (H = 4, N = 3)\nIndex | 0 | 1 | 2 | 3 | 4 | 5\nQ | 33 | 27 | 28 | 30 | 31 | 32\n\nTable 2: Contents of array Q (H = 4, N = 4)\nIndex | 0 | 1 | 2 | 3 | 4 | 5\nQ | 43 | 44 | 39 | 40 | 41 | 42\n\n// Global variables: array Q[0..5] (index starts from 0), H, N\nsubprogram Join(x)\n 1   if N = 6 then\n 2       return FALSE\n 3   Q[(H + N) mod 6] ← x\n 4   N ← N + 1\n 5   return TRUE\n\nsubprogram Serve()\n 6   if N = 0 then\n 7       return −1\n 8   x ← Q[H]\n 9   H ← (H + 1) mod 6\n10   N ← N − 1\n11   return x\n\nsubprogram Cancel(x)\n12   k ← 0\n13   while (k < N) AND (Q[(H + k) mod 6] ≠ x) do\n14       k ← k + 1\n15   if k = N then\n16       return FALSE\n17   for j from k to N − 2 do\n18       Q[(H + j) mod 6] ← Q[(H + j + 1) mod 6]\n19   N ← N − 1\n20   return TRUE\nThe contents of array Q are shown in Table 1, with H = 4 and N = 3.\nJoin(34) is executed. State the index of Q at which 34 is stored. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "接着執行 Serve() 兩次。寫出兩次傳回的值，以及 H 和 N 的最終值。（2 分）",
+          "questionTextEn": "Serve() is then executed twice. State the two values returned, and the final values of H and N. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(iii)",
+          "questionTextZh": "設隊列內有 N 張訂單（N ≥ 1）。寫出執行一次 Cancel(x) 時，行號 18 的語句最多會執行多少次（以 N 表示），並說明 x 在隊列中甚麼位置時會出現這個情況。（2 分）",
+          "questionTextEn": "Suppose there are N orders in the queue (N ≥ 1). State the maximum number of times the statement at line 18 is executed in one execution of Cancel(x) (in terms of N), and state where x is in the queue when this happens. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "完成 (a)(ii) 後，Q[4] 仍然儲存 31。解釋為何這不會影響隊列。（1 分）",
+          "questionTextEn": "After (a)(ii), Q[4] still stores 31. Explain why this does not affect the queue. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "另一個版本不使用 N，改用變量 R 記錄下一個空位的下標，並以 H = R 表示隊列是空的。解釋為何這個版本的陣列 Q[0..5] 最多只可儲存 5 張訂單。（2 分）",
+          "questionTextEn": "Another version does not use N. Instead, a variable R stores the index of the next empty position, and H = R means the queue is empty. Explain why the array Q[0..5] of this version can store at most 5 orders. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "陣列 Q 的內容改為如表 2 所示，H = 4，N = 4。\n執行 Cancel(42)。寫出 Q[0] 至 Q[5] 的最終內容及 N 的最終值。（2 分）",
+          "questionTextEn": "The contents of array Q are now as shown in Table 2, with H = 4 and N = 4.\nCancel(42) is executed. Write down the final contents of Q[0] to Q[5] and the final value of N. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "若在表 2 的狀態下改為執行 Cancel(44)，寫出行號 18 的語句會執行多少次，並解釋為何結果仍然正確。（2 分）",
+          "questionTextEn": "If Cancel(44) is executed instead, starting from the state in Table 2, state how many times the statement at line 18 is executed, and explain why the result is still correct. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(iii)",
+          "questionTextZh": "以表 2 的狀態及 Cancel(40) 為例，解釋為何行號 13 的條件要包括 (k < N)。（1 分）",
+          "questionTextEn": "Using the state in Table 2 and Cancel(40) as an example, explain why the condition at line 13 includes (k < N). (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "c(iv)",
+          "questionTextZh": "廚房希望 VIP 訂單可以優先處理。建議如何修改設計，使 Serve() 先取出 VIP 訂單，而同類訂單仍按先到先得的次序處理。（2 分）",
+          "questionTextEn": "The kitchen wants VIP orders to be handled first. Suggest how to modify the design so that Serve() takes out VIP orders first, while orders of the same type are still handled first-come-first-served. (2 marks)",
+          "totalMarks": 2
+        }
+      ],
+      "marks": 15,
+      "topicCode": "AP",
+      "codeLang": "pseudo"
+    },
+    {
+      "questionNumber": 6,
+      "section": "C",
+      "categoryZh": "算法與程式編寫",
+      "categoryEn": "Algorithm and Programming",
+      "difficultyGrade": 5,
+      "figureSpecId": null,
+      "totalMarks": 15,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "海明書院在天台安裝了太陽能板，系統每小時記錄一次發電量（單位：千瓦時，均為非負整數），儲存在 Python 列表 P 中（下標由 0 開始），P 的長度為 n。學校想找出連續 k 小時總發電量最高的時段，其中 1 ≤ k ≤ n。\n表 1 是一個例子：當 k = 3 時，由下標 2 開始的時段的總發電量為 7 + 5 + 4 = 16。\n若以 C++ 或 Pascal 作答，可把 P 視為陣列（下標由 0 開始），並另加參數 n 表示其長度。\n\n表 1：列表 P 的例子\nIndex | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8\nP[i] | 3 | 0 | 7 | 5 | 4 | 8 | 6 | 1 | 11\n編寫函數 max_window(P, k)，以兩層循環計算每個連續 k 小時時段的總發電量，並傳回最高的總發電量。可用 Python、C++ 或 Pascal 作答。（3 分）",
+          "questionTextEn": "Hoi Ming College has installed solar panels on the rooftop. The system records the power generated once every hour (unit: kWh, all non-negative integers) and stores the readings in a Python list P (index starts from 0). The length of P is n. The school wants to find the period of k consecutive hours with the highest total power generated, where 1 ≤ k ≤ n.\nTable 1 is an example: when k = 3, the total power of the period starting from index 2 is 7 + 5 + 4 = 16.\nIf you answer in C++ or Pascal, you may treat P as an array (index starts from 0) and add a parameter n for its length.\n\nTable 1: An example of list P\nIndex | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8\nP[i] | 3 | 0 | 7 | 5 | 4 | 8 | 6 | 1 | 11\nWrite a function max_window(P, k) that uses two levels of loops to calculate the total power of every period of k consecutive hours, and returns the highest total. You may use Python, C++ or Pascal. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "較有效率的方法是先計算由下標 0 開始的時段總和，然後每次把時段向右移一小時：減去離開時段的讀數，再加上進入時段的讀數。編寫函數 max_window_fast(P, k) 以此方法傳回最高的總發電量。可用 Python、C++ 或 Pascal 作答。（3 分）",
+          "questionTextEn": "A more efficient method first calculates the total of the period starting from index 0, then moves the period one hour to the right each time: subtract the reading leaving the period and add the reading entering the period. Write a function max_window_fast(P, k) that uses this method to return the highest total. You may use Python, C++ or Pascal. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "編寫函數 best_start(P, k)，以 (a)(ii) 的方法找出總發電量最高的時段，並傳回其起始下標；若多於一個時段的總發電量同為最高，傳回最小的起始下標。可用 Python、C++ 或 Pascal 作答。（2 分）",
+          "questionTextEn": "Write a function best_start(P, k) that uses the method in (a)(ii) to find the period with the highest total power and returns its starting index; if more than one period has the same highest total, return the smallest starting index. You may use Python, C++ or Pascal. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "設 P 為表 1 的列表，k = 3。\n寫出 max_window_fast(P, k) 的傳回值。（1 分）",
+          "questionTextEn": "Let P be the list in Table 1 and k = 3.\nState the value returned by max_window_fast(P, k). (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "寫出 best_start(P, k) 的傳回值。（1 分）",
+          "questionTextEn": "State the value returned by best_start(P, k). (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "d(i)",
+          "questionTextZh": "解釋為何 max_window_fast 每次移動時段後，只用一次減法及一次加法所得的總和仍然正確。（1 分）",
+          "questionTextEn": "Explain why the total obtained in max_window_fast with only one subtraction and one addition after each move of the period is still correct. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "d(ii)",
+          "questionTextZh": "系統故障時，該小時的讀數會記錄為 −1。學校要求包含 −1 的時段不參與比較。建議如何修改 max_window_fast，使每次移動時段仍然只需固定數目的步驟。（2 分）",
+          "questionTextEn": "When the system fails, the reading of that hour is recorded as −1. The school requires that periods containing −1 are not compared. Suggest how to modify max_window_fast so that each move of the period still needs a fixed number of steps only. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "e",
+          "questionTextZh": "設 n = 8760（一年的小時數）及 k = 24。計算一個時段的總和時，k 個讀數需要 k − 1 次加法；在 max_window_fast 中，每次移動時段需要一次減法及一次加法。分別計算 max_window 及 max_window_fast 計算所有時段的總和所需的加法及減法總次數。（2 分）",
+          "questionTextEn": "Let n = 8760 (the number of hours in a year) and k = 24. Calculating the total of one period of k readings needs k − 1 additions; in max_window_fast, each move of the period needs one subtraction and one addition. Calculate the total numbers of additions and subtractions needed by max_window and by max_window_fast to obtain the totals of all the periods. (2 marks)",
+          "totalMarks": 2
+        }
+      ],
+      "marks": 15,
+      "topicCode": "AP",
+      "imagePages": [
+        "p1q6_1.png",
+        "p1q6_2.png"
+      ]
+    }
+  ],
+  "subjectCode": "ict",
+  "paperNo": 2,
+  "sectionMarks": {
+    "A": 30,
+    "B": 30,
+    "C": 30
+  },
+  "chooseRule": {
+    "sections": 2
+  },
+  "answerRuleZh": "選答 A、B、C 其中兩部分，並須回答所選部分的全部試題。",
+  "answerRuleEn": "Attempt ALL questions in any TWO sections.",
+  "sectionNames": {
+    "A": [
+      "數據庫",
+      "Databases"
+    ],
+    "B": [
+      "網絡應用程式開發",
+      "Web Application Development"
+    ],
+    "C": [
+      "算法與程式編寫",
+      "Algorithm and Programming"
+    ]
+  },
+  "referenceList": [
+    {
+      "titleZh": "SQL 指令及函數（建基於 SQL-92 標準）",
+      "titleEn": "SQL commands and functions (based on the SQL-92 standard)",
+      "items": [
+        {
+          "zh": "SELECT [DISTINCT] … FROM … WHERE …",
+          "en": "SELECT [DISTINCT] … FROM … WHERE …"
+        },
+        {
+          "zh": "GROUP BY … HAVING …",
+          "en": "GROUP BY … HAVING …"
+        },
+        {
+          "zh": "ORDER BY … [ASC | DESC]",
+          "en": "ORDER BY … [ASC | DESC]"
+        },
+        {
+          "zh": "… [INNER] JOIN … ON …",
+          "en": "… [INNER] JOIN … ON …"
+        },
+        {
+          "zh": "… LEFT [OUTER] JOIN … ON …",
+          "en": "… LEFT [OUTER] JOIN … ON …"
+        },
+        {
+          "zh": "… RIGHT [OUTER] JOIN … ON …",
+          "en": "… RIGHT [OUTER] JOIN … ON …"
+        },
+        {
+          "zh": "INSERT INTO … VALUES (…)",
+          "en": "INSERT INTO … VALUES (…)"
+        },
+        {
+          "zh": "INSERT INTO … SELECT …",
+          "en": "INSERT INTO … SELECT …"
+        },
+        {
+          "zh": "UPDATE … SET … WHERE …",
+          "en": "UPDATE … SET … WHERE …"
+        },
+        {
+          "zh": "DELETE FROM … WHERE …",
+          "en": "DELETE FROM … WHERE …"
+        },
+        {
+          "zh": "CREATE TABLE … (…, PRIMARY KEY (…), FOREIGN KEY (…) REFERENCES …)",
+          "en": "CREATE TABLE … (…, PRIMARY KEY (…), FOREIGN KEY (…) REFERENCES …)"
+        },
+        {
+          "zh": "ALTER TABLE … ADD …",
+          "en": "ALTER TABLE … ADD …"
+        },
+        {
+          "zh": "DROP TABLE …",
+          "en": "DROP TABLE …"
+        },
+        {
+          "zh": "CREATE VIEW … [(…)] AS SELECT …",
+          "en": "CREATE VIEW … [(…)] AS SELECT …"
+        },
+        {
+          "zh": "DROP VIEW …",
+          "en": "DROP VIEW …"
+        },
+        {
+          "zh": "AND, OR, NOT, IN, NOT IN, EXISTS, NOT EXISTS, BETWEEN … AND …, LIKE, IS NULL, IS NOT NULL",
+          "en": "AND, OR, NOT, IN, NOT IN, EXISTS, NOT EXISTS, BETWEEN … AND …, LIKE, IS NULL, IS NOT NULL"
+        },
+        {
+          "zh": "UNION, INTERSECT, EXCEPT",
+          "en": "UNION, INTERSECT, EXCEPT"
+        },
+        {
+          "zh": "COUNT( ), SUM( ), AVG( ), MAX( ), MIN( )",
+          "en": "COUNT( ), SUM( ), AVG( ), MAX( ), MIN( )"
+        },
+        {
+          "zh": "UPPER( ), LOWER( ), SUBSTRING(… FROM … FOR …), TRIM( ), CHAR_LENGTH( )",
+          "en": "UPPER( ), LOWER( ), SUBSTRING(… FROM … FOR …), TRIM( ), CHAR_LENGTH( )"
+        },
+        {
+          "zh": "CURRENT_DATE",
+          "en": "CURRENT_DATE"
+        }
+      ]
+    },
+    {
+      "titleZh": "實體關係圖符號",
+      "titleEn": "Symbols of entity-relationship diagrams",
+      "items": [
+        {
+          "zh": "長方形：實體",
+          "en": "Rectangle: entity"
+        },
+        {
+          "zh": "菱形：關係",
+          "en": "Diamond: relationship"
+        },
+        {
+          "zh": "橢圓形：屬性；主要屬性加底線",
+          "en": "Ellipse: attribute; key attribute underlined"
+        },
+        {
+          "zh": "連線旁寫 1、M 或 N：最大基數（一對一、一對多、多對多）",
+          "en": "1, M or N beside a line: maximum cardinality (one-to-one, one-to-many, many-to-many)"
+        },
+        {
+          "zh": "參與限制：在強制參與一面用「|」；在選擇性參與一面用「O」",
+          "en": "Participation constraints: use | on the mandatory side; use O on the optional side"
+        }
+      ]
+    }
+  ]
+}

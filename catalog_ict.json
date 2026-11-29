@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "baseUrl": "https://cdn.jsdelivr.net/gh/pawcty-commits/ddd_pdfs@main",
+  "papers": [
+    {
+      "id": "setict261202_p1_mc",
+      "title": "今日試卷",
+      "subject": "資訊及通訊科技 / ICT",
+      "subjectCode": "ict",
+      "paperNo": 1,
+      "part": "A",
+      "type": "mc",
+      "examDate": "2026-12-02",
+      "timedExam": true,
+      "source": "both",
+      "durationMinutes": 120,
+      "examStartTime": "08:30",
+      "examEndTime": "10:30",
+      "jsonPath": "setict261202/p1_mc/questions.json",
+      "imageBaseUrl": "setict261202/p1_mc",
+      "solutionUrl": "setict261202/p1/markingscheme_{lang}.pdf",
+      "pdfUrl": "setict261202/p1/paper_{lang}.pdf"
+    },
+    {
+      "id": "setict261202_p1_sq",
+      "title": "今日試卷",
+      "subject": "資訊及通訊科技 / ICT",
+      "subjectCode": "ict",
+      "paperNo": 1,
+      "part": "B",
+      "type": "longQuestion",
+      "examDate": "2026-12-02",
+      "timedExam": true,
+      "source": "both",
+      "durationMinutes": 120,
+      "examStartTime": "08:30",
+      "examEndTime": "10:30",
+      "jsonPath": "setict261202/p1_sq/questions.json",
+      "imageBaseUrl": "setict261202/p1_sq",
+      "markingSchemeUrl": "setict261202/p1/markingscheme_{lang}.pdf",
+      "pdfUrl": "setict261202/p1/paper_{lang}.pdf"
+    },
+    {
+      "id": "setict261202_p2",
+      "title": "今日試卷",
+      "subject": "資訊及通訊科技 / ICT",
+      "subjectCode": "ict",
+      "paperNo": 2,
+      "type": "longQuestion",
+      "examDate": "2026-12-02",
+      "timedExam": true,
+      "source": "both",
+      "durationMinutes": 90,
+      "examStartTime": "11:15",
+      "examEndTime": "12:45",
+      "chooseSections": 2,
+      "jsonPath": "setict261202/p2/questions.json",
+      "imageBaseUrl": "setict261202/p2",
+      "markingSchemeUrl": "setict261202/p2/markingscheme_{lang}.pdf",
+      "pdfUrl": "setict261202/p2/paper_{lang}.pdf"
+    }
+  ]
+}

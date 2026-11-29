@@ -1,0 +1,55 @@
+{
+  "paperTitleZh": "物理 全新模擬卷 — 卷二 選修 C 能量和能源的使用（結構題）",
+  "paperTitle": "Physics Mock — Paper 2 Elective C (Structured)",
+  "durationMinutes": 60,
+  "totalMarks": 10,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "Elective C",
+      "categoryZh": "能量和能源的使用",
+      "categoryEn": "Energy and Use of Energy",
+      "difficultyGrade": "medium",
+      "figureSpecId": "F3-P2CSQ1",
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "一個課室裝有一部冷暖兩用的（可逆循環）熱泵冷氣機。圖 C 顯示其能源標籤上的部分資料。\n解釋在製熱模式下，為何機器送入室內的熱量可以多於它所消耗的電能。",
+          "questionTextEn": "A classroom is fitted with a reverse-cycle heat pump air-conditioner that can both cool and heat. Figure C shows part of the information on its energy label.\nExplain why, in heating mode, the heat delivered into the room can exceed the electrical energy consumed.",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "求製熱模式的性能系數（COP）。",
+          "questionTextEn": "Find the coefficient of performance (COP) in heating mode.",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "求機器的平均輸入功率。",
+          "questionTextEn": "Find the average input power of the unit.",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "在這 $3.0\\ \\text{h}$ 內，機器從課室抽走了 $5.4\\times10^{7}\\ \\text{J}$ 熱量。求這段時間的製冷 COP，並與標籤數據比較。",
+          "questionTextEn": "In these $3.0\\ \\text{h}$ the unit removes $5.4\\times10^{7}\\ \\text{J}$ of heat from the classroom. Find the cooling COP during this period and compare it with the label data.",
+          "totalMarks": 3
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "冬天某日課室需要 $2.0\\times10^{8}\\ \\text{J}$ 熱量。與使用效率為 $100\\%$ 的電暖爐比較，用這部熱泵（製熱模式）可節省多少電能（以 kWh 為單位）？",
+          "questionTextEn": "On a winter day the classroom needs $2.0\\times10^{8}\\ \\text{J}$ of heat. Compared with an electric heater of $100\\%$ efficiency, how much electrical energy (in kWh) is saved by using this heat pump in heating mode?",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "解釋為何在非常寒冷的日子，熱泵的製熱 COP 會下降。",
+          "questionTextEn": "Explain why the heating COP of the heat pump falls on very cold days.",
+          "totalMarks": 1
+        }
+      ]
+    }
+  ]
+}

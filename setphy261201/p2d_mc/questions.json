@@ -1,0 +1,114 @@
+[
+  {
+    "questionNumber": 1,
+    "section": "Elective D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "某人的遠點 X 在眼前 50 cm，近點 Y 在眼前 15 cm（見下圖，未按比例）。不計眼鏡與眼的距離。以下哪些描述正確？\n(1) 他須配戴焦強為 $-2.0\\ \\text{D}$ 的眼鏡，才能清楚看見遠處物體。\n(2) 戴上 (1) 的眼鏡後，他的近點會移到比 15 cm 更遠的位置。\n(3) 他的眼球晶狀體的會聚能力太弱。\nA person's far point X is 50 cm and near point Y is 15 cm in front of the eye (see the figure below, not to scale). Neglect the distance between the spectacles and the eye. Which of the following statements is/are correct?\n(1) He needs spectacles of power $-2.0\\ \\text{D}$ to see distant objects clearly.\n(2) With the spectacles in (1), his near point moves further than 15 cm away.\n(3) The converging power of his eye lens is too weak.",
+    "imageUrl": "q1.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (1) 及 (2)\n(1) and (2) only",
+      "C": "只有 (1) 及 (3)\n(1) and (3) only",
+      "D": "只有 (2) 及 (3)\n(2) and (3) only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 2,
+    "section": "Elective D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "以下哪些是使用內窺鏡檢查的限制或風險？\n(1) 只能看到器官內壁的表面，不能顯示表面以下的結構。\n(2) 病人須接受電離輻射。\n(3) 插入的管子有可能刺穿器官壁。\nWhich of the following are limitations or risks of examination with an endoscope?\n(1) It shows only the surface of the inner lining of an organ, not structures beneath the surface.\n(2) The patient receives ionizing radiation.\n(3) The inserted tube may perforate the wall of an organ.",
+    "imageUrl": "q2.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (2)\n(2) only",
+      "C": "只有 (1) 及 (3)\n(1) and (3) only",
+      "D": "只有 (2) 及 (3)\n(2) and (3) only"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 3,
+    "section": "Elective D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "下圖顯示一個超聲波 B 型掃描探頭 T 經一層凝膠 G 放在皮膚上，用以檢查器官 K。以下哪些描述正確？\n(1) 探頭內的壓電晶體既可發出超聲波，也可接收回波。\n(2) 使用較高頻率的超聲波可得較清晰的影像，但穿透深度較淺。\n(3) 使用凝膠 G 主要是因為它對超聲波的吸收比空氣少。\nThe figure below shows an ultrasound B-scan probe T placed on the skin over a layer of gel G to examine an organ K. Which of the following statements is/are correct?\n(1) The piezoelectric crystals in the probe can both emit ultrasound and receive echoes.\n(2) Higher-frequency ultrasound gives a sharper image but penetrates less deeply.\n(3) Gel G is used mainly because it absorbs less ultrasound than air.",
+    "imageUrl": "q3.png",
+    "options": {
+      "A": "只有 (1) 及 (2)\n(1) and (2) only",
+      "B": "只有 (1) 及 (3)\n(1) and (3) only",
+      "C": "只有 (2) 及 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 及 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 4,
+    "section": "Elective D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "進行腹部超聲波掃描時，腸道內的氣體常令其後方的器官無法顯像。主要原因是\nIn abdominal ultrasound scans, gas in the bowel often prevents organs behind it from being imaged. This is mainly because",
+    "imageUrl": "q4.png",
+    "options": {
+      "A": "氣體強烈吸收超聲波，令超聲波迅速衰減。\nthe gas strongly absorbs ultrasound, so it is rapidly attenuated.",
+      "B": "超聲波在氣體中的速率較快，回波太早返回。\nultrasound travels faster in gas, so echoes return too early.",
+      "C": "氣體在腸道內移動，令影像模糊。\nthe gas moves in the bowel and blurs the image.",
+      "D": "軟組織與氣體的聲阻抗相差極大，差不多所有超聲波都在分界面被反射。\nthe acoustic impedances of soft tissue and gas differ greatly, so almost all the ultrasound is reflected at the boundary."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 5,
+    "section": "Elective D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "下圖顯示一束單色 X 射線穿過某物質後，透射強度與入射強度之比 $I/I_0$ 隨物質厚度 $x$ 的變化。若 X 射線穿過 $12\\ \\text{mm}$ 厚的同一物質，$I/I_0$ 約是多少？\nThe graph below shows the ratio of transmitted to incident intensity $I/I_0$ of a monochromatic X-ray beam against the thickness $x$ of a material. If the X-rays pass through $12\\ \\text{mm}$ of the same material, what is $I/I_0$ approximately?",
+    "imageUrl": "q5.png",
+    "options": {
+      "A": "0.026",
+      "B": "0.064",
+      "C": "0.10",
+      "D": "0.16"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 6,
+    "section": "Elective D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "一幅 CT 影像覆蓋 $30.0\\ \\text{cm}\\times30.0\\ \\text{cm}$ 的正方形範圍，每個像素的面積為 $0.36\\ \\text{mm}^{2}$。整幅影像有多少個像素？\nA CT image covers a square region of $30.0\\ \\text{cm}\\times30.0\\ \\text{cm}$, and each pixel has an area of $0.36\\ \\text{mm}^{2}$. How many pixels are there in the whole image?",
+    "imageUrl": "q6.png",
+    "options": {
+      "A": "500",
+      "B": "833",
+      "C": "$2.50\\times10^{5}$",
+      "D": "$6.94\\times10^{5}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 7,
+    "section": "Elective D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "醫生想了解病人心肌各部分的血液供應是否正常，於是注射含放射性示蹤劑的藥物，並以伽馬照相機拍攝。與 CT 掃描比較，這方法的主要優點是\nA doctor wants to know whether different parts of a patient's heart muscle receive a normal blood supply, so a drug containing a radioactive tracer is injected and a gamma camera is used. Compared with a CT scan, the main advantage of this method is that",
+    "imageUrl": "q7.png",
+    "options": {
+      "A": "影像的空間分辨率較高。\nthe image has a higher spatial resolution.",
+      "B": "它能顯示組織的生理功能（例如示蹤劑的攝取情況）。\nit shows the physiological function of tissues (e.g. the uptake of the tracer).",
+      "C": "病人完全不會受到輻射。\nthe patient receives no radiation at all.",
+      "D": "它最適合顯示骨骼的細微結構。\nit is best for showing fine bone structure."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 8,
+    "section": "Elective D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "下列四種放射性核素中，哪一種最適合用作醫學造影的示蹤劑？\nP：只放出 α 粒子，半衰期 6 小時\nQ：只放出 γ 射線，半衰期 6 小時\nR：只放出 γ 射線，半衰期 30 年\nS：放出 β 粒子及 γ 射線，半衰期 8 日\nWhich of the following radionuclides is most suitable as a tracer for medical imaging?\nP: emits α particles only, half-life 6 hours\nQ: emits γ rays only, half-life 6 hours\nR: emits γ rays only, half-life 30 years\nS: emits β particles and γ rays, half-life 8 days",
+    "imageUrl": "q8.png",
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    },
+    "correctAnswer": "B"
+  }
+]

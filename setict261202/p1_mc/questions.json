@@ -1,0 +1,649 @@
+[
+  {
+    "questionNumber": 1,
+    "section": "A",
+    "category": "資訊處理/Information Processing",
+    "questionText": "以下有關 8 位元二進制補碼的陳述，哪些正確？\n\n(1) 1000 0000 的相反數（即乘以 −1 的結果）不能以 8 位元二進制補碼表示。\n(2) 計算 1111 1010 + 0000 0110 時會引致上溢錯誤。\n(3) 把 4 位元二進制補碼 1011 轉為 8 位元二進制補碼，結果是 1111 1011。\nWhich of the following statements about 8-bit two's complement are correct?\n\n(1) The negation (the result of multiplying by −1) of 1000 0000 cannot be represented in 8-bit two's complement.\n(2) Calculating 1111 1010 + 0000 0110 causes an overflow error.\n(3) Converting the 4-bit two's complement number 1011 to 8-bit two's complement gives 1111 1011.",
+    "imageUrl": "q1.png",
+    "options": {
+      "A": "只有 (1) 及 (2)\n(1) and (2) only",
+      "B": "只有 (1) 及 (3)\n(1) and (3) only",
+      "C": "只有 (2) 及 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 及 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "B",
+    "mcType": "statements",
+    "topicCode": "IP"
+  },
+  {
+    "questionNumber": 2,
+    "section": "A",
+    "category": "資訊處理/Information Processing",
+    "questionText": "某屋苑管理處要把設施維修記錄由試算表匯出，交給一間承辦商匯入其系統。管理處選用 CSV 格式而非 XLSX 格式。以下哪些是合理的原因？\n\n(1) CSV 是純文字格式，大部分軟件都能讀取。\n(2) CSV 能保留儲存格內的公式及格式。\n(3) CSV 能在同一檔案內保存多張工作紙。\nThe management office of a housing estate exports its facility repair records from a spreadsheet and sends them to a contractor, who will import them into its own system. The office chooses the CSV format instead of the XLSX format. Which of the following are reasonable reasons?\n\n(1) CSV is a plain text format which can be read by most software.\n(2) CSV keeps the formulas and formatting in the cells.\n(3) CSV can store several worksheets in one file.",
+    "imageUrl": "q2.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (1) 及 (2)\n(1) and (2) only",
+      "C": "只有 (1) 及 (3)\n(1) and (3) only",
+      "D": "(1)、(2) 及 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "A",
+    "mcType": "statements",
+    "topicCode": "IP"
+  },
+  {
+    "questionNumber": 3,
+    "section": "A",
+    "category": "資訊處理/Information Processing",
+    "questionText": "某社區中心舉辦陶藝班，總開支為 $18,000。陳主任想找出每位學員的收費須定為多少，總收入才剛好等於總開支。試算表內已有公式計算總收入。她應使用以下哪項功能？\nA community centre runs a pottery class with a total expenditure of $18,000. Ms Chan wants to find the fee per participant needed so that the total income exactly equals the total expenditure. A formula in the spreadsheet already calculates the total income. Which of the following features should she use?",
+    "imageUrl": "q3.png",
+    "options": {
+      "A": "樞紐分析表\nPivot table",
+      "B": "篩選\nFilter",
+      "C": "目標搜尋\nGoal seek",
+      "D": "排序\nSort"
+    },
+    "correctAnswer": "C",
+    "mcType": "single",
+    "topicCode": "IP"
+  },
+  {
+    "questionNumber": 4,
+    "section": "A",
+    "category": "資訊處理/Information Processing",
+    "questionText": "某純文字檔只包含字串「ICT考試2026」，即英文字母 ICT、2 個中文字及數字 2026（不計檔頭及換行字符）。以下哪些陳述正確？\n\n(1) 若以大五碼儲存，檔案大小為 11 字節。\n(2) 大五碼以 3 個字節表示每個中文字。\n(3) 若改以 UTF-8 儲存，檔案會比以大五碼儲存時大。\nA plain text file contains only a string made up of the 3 English letters ICT, followed by 2 Chinese characters and then the 4 digits 2026 (ignoring any file header and newline characters). Which of the following statements are correct?\n\n(1) If it is stored in Big-5 code, the file size is 11 bytes.\n(2) Big-5 code uses 3 bytes to represent each Chinese character.\n(3) If it is stored in UTF-8 instead, the file will be larger than when it is stored in Big-5 code.",
+    "imageUrl": "q4.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (2) 及 (3)\n(2) and (3) only",
+      "C": "(1)、(2) 及 (3)\n(1), (2) and (3)",
+      "D": "只有 (1) 及 (3)\n(1) and (3) only"
+    },
+    "correctAnswer": "D",
+    "mcType": "statements",
+    "topicCode": "IP"
+  },
+  {
+    "questionNumber": 5,
+    "section": "A",
+    "category": "資訊處理/Information Processing",
+    "questionText": "以下哪類檔案在壓縮時必須使用無損壓縮？\nWhich of the following kinds of file must be compressed using lossless compression?",
+    "imageUrl": "q5.png",
+    "options": {
+      "A": "會計部的試算表檔\nA spreadsheet file of the accounts department",
+      "B": "網頁的背景相片\nA background photo of a web page",
+      "C": "網上電台的串流音樂\nStreaming music of an online radio station",
+      "D": "社交媒體上的短片\nA short clip on social media"
+    },
+    "correctAnswer": "A",
+    "mcType": "single",
+    "topicCode": "IP"
+  },
+  {
+    "questionNumber": 6,
+    "section": "A",
+    "category": "資訊處理/Information Processing",
+    "questionText": "某社區圖書館以數據庫表 LOAN 記錄借書資料，其中包括以下欄位：FINE（逾期罰款，例如 3.5）、RETURNED（是否已還書）及 ISBN（例如 978-988-12345-6-7）。以下哪些數據類型的選擇恰當？\n\n(1) 把 FINE 設為實數類型。\n(2) 把 RETURNED 設為布爾類型。\n(3) 把 ISBN 設為整數類型，以節省儲存空間。\nA community library uses a database table LOAN to store borrowing records. It includes the following fields: FINE (overdue fine, e.g. 3.5), RETURNED (whether the book has been returned) and ISBN (e.g. 978-988-12345-6-7). Which of the following choices of data type are appropriate?\n\n(1) Set FINE as real number type.\n(2) Set RETURNED as Boolean type.\n(3) Set ISBN as integer type to save storage space.",
+    "imageUrl": "q6.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (2) 及 (3)\n(2) and (3) only",
+      "C": "只有 (1) 及 (2)\n(1) and (2) only",
+      "D": "(1)、(2) 及 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "C",
+    "mcType": "statements",
+    "topicCode": "IP"
+  },
+  {
+    "questionNumber": 7,
+    "section": "A",
+    "category": "資訊處理/Information Processing",
+    "questionText": "某社區中心以數據庫表 ENROL 記錄會員報讀課程的資料（見下表）。執行以下 SQL 語句後，輸出是什麼？\n\n數據庫表 ENROL\nMID | COURSE | FEE\nM01 | YOG | 120\nM02 | CAL | 80\nM01 | CAL | 80\nM03 | YOG | 120\nM02 | PHO | 150\nM01 | PHO | 150\nM04 | CAL | 80\n\nSELECT COURSE, COUNT(*)\nFROM ENROL\nGROUP BY COURSE\nHAVING SUM(FEE) > 240;\nA community centre uses the database table ENROL (shown below) to record the courses that its members have enrolled in. What is the output after executing the following SQL statement?\n\nDatabase table ENROL\nMID | COURSE | FEE\nM01 | YOG | 120\nM02 | CAL | 80\nM01 | CAL | 80\nM03 | YOG | 120\nM02 | PHO | 150\nM01 | PHO | 150\nM04 | CAL | 80\n\nSELECT COURSE, COUNT(*)\nFROM ENROL\nGROUP BY COURSE\nHAVING SUM(FEE) > 240;",
+    "imageUrl": "q7.png",
+    "options": {
+      "A": "只有一行：CAL, 3\nOne row only: CAL, 3",
+      "B": "只有一行：PHO, 2\nOne row only: PHO, 2",
+      "C": "只有一行：PHO, 300\nOne row only: PHO, 300",
+      "D": "三行：YOG, 2；CAL, 3；PHO, 2\nThree rows: YOG, 2; CAL, 3; PHO, 2"
+    },
+    "correctAnswer": "B",
+    "mcType": "sql",
+    "topicCode": "IP",
+    "codeLang": "sql"
+  },
+  {
+    "questionNumber": 8,
+    "section": "A",
+    "category": "資訊處理/Information Processing",
+    "questionText": "某溫度記錄器內置 4 KB 記憶體，其中 96 字節用作儲存裝置設定，其餘空間用作儲存讀數記錄，每項記錄佔 12 字節。最多可儲存多少項記錄？\nA temperature logger has 4 KB of memory. 96 bytes are used to store the device settings and the remaining space is used to store reading records. Each record occupies 12 bytes. What is the maximum number of records that can be stored?",
+    "imageUrl": "q8.png",
+    "options": {
+      "A": "325",
+      "B": "341",
+      "C": "334",
+      "D": "333"
+    },
+    "correctAnswer": "D",
+    "mcType": "calc",
+    "topicCode": "IP"
+  },
+  {
+    "questionNumber": 9,
+    "section": "A",
+    "category": "資訊處理/Information Processing",
+    "questionText": "某系統傳送 8 位元數據，其中最左一個位元是奇偶檢驗位，並採用奇同位。以下哪一組已接收的數據必定在傳送時損壞？\nA system transmits 8-bit data. The leftmost bit is a parity bit and odd parity is used. Which of the following received data must have been corrupted during transmission?",
+    "imageUrl": "q9.png",
+    "options": {
+      "A": "1000 0000",
+      "B": "0110 1101",
+      "C": "0011 1100",
+      "D": "1101 0011"
+    },
+    "correctAnswer": "C",
+    "mcType": "calc",
+    "topicCode": "IP"
+  },
+  {
+    "questionNumber": 10,
+    "section": "A",
+    "category": "資訊處理/Information Processing",
+    "questionText": "某社區會堂設有網上租用申請表格。以下哪些屬於數據有效性檢驗？\n\n(1) 檢查聯絡電話是否由 8 個數字組成。\n(2) 職員把網上收到的申請逐項與申請人遞交的紙本表格核對。\n(3) 檢查租用日期不早於申請當日。\nA community hall provides an online form for venue booking applications. Which of the following are validity checks?\n\n(1) Checking whether the contact phone number consists of 8 digits.\n(2) A staff member compares each item of the online application with the paper form submitted by the applicant.\n(3) Checking that the booking date is not earlier than the date of application.",
+    "imageUrl": "q10.png",
+    "options": {
+      "A": "只有 (1) 及 (3)\n(1) and (3) only",
+      "B": "只有 (1) 及 (2)\n(1) and (2) only",
+      "C": "只有 (2) 及 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 及 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "A",
+    "mcType": "statements",
+    "topicCode": "IP"
+  },
+  {
+    "questionNumber": 11,
+    "section": "A",
+    "category": "資訊處理/Information Processing",
+    "questionText": "某水上樂園以 RFID 手帶代替紙本門票，手帶內置被動式 RFID 標籤。以下哪些陳述正確？\n\n(1) 閘機讀取手帶時，標籤毋須與讀取器保持直線視線。\n(2) 被動式 RFID 標籤需要內置電池才能傳送數據。\n(3) 一部讀取器可在短時間內讀取多條手帶的標籤。\nA water park uses RFID wristbands instead of paper tickets. Each wristband contains a passive RFID tag. Which of the following statements are correct?\n\n(1) When the gate reads a wristband, the tag does not need a direct line of sight to the reader.\n(2) A passive RFID tag needs a built-in battery to transmit data.\n(3) A reader can read the tags of many wristbands within a short time.",
+    "imageUrl": "q11.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (1) 及 (3)\n(1) and (3) only",
+      "C": "只有 (2) 及 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 及 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "B",
+    "mcType": "statements",
+    "topicCode": "IP"
+  },
+  {
+    "questionNumber": 12,
+    "section": "A",
+    "category": "電腦系統基礎/Computer System Fundamentals",
+    "questionText": "某建築師樓要購買電腦執行 3D 建模及渲染軟件。以下哪項規格最不重要？\nAn architecture firm wants to buy computers to run 3D modelling and rendering software. Which of the following specifications is the least important?",
+    "imageUrl": "q12.png",
+    "options": {
+      "A": "顯示卡記憶體大小\nSize of the graphics card memory",
+      "B": "RAM 容量\nRAM capacity",
+      "C": "CPU 核心數目\nNumber of CPU cores",
+      "D": "內置喇叭的輸出功率\nOutput power of the built-in speakers"
+    },
+    "correctAnswer": "D",
+    "mcType": "single",
+    "topicCode": "CS"
+  },
+  {
+    "questionNumber": 13,
+    "section": "A",
+    "category": "電腦系統基礎/Computer System Fundamentals",
+    "questionText": "在提取－譯碼－執行週期中，以下哪個寄存器用來暫存剛從主記憶體讀入，或即將寫入主記憶體的數據或指令？\nIn the fetch-decode-execute cycle, which of the following registers temporarily holds the data or instruction just read from main memory, or about to be written to main memory?",
+    "imageUrl": "q13.png",
+    "options": {
+      "A": "程式計數器\nProgram counter",
+      "B": "記憶體位址寄存器\nMemory address register",
+      "C": "記憶體數據寄存器\nMemory data register",
+      "D": "指令寄存器\nInstruction register"
+    },
+    "correctAnswer": "C",
+    "mcType": "single",
+    "topicCode": "CS"
+  },
+  {
+    "questionNumber": 14,
+    "section": "A",
+    "category": "電腦系統基礎/Computer System Fundamentals",
+    "questionText": "某統計程式運行時只會使用一個 CPU 核心。志強把電腦由「4 核心、3.0 GHz」換成「8 核心、3.0 GHz」，其他規格及每個核心的效能都相同。該程式的運行時間最可能會怎樣？\nA statistics program uses only one CPU core when it runs. Chi-keung replaces his computer with \"4 cores, 3.0 GHz\" by one with \"8 cores, 3.0 GHz\". All other specifications and the performance of each core are the same. What will most likely happen to the running time of the program?",
+    "imageUrl": "q14.png",
+    "options": {
+      "A": "大致不變\nIt remains roughly the same.",
+      "B": "約減半\nIt is roughly halved.",
+      "C": "約增加一倍\nIt roughly doubles.",
+      "D": "程式不能運行\nThe program cannot run."
+    },
+    "correctAnswer": "A",
+    "mcType": "single",
+    "topicCode": "CS"
+  },
+  {
+    "questionNumber": 15,
+    "section": "A",
+    "category": "電腦系統基礎/Computer System Fundamentals",
+    "questionText": "某連鎖書店各分店的銷售點終端機在每晚關門後，才把全日的銷售記錄一次過傳送至總部；總部然後在凌晨一次過更新所有存貨記錄。總部更新存貨記錄的方式屬於以下哪一種？\nThe point-of-sale terminals of each branch of a bookshop chain send all the sales records of the day to the head office in one go after closing every night. The head office then updates all the stock records in one go in the early morning. Which of the following best describes the way the head office updates the stock records?",
+    "imageUrl": "q15.png",
+    "options": {
+      "A": "實時處理\nReal-time processing",
+      "B": "成批工件處理\nBatch processing",
+      "C": "網上互動處理\nOnline interactive processing",
+      "D": "多用戶處理\nMulti-user processing"
+    },
+    "correctAnswer": "B",
+    "mcType": "single",
+    "topicCode": "CS"
+  },
+  {
+    "questionNumber": 16,
+    "section": "A",
+    "category": "電腦系統基礎/Computer System Fundamentals",
+    "questionText": "在一部典型的手提電腦中，以下各項按儲存容量由小至大排列，正確的次序是：\n\n(1) 快取記憶體\n(2) 寄存器\n(3) SSD\n(4) RAM\nIn a typical notebook computer, which of the following shows the items arranged in ascending order of storage capacity?\n\n(1) Cache memory\n(2) Registers\n(3) SSD\n(4) RAM",
+    "imageUrl": "q16.png",
+    "options": {
+      "A": "(1)、(2)、(4)、(3)\n(1), (2), (4), (3)",
+      "B": "(2)、(1)、(3)、(4)\n(2), (1), (3), (4)",
+      "C": "(1)、(4)、(2)、(3)\n(1), (4), (2), (3)",
+      "D": "(2)、(1)、(4)、(3)\n(2), (1), (4), (3)"
+    },
+    "correctAnswer": "D",
+    "mcType": "single",
+    "topicCode": "CS"
+  },
+  {
+    "questionNumber": 17,
+    "section": "A",
+    "category": "電腦系統基礎/Computer System Fundamentals",
+    "questionText": "以下哪些是操作系統的功能？\n\n(1) 當 RAM 不足時，把部分儲存裝置的空間用作虛擬記憶體。\n(2) 把程式的高級語言源碼編譯成機器碼。\n(3) 分配 CPU 時間給同時執行的多個程式。\nWhich of the following are functions of an operating system?\n\n(1) Using part of the storage device as virtual memory when RAM is insufficient.\n(2) Compiling the high-level language source code of a program into machine code.\n(3) Allocating CPU time to several programs that are running at the same time.",
+    "imageUrl": "q17.png",
+    "options": {
+      "A": "只有 (1) 及 (3)\n(1) and (3) only",
+      "B": "只有 (1) 及 (2)\n(1) and (2) only",
+      "C": "只有 (2) 及 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 及 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "A",
+    "mcType": "statements",
+    "topicCode": "CS"
+  },
+  {
+    "questionNumber": 18,
+    "section": "A",
+    "category": "電腦系統基礎/Computer System Fundamentals",
+    "questionText": "下表顯示三部手提電腦 P、Q、R 的規格。某攝影學會的會員經常同時開啟多個大型圖像檔進行編輯，舊電腦因 RAM 不足而經常變慢。單從規格考慮，哪部手提電腦最能改善這問題？\n\n手提電腦 P、Q、R 的規格\n規格 | P | Q | R\nCPU | 8 核心 3.2 GHz | 4 核心 2.4 GHz | 8 核心 2.6 GHz\nRAM | 8 GB | 16 GB | 32 GB\n儲存裝置 | 1 TB 硬碟 | 512 GB SSD | 1 TB SSD\n無線網絡 | 802.11ac | 802.11ax | 802.11ac\n重量 | 2.4 kg | 1.1 kg | 1.9 kg\nThe table below shows the specifications of three notebook computers P, Q and R. Members of a photography society often open several large image files at the same time for editing, and their old computers often slow down because of insufficient RAM. Considering only the specifications, which notebook computer can best solve this problem?\n\nSpecifications of notebook computers P, Q and R\nSpecification | P | Q | R\nCPU | 8-core 3.2 GHz | 4-core 2.4 GHz | 8-core 2.6 GHz\nRAM | 8 GB | 16 GB | 32 GB\nStorage | 1 TB hard disk | 512 GB SSD | 1 TB SSD\nWireless network | 802.11ac | 802.11ax | 802.11ac\nWeight | 2.4 kg | 1.1 kg | 1.9 kg",
+    "imageUrl": "q18.png",
+    "options": {
+      "A": "P，因為它的 CPU 時鐘頻率最高\nP, because its CPU has the highest clock rate",
+      "B": "Q，因為它使用 SSD，讀寫速度較快\nQ, because it uses an SSD, which reads and writes faster",
+      "C": "R，因為它的 RAM 最大\nR, because it has the most RAM",
+      "D": "P 和 R 的效果相同，因為兩者的 CPU 都有 8 個核心\nP and R are equally effective, because both CPUs have 8 cores"
+    },
+    "correctAnswer": "C",
+    "mcType": "table",
+    "topicCode": "CS"
+  },
+  {
+    "questionNumber": 19,
+    "section": "A",
+    "category": "電腦系統基礎/Computer System Fundamentals",
+    "questionText": "參考上題的規格表。以下哪項陳述正確？\n\n手提電腦 P、Q、R 的規格\n規格 | P | Q | R\nCPU | 8 核心 3.2 GHz | 4 核心 2.4 GHz | 8 核心 2.6 GHz\nRAM | 8 GB | 16 GB | 32 GB\n儲存裝置 | 1 TB 硬碟 | 512 GB SSD | 1 TB SSD\n無線網絡 | 802.11ac | 802.11ax | 802.11ac\n重量 | 2.4 kg | 1.1 kg | 1.9 kg\nRefer to the specification table in the previous question. Which of the following statements is correct?\n\nSpecifications of notebook computers P, Q and R\nSpecification | P | Q | R\nCPU | 8-core 3.2 GHz | 4-core 2.4 GHz | 8-core 2.6 GHz\nRAM | 8 GB | 16 GB | 32 GB\nStorage | 1 TB hard disk | 512 GB SSD | 1 TB SSD\nWireless network | 802.11ac | 802.11ax | 802.11ac\nWeight | 2.4 kg | 1.1 kg | 1.9 kg",
+    "imageUrl": "q19.png",
+    "options": {
+      "A": "P 開啟大型檔案的速度最快，因為它的時鐘頻率最高。\nP opens large files the fastest because it has the highest clock rate.",
+      "B": "Q 所支援的無線網絡標準，其理論最高數據傳輸率比 P 和 R 的高。\nThe theoretical maximum data transfer rate of the wireless network standard supported by Q is higher than that of P and R.",
+      "C": "R 的 RAM 較大，所以它每秒執行的指令數目必定比 P 的多。\nR has more RAM, so it must execute more instructions per second than P.",
+      "D": "Q 可儲存的檔案比 P 的多。\nQ can store more files than P."
+    },
+    "correctAnswer": "B",
+    "mcType": "table",
+    "topicCode": "CS"
+  },
+  {
+    "questionNumber": 20,
+    "section": "A",
+    "category": "互聯網及其應用/Internet and its Applications",
+    "questionText": "IPv6 位址 FD12:0003:0000:0000:0000:0000:0000:007C 可簡寫為 FD12:3::7C。簡寫中的「::」代表了多少個位元的 0？\nThe IPv6 address FD12:0003:0000:0000:0000:0000:0000:007C can be shortened to FD12:3::7C. How many bits of 0 are represented by \"::\" in the shortened form?",
+    "imageUrl": "q20.png",
+    "options": {
+      "A": "5",
+      "B": "20",
+      "C": "64",
+      "D": "80"
+    },
+    "correctAnswer": "D",
+    "mcType": "calc",
+    "topicCode": "IN"
+  },
+  {
+    "questionNumber": 21,
+    "section": "A",
+    "category": "互聯網及其應用/Internet and its Applications",
+    "questionText": "下圖顯示某小型辦公室的網絡。P 和 R 最可能是什麼裝置？\nThe figure below shows the network of a small office. What are P and R most likely to be?",
+    "imageUrl": "q21.png",
+    "options": {
+      "A": "P：路由器；R：無線網絡接達點\nP: router; R: wireless access point",
+      "B": "P：交換器；R：路由器\nP: switch; R: router",
+      "C": "P：無線網絡接達點；R：網絡界面卡\nP: wireless access point; R: network interface card",
+      "D": "P：路由器；R：數據機\nP: router; R: modem"
+    },
+    "correctAnswer": "A",
+    "mcType": "single",
+    "topicCode": "IN"
+  },
+  {
+    "questionNumber": 22,
+    "section": "A",
+    "category": "互聯網及其應用/Internet and its Applications",
+    "questionText": "何太為家中的無線路由器進行設定。以下哪些措施能提升家居無線網絡的保安？\n\n(1) 更改路由器預設的管理員密碼。\n(2) 啟用 WPA3 加密。\n(3) 把 SSID 改為自己住所的單位號碼，方便家人辨認。\nMrs Ho is setting up the wireless router at home. Which of the following measures can improve the security of her home wireless network?\n\n(1) Changing the default administrator password of the router.\n(2) Enabling WPA3 encryption.\n(3) Changing the SSID to her flat number so that her family can recognise it easily.",
+    "imageUrl": "q22.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (2) 及 (3)\n(2) and (3) only",
+      "C": "只有 (1) 及 (2)\n(1) and (2) only",
+      "D": "(1)、(2) 及 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "C",
+    "mcType": "statements",
+    "topicCode": "IN"
+  },
+  {
+    "questionNumber": 23,
+    "section": "A",
+    "category": "互聯網及其應用/Internet and its Applications",
+    "questionText": "家明的新手機連接家中的 Wi-Fi 後，自動取得 IP 位址 192.168.1.23。以下哪些陳述正確？\n\n(1) 這個 IP 位址很可能由路由器內的 DHCP 伺服器分配。\n(2) 192.168.1.23 是私有 IP 位址，不能在互聯網上直接被接達。\n(3) 手機的 MAC 位址亦是由 DHCP 伺服器分配的。\nAfter Ka-ming's new mobile phone connects to the Wi-Fi at home, it obtains the IP address 192.168.1.23 automatically. Which of the following statements are correct?\n\n(1) This IP address is most likely assigned by the DHCP server in the router.\n(2) 192.168.1.23 is a private IP address and cannot be reached directly on the Internet.\n(3) The MAC address of the phone is also assigned by the DHCP server.",
+    "imageUrl": "q23.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (1) 及 (2)\n(1) and (2) only",
+      "C": "只有 (2) 及 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 及 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "B",
+    "mcType": "statements",
+    "topicCode": "IN"
+  },
+  {
+    "questionNumber": 24,
+    "section": "A",
+    "category": "互聯網及其應用/Internet and its Applications",
+    "questionText": "某建築地盤的臨時辦公室只會使用 8 個月。承建商選用 5G 流動寬頻，而不鋪設光纖寬頻。以下哪些是合理的考慮？\n\n(1) 5G 流動寬頻安裝較快，毋須在地盤佈線。\n(2) 5G 流動寬頻的頻寬必定比光纖寬頻的高，而且較穩定。\n(3) 部分 5G 流動寬頻服務計劃設有數據用量上限。\nA temporary site office at a construction site will only be used for 8 months. The contractor chooses 5G mobile broadband instead of installing fibre broadband. Which of the following are reasonable considerations?\n\n(1) 5G mobile broadband can be set up more quickly without laying cables at the site.\n(2) 5G mobile broadband must have a higher bandwidth than fibre broadband, and is more stable.\n(3) Some 5G mobile broadband service plans have a data usage limit.",
+    "imageUrl": "q24.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (2)\n(2) only",
+      "C": "只有 (2) 及 (3)\n(2) and (3) only",
+      "D": "只有 (1) 及 (3)\n(1) and (3) only"
+    },
+    "correctAnswer": "D",
+    "mcType": "statements",
+    "topicCode": "IN"
+  },
+  {
+    "questionNumber": 25,
+    "section": "A",
+    "category": "互聯網及其應用/Internet and its Applications",
+    "questionText": "某網上商店的結帳頁面使用 HTTPS 傳送數據。以下哪些陳述正確？\n\n(1) 瀏覽器與網頁伺服器之間傳送的數據會被加密，即使被截取亦難以閱讀。\n(2) 瀏覽器會檢查網站的數碼證書，以確認該證書由受信任的核證機關簽發。\n(3) 使用 HTTPS 後，即使用戶的電腦已感染鍵盤記錄程式，輸入的信用卡號碼亦不會被盜取。\nThe checkout page of an online shop uses HTTPS to transmit data. Which of the following statements are correct?\n\n(1) Data transmitted between the browser and the web server are encrypted, so they are difficult to read even if intercepted.\n(2) The browser checks the digital certificate of the website to confirm that the certificate is issued by a trusted certification authority.\n(3) With HTTPS, the credit card number entered cannot be stolen even if the user's computer is infected with a keylogger.",
+    "imageUrl": "q25.png",
+    "options": {
+      "A": "只有 (1) 及 (2)\n(1) and (2) only",
+      "B": "只有 (1) 及 (3)\n(1) and (3) only",
+      "C": "只有 (2) 及 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 及 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "A",
+    "mcType": "statements",
+    "topicCode": "IN"
+  },
+  {
+    "questionNumber": 26,
+    "section": "A",
+    "category": "互聯網及其應用/Internet and its Applications",
+    "questionText": "以下哪項網上活動最受網絡延遲（而非頻寬）影響？\nWhich of the following online activities is affected most by network latency (rather than bandwidth)?",
+    "imageUrl": "q26.png",
+    "options": {
+      "A": "下載 2 GB 的軟件更新\nDownloading a 2 GB software update",
+      "B": "晚上把檔案備份至雲端\nBacking up files to the cloud at night",
+      "C": "參與網上即時對戰遊戲\nPlaying a real-time online battle game",
+      "D": "收看預錄的串流視像\nWatching a pre-recorded streaming video"
+    },
+    "correctAnswer": "C",
+    "mcType": "single",
+    "topicCode": "IN"
+  },
+  {
+    "questionNumber": 27,
+    "section": "A",
+    "category": "互聯網及其應用/Internet and its Applications",
+    "questionText": "陳先生以數碼簽署簽署一份電子合約，然後經電郵傳送給李小姐。以下哪些陳述正確？\n\n(1) 陳先生使用自己的私鑰產生數碼簽署。\n(2) 李小姐使用陳先生的公鑰驗證數碼簽署。\n(3) 數碼簽署能防止其他人閱讀合約的內容。\nMr Chan signs an electronic contract with a digital signature and then sends it to Miss Lee by e-mail. Which of the following statements are correct?\n\n(1) Mr Chan uses his own private key to create the digital signature.\n(2) Miss Lee uses Mr Chan's public key to verify the digital signature.\n(3) The digital signature prevents other people from reading the content of the contract.",
+    "imageUrl": "q27.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (2) 及 (3)\n(2) and (3) only",
+      "C": "(1)、(2) 及 (3)\n(1), (2) and (3)",
+      "D": "只有 (1) 及 (2)\n(1) and (2) only"
+    },
+    "correctAnswer": "D",
+    "mcType": "statements",
+    "topicCode": "IN"
+  },
+  {
+    "questionNumber": 28,
+    "section": "A",
+    "category": "計算思維與程式編寫/Computational Thinking and Programming",
+    "questionText": "以下 Python 函數本應計算列表 marks 中 50 分或以上的分數數目。以下哪些陳述正確？\n\ndef count_pass(marks):\n    c = 0\n    for i in range(1, len(marks)):\n        if marks[i] > 50:\n            c = c + 1\n    return c\n\n(1) count_pass([50, 60]) 傳回 1。\n(2) 以測試數據 [70, 30] 進行測試，可以找出這函數的所有錯誤。\n(3) 把 range(1, len(marks)) 改為 range(len(marks))，並把 > 改為 >= 後，函數便會正確。\nThe following Python function is supposed to count the number of marks in the list marks that are 50 or above. Which of the following statements are correct?\n\ndef count_pass(marks):\n    c = 0\n    for i in range(1, len(marks)):\n        if marks[i] > 50:\n            c = c + 1\n    return c\n\n(1) count_pass([50, 60]) returns 1.\n(2) Testing with the test data [70, 30] can find all the errors in this function.\n(3) After changing range(1, len(marks)) to range(len(marks)) and changing > to >=, the function will be correct.",
+    "imageUrl": "q28.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (1) 及 (3)\n(1) and (3) only",
+      "C": "只有 (2) 及 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 及 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "B",
+    "mcType": "statements",
+    "topicCode": "CT",
+    "codeLang": "python"
+  },
+  {
+    "questionNumber": 29,
+    "section": "A",
+    "category": "計算思維與程式編寫/Computational Thinking and Programming",
+    "questionText": "在某 Python 程式中，found 是布爾變量，i 和 n 是整數。以下哪些算式的值在任何情況下都與 not (found or i >= n) 相同？\n\nnot (found or i >= n)\n\n(1) (not found) and (i < n)\n(2) (not found) or (i < n)\n(3) not found and not (i >= n)\nIn a Python program, found is a Boolean variable, and i and n are integers. Which of the following expressions always have the same value as not (found or i >= n)?\n\nnot (found or i >= n)\n\n(1) (not found) and (i < n)\n(2) (not found) or (i < n)\n(3) not found and not (i >= n)",
+    "imageUrl": "q29.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (1) 及 (2)\n(1) and (2) only",
+      "C": "只有 (1) 及 (3)\n(1) and (3) only",
+      "D": "只有 (2) 及 (3)\n(2) and (3) only"
+    },
+    "correctAnswer": "C",
+    "mcType": "statements",
+    "topicCode": "CT",
+    "codeLang": "python"
+  },
+  {
+    "questionNumber": 30,
+    "section": "A",
+    "category": "計算思維與程式編寫/Computational Thinking and Programming",
+    "questionText": "執行以下 Python 程式後，輸出是什麼？\n\na = 4\nb = 9\na = b\nb = a\nc = a + 2 * b\nprint(c)\nWhat is the output after executing the following Python program?\n\na = 4\nb = 9\na = b\nb = a\nc = a + 2 * b\nprint(c)",
+    "imageUrl": "q30.png",
+    "options": {
+      "A": "27",
+      "B": "17",
+      "C": "22",
+      "D": "26"
+    },
+    "correctAnswer": "A",
+    "mcType": "trace",
+    "topicCode": "CT",
+    "codeLang": "python"
+  },
+  {
+    "questionNumber": 31,
+    "section": "A",
+    "category": "計算思維與程式編寫/Computational Thinking and Programming",
+    "questionText": "執行以下 Python 程式後，輸出是什麼？\n\nd = [7, 3, 9, 2, 5]\nfor i in range(len(d) - 1):\n    if d[i] > d[i + 1]:\n        d[i], d[i + 1] = d[i + 1], d[i]\nprint(d)\nWhat is the output after executing the following Python program?\n\nd = [7, 3, 9, 2, 5]\nfor i in range(len(d) - 1):\n    if d[i] > d[i + 1]:\n        d[i], d[i + 1] = d[i + 1], d[i]\nprint(d)",
+    "imageUrl": "q31.png",
+    "options": {
+      "A": "[2, 3, 5, 7, 9]",
+      "B": "[3, 2, 7, 5, 9]",
+      "C": "[3, 7, 9, 2, 5]",
+      "D": "[3, 7, 2, 5, 9]"
+    },
+    "correctAnswer": "D",
+    "mcType": "trace",
+    "topicCode": "CT",
+    "codeLang": "python"
+  },
+  {
+    "questionNumber": 32,
+    "section": "A",
+    "category": "計算思維與程式編寫/Computational Thinking and Programming",
+    "questionText": "執行以下算法後，輸出是什麼？\n\nn ← 6\nk ← 0\n重複\n    如果 n 除以 2 的餘數 = 0 則\n        n ← n / 2\n    否則\n        n ← 3 × n + 1\n    k ← k + 1\n直至 n = 1\n輸出 k\nWhat is the output after executing the following algorithm?\n\nn ← 6\nk ← 0\nREPEAT\n    IF remainder of (n / 2) = 0 THEN\n        n ← n / 2\n    ELSE\n        n ← 3 × n + 1\n    k ← k + 1\nUNTIL n = 1\nOUTPUT k",
+    "imageUrl": "q32.png",
+    "options": {
+      "A": "7",
+      "B": "8",
+      "C": "9",
+      "D": "16"
+    },
+    "correctAnswer": "B",
+    "mcType": "trace",
+    "topicCode": "CT",
+    "codeLang": "pseudo"
+  },
+  {
+    "questionNumber": 33,
+    "section": "A",
+    "category": "計算思維與程式編寫/Computational Thinking and Programming",
+    "questionText": "陣列 P 的下標由 1 開始。執行以下算法後，輸出是什麼？\n\nP[1] ← 3\n設 k 由 2 至 6 執行\n    P[k] ← 2 × P[k − 1] − k\n輸出 P[6]\nThe index of array P starts from 1. What is the output after executing the following algorithm?\n\nP[1] ← 3\nFOR k FROM 2 TO 6 DO\n    P[k] ← 2 × P[k − 1] − k\nOUTPUT P[6]",
+    "imageUrl": "q33.png",
+    "options": {
+      "A": "8",
+      "B": "7",
+      "C": "9",
+      "D": "14"
+    },
+    "correctAnswer": "A",
+    "mcType": "trace",
+    "topicCode": "CT",
+    "codeLang": "pseudo"
+  },
+  {
+    "questionNumber": 34,
+    "section": "A",
+    "category": "計算思維與程式編寫/Computational Thinking and Programming",
+    "questionText": "參考以下流程圖。輸出的 s 值是多少？\nRefer to the flowchart below. What is the value of s output?",
+    "imageUrl": "q34.png",
+    "options": {
+      "A": "3",
+      "B": "18",
+      "C": "12",
+      "D": "27"
+    },
+    "correctAnswer": "C",
+    "mcType": "trace",
+    "topicCode": "CT"
+  },
+  {
+    "questionNumber": 35,
+    "section": "A",
+    "category": "計算思維與程式編寫/Computational Thinking and Programming",
+    "questionText": "已知 x = 17、y = 5。以下哪個 Python 算式的值為 True？\nGiven that x = 17 and y = 5, which of the following Python expressions has the value True?",
+    "imageUrl": "q35.png",
+    "options": {
+      "A": "x / y == 3",
+      "B": "not (x > y)",
+      "C": "x % y > y",
+      "D": "x // y == 3 and x % y == 2"
+    },
+    "correctAnswer": "D",
+    "mcType": "calc",
+    "topicCode": "CT"
+  },
+  {
+    "questionNumber": 36,
+    "section": "A",
+    "category": "資訊及通訊科技對社會的影響/Social Implications of ICT",
+    "questionText": "某插畫師希望其他人可以免費轉載她在網上發布的作品，但轉載時必須註明作者，而且不可作商業用途。她最適合採用以下哪項做法？\nAn illustrator wants others to be able to share the works she publishes online free of charge, but they must credit her as the author and must not use the works for commercial purposes. Which of the following is the most suitable for her?",
+    "imageUrl": "q36.png",
+    "options": {
+      "A": "在作品加上數碼水印\nAdding a digital watermark to the works",
+      "B": "採用創作共用（姓名標示－非商業性）授權\nUsing a Creative Commons (Attribution-NonCommercial) licence",
+      "C": "把作品加密後才上載\nEncrypting the works before uploading them",
+      "D": "把作品宣布為公有領域\nDeclaring the works to be in the public domain"
+    },
+    "correctAnswer": "B",
+    "mcType": "single",
+    "topicCode": "SI"
+  },
+  {
+    "questionNumber": 37,
+    "section": "A",
+    "category": "資訊及通訊科技對社會的影響/Social Implications of ICT",
+    "questionText": "以下哪些措施有助收窄長者與其他市民之間的數碼隔閡？\n\n(1) 在社區中心為長者開辦智能手機應用程式課程。\n(2) 把政府服務的申請渠道全部改為只接受網上申請。\n(3) 鼓勵開發字體較大、操作簡單的應用程式。\nWhich of the following measures can help narrow the digital divide between the elderly and other citizens?\n\n(1) Running courses on smartphone apps for the elderly at community centres.\n(2) Changing all application channels for government services to accept online applications only.\n(3) Encouraging the development of apps with larger fonts and simple operation.",
+    "imageUrl": "q37.png",
+    "options": {
+      "A": "只有 (1) 及 (3)\n(1) and (3) only",
+      "B": "只有 (1) 及 (2)\n(1) and (2) only",
+      "C": "只有 (2) 及 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 及 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "A",
+    "mcType": "statements",
+    "topicCode": "SI"
+  },
+  {
+    "questionNumber": 38,
+    "section": "A",
+    "category": "資訊及通訊科技對社會的影響/Social Implications of ICT",
+    "questionText": "林太收到一則自稱來自銀行的短訊，要求她點擊短訊內的連結更新網上銀行資料。以下哪些做法恰當？\n\n(1) 致電銀行官方熱線核實短訊內容。\n(2) 點擊連結，若網址以 https 開頭便輸入資料。\n(3) 不點擊連結並刪除短訊。\nMrs Lam receives an SMS message claiming to be from her bank, asking her to click a link in the message to update her online banking information. Which of the following actions are appropriate?\n\n(1) Calling the official hotline of the bank to verify the message.\n(2) Clicking the link and entering the information if the web address starts with https.\n(3) Deleting the message without clicking the link.",
+    "imageUrl": "q38.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (2)\n(2) only",
+      "C": "(1)、(2) 及 (3)\n(1), (2) and (3)",
+      "D": "只有 (1) 及 (3)\n(1) and (3) only"
+    },
+    "correctAnswer": "D",
+    "mcType": "statements",
+    "topicCode": "SI"
+  },
+  {
+    "questionNumber": 39,
+    "section": "A",
+    "category": "資訊及通訊科技對社會的影響/Social Implications of ICT",
+    "questionText": "某中學容許學生使用生成式人工智能 (AI) 聊天機械人協助完成專題研習。以下哪些陳述正確？\n\n(1) 聊天機械人可能產生看似合理但實際錯誤的內容。\n(2) 把同學的個人資料輸入聊天機械人，可能涉及個人資料私隱問題。\n(3) 聊天機械人產生的內容必定沒有版權問題，可直接當作自己的作品提交。\nA secondary school allows students to use a generative artificial intelligence (AI) chatbot to help with their projects. Which of the following statements are correct?\n\n(1) The chatbot may produce content that looks reasonable but is actually wrong.\n(2) Entering classmates' personal data into the chatbot may involve personal data privacy issues.\n(3) Content produced by the chatbot never has copyright issues and can be submitted directly as one's own work.",
+    "imageUrl": "q39.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (2) 及 (3)\n(2) and (3) only",
+      "C": "只有 (1) 及 (2)\n(1) and (2) only",
+      "D": "(1)、(2) 及 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "C",
+    "mcType": "statements",
+    "topicCode": "SI"
+  },
+  {
+    "questionNumber": 40,
+    "section": "A",
+    "category": "資訊及通訊科技對社會的影響/Social Implications of ICT",
+    "questionText": "以下哪項最可能侵犯版權？\nWhich of the following is most likely to infringe copyright?",
+    "imageUrl": "q40.png",
+    "options": {
+      "A": "在功課中引用一本書的其中一句，並註明出處\nQuoting one sentence of a book in an assignment, with the source stated",
+      "B": "把一本已出版電子書的全部章節上載至網上群組，並註明作者及書名\nUploading all chapters of a published e-book to an online group, with the author and title stated",
+      "C": "在社交媒體分享自己拍攝的風景相片\nSharing landscape photos taken by oneself on social media",
+      "D": "把已屬公有領域的古典小說全文上載至個人網站\nUploading the full text of a classic novel in the public domain to a personal website"
+    },
+    "correctAnswer": "B",
+    "mcType": "single",
+    "topicCode": "SI"
+  }
+]

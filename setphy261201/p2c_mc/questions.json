@@ -1,0 +1,114 @@
+[
+  {
+    "questionNumber": 1,
+    "section": "Elective C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "一盞街燈 L 可視為點光源，位於地面上方 $4.0\\ \\text{m}$ 處。燈正下方地面 P 點的照度為 $250\\ \\text{lx}$。地面上距 P 點 $3.0\\ \\text{m}$ 的 Q 點的照度是多少？（見下圖）\nA street lamp L, which may be treated as a point source, is $4.0\\ \\text{m}$ above the ground. The illuminance at point P on the ground directly below the lamp is $250\\ \\text{lx}$. What is the illuminance at point Q on the ground $3.0\\ \\text{m}$ from P? (See the figure below.)",
+    "imageUrl": "q1.png",
+    "options": {
+      "A": "$128\\ \\text{lx}$",
+      "B": "$160\\ \\text{lx}$",
+      "C": "$200\\ \\text{lx}$",
+      "D": "$356\\ \\text{lx}$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 2,
+    "section": "Elective C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "下圖顯示一個由 p-n 接面構成的太陽能電池接上負載。以下哪項最能描述它如何產生電流？\nThe figure below shows a solar cell made of a p-n junction connected to a load. Which of the following best describes how it produces a current?",
+    "imageUrl": "q2.png",
+    "options": {
+      "A": "光子把能量轉為熱，令接面兩邊出現溫度差而產生電流。\nPhotons are converted into heat, creating a temperature difference across the junction that drives a current.",
+      "B": "光子的輻射壓推動電子沿外電路流動。\nThe radiation pressure of photons pushes electrons round the external circuit.",
+      "C": "光子被吸收，產生電子－空穴對；接面的內建電場把電子推向 n 區、空穴推向 p 區，經外電路形成電流。\nAbsorbed photons create electron-hole pairs; the built-in field at the junction drives electrons to the n-side and holes to the p-side, giving a current in the external circuit.",
+      "D": "光子被吸收，產生電子－空穴對；接面的內建電場把電子推向 p 區、空穴推向 n 區，經外電路形成電流。\nAbsorbed photons create electron-hole pairs; the built-in field at the junction drives electrons to the p-side and holes to the n-side, giving a current in the external circuit."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 3,
+    "section": "Elective C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "一塊面積 $1.6\\ \\text{m}^{2}$、效率 $20\\%$ 的太陽能板放在屋頂上。陽光的強度為 $900\\ \\text{W m}^{-2}$，光線與太陽能板表面成 $50^{\\circ}$。太陽能板的電功率輸出是多少？\nA solar panel of area $1.6\\ \\text{m}^{2}$ and efficiency $20\\%$ is on a roof. The intensity of sunlight is $900\\ \\text{W m}^{-2}$ and the rays make $50^{\\circ}$ with the surface of the panel. What is the electrical power output of the panel?",
+    "imageUrl": "q3.png",
+    "options": {
+      "A": "$185\\ \\text{W}$",
+      "B": "$221\\ \\text{W}$",
+      "C": "$288\\ \\text{W}$",
+      "D": "$1.10\\times10^{3}\\ \\text{W}$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 4,
+    "section": "Elective C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "一間燃氣發電廠每使用 100 單位天然氣的能量，在發電過程中損失 55 單位，輸電時再損失 4 單位。剩下的電能供一個電熱水壺使用，水壺向周圍損失 6 單位，其餘 35 單位用於加熱水。電熱水壺的終端使用效率是多少？\nFor every 100 units of energy from natural gas used by a gas-fired power station, 55 units are lost in generation and 4 units are lost in transmission. The remaining electrical energy is used by an electric kettle, which loses 6 units to the surroundings; the other 35 units heat the water. What is the end-use efficiency of the kettle?",
+    "imageUrl": "q4.png",
+    "options": {
+      "A": "35%",
+      "B": "41%",
+      "C": "85%",
+      "D": "94%"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 5,
+    "section": "Elective C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "一幢辦公室的西向玻璃幕牆下午令室內過熱。業主想貼上隔熱膜，既保持室內光亮，又大量減少陽光帶來的熱（陽光的熱很多來自近紅外線）。下圖顯示四種膜 P、Q、R、S 的透射率 $T$ 隨波長 $\\lambda$ 的變化（灰色區域為可見光）。哪一種最合適？\nThe west-facing glass wall of an office makes the room overheat in the afternoon. The owner wants a film that keeps the room bright while greatly reducing the heat from sunlight (much of which is carried by near infrared). The figure below shows the transmittance $T$ of four films P, Q, R and S against wavelength $\\lambda$ (the grey band is visible light). Which film is most suitable?",
+    "imageUrl": "q5.png",
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 6,
+    "section": "Elective C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "下圖顯示一扇雙層玻璃窗的截面：兩塊 $4\\ \\text{mm}$ 厚的玻璃之間有 $12\\ \\text{mm}$ 厚的靜止空氣層。玻璃和空氣的熱導率分別為 $0.80$ 及 $0.025\\ \\text{W m}^{-1}\\ \\text{K}^{-1}$。在穩定狀態下，以下哪些描述正確？\n(1) 每秒穿過每一層的熱量相同。\n(2) 空氣層兩邊的溫度差最大。\n(3) 若把空氣換成熱導率更低的氬氣，窗的 U 值會增加。\nThe figure below shows a cross-section of a double-glazed window: a $12\\ \\text{mm}$ layer of still air between two $4\\ \\text{mm}$ panes of glass. The thermal conductivities of glass and air are $0.80$ and $0.025\\ \\text{W m}^{-1}\\ \\text{K}^{-1}$ respectively. In the steady state, which of the following statements is/are correct?\n(1) The rate of heat flow through each layer is the same.\n(2) The temperature difference across the air layer is the largest.\n(3) If the air is replaced by argon of lower thermal conductivity, the U-value of the window increases.",
+    "imageUrl": "q6.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (1) 及 (2)\n(1) and (2) only",
+      "C": "只有 (1) 及 (3)\n(1) and (3) only",
+      "D": "只有 (2) 及 (3)\n(2) and (3) only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 7,
+    "section": "Elective C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "某電網在晚間的總發電量保持在 $2400\\ \\text{MW}$，但有 6 小時的用電需求只有 $1500\\ \\text{MW}$。剩餘的電功率用於抽水蓄能電站，把水由下水庫抽到高 $450\\ \\text{m}$ 的上水庫（見下圖），抽水效率為 $80\\%$。這 6 小時內被抽上的水的質量是多少？\nAt night a power grid keeps its total generation at $2400\\ \\text{MW}$, but for 6 hours the demand is only $1500\\ \\text{MW}$. The surplus power is used by a pumped-storage station to pump water from a lower reservoir to an upper reservoir $450\\ \\text{m}$ higher (see the figure below) with a pumping efficiency of $80\\%$. What mass of water is pumped up in these 6 hours?",
+    "imageUrl": "q7.png",
+    "options": {
+      "A": "$2.82\\times10^{9}\\ \\text{kg}$",
+      "B": "$3.52\\times10^{9}\\ \\text{kg}$",
+      "C": "$4.40\\times10^{9}\\ \\text{kg}$",
+      "D": "$5.50\\times10^{9}\\ \\text{kg}$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 8,
+    "section": "Elective C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "一個熱中子反應堆以重水作減速劑。若把減速劑移走而燃料不變，反應堆內的裂變率會怎樣？\nA thermal reactor uses heavy water as the moderator. If the moderator were removed while the fuel is unchanged, what would happen to the fission rate in the reactor?",
+    "imageUrl": "q8.png",
+    "options": {
+      "A": "大幅下降，因為快中子較難引發鈾-235 裂變。\nIt falls sharply, because fast neutrons are much less likely to cause fission of uranium-235.",
+      "B": "上升，因為被減速劑吸收的中子減少了。\nIt rises, because fewer neutrons are absorbed by the moderator.",
+      "C": "不變，因為減速劑只負責把熱帶走。\nIt is unchanged, because the moderator only carries away heat.",
+      "D": "上升，因為中子移動得較快，可到達更多鈾核。\nIt rises, because faster neutrons can reach more uranium nuclei."
+    },
+    "correctAnswer": "A"
+  }
+]

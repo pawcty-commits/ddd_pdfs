@@ -1,0 +1,49 @@
+{
+  "paperTitleZh": "物理 全新模擬卷 — 卷二 選修 A 天文學及航天科學（結構題）",
+  "paperTitle": "Physics Mock — Paper 2 Elective A (Structured)",
+  "durationMinutes": 60,
+  "totalMarks": 10,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "Elective A",
+      "categoryZh": "天文學及航天科學",
+      "categoryEn": "Astronomy and Space Science",
+      "difficultyGrade": "hard",
+      "figureSpecId": "F3-P2ASQ1",
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "天文學家觀測一顆行星 U 及其衞星 T。從地球看，T 的軌道平面差不多與視線平行。圖 A 顯示 T 相對於 U 在天空中的位移 $x$（已換算成實際距離）隨時間 $t$ 的變化。假設 T 繞 U 作勻速圓周運動。\n解釋為何 $x$ 隨 $t$ 作正弦式變化。",
+          "questionTextEn": "Astronomers observe a planet U and its moon T. Seen from the Earth, the orbital plane of T is almost parallel to the line of sight. Figure A shows the displacement $x$ of T from U across the sky (converted into actual distance) against time $t$. Assume T moves in uniform circular motion about U.\nExplain why $x$ varies sinusoidally with $t$.",
+          "totalMarks": 1
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "由圖寫出 T 的軌道半徑。",
+          "questionTextEn": "Write down the orbital radius of T from the graph.",
+          "totalMarks": 1
+        },
+        {
+          "label": "b",
+          "questionTextZh": "由圖求 T 的軌道周期，並由此求 T 的軌道速率及 U 的質量。",
+          "questionTextEn": "Find the orbital period of T from the graph, and hence find the orbital speed of T and the mass of U.",
+          "totalMarks": 4
+        },
+        {
+          "label": "c",
+          "questionTextZh": "U 的半徑為 $2.56\\times10^{7}\\ \\text{m}$。求 U 表面的重力加速度。",
+          "questionTextEn": "The radius of U is $2.56\\times10^{7}\\ \\text{m}$. Find the acceleration due to gravity at the surface of U.",
+          "totalMarks": 2
+        },
+        {
+          "label": "d",
+          "questionTextZh": "U 的另一顆衞星的軌道半徑為 $5.84\\times10^{8}\\ \\text{m}$。求這顆衞星的軌道周期（以日為單位）。",
+          "questionTextEn": "Another moon of U has an orbital radius of $5.84\\times10^{8}\\ \\text{m}$. Find its orbital period in days.",
+          "totalMarks": 2
+        }
+      ]
+    }
+  ]
+}

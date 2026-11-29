@@ -1,0 +1,464 @@
+[
+  {
+    "questionNumber": 1,
+    "section": "A",
+    "category": "熱和氣體/Heat and Gases",
+    "questionText": "兩個相同的鋁製飯盒 X 和 Y，X 的外表面塗上啞黑色，Y 的外表面打磨成光亮的銀色。兩盒都盛滿 $80\\ ^{\\circ}\\text{C}$ 的熱水，蓋好後放在 $25\\ ^{\\circ}\\text{C}$ 的房間內。以下哪些描述正確？\n(1) 起初 X 內的水溫下降得較 Y 內的快。\n(2) 由於水溫高於室溫，Y 不會吸收周圍物體發出的任何輻射。\n(3) 若把兩盒移到一個真空室內（室壁溫度為 $25\\ ^{\\circ}\\text{C}$），兩盒內的水溫仍會下降。\nTwo identical aluminium lunch boxes X and Y are used. The outer surface of X is painted matt black while that of Y is polished shiny silver. Both are filled with water at $80\\ ^{\\circ}\\text{C}$, covered, and placed in a room at $25\\ ^{\\circ}\\text{C}$. Which of the following statements is/are correct?\n(1) Initially, the water in X cools faster than that in Y.\n(2) As the water is hotter than the room, Y does not absorb any radiation emitted by the surroundings.\n(3) If both boxes are moved into a vacuum chamber whose walls are at $25\\ ^{\\circ}\\text{C}$, the water in both boxes still cools.",
+    "imageUrl": "q1.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (2)\n(2) only",
+      "C": "只有 (1) 及 (3)\n(1) and (3) only",
+      "D": "只有 (2) 及 (3)\n(2) and (3) only"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 2,
+    "section": "A",
+    "category": "熱和氣體/Heat and Gases",
+    "questionText": "把 $0.25\\ \\text{kg}$ 熔化了的蠟放在室內自然冷卻，其溫度 $T$ 隨時間 $t$ 的變化如下圖所示。液態蠟的比熱容量為 $2.8\\times10^{3}\\ \\text{J kg}^{-1}\\ ^{\\circ}\\text{C}^{-1}$。假設蠟向周圍散失熱量的速率保持不變。蠟的熔解比潛熱是多少？\n$0.25\\ \\text{kg}$ of molten wax is left to cool in a room. The graph below shows the variation of its temperature $T$ with time $t$. The specific heat capacity of liquid wax is $2.8\\times10^{3}\\ \\text{J kg}^{-1}\\ ^{\\circ}\\text{C}^{-1}$. Assume that the wax loses heat to the surroundings at a constant rate. What is the specific latent heat of fusion of the wax?",
+    "imageUrl": "q2.png",
+    "options": {
+      "A": "$2.61\\times10^{4}\\ \\text{J kg}^{-1}$",
+      "B": "$5.88\\times10^{4}\\ \\text{J kg}^{-1}$",
+      "C": "$2.35\\times10^{5}\\ \\text{J kg}^{-1}$",
+      "D": "$3.14\\times10^{5}\\ \\text{J kg}^{-1}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 3,
+    "section": "A",
+    "category": "熱和氣體/Heat and Gases",
+    "questionText": "兩個容積固定的密封容器 P 和 Q 各盛有理想氣體，Q 內的氣體分子數目是 P 內的 3 倍。下圖顯示兩容器內氣體的壓強 $p$ 隨攝氏溫度 $\\theta$ 的變化。P 的容積與 Q 的容積之比 $V_P:V_Q$ 是多少？\nTwo sealed containers P and Q of fixed volumes each contain an ideal gas. The number of gas molecules in Q is 3 times that in P. The graph below shows the variation of the gas pressure $p$ with the Celsius temperature $\\theta$ for each container. What is the ratio of the volume of P to that of Q, $V_P:V_Q$?",
+    "imageUrl": "q3.png",
+    "options": {
+      "A": "1 : 4",
+      "B": "3 : 4",
+      "C": "4 : 3",
+      "D": "4 : 1"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 4,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "以下哪些是矢量？\n(1) 衝量\n(2) 動能\n(3) 重量\nWhich of the following is/are vector quantities?\n(1) impulse\n(2) kinetic energy\n(3) weight",
+    "imageUrl": "q4.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (1) 及 (3)\n(1) and (3) only",
+      "C": "只有 (2) 及 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 及 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 5,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "一個輕環 R 由兩條輕繩懸掛於天花板，兩繩各與豎直方向成 $50^{\\circ}$。重量為 $W$ 的花盆 X 以輕繩 S$_1$ 掛在 R 下，重 $20\\ \\text{N}$ 的花盆 Y 再以輕繩 S$_2$ 掛在 X 下（見下圖）。每條繩最多只可承受 $60\\ \\text{N}$ 的張力。若各繩都不斷，$W$ 的最大值是多少？\nA light ring R is hung from a ceiling by two light strings, each making $50^{\\circ}$ with the vertical. A flower pot X of weight $W$ hangs from R by a light string S$_1$, and a flower pot Y of weight $20\\ \\text{N}$ hangs from X by a light string S$_2$ (see the figure below). Each string can withstand a maximum tension of $60\\ \\text{N}$. What is the maximum value of $W$ if none of the strings breaks?",
+    "imageUrl": "q5.png",
+    "options": {
+      "A": "$40\\ \\text{N}$",
+      "B": "$57\\ \\text{N}$",
+      "C": "$60\\ \\text{N}$",
+      "D": "$77\\ \\text{N}$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 6,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "一個木箱靜止於傾角為 $30^{\\circ}$ 的光滑斜面上，由一個大小為 $40\\ \\text{N}$ 的水平力 $F$ 維持不動（見下圖）。若突然撤去 $F$，在撤去後的一瞬間，作用於木箱的合力的大小是多少？\nA box rests on a smooth slope inclined at $30^{\\circ}$ to the horizontal. It is held stationary by a horizontal force $F$ of magnitude $40\\ \\text{N}$ (see the figure below). $F$ is suddenly removed. What is the magnitude of the resultant force acting on the box just after $F$ is removed?",
+    "imageUrl": "q6.png",
+    "options": {
+      "A": "$20\\ \\text{N}$",
+      "B": "$35\\ \\text{N}$",
+      "C": "$40\\ \\text{N}$",
+      "D": "$69\\ \\text{N}$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 7,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "一輛汽車在平直公路上向北行駛。車頂用輕繩懸掛的一個小飾物相對汽車靜止，繩子與豎直方向成 $12^{\\circ}$，飾物偏向車頭（北方）（見下圖）。汽車的加速度是多少？\nA car is travelling northwards along a straight horizontal road. A small ornament hung from the roof by a light string is at rest relative to the car, with the string making $12^{\\circ}$ with the vertical and the ornament displaced towards the front of the car (north) (see the figure below). What is the acceleration of the car?",
+    "imageUrl": "q7.png",
+    "options": {
+      "A": "$2.04\\ \\text{m s}^{-2}$，向北\n$2.04\\ \\text{m s}^{-2}$, northwards",
+      "B": "$2.04\\ \\text{m s}^{-2}$，向南\n$2.04\\ \\text{m s}^{-2}$, southwards",
+      "C": "$2.09\\ \\text{m s}^{-2}$，向北\n$2.09\\ \\text{m s}^{-2}$, northwards",
+      "D": "$2.09\\ \\text{m s}^{-2}$，向南\n$2.09\\ \\text{m s}^{-2}$, southwards"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 8,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "一名學生站在測力板上，由靜止的蹲下姿勢開始向上跳起，離開測力板後再落回板上，最後靜止站立。以下哪個線圖最能表示測力板對她的作用力 $R$ 隨時間 $t$ 的變化？（$W$ 為她的重量）\nA student stands on a force plate. Starting from rest in a crouched position, she jumps vertically upwards, leaves the plate, lands on it again and finally stands still. Which graph best shows the variation of the force $R$ exerted by the plate on her with time $t$? ($W$ is her weight.)",
+    "imageUrl": "q8.png",
+    "options": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 9,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "一輛質量為 $3.0\\ \\text{kg}$ 的小車放在光滑水平桌面上。小車兩端各以輕繩跨過桌邊的光滑滑輪，左邊掛 $0.50\\ \\text{kg}$ 的砝碼，右邊掛 $1.5\\ \\text{kg}$ 的砝碼（見下圖）。系統由靜止釋放。左邊繩子的張力是多少？\nA trolley of mass $3.0\\ \\text{kg}$ is on a smooth horizontal bench. Each end of the trolley is attached to a light string passing over a smooth pulley at the edge of the bench. A mass of $0.50\\ \\text{kg}$ hangs on the left and a mass of $1.5\\ \\text{kg}$ hangs on the right (see the figure below). The system is released from rest. What is the tension in the left string?",
+    "imageUrl": "q9.png",
+    "options": {
+      "A": "$4.9\\ \\text{N}$",
+      "B": "$5.9\\ \\text{N}$",
+      "C": "$7.4\\ \\text{N}$",
+      "D": "$11.8\\ \\text{N}$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 10,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "一個木塊由靜止開始沿一條粗糙斜面滑下，所受摩擦力的大小不變。取斜面底部為重力勢能的零點。以下哪個線圖最能表示木塊的重力勢能 $E$（實線）及動能（虛線）隨木塊沿斜面滑行的距離 $s$ 的變化（直至到達底部）？\nA block slides down a rough slope from rest. The friction acting on it is constant in magnitude. Take the bottom of the slope as the zero level of gravitational potential energy. Which graph best shows the variation of the gravitational potential energy $E$ (solid line) and the kinetic energy (dashed line) of the block with the distance $s$ travelled along the slope, until it reaches the bottom?",
+    "imageUrl": "q10.png",
+    "options": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 11,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "一輛小車放在光滑的水平路軌上，車上固定了一門小炮，炮管與水平成 $40^{\\circ}$。小車和炮起初靜止。炮向右上方發射一枚炮彈（見下圖）。考慮由小車、炮和炮彈組成的系統，比較發射前及炮彈剛離開炮管時，以下哪項正確？\nA small cannon is fixed on a trolley resting on a smooth horizontal track. The barrel makes $40^{\\circ}$ with the horizontal. The trolley and cannon are initially at rest. The cannon fires a shell upwards to the right (see the figure below). Consider the system consisting of the trolley, the cannon and the shell. Comparing the instant before firing with the instant the shell just leaves the barrel, which of the following is correct?",
+    "imageUrl": "q11.png",
+    "options": {
+      "A": "系統的總動量保持為零。\nThe total momentum of the system remains zero.",
+      "B": "系統的豎直動量保持為零，但水平動量不為零。\nThe vertical momentum of the system remains zero, but the horizontal momentum does not.",
+      "C": "小車（連炮）後退的速率等於炮彈的速率。\nThe trolley (with the cannon) recoils with the same speed as the shell.",
+      "D": "系統的水平動量保持為零，但豎直動量不為零。\nThe horizontal momentum of the system remains zero, but the vertical momentum does not."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 12,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "一塊均勻木板在中點 O 以支點承托，形成蹺蹺板。重 $300\\ \\text{N}$ 的小童 A 坐在 O 左方 $1.20\\ \\text{m}$ 處，重 $400\\ \\text{N}$ 的小童 B 坐在 O 右方，木板平衡（見下圖）。A 向 O 移近 $0.30\\ \\text{m}$。B 須向 O 移近多少，木板才可再次平衡？\nA uniform plank is supported at its mid-point O to form a seesaw. Child A of weight $300\\ \\text{N}$ sits $1.20\\ \\text{m}$ to the left of O and child B of weight $400\\ \\text{N}$ sits to the right of O so that the plank balances (see the figure below). A moves $0.30\\ \\text{m}$ towards O. How far must B move towards O for the plank to balance again?",
+    "imageUrl": "q12.png",
+    "options": {
+      "A": "$0.225\\ \\text{m}$",
+      "B": "$0.300\\ \\text{m}$",
+      "C": "$0.400\\ \\text{m}$",
+      "D": "$0.675\\ \\text{m}$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 13,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "兩塊石頭 X 和 Y 從水平地面上的同一點 O 拋出，最後落在同一點 Q（見下圖）。X 到達的最大高度比 Y 的大。不計空氣阻力。以下哪些描述正確？\n(1) X 在空中的時間較長。\n(2) X 和 Y 的速度的水平分量相同。\n(3) 在最高點時，X 的速率小於 Y 的速率。\nTwo stones X and Y are projected from the same point O on level ground and both land at the same point Q (see the figure below). X reaches a greater maximum height than Y. Air resistance is negligible. Which of the following statements is/are correct?\n(1) X is in the air for a longer time.\n(2) X and Y have the same horizontal component of velocity.\n(3) At the highest point, the speed of X is smaller than that of Y.",
+    "imageUrl": "q13.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (2)\n(2) only",
+      "C": "只有 (1) 及 (3)\n(1) and (3) only",
+      "D": "只有 (2) 及 (3)\n(2) and (3) only"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 14,
+    "section": "A",
+    "category": "波動/Wave Motion",
+    "questionText": "一列橫波以 $4.8\\ \\text{m s}^{-1}$ 沿一條長繩傳播。下圖顯示某時刻繩上各點的位移 $y$ 與位置 $x$ 的關係。這列波的周期是多少？\nA transverse wave travels along a long rope at $4.8\\ \\text{m s}^{-1}$. The figure below shows the displacement $y$ of points on the rope against position $x$ at a certain instant. What is the period of the wave?",
+    "imageUrl": "q14.png",
+    "options": {
+      "A": "$0.125\\ \\text{s}$",
+      "B": "$0.25\\ \\text{s}$",
+      "C": "$0.44\\ \\text{s}$",
+      "D": "$4.0\\ \\text{s}$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 15,
+    "section": "A",
+    "category": "波動/Wave Motion",
+    "questionText": "海底某處發生一次小型爆炸。聲波同時經海水（速率 $1500\\ \\text{m s}^{-1}$）及海床岩層（速率 $4500\\ \\text{m s}^{-1}$）傳到一個水聽器，兩條路徑的長度可視為相同。下圖為水聽器的記錄，記錄由爆炸後某個未知時刻開始。爆炸點與水聽器之間的距離是多少？\nA small explosion occurs on the sea floor. Sound reaches a hydrophone through sea water (speed $1500\\ \\text{m s}^{-1}$) and through the rock of the sea bed (speed $4500\\ \\text{m s}^{-1}$); the two paths may be taken to have the same length. The figure below shows the hydrophone record, which starts at an unknown time after the explosion. What is the distance between the explosion and the hydrophone?",
+    "imageUrl": "q15.png",
+    "options": {
+      "A": "$3000\\ \\text{m}$",
+      "B": "$3600\\ \\text{m}$",
+      "C": "$4500\\ \\text{m}$",
+      "D": "$6000\\ \\text{m}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 16,
+    "section": "A",
+    "category": "波動/Wave Motion",
+    "questionText": "一束光線依次穿過三層平行的透明介質 P、Q 和 R（見下圖，虛線為法線）。以下哪項正確排列三種介質的折射率 $n$？\nA ray of light passes through three parallel layers of transparent media P, Q and R in turn (see the figure below; the dotted lines are normals). Which of the following correctly ranks the refractive indices $n$ of the media?",
+    "imageUrl": "q16.png",
+    "options": {
+      "A": "$n_P>n_Q>n_R$",
+      "B": "$n_R>n_P>n_Q$",
+      "C": "$n_Q>n_P>n_R$",
+      "D": "$n_R>n_Q>n_P$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 17,
+    "section": "A",
+    "category": "波動/Wave Motion",
+    "questionText": "在一個雙縫實驗中，以波長 $633\\ \\text{nm}$ 的激光照射雙縫，在距雙縫 $2.40\\ \\text{m}$ 的屏幕上形成干涉條紋。O 為中央亮紋，P 是 O 左方的第 3 條暗紋，Q 是 O 右方的第 4 條暗紋，PQ $=8.4\\ \\text{mm}$（見下圖）。雙縫的間距是多少？\nIn a double-slit experiment, laser light of wavelength $633\\ \\text{nm}$ illuminates the slits and an interference pattern is formed on a screen $2.40\\ \\text{m}$ from the slits. O is the central bright fringe, P is the 3rd dark fringe to the left of O and Q is the 4th dark fringe to the right of O, with PQ $=8.4\\ \\text{mm}$ (see the figure below). What is the separation of the slits?",
+    "imageUrl": "q17.png",
+    "options": {
+      "A": "$0.543\\ \\text{mm}$",
+      "B": "$0.904\\ \\text{mm}$",
+      "C": "$1.09\\ \\text{mm}$",
+      "D": "$1.27\\ \\text{mm}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 18,
+    "section": "A",
+    "category": "波動/Wave Motion",
+    "questionText": "水銀燈發出的光含紫光（$436\\ \\text{nm}$）及綠光（$546\\ \\text{nm}$）。這光垂直照射一塊每毫米有 300 條線的衍射光柵。以下哪個圖最能表示在零級亮線（0）一側，屏幕上首四條有顏色譜線的排列？（V：紫線；G：綠線；數字為級數）\nLight from a mercury lamp contains violet light ($436\\ \\text{nm}$) and green light ($546\\ \\text{nm}$). It falls normally on a diffraction grating with 300 lines per mm. Which diagram best shows the arrangement of the first four coloured lines on the screen on one side of the zeroth-order line (0)? (V: violet line; G: green line; the number is the order.)",
+    "imageUrl": "q18.png",
+    "options": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 19,
+    "section": "A",
+    "category": "波動/Wave Motion",
+    "questionText": "在水波槽中，兩個同相振動的點波源 S$_1$ 和 S$_2$ 的頻率為 $12\\ \\text{Hz}$。P 點位於從中央線（虛線）數起的第二條節線上，PS$_1=14.0\\ \\text{cm}$，PS$_2=17.5\\ \\text{cm}$（見下圖）。水波的速率是多少？\nIn a ripple tank, two point sources S$_1$ and S$_2$ vibrate in phase at $12\\ \\text{Hz}$. Point P lies on the second nodal line counted from the central line (dashed line), with PS$_1=14.0\\ \\text{cm}$ and PS$_2=17.5\\ \\text{cm}$ (see the figure below). What is the speed of the water waves?",
+    "imageUrl": "q19.png",
+    "options": {
+      "A": "$16.8\\ \\text{cm s}^{-1}$",
+      "B": "$21.0\\ \\text{cm s}^{-1}$",
+      "C": "$28.0\\ \\text{cm s}^{-1}$",
+      "D": "$42.0\\ \\text{cm s}^{-1}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 20,
+    "section": "A",
+    "category": "波動/Wave Motion",
+    "questionText": "小明用一塊放大鏡閱讀細字，又從大門的防盜眼（內有一塊凹透鏡）望出門外。比較兩者所形成的像，以下哪些描述正確？\n(1) 兩個像都是正立的。\n(2) 兩個像都與物體位於透鏡的同一側。\n(3) 兩個像都比物體大。\nMing reads small print with a magnifying glass, and also looks out through a door viewer containing a concave lens. Comparing the two images formed, which of the following statements is/are correct?\n(1) Both images are upright.\n(2) Both images are on the same side of the lens as the object.\n(3) Both images are larger than the object.",
+    "imageUrl": "q20.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (1) 及 (2)\n(1) and (2) only",
+      "C": "只有 (2) 及 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 及 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 21,
+    "section": "A",
+    "category": "波動/Wave Motion",
+    "questionText": "下圖（按比例繪畫）顯示一個物體 O、它經透鏡所成的像 I，以及透鏡 L 的位置。L 是哪類透鏡？其焦距是多少？\nThe figure below (drawn to scale) shows an object O, its image I formed by a lens, and the position of the lens L. What type of lens is L and what is its focal length?",
+    "imageUrl": "q21.png",
+    "options": {
+      "A": "凹透鏡，$10\\ \\text{cm}$\nconcave lens, $10\\ \\text{cm}$",
+      "B": "凹透鏡，$30\\ \\text{cm}$\nconcave lens, $30\\ \\text{cm}$",
+      "C": "凸透鏡，$10\\ \\text{cm}$\nconvex lens, $10\\ \\text{cm}$",
+      "D": "凸透鏡，$30\\ \\text{cm}$\nconvex lens, $30\\ \\text{cm}$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 22,
+    "section": "A",
+    "category": "波動/Wave Motion",
+    "questionText": "下圖顯示電磁輻射穿過 $1.0\\ \\text{m}$ 深的純水後，透射的百分率 $T$ 隨波長 $\\lambda$ 的變化（橫軸為對數刻度）。兩名潛水員想在水中相距數米，以電磁輻射傳送訊號。以下哪項最適合？\nThe graph below shows the percentage $T$ of electromagnetic radiation transmitted through $1.0\\ \\text{m}$ of pure water against wavelength $\\lambda$ (logarithmic horizontal scale). Two divers a few metres apart under water want to send signals to each other using electromagnetic radiation. Which of the following is most suitable?",
+    "imageUrl": "q22.png",
+    "options": {
+      "A": "波長 $5\\times10^{-8}\\ \\text{m}$ 的紫外線\nultraviolet of wavelength $5\\times10^{-8}\\ \\text{m}$",
+      "B": "波長 $5\\times10^{-7}\\ \\text{m}$ 的可見光\nvisible light of wavelength $5\\times10^{-7}\\ \\text{m}$",
+      "C": "波長 $5\\times10^{-6}\\ \\text{m}$ 的紅外線\ninfrared radiation of wavelength $5\\times10^{-6}\\ \\text{m}$",
+      "D": "波長 $5\\times10^{-2}\\ \\text{m}$ 的微波\nmicrowaves of wavelength $5\\times10^{-2}\\ \\text{m}$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 23,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "三個帶電小球 P、Q 和 R 固定在一條直線上（見下圖），只考慮它們之間的靜電力。P 所受的合力為 $3.0\\ \\text{N}$（向右），Q 所受的合力為 $5.0\\ \\text{N}$（向左）。以下哪些描述正確？\n(1) R 所受的合力為 $2.0\\ \\text{N}$（向右）。\n(2) R 必定帶正電。\n(3) 若三個小球的電荷都加倍，Q 所受的合力變為 $20\\ \\text{N}$（向左）。\nThree charged small spheres P, Q and R are fixed on a straight line (see the figure below). Only the electrostatic forces between them are considered. The resultant force on P is $3.0\\ \\text{N}$ (to the right) and that on Q is $5.0\\ \\text{N}$ (to the left). Which of the following statements is/are correct?\n(1) The resultant force on R is $2.0\\ \\text{N}$ (to the right).\n(2) R must be positively charged.\n(3) If the charge on each sphere is doubled, the resultant force on Q becomes $20\\ \\text{N}$ (to the left).",
+    "imageUrl": "q23.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (3)\n(3) only",
+      "C": "只有 (1) 及 (2)\n(1) and (2) only",
+      "D": "只有 (1) 及 (3)\n(1) and (3) only"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 24,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "下圖顯示一個帶正電的小球放在一塊接地金屬板上方時，周圍的電場線。比較 X、Y、Z 三點的電場強度 $E$，以下哪項正確？\nThe figure below shows the electric field lines around a small positively charged sphere placed above an earthed metal plate. Comparing the electric field strengths $E$ at points X, Y and Z, which of the following is correct?",
+    "imageUrl": "q24.png",
+    "options": {
+      "A": "$E_X>E_Y>E_Z$",
+      "B": "$E_Y>E_X>E_Z$",
+      "C": "$E_Z>E_Y>E_X$",
+      "D": "$E_X>E_Z>E_Y$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 25,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "一個電動勢為 $9.0\\ \\text{V}$、內阻 $1.0\\ \\Omega$ 的電池，經一個 $4.5\\ \\Omega$ 的電阻器為一個電動勢 $6.0\\ \\text{V}$、內阻 $0.50\\ \\Omega$ 的充電池充電，兩者的負極直接相連，正極則經電阻器相連（見下圖）。充電池兩端的電勢差是多少？\nA battery of e.m.f. $9.0\\ \\text{V}$ and internal resistance $1.0\\ \\Omega$ charges a rechargeable cell of e.m.f. $6.0\\ \\text{V}$ and internal resistance $0.50\\ \\Omega$ through a $4.5\\ \\Omega$ resistor, with their negative terminals connected directly and their positive terminals connected through the resistor (see the figure below). What is the potential difference across the terminals of the rechargeable cell?",
+    "imageUrl": "q25.png",
+    "options": {
+      "A": "$5.75\\ \\text{V}$",
+      "B": "$6.00\\ \\text{V}$",
+      "C": "$6.25\\ \\text{V}$",
+      "D": "$7.25\\ \\text{V}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 26,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "下圖顯示一個流動充電器上的標籤。充電器充滿電後，可輸出的電能最多是多少？\nThe figure below shows the label on a power bank. What is the maximum electrical energy it can deliver when fully charged?",
+    "imageUrl": "q26.png",
+    "options": {
+      "A": "$9.73\\times10^{3}\\ \\text{J}$",
+      "B": "$3.70\\times10^{4}\\ \\text{J}$",
+      "C": "$6.66\\times10^{4}\\ \\text{J}$",
+      "D": "$1.33\\times10^{5}\\ \\text{J}$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 27,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "一個銅環以絲線懸掛在一個螺線管的一端附近，螺線管經開關 S 接到一個電池（見下圖）。先閉合 S，觀察銅環一瞬間的運動；然後斷開 S，把電池兩極對調，再閉合 S。在兩次閉合 S 的一瞬間，銅環如何運動？\nA copper ring hangs from a thread near one end of a solenoid, which is connected to a cell through a switch S (see the figure below). S is closed and the motion of the ring at that instant is observed. S is then opened, the terminals of the cell are reversed and S is closed again. How does the ring move at the instant S is closed in each case?",
+    "imageUrl": "q27.png",
+    "options": {
+      "A": "兩次都移向螺線管。\nIt moves towards the solenoid both times.",
+      "B": "兩次都離開螺線管。\nIt moves away from the solenoid both times.",
+      "C": "第一次離開螺線管，第二次移向螺線管。\nIt moves away the first time and towards the solenoid the second time.",
+      "D": "兩次都不動，因為電源是直流電。\nIt does not move either time, as the supply is d.c."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 28,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "以下哪些有關家居電路的描述正確？\n(1) 保險絲應接在中性線上，這樣燒斷後電器便不再帶電。\n(2) 金屬外殼電水壺的地線在正常使用時沒有電流，只在出現故障時才有電流。\n(3) 插座以並聯方式連接，使每件電器都在電源電壓下運作，並可獨立開關。\nWhich of the following statements about domestic circuits is/are correct?\n(1) A fuse should be connected in the neutral wire so that the appliance is no longer live after the fuse blows.\n(2) The earth wire of a metal-cased electric kettle carries no current in normal use, and carries current only when a fault occurs.\n(3) Sockets are connected in parallel so that each appliance operates at the mains voltage and can be switched on and off independently.",
+    "imageUrl": "q28.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (2)\n(2) only",
+      "C": "只有 (1) 及 (3)\n(1) and (3) only",
+      "D": "只有 (2) 及 (3)\n(2) and (3) only"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 29,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "一個理想變壓器的原線圈有 1200 匝，接到一個交流電源。把示波器接到電源兩端，得到下圖的波形，示波器的 Y 增益為 $5\\ \\text{V}$ 每格。副線圈接一盞標有「$6.0\\ \\text{V}$」的燈泡，燈泡正常發光。副線圈的匝數約是多少？\nThe primary coil of an ideal transformer has 1200 turns and is connected to an a.c. supply. A CRO connected across the supply shows the trace below, with a Y-gain of $5\\ \\text{V}$ per division. A lamp marked '$6.0\\ \\text{V}$' connected to the secondary coil works normally. What is the approximate number of turns of the secondary coil?",
+    "imageUrl": "q29.png",
+    "options": {
+      "A": "300",
+      "B": "424",
+      "C": "600",
+      "D": "2400"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 30,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "兩粒帶電粒子 X 和 Y 以相同速度從同一點進入一個指向紙內的均勻磁場，沿下圖所示的路徑運動（X 的路徑半徑較小）。不計重力。以下哪項正確？\nTwo charged particles X and Y enter a uniform magnetic field directed into the paper at the same point with the same velocity, and follow the paths shown below (the radius of X's path is smaller). Gravity is negligible. Which of the following is correct?",
+    "imageUrl": "q30.png",
+    "options": {
+      "A": "X 帶正電，且 X 的 $\\frac{m}{|q|}$ 比 Y 的大。\nX is positive, and $\\frac{m}{|q|}$ of X is larger than that of Y.",
+      "B": "X 帶正電，且 X 的 $\\frac{m}{|q|}$ 比 Y 的小。\nX is positive, and $\\frac{m}{|q|}$ of X is smaller than that of Y.",
+      "C": "X 帶負電，且 X 的 $\\frac{m}{|q|}$ 比 Y 的大。\nX is negative, and $\\frac{m}{|q|}$ of X is larger than that of Y.",
+      "D": "X 帶負電，且 X 的 $\\frac{m}{|q|}$ 比 Y 的小。\nX is negative, and $\\frac{m}{|q|}$ of X is smaller than that of Y."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 31,
+    "section": "A",
+    "category": "放射現象和核能/Radioactivity and Nuclear Energy",
+    "questionText": "一個密封玻璃瓶剛注入純氡-222 氣體，其半衰期為 3.8 日。氡-222 衰變成釙-218，而釙-218 本身也具放射性。以下哪些描述正確？\n(1) 3.8 日後，瓶內未衰變的氡-222 核的數目減半。\n(2) 3.8 日後，瓶內物質的總質量減半。\n(3) 3.8 日後，放在瓶旁的探測器所量得的計數率減半。\nA sealed glass jar is freshly filled with pure radon-222 gas, which has a half-life of 3.8 days. Radon-222 decays into polonium-218, which is itself radioactive. Which of the following statements is/are correct?\n(1) After 3.8 days, the number of undecayed radon-222 nuclei in the jar is halved.\n(2) After 3.8 days, the total mass of the contents of the jar is halved.\n(3) After 3.8 days, the count rate measured by a detector beside the jar is halved.",
+    "imageUrl": "q31.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (1) 及 (2)\n(1) and (2) only",
+      "C": "只有 (1) 及 (3)\n(1) and (3) only",
+      "D": "(1)、(2) 及 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 32,
+    "section": "A",
+    "category": "放射現象和核能/Radioactivity and Nuclear Energy",
+    "questionText": "在一個核聚變反應中，${}^{2}_{1}\\text{H}+{}^{3}_{1}\\text{H}\\rightarrow{}^{4}_{2}\\text{He}+{}^{1}_{0}\\text{n}$，釋放的能量為 $17.6\\ \\text{MeV}$。已知質量：${}^{2}_{1}\\text{H}$：$2.01410\\ \\text{u}$；${}^{4}_{2}\\text{He}$：$4.00260\\ \\text{u}$；${}^{1}_{0}\\text{n}$：$1.00866\\ \\text{u}$。（$1\\ \\text{u}$ 相當於 $931.5\\ \\text{MeV}$）${}^{3}_{1}\\text{H}$ 的質量是多少？\nIn the nuclear fusion reaction ${}^{2}_{1}\\text{H}+{}^{3}_{1}\\text{H}\\rightarrow{}^{4}_{2}\\text{He}+{}^{1}_{0}\\text{n}$, the energy released is $17.6\\ \\text{MeV}$. Given masses: ${}^{2}_{1}\\text{H}$: $2.01410\\ \\text{u}$; ${}^{4}_{2}\\text{He}$: $4.00260\\ \\text{u}$; ${}^{1}_{0}\\text{n}$: $1.00866\\ \\text{u}$. ($1\\ \\text{u}$ is equivalent to $931.5\\ \\text{MeV}$.) What is the mass of ${}^{3}_{1}\\text{H}$?",
+    "imageUrl": "q32.png",
+    "options": {
+      "A": "$2.00739\\ \\text{u}$",
+      "B": "$2.97827\\ \\text{u}$",
+      "C": "$2.99716\\ \\text{u}$",
+      "D": "$3.01605\\ \\text{u}$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 33,
+    "section": "A",
+    "category": "放射現象和核能/Radioactivity and Nuclear Energy",
+    "questionText": "以下哪項正確描述核反應堆中鈾-235 的核裂變？\nWhich of the following correctly describes the nuclear fission of uranium-235 in a nuclear reactor?",
+    "imageUrl": "q33.png",
+    "options": {
+      "A": "一個鈾-235 核俘獲一粒慢中子後，分裂成兩個質量中等的核，並放出兩至三粒中子。\nA uranium-235 nucleus captures a slow neutron and splits into two medium-mass nuclei, releasing two to three neutrons.",
+      "B": "兩個輕核結合成一個較重的核，並放出能量。\nTwo light nuclei combine to form a heavier nucleus, releasing energy.",
+      "C": "反應後產物的總質量大於反應前的總質量。\nThe total mass of the products is greater than that before the reaction.",
+      "D": "反應必須在極高溫度下進行，使核能克服彼此間的靜電斥力。\nThe reaction requires an extremely high temperature so that the nuclei can overcome their electrostatic repulsion."
+    },
+    "correctAnswer": "A"
+  }
+]

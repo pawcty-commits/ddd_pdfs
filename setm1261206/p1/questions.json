@@ -1,0 +1,356 @@
+{
+  "paperTitleZh": "數學延伸部分 單元一（微積分與統計）全新模擬卷",
+  "paperTitle": "Mathematics Extended Part Module 1 (Calculus and Statistics) Mock",
+  "durationMinutes": 150,
+  "totalMarks": 100,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "A",
+      "categoryZh": "離散隨機變量",
+      "categoryEn": "Discrete random variables",
+      "difficultyGrade": "中等",
+      "figureSpecId": null,
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $X$ 為一離散隨機變量，其概率函數為 $P(X=x)=k(x^2+c)$，其中 $x=-1,\\ 0,\\ 1,\\ 2,\\ 3$，而 $k$ 及 $c$ 均為常數。已知 $E(X)=2$。\n求 $c$ 及 $k$。",
+          "questionTextEn": "Let $X$ be a discrete random variable with probability function $P(X=x)=k(x^2+c)$, where $x=-1,\\ 0,\\ 1,\\ 2,\\ 3$, and $k$ and $c$ are constants. It is given that $E(X)=2$.\nFind $c$ and $k$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "某人宣稱 $\\operatorname{Var}(X_1-X_2)=\\operatorname{Var}(X_1)-\\operatorname{Var}(X_2)=0$。你是否同意？解釋你的答案。",
+          "questionTextEn": "Someone claims that $\\operatorname{Var}(X_1-X_2)=\\operatorname{Var}(X_1)-\\operatorname{Var}(X_2)=0$. Do you agree? Explain your answer.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "求 $P(X_1+X_2=4)$。",
+          "questionTextEn": "Find $P(X_1+X_2=4)$.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "section": "A",
+      "categoryZh": "概率",
+      "categoryEn": "Probability",
+      "difficultyGrade": "基礎",
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "某校 $40\\%$ 的學生參加合唱團。在參加合唱團的學生當中，有 $\\frac{1}{4}$ 亦參加田徑隊。在沒有參加田徑隊的學生當中，有 $\\frac{4}{7}$ 沒有參加合唱團。從該校隨機選出一名學生。\n求該學生參加田徑隊的概率。",
+          "questionTextEn": "In a school, $40\\%$ of the students join the choir. Among the students who join the choir, $\\frac{1}{4}$ also join the athletics team. Among the students who do not join the athletics team, $\\frac{4}{7}$ do not join the choir. A student is randomly chosen from the school.\nFind the probability that the student joins the athletics team.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "已知該學生至少參加合唱團及田徑隊其中之一，求該學生只參加田徑隊的概率。",
+          "questionTextEn": "Given that the student joins at least one of the choir and the athletics team, find the probability that the student joins the athletics team only.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "section": "A",
+      "categoryZh": "二項分佈",
+      "categoryEn": "Binomial distribution",
+      "difficultyGrade": "中等",
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "在羽毛球訓練中，敏儀每次發球成功的概率為 $0.8$，且各次發球的結果獨立。在某節訓練中，她發球 $12$ 次。\n求她在該節訓練中至少 $10$ 次發球成功的概率。",
+          "questionTextEn": "In badminton training, the probability that Mandy serves successfully in each serve is $0.8$, and the results of different serves are independent. In a certain training session, she serves $12$ times.\nFind the probability that she serves successfully at least $10$ times in the session.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "已知她在該節訓練中至少 $10$ 次發球成功，求她第 $12$ 次發球失敗的概率。",
+          "questionTextEn": "Given that she serves successfully at least $10$ times in the session, find the probability that her $12$th serve is unsuccessful.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "section": "A",
+      "categoryZh": "置信區間",
+      "categoryEn": "Confidence intervals",
+      "difficultyGrade": "中等",
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "某牌子每包即沖燕麥片的重量依循一平均值為 $\\mu$ g 及標準差為 $2.4$ g 的正態分佈。從大批該牌子即沖燕麥片中隨機選取一個 $36$ 包的樣本，該 $36$ 包的總重量為 $3078$ g。\n構作 $\\mu$ 的 $95\\%$ 置信區間。",
+          "questionTextEn": "The weight of a pack of a brand of instant oatmeal follows a normal distribution with mean $\\mu$ g and standard deviation $2.4$ g. A random sample of $36$ packs is selected from a large batch of instant oatmeal of this brand, and the total weight of these $36$ packs is $3078$ g.\nConstruct a $95\\%$ confidence interval for $\\mu$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "假設從該批燕麥片中獨立地隨機選取 $10$ 個 $36$ 包的樣本，並以每個樣本分別構作 $\\mu$ 的 $95\\%$ 置信區間。求在這 $10$ 個置信區間中，至多 $1$ 個不包含 $\\mu$ 的概率。",
+          "questionTextEn": "Suppose that $10$ random samples, each of $36$ packs, are independently selected from the batch, and a $95\\%$ confidence interval for $\\mu$ is constructed from each sample. Find the probability that at most $1$ of these $10$ confidence intervals does not contain $\\mu$.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "section": "A",
+      "categoryZh": "二項式展開",
+      "categoryEn": "Binomial expansion",
+      "difficultyGrade": "中等",
+      "figureSpecId": null,
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "依 $x$ 的升冪次序展開 $\\dfrac{(e^x-3)^2}{e^x}$ 至含 $x^2$ 的項為止。",
+          "questionTextEn": "Expand $\\dfrac{(e^x-3)^2}{e^x}$ in ascending powers of $x$ as far as the term in $x^2$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "設 $n$ 為一正整數。已知在 $(1+2x)^n\\dfrac{(e^x-3)^2}{e^x}$ 的展開式中，$x^2$ 的係數為 $85$。求 $n$，並求該展開式中 $x$ 的係數。",
+          "questionTextEn": "Let $n$ be a positive integer. It is given that the coefficient of $x^2$ in the expansion of $(1+2x)^n\\dfrac{(e^x-3)^2}{e^x}$ is $85$. Find $n$ and the coefficient of $x$ in the expansion.",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "section": "A",
+      "categoryZh": "求導法則",
+      "categoryEn": "Differentiation rules",
+      "difficultyGrade": "中等",
+      "figureSpecId": null,
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "求 $\\dfrac{d}{dx}\\ln\\left(x+\\sqrt{x^2+9}\\right)$。",
+          "questionTextEn": "Find $\\dfrac{d}{dx}\\ln\\left(x+\\sqrt{x^2+9}\\right)$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "求 $\\dfrac{d}{dx}\\left(x\\sqrt{x^2+9}\\right)$。",
+          "questionTextEn": "Find $\\dfrac{d}{dx}\\left(x\\sqrt{x^2+9}\\right)$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "考慮曲線 $\\Gamma$：$y=x\\sqrt{x^2+9}+9\\ln\\left(x+\\sqrt{x^2+9}\\right)$。利用 (a)，求 $\\Gamma$ 在點 $(4,\\ 20+18\\ln 3)$ 的切線的方程。",
+          "questionTextEn": "Consider the curve $\\Gamma$: $y=x\\sqrt{x^2+9}+9\\ln\\left(x+\\sqrt{x^2+9}\\right)$. Using (a), find the equation of the tangent to $\\Gamma$ at the point $(4,\\ 20+18\\ln 3)$.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "section": "A",
+      "categoryZh": "導數的應用（相關變率）",
+      "categoryEn": "Applications of differentiation (related rates)",
+      "difficultyGrade": "中等",
+      "figureSpecId": null,
+      "totalMarks": 4,
+      "parts": [
+        {
+          "label": "",
+          "questionTextZh": "某長方體冰塊的底為一邊長 $x$ cm 的正方形，而其高為 $2x$ cm。冰塊融化時，其高恆為底的邊長的 $2$ 倍，而其體積以每分鐘 $12$ cm$^3$ 的恆速率減少。\n求當 $x=4$ 時，該冰塊的總表面面積的變率。",
+          "questionTextEn": "The base of a cuboid block of ice is a square of side $x$ cm and its height is $2x$ cm. When the block melts, its height is always $2$ times the side of its base, and its volume decreases at a constant rate of $12$ cm$^3$ per minute.\nFind the rate of change of the total surface area of the block when $x=4$.",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "section": "A",
+      "categoryZh": "定積分及面積",
+      "categoryEn": "Definite integrals and areas",
+      "difficultyGrade": "較難",
+      "figureSpecId": "X1-2-Q8",
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "考慮曲線 $C$：$y=(2x-3)\\ln x$，其中 $x\\gt 0$（見下圖）。\n藉考慮 $\\dfrac{d}{dx}\\left[(x^2-3x)\\ln x\\right]$，求 $\\displaystyle\\int(2x-3)\\ln x\\,dx$。",
+          "questionTextEn": "Consider the curve $C$: $y=(2x-3)\\ln x$, where $x\\gt 0$ (see the figure below).\nBy considering $\\dfrac{d}{dx}\\left[(x^2-3x)\\ln x\\right]$, find $\\displaystyle\\int(2x-3)\\ln x\\,dx$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "求 $C$、$x$ 軸與直線 $x=e$ 圍成的兩個區域（圖中陰影部分）的總面積。",
+          "questionTextEn": "Find the total area of the two regions bounded by $C$, the $x$-axis and the line $x=e$ (the shaded parts in the figure).",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "section": "B",
+      "categoryZh": "泊松分佈",
+      "categoryEn": "Poisson distribution",
+      "difficultyGrade": "難",
+      "figureSpecId": null,
+      "totalMarks": 12,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "在某海灘，夏季每天的最高氣溫（以 °C 為單位）依循一平均值為 $29.2$ 及標準差為 $2$ 的正態分佈。若某天的最高氣溫高於 $31$ °C，則稱當天為「炎熱」。在該海灘，一部流動雪糕車每 $10$ 分鐘的顧客人數依循泊松分佈：在「炎熱」的日子，其平均值為 $4.5$；在其他日子，其平均值為 $2$。假設不同日子的情況獨立。\n求某天為「炎熱」的概率，並求在隨機選出的一天內，某 $10$ 分鐘恰好有 $3$ 名顧客的概率。",
+          "questionTextEn": "At a beach, the daily maximum temperature (in °C) in summer follows a normal distribution with mean $29.2$ and standard deviation $2$. A day is called “hot” if the maximum temperature on that day is higher than $31$ °C. At the beach, the number of customers of an ice-cream van in every $10$ minutes follows a Poisson distribution: on a “hot” day, its mean is $4.5$; on other days, its mean is $2$. Assume that the situations on different days are independent.\nFind the probability that a day is “hot”, and find the probability that there are exactly $3$ customers in a certain $10$ minutes on a randomly chosen day.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "已知在隨機選出的一天內某 $10$ 分鐘恰好有 $3$ 名顧客，求當天為「炎熱」的概率。",
+          "questionTextEn": "Given that there are exactly $3$ customers in a certain $10$ minutes on a randomly chosen day, find the probability that the day is “hot”.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "求在某一天首 $10$ 分鐘沒有顧客的概率。",
+          "questionTextEn": "Find the probability that there is no customer in the first $10$ minutes on a certain day.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "求在這 $5$ 天中，恰好 $2$ 天首 $10$ 分鐘沒有顧客的概率。",
+          "questionTextEn": "Find the probability that, among these $5$ days, there is no customer in the first $10$ minutes on exactly $2$ days.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(iii)",
+          "questionTextZh": "已知在這 $5$ 天中，恰好 $2$ 天首 $10$ 分鐘沒有顧客，求這 $5$ 天中恰好 $1$ 天為「炎熱」的概率。",
+          "questionTextEn": "Given that, among these $5$ days, there is no customer in the first $10$ minutes on exactly $2$ days, find the probability that exactly $1$ of these $5$ days is “hot”.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "section": "B",
+      "categoryZh": "置信區間",
+      "categoryEn": "Confidence intervals",
+      "difficultyGrade": "難",
+      "figureSpecId": null,
+      "totalMarks": 13,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "某渡輪公司的渡輪由碼頭 $P$ 航行至碼頭 $Q$ 所需的時間依循一平均值為 $\\mu$ 分鐘及標準差為 $4$ 分鐘的正態分佈。\n構作 $\\mu$ 的 $97\\%$ 置信區間。",
+          "questionTextEn": "The time taken by a ferry of a ferry company to sail from pier $P$ to pier $Q$ follows a normal distribution with mean $\\mu$ minutes and standard deviation $4$ minutes.\nConstruct a $97\\%$ confidence interval for $\\mu$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "以該樣本構作 $\\mu$ 的 $\\beta\\%$ 置信區間。若該置信區間包含 $50$，求 $\\beta$ 的最小值。",
+          "questionTextEn": "A $\\beta\\%$ confidence interval for $\\mu$ is constructed using the sample. If the confidence interval contains $50$, find the least value of $\\beta$.",
+          "totalMarks": 4
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "求某航程為「準時」的概率。",
+          "questionTextEn": "Find the probability that a trip is “on time”.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "某天隨機選取 $6$ 個航程。已知這 $6$ 個航程中沒有「延誤」的航程，求其中恰好 $2$ 個為「提早」的概率。",
+          "questionTextEn": "$6$ trips are randomly selected on a certain day. Given that none of these $6$ trips is “delayed”, find the probability that exactly $2$ of them are “early”.",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 11,
+      "section": "B",
+      "categoryZh": "梯形法則",
+      "categoryEn": "Trapezoidal rule",
+      "difficultyGrade": "難",
+      "figureSpecId": null,
+      "totalMarks": 12,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "某屋苑的天台裝有 $A$ 及 $B$ 兩組太陽能板。設 $t$（$0\\le t\\le 4$）為自某天上午 6 時起計所經過的時數。$A$ 組及 $B$ 組的發電速率（以 kW 為單位）分別為 $p(t)=3te^{-\\frac{t}{3}}$ 及 $q(t)=\\frac{t}{2}\\sqrt{25-t^2}$。設 $E_A$ 及 $E_B$（以 kWh 為單位）分別為 $A$ 組及 $B$ 組在 $0\\le t\\le 4$ 期間的發電量。\n利用梯形法則將區間分成 $4$ 個子區間，估計 $E_A$。",
+          "questionTextEn": "Two groups of solar panels, $A$ and $B$, are installed on the rooftop of a housing estate. Let $t$ ($0\\le t\\le 4$) be the number of hours elapsed since 6 a.m. on a certain day. The rates of electricity generation (in kW) of group $A$ and group $B$ are $p(t)=3te^{-\\frac{t}{3}}$ and $q(t)=\\frac{t}{2}\\sqrt{25-t^2}$ respectively. Let $E_A$ and $E_B$ (in kWh) be the amounts of electricity generated by group $A$ and group $B$ respectively during $0\\le t\\le 4$.\nUse the trapezoidal rule with $4$ sub-intervals to estimate $E_A$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "(a)(i) 的估計是高估還是低估？解釋你的答案。",
+          "questionTextEn": "Is the estimate in (a)(i) an over-estimate or an under-estimate? Explain your answer.",
+          "totalMarks": 4
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "利用代換 $u=25-t^2$，求 $E_B$ 的真確值。",
+          "questionTextEn": "Using the substitution $u=25-t^2$, find the exact value of $E_B$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "某人宣稱在 $0\\le t\\le 4$ 期間，$A$ 組及 $B$ 組的平均發電速率之和超過 $6.6$ kW。你是否同意？解釋你的答案。",
+          "questionTextEn": "Someone claims that during $0\\le t\\le 4$, the sum of the average rates of electricity generation of group $A$ and group $B$ exceeds $6.6$ kW. Do you agree? Explain your answer.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 12,
+      "section": "B",
+      "categoryZh": "導數的應用",
+      "categoryEn": "Applications of differentiation",
+      "difficultyGrade": "難",
+      "figureSpecId": null,
+      "totalMarks": 13,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "某河段發生化學品洩漏後，下游一監測站錄得河水中某污染物的濃度為 $C$ mg/L，其中 $C=k\\left(e^{-\\frac{t}{4}}-e^{-t}\\right)$，$t$（$t\\ge 0$）為自洩漏起計所經過的時數，而 $k$ 為一正常數。已知當 $t=0$ 時，$C$ 的變率為每小時 $6$ mg/L。\n求 $k$。",
+          "questionTextEn": "After a chemical leakage in a section of a river, the concentration of a pollutant in the river water recorded by a monitoring station downstream is $C$ mg/L, where $C=k\\left(e^{-\\frac{t}{4}}-e^{-t}\\right)$, $t$ ($t\\ge 0$) is the number of hours elapsed since the leakage and $k$ is a positive constant. It is given that the rate of change of $C$ is $6$ mg/L per hour when $t=0$.\nFind $k$.",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "求 $C$ 的最大值的真確值。",
+          "questionTextEn": "Find the exact value of the greatest value of $C$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "求 $\\dfrac{d^2C}{dt^2}$。",
+          "questionTextEn": "Find $\\dfrac{d^2C}{dt^2}$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "求當 $C$ 下降得最快時 $t$ 的真確值，並求該時刻 $C$ 的變率。",
+          "questionTextEn": "Find the exact value of $t$ when $C$ decreases most rapidly, and find the rate of change of $C$ at that moment.",
+          "totalMarks": 4
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "求當 $t=1$ 及 $t=3$ 時 $C$ 的值。",
+          "questionTextEn": "Find the values of $C$ when $t=1$ and $t=3$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "某人宣稱河水受到「嚴重污染」的時間長於 $2$ 小時。你是否同意？解釋你的答案。",
+          "questionTextEn": "Someone claims that the river water is “seriously polluted” for more than $2$ hours. Do you agree? Explain your answer.",
+          "totalMarks": 2
+        }
+      ]
+    }
+  ]
+}

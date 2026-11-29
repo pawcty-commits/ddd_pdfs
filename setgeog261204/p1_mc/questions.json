@@ -1,0 +1,314 @@
+[
+  {
+    "questionNumber": 1,
+    "section": "A",
+    "category": "地圖技能/Map skills",
+    "questionText": "參閱鳳岡（虛構地區）地形圖，回答第 1 至 6 題。\n一條巴士路線由鳳岡站巴士總站出口（格網座標 438207）沿海旁道向西行駛，在鳳岡道交界（格網座標 420207）轉右，再沿鳳岡道向北行駛至同福街交界（格網座標 420222）。這段路線的長度約為\nRefer to the map extract of Fung Kong (fictional area) to answer Questions 1 to 6.\nA bus route leaves the Fung Kong Station bus terminus exit (grid reference 438207), runs west along Hoi Pong Road, turns right at the junction with Fung Kong Road (grid reference 420207), and then runs north along Fung Kong Road to the junction with Tung Fuk Street (grid reference 420222). The length of this section of the route is about",
+    "imageUrl": "q1.png",
+    "options": {
+      "A": "330 m",
+      "B": "470 m",
+      "C": "660 m",
+      "D": "2 640 m"
+    },
+    "correctAnswer": "C",
+    "mcType": "map",
+    "usesMap": true,
+    "mapImage": "map.png"
+  },
+  {
+    "questionNumber": 2,
+    "section": "A",
+    "category": "地圖技能/Map skills",
+    "questionText": "參閱鳳岡（虛構地區）地形圖，回答第 1 至 6 題。\n新填地街以北、鳳岡街以南，介乎興隆街與和平街之間的街區，可以找到以下哪些土地利用？\n(1) 住宅\n(2) 商業\n(3) 工業\nRefer to the map extract of Fung Kong (fictional area) to answer Questions 1 to 6.\nWhich of the following types of land use can be found in the street blocks north of Sun Tin Dei Street and south of Fung Kong Street, between Hing Lung Street and Wo Ping Street?\n(1) Residential\n(2) Commercial\n(3) Industrial",
+    "imageUrl": "q2.png",
+    "options": {
+      "A": "只有(1)及(2)\n(1) and (2) only",
+      "B": "只有(1)及(3)\n(1) and (3) only",
+      "C": "只有(2)及(3)\n(2) and (3) only",
+      "D": "(1)、(2)及(3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "A",
+    "mcType": "statements",
+    "usesMap": true,
+    "mapImage": "map.png"
+  },
+  {
+    "questionNumber": 3,
+    "section": "A",
+    "category": "地圖技能/Map skills",
+    "questionText": "參閱鳳岡（虛構地區）地形圖，回答第 1 至 6 題。\n沿東行線 44，由格網座標 440208 向北至 440230 的樣條，依次經過的土地利用是\nRefer to the map extract of Fung Kong (fictional area) to answer Questions 1 to 6.\nAlong easting 44, a transect runs north from grid reference 440208 to 440230. Which of the following shows the correct order of land use along the transect?",
+    "imageUrl": "q3.png",
+    "options": {
+      "A": "運輸用地 → 休憩用地 → 商業 → 林地\ntransport → open space → commercial → woodland",
+      "B": "運輸用地 → 商業 → 休憩用地 → 林地\ntransport → commercial → open space → woodland",
+      "C": "商業 → 運輸用地 → 休憩用地 → 林地\ncommercial → transport → open space → woodland",
+      "D": "運輸用地 → 商業 → 社團用地 → 林地\ntransport → commercial → institutional → woodland"
+    },
+    "correctAnswer": "B",
+    "mcType": "map",
+    "usesMap": true,
+    "mapImage": "map.png"
+  },
+  {
+    "questionNumber": 4,
+    "section": "A",
+    "category": "地圖技能/Map skills",
+    "questionText": "參閱鳳岡（虛構地區）地形圖，回答第 1 至 6 題。\n以下哪些是位於格網方格 4020 的船廠的區位優勢？\n(1) 臨海並設有船排，方便船隻出入及維修\n(2) 位於地勢低平的土地，方便興建大型廠房\n(3) 遠離住宅區，噪音及污染對居民的影響較少\nRefer to the map extract of Fung Kong (fictional area) to answer Questions 1 to 6.\nWhich of the following are locational advantages of the shipyard in grid square 4020?\n(1) It is on the coast with a slipway, so boats can enter and be repaired easily.\n(2) It is on low, flat land suitable for large workshops.\n(3) It is far from residential areas, so noise and pollution affect fewer residents.",
+    "imageUrl": "q4.png",
+    "options": {
+      "A": "只有(1)及(2)\n(1) and (2) only",
+      "B": "只有(1)及(3)\n(1) and (3) only",
+      "C": "只有(2)及(3)\n(2) and (3) only",
+      "D": "(1)、(2)及(3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "A",
+    "mcType": "statements",
+    "usesMap": true,
+    "mapImage": "map.png"
+  },
+  {
+    "questionNumber": 5,
+    "section": "A",
+    "category": "地圖技能/Map skills",
+    "questionText": "參閱鳳岡（虛構地區）地形圖，回答第 1 至 6 題。\n以下哪些有關山景道一帶的描述是正確的？\n(1) 沿山景道由同福街路口（格網座標 420222）至配水庫（格網座標 419232）的平均坡度陡於 1:4\n(2) 配水庫位於海拔 60 米以上\n(3) 山景道呈之字形，可減低路面的坡度\nRefer to the map extract of Fung Kong (fictional area) to answer Questions 1 to 6.\nWhich of the following statements about the area along Shan King Road are correct?\n(1) The average gradient along Shan King Road from the Tung Fuk Street junction (grid reference 420222) to the service reservoir (grid reference 419232) is steeper than 1:4.\n(2) The service reservoir is more than 60 m above sea level.\n(3) Shan King Road zigzags up the slope, which reduces the road gradient.",
+    "imageUrl": "q5.png",
+    "options": {
+      "A": "只有(1)及(2)\n(1) and (2) only",
+      "B": "只有(1)及(3)\n(1) and (3) only",
+      "C": "只有(2)及(3)\n(2) and (3) only",
+      "D": "(1)、(2)及(3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "C",
+    "mcType": "statements",
+    "usesMap": true,
+    "mapImage": "map.png"
+  },
+  {
+    "questionNumber": 6,
+    "section": "A",
+    "category": "地圖技能/Map skills",
+    "questionText": "參閱鳳岡（虛構地區）地形圖，回答第 1 至 6 題。\n以下哪些有關天后廟（格網座標 416214）與鳳岡站（格網座標 438210）的描述是正確的？\n(1) 鳳岡站位於天后廟的東面\n(2) 由鳳岡站望向天后廟的方位角約為 100°\n(3) 由天后廟至鳳岡站的象限角為南 80° 東\nRefer to the map extract of Fung Kong (fictional area) to answer Questions 1 to 6.\nWhich of the following statements about the Tin Hau Temple (grid reference 416214) and Fung Kong Station (grid reference 438210) are correct?\n(1) Fung Kong Station is east of the Tin Hau Temple.\n(2) The bearing of the Tin Hau Temple from Fung Kong Station is about 100°.\n(3) The reduced bearing from the Tin Hau Temple to Fung Kong Station is S 80° E.",
+    "imageUrl": "q6.png",
+    "options": {
+      "A": "只有(1)及(2)\n(1) and (2) only",
+      "B": "只有(1)及(3)\n(1) and (3) only",
+      "C": "只有(2)及(3)\n(2) and (3) only",
+      "D": "(1)、(2)及(3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "B",
+    "mcType": "statements",
+    "usesMap": true,
+    "mapImage": "map.png"
+  },
+  {
+    "questionNumber": 7,
+    "section": "A",
+    "category": "機會與風險——居於災害頻生的地方是否明智？/Opportunities and Risks – Is it rational to live in hazard-prone areas?",
+    "questionText": "下圖為某公路旁岩壁的素描。以下哪些有關圖中構造的描述是正確的？\n(1) 岩層受擠壓力作用而向上彎曲\n(2) 這類構造常見於板塊聚合的地區\n(3) 岩層受張力作用，中間的岩塊沿斷層下陷\nThe figure below is a field sketch of a rock face beside a road. Which of the following statements about the structure shown are correct?\n(1) The rock strata were bent upwards by compressional force.\n(2) This kind of structure is common where plates converge.\n(3) The strata were pulled apart by tensional force and the central block sank along faults.",
+    "imageUrl": "q7.png",
+    "options": {
+      "A": "只有(1)及(2)\n(1) and (2) only",
+      "B": "只有(1)及(3)\n(1) and (3) only",
+      "C": "只有(2)及(3)\n(2) and (3) only",
+      "D": "(1)、(2)及(3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "A",
+    "mcType": "statements"
+  },
+  {
+    "questionNumber": 8,
+    "section": "A",
+    "category": "機會與風險——居於災害頻生的地方是否明智？/Opportunities and Risks – Is it rational to live in hazard-prone areas?",
+    "questionText": "下圖為兩個海洋板塊之間的板塊邊界的橫切面示意圖。以下哪些描述是正確的？\n(1) 由 X 向 Y，地震震源的深度逐漸增加\n(2) Y 由海底沉積物受擠壓隆起而成\n(3) 在 X 俯衝的板塊甲密度較大\nThe figure below is a cross-section of a boundary between two oceanic plates. Which of the following statements are correct?\n(1) Earthquake foci become deeper from X towards Y.\n(2) Y was formed by the uplift of compressed sea-floor sediments.\n(3) Plate A, which subducts at X, is denser.",
+    "imageUrl": "q8.png",
+    "options": {
+      "A": "只有(1)及(2)\n(1) and (2) only",
+      "B": "只有(1)及(3)\n(1) and (3) only",
+      "C": "只有(2)及(3)\n(2) and (3) only",
+      "D": "(1)、(2)及(3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "B",
+    "mcType": "statements"
+  },
+  {
+    "questionNumber": 9,
+    "section": "A",
+    "category": "改善河流環境/Improving River Environments",
+    "questionText": "下圖顯示同一場暴雨期間河盆 P 及河盆 Q 的流量過程線。以下哪些描述是正確的？\n(1) 河盆 Q 的滯後時間約為 10 小時\n(2) 河盆 P 流量過程線的上升段較河盆 Q 陡\n(3) 河盆 P 的流量較早回落至暴雨前的水平\nThe figure below shows the hydrographs of Basin P and Basin Q during the same rainstorm. Which of the following statements are correct?\n(1) The lag time of Basin Q is about 10 hours.\n(2) The rising limb of Basin P's hydrograph is steeper than that of Basin Q.\n(3) The discharge of Basin P returns to its pre-storm level earlier.",
+    "imageUrl": "q9.png",
+    "options": {
+      "A": "只有(1)及(2)\n(1) and (2) only",
+      "B": "只有(1)及(3)\n(1) and (3) only",
+      "C": "只有(2)及(3)\n(2) and (3) only",
+      "D": "(1)、(2)及(3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "D",
+    "mcType": "statements"
+  },
+  {
+    "questionNumber": 10,
+    "section": "A",
+    "category": "改善河流環境/Improving River Environments",
+    "questionText": "下圖為某河流下游的素描。地貌 X 最可能是\nThe figure below is a field sketch of the lower course of a river. Landform X is most likely",
+    "imageUrl": "q10.png",
+    "options": {
+      "A": "天然堤\na levee",
+      "B": "河階\na river terrace",
+      "C": "曲流頸\na meander neck",
+      "D": "泛濫平原\na floodplain"
+    },
+    "correctAnswer": "A",
+    "mcType": "figure"
+  },
+  {
+    "questionNumber": 11,
+    "section": "A",
+    "category": "工業區位的轉變/Changing Industrial Location",
+    "questionText": "某城市的資訊科技企業集中在一所大學附近發展。以下哪些屬於這些企業可享有的集聚經濟效益？\n(1) 集中地區的地價較低\n(2) 企業可共用基礎設施，例如高速網絡及會議場地\n(3) 企業之間容易交流知識及技術\nInformation technology firms in a city are clustered near a university. Which of the following are agglomeration economies these firms can enjoy?\n(1) Land prices in the cluster are lower.\n(2) Firms can share infrastructure, such as high-speed networks and conference venues.\n(3) Knowledge and technology can be exchanged easily between firms.",
+    "imageUrl": "q11.png",
+    "options": {
+      "A": "只有(1)及(2)\n(1) and (2) only",
+      "B": "只有(1)及(3)\n(1) and (3) only",
+      "C": "只有(2)及(3)\n(2) and (3) only",
+      "D": "(1)、(2)及(3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "C",
+    "mcType": "statements"
+  },
+  {
+    "questionNumber": 12,
+    "section": "A",
+    "category": "工業區位的轉變/Changing Industrial Location",
+    "questionText": "國家 Y（欠發達國家）於 2010 年代設立出口加工區，以吸引外資電子廠。以下哪些措施有助吸引這些工廠？\n(1) 為企業提供稅務優惠\n(2) 大幅提高區內的最低工資\n(3) 提供已平整的土地及完善的基礎設施\nIn the 2010s, Country Y (a less developed country) set up an export processing zone to attract foreign-owned electronics factories. Which of the following measures would help attract these factories?\n(1) Giving firms tax concessions\n(2) Raising the minimum wage in the zone sharply\n(3) Providing formed land and good infrastructure",
+    "imageUrl": "q12.png",
+    "options": {
+      "A": "只有(1)及(2)\n(1) and (2) only",
+      "B": "只有(1)及(3)\n(1) and (3) only",
+      "C": "只有(2)及(3)\n(2) and (3) only",
+      "D": "(1)、(2)及(3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "B",
+    "mcType": "statements"
+  },
+  {
+    "questionNumber": 13,
+    "section": "A",
+    "category": "建設一個可持續發展的城市/Building a Sustainable City",
+    "questionText": "下圖顯示城市 W 2005 年及 2020 年居民上班的交通方式。以下哪些描述是正確的？\n(1) 2020 年以公共運輸（巴士及鐵路）上班的比例較 2005 年高 6 個百分點\n(2) 以私家車上班的比例下降，有助減輕交通擠塞及空氣污染\n(3) 步行及單車的比例上升，反映居民的通勤距離增加\nThe figure below shows how residents of City W travelled to work in 2005 and 2020. Which of the following statements are correct?\n(1) The share of work trips by public transport (bus and railway) in 2020 was 6 percentage points higher than in 2005.\n(2) The fall in the share of private car trips helps reduce traffic congestion and air pollution.\n(3) The rise in walking and cycling shows that residents' commuting distances increased.",
+    "imageUrl": "q13.png",
+    "options": {
+      "A": "只有(1)及(2)\n(1) and (2) only",
+      "B": "只有(1)及(3)\n(1) and (3) only",
+      "C": "只有(2)及(3)\n(2) and (3) only",
+      "D": "(1)、(2)及(3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "A",
+    "mcType": "statements"
+  },
+  {
+    "questionNumber": 14,
+    "section": "A",
+    "category": "建設一個可持續發展的城市/Building a Sustainable City",
+    "questionText": "以下哪一項屬於市區更新策略中的「復修」？\nWhich of the following is an example of 'rehabilitation' in urban renewal?",
+    "imageUrl": "q14.png",
+    "options": {
+      "A": "拆卸舊樓，在原址興建高密度住宅及商場\nDemolishing old buildings and building high-density housing and a shopping mall on the site",
+      "B": "把空置的舊工廠大廈改建為藝術及創意中心\nConverting a vacant old factory building into an arts and creative centre",
+      "C": "保留歷史建築的原貌，並限制業主改動外觀\nKeeping a historic building in its original form and restricting changes to its appearance",
+      "D": "為舊樓維修外牆、更換老化喉管及加裝升降機\nRepairing the outer walls of old buildings, replacing ageing pipes and installing lifts"
+    },
+    "correctAnswer": "D",
+    "mcType": "single"
+  },
+  {
+    "questionNumber": 15,
+    "section": "A",
+    "category": "對抗饑荒/Combating Famine",
+    "questionText": "下表為兩個農場的資料。以下哪一項正確比較農場 P 與農場 Q？\n（每公頃產量｜每名勞工產量｜每公頃勞工投入）\nThe table below shows information about two farms. Which of the following correctly compares Farm P with Farm Q?\n(Output per hectare | Output per worker | Labour input per hectare)",
+    "imageUrl": "q15.png",
+    "options": {
+      "A": "P 較高｜P 較高｜P 較高\nP higher | P higher | P higher",
+      "B": "P 較高｜Q 較高｜P 較高\nP higher | Q higher | P higher",
+      "C": "Q 較高｜Q 較高｜P 較高\nQ higher | Q higher | P higher",
+      "D": "P 較高｜Q 較高｜Q 較高\nP higher | Q higher | Q higher"
+    },
+    "correctAnswer": "B",
+    "mcType": "compare"
+  },
+  {
+    "questionNumber": 16,
+    "section": "A",
+    "category": "對抗饑荒/Combating Famine",
+    "questionText": "某半乾旱地區的農民長期大量抽取地下水灌溉。以下哪些是可能出現的後果？\n(1) 地下水位上升，鹽分隨毛細作用升至地面，引致土壤鹽化\n(2) 地下水位下降\n(3) 水井需要愈鑿愈深，增加抽水成本\nFarmers in a semi-arid region have pumped large amounts of groundwater for irrigation for many years. Which of the following are possible consequences?\n(1) The water table rises and salts move up to the surface by capillary action, causing salinisation.\n(2) The water table falls.\n(3) Wells must be dug deeper, raising pumping costs.",
+    "imageUrl": "q16.png",
+    "options": {
+      "A": "只有(1)及(2)\n(1) and (2) only",
+      "B": "只有(1)及(3)\n(1) and (3) only",
+      "C": "只有(2)及(3)\n(2) and (3) only",
+      "D": "(1)、(2)及(3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "C",
+    "mcType": "statements"
+  },
+  {
+    "questionNumber": 17,
+    "section": "A",
+    "category": "消失中的綠色林冠/Disappearing Green Canopy",
+    "questionText": "以下哪些是熱帶雨林土壤普遍貧瘠的原因？\n(1) 高溫多雨，淋溶作用強\n(2) 枯枝落葉分解快，養分迅速被植物吸收\n(3) 雨林的生物量低，貯存的養分少\nWhich of the following explain why tropical rainforest soils are generally infertile?\n(1) High temperature and heavy rainfall cause strong leaching.\n(2) Litter decomposes quickly and nutrients are rapidly taken up by plants.\n(3) The biomass of the rainforest is low, so few nutrients are stored.",
+    "imageUrl": "q17.png",
+    "options": {
+      "A": "只有(1)及(2)\n(1) and (2) only",
+      "B": "只有(1)及(3)\n(1) and (3) only",
+      "C": "只有(2)及(3)\n(2) and (3) only",
+      "D": "(1)、(2)及(3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "A",
+    "mcType": "statements"
+  },
+  {
+    "questionNumber": 18,
+    "section": "A",
+    "category": "消失中的綠色林冠/Disappearing Green Canopy",
+    "questionText": "以下哪一項最能解釋熱帶雨林被大規模清除後，土壤侵蝕迅速加劇？\nWhich of the following best explains why soil erosion increases rapidly after large-scale clearance of tropical rainforest?",
+    "imageUrl": "q18.png",
+    "options": {
+      "A": "林地清除後氣溫下降\nTemperatures fall after clearance.",
+      "B": "生物多樣性減少\nBiodiversity decreases.",
+      "C": "淋溶作用減弱\nLeaching becomes weaker.",
+      "D": "失去樹冠層截留及樹根固土，地表徑流增加\nInterception by the canopy and soil binding by roots are lost, so surface runoff increases."
+    },
+    "correctAnswer": "D",
+    "mcType": "single"
+  },
+  {
+    "questionNumber": 19,
+    "section": "A",
+    "category": "氣候變化——長期波動還是不可逆轉的趨勢？/Climate Change – Long-term Fluctuations or Irreversible Trend?",
+    "questionText": "以下哪些過程會加劇全球增溫？\n(1) 植物生長加快，吸收更多二氧化碳\n(2) 永久凍土融化，釋放甲烷\n(3) 海水溫度上升，溶解二氧化碳的能力下降\nWhich of the following processes would intensify global warming?\n(1) Plants grow faster and absorb more carbon dioxide.\n(2) Permafrost thaws and releases methane.\n(3) Warmer sea water dissolves less carbon dioxide.",
+    "imageUrl": "q19.png",
+    "options": {
+      "A": "只有(1)及(2)\n(1) and (2) only",
+      "B": "只有(1)及(3)\n(1) and (3) only",
+      "C": "只有(2)及(3)\n(2) and (3) only",
+      "D": "(1)、(2)及(3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "C",
+    "mcType": "statements"
+  },
+  {
+    "questionNumber": 20,
+    "section": "A",
+    "category": "氣候變化——長期波動還是不可逆轉的趨勢？/Climate Change – Long-term Fluctuations or Irreversible Trend?",
+    "questionText": "下圖顯示北半球觀測站 V 2022–2023 年每月的大氣二氧化碳濃度。以下哪些描述是正確的？\n(1) 二氧化碳濃度整體呈上升趨勢\n(2) 濃度約於 5 月最高、約於 9–10 月最低，與北半球植物的生長季節有關\n(3) 2023 年 5 月的濃度較 2022 年 5 月高約 2–3 ppm\nThe figure below shows the monthly atmospheric carbon dioxide concentration at Station V in the Northern Hemisphere in 2022–2023. Which of the following statements are correct?\n(1) The carbon dioxide concentration shows an overall upward trend.\n(2) The concentration is highest around May and lowest around September–October (months 9–10), which is related to the growing season of plants in the Northern Hemisphere.\n(3) The concentration in May 2023 was about 2–3 ppm higher than in May 2022.",
+    "imageUrl": "q20.png",
+    "options": {
+      "A": "只有(1)及(2)\n(1) and (2) only",
+      "B": "只有(1)及(3)\n(1) and (3) only",
+      "C": "只有(2)及(3)\n(2) and (3) only",
+      "D": "(1)、(2)及(3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "D",
+    "mcType": "statements"
+  }
+]

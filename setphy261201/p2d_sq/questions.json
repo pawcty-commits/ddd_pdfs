@@ -1,0 +1,49 @@
+{
+  "paperTitleZh": "物理 全新模擬卷 — 卷二 選修 D 醫學物理學（結構題）",
+  "paperTitle": "Physics Mock — Paper 2 Elective D (Structured)",
+  "durationMinutes": 60,
+  "totalMarks": 10,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "Elective D",
+      "categoryZh": "醫學物理學",
+      "categoryEn": "Medical Physics",
+      "difficultyGrade": "medium",
+      "figureSpecId": "F3-P2DSQ1",
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "一名工廠工人長期在嘈雜的環境下工作。圖 D 顯示正常人耳（N）及該工人（W）的聽覺閾強度級隨頻率 $f$ 的變化（以 $1.0\\times10^{-12}\\ \\text{W m}^{-2}$ 為 $0\\ \\text{dB}$）。\n解釋中耳如何把鼓膜上的聲壓放大，再傳到卵圓窗。",
+          "questionTextEn": "A factory worker has worked in a noisy environment for many years. Figure D shows the threshold intensity level of hearing against frequency $f$ for a normal ear (N) and for the worker (W) ($0\\ \\text{dB}$ corresponds to $1.0\\times10^{-12}\\ \\text{W m}^{-2}$).\nExplain how the middle ear amplifies the sound pressure on the eardrum before passing it to the oval window.",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "鼓膜面積為 $55\\ \\text{mm}^{2}$，卵圓窗面積為 $3.2\\ \\text{mm}^{2}$，聽小骨的槓桿作用令力增至 1.3 倍。估算壓強的放大倍數。",
+          "questionTextEn": "The eardrum area is $55\\ \\text{mm}^{2}$, the oval window area is $3.2\\ \\text{mm}^{2}$, and the lever action of the ossicles increases the force 1.3 times. Estimate the pressure gain.",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "求工廠內噪音的聲強。",
+          "questionTextEn": "Find the sound intensity of the noise in the factory.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "工人戴上耳罩後，到達耳朵的聲強減至原來的 $\\dfrac{1}{200}$。求新的強度級。",
+          "questionTextEn": "With ear defenders on, the intensity reaching the worker's ears falls to $\\dfrac{1}{200}$ of the original. Find the new intensity level.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "一個 $4000\\ \\text{Hz}$ 的純音到達工人耳朵時的聲強為 $1.0\\times10^{-7}\\ \\text{W m}^{-2}$。利用圖 D 判斷工人能否聽到這個聲音，並估算在 $4000\\ \\text{Hz}$ 時，他剛能聽到的最低聲強是正常人的多少倍。",
+          "questionTextEn": "A $4000\\ \\text{Hz}$ pure tone reaches the worker's ear with an intensity of $1.0\\times10^{-7}\\ \\text{W m}^{-2}$. Using Figure D, judge whether the worker can hear it, and estimate how many times the normal threshold intensity his threshold intensity is at $4000\\ \\text{Hz}$.",
+          "totalMarks": 3
+        }
+      ]
+    }
+  ]
+}

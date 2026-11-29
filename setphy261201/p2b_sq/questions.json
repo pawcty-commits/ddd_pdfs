@@ -1,0 +1,55 @@
+{
+  "paperTitleZh": "物理 全新模擬卷 — 卷二 選修 B 原子世界（結構題）",
+  "paperTitle": "Physics Mock — Paper 2 Elective B (Structured)",
+  "durationMinutes": 60,
+  "totalMarks": 10,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "Elective B",
+      "categoryZh": "原子世界",
+      "categoryEn": "Atomic World",
+      "difficultyGrade": "medium",
+      "figureSpecId": "F3-P2BSQ1",
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "氦離子 He$^{+}$ 只有一粒電子，其能級可表示為 $E_n=-\\dfrac{54.4}{n^{2}}\\ \\text{eV}$（$n=1,2,3,\\dots$）。圖 B 顯示它最低的幾個能級。\n解釋為何各能級的能量都是負值。",
+          "questionTextEn": "The helium ion He$^{+}$ has only one electron. Its energy levels are given by $E_n=-\\dfrac{54.4}{n^{2}}\\ \\text{eV}$ ($n=1,2,3,\\dots$). Figure B shows its lowest few levels.\nExplain why the energies of the levels are all negative.",
+          "totalMarks": 1
+        },
+        {
+          "label": "b",
+          "questionTextZh": "寫出基態 He$^{+}$ 的電離能。",
+          "questionTextEn": "Write down the ionization energy of He$^{+}$ in the ground state.",
+          "totalMarks": 1
+        },
+        {
+          "label": "c",
+          "questionTextZh": "動能為 $51.6\\ \\text{eV}$ 的電子與基態 He$^{+}$ 碰撞。He$^{+}$ 最高可被激發至哪個能級？試加解釋。",
+          "questionTextEn": "Electrons of kinetic energy $51.6\\ \\text{eV}$ collide with He$^{+}$ ions in the ground state. What is the highest level to which He$^{+}$ can be excited? Explain.",
+          "totalMarks": 2
+        },
+        {
+          "label": "d(i)",
+          "questionTextZh": "被激發的 He$^{+}$ 回到基態時，最多可放出多少種不同波長的光子？",
+          "questionTextEn": "When the excited He$^{+}$ ions return to the ground state, how many different wavelengths of photons can be emitted at most?",
+          "totalMarks": 2
+        },
+        {
+          "label": "d(ii)",
+          "questionTextZh": "求所放出的光子的最短波長。",
+          "questionTextEn": "Find the shortest wavelength of the photons emitted.",
+          "totalMarks": 2
+        },
+        {
+          "label": "d(iii)",
+          "questionTextZh": "按玻爾模型，He$^{+}$ 第 $n$ 個軌道的半徑為 $r_n=0.0265n^{2}\\ \\text{nm}$，而軌道周長剛好容納 $n$ 個電子的德布羅意波長。求電子在 $n=4$ 軌道上的德布羅意波長。",
+          "questionTextEn": "In the Bohr model, the radius of the $n$th orbit of He$^{+}$ is $r_n=0.0265n^{2}\\ \\text{nm}$, and the circumference of the orbit fits exactly $n$ de Broglie wavelengths of the electron. Find the de Broglie wavelength of the electron in the $n=4$ orbit.",
+          "totalMarks": 2
+        }
+      ]
+    }
+  ]
+}

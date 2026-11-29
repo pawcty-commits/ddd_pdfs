@@ -1,0 +1,85 @@
+{
+  "paperTitleZh": "化學 全新模擬卷 — 卷二 甲部 工業化學",
+  "paperTitle": "Chemistry Mock — Paper 2 Section A Industrial Chemistry",
+  "durationMinutes": 60,
+  "totalMarks": 20,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "P2IND",
+      "categoryZh": "工業化學",
+      "categoryEn": "Industrial Chemistry",
+      "difficultyGrade": "難",
+      "figureSpecId": "C2-P2IND",
+      "totalMarks": 20,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "在 700 K 時，起始的 $[\\mathrm{HI(g)}]$ = 0.0500 M。計算正向反應的初速率。",
+          "questionTextEn": "At 700 K, the initial $[\\mathrm{HI(g)}]$ = 0.0500 M. Calculate the initial rate of the forward reaction.",
+          "totalMarks": 1
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "已知阿累尼烏斯方程 $\\log k = \\text{常數} - \\frac{E_a}{2.303RT}$，計算這反應的活化能 $E_a$（以 kJ mol⁻¹ 為單位）。（氣體常數 R = 8.31 J K⁻¹ mol⁻¹）",
+          "questionTextEn": "Given the Arrhenius equation $\\log k = \\text{constant} - \\frac{E_a}{2.303RT}$, calculate the activation energy $E_a$ of the reaction, in kJ mol⁻¹. (Gas constant R = 8.31 J K⁻¹ mol⁻¹)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(iii)",
+          "questionTextZh": "評論以下陳述：「在 700 K 下加入鉑作催化劑，會令這反應的速率常數增加，但不會改變這反應的平衡常數。」",
+          "questionTextEn": "Comment on the following statement : 'Adding platinum as a catalyst at 700 K increases the rate constant of this reaction but does not change its equilibrium constant.'",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "寫出哈柏法所用的催化劑。",
+          "questionTextEn": "State the catalyst used in the Haber process.",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "雖然較高的壓強有利於氨的生成，工業上哈柏法通常只在約 200 atm 下進行。舉出一個原因。",
+          "questionTextEn": "Although a higher pressure favours the formation of ammonia, the Haber process is usually operated at about 200 atm only. Give one reason.",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "解釋為什麼要把氨從反應混合物中移走（例如把它冷卻液化）。",
+          "questionTextEn": "Explain why ammonia is removed from the reaction mixture (e.g. by cooling to liquefy it).",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(iv)",
+          "questionTextZh": "哈柏法通常在約 450 °C 下進行。\n(1) 輔以麥克斯韋-玻耳茲曼分布曲線，解釋為什麼在 450 °C 時的反應速率比在 350 °C 時高。\n(2) 解釋為什麼工業上不採用更高的溫度（例如 600 °C）。",
+          "questionTextEn": "The Haber process is usually operated at about 450 °C.\n(1) With the aid of Maxwell-Boltzmann distribution curves, explain why the rate of reaction at 450 °C is higher than that at 350 °C.\n(2) Explain why a higher temperature (e.g. 600 °C) is not used in industry.",
+          "totalMarks": 5
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "寫出階段 2 所用的一種催化劑。",
+          "questionTextEn": "State a catalyst used in Stage 2.",
+          "totalMarks": 1
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "根據坐標圖，寫出在 300 °C 和 100 atm 時，平衡混合物中甲醇的百分率。",
+          "questionTextEn": "From the graph, state the percentage of methanol in the equilibrium mixture at 300 °C and 100 atm.",
+          "totalMarks": 1
+        },
+        {
+          "label": "c(iii)",
+          "questionTextZh": "參考坐標圖，解釋為什麼工業上階段 2 通常在約 250 °C 及 50 – 100 atm 下進行。",
+          "questionTextEn": "With reference to the graph, explain why Stage 2 is usually operated at about 250 °C and 50 – 100 atm in industry.",
+          "totalMarks": 4
+        },
+        {
+          "label": "c(iv)",
+          "questionTextZh": "甲醇的一個主要用途是製造甲醛（$\\mathrm{HCHO}$）：在銀催化劑存在下，甲醇蒸氣與氧反應，生成甲醛和水蒸氣。寫出這反應的化學方程式。",
+          "questionTextEn": "A major use of methanol is to make methanal ($\\mathrm{HCHO}$) : in the presence of a silver catalyst, methanol vapour reacts with oxygen to give methanal and steam. Write the chemical equation for this reaction.",
+          "totalMarks": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,467 @@
+{
+  "paperTitleZh": "化學 全新模擬卷 — 卷一乙部",
+  "paperTitle": "Chemistry Mock — Paper 1 Section B",
+  "durationMinutes": 150,
+  "totalMarks": 84,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "P1B",
+      "categoryZh": "地球化學",
+      "categoryEn": "Planet Earth",
+      "difficultyGrade": "中",
+      "figureSpecId": "C2-P1BQ1",
+      "totalMarks": 4,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "下圖顯示一個在救生艇上使用的簡易太陽能蒸餾器。海水放在黑色的盤中，盤上蓋上一塊透明膠片，膠片中央放有一顆小石，令膠片向下傾斜；小石的正下方放有一個杯。\n解釋怎樣可利用這裝置從海水中取得食水。",
+          "questionTextEn": "The diagram below shows a simple solar still used on a lifeboat. Sea water is placed in a black tray covered with a transparent plastic sheet. A pebble placed at the centre of the sheet makes the sheet slope downwards, and a cup is placed directly below the pebble.\nExplain how drinking water can be obtained from sea water using this device.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "提出一個方法，以增加這裝置在一天內所收集食水的體積。",
+          "questionTextEn": "Suggest one way to increase the volume of drinking water collected by this device in a day.",
+          "totalMarks": 1
+        },
+        {
+          "label": "c",
+          "questionTextZh": "香港的海水化淡廠不採用這種方法大規模生產食水。舉出一個原因。",
+          "questionTextEn": "The desalination plant in Hong Kong does not use this method for large-scale production of drinking water. Give one reason.",
+          "totalMarks": 1
+        }
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "section": "P1B",
+      "categoryZh": "金屬",
+      "categoryEn": "Metals",
+      "difficultyGrade": "中",
+      "figureSpecId": null,
+      "totalMarks": 4,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一座海旁的鋼筋混凝土橋採用「外加電流」方法保護鋼筋：鋼筋以導線連接到直流電源的負極，而鋪在混凝土表面的一塊鈦網則連接到電源的正極。\n解釋外加電流怎樣防止鋼筋銹蝕。",
+          "questionTextEn": "A seaside reinforced-concrete bridge uses the 'impressed current' method to protect its steel bars : the steel bars are connected by wires to the negative terminal of a d.c. power supply, while a titanium mesh laid on the concrete surface is connected to the positive terminal.\nExplain how the impressed current prevents the steel bars from rusting.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "若技術員安裝時錯把鋼筋連接到電源的正極，而把鈦網連接到負極，預測鋼筋會有什麼變化。解釋你的答案。",
+          "questionTextEn": "If a technician wrongly connects the steel bars to the positive terminal of the power supply and the titanium mesh to the negative terminal, predict what would happen to the steel bars. Explain your answer.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "section": "P1B",
+      "categoryZh": "微觀世界 I",
+      "categoryEn": "Microscopic World I",
+      "difficultyGrade": "中",
+      "figureSpecId": "C2-P1BQ3",
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "鎵（Ga）是第 III 族元素，可用於製造半導體。下表顯示天然鎵中兩種同位素的豐度，以及鎵的一些物理性質。\n「同位素」一詞是什麼意思？",
+          "questionTextEn": "Gallium (Ga) is a Group III element used in making semiconductors. The tables below show the abundances of the two isotopes in naturally occurring gallium and some physical properties of gallium.\nWhat is meant by the term 'isotopes'?",
+          "totalMarks": 1
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "計算鎵的相對原子質量。",
+          "questionTextEn": "Calculate the relative atomic mass of gallium.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "根據表中的資料，推定鎵的結構，並解釋鎵在固態時能導電的原因。",
+          "questionTextEn": "Based on the information in the table, deduce the structure of gallium and explain why gallium conducts electricity in the solid state.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "在高溫的氣態中，鎵的氯化物以 $\\mathrm{GaCl_3}$ 分子存在。繪出 $\\mathrm{GaCl_3}$ 分子的電子圖（只顯示最外層的電子）。",
+          "questionTextEn": "At high temperatures in the gaseous state, the chloride of gallium exists as $\\mathrm{GaCl_3}$ molecules. Draw the electron diagram of a $\\mathrm{GaCl_3}$ molecule, showing electrons in the outermost shells only.",
+          "totalMarks": 1
+        }
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "section": "P1B",
+      "categoryZh": "化石燃料和碳化合物",
+      "categoryEn": "Fossil Fuels and Carbon Compounds",
+      "difficultyGrade": "易",
+      "figureSpecId": "C2-P1BQ4",
+      "totalMarks": 5,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "丁-1,3-二烯（結構如下）是製造合成橡膠的原料，在室溫下是氣體。\n把丁-1,3-二烯通入溴的有機溶液中。寫出預期的觀察。",
+          "questionTextEn": "Buta-1,3-diene (structure shown below) is a raw material for making synthetic rubber. It is a gas at room temperature.\nButa-1,3-diene is bubbled into a solution of bromine in an organic solvent. State the expected observation.",
+          "totalMarks": 1
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "丁-1,3-二烯與過量溴完全反應。繪出有機生成物的結構。",
+          "questionTextEn": "Buta-1,3-diene reacts completely with excess bromine. Draw the structure of the organic product.",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "寫出丁-1,3-二烯的貯存容器上應貼上的一個危險警告標籤。",
+          "questionTextEn": "State one hazard warning label that should be displayed on a container of buta-1,3-diene.",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "寫出丁-1,3-二烯完全燃燒的化學方程式。",
+          "questionTextEn": "Write the chemical equation for the complete combustion of buta-1,3-diene.",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "寫出把丁-1,3-二烯轉化為丁烷所需的試劑及催化劑。",
+          "questionTextEn": "State the reagent and catalyst needed to convert buta-1,3-diene into butane.",
+          "totalMarks": 1
+        }
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "section": "P1B",
+      "categoryZh": "酸和鹽基",
+      "categoryEn": "Acids and Bases",
+      "difficultyGrade": "難",
+      "figureSpecId": null,
+      "totalMarks": 9,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "某鉀肥的主要成分是硫酸鉀，並含有少量不含硫酸根離子的可溶性雜質。為測定硫酸鉀的含量，進行以下實驗：\n步驟 1：把 4.50 g 鉀肥樣本溶於蒸餾水，並調校成 250.0 $\\text{cm}^3$ 溶液。\n步驟 2：用移液管把 25.00 $\\text{cm}^3$ 溶液轉移至燒杯，加入稀硝酸使溶液酸化，再加入過量氯化鋇溶液。\n步驟 3：把沉澱物過濾，用蒸餾水洗滌，然後放入焗爐中烘乾至質量不再改變。所得沉澱物的質量是 0.523 g。\n描述在步驟 1 中怎樣調校 250.0 $\\text{cm}^3$ 溶液。",
+          "questionTextEn": "A potash fertiliser consists mainly of potassium sulphate, with a small amount of soluble impurities that contain no sulphate ions. To determine the potassium sulphate content, the following experiment was carried out :\nStep 1 : 4.50 g of the fertiliser was dissolved in distilled water and made up to 250.0 $\\text{cm}^3$ of solution.\nStep 2 : 25.00 $\\text{cm}^3$ of the solution was transferred to a beaker by a pipette, acidified with dilute nitric acid, and then excess barium chloride solution was added.\nStep 3 : The precipitate was filtered, washed with distilled water and dried in an oven until there was no further change in mass. The mass of the precipitate obtained was 0.523 g.\nDescribe how the 250.0 $\\text{cm}^3$ solution in Step 1 was made up.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "解釋為什麼在步驟 2 中要加入過量氯化鋇溶液。",
+          "questionTextEn": "Explain why excess barium chloride solution was added in Step 2.",
+          "totalMarks": 1
+        },
+        {
+          "label": "c",
+          "questionTextZh": "寫出步驟 2 中生成沉澱物的離子方程式。",
+          "questionTextEn": "Write the ionic equation for the formation of the precipitate in Step 2.",
+          "totalMarks": 1
+        },
+        {
+          "label": "d",
+          "questionTextZh": "解釋為什麼在步驟 3 中要用蒸餾水洗滌沉澱物。",
+          "questionTextEn": "Explain why the precipitate was washed with distilled water in Step 3.",
+          "totalMarks": 1
+        },
+        {
+          "label": "e",
+          "questionTextZh": "計算樣本中硫酸鉀的質量百分率。\n（相對原子質量：O = 16.0，S = 32.1，K = 39.1，Ba = 137.3）",
+          "questionTextEn": "Calculate the percentage by mass of potassium sulphate in the sample.\n(Relative atomic masses : O = 16.0, S = 32.1, K = 39.1, Ba = 137.3)",
+          "totalMarks": 3
+        },
+        {
+          "label": "f",
+          "questionTextZh": "若鉀肥同時含有少量碳酸鉀，而某學生在步驟 2 中沒有加入稀硝酸，他所得硫酸鉀的質量百分率會較真實值高還是低？解釋你的答案。",
+          "questionTextEn": "If the fertiliser also contained a small amount of potassium carbonate and a student did not add dilute nitric acid in Step 2, would his percentage of potassium sulphate be higher or lower than the true value? Explain your answer.",
+          "totalMarks": 1
+        }
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "section": "P1B",
+      "categoryZh": "酸和鹽基",
+      "categoryEn": "Acids and Bases",
+      "difficultyGrade": "中",
+      "figureSpecId": "C2-P1BQ6",
+      "totalMarks": 5,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "在 25 °C 下，量度兩種一元酸 HX 和 HY 的溶液的 pH，兩個溶液的濃度都是 0.010 M。然後用移液管把每個溶液 10.00 $\\text{cm}^3$ 分別稀釋至 100.0 $\\text{cm}^3$，再量度 pH。結果如下表所示。\n根據稀釋前的數據，推定 HX 和 HY 何者是強酸。解釋你的答案。",
+          "questionTextEn": "At 25 °C, the pH of solutions of two monobasic acids, HX and HY, is measured. Both solutions have a concentration of 0.010 M. 10.00 $\\text{cm}^3$ of each solution is then diluted to 100.0 $\\text{cm}^3$ using a pipette and the pH is measured again. The results are shown in the tables below.\nBased on the data before dilution, deduce which of HX and HY is a strong acid. Explain your answer.",
+          "totalMarks": 1
+        },
+        {
+          "label": "b",
+          "questionTextZh": "解釋為什麼 HY 稀釋十倍後，pH 的增加少於 1。",
+          "questionTextEn": "Explain why the pH of HY increases by less than 1 after a ten-fold dilution.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "把等體積的 0.010 M HX 和 0.010 M HY 分別加進過量的碳酸鈣粉末。比較 (1) 初時釋出氣泡的速率，以及 (2) 最終釋出二氧化碳的總體積。解釋你的答案。",
+          "questionTextEn": "Equal volumes of 0.010 M HX and 0.010 M HY are separately added to excess calcium carbonate powder. Compare (1) the initial rate of effervescence and (2) the total volume of carbon dioxide finally evolved. Explain your answer.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "section": "P1B",
+      "categoryZh": "微觀世界 II",
+      "categoryEn": "Microscopic World II",
+      "difficultyGrade": "中",
+      "figureSpecId": null,
+      "totalMarks": 5,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "下表顯示一些元素的電負性：\nH：2.1　　C：2.5　　S：2.5　　O：3.5\n二氧化碳（O=C=O）和羰基硫（O=C=S）都是直線形分子。解釋為什麼 $\\mathrm{CO_2}$ 是非極性分子，而 OCS 是極性分子。",
+          "questionTextEn": "The electronegativities of some elements are shown below :\nH : 2.1　　C : 2.5　　S : 2.5　　O : 3.5\nCarbon dioxide (O=C=O) and carbonyl sulphide (O=C=S) are both linear molecules. Explain why $\\mathrm{CO_2}$ is a non-polar molecule while OCS is a polar molecule.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "於常溫常壓下，$\\mathrm{H_2O}$ 是液體，而 $\\mathrm{H_2S}$ 是氣體。從分子層面解釋這現象。",
+          "questionTextEn": "At room temperature and pressure, $\\mathrm{H_2O}$ is a liquid while $\\mathrm{H_2S}$ is a gas. Explain this from the molecular level.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "section": "P1B",
+      "categoryZh": "氧化還原反應、化學電池和電解",
+      "categoryEn": "Redox Reactions, Chemical Cells and Electrolysis",
+      "difficultyGrade": "難",
+      "figureSpecId": "C2-P1BQ8",
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "下圖顯示一個化學電池。\n指出哪一個電極是陰極。解釋你的答案。",
+          "questionTextEn": "The diagram below shows a chemical cell.\nState which electrode is the cathode. Explain your answer.",
+          "totalMarks": 1
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "寫出鹽橋中硝酸根離子的遷移方向，並解釋。",
+          "questionTextEn": "State the direction of migration of nitrate ions in the salt bridge, and explain.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "寫出放電時負極的半反應式。",
+          "questionTextEn": "Write the half equation for the reaction at the negative electrode during discharge.",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "根據氧化數，解釋 $\\mathrm{Ag_2O}$ 在放電時被還原。",
+          "questionTextEn": "In terms of oxidation number, explain why $\\mathrm{Ag_2O}$ is reduced during discharge.",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "為這電池充電時，電池的哪一極應連接到充電器的負極？",
+          "questionTextEn": "When the cell is being recharged, which electrode of the cell should be connected to the negative terminal of the charger?",
+          "totalMarks": 1
+        }
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "section": "P1B",
+      "categoryZh": "化學反應和能量",
+      "categoryEn": "Chemical Reactions and Energy",
+      "difficultyGrade": "難",
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "甲氧基甲烷（$\\mathrm{CH_3OCH_3}$，又稱二甲醚）可代替柴油作巴士燃料。已知：\n$\\mathrm{CH_3OCH_3(g) + 3O_2(g) \\rightarrow 2CO_2(g) + 3H_2O(l)}$　　$\\Delta H^{\\circ} = -1460$ kJ mol⁻¹\n「標準燃燒焓變」一詞是什麼意思？",
+          "questionTextEn": "Methoxymethane ($\\mathrm{CH_3OCH_3}$, also called dimethyl ether) can replace diesel as a fuel for buses. Given :\n$\\mathrm{CH_3OCH_3(g) + 3O_2(g) \\rightarrow 2CO_2(g) + 3H_2O(l)}$　　$\\Delta H^{\\circ} = -1460$ kJ mol⁻¹\nWhat is meant by the term 'standard enthalpy change of combustion'?",
+          "totalMarks": 1
+        },
+        {
+          "label": "b",
+          "questionTextZh": "一輛巴士行走一段路程需要 $5.00 \\times 10^5$ kJ 能量。假設燃燒所釋出的熱全部被利用，計算所需甲氧基甲烷的質量（以 kg 為單位）。\n（相對原子質量：H = 1.0，C = 12.0，O = 16.0）",
+          "questionTextEn": "A bus needs $5.00 \\times 10^5$ kJ of energy for a journey. Assuming that all the heat released by combustion is used, calculate the mass of methoxymethane needed, in kg.\n(Relative atomic masses : H = 1.0, C = 12.0, O = 16.0)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "寫出表示 $\\mathrm{CH_3OCH_3(g)}$ 的標準生成焓變的熱化學方程式。",
+          "questionTextEn": "Write the thermochemical equation representing the standard enthalpy change of formation of $\\mathrm{CH_3OCH_3(g)}$.",
+          "totalMarks": 1
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "已知 $\\mathrm{CO_2(g)}$ 和 $\\mathrm{H_2O(l)}$ 的標準生成焓變分別是 −393.5 kJ mol⁻¹ 和 −285.8 kJ mol⁻¹。計算 $\\mathrm{CH_3OCH_3(g)}$ 的標準生成焓變。",
+          "questionTextEn": "Given that the standard enthalpy changes of formation of $\\mathrm{CO_2(g)}$ and $\\mathrm{H_2O(l)}$ are −393.5 kJ mol⁻¹ and −285.8 kJ mol⁻¹ respectively, calculate the standard enthalpy change of formation of $\\mathrm{CH_3OCH_3(g)}$.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "section": "P1B",
+      "categoryZh": "化學反應和能量",
+      "categoryEn": "Chemical Reactions and Energy",
+      "difficultyGrade": "難",
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "",
+          "questionTextZh": "你獲提供以下材料及資料：\n• 一枝蠟燭\n• 一個銅罐、溫度計、100 $\\text{cm}^3$ 量筒、電子天平、鐵架和防風罩\n• 水（比熱容 = 4.20 J g⁻¹ K⁻¹；密度 = 1.00 g $\\text{cm}^{-3}$）\n• 銅罐的熱容可被略去\n＊設計一個實驗，以測定燃燒 1 g 蠟燭中的蠟所釋出的熱量（以 kJ g⁻¹ 為單位）。你的答案須包括實驗步驟、須記錄的數據、怎樣由數據計算結果，以及一個令實驗結果較真實值低的原因。",
+          "questionTextEn": "You are provided with the following materials and information :\n• a candle\n• a copper can, a thermometer, a 100 $\\text{cm}^3$ measuring cylinder, an electronic balance, a stand and a draught shield\n• water (specific heat capacity = 4.20 J g⁻¹ K⁻¹; density = 1.00 g $\\text{cm}^{-3}$)\n• the heat capacity of the copper can is negligible\n* Design an experiment to determine the amount of heat released when 1 g of the wax in the candle is burnt, in kJ g⁻¹. Your answer should include the experimental procedure, the data to be recorded, how the result is calculated from the data, and one reason why the experimental result would be lower than the true value.",
+          "totalMarks": 6
+        }
+      ]
+    },
+    {
+      "questionNumber": 11,
+      "section": "P1B",
+      "categoryZh": "反應速率",
+      "categoryEn": "Rate of Reaction",
+      "difficultyGrade": "中",
+      "figureSpecId": "C2-P1BQ11-a",
+      "totalMarks": 4,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "在室溫下，把 0.196 g 鋅粒加進 50.0 $\\text{cm}^3$ 稀硫酸（過量）中，並用氣筒收集所釋出的氫氣。坐標圖 (a) 顯示所收集氫氣的體積隨時間的變化。\n（在室內條件下，氣體的摩爾體積 = 24.0 $\\text{dm}^3$；假設溶液的體積保持不變）\n根據坐標圖 (a)，計算首 2.0 分鐘內 $\\mathrm{Zn^{2+}(aq)}$ 的平均生成速率（以 mol $\\text{dm}^{-3}$ min⁻¹ 為單位）。",
+          "questionTextEn": "At room temperature, 0.196 g of zinc granules is added to 50.0 $\\text{cm}^3$ of dilute sulphuric acid (in excess) and the hydrogen evolved is collected in a gas syringe. Graph (a) shows the variation in the volume of hydrogen collected with time.\n(Molar volume of gas at room conditions = 24.0 $\\text{dm}^3$; assume that the volume of the solution remains unchanged)\nUsing graph (a), calculate the average rate of formation of $\\mathrm{Zn^{2+}(aq)}$ in the first 2.0 minutes, in mol $\\text{dm}^{-3}$ min⁻¹.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "在坐標圖 (b) 上，用虛線草繪以 0.196 g 鋅粉代替鋅粒進行實驗時所得的曲線。",
+          "questionTextEn": "On graph (b), sketch with a dotted line the curve that would be obtained if 0.196 g of zinc powder were used instead of zinc granules.",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "根據碰撞理論，解釋 b(i) 中兩條曲線起初斜率的分別。",
+          "questionTextEn": "In terms of collision theory, explain the difference in the initial slopes of the two curves in b(i).",
+          "totalMarks": 1
+        }
+      ]
+    },
+    {
+      "questionNumber": 12,
+      "section": "P1B",
+      "categoryZh": "化學平衡",
+      "categoryEn": "Chemical Equilibrium",
+      "difficultyGrade": "難",
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "在某溫度下，把 0.500 mol 乙酸、0.500 mol 甲醇和 0.100 mol 水混合，加入數滴濃硫酸，然後把混合物密封。最終建立以下平衡：\n$\\mathrm{CH_3COOH(l) + CH_3OH(l) \\rightleftharpoons CH_3COOCH_3(l) + H_2O(l)}$\n在平衡時，混合物含 0.320 mol 乙酸甲酯。\n寫出動態平衡的兩個特徵。",
+          "questionTextEn": "At a certain temperature, 0.500 mol of ethanoic acid, 0.500 mol of methanol and 0.100 mol of water are mixed, a few drops of concentrated sulphuric acid are added and the mixture is sealed. The following equilibrium is finally established :\n$\\mathrm{CH_3COOH(l) + CH_3OH(l) \\rightleftharpoons CH_3COOCH_3(l) + H_2O(l)}$\nAt equilibrium, the mixture contains 0.320 mol of methyl ethanoate.\nState two characteristics of a dynamic equilibrium.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "計算這反應在該溫度下的平衡常數 $K_c$。",
+          "questionTextEn": "Calculate the equilibrium constant $K_c$ of the reaction at this temperature.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "在相同溫度下，把少量甲醇加進上述的平衡混合物。描述由加入甲醇的一刻至新平衡建立期間，反應商數 Q 的變化，並解釋。",
+          "questionTextEn": "At the same temperature, a small amount of methanol is added to the above equilibrium mixture. Describe how the reaction quotient Q changes from the moment methanol is added until a new equilibrium is established, and explain.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 13,
+      "section": "P1B",
+      "categoryZh": "碳化合物的化學",
+      "categoryEn": "Chemistry of Carbon Compounds",
+      "difficultyGrade": "極難",
+      "figureSpecId": "C2-P1BQ13",
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "1-甲基環己烯（結構如下）與溴化氫反應，生成主要生成物 P 和次要生成物 Q，兩者是異構體。把 P 和 Q 分別與氫氧化鈉溶液一同回流加熱，P 轉化為醇 R，而 Q 轉化為醇 S。\n根據馬科尼科夫規則，繪出 P 的結構。",
+          "questionTextEn": "1-Methylcyclohexene (structure shown below) reacts with hydrogen bromide to give a major product P and a minor product Q, which are isomers. On heating under reflux with sodium hydroxide solution separately, P is converted into alcohol R and Q into alcohol S.\nAccording to Markovnikov's rule, draw the structure of P.",
+          "totalMarks": 1
+        },
+        {
+          "label": "b",
+          "questionTextZh": "提出一個化學測試以辨別 R 和 S，並寫出預期的觀察。",
+          "questionTextEn": "Suggest a chemical test to distinguish between R and S, and state the expected observations.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "概述一條不多於三個步驟的合成路線，把 Q 轉化為 2-甲基環己酮。寫出每一步驟的試劑、反應條件（如適用）及有機生成物的結構。",
+          "questionTextEn": "Outline a synthetic route, with NO MORE THAN THREE STEPS, to convert Q into 2-methylcyclohexanone. For each step, give the reagent(s), reaction conditions (as appropriate) and the structure of the organic product.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 14,
+      "section": "P1B",
+      "categoryZh": "化學世界中的規律",
+      "categoryEn": "Patterns in the Chemical World",
+      "difficultyGrade": "難",
+      "figureSpecId": "C2-P1BQ14",
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "本題涉及第三周期元素的氧化物和過渡金屬鎳。\n在下面的坐標圖上，草繪 $\\mathrm{Na_2O}$、$\\mathrm{MgO}$、$\\mathrm{Al_2O_3}$、$\\mathrm{SiO_2}$、$\\mathrm{P_4O_{10}}$ 和 $\\mathrm{SO_3}$ 熔點的變化趨勢（不需準確數值）。",
+          "questionTextEn": "This question concerns the oxides of the third period elements and the transition metal nickel.\nOn the graph below, sketch the trend in the melting points of $\\mathrm{Na_2O}$, $\\mathrm{MgO}$, $\\mathrm{Al_2O_3}$, $\\mathrm{SiO_2}$, $\\mathrm{P_4O_{10}}$ and $\\mathrm{SO_3}$ (accurate values are not required).",
+          "totalMarks": 1
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "根據鍵合和結構，解釋 $\\mathrm{MgO}$、$\\mathrm{SiO_2}$ 和 $\\mathrm{SO_3}$ 熔點的差異。",
+          "questionTextEn": "In terms of bonding and structure, explain the differences in the melting points of $\\mathrm{MgO}$, $\\mathrm{SiO_2}$ and $\\mathrm{SO_3}$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "鎳的原子序是 28。寫出鎳原子的電子排布。",
+          "questionTextEn": "The atomic number of nickel is 28. Write the electronic arrangement of a nickel atom.",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "在製造人造牛油的過程中，鎳用於植物油的氫化。這顯示過渡金屬的哪項特性？",
+          "questionTextEn": "In the manufacture of margarine, nickel is used in the hydrogenation of vegetable oils. Which characteristic of transition metals does this show?",
+          "totalMarks": 1
+        }
+      ]
+    },
+    {
+      "questionNumber": 15,
+      "section": "P1B",
+      "categoryZh": "碳化合物的化學",
+      "categoryEn": "Chemistry of Carbon Compounds",
+      "difficultyGrade": "難",
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "",
+          "questionTextZh": "化合物 E 和 F 是分子式為 $\\mathrm{C_4H_8O}$ 的異構體：\nE：2-甲基丙醛，$\\mathrm{(CH_3)_2CHCHO}$\nF：丁酮，$\\mathrm{CH_3COCH_2CH_3}$\n某學生有兩瓶標籤脫落的無色液體，已知分別是 E 和 F。\n＊比較 E 和 F 分別與 (1) 酸化重鉻酸鉀溶液（加熱）和 (2) 硼氫化鈉（$\\mathrm{NaBH_4}$）的反應，並推論這兩種試劑中哪一種可用來辨別兩瓶液體。你的答案須包括有關有機生成物的結構。",
+          "questionTextEn": "Compounds E and F are isomers with molecular formula $\\mathrm{C_4H_8O}$ :\nE : 2-methylpropanal, $\\mathrm{(CH_3)_2CHCHO}$\nF : butanone, $\\mathrm{CH_3COCH_2CH_3}$\nA student has two bottles of colourless liquids which have lost their labels. One contains E and the other contains F.\n* Compare the reactions of E and F with (1) acidified potassium dichromate solution (on heating) and (2) sodium borohydride ($\\mathrm{NaBH_4}$), and deduce which of the two reagents can be used to distinguish the two liquids. Your answer should include the structures of the organic products concerned.",
+          "totalMarks": 6
+        }
+      ]
+    }
+  ]
+}

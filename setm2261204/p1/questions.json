@@ -1,0 +1,356 @@
+{
+  "paperTitleZh": "數學延伸部分 單元二（代數與微積分）全新模擬卷",
+  "paperTitle": "Mathematics Extended Part Module 2 (Algebra and Calculus) Mock",
+  "durationMinutes": 150,
+  "totalMarks": 100,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "A",
+      "categoryZh": "二項式定理",
+      "categoryEn": "Binomial theorem",
+      "difficultyGrade": "易",
+      "figureSpecId": null,
+      "totalMarks": 5,
+      "parts": [
+        {
+          "label": "",
+          "questionTextZh": "設 $n$ 為一正整數。已知在 $\\left(3x+\\frac{1}{x}\\right)^n$ 的展開式中，$x^{n-2}$ 的係數等於 $x^{n-4}$ 的係數。\n求 $n$ 及 $\\frac{1}{x^3}$ 的係數。",
+          "questionTextEn": "Let $n$ be a positive integer. It is given that in the expansion of $\\left(3x+\\frac{1}{x}\\right)^n$, the coefficient of $x^{n-2}$ is equal to the coefficient of $x^{n-4}$.\nFind $n$ and the coefficient of $\\frac{1}{x^3}$.",
+          "totalMarks": 5
+        }
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "section": "A",
+      "categoryZh": "從基本原理求導",
+      "categoryEn": "Differentiation from first principles",
+      "difficultyGrade": "中",
+      "figureSpecId": null,
+      "totalMarks": 5,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $f(x)=\\sin^2 x$。\n證明 $f\\left(\\frac{\\pi}{3}+h\\right)-f\\left(\\frac{\\pi}{3}\\right)=\\sin h\\,\\sin\\left(\\frac{2\\pi}{3}+h\\right)$。",
+          "questionTextEn": "Let $f(x)=\\sin^2 x$.\nProve that $f\\left(\\frac{\\pi}{3}+h\\right)-f\\left(\\frac{\\pi}{3}\\right)=\\sin h\\,\\sin\\left(\\frac{2\\pi}{3}+h\\right)$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "利用 (a)，從基本原理求 $f'\\left(\\frac{\\pi}{3}\\right)$。",
+          "questionTextEn": "Using (a), find $f'\\left(\\frac{\\pi}{3}\\right)$ from first principles.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "section": "A",
+      "categoryZh": "奇函數的定積分性質",
+      "categoryEn": "Definite integrals of odd functions",
+      "difficultyGrade": "易",
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "對所有 $-3\\lt x\\lt 3$，定義 $f(x)=\\ln\\frac{3-x}{3+x}$。\n求 $f(x)+f(-x)$。",
+          "questionTextEn": "For all $-3\\lt x\\lt 3$, define $f(x)=\\ln\\frac{3-x}{3+x}$.\nFind $f(x)+f(-x)$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "利用 (a)，計算 $\\displaystyle\\int_{-2}^{2}\\frac{x^2\\left[1+f(x)\\right]}{x^2+4}\\,dx$。",
+          "questionTextEn": "Using (a), evaluate $\\displaystyle\\int_{-2}^{2}\\frac{x^2\\left[1+f(x)\\right]}{x^2+4}\\,dx$.",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "section": "A",
+      "categoryZh": "三角恆等式及方程",
+      "categoryEn": "Trigonometric identities and equations",
+      "difficultyGrade": "易",
+      "figureSpecId": null,
+      "totalMarks": 5,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "證明 $\\tan\\left(x+\\frac{\\pi}{4}\\right)-\\tan\\left(x-\\frac{\\pi}{4}\\right)\\equiv 2\\sec 2x$。",
+          "questionTextEn": "Prove that $\\tan\\left(x+\\frac{\\pi}{4}\\right)-\\tan\\left(x-\\frac{\\pi}{4}\\right)\\equiv 2\\sec 2x$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "利用 (a)，解方程 $\\tan\\left(x+\\frac{\\pi}{4}\\right)-\\tan\\left(x-\\frac{\\pi}{4}\\right)=4\\cos 2x$，其中 $0\\lt x\\lt \\pi$。",
+          "questionTextEn": "Using (a), solve the equation $\\tan\\left(x+\\frac{\\pi}{4}\\right)-\\tan\\left(x-\\frac{\\pi}{4}\\right)=4\\cos 2x$, where $0\\lt x\\lt \\pi$.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "section": "A",
+      "categoryZh": "矩陣的代數性質",
+      "categoryEn": "Algebra of matrices",
+      "difficultyGrade": "中",
+      "figureSpecId": null,
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $M=\\begin{pmatrix}7&-4\\\\9&-5\\end{pmatrix}$。將 $2\\times 2$ 單位矩陣記為 $I$。\n證明 $M^2=2M-I$。",
+          "questionTextEn": "Let $M=\\begin{pmatrix}7&-4\\\\9&-5\\end{pmatrix}$. Denote the $2\\times 2$ identity matrix by $I$.\nProve that $M^2=2M-I$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "利用 (a)，證明 $M^4=4M-3I$。",
+          "questionTextEn": "Using (a), prove that $M^4=4M-3I$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "某人宣稱存在實數 $p$ 及 $q$ 使得 $(pM+qI)^2=M$。該宣稱是否正確？解釋你的答案。",
+          "questionTextEn": "Someone claims that there exist real numbers $p$ and $q$ such that $(pM+qI)^2=M$. Is the claim correct? Explain your answer.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "section": "A",
+      "categoryZh": "旋轉體體積及相關變率",
+      "categoryEn": "Volume of solid of revolution and related rates",
+      "difficultyGrade": "中難",
+      "figureSpecId": "X2-3-Q6",
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "考慮曲線 $C：y=\\sqrt{x}\\,e^{-\\frac{x}{4}}$，其中 $x\\ge 0$。設 $a$ 為一正數。$P$ 為 $C$ 上的一點，其 $x$ 坐標為 $a$。設 $R$ 為 $C$、$x$ 軸與通過 $P$ 的垂直線圍成的區域（見圖 1）。將 $R$ 繞 $x$ 軸旋轉所得的旋轉體的體積記為 $V$。\n證明 $V=4\\pi-2\\pi(a+2)e^{-\\frac{a}{2}}$。",
+          "questionTextEn": "Consider the curve $C: y=\\sqrt{x}\\,e^{-\\frac{x}{4}}$, where $x\\ge 0$. Let $a$ be a positive number. $P$ is a point on $C$ with $x$-coordinate $a$. Let $R$ be the region bounded by $C$, the $x$-axis and the vertical line passing through $P$ (see Figure 1). Denote the volume of the solid of revolution generated by revolving $R$ about the $x$-axis by $V$.\nProve that $V=4\\pi-2\\pi(a+2)e^{-\\frac{a}{2}}$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "假設 $P$ 沿 $C$ 移動，使得 $a$ 隨時間 $t$（以秒量度）增加，且 $V$ 以每秒 $\\pi$ 立方單位的恆速率增加。求當 $a=4$ 時 $P$ 的 $y$ 坐標的變率。",
+          "questionTextEn": "Assume that $P$ moves along $C$ such that $a$ increases with time $t$ (measured in seconds) and $V$ increases at a constant rate of $\\pi$ cubic units per second. Find the rate of change of the $y$-coordinate of $P$ when $a=4$.",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "section": "A",
+      "categoryZh": "不定積分及曲線方程",
+      "categoryEn": "Indefinite integration and equation of curve",
+      "difficultyGrade": "中",
+      "figureSpecId": null,
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $k$ 為一常數。考慮曲線 $\\Gamma$，其中 $x\\gt 0$。在 $\\Gamma$ 上的任意點 $(x,y)$，$\\Gamma$ 的切線的斜率為 $\\frac{k-\\ln x}{x^2}$。已知 $\\Gamma$ 通過點 $(1,0)$。\n以 $k$ 表 $\\Gamma$ 的方程。",
+          "questionTextEn": "Let $k$ be a constant. Consider the curve $\\Gamma$, where $x\\gt 0$. At any point $(x,y)$ on $\\Gamma$, the slope of the tangent to $\\Gamma$ is $\\frac{k-\\ln x}{x^2}$. It is given that $\\Gamma$ passes through the point $(1,0)$.\nFind the equation of $\\Gamma$ in terms of $k$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "求 $\\Gamma$ 的極大點。",
+          "questionTextEn": "Find the maximum point of $\\Gamma$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "$\\Gamma$ 與 $x$ 軸有多少個交點？解釋你的答案。",
+          "questionTextEn": "How many points of intersection do $\\Gamma$ and the $x$-axis have? Explain your answer.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "section": "A",
+      "categoryZh": "數學歸納法及三角函數",
+      "categoryEn": "Mathematical induction and trigonometric functions",
+      "difficultyGrade": "中難",
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $0\\lt \\theta\\lt \\frac{\\pi}{2}$。\n利用數學歸納法，證明對所有正整數 $n$，$\\displaystyle\\sum_{k=1}^{n}\\frac{1}{2^k}\\tan\\frac{\\theta}{2^k}=\\frac{1}{2^n}\\cot\\frac{\\theta}{2^n}-\\cot\\theta$。",
+          "questionTextEn": "Let $0\\lt \\theta\\lt \\frac{\\pi}{2}$.\nUsing mathematical induction, prove that $\\displaystyle\\sum_{k=1}^{n}\\frac{1}{2^k}\\tan\\frac{\\theta}{2^k}=\\frac{1}{2^n}\\cot\\frac{\\theta}{2^n}-\\cot\\theta$ for all positive integers $n$.",
+          "totalMarks": 4
+        },
+        {
+          "label": "b",
+          "questionTextZh": "利用 (a)，以 $n$ 及 $\\theta$ 表 $\\displaystyle\\sum_{k=1}^{n}\\frac{1}{4^k}\\sec^2\\frac{\\theta}{2^k}$。",
+          "questionTextEn": "Using (a), express $\\displaystyle\\sum_{k=1}^{n}\\frac{1}{4^k}\\sec^2\\frac{\\theta}{2^k}$ in terms of $n$ and $\\theta$.",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "section": "B",
+      "categoryZh": "曲線的漸近線、拐點及面積",
+      "categoryEn": "Asymptotes, points of inflexion and area",
+      "difficultyGrade": "難",
+      "figureSpecId": null,
+      "totalMarks": 12,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "對所有 $x≠\\pm 1$，定義 $f(x)=\\frac{x^3-4x}{x^2-1}$。將 $y=f(x)$ 的圖像記為 $G$。\n求 $G$ 的漸近線。",
+          "questionTextEn": "For all $x≠\\pm 1$, define $f(x)=\\frac{x^3-4x}{x^2-1}$. Denote the graph of $y=f(x)$ by $G$.\nFind the asymptote(s) of $G$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "求 $f'(x)$ 及 $f''(x)$。",
+          "questionTextEn": "Find $f'(x)$ and $f''(x)$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "某人宣稱：由於 $G$ 沒有轉向點，所以對任何實數 $k$，直線 $y=k$ 與 $G$ 恰有一個交點。你是否同意？解釋你的答案。",
+          "questionTextEn": "Someone claims that since $G$ has no turning points, the straight line $y=k$ meets $G$ at exactly one point for any real number $k$. Do you agree? Explain your answer.",
+          "totalMarks": 2
+        },
+        {
+          "label": "d",
+          "questionTextZh": "求 $G$ 的拐點。",
+          "questionTextEn": "Find the point(s) of inflexion of $G$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "e",
+          "questionTextZh": "求 $G$、$x$ 軸與直線 $x=3$ 圍成的區域的面積。",
+          "questionTextEn": "Find the area of the region bounded by $G$, the $x$-axis and the straight line $x=3$.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "section": "B",
+      "categoryZh": "遞推公式及定積分的不等式",
+      "categoryEn": "Reduction formula and inequalities of definite integrals",
+      "difficultyGrade": "難",
+      "figureSpecId": null,
+      "totalMarks": 13,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "對所有非負整數 $n$，定義 $I_n=\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\tan^n x\\,dx$。\n證明對所有整數 $n\\ge 2$，$I_n+I_{n-2}=\\frac{1}{n-1}$。",
+          "questionTextEn": "For any non-negative integer $n$, define $I_n=\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\tan^n x\\,dx$.\nProve that $I_n+I_{n-2}=\\frac{1}{n-1}$ for any integer $n\\ge 2$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "計算 $I_6$。",
+          "questionTextEn": "Evaluate $I_6$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "證明對所有非負整數 $n$，$I_{n+2}\\lt I_n$。",
+          "questionTextEn": "Prove that $I_{n+2}\\lt I_n$ for any non-negative integer $n$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "證明對所有整數 $n\\ge 2$，$\\frac{1}{2(n+1)}\\lt I_n\\lt \\frac{1}{2(n-1)}$。利用此結果及 (b)，證明 $\\frac{46}{15}\\lt \\pi\\lt \\frac{334}{105}$。",
+          "questionTextEn": "Prove that $\\frac{1}{2(n+1)}\\lt I_n\\lt \\frac{1}{2(n-1)}$ for any integer $n\\ge 2$. Using this result and (b), prove that $\\frac{46}{15}\\lt \\pi\\lt \\frac{334}{105}$.",
+          "totalMarks": 5
+        }
+      ]
+    },
+    {
+      "questionNumber": 11,
+      "section": "B",
+      "categoryZh": "線性方程組",
+      "categoryEn": "Systems of linear equations",
+      "difficultyGrade": "難",
+      "figureSpecId": null,
+      "totalMarks": 13,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "考慮實變數 $x, y, z$ 的線性方程組 $(E)$：$\\begin{cases}x+y+2z=9\\\\x+2y+az=13\\\\2x+3y+5z=b\\end{cases}$，其中 $a, b\\in\\mathbf{R}$。\n證明 $(E)$ 有唯一解。",
+          "questionTextEn": "Consider the system of linear equations in real variables $x, y, z$: $(E)$: $\\begin{cases}x+y+2z=9\\\\x+2y+az=13\\\\2x+3y+5z=b\\end{cases}$, where $a, b\\in\\mathbf{R}$.\nProve that $(E)$ has a unique solution.",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "解 $(E)$，答案以 $a$ 及 $b$ 表達。",
+          "questionTextEn": "Solve $(E)$, giving the answers in terms of $a$ and $b$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "若 $(E)$ 有解，證明 $b=22$。",
+          "questionTextEn": "If $(E)$ is consistent, prove that $b=22$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "假設 $b=22$。解 $(E)$。",
+          "questionTextEn": "Assume that $b=22$. Solve $(E)$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "某人宣稱存在實數 $a$ 及 $b$，使得在 $(E)$ 的解 $(x,y,z)$ 之中，恰有三個解的 $x$、$y$ 及 $z$ 均為正整數。你是否同意？解釋你的答案。",
+          "questionTextEn": "Someone claims that there exist real numbers $a$ and $b$ such that, among the solutions $(x,y,z)$ of $(E)$, there are exactly three solutions with $x$, $y$ and $z$ all being positive integers. Do you agree? Explain your answer.",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 12,
+      "section": "B",
+      "categoryZh": "向量、平面及直線",
+      "categoryEn": "Vectors, planes and lines",
+      "difficultyGrade": "難",
+      "figureSpecId": null,
+      "totalMarks": 12,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $\\overrightarrow{OA}=\\mathbf{i}+2\\mathbf{k}$、$\\overrightarrow{OB}=3\\mathbf{i}+\\mathbf{j}+\\mathbf{k}$、$\\overrightarrow{OC}=2\\mathbf{i}+3\\mathbf{j}+4\\mathbf{k}$ 及 $\\overrightarrow{OD}=5\\mathbf{i}-2\\mathbf{j}+4\\mathbf{k}$，其中 $O$ 為原點。將包含 $A$、$B$ 及 $C$ 的平面記為 $\\Pi$。\n求 $\\overrightarrow{AB}\\times\\overrightarrow{AC}$。",
+          "questionTextEn": "Let $\\overrightarrow{OA}=\\mathbf{i}+2\\mathbf{k}$, $\\overrightarrow{OB}=3\\mathbf{i}+\\mathbf{j}+\\mathbf{k}$, $\\overrightarrow{OC}=2\\mathbf{i}+3\\mathbf{j}+4\\mathbf{k}$ and $\\overrightarrow{OD}=5\\mathbf{i}-2\\mathbf{j}+4\\mathbf{k}$, where $O$ is the origin. Denote the plane containing $A$, $B$ and $C$ by $\\Pi$.\nFind $\\overrightarrow{AB}\\times\\overrightarrow{AC}$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "求角錐體 $ABCD$ 的體積。",
+          "questionTextEn": "Find the volume of the tetrahedron $ABCD$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "$L$ 是否垂直於 $\\Pi$？解釋你的答案。",
+          "questionTextEn": "Is $L$ perpendicular to $\\Pi$? Explain your answer.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "求 $\\overrightarrow{OE}$。",
+          "questionTextEn": "Find $\\overrightarrow{OE}$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "c(iii)",
+          "questionTextZh": "求實數 $s$ 及 $t$ 使得 $\\overrightarrow{AE}=s\\overrightarrow{AB}+t\\overrightarrow{AC}$。$E$ 是否位於 $\\triangle ABC$ 內？解釋你的答案。",
+          "questionTextEn": "Find the real numbers $s$ and $t$ such that $\\overrightarrow{AE}=s\\overrightarrow{AB}+t\\overrightarrow{AC}$. Does $E$ lie inside $\\triangle ABC$? Explain your answer.",
+          "totalMarks": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "questionNumber": 1,
+    "section": "Elective A",
+    "category": "天文學及航天科學/Astronomy and Space Science",
+    "questionText": "一枚質量為 $500\\ \\text{kg}$ 的人造衞星由地面被送到離地面高度為 $2R$ 處，其中 $R=6.37\\times10^{6}\\ \\text{m}$ 為地球半徑。地面的重力加速度為 $9.81\\ \\text{m s}^{-2}$。衞星重力勢能的增加是多少？\nA satellite of mass $500\\ \\text{kg}$ is raised from the Earth's surface to a height of $2R$ above the surface, where $R=6.37\\times10^{6}\\ \\text{m}$ is the Earth's radius. The acceleration due to gravity at the surface is $9.81\\ \\text{m s}^{-2}$. What is the increase in gravitational potential energy of the satellite?",
+    "imageUrl": "q1.png",
+    "options": {
+      "A": "$1.04\\times10^{10}\\ \\text{J}$",
+      "B": "$2.08\\times10^{10}\\ \\text{J}$",
+      "C": "$3.12\\times10^{10}\\ \\text{J}$",
+      "D": "$6.25\\times10^{10}\\ \\text{J}$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 2,
+    "section": "Elective A",
+    "category": "天文學及航天科學/Astronomy and Space Science",
+    "questionText": "香港位於北緯 $22.3^{\\circ}$。在香港，以下哪顆恆星永遠不會升到地平線之上？\nHong Kong is at latitude $22.3^{\\circ}$ N. Which of the following stars can never rise above the horizon as seen from Hong Kong?",
+    "imageUrl": "q2.png",
+    "options": {
+      "A": "赤緯 $+80^{\\circ}$ 的恆星\na star of declination $+80^{\\circ}$",
+      "B": "赤緯 $-30^{\\circ}$ 的恆星\na star of declination $-30^{\\circ}$",
+      "C": "赤緯 $-60^{\\circ}$ 的恆星\na star of declination $-60^{\\circ}$",
+      "D": "赤緯 $-75^{\\circ}$ 的恆星\na star of declination $-75^{\\circ}$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 3,
+    "section": "Elective A",
+    "category": "天文學及航天科學/Astronomy and Space Science",
+    "questionText": "一艘太空船上面積 $4.0\\ \\text{m}^{2}$ 的太陽能板在距太陽 $1.0\\ \\text{AU}$ 處可提供某功率。太空船飛到距太陽 $9.5\\ \\text{AU}$ 的土星附近時，若要提供相同的功率，太陽能板的面積須為多少？（假設效率不變，且太陽能板總是正對太陽）\nA solar panel of area $4.0\\ \\text{m}^{2}$ on a spacecraft supplies a certain power at $1.0\\ \\text{AU}$ from the Sun. Near Saturn, $9.5\\ \\text{AU}$ from the Sun, what panel area is needed to supply the same power? (Assume the efficiency is unchanged and the panel always faces the Sun.)",
+    "imageUrl": "q3.png",
+    "options": {
+      "A": "$0.044\\ \\text{m}^{2}$",
+      "B": "$38\\ \\text{m}^{2}$",
+      "C": "$361\\ \\text{m}^{2}$",
+      "D": "$3430\\ \\text{m}^{2}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 4,
+    "section": "Elective A",
+    "category": "天文學及航天科學/Astronomy and Space Science",
+    "questionText": "以下哪些觀測結果可作為地球環繞太陽運行的證據（即不能以地球靜止不動的模型解釋）？\n(1) 較近的恆星有周年視差。\n(2) 火星有時會在恆星背景上作逆行運動。\n(3) 同一顆恆星的光譜線的都卜勒頻移，以一年為周期變化。\nWhich of the following observations provide evidence that the Earth orbits the Sun (i.e. cannot be explained by a model with a stationary Earth)?\n(1) Nearby stars show annual parallax.\n(2) Mars sometimes shows retrograde motion against the background stars.\n(3) The Doppler shift of the spectral lines of a star varies with a period of one year.",
+    "imageUrl": "q4.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (1) 及 (3)\n(1) and (3) only",
+      "C": "只有 (2) 及 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 及 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 5,
+    "section": "Elective A",
+    "category": "天文學及航天科學/Astronomy and Space Science",
+    "questionText": "下圖顯示在數個月內，每隔一段時間記錄一顆外行星在恆星背景上的位置，行星由 P 依次經 Q、R 移至 S（E 表示東方）。在哪一點時，該行星最接近「衝」（即地球位於太陽與該行星之間的連線上）？\nThe figure below shows the positions of a superior planet against the background stars recorded at intervals over several months. The planet moves from P through Q and R to S (E indicates east). At which point is the planet closest to opposition (i.e. the Earth lies on the line between the Sun and the planet)?",
+    "imageUrl": "q5.png",
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 6,
+    "section": "Elective A",
+    "category": "天文學及航天科學/Astronomy and Space Science",
+    "questionText": "下圖（俯視，未按比例）顯示太陽、地球 E 現時在軌道上的位置，以及四個遙遠星座 K、L、M、N 的方向。地球沿箭嘴方向公轉。三個月後，哪個星座在午夜時位於天空最高處？哪個星座整晚都看不見？\nThe figure below (top view, not to scale) shows the Sun, the present position of the Earth E in its orbit, and the directions of four distant constellations K, L, M and N. The Earth orbits in the direction of the arrow. Three months later, which constellation is highest in the sky at midnight, and which cannot be seen at all during the night?",
+    "imageUrl": "q6.png",
+    "options": {
+      "A": "午夜最高：N；看不見：L\nhighest at midnight: N; not seen: L",
+      "B": "午夜最高：L；看不見：N\nhighest at midnight: L; not seen: N",
+      "C": "午夜最高：K；看不見：M\nhighest at midnight: K; not seen: M",
+      "D": "午夜最高：M；看不見：K\nhighest at midnight: M; not seen: K"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 7,
+    "section": "Elective A",
+    "category": "天文學及航天科學/Astronomy and Space Science",
+    "questionText": "恆星 S 的視星等為 $+0.5$，絕對星等為 $+2.5$。以下哪些描述正確？\n(1) S 與地球的距離小於 $10\\ \\text{pc}$。\n(2) 若把 S 移到距地球 $10\\ \\text{pc}$ 處，它會看起來較光亮。\n(3) S 現時的視亮度約為它在 $10\\ \\text{pc}$ 處時的 6.3 倍。\nStar S has an apparent magnitude of $+0.5$ and an absolute magnitude of $+2.5$. Which of the following statements is/are correct?\n(1) S is less than $10\\ \\text{pc}$ from the Earth.\n(2) If S were moved to $10\\ \\text{pc}$ from the Earth, it would appear brighter.\n(3) The present apparent brightness of S is about 6.3 times what it would be at $10\\ \\text{pc}$.",
+    "imageUrl": "q7.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (2)\n(2) only",
+      "C": "只有 (1) 及 (2)\n(1) and (2) only",
+      "D": "只有 (1) 及 (3)\n(1) and (3) only"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 8,
+    "section": "Elective A",
+    "category": "天文學及航天科學/Astronomy and Space Science",
+    "questionText": "一個旋轉的螺旋星系側向地球。下圖顯示實驗室光源的氫 Hβ 譜線（$486.1\\ \\text{nm}$），以及從星系左邊緣（L）和右邊緣（R）所量得的同一譜線。星系整體的徑向運動及邊緣的旋轉速率分別是多少？\nA rotating spiral galaxy is seen edge-on. The figure below shows the hydrogen Hβ line from a laboratory source ($486.1\\ \\text{nm}$) and the same line measured at the left edge (L) and the right edge (R) of the galaxy. What are the radial motion of the galaxy as a whole and the rotational speed at its edge?",
+    "imageUrl": "q8.png",
+    "options": {
+      "A": "遠離，$3.02\\times10^{3}\\ \\text{km s}^{-1}$；$309\\ \\text{km s}^{-1}$\nreceding, $3.02\\times10^{3}\\ \\text{km s}^{-1}$; $309\\ \\text{km s}^{-1}$",
+      "B": "接近，$3.02\\times10^{3}\\ \\text{km s}^{-1}$；$309\\ \\text{km s}^{-1}$\napproaching, $3.02\\times10^{3}\\ \\text{km s}^{-1}$; $309\\ \\text{km s}^{-1}$",
+      "C": "遠離，$3.02\\times10^{3}\\ \\text{km s}^{-1}$；$617\\ \\text{km s}^{-1}$\nreceding, $3.02\\times10^{3}\\ \\text{km s}^{-1}$; $617\\ \\text{km s}^{-1}$",
+      "D": "遠離，$3.33\\times10^{3}\\ \\text{km s}^{-1}$；$309\\ \\text{km s}^{-1}$\nreceding, $3.33\\times10^{3}\\ \\text{km s}^{-1}$; $309\\ \\text{km s}^{-1}$"
+    },
+    "correctAnswer": "A"
+  }
+]

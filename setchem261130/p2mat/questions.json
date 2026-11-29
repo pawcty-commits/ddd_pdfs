@@ -1,0 +1,79 @@
+{
+  "paperTitleZh": "化學 全新模擬卷 — 卷二 乙部 物料化學",
+  "paperTitle": "Chemistry Mock — Paper 2 Section B Materials Chemistry",
+  "durationMinutes": 60,
+  "totalMarks": 20,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "P2MAT",
+      "categoryZh": "物料化學",
+      "categoryEn": "Materials Chemistry",
+      "difficultyGrade": "難",
+      "figureSpecId": "C2-P2MAT",
+      "totalMarks": 20,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "根據 K 的結構，解釋為什麼 K 能呈液晶特性。",
+          "questionTextEn": "With reference to its structure, explain why K shows liquid-crystalline behaviour.",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "寫出液晶的一個用途。",
+          "questionTextEn": "State one use of liquid crystals.",
+          "totalMarks": 1
+        },
+        {
+          "label": "a(iii)",
+          "questionTextZh": "在 40 °C 時，K 處於什麼狀態？與 30 °C 時比較，K 分子的排列有何不同？",
+          "questionTextEn": "What is the state of K at 40 °C? How does the arrangement of K molecules differ from that at 30 °C?",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "計算以這方法製造苯乙烯的原子經濟。（相對原子質量：H = 1.0，C = 12.0）",
+          "questionTextEn": "Calculate the atom economy of making styrene by this method. (Relative atomic masses : H = 1.0, C = 12.0)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "解釋為什麼聚苯乙烯是熱塑性塑膠。",
+          "questionTextEn": "Explain why polystyrene is a thermoplastic.",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "寫出苯乙烯（$\\mathrm{C_8H_8}$）完全燃燒的化學方程式。",
+          "questionTextEn": "Write the chemical equation for the complete combustion of styrene ($\\mathrm{C_8H_8}$).",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(iv)",
+          "questionTextZh": "解釋為什麼聚苯乙烯不能生物降解。",
+          "questionTextEn": "Explain why polystyrene is not biodegradable.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(v)",
+          "questionTextZh": "天然橡膠製成的橡皮圈須經硫化處理。寫出硫化時加入的物質，以及硫化對橡膠性質的一項影響，並解釋。",
+          "questionTextEn": "Rubber bands made from natural rubber are vulcanised. State the substance added in vulcanisation, and state and explain one effect of vulcanisation on the properties of the rubber.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "電子插座內的彈片以磷青銅製造。磷青銅是銅與錫及少量磷的合金。\n(1) 解釋為什麼磷青銅比純銅硬。\n(2) 從結構和鍵合的角度，解釋為什麼磷青銅能導電。",
+          "questionTextEn": "The spring contacts in electrical sockets are made of phosphor bronze, an alloy of copper with tin and a little phosphorus.\n(1) Explain why phosphor bronze is harder than pure copper.\n(2) In terms of structure and bonding, explain why phosphor bronze can conduct electricity.",
+          "totalMarks": 4
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "鎳具有面心立方（立方密堆積）結構；在這結構中，原子沿晶胞每一面的對角線互相接觸。鎳的密度是 8.91 g $\\text{cm}^{-3}$。\n(1) 解釋每個晶胞含有多少個鎳原子。\n(2) 計算晶胞的邊長（以 cm 為單位）。\n(3) 計算鎳原子的半徑（以 cm 為單位）。\n（相對原子質量：Ni = 58.7；阿佛加德羅常數 = $6.02 \\times 10^{23}$ mol⁻¹）",
+          "questionTextEn": "Nickel has a face-centred cubic (cubic close-packed) structure; in this structure the atoms touch one another along the diagonal of each face of the unit cell. The density of nickel is 8.91 g $\\text{cm}^{-3}$.\n(1) Explain how many nickel atoms there are in each unit cell.\n(2) Calculate the edge length of the unit cell, in cm.\n(3) Calculate the radius of a nickel atom, in cm.\n(Relative atomic mass : Ni = 58.7; Avogadro constant = $6.02 \\times 10^{23}$ mol⁻¹)",
+          "totalMarks": 4
+        }
+      ]
+    }
+  ]
+}

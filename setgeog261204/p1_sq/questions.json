@@ -1,0 +1,306 @@
+{
+  "paperTitleZh": "地理 全新模擬卷 — 卷一",
+  "paperTitle": "Geography Mock — Paper 1",
+  "durationMinutes": 165,
+  "totalMarks": 66,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "B",
+      "categoryZh": "實地考察",
+      "categoryEn": "Fieldwork",
+      "difficultyGrade": "中上",
+      "figureSpecId": null,
+      "totalMarks": 18,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一組中學生在河背谷（虛構）一個農業區進行實地考察，題目為「河背谷農地的土壤濕度及土地利用隨與河流距離的變化」。他們的假設是：「距離河背河愈遠，土壤濕度愈低，而農地的作物愈不需要大量用水。」\n學生於 2025 年 11 月某日（乾季）沿一條由河岸向東伸延 300 m 的樣條設置 7 個抽樣點，量度土壤濕度，並記錄主要作物及灌溉方式。表 1a 為學生的考察步驟，圖 1a 為考察地點的略圖，表 1b 為考察結果。\n\n表 1a　考察步驟\n步驟 | 內容\n1 | 由河岸起沿樣條向東，每隔 50 m 設一個抽樣點（抽樣點 1–7）。\n2 | 在每個抽樣點，把土壤濕度計的探針插入表土約 5 cm，記錄讀數一次。\n3 | 記錄抽樣點所在農地的主要作物及灌溉方式。\n4 | 由抽樣點 1 開始順序量度，於同日 13:00–16:00 完成全部抽樣點。\n\n（圖 1a　河背谷考察地點略圖：見題目圖）\n\n表 1b　考察結果\n抽樣點 | 與河岸距離 (m) | 土壤濕度 (%) | 主要作物 | 灌溉方式\n1 | 0 | 46 | 通菜 | 引河水入田\n2 | 50 | 41 | 西洋菜 | 引河水入田\n3 | 100 | 35 | 菜心 | 水喉淋水\n4 | 150 | 39 | 菜心 | 灌溉渠引水\n5 | 200 | 24 | 番薯 | 沒有（只靠雨水）\n6 | 250 | 19 | 番薯 | 沒有（只靠雨水）\n7 | 300 | 15 | 沒有（荒廢） | 沒有\n評估學生在這次考察中採用的抽樣方法。 (4 分)",
+          "questionTextEn": "A group of secondary students carried out fieldwork in a farming area in Ho Pui Valley (fictional). The fieldwork topic was 'Changes in soil moisture and land use of farmland in Ho Pui Valley with distance from the river'. Their hypothesis was: 'The further from Ho Pui River, the lower the soil moisture, and the less water the crops on the farmland need.'\nOn one day in November 2025 (dry season), the students set up 7 sampling points along a transect extending 300 m east from the river bank. They measured soil moisture and recorded the main crop and irrigation method. Table 1a shows the students' fieldwork procedure, Figure 1a is a sketch map of the fieldwork site and Table 1b shows the results.\n\nTable 1a  Fieldwork procedure\nStep | Details\n1 | Starting from the river bank, set a sampling point every 50 m eastwards along the transect (points 1–7).\n2 | At each sampling point, insert the probe of a soil moisture meter about 5 cm into the topsoil and record one reading.\n3 | Record the main crop and the irrigation method of the farmland at the sampling point.\n4 | Measure the points in order starting from point 1, completing all points between 13:00 and 16:00 on the same day.\n\n(Figure 1a  Sketch map of the fieldwork site in Ho Pui Valley: see the question image)\n\nTable 1b  Fieldwork results\nSampling point | Distance from river bank (m) | Soil moisture (%) | Main crop | Irrigation method\n1 | 0 | 46 | Water spinach | River water led into the field\n2 | 50 | 41 | Watercress | River water led into the field\n3 | 100 | 35 | Choi sum | Hose watering\n4 | 150 | 39 | Choi sum | Water from the irrigation channel\n5 | 200 | 24 | Sweet potato | None (rain-fed)\n6 | 250 | 19 | Sweet potato | None (rain-fed)\n7 | 300 | 15 | None (abandoned) | None\nEvaluate the sampling method used by the students in this fieldwork. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b",
+          "questionTextZh": "參考表 1a，評估學生量度土壤濕度的方法。 (4 分)",
+          "questionTextEn": "With reference to Table 1a, evaluate the method used by the students to measure soil moisture. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "c",
+          "questionTextZh": "參考表 1b，計算抽樣點 1–3 及抽樣點 5–7 的平均土壤濕度，並描述土壤濕度與距離河岸的關係。指出表 1b 中的一個異常數值。 (4 分)",
+          "questionTextEn": "With reference to Table 1b, calculate the mean soil moisture of sampling points 1–3 and of sampling points 5–7, and describe the relationship between soil moisture and distance from the river bank. Identify an anomaly in Table 1b. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "d",
+          "questionTextZh": "有同學認為這次考察的結果未能有效驗證假設。試建議如何改善這次考察的設計，以提高其效度及可靠性。 (6 分)",
+          "questionTextEn": "A classmate thinks the results of this fieldwork cannot effectively test the hypothesis. Suggest how the design of this fieldwork could be improved to increase its validity and reliability. (6 marks)",
+          "totalMarks": 6
+        }
+      ],
+      "marks": 18,
+      "isFieldwork": true
+    },
+    {
+      "questionNumber": 2,
+      "section": "C",
+      "categoryZh": "改善河流環境",
+      "categoryEn": "Managing Rivers and Coastal Environments",
+      "difficultyGrade": "中上",
+      "figureSpecId": null,
+      "totalMarks": 18,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "河流 K（虛構）流經國家 M 一個寬闊的平原。城鎮 T 位於河流 K 下游的泛濫平原上，近年多次受洪水影響。圖 2a 為河流 K 下游的略圖。表 2a 為 2024 年 8 月一場暴雨期間，城鎮 T 附近水文站 H 錄得的雨量及流量（虛構數據）。暴雨前一星期，河流 K 的流域已持續下雨。\n\n（圖 2a　河流 K 下游略圖：見題目圖）\n\n表 2a　水文站 H 的雨量及流量（2024 年 8 月）\n時間 (h) | 雨量（前 2 小時，mm） | 流量 (m³/s)\n0 | 0 | 120\n2 | 12 | 130\n4 | 38 | 210\n6 | 20 | 480\n8 | 6 | 820\n10 | 0 | 960\n12 | 0 | 880\n14 | 0 | 700\n16 | 0 | 520\n18 | 0 | 380\n20 | 0 | 280\n22 | 0 | 210\n24 | 0 | 170\n\n（圖 2b　方格紙：見題目圖）\n寫出圖 2a 中地貌 X 的名稱。 (1 分)",
+          "questionTextEn": "River K (fictional) flows across a broad plain in Country M. Town T lies on the floodplain in the lower course of River K and has been flooded several times in recent years. Figure 2a is a sketch map of the lower course of River K. Table 2a shows the rainfall and discharge recorded at gauging station H near Town T during a rainstorm in August 2024 (fictional data). It had rained continuously in the River K basin for a week before the rainstorm.\n\n(Figure 2a  Sketch map of the lower course of River K: see the question image)\n\nTable 2a  Rainfall and discharge at gauging station H (August 2024)\nTime (h) | Rainfall (previous 2 hours, mm) | Discharge (m³/s)\n0 | 0 | 120\n2 | 12 | 130\n4 | 38 | 210\n6 | 20 | 480\n8 | 6 | 820\n10 | 0 | 960\n12 | 0 | 880\n14 | 0 | 700\n16 | 0 | 520\n18 | 0 | 380\n20 | 0 | 280\n22 | 0 | 210\n24 | 0 | 170\n\n(Figure 2b  Graph paper: see the question image)\nName landform X in Figure 2a. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "參考圖 2a，解釋為何城鎮 T 容易受洪水影響。 (5 分)",
+          "questionTextEn": "With reference to Figure 2a, explain why Town T is prone to flooding. (5 marks)",
+          "totalMarks": 5
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "利用表 2a 的流量數據，在圖 2b 繪畫水文站 H 的流量過程線。 (4 分)",
+          "questionTextEn": "Using the discharge data in Table 2a, draw a hydrograph for gauging station H on Figure 2b. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "參考圖 2a、表 2a 及題目資料，解釋這次暴雨中流量急升而滯後時間較短的原因。 (4 分)",
+          "questionTextEn": "With reference to Figure 2a, Table 2a and the information given, explain why discharge rose sharply and the lag time was short in this rainstorm. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "當局提出兩個方案以減低城鎮 T 的洪水風險：方案一是把城鎮 T 沿岸的混凝土堤壩加高 2 m；方案二是在城鎮 T 上游設立蓄洪區（圖 2a），並在上游山坡植林。參考城鎮 T 的情況，試討論方案二是否比方案一更能長遠減低城鎮 T 的洪水風險。 (4 分)",
+          "questionTextEn": "The authorities propose two plans to reduce the flood risk of Town T. Plan 1 is to raise the concrete embankment along Town T by 2 m. Plan 2 is to set up a flood storage area upstream of Town T (Figure 2a) and to plant trees on the hill slopes upstream. With reference to the situation of Town T, discuss whether Plan 2 is better than Plan 1 in reducing the flood risk of Town T in the long run. (4 marks)",
+          "totalMarks": 4
+        }
+      ],
+      "marks": 18,
+      "imagePages": [
+        "p1q2_1.png",
+        "p1q2_2.png",
+        "p1q2_3.png"
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "section": "C",
+      "categoryZh": "建設一個可持續發展的城市",
+      "categoryEn": "Building a Sustainable City",
+      "difficultyGrade": "中上",
+      "figureSpecId": null,
+      "totalMarks": 18,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "鳳岡（虛構）是一個沿海舊區。參閱鳳岡地形圖、圖 3a 及圖 3b。圖 3a 為鳳岡舊區（格網方格 4121）一條街道的素描。圖 3b 為 2025 年提出的「鳳岡海濱更新計劃」略圖（虛構）。\n\n（鳳岡地形圖（1:5 000）：撳「睇地圖」）\n\n（圖 3a　鳳岡舊區一條街道的素描：見題目圖）\n\n（圖 3b　鳳岡海濱更新計劃略圖：見題目圖）\n參閱地形圖，指出鳳岡舊區（新填地街與同福街之間、和平街以西）在街道及土地利用方面的三項特徵。 (3 分)",
+          "questionTextEn": "Fung Kong (fictional) is an old coastal district. Refer to the map extract of Fung Kong, Figure 3a and Figure 3b. Figure 3a is a field sketch of a street in the old district of Fung Kong (grid square 4121). Figure 3b is a sketch map of the 'Fung Kong Waterfront Renewal Plan' proposed in 2025 (fictional).\n\n(Map extract of Fung Kong (1:5 000): tap “View map”)\n\n(Figure 3a  Field sketch of a street in the old district of Fung Kong: see the question image)\n\n(Figure 3b  Sketch map of the Fung Kong Waterfront Renewal Plan: see the question image)\nRefer to the map extract. Identify three characteristics of the streets and land use of the old district of Fung Kong (between Sun Tin Dei Street and Tung Fuk Street, west of Wo Ping Street). (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "參考圖 3a，解釋鳳岡舊區居民面對的兩項居住環境問題。 (4 分)",
+          "questionTextEn": "With reference to Figure 3a, explain two problems of the living environment faced by residents of the old district of Fung Kong. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "參閱地形圖及圖 3b，描述「鳳岡海濱更新計劃」對格網方格 4120 及 4220 一帶土地利用的改變。 (3 分)",
+          "questionTextEn": "Refer to the map extract and Figure 3b. Describe the changes in land use in and around grid squares 4120 and 4220 under the 'Fung Kong Waterfront Renewal Plan'. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "解釋這個計劃如何有助提升鳳岡的社會的可持續性。 (4 分)",
+          "questionTextEn": "Explain how this plan can help improve the social sustainability of Fung Kong. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "c",
+          "questionTextZh": "有人認為，把海旁的工業區改作混合土地利用，比在舊區（格網方格 4121 及 4221）進行全面重建，更能改善鳳岡居民的生活質素。參考鳳岡的情況，試討論你是否同意這說法。 (4 分)",
+          "questionTextEn": "Some people think that converting the waterfront industrial area into mixed land use can improve the quality of life of Fung Kong residents more than comprehensive redevelopment of the old district (grid squares 4121 and 4221). With reference to the situation in Fung Kong, discuss whether you agree with this view. (4 marks)",
+          "totalMarks": 4
+        }
+      ],
+      "marks": 18,
+      "usesMap": true,
+      "mapImage": "map.png",
+      "imagePages": [
+        "p1q3_1.png",
+        "p1q3_2.png"
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "section": "C",
+      "categoryZh": "消失中的綠色林冠",
+      "categoryEn": "Disappearing Green Canopy",
+      "difficultyGrade": "中上",
+      "figureSpecId": null,
+      "totalMarks": 18,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "國家 R（虛構）位於赤道附近，大部分土地原為熱帶雨林。近年，當地在部分旱季特別乾燥的年份出現大規模林火。圖 4a 為完整雨林與選擇性伐林後雨林的示意圖；表 4a 為國家 R 2015–2024 年的資料；圖 4b 顯示國家 R 林地經歷不同次數林火後的變化（表 4a 及圖 4b 均為虛構數據）。\n\n（圖 4a　完整雨林與選擇性伐林後的雨林：見題目圖）\n\n表 4a　國家 R 的旱季雨量、林火火點及以火清理的新開墾土地（2015–2024 年）\n年份 | 旱季雨量 (mm) | 林火火點（千個） | 以火清理的新開墾土地 (km²)\n2015 | 180 | 42.5 | 1 350\n2016 | 420 | 8.2 | 640\n2017 | 460 | 6.9 | 610\n2018 | 390 | 9.4 | 700\n2019 | 210 | 31.8 | 1 180\n2020 | 480 | 5.1 | 520\n2021 | 450 | 6.0 | 560\n2022 | 470 | 5.5 | 540\n2023 | 230 | 27.6 | 1 020\n2024 | 410 | 7.3 | 600\n\n（圖 4b　國家 R 林地經歷不同次數林火後的樹木品種數目及樹冠層覆蓋：見題目圖）\n參考圖 4a，解釋為何完整的熱帶雨林甚少發生林火。 (3 分)",
+          "questionTextEn": "Country R (fictional) lies near the equator and most of its land was originally tropical rainforest. In recent years, large forest fires have broken out in some years with particularly dry dry seasons. Figure 4a is a diagram of undisturbed rainforest and rainforest after selective logging. Table 4a shows data for Country R for 2015–2024. Figure 4b shows changes in forest land in Country R after different numbers of fires (Table 4a and Figure 4b are fictional data).\n\n(Figure 4a  Undisturbed rainforest and rainforest after selective logging: see the question image)\n\nTable 4a  Dry-season rainfall, fire hotspots and new land cleared by burning in Country R (2015–2024)\nYear | Dry-season rainfall (mm) | Fire hotspots (thousands) | New land cleared by burning (km²)\n2015 | 180 | 42.5 | 1 350\n2016 | 420 | 8.2 | 640\n2017 | 460 | 6.9 | 610\n2018 | 390 | 9.4 | 700\n2019 | 210 | 31.8 | 1 180\n2020 | 480 | 5.1 | 520\n2021 | 450 | 6.0 | 560\n2022 | 470 | 5.5 | 540\n2023 | 230 | 27.6 | 1 020\n2024 | 410 | 7.3 | 600\n\n(Figure 4b  Tree species and canopy cover of forest land in Country R after different numbers of fires: see the question image)\nWith reference to Figure 4a, explain why fires seldom occur in undisturbed tropical rainforest. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "參考圖 4a 及表 4a，解釋為何國家 R 在部分年份的林火特別嚴重。 (6 分)",
+          "questionTextEn": "With reference to Figure 4a and Table 4a, explain why forest fires in Country R were particularly serious in some years. (6 marks)",
+          "totalMarks": 6
+        },
+        {
+          "label": "b",
+          "questionTextZh": "參考圖 4b，解釋重複發生的林火如何影響熱帶雨林生態系統。 (5 分)",
+          "questionTextEn": "With reference to Figure 4b, explain how repeated fires affect the tropical rainforest ecosystem. (5 marks)",
+          "totalMarks": 5
+        },
+        {
+          "label": "c",
+          "questionTextZh": "國家 R 政府於 2024 年立法，禁止以燒林方式清理土地。參考國家 R 的情況，試討論這項措施能否有效保育國家 R 的熱帶雨林。 (4 分)",
+          "questionTextEn": "In 2024, the government of Country R passed a law banning the clearing of land by burning. With reference to the situation in Country R, discuss whether this measure can effectively conserve the tropical rainforest of Country R. (4 marks)",
+          "totalMarks": 4
+        }
+      ],
+      "marks": 18
+    },
+    {
+      "questionNumber": 5,
+      "section": "C",
+      "categoryZh": "氣候變化",
+      "categoryEn": "Climate Change",
+      "difficultyGrade": "中上",
+      "figureSpecId": null,
+      "totalMarks": 18,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "國家 E（虛構）是一個位於中緯度的已發展沿海國家。自 2005 年起，國家 E 政府實施碳稅，並資助再生能源發電。圖 5a 為大氣溫室氣體濃度不同時的輻射示意圖；圖 5b 顯示國家 E 1995 年及 2020 年的發電燃料組合（虛構數據）；圖 5c 為國家 E 沿岸一個海上風力發電場的素描。\n\n（圖 5a　溫室氣體濃度較低（甲）與較高（乙）時的輻射示意圖：見題目圖）\n\n（圖 5b　國家 E 的發電燃料組合（1995 年及 2020 年）：見題目圖）\n\n（圖 5c　國家 E 沿岸海上風力發電場的素描：見題目圖）\n參考圖 5a，解釋燃燒化石燃料發電如何導致全球增溫。 (6 分)",
+          "questionTextEn": "Country E (fictional) is a developed coastal country in the mid-latitudes. Since 2005, its government has imposed a carbon tax and subsidised renewable electricity. Figure 5a is a diagram of radiation under different concentrations of atmospheric greenhouse gases. Figure 5b shows the fuel mix for electricity generation in Country E in 1995 and 2020 (fictional data). Figure 5c is a field sketch of an offshore wind farm off the coast of Country E.\n\n(Figure 5a  Radiation with lower (A) and higher (B) concentrations of greenhouse gases: see the question image)\n\n(Figure 5b  Fuel mix for electricity generation in Country E (1995 and 2020): see the question image)\n\n(Figure 5c  Field sketch of an offshore wind farm off Country E: see the question image)\nWith reference to Figure 5a, explain how burning fossil fuels to generate electricity leads to global warming. (6 marks)",
+          "totalMarks": 6
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "參考圖 5b，比較國家 E 1995 年與 2020 年的發電燃料組合。 (2 分)",
+          "questionTextEn": "With reference to Figure 5b, compare the fuel mix for electricity generation in Country E in 1995 and 2020. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "參考圖 5c 及題目資料，解釋國家 E 能夠增加再生能源發電比例的原因。 (6 分)",
+          "questionTextEn": "With reference to Figure 5c and the information given, explain why Country E has been able to increase the share of renewable electricity. (6 marks)",
+          "totalMarks": 6
+        },
+        {
+          "label": "c",
+          "questionTextZh": "國家 E 政府計劃於 2040 年前停止使用燃煤發電。參考國家 E 的情況，試討論這個目標是否可行。 (4 分)",
+          "questionTextEn": "The government of Country E plans to stop using coal for electricity generation by 2040. With reference to the situation in Country E, discuss whether this target is feasible. (4 marks)",
+          "totalMarks": 4
+        }
+      ],
+      "marks": 18,
+      "imagePages": [
+        "p1q5_1.png",
+        "p1q5_2.png"
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "section": "D",
+      "categoryZh": "機會與風險",
+      "categoryEn": "Opportunities and Risks",
+      "difficultyGrade": "中上",
+      "figureSpecId": null,
+      "totalMarks": 12,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "說明為何海洋板塊與大陸板塊聚合的地區會同時出現地震及火山活動。 (6 分)",
+          "questionTextEn": "Account for the occurrence of both earthquakes and volcanic activity where an oceanic plate converges with a continental plate. (6 marks)",
+          "totalMarks": 6
+        },
+        {
+          "label": "b",
+          "questionTextZh": "「先進科技（例如監測及預警系統）對減少欠發達國家的火山災害損失作用有限。」你在多大程度上同意這說法？ (6 分)",
+          "questionTextEn": "'Advanced technology (such as monitoring and warning systems) is of limited use in reducing losses from volcanic hazards in less developed countries.' To what extent do you agree with this statement? (6 marks)",
+          "totalMarks": 6
+        }
+      ],
+      "marks": 12,
+      "hasEssay": true
+    },
+    {
+      "questionNumber": 7,
+      "section": "D",
+      "categoryZh": "工業區位的轉變",
+      "categoryEn": "Changing Industrial Location",
+      "difficultyGrade": "中上",
+      "figureSpecId": null,
+      "totalMarks": 12,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "說明為何近年中國部分新建的鋼鐵廠採用電弧爐並以廢鋼為主要原料，而且多設於大城市附近。 (6 分)",
+          "questionTextEn": "Account for the fact that some new iron and steel plants in China in recent years use electric arc furnaces with scrap steel as the main raw material and are mostly located near large cities. (6 marks)",
+          "totalMarks": 6
+        },
+        {
+          "label": "b",
+          "questionTextZh": "「在影響中國鋼鐵工業區位的因素中，政府政策的重要性已超越原料。」參考中國的例子，討論這說法。 (6 分)",
+          "questionTextEn": "'Among the factors affecting the location of the iron and steel industry in China, government policy has become more important than raw materials.' With reference to examples in China, discuss this statement. (6 marks)",
+          "totalMarks": 6
+        }
+      ],
+      "marks": 12,
+      "hasEssay": true
+    },
+    {
+      "questionNumber": 8,
+      "section": "D",
+      "categoryZh": "對抗饑荒",
+      "categoryEn": "Combating Famine",
+      "difficultyGrade": "中上",
+      "figureSpecId": null,
+      "totalMarks": 12,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "解釋為何人口急速增長會令欠發達國家較易出現糧食短缺。 (6 分)",
+          "questionTextEn": "Explain why rapid population growth makes less developed countries more vulnerable to food shortage. (6 marks)",
+          "totalMarks": 6
+        },
+        {
+          "label": "b",
+          "questionTextZh": "「長遠而言，改善當地農民的耕作技術比提供糧食援助更能紓緩欠發達國家的饑荒。」你在多大程度上同意這說法？ (6 分)",
+          "questionTextEn": "'In the long run, improving local farmers' farming techniques is more effective than providing food aid in relieving famine in less developed countries.' To what extent do you agree with this statement? (6 marks)",
+          "totalMarks": 6
+        }
+      ],
+      "marks": 12,
+      "hasEssay": true
+    }
+  ],
+  "subjectCode": "geog",
+  "paperNo": 1,
+  "part": "B",
+  "sectionMarks": {
+    "B": 18,
+    "C": 36,
+    "D": 12
+  },
+  "chooseRule": {
+    "B": "all",
+    "C": 2,
+    "D": 1
+  },
+  "answerRuleZh": "甲部及乙部各題均須作答。丙部選答兩題，丁部選答一題。",
+  "answerRuleEn": "Answer ALL questions in Sections A and B, any TWO questions in Section C and any ONE question in Section D."
+}

@@ -1,0 +1,335 @@
+{
+  "paperTitleZh": "物理 全新模擬卷 — 卷一乙部",
+  "paperTitle": "Physics Mock — Paper 1 Section B",
+  "durationMinutes": 150,
+  "totalMarks": 84,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "B",
+      "categoryZh": "熱和氣體",
+      "categoryEn": "Heat and Gases",
+      "difficultyGrade": "medium",
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一名學生想估計一個陶藝窯內的溫度 $\\theta_k$（約數百 $^{\\circ}\\text{C}$，遠超實驗室溫度計的量程）。她有以下器材：一顆質量約 $50\\ \\text{g}$ 的鋼螺帽（鋼的比熱容量 $c_s$ 已知）、長柄鉗子、一個有蓋的發泡膠杯、水（比熱容量 $c_w$ 已知）、量程為 $0$ 至 $110\\ ^{\\circ}\\text{C}$ 的溫度計及電子天平。\n描述她應如何進行實驗，列出須量度的量，並推導以量度所得的量及 $c_s$、$c_w$ 表示 $\\theta_k$ 的式子。不計杯的熱容量。",
+          "questionTextEn": "A student wants to estimate the temperature $\\theta_k$ inside a pottery kiln (several hundred $^{\\circ}\\text{C}$, far beyond the range of a laboratory thermometer). She has the following apparatus: a steel nut of mass about $50\\ \\text{g}$ (specific heat capacity of steel $c_s$ known), a pair of long tongs, a polystyrene cup with a lid, water (specific heat capacity $c_w$ known), a thermometer of range $0$ to $110\\ ^{\\circ}\\text{C}$ and an electronic balance.\nDescribe how she should carry out the experiment, stating the quantities to be measured, and derive an expression for $\\theta_k$ in terms of the measured quantities, $c_s$ and $c_w$. Neglect the heat capacity of the cup.",
+          "totalMarks": 6
+        },
+        {
+          "label": "b",
+          "questionTextZh": "把螺帽由窯移入杯的過程中，螺帽會向空氣散失熱量。這會令 $\\theta_k$ 的估算值偏高還是偏低？試加解釋。",
+          "questionTextEn": "While the nut is transferred from the kiln to the cup, it loses heat to the air. Will this make the estimated value of $\\theta_k$ too high or too low? Explain.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "section": "B",
+      "categoryZh": "熱和氣體",
+      "categoryEn": "Heat and Gases",
+      "difficultyGrade": "medium",
+      "figureSpecId": "F3-P1BQ2",
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一名學生用一個附有壓強計的密封氣缸研究一定量的空氣。壓強計顯示的是「錶壓」$p_g$，即氣體壓強比大氣壓強高出的數值。她在溫度 $25\\ ^{\\circ}\\text{C}$ 下改變空氣的體積 $V$，並繪畫 $p_g$ 對 $\\dfrac{1}{V}$ 的線圖（圖 Q2）。\n利用線圖，求氣缸內空氣分子的數目 $N$。",
+          "questionTextEn": "A student investigates a fixed mass of air in a sealed cylinder fitted with a pressure gauge. The gauge shows the 'gauge pressure' $p_g$, i.e. the amount by which the gas pressure exceeds atmospheric pressure. At a temperature of $25\\ ^{\\circ}\\text{C}$ she varies the volume $V$ of the air and plots a graph of $p_g$ against $\\dfrac{1}{V}$ (Figure Q2).\nUse the graph to find the number of air molecules $N$ in the cylinder.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "解釋為何線圖的延線不經過原點。",
+          "questionTextEn": "Explain why the graph, when extended, does not pass through the origin.",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "由線圖求大氣壓強。",
+          "questionTextEn": "Find the atmospheric pressure from the graph.",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "學生在 $60\\ ^{\\circ}\\text{C}$ 下重複實驗。在圖 Q2 上草繪所得的線圖。",
+          "questionTextEn": "The student repeats the experiment at $60\\ ^{\\circ}\\text{C}$. Sketch the graph obtained on Figure Q2.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "section": "B",
+      "categoryZh": "力和運動",
+      "categoryEn": "Force and Motion",
+      "difficultyGrade": "medium",
+      "figureSpecId": "F3-P1BQ3",
+      "totalMarks": 9,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一部吊機以鋼纜把一個貨箱由地面豎直吊起。貨箱的速度 $v$ 隨時間 $t$ 的變化如圖 Q3 所示（向上為正）。鋼纜上的力感應器顯示，在 $t=2\\ \\text{s}$ 至 $t=8\\ \\text{s}$ 期間，鋼纜的張力為 $5.89\\times10^{3}\\ \\text{N}$。不計空氣阻力。\n解釋為何在 $t=2\\ \\text{s}$ 至 $8\\ \\text{s}$ 期間，鋼纜的張力等於貨箱的重量。",
+          "questionTextEn": "A crane lifts a crate vertically from the ground with a steel cable. The variation of the velocity $v$ of the crate with time $t$ is shown in Figure Q3 (upwards positive). A force sensor on the cable shows that the tension in the cable is $5.89\\times10^{3}\\ \\text{N}$ from $t=2\\ \\text{s}$ to $t=8\\ \\text{s}$. Neglect air resistance.\nExplain why the tension in the cable equals the weight of the crate from $t=2\\ \\text{s}$ to $8\\ \\text{s}$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "求貨箱的質量，以及 $t=0$ 至 $2\\ \\text{s}$ 期間鋼纜的張力。",
+          "questionTextEn": "Find the mass of the crate and the tension in the cable from $t=0$ to $2\\ \\text{s}$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "求貨箱在整段 $11\\ \\text{s}$ 內上升的高度。",
+          "questionTextEn": "Find the height risen by the crate in the whole $11\\ \\text{s}$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "吊機的電動機由 $380\\ \\text{V}$ 的電源供電，把電能轉為貨箱機械能的效率為 $60\\%$。估算 $t=2\\ \\text{s}$ 至 $8\\ \\text{s}$ 期間電動機所取的電流。",
+          "questionTextEn": "The crane's motor is supplied at $380\\ \\text{V}$ and converts electrical energy into mechanical energy of the crate with an efficiency of $60\\%$. Estimate the current drawn by the motor from $t=2\\ \\text{s}$ to $8\\ \\text{s}$.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "section": "B",
+      "categoryZh": "力和運動",
+      "categoryEn": "Force and Motion",
+      "difficultyGrade": "hard",
+      "figureSpecId": "F3-P1BQ4",
+      "totalMarks": 11,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "在一個水力渦輪模型中，噴嘴射出一道水平水柱，水柱的截面積為 $1.5\\times10^{-4}\\ \\text{m}^{2}$，速率為 $12.0\\ \\text{m s}^{-1}$。水柱射進一個固定的杯形葉片 C，水被葉片轉向，以差不多相同的速率沿相反方向離開（圖 Q4）。葉片經一條水平桿固定在力感應器 S 上。水的密度為 $1000\\ \\text{kg m}^{-3}$。不計重力對水柱的影響。\n用牛頓運動定律解釋為何葉片受到一個沿水柱原來方向的力；並解釋為何水被反向送回時，葉片所受的力比水只沿葉片表面向四周濺開時的大。",
+          "questionTextEn": "In a model water turbine, a nozzle produces a horizontal water jet of cross-sectional area $1.5\\times10^{-4}\\ \\text{m}^{2}$ and speed $12.0\\ \\text{m s}^{-1}$. The jet enters a fixed cup-shaped vane C, which turns the water round so that it leaves in the opposite direction at nearly the same speed (Figure Q4). The vane is fixed by a horizontal rod to a force sensor S. The density of water is $1000\\ \\text{kg m}^{-3}$. Neglect the effect of gravity on the jet.\nUse Newton's laws of motion to explain why the vane experiences a force in the original direction of the jet, and why this force is larger when the water is sent back than when the water merely splashes sideways over the vane.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "在圖 Q4 上畫一個箭嘴，表示水對葉片的作用力的方向。",
+          "questionTextEn": "On Figure Q4, draw an arrow to show the direction of the force exerted by the water on the vane.",
+          "totalMarks": 1
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "求每秒射到葉片的水的質量。",
+          "questionTextEn": "Find the mass of water hitting the vane per second.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "求水對葉片的平均作用力。",
+          "questionTextEn": "Find the average force exerted by the water on the vane.",
+          "totalMarks": 3
+        },
+        {
+          "label": "d",
+          "questionTextZh": "實際上，水以 $10.0\\ \\text{m s}^{-1}$ 反向離開葉片。估算水對葉片的作用力比 (c)(ii) 的結果減少了百分之幾。",
+          "questionTextEn": "In practice, the water leaves the vane in the opposite direction at $10.0\\ \\text{m s}^{-1}$. Estimate the percentage decrease in the force on the vane compared with the result of (c)(ii).",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "section": "B",
+      "categoryZh": "波動",
+      "categoryEn": "Wave Motion",
+      "difficultyGrade": "hard",
+      "figureSpecId": "F3-P1BQ5",
+      "totalMarks": 11,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "一名學生用一塊凸透鏡在白幕上形成燈泡燈絲的實像，量度像距 $v$ 及放大率 $m$，並繪畫 $m$ 對 $v$ 的線圖（圖 Q5 (a)）。\n由透鏡公式證明 $m=\\dfrac{v}{f}-1$，其中 $f$ 為焦距；並由此說明線圖在 $v$ 軸上的截距代表甚麼。",
+          "questionTextEn": "A student uses a convex lens to form real images of a lamp filament on a screen. She measures the image distance $v$ and the magnification $m$ and plots a graph of $m$ against $v$ (Figure Q5 (a)).\nUsing the lens formula, show that $m=\\dfrac{v}{f}-1$, where $f$ is the focal length. Hence state what the intercept of the graph on the $v$-axis represents.",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "由線圖求透鏡的焦距。",
+          "questionTextEn": "Find the focal length of the lens from the graph.",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "在圖 Q5 (b) 的方格上，由圖示 O 的頂端畫出兩條光線，以找出圖示的像的位置。（F 為透鏡的焦點，每小格代表 $2\\ \\text{cm}$。）",
+          "questionTextEn": "On the grid in Figure Q5 (b), draw two rays from the top of the icon O to locate the image of the icon. (F are the focal points of the lens; each small square represents $2\\ \\text{cm}$.)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "計算白卡應放在透鏡後多遠才能得到清晰的像，以及白卡上圖示的像的高度。",
+          "questionTextEn": "Calculate how far behind the lens the white card should be placed to obtain a sharp image, and the height of the image of the icon on the card.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "學生用一張黑紙遮蓋透鏡的上半部。白卡上的像會有甚麼改變？",
+          "questionTextEn": "The student covers the upper half of the lens with a piece of black paper. How will the image on the card change?",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(iv)",
+          "questionTextZh": "學生想令白卡上的畫面放大至原來大小的 $5.0$ 倍。手機屏幕應放在透鏡前多遠？",
+          "questionTextEn": "The student wants the picture on the card to be $5.0$ times the original size. How far in front of the lens should the phone screen be placed?",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "section": "B",
+      "categoryZh": "波動",
+      "categoryEn": "Wave Motion",
+      "difficultyGrade": "medium",
+      "figureSpecId": "F3-P1BQ6",
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "一名學生用一支激光筆照射一對間距為 $0.25\\ \\text{mm}$ 的雙縫，在距雙縫 $2.20\\ \\text{m}$ 的白幕上得到干涉條紋。圖 Q6 顯示白幕上的條紋圖樣，下方附有一把毫米刻度尺（與圖樣同一比例）。\n由圖 Q6 量度條紋間距，並求激光的波長。",
+          "questionTextEn": "A student shines a laser pointer on a double slit of slit separation $0.25\\ \\text{mm}$ and obtains interference fringes on a screen $2.20\\ \\text{m}$ from the slits. Figure Q6 shows the fringe pattern on the screen with a millimetre scale (to the same scale) below it.\nMeasure the fringe separation from Figure Q6 and find the wavelength of the laser light.",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "若把雙縫換成間距 $0.50\\ \\text{mm}$ 的雙縫，同時把白幕移至距雙縫 $3.30\\ \\text{m}$ 處，條紋間距會變成多少？",
+          "questionTextEn": "If the double slit is replaced by one of separation $0.50\\ \\text{mm}$ and the screen is moved to $3.30\\ \\text{m}$ from the slits, what will the fringe separation become?",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "求第一級亮點的衍射角，以及白幕上兩個第一級亮點之間的距離。",
+          "questionTextEn": "Find the angle of diffraction of the first-order bright spots and the distance between the two first-order spots on the screen.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "解釋為何光柵產生的亮點比雙縫產生的亮紋更明亮及更清晰。",
+          "questionTextEn": "Explain why the bright spots produced by the grating are brighter and sharper than the bright fringes produced by the double slit.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "section": "B",
+      "categoryZh": "電和磁",
+      "categoryEn": "Electricity and Magnetism",
+      "difficultyGrade": "hard",
+      "figureSpecId": "F3-P1BQ7",
+      "totalMarks": 9,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "一個電動勢為 $1.5\\ \\text{V}$、內阻為 $0.40\\ \\Omega$ 的電池接到一個 $R=2.0\\ \\Omega$ 的電阻器。學生把一個內阻 $R_A=0.60\\ \\Omega$ 的電流計串聯入電路，量度流經 $R$ 的電流（圖 Q7）。\n計算未接上電流計時流經 $R$ 的電流，以及電流計的讀數。",
+          "questionTextEn": "A cell of e.m.f. $1.5\\ \\text{V}$ and internal resistance $0.40\\ \\Omega$ is connected to a resistor $R=2.0\\ \\Omega$. A student connects an ammeter of resistance $R_A=0.60\\ \\Omega$ in series to measure the current through $R$ (Figure Q7).\nCalculate the current through $R$ before the ammeter is connected, and the reading of the ammeter.",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "解釋為何電流計的讀數比 (a)(i) 中的第一個值小，並指出理想電流計應有甚麼特性。",
+          "questionTextEn": "Explain why the ammeter reading is smaller than the first value in (a)(i), and state the property an ideal ammeter should have.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "設接入電流計前後的電流分別為 $I_0$ 和 $I$，$r$ 為電池的內阻。證明 $\\dfrac{I_0-I}{I_0}=\\dfrac{R_A}{R+r+R_A}$。",
+          "questionTextEn": "Let the currents before and after connecting the ammeter be $I_0$ and $I$, and $r$ be the internal resistance of the cell. Show that $\\dfrac{I_0-I}{I_0}=\\dfrac{R_A}{R+r+R_A}$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "若用同一電池及電流計量度流經一個 $100\\ \\Omega$ 電阻器的電流，求百分誤差，並由此說明這電流計較適合用於哪一個電路。",
+          "questionTextEn": "If the same cell and ammeter are used to measure the current through a $100\\ \\Omega$ resistor, find the percentage error. Hence state for which circuit this ammeter is more suitable.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "section": "B",
+      "categoryZh": "電和磁",
+      "categoryEn": "Electricity and Magnetism",
+      "difficultyGrade": "hard",
+      "figureSpecId": "F3-P1BQ8",
+      "totalMarks": 11,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "閱讀以下短文，然後回答問題。\n【電磁流量計】\n水務部門需要知道水管內每秒流過多少水，但又不想在管內加裝會阻礙水流的葉輪。電磁流量計是一個好選擇：在一段內壁絕緣的水管外，加上一個與水流方向垂直的均勻磁場，並在管壁上兩個相對的位置各裝一塊小電極 P 和 Q（圖 Q8）。自來水含有溶解的離子，能夠導電。當水流過磁場時，P 與 Q 之間會出現一個穩定的電勢差 $V$。在理想情況下，$V=Bdv$，其中 $v$ 為水的平均流速，$B$ 為磁感應強度，$d$ 為兩電極之間的距離（即水管的內直徑）。這種流量計沒有活動部件，也不會令水壓下降。\n電極之間出現電勢差，是因為流動的離子受到甚麼力？",
+          "questionTextEn": "Read the following passage and answer the questions.\n[Electromagnetic flowmeter]\nA water authority needs to know how much water flows through a pipe each second, but does not want to put an impeller inside the pipe that would obstruct the flow. An electromagnetic flowmeter is a good choice: a uniform magnetic field perpendicular to the flow is applied across a section of pipe with an insulating inner wall, and two small electrodes P and Q are fitted at opposite points on the wall (Figure Q8). Tap water contains dissolved ions and conducts electricity. When the water flows through the field, a steady potential difference $V$ appears between P and Q. Ideally, $V=Bdv$, where $v$ is the mean flow speed of the water, $B$ is the magnetic flux density and $d$ is the distance between the electrodes (the inner diameter of the pipe). The meter has no moving parts and causes no drop in water pressure.\nWhat force acting on the moving ions causes the potential difference between the electrodes?",
+          "totalMarks": 1
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "解釋為何兩電極之間的電勢差增加至某個數值後便保持不變，並由此推導 $V=Bdv$。",
+          "questionTextEn": "Explain why the potential difference between the electrodes rises to a certain value and then stays constant, and hence derive $V=Bdv$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "某時刻兩電極之間的電勢差為 $3.0\\ \\text{mV}$。求水的平均流速，以及每秒流過水管的水的體積。",
+          "questionTextEn": "At a certain moment the potential difference between the electrodes is $3.0\\ \\text{mV}$. Find the mean flow speed of the water and the volume of water flowing through the pipe per second.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "在某一日內，電勢差的平均值為 $2.4\\ \\text{mV}$。估算這日流經水管的水的總質量。（水的密度為 $1000\\ \\text{kg m}^{-3}$）",
+          "questionTextEn": "Over one day, the mean potential difference is $2.4\\ \\text{mV}$. Estimate the total mass of water flowing through the pipe that day. (Density of water $=1000\\ \\text{kg m}^{-3}$)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "一間工廠想用同類流量計量度輸油管內汽油的流量。判斷這是否可行，並加以解釋。",
+          "questionTextEn": "A factory wants to use the same type of flowmeter to measure the flow of petrol in a fuel pipe. Judge whether this is feasible and explain.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "section": "B",
+      "categoryZh": "放射現象和核能",
+      "categoryEn": "Radioactivity and Nuclear Energy",
+      "difficultyGrade": "medium",
+      "figureSpecId": "F3-P1BQ9",
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "釷-232（${}^{232}_{90}\\text{Th}$）經一系列 α 衰變及 β 衰變，最終成為穩定的鉛-208（${}^{208}_{82}\\text{Pb}$）。釷-232 的半衰期為 $1.4\\times10^{10}$ 年，系列中其他核素的半衰期都短得多。\n求整個衰變系列中 α 衰變及 β 衰變的次數。",
+          "questionTextEn": "Thorium-232 (${}^{232}_{90}\\text{Th}$) decays through a series of α decays and β decays to stable lead-208 (${}^{208}_{82}\\text{Pb}$). The half-life of thorium-232 is $1.4\\times10^{10}$ years; all other nuclides in the series have much shorter half-lives.\nFind the numbers of α decays and β decays in the whole series.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "估算礦物的年齡。",
+          "questionTextEn": "Estimate the age of the mineral.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "若礦物形成時其實已含少量鉛-208，(b)(i) 的估算值會偏高還是偏低？試加解釋。",
+          "questionTextEn": "If the mineral in fact contained a little lead-208 when it was formed, would the estimate in (b)(i) be too high or too low? Explain.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "圖 Q9 顯示礦物中釷-232 核的數目 $N$ 隨時間 $t$ 的變化。在圖上草繪鉛-208 核的數目隨時間的變化。",
+          "questionTextEn": "Figure Q9 shows the variation of the number $N$ of thorium-232 nuclei in the mineral with time $t$. On the figure, sketch the variation of the number of lead-208 nuclei with time.",
+          "totalMarks": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "paperTitleZh": "資訊及通訊科技 全新模擬卷 — 卷一",
+  "paperTitle": "",
+  "durationMinutes": 120,
+  "totalMarks": 60,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "B",
+      "categoryZh": "資訊及通訊科技對社會的影響",
+      "categoryEn": "Social Implications of ICT",
+      "difficultyGrade": "中",
+      "figureSpecId": null,
+      "totalMarks": 13,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "環保團體「綠循環」在多個屋邨設置智能回收箱，並推出流動應用程式「綠點通」。居民登記帳戶後，把回收物放入回收箱前，先用手機掃描箱上的 QR 碼。回收箱內置重量感應器，量度回收物的重量後，經流動網絡把數據即時上載至伺服器，系統再按重量把積分存入居民的帳戶，積分可用來換領日用品。\n解釋為何智能回收箱可被視為物聯網 (IoT) 的應用。(1 分)",
+          "questionTextEn": "An environmental group, Green Cycle, has set up smart recycling bins in several housing estates and launched a mobile app, Green Points. After registering an account, a resident scans the QR code on a bin with a mobile phone before putting recyclables into the bin. A weight sensor in the bin measures the weight of the recyclables and uploads the data immediately to a server through the mobile network. The system then adds points to the resident's account according to the weight. The points can be used to redeem daily necessities.\nExplain why the smart recycling bins can be regarded as an Internet of Things (IoT) application. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "智能回收箱以流動網絡而非 Wi-Fi 連接伺服器。解釋一個原因。(1 分)",
+          "questionTextEn": "The smart recycling bins connect to the server through the mobile network instead of Wi-Fi. Explain one reason. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b",
+          "questionTextZh": "有人可能利用多個帳戶，或在沒有放入回收物的情況下，騙取積分。建議三項措施以減少這類情況。(3 分)",
+          "questionTextEn": "Some people may try to obtain points by cheating, e.g. by using several accounts or without putting in any recyclables. Suggest three measures to reduce such cases. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "「綠點通」要求取得手機的位置資料。寫出兩個收集位置資料的合理用途。(2 分)",
+          "questionTextEn": "Green Points requests access to the location data of the mobile phone. State two reasonable purposes of collecting the location data. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "根據《個人資料（私隱）條例》，「綠循環」在收集個人資料時，須通知用戶收集資料的目的。解釋為何須這樣做。(1 分)",
+          "questionTextEn": "Under the Personal Data (Privacy) Ordinance, Green Cycle must inform users of the purpose of collection when collecting their personal data. Explain why this is necessary. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "c(iii)",
+          "questionTextZh": "用戶刪除帳戶後，「綠循環」希望保留其回收記錄作統計研究。解釋應如何處理這些記錄，以保障用戶的私隱。(1 分)",
+          "questionTextEn": "After a user deletes the account, Green Cycle wants to keep the recycling records for statistical research. Explain how the records should be handled to protect the privacy of the user. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "d",
+          "questionTextZh": "設計「綠點通」的「附近回收箱」頁面。頁面須顯示：用戶目前的積分、附近回收箱在地圖上的位置、所選回收箱可接收的物料種類，以及該回收箱是否已滿。以草圖表示頁面的版面，並附註釋說明每部分的用途。(4 分)",
+          "questionTextEn": "Design the \"Nearby Bins\" page of Green Points. The page must show: the current points of the user, the locations of nearby bins on a map, the kinds of materials accepted by the selected bin, and whether that bin is full. Sketch the layout of the page and add annotations to explain the use of each part. (4 marks)",
+          "totalMarks": 4
+        }
+      ],
+      "marks": 13,
+      "topicCode": "SI"
+    },
+    {
+      "questionNumber": 2,
+      "section": "B",
+      "categoryZh": "互聯網及其應用",
+      "categoryEn": "Internet and its Applications",
+      "difficultyGrade": "中上",
+      "figureSpecId": null,
+      "totalMarks": 12,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "某中學的學生會開發了網上平台「書緣」，讓同學買賣二手教科書。同學須登記帳戶並登入後，才可刊登或購買書本。\n\ndef valid(pw):\n    has_letter = False\n    has_digit = False\n    if ______(1)______:\n        return False\n    for ch in pw:\n        if ('a' <= ch <= 'z') or ('A' <= ch <= 'Z'):\n            has_letter = True\n        elif ______(2)______:\n            has_digit = True\n    return has_letter and has_digit\n平台規定密碼須最少有 10 個字符，並同時包含英文字母及數字。完成以上 Python 函數 valid(pw) 中的 (1) 及 (2)，使它在密碼符合規定時傳回 True，否則傳回 False。(2 分)",
+          "questionTextEn": "The student union of a secondary school has developed an online platform, BookLink, for students to buy and sell second-hand textbooks. Students must register an account and log in before they can post or buy books.\n\ndef valid(pw):\n    has_letter = False\n    has_digit = False\n    if ______(1)______:\n        return False\n    for ch in pw:\n        if ('a' <= ch <= 'z') or ('A' <= ch <= 'Z'):\n            has_letter = True\n        elif ______(2)______:\n            has_digit = True\n    return has_letter and has_digit\nThe platform requires a password to have at least 10 characters and to contain both English letters and digits. Complete (1) and (2) in the Python function valid(pw) above so that it returns True if the password meets the requirements, and False otherwise. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "登入時，除密碼外，平台亦會傳送一次性密碼 (OTP) 至用戶已登記的手機。\n(1) 解釋使用 OTP 如何提升帳戶的保安。(1 分)\n(2) 平台在用戶連續五次輸入錯誤的 OTP 後，會暫時鎖定帳戶。解釋這措施的作用。(1 分)",
+          "questionTextEn": "When logging in, besides the password, the platform also sends a one-time password (OTP) to the registered mobile phone of the user.\n(1) Explain how using an OTP improves the security of the account. (1 mark)\n(2) The platform locks the account temporarily after the user enters a wrong OTP five times in a row. Explain the purpose of this measure. (1 mark)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(iii)",
+          "questionTextZh": "OTP 由 6 個數字組成，每個數字可以是 0 至 9。假設在嘗試期間 OTP 不變，而攻擊者每次輸入不同的 OTP。計算不同 OTP 的總數，以及攻擊者在帳戶被鎖定前猜中 OTP 的機會率。展示你的計算步驟。(2 分)",
+          "questionTextEn": "An OTP consists of 6 digits, each from 0 to 9. Assume that the OTP does not change during the attempts and the attacker enters a different OTP each time. Calculate the total number of different OTPs, and the probability that an attacker guesses the OTP correctly before the account is locked. Show your working. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "有同學收到一封電郵，內附一個外觀與「書緣」登入頁相同的網站連結。建議兩項方法，讓同學在瀏覽器上確認自己正在瀏覽真正的「書緣」網站。(2 分)",
+          "questionTextEn": "A student receives an e-mail containing a link to a website that looks the same as the login page of BookLink. Suggest two ways for students to confirm in the browser that they are visiting the genuine BookLink website. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "「書緣」使用 HTTPS。簡略說明瀏覽器與伺服器如何利用公鑰及私鑰建立加密連接。(2 分)",
+          "questionTextEn": "BookLink uses HTTPS. Briefly describe how the browser and the server use the public key and the private key to set up an encrypted connection. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "有同學在刊登書本時，把出版社網站上的書本介紹全文，以及其他網站的書評全文，複製到自己的貨品頁。建議兩項做法，以避免侵犯版權。(2 分)",
+          "questionTextEn": "When posting a book, a student copies the full book description from the publisher's website and full book reviews from other websites onto the item page. Suggest two practices to avoid copyright infringement. (2 marks)",
+          "totalMarks": 2
+        }
+      ],
+      "marks": 12,
+      "topicCode": "IN",
+      "codeLang": "python"
+    },
+    {
+      "questionNumber": 3,
+      "section": "B",
+      "categoryZh": "資訊處理",
+      "categoryEn": "Information Processing",
+      "difficultyGrade": "中上",
+      "figureSpecId": null,
+      "totalMarks": 12,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "某中學以試算表記錄中五級 300 名學生的義工服務時數，數據位於第 2 至 301 列，服務時數均為整數。學校按服務時數頒發獎項（見「獎項準則」），E 欄顯示每名學生的獎項代碼；G3:G6 為各班的班別，H3:H6 用來顯示各班的平均服務時數。\n\n工作紙（部分）\n | A | B | C | D | E | F | G | H\n1 | 學生編號 | 姓名 | 班別 | 服務時數 | 獎項 |  |  | \n2 | 25001 | 陳嘉怡 | 5A | 42 |  |  | 班別 | 平均時數\n3 | 25002 | 李子軒 | 5B | 18 |  |  | 5A | \n4 | 25003 | 黃樂晴 | 5A | 9 |  |  | 5B | \n5 | 25004 | 張浩然 | 5C | 25 |  |  | 5C | \n6 | 25005 | 周穎彤 | 5D | 10 |  |  | 5D | \n… | … | … | … | … | … |  |  | \n301 | 25300 | 吳卓希 | 5D | 33 |  |  |  | \n\n獎項準則\n服務時數 | 獎項代碼\n40 或以上 | G\n20 至 39 | S\n10 至 19 | B\n少於 10 | N\n\n數據庫表 SERVICE（部分記錄）\nSID | ORG | SDATE | HOURS\n25001 | EC | 2026-03-07 | 6\n25002 | FB | 2026-03-07 | 4\n25001 | EC | 2026-04-11 | 5\n25003 | EC | 2026-04-11 | 3\n25002 | EC | 2026-05-02 | 8\n25001 | FB | 2026-05-02 | 4\n25003 | EC | 2026-05-16 | 2\n寫出在 E2 輸入的公式，以顯示該學生的獎項代碼。該公式會複製至 E3:E301。(2 分)",
+          "questionTextEn": "A secondary school uses a spreadsheet to record the volunteer service hours of 300 Secondary 5 students. The data are in rows 2 to 301, and all service hours are whole numbers. The school gives awards according to the service hours (see \"Award criteria\"). Column E shows the award code of each student; G3:G6 contain the classes, and H3:H6 are used to show the average service hours of each class.\n\nWorksheet (part)\n | A | B | C | D | E | F | G | H\n1 | Student ID | Name | Class | Service hours | Award |  |  | \n2 | 25001 | Chan Ka Yi | 5A | 42 |  |  | Class | Average hours\n3 | 25002 | Lee Tsz Hin | 5B | 18 |  |  | 5A | \n4 | 25003 | Wong Lok Ching | 5A | 9 |  |  | 5B | \n5 | 25004 | Cheung Ho Yin | 5C | 25 |  |  | 5C | \n6 | 25005 | Chow Wing Tung | 5D | 10 |  |  | 5D | \n… | … | … | … | … | … |  |  | \n301 | 25300 | Ng Cheuk Hei | 5D | 33 |  |  |  | \n\nAward criteria\nService hours | Award code\n40 or above | G\n20 to 39 | S\n10 to 19 | B\nLess than 10 | N\n\nDatabase table SERVICE (some records)\nSID | ORG | SDATE | HOURS\n25001 | EC | 2026-03-07 | 6\n25002 | FB | 2026-03-07 | 4\n25001 | EC | 2026-04-11 | 5\n25003 | EC | 2026-04-11 | 3\n25002 | EC | 2026-05-02 | 8\n25001 | FB | 2026-05-02 | 4\n25003 | EC | 2026-05-16 | 2\nWrite the formula entered in E2 to show the award code of the student. The formula will be copied to E3:E301. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "寫出在 H3 輸入的公式，以計算 G3 所示班別學生的平均服務時數。該公式會複製至 H4:H6。(2 分)",
+          "questionTextEn": "Write the formula entered in H3 to calculate the average service hours of the students of the class shown in G3. The formula will be copied to H4:H6. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "有老師把某 5A 班學生的服務時數錯誤輸入為「4O」（數字 4 後面是英文字母 O）。\n解釋這錯誤對 H3 的結果有什麼影響。(1 分)",
+          "questionTextEn": "A teacher mistakenly enters the service hours of a 5A student as \"4O\" (the digit 4 followed by the letter O).\nExplain how this error affects the result in H3. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "寫出一項可在 D 欄設定的數據有效性檢驗，以防止同類錯誤。(1 分)",
+          "questionTextEn": "State one validity check that can be set for column D to prevent this kind of error. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "c",
+          "questionTextZh": "學校改用數據庫記錄義工服務。數據庫表 SERVICE 中每筆記錄代表一次服務：SID 為學生編號，ORG 為服務機構代碼，SDATE 為服務日期，HOURS 為該次服務時數。編寫 SQL 語句，列出曾在機構 EC 服務的每名學生的學生編號，以及他在該機構的總服務時數，並按總服務時數由高至低排列。(2 分)",
+          "questionTextEn": "The school now uses a database to record volunteer service. Each record in the database table SERVICE represents one service: SID is the student ID, ORG is the code of the organisation, SDATE is the date of service and HOURS is the number of hours of that service. Write an SQL statement to list the student ID of each student who has served at organisation EC and the total service hours at that organisation, in descending order of total service hours. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "d(i)",
+          "questionTextZh": "建議兩項以數據庫取代試算表儲存服務記錄的好處。(2 分)",
+          "questionTextEn": "Suggest two advantages of using a database instead of a spreadsheet to store the service records. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "d(ii)",
+          "questionTextZh": "解釋為何 SID 不能作為數據庫表 SERVICE 的主關鍵碼，並建議一個合適的主關鍵碼。(2 分)",
+          "questionTextEn": "Explain why SID cannot be the primary key of the table SERVICE, and suggest a suitable primary key. (2 marks)",
+          "totalMarks": 2
+        }
+      ],
+      "marks": 12,
+      "topicCode": "IP",
+      "imagePages": [
+        "p1q3_1.png",
+        "p1q3_2.png"
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "section": "B",
+      "categoryZh": "互聯網及其應用",
+      "categoryEn": "Internet and its Applications",
+      "difficultyGrade": "中",
+      "figureSpecId": null,
+      "totalMarks": 12,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "某中學舉辦開放日，在禮堂、科學實驗室及操場設置展區。訪客可用手機掃描各展區的 QR 碼，開啟擴增實境 (AR) 導賞，在手機鏡頭的實時畫面上疊加虛擬模型及說明。圖 1 為校園平面圖，並標示了各展區及現有無線網絡接達點 (AP) 的位置。\n\n（圖 1　校園平面圖及 AP 位置：見題目圖）\n解釋 AR 與虛擬實境 (VR) 的一項分別，並說明為何開放日的導賞使用 AR 較 VR 合適。(2 分)",
+          "questionTextEn": "A secondary school holds an open day with exhibition areas in the hall, the science laboratory and the playground. Visitors can scan the QR code of each exhibition area with their mobile phones to open an augmented reality (AR) guided tour, which overlays virtual models and descriptions on the live camera view of the phone. Figure 1 shows the campus plan the exhibition areas and the locations of the existing wireless access points (APs).\n\n(Figure 1  Campus plan and locations of APs: see the question image)\nExplain one difference between AR and virtual reality (VR), and explain why AR is more suitable than VR for the open day tour. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "建議 QR 碼應儲存什麼數據。(1 分)",
+          "questionTextEn": "Suggest what data the QR codes should store. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "參考圖 1，解釋為何訪客在操場使用 AR 導賞時可能出現延遲或中斷，並建議一項改善方法。(2 分)",
+          "questionTextEn": "With reference to Figure 1, explain why visitors may experience delays or disconnection when using the AR tour in the playground, and suggest one improvement. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "學校為訪客另設一個獨立 SSID 的 Wi-Fi 網絡，與校內的行政網絡分隔。寫出這安排的兩個好處。(2 分)",
+          "questionTextEn": "The school sets up a separate Wi-Fi network with its own SSID for visitors, separated from the school's administrative network. State two benefits of this arrangement. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "禮堂的表演會經互聯網串流直播。建議三項安排，令直播更流暢。(3 分)",
+          "questionTextEn": "The performance in the hall will be live-streamed over the Internet. Suggest three arrangements to make the live stream smoother. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "d",
+          "questionTextZh": "接待處的職員以平板電腦登記訪客的姓名及電話號碼。建議兩項保障這些個人資料的措施。(2 分)",
+          "questionTextEn": "Staff at the reception use a tablet computer to register the names and phone numbers of visitors. Suggest two measures to protect these personal data. (2 marks)",
+          "totalMarks": 2
+        }
+      ],
+      "marks": 12,
+      "topicCode": "IN"
+    },
+    {
+      "questionNumber": 5,
+      "section": "B",
+      "categoryZh": "計算思維與程式編寫",
+      "categoryEn": "Computational Thinking and Programming",
+      "difficultyGrade": "中上",
+      "figureSpecId": null,
+      "totalMarks": 11,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "某健身手環把用戶每小時的步數儲存在陣列 STEP 中，陣列的下標由 1 開始，STEP[i] 為第 i 小時的步數，共有 N 小時。若某小時的步數不少於 1000，該小時稱為「活躍小時」。以下算法找出最長的連續活躍小時數目。\n\n陣列 STEP（N = 8）\ni | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8\nSTEP[i] | 1200 | 300 | 1500 | 1800 | 900 | 2100 | 2500 | 1000\n\nbest ← 0\ncur ← 0\n設 i 由 1 至 N 執行\n    如果 STEP[i] >= 1000 則\n        cur ← cur + 1\n        如果 cur > best 則\n            best ← cur\n    否則\n        cur ← 0\n輸出 best\n\n追蹤表（每次循環結束時的值）\ni | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8\ncur |  |  |  |  |  |  |  | \nbest |  |  |  |  |  |  |  | \n以表中 STEP 的數據（N = 8）執行算法。\n完成追蹤表，寫出每次循環結束時 cur 和 best 的值。(2 分)",
+          "questionTextEn": "A fitness band stores the number of steps of the user in each hour in an array STEP. The index of the array starts from 1, and STEP[i] is the number of steps in the i-th hour, for N hours. An hour with at least 1000 steps is called an \"active hour\". The following algorithm finds the largest number of consecutive active hours.\n\nArray STEP (N = 8)\ni | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8\nSTEP[i] | 1200 | 300 | 1500 | 1800 | 900 | 2100 | 2500 | 1000\n\nbest ← 0\ncur ← 0\nFOR i FROM 1 TO N DO\n    IF STEP[i] >= 1000 THEN\n        cur ← cur + 1\n        IF cur > best THEN\n            best ← cur\n    ELSE\n        cur ← 0\nOUTPUT best\n\nTrace table (values at the end of each iteration)\ni | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8\ncur |  |  |  |  |  |  |  | \nbest |  |  |  |  |  |  |  | \nThe algorithm is executed with the data of STEP in the table (N = 8).\nComplete the trace table by writing the values of cur and best at the end of each iteration. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "寫出算法的輸出。(1 分)",
+          "questionTextEn": "Write down the output of the algorithm. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "程式員要編寫函數 longest_start(step)，傳回最長連續活躍時段開始的小時（以 1 代表第一小時）。若有多於一個最長的時段，傳回最早的一個；若沒有任何活躍小時，則傳回 0。\n編寫函數 longest_start(step)，其中 step 是一個列表（陣列），下標由 0 開始。可用 Python、C++ 或 Pascal 作答；若用 C++ 或 Pascal，可另加參數 n 表示小時數目。(4 分)",
+          "questionTextEn": "A programmer wants to write a function longest_start(step) that returns the starting hour (1 for the first hour) of the longest period of consecutive active hours. If there is more than one longest period, it returns the earliest one; if there is no active hour, it returns 0.\nWrite the function longest_start(step), where step is a list (array) with index starting from 0. You may answer in Python, C++ or Pascal; if C++ or Pascal is used, an extra parameter n for the number of hours may be added. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "若 STEP 的內容改為 1500、1000、999、3000、1200、1100、400、1000，寫出 (a) 部算法的輸出，以及 longest_start 的傳回值。(2 分)",
+          "questionTextEn": "If the contents of STEP are changed to 1500, 1000, 999, 3000, 1200, 1100, 400, 1000, write down the output of the algorithm in (a) and the value returned by longest_start. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "另一做法是：對每一個小時 i，由 i 開始逐一向後數出連續的活躍小時，再找出最大值。解釋為何 (a) 部的算法較有效率。(1 分)",
+          "questionTextEn": "Another method is: for each hour i, count the consecutive active hours one by one starting from i, and then find the maximum. Explain why the algorithm in (a) is more efficient. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "建議一組測試數據，以測試 longest_start 在沒有任何活躍小時時的處理是否正確，並寫出預期結果。(1 分)",
+          "questionTextEn": "Suggest a set of test data to test whether longest_start works correctly when there is no active hour, and state the expected result. (1 mark)",
+          "totalMarks": 1
+        }
+      ],
+      "marks": 11,
+      "topicCode": "CT",
+      "codeLang": "pseudo",
+      "imagePages": [
+        "p1q5_1.png",
+        "p1q5_2.png"
+      ]
+    }
+  ],
+  "subjectCode": "ict",
+  "paperNo": 1,
+  "part": "B",
+  "sectionMarks": {
+    "B": 60
+  },
+  "chooseRule": {
+    "B": "all"
+  },
+  "answerRuleZh": "全部試題均須作答。",
+  "answerRuleEn": "Answer ALL questions.",
+  "referenceList": [
+    {
+      "titleZh": "SQL 指令及函數列表（建基於 SQL-92 標準）",
+      "titleEn": "SQL keywords and functions (based on the SQL-92 standard)",
+      "items": [
+        "SELECT",
+        "DISTINCT",
+        "FROM",
+        "WHERE",
+        "AND",
+        "OR",
+        "NOT",
+        "IN",
+        "BETWEEN",
+        "LIKE",
+        "IS NULL",
+        "GROUP BY",
+        "HAVING",
+        "ORDER BY",
+        "ASC",
+        "DESC",
+        "AS",
+        "COUNT()",
+        "SUM()",
+        "AVG()",
+        "MAX()",
+        "MIN()",
+        "INNER JOIN",
+        "LEFT OUTER JOIN",
+        "INSERT INTO … VALUES",
+        "UPDATE … SET",
+        "DELETE FROM",
+        "CREATE TABLE",
+        "CREATE VIEW",
+        "UPPER()",
+        "LOWER()",
+        "YEAR()"
+      ]
+    },
+    {
+      "titleZh": "試算表函數列表",
+      "titleEn": "Spreadsheet functions",
+      "items": [
+        "ABS",
+        "AND",
+        "AVERAGE",
+        "AVERAGEIF",
+        "COUNT",
+        "COUNTA",
+        "COUNTIF",
+        "COUNTIFS",
+        "IF",
+        "IFS",
+        "INT",
+        "LEFT",
+        "LEN",
+        "MAX",
+        "MID",
+        "MIN",
+        "OR",
+        "RANK",
+        "RIGHT",
+        "ROUND",
+        "SUM",
+        "SUMIF",
+        "SUMIFS",
+        "TODAY",
+        "VLOOKUP"
+      ]
+    }
+  ]
+}

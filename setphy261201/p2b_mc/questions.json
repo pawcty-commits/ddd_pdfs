@@ -1,0 +1,114 @@
+[
+  {
+    "questionNumber": 1,
+    "section": "Elective B",
+    "category": "原子世界/Atomic World",
+    "questionText": "兩粒動能相同的 α 粒子射向一個金原子核 N，其中一粒的入射線較接近 N。以下哪個圖最能表示它們的路徑？\nTwo α particles with the same kinetic energy approach a gold nucleus N; the initial line of one of them passes closer to N. Which diagram best shows their paths?",
+    "imageUrl": "q1.png",
+    "options": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 2,
+    "section": "Elective B",
+    "category": "原子世界/Atomic World",
+    "questionText": "以下哪些觀察可作為原子具有分立能級的證據？\n(1) 透過衍射光柵觀看氖氣廣告燈，看見一條條分開的彩色光譜線。\n(2) 每種金屬都有一個閾頻率，低於此頻率的光不能產生光電子。\n(3) 一根燒得發亮的鐵枝發出連續光譜。\nWhich of the following observations provide evidence that atoms have discrete energy levels?\n(1) A neon advertising sign viewed through a diffraction grating shows separate coloured spectral lines.\n(2) Each metal has a threshold frequency below which light cannot produce photoelectrons.\n(3) A glowing hot iron rod gives a continuous spectrum.",
+    "imageUrl": "q2.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (2)\n(2) only",
+      "C": "只有 (1) 及 (2)\n(1) and (2) only",
+      "D": "只有 (1) 及 (3)\n(1) and (3) only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 3,
+    "section": "Elective B",
+    "category": "原子世界/Atomic World",
+    "questionText": "以兩束單色光 X 和 Y 分別照射同一光電管的陰極，光電流 $I$ 隨陽極電勢 $V$ 的變化如下圖所示。以下哪項正確？\nTwo beams of monochromatic light X and Y are in turn shone on the cathode of the same photocell. The variation of photocurrent $I$ with anode potential $V$ is shown below. Which of the following is correct?",
+    "imageUrl": "q3.png",
+    "options": {
+      "A": "Y 的頻率較高；X 每秒產生的光電子較多。\nY has the higher frequency; X produces more photoelectrons per second.",
+      "B": "X 的頻率較高；X 每秒產生的光電子較多。\nX has the higher frequency; X produces more photoelectrons per second.",
+      "C": "Y 的頻率較高；Y 每秒產生的光電子較多。\nY has the higher frequency; Y produces more photoelectrons per second.",
+      "D": "X 與 Y 的頻率相同；X 的強度較大。\nX and Y have the same frequency; X has the greater intensity."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 4,
+    "section": "Elective B",
+    "category": "原子世界/Atomic World",
+    "questionText": "晚上，一輛汽車的兩盞車頭燈相距 $1.4\\ \\text{m}$。觀察者的瞳孔直徑為 $3.0\\ \\text{mm}$，取光的波長為 $550\\ \\text{nm}$。按瑞利判據，觀察者最遠在多少距離仍能把兩盞燈分辨為兩個光源？\nAt night, the two headlights of a car are $1.4\\ \\text{m}$ apart. An observer's pupil has a diameter of $3.0\\ \\text{mm}$; take the wavelength of light as $550\\ \\text{nm}$. According to the Rayleigh criterion, what is the greatest distance at which the observer can still resolve the two lights?",
+    "imageUrl": "q4.png",
+    "options": {
+      "A": "$3.1\\ \\text{km}$",
+      "B": "$3.8\\ \\text{km}$",
+      "C": "$6.3\\ \\text{km}$",
+      "D": "$7.6\\ \\text{km}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 5,
+    "section": "Elective B",
+    "category": "原子世界/Atomic World",
+    "questionText": "在下圖的裝置中，燈泡發出的光經濾光片 G 照射真空管內的金屬板 M，有光電子射出。以下哪些改變必定會增加光電子的最大動能？\n(1) 保持濾光片不變，換一個較光的燈泡。\n(2) 把 M 換成逸出功較小的金屬。\n(3) 換一塊只讓波長較短的光通過的濾光片。\nIn the set-up below, light from a lamp passes through a filter G and falls on a metal plate M in a vacuum tube, emitting photoelectrons. Which of the following changes must increase the maximum kinetic energy of the photoelectrons?\n(1) Using a brighter lamp with the same filter.\n(2) Replacing M with a metal of smaller work function.\n(3) Using a filter that passes only light of shorter wavelength.",
+    "imageUrl": "q5.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (2)\n(2) only",
+      "C": "只有 (2) 及 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 及 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 6,
+    "section": "Elective B",
+    "category": "原子世界/Atomic World",
+    "questionText": "在氖氣廣告燈中，處於某能級的氖原子被電子碰撞而激發，隨後躍遷回原來的能級，放出波長 $640\\ \\text{nm}$ 的紅光。要令這個激發發生，碰撞電子的速率最少須為多少？\nIn a neon sign, neon atoms in a certain level are excited by collisions with electrons and then return to the original level, emitting red light of wavelength $640\\ \\text{nm}$. What is the minimum speed of a colliding electron for this excitation to occur?",
+    "imageUrl": "q6.png",
+    "options": {
+      "A": "$1.14\\times10^{3}\\ \\text{m s}^{-1}$",
+      "B": "$5.84\\times10^{5}\\ \\text{m s}^{-1}$",
+      "C": "$8.26\\times10^{5}\\ \\text{m s}^{-1}$",
+      "D": "$1.17\\times10^{6}\\ \\text{m s}^{-1}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 7,
+    "section": "Elective B",
+    "category": "原子世界/Atomic World",
+    "questionText": "以下哪些有關透射電子顯微鏡（TEM）及掃描隧道顯微鏡（STM）的描述正確？\n(1) STM 可直接顯示絕緣體表面的原子排列。\n(2) 提高 TEM 的加速電壓可改善其分辨本領。\n(3) STM 中的隧道電流對探針與樣本表面之間的距離非常敏感。\nWhich of the following statements about the transmission electron microscope (TEM) and the scanning tunnelling microscope (STM) is/are correct?\n(1) An STM can directly show the arrangement of atoms on the surface of an insulator.\n(2) Raising the accelerating voltage of a TEM improves its resolving power.\n(3) In an STM, the tunnelling current is very sensitive to the distance between the tip and the sample surface.",
+    "imageUrl": "q7.png",
+    "options": {
+      "A": "只有 (2)\n(2) only",
+      "B": "只有 (3)\n(3) only",
+      "C": "只有 (1) 及 (2)\n(1) and (2) only",
+      "D": "只有 (2) 及 (3)\n(2) and (3) only"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 8,
+    "section": "Elective B",
+    "category": "原子世界/Atomic World",
+    "questionText": "以下哪些有關納米材料的描述正確？\n(1) 含二氧化鈦納米粒子的透明塗層看來透明，因為粒子遠小於可見光的波長，對可見光的散射很少。\n(2) 一種物質的熔點與其粒子大小無關。\n(3) 碳納米管非常強韌，但密度很低。\nWhich of the following statements about nanomaterials is/are correct?\n(1) A coating containing titanium dioxide nanoparticles looks transparent because the particles are much smaller than the wavelength of visible light and scatter little visible light.\n(2) The melting point of a substance is independent of its particle size.\n(3) Carbon nanotubes are very strong but have a low density.",
+    "imageUrl": "q8.png",
+    "options": {
+      "A": "只有 (1) 及 (2)\n(1) and (2) only",
+      "B": "只有 (1) 及 (3)\n(1) and (3) only",
+      "C": "只有 (2) 及 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 及 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "B"
+  }
+]
