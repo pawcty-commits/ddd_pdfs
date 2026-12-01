@@ -1,0 +1,67 @@
+{
+  "paperTitleZh": "生物 全新模擬卷 — 卷二 乙部 應用生態學",
+  "paperTitle": "Biology Mock — Paper 2 Section B Applied Ecology",
+  "durationMinutes": 60,
+  "totalMarks": 20,
+  "questions": [
+    {
+      "questionNumber": 2,
+      "section": "B",
+      "categoryZh": "應用生態學",
+      "categoryEn": "Applied Ecology",
+      "difficultyGrade": "中難",
+      "figureSpecId": "B3-P2B-a",
+      "totalMarks": 20,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "描述林地面積與森林內部小型哺乳類物種數目的關係。（2 分）",
+          "questionTextEn": "Describe the relationship between the area of the woodland patch and the number of forest-interior small mammal species. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "解釋為什麼面積細小的林地只有較少森林內部小型哺乳類物種。（3 分）",
+          "questionTextEn": "Explain why small woodland patches have fewer species of forest-interior small mammals. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(iii)",
+          "questionTextZh": "研究人員想探究在林地 F 內，由林地邊緣至林地內部，地棲甲蟲的數目有沒有分別。研究人員可使用陷阱（埋在地下、開口與地面齊平的杯子）捕捉在地面活動的甲蟲。設計一項野外調查以進行這探究。（3 分）",
+          "questionTextEn": "The researchers want to find out whether the number of ground-dwelling beetles in woodland patch F differs from the edge to the interior of the patch. They can use pitfall traps (cups buried in the ground with the opening level with the soil surface) to catch beetles moving on the ground. Design a field survey to carry out this investigation. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(iv)",
+          "questionTextZh": "2017 年，當局在林地 P 和 Q 之間種植樹木，建成一條連接兩塊林地的「生態廊道」；面積相近的林地 R 則沒有連接其他林地。下表顯示三塊林地在 2015 年和 2025 年的森林內部小型哺乳類物種數目。\n\n| 林地 | 面積 (ha) | 2015 年 | 2025 年 |\n|---|---|---|---|\n| P（有廊道連接） | 9 | 4 | 6 |\n| Q（有廊道連接） | 10 | 5 | 6 |\n| R（沒有連接） | 9 | 4 | 2 |\n\n參考上表，推論生態廊道的作用，並解釋生態廊道如何產生這作用。（2 分）",
+          "questionTextEn": "In 2017, the authority planted trees between woodland patches P and Q to build an 'ecological corridor' connecting the two patches; patch R, of similar area, was not connected to any other patch. The table below shows the number of forest-interior small mammal species in the three patches in 2015 and 2025.\n\n| Patch | Area (ha) | 2015 | 2025 |\n|---|---|---|---|\n| P (connected by corridor) | 9 | 4 | 6 |\n| Q (connected by corridor) | 10 | 5 | 6 |\n| R (not connected) | 9 | 4 | 2 |\n\nWith reference to the table, deduce the effect of the ecological corridor, and explain how the corridor produces this effect. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "比較圖 2 中路邊站與郊區站 PM2.5 濃度在一日內的變化，並提出路邊站出現這模式的原因。（2 分）",
+          "questionTextEn": "Compare the changes in PM2.5 concentration at the roadside and rural stations during the day shown in Figure 2, and suggest a reason for the pattern at the roadside station. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "解釋為什麼長期吸入 PM2.5 會損害呼吸系統。（3 分）",
+          "questionTextEn": "Explain why long-term inhalation of PM2.5 damages the respiratory system. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "一名學生根據上表得出結論：「PM2.5 濃度高是導致呼吸道疾病入院人次較多的原因。」評價這結論。（3 分）",
+          "questionTextEn": "A student concluded from the table: 'High PM2.5 concentration is the cause of the higher hospital admissions for respiratory diseases.' Evaluate this conclusion. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(iv)",
+          "questionTextZh": "假設該繁忙街道被劃為「低排放區」，只准符合最新排放標準的車輛駛入。參考圖 2，預測這措施對路邊站一日內 PM2.5 濃度變化的影響，並解釋為什麼路邊站的 PM2.5 濃度不會因此降至零。（2 分）",
+          "questionTextEn": "Suppose the busy street is made a 'low emission zone', where only vehicles meeting the latest emission standards may enter. With reference to Figure 2, predict the effect of this measure on the change in PM2.5 concentration at the roadside station during the day, and explain why the roadside PM2.5 concentration would not fall to zero. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,506 @@
+[
+  {
+    "questionNumber": 1,
+    "section": "A",
+    "category": "分子遺傳學/Molecular Genetics",
+    "questionText": "指示：參考以下實驗，解答第 1 至 3 題。\n研究人員把培養中的動物細胞放在含放射性尿嘧啶的培養液中 5 分鐘，然後把細胞移到只含非放射性尿嘧啶的培養液中。下圖顯示其後 60 分鐘內，細胞核和細胞質的放射性各佔細胞總放射性的百分率。\n\n研究人員使用放射性尿嘧啶，而不使用放射性胸腺嘧啶，是因為尿嘧啶\nDirections: Questions 1 to 3 refer to the experiment below.\nResearchers placed cultured animal cells in a medium containing radioactive uracil for 5 minutes, and then transferred the cells to a medium containing only non-radioactive uracil. The graph below shows the percentage of the total radioactivity of the cells found in the nucleus and in the cytoplasm during the following 60 minutes.\n\nThe researchers used radioactive uracil instead of radioactive thymine because uracil",
+    "imageUrl": "q1.png",
+    "options": {
+      "A": "只會用於合成 DNA。\nis used only in the synthesis of DNA.",
+      "B": "只會用於合成 RNA。\nis used only in the synthesis of RNA.",
+      "C": "能與胸腺嘧啶配對，因此可同時標記 DNA 和 RNA。\npairs with thymine, so it labels both DNA and RNA.",
+      "D": "是氨基酸的組成部分，可用來追蹤蛋白質的合成。\nis a component of amino acids, so it can be used to trace protein synthesis."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 2,
+    "section": "A",
+    "category": "分子遺傳學/Molecular Genetics",
+    "questionText": "指示：參考以下實驗，解答第 1 至 3 題。\n研究人員把培養中的動物細胞放在含放射性尿嘧啶的培養液中 5 分鐘，然後把細胞移到只含非放射性尿嘧啶的培養液中。下圖顯示其後 60 分鐘內，細胞核和細胞質的放射性各佔細胞總放射性的百分率。\n\n根據上圖，可以得出以下哪些推論？\n(1) 細胞內的 RNA 在細胞核內合成。\n(2) 部分在細胞核內合成的 RNA 其後移到細胞質。\n(3) 細胞質內的蛋白質是由帶放射性的 RNA 轉譯而成的。\nDirections: Questions 1 to 3 refer to the experiment below.\nResearchers placed cultured animal cells in a medium containing radioactive uracil for 5 minutes, and then transferred the cells to a medium containing only non-radioactive uracil. The graph below shows the percentage of the total radioactivity of the cells found in the nucleus and in the cytoplasm during the following 60 minutes.\n\nWhich of the following can be deduced from the graph above?\n(1) RNA in the cells is synthesised in the nucleus.\n(2) Some of the RNA synthesised in the nucleus later moves to the cytoplasm.\n(3) The proteins in the cytoplasm are translated from the radioactive RNA.",
+    "imageUrl": "q2.png",
+    "options": {
+      "A": "只有 (1) 和 (2)\n(1) and (2) only",
+      "B": "只有 (1) 和 (3)\n(1) and (3) only",
+      "C": "只有 (2) 和 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 和 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 3,
+    "section": "A",
+    "category": "分子遺傳學/Molecular Genetics",
+    "questionText": "指示：參考以下實驗，解答第 1 至 3 題。\n研究人員把培養中的動物細胞放在含放射性尿嘧啶的培養液中 5 分鐘，然後把細胞移到只含非放射性尿嘧啶的培養液中。下圖顯示其後 60 分鐘內，細胞核和細胞質的放射性各佔細胞總放射性的百分率。\n\n在 60 分鐘時，細胞質內帶放射性的 RNA 包括 mRNA 和 tRNA。以下哪個組合正確描述這兩類分子在轉譯時的角色？\nDirections: Questions 1 to 3 refer to the experiment below.\nResearchers placed cultured animal cells in a medium containing radioactive uracil for 5 minutes, and then transferred the cells to a medium containing only non-radioactive uracil. The graph below shows the percentage of the total radioactivity of the cells found in the nucleus and in the cytoplasm during the following 60 minutes.\n\nAt 60 minutes, the radioactive RNA in the cytoplasm includes mRNA and tRNA. Which of the following combinations correctly describes the roles of these two types of molecules in translation?",
+    "imageUrl": "q3.png",
+    "options": {
+      "A": "mRNA：帶有反密碼子；tRNA：帶有密碼子並運載氨基酸\nmRNA: carries anticodons; tRNA: carries codons and an amino acid",
+      "B": "mRNA：帶有密碼子並運載氨基酸；tRNA：帶有反密碼子\nmRNA: carries codons and amino acids; tRNA: carries an anticodon",
+      "C": "mRNA：帶有密碼子；tRNA：帶有反密碼子並運載氨基酸\nmRNA: carries codons; tRNA: carries an anticodon and an amino acid",
+      "D": "mRNA：帶有反密碼子並運載氨基酸；tRNA：帶有密碼子\nmRNA: carries anticodons and amino acids; tRNA: carries a codon"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 4,
+    "section": "A",
+    "category": "呼吸作用/Respiration",
+    "questionText": "一名運動員進行 1 小時劇烈運動期間，肌肉細胞消耗的 ATP 總質量可超過 10 kg，但在任何時刻，肌肉細胞內只含少量 ATP。以下哪項最能解釋這現象？\nDuring 1 hour of strenuous exercise, the total mass of ATP used by the muscle cells of an athlete can exceed 10 kg, yet at any moment the muscle cells contain only a small amount of ATP. Which of the following best explains this?",
+    "imageUrl": "q4.png",
+    "options": {
+      "A": "肌肉細胞從血液吸收大量 ATP。\nMuscle cells absorb large amounts of ATP from the blood.",
+      "B": "肌肉細胞把糖原直接轉變成 ATP。\nMuscle cells convert glycogen directly into ATP.",
+      "C": "劇烈運動時，肌肉細胞只進行缺氧呼吸，產生大量 ATP。\nDuring strenuous exercise, muscle cells carry out only anaerobic respiration, which produces large amounts of ATP.",
+      "D": "ATP 分解後形成的 ADP 和磷酸鹽，在呼吸作用中不斷重新合成 ATP。\nThe ADP and phosphate formed from the breakdown of ATP are continuously used to resynthesise ATP in respiration."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 5,
+    "section": "A",
+    "category": "呼吸作用/Respiration",
+    "questionText": "指示：參考下圖，解答第 5 和 6 題。\n下圖是某植物葉肉細胞一部分的電子顯微照片示意圖。\n\n進行需氧呼吸時，二氧化碳在哪個標示的構造內釋放？\nDirections: Questions 5 and 6 refer to the diagram below, which shows an electron micrograph (schematic) of part of a mesophyll cell of a plant.\n\nDuring aerobic respiration, in which labelled structure is carbon dioxide released?",
+    "imageUrl": "q5.png",
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 6,
+    "section": "A",
+    "category": "呼吸作用/Respiration",
+    "questionText": "指示：參考下圖，解答第 5 和 6 題。\n下圖是某植物葉肉細胞一部分的電子顯微照片示意圖。\n\n把這細胞放在黑暗及缺氧的環境中，ATP 仍可在哪個／些標示的構造內產生？\nDirections: Questions 5 and 6 refer to the diagram below, which shows an electron micrograph (schematic) of part of a mesophyll cell of a plant.\n\nIf this cell is kept in darkness without oxygen, in which labelled structure(s) can ATP still be produced?",
+    "imageUrl": "q6.png",
+    "options": {
+      "A": "只有 P\nP only",
+      "B": "只有 P 和 S\nP and S only",
+      "C": "只有 Q 和 S\nQ and S only",
+      "D": "P、Q 和 S\nP, Q and S"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 7,
+    "section": "A",
+    "category": "營養和消化/Nutrition and Digestion",
+    "questionText": "一名學生吃了一頓富含蛋白質和碳水化合物的膳食。以下哪些有關吸收後在肝內發生的過程的描述是正確的？\n(1) 過剩的氨基酸經脫氨作用，含氮部分轉變成尿素。\n(2) 過剩的氨基酸在肝內合成蛋白質，儲存在肝內供日後使用。\n(3) 部分葡萄糖轉變成糖原儲存。\nA student had a meal rich in protein and carbohydrate. Which of the following descriptions about the processes taking place in the liver after absorption are correct?\n(1) Excess amino acids are deaminated and the nitrogen-containing part is converted into urea.\n(2) Excess amino acids are made into proteins and stored in the liver for later use.\n(3) Some glucose is converted into glycogen for storage.",
+    "imageUrl": "q7.png",
+    "options": {
+      "A": "只有 (1) 和 (2)\n(1) and (2) only",
+      "B": "只有 (1) 和 (3)\n(1) and (3) only",
+      "C": "只有 (2) 和 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 和 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 8,
+    "section": "A",
+    "category": "細胞/Cells",
+    "questionText": "把紅血細胞、洋蔥表皮細胞和細菌細胞分別放入蒸餾水中。以下哪個組合正確顯示 30 分鐘後三種細胞的情況？\nRed blood cells, onion epidermal cells and bacterial cells were placed separately in distilled water. Which of the following combinations correctly shows the condition of the three types of cells after 30 minutes?",
+    "imageUrl": "q8.png",
+    "options": {
+      "A": "紅血細胞：脹破；洋蔥表皮細胞：脹破；細菌細胞：不會脹破\nred blood cells: burst; onion epidermal cells: burst; bacterial cells: do not burst",
+      "B": "紅血細胞：脹破；洋蔥表皮細胞：膨脹但不會脹破；細菌細胞：不會脹破\nred blood cells: burst; onion epidermal cells: become turgid but do not burst; bacterial cells: do not burst",
+      "C": "紅血細胞：皺縮；洋蔥表皮細胞：出現質壁分離；細菌細胞：皺縮\nred blood cells: shrink; onion epidermal cells: become plasmolysed; bacterial cells: shrink",
+      "D": "紅血細胞：脹破；洋蔥表皮細胞：膨脹但不會脹破；細菌細胞：脹破\nred blood cells: burst; onion epidermal cells: become turgid but do not burst; bacterial cells: burst"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 9,
+    "section": "A",
+    "category": "新陳代謝和酶/Metabolism and Enzymes",
+    "questionText": "指示：參考以下實驗，解答第 9 和 10 題。\n已曝光的菲林片表面有一層含黑色顆粒的明膠（明膠是一種蛋白質）。明膠被消化後，黑色顆粒脫落，菲林片變得透明。學生把大小相同的菲林片分別放入四支試管 P、Q、R 和 S，每支試管盛有 5 cm³ 溶液，設定及結果如下圖所示。\n\n一名同學根據結果聲稱：「這蛋白酶的最適 pH 是 7。」以下哪項最能說明這個結論並不有效？\nDirections: Questions 9 and 10 refer to the experiment below.\nThe surface of exposed photographic film is covered by a layer of gelatin (a protein) containing black particles. When the gelatin is digested, the black particles fall off and the film becomes transparent. A student placed identical pieces of film into four test tubes P, Q, R and S, each containing 5 cm³ of solution. The set-ups and results are shown below.\n\nA classmate claimed from the results: 'The optimum pH of this protease is 7.' Which of the following best explains why this conclusion is NOT valid?",
+    "imageUrl": "q9.png",
+    "options": {
+      "A": "試管 R 的菲林片可能比其他菲林片大，所以未能在 60 分鐘內變透明。\nThe film in tube R may have been larger than the others, so it did not become transparent within 60 minutes.",
+      "B": "試管 Q 的結果顯示蛋白酶在 pH 7 時會變性。\nThe result of tube Q shows that the protease is denatured at pH 7.",
+      "C": "實驗只測試了兩個 pH 值，因此不能確定蛋白酶的最適 pH。\nOnly two pH values were tested, so the optimum pH of the protease cannot be determined.",
+      "D": "每個設定只有一支試管，因此不能得出任何有關 pH 的結論。\nThere was only one tube for each set-up, so no conclusion about pH can be drawn at all."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 10,
+    "section": "A",
+    "category": "新陳代謝和酶/Metabolism and Enzymes",
+    "questionText": "指示：參考以下實驗，解答第 9 和 10 題。\n已曝光的菲林片表面有一層含黑色顆粒的明膠（明膠是一種蛋白質）。明膠被消化後，黑色顆粒脫落，菲林片變得透明。學生把大小相同的菲林片分別放入四支試管 P、Q、R 和 S，每支試管盛有 5 cm³ 溶液，設定及結果如下圖所示。\n\n60 分鐘後，學生把試管 R 的溶液調至 pH 7，又把試管 S 移至 35°C，然後各放入一片新的菲林片。兩片新菲林片分別在 9 分鐘和 8 分鐘內變得透明。以下哪些推論是正確的？\n(1) 試管 S 內的蛋白酶在 5°C 時活性低，但並未變性。\n(2) 試管 R 內的蛋白酶在 pH 2 時已完全變性。\n(3) 比較試管 P 和 Q 的結果，可知菲林片在試管 P 內變透明是由於酶的作用。\nDirections: Questions 9 and 10 refer to the experiment below.\nThe surface of exposed photographic film is covered by a layer of gelatin (a protein) containing black particles. When the gelatin is digested, the black particles fall off and the film becomes transparent. A student placed identical pieces of film into four test tubes P, Q, R and S, each containing 5 cm³ of solution. The set-ups and results are shown below.\n\nAfter 60 minutes, the student adjusted the solution in tube R to pH 7 and moved tube S to 35°C. A new piece of film was then added to each tube. The two new pieces of film became transparent in 9 minutes and 8 minutes respectively. Which of the following deductions are correct?\n(1) The protease in tube S had low activity at 5°C but was not denatured.\n(2) The protease in tube R had been completely denatured at pH 2.\n(3) Comparing the results of tubes P and Q shows that the film in tube P became transparent due to enzyme action.",
+    "imageUrl": "q10.png",
+    "options": {
+      "A": "只有 (1) 和 (2)\n(1) and (2) only",
+      "B": "只有 (1) 和 (3)\n(1) and (3) only",
+      "C": "只有 (2) 和 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 和 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 11,
+    "section": "A",
+    "category": "基礎遺傳學/Basic Genetics",
+    "questionText": "血友病由 X 染色體上的隱性等位基因引起。一名女士的父親患有血友病，她的母親不是帶基因者；她本人沒有血友病。她與一名沒有血友病的男士結婚。他們的第一個兒子患血友病的概率是多少？\nHaemophilia is caused by a recessive allele on the X chromosome. A woman whose father has haemophilia and whose mother is not a carrier does not have haemophilia herself. She marries a man without haemophilia. What is the probability that their first son has haemophilia?",
+    "imageUrl": "q11.png",
+    "options": {
+      "A": "0",
+      "B": "1/4",
+      "C": "1/2",
+      "D": "3/4"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 12,
+    "section": "A",
+    "category": "基礎遺傳學/Basic Genetics",
+    "questionText": "暹羅貓的毛色由一個基因控制，這基因的產物是一種酶，只在較低溫度下有活性，能把無色物質轉化成深色色素。成年暹羅貓耳朵、腳和尾部的毛呈深色，身體其他部分的毛呈淺色。以下哪些推論是正確的？\n(1) 這隻貓身體各部分的皮膚細胞都帶有相同的毛色等位基因。\n(2) 耳朵的毛呈深色，是因為耳朵的皮膚細胞發生了突變。\n(3) 若把背部一小片毛剃去，並在新毛生長期間以冰袋令該處保持低溫，新長出的毛很可能呈深色。\nThe coat colour of Siamese cats is controlled by a gene whose product is an enzyme. The enzyme is active only at lower temperatures and converts a colourless substance into a dark pigment. Adult Siamese cats have dark fur on the ears, feet and tail, and light fur on the rest of the body. Which of the following deductions are correct?\n(1) The skin cells in all parts of the cat's body carry the same alleles for coat colour.\n(2) The fur on the ears is dark because a mutation has occurred in the skin cells of the ears.\n(3) If a small patch of fur on the back is shaved and kept cool with an ice pack while new fur grows, the new fur is likely to be dark.",
+    "imageUrl": "q12.png",
+    "options": {
+      "A": "只有 (1) 和 (2)\n(1) and (2) only",
+      "B": "只有 (1) 和 (3)\n(1) and (3) only",
+      "C": "只有 (2) 和 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 和 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 13,
+    "section": "A",
+    "category": "基礎遺傳學/Basic Genetics",
+    "questionText": "指示：參考下圖，解答第 13 至 15 題。\n下圖顯示某家族中一種特徵的遺傳情況。這特徵由一對等位基因控制。\n\n以下哪項推論是正確的？\nDirections: Questions 13 to 15 refer to the pedigree below, which shows the inheritance of a trait in a family. The trait is controlled by a pair of alleles.\n\nWhich of the following deductions is correct?",
+    "imageUrl": "q13.png",
+    "options": {
+      "A": "這特徵由隱性等位基因控制，因為個體 2 沒有這特徵。\nThe trait is controlled by a recessive allele because individual 2 does not have the trait.",
+      "B": "這特徵由顯性等位基因控制，因為個體 3 和 4 都有這特徵，但他們的女兒 8 沒有。\nThe trait is controlled by a dominant allele because individuals 3 and 4 both have the trait but their daughter 8 does not.",
+      "C": "這特徵由顯性等位基因控制，因為第 III 代大部分個體都有這特徵。\nThe trait is controlled by a dominant allele because most individuals in generation III have the trait.",
+      "D": "這特徵由隱性等位基因控制，因為個體 5 沒有這特徵。\nThe trait is controlled by a recessive allele because individual 5 does not have the trait."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 14,
+    "section": "A",
+    "category": "基礎遺傳學/Basic Genetics",
+    "questionText": "指示：參考下圖，解答第 13 至 15 題。\n下圖顯示某家族中一種特徵的遺傳情況。這特徵由一對等位基因控制。\n\n以下哪項觀察顯示控制這特徵的等位基因不是位於 X 染色體上？\nDirections: Questions 13 to 15 refer to the pedigree below, which shows the inheritance of a trait in a family. The trait is controlled by a pair of alleles.\n\nWhich of the following observations shows that the allele controlling this trait is NOT located on the X chromosome?",
+    "imageUrl": "q14.png",
+    "options": {
+      "A": "個體 1 有這特徵，但他的兒子 5 沒有。\nIndividual 1 has the trait but his son 5 does not.",
+      "B": "個體 3 有這特徵，她的兒子 6 和 9 亦有。\nIndividual 3 has the trait and her sons 6 and 9 also have it.",
+      "C": "個體 2 沒有這特徵，但她的女兒 3 有。\nIndividual 2 does not have the trait but her daughter 3 does.",
+      "D": "個體 4 有這特徵，但他的女兒 8 沒有。\nIndividual 4 has the trait but his daughter 8 does not."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 15,
+    "section": "A",
+    "category": "基礎遺傳學/Basic Genetics",
+    "questionText": "指示：參考下圖，解答第 13 至 15 題。\n下圖顯示某家族中一種特徵的遺傳情況。這特徵由一對等位基因控制。\n\n個體 9 是雜合子的概率是多少？\nDirections: Questions 13 to 15 refer to the pedigree below, which shows the inheritance of a trait in a family. The trait is controlled by a pair of alleles.\n\nWhat is the probability that individual 9 is heterozygous?",
+    "imageUrl": "q15.png",
+    "options": {
+      "A": "1/4",
+      "B": "1/2",
+      "C": "2/3",
+      "D": "3/4"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 16,
+    "section": "A",
+    "category": "基礎遺傳學/Basic Genetics",
+    "questionText": "豌豆種子的形狀有圓粒和皺粒兩種，由一對等位基因控制。圓粒植株 K 自花傳粉，後代中圓粒與皺粒的比例約為 3 : 1；圓粒植株 L 自花傳粉，數百粒後代全部是圓粒。把 K 與 L 雜交，以下哪項推論最合理？\nSeed shape in pea plants, round or wrinkled, is controlled by a pair of alleles. Round-seeded plant K was self-pollinated and gave round and wrinkled offspring in a ratio of about 3 : 1. Round-seeded plant L was self-pollinated and all of its several hundred offspring were round. If K is crossed with L, which of the following deductions is most reasonable?",
+    "imageUrl": "q16.png",
+    "options": {
+      "A": "皺粒是顯性特徵，K × L 的後代全部是圓粒。\nWrinkled is dominant and all the offspring of K × L are round.",
+      "B": "圓粒是顯性特徵，K × L 的後代中，圓粒與皺粒的比例約為 3 : 1。\nRound is dominant and the offspring of K × L show a ratio of about 3 round : 1 wrinkled.",
+      "C": "圓粒是顯性特徵，K × L 的後代全部是雜合子。\nRound is dominant and all the offspring of K × L are heterozygous.",
+      "D": "圓粒是顯性特徵，K × L 的後代中，約一半是雜合子。\nRound is dominant and about half of the offspring of K × L are heterozygous."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 17,
+    "section": "A",
+    "category": "基礎遺傳學/Basic Genetics",
+    "questionText": "孟德爾以豌豆進行雜交實驗。以下哪些是令他的結論較為可靠的原因？\n(1) 他在每組雜交中都數算大量的後代。\n(2) 他以純種（純育）的植株作為親代。\n(3) 他讓豌豆植株在田間自由傳粉，以免人為干擾影響結果。\nMendel carried out breeding experiments with pea plants. Which of the following made his conclusions more reliable?\n(1) He counted a large number of offspring in each cross.\n(2) He used pure-breeding plants as parents.\n(3) He allowed the pea plants to pollinate freely in the field to avoid human interference with the results.",
+    "imageUrl": "q17.png",
+    "options": {
+      "A": "只有 (1) 和 (2)\n(1) and (2) only",
+      "B": "只有 (1) 和 (3)\n(1) and (3) only",
+      "C": "只有 (2) 和 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 和 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 18,
+    "section": "A",
+    "category": "協調和反應/Coordination and Response",
+    "questionText": "下圖顯示人類右眼視網膜上兩類感光細胞 X 和 Y 的密度分布。在昏暗的晚上觀看一顆暗淡的星，星的影像落在視網膜哪個位置時最容易看見這顆星？\nThe graph below shows the density of two types of light-sensitive cells, X and Y, across the retina of a human right eye. On a dark night, a person looks at a faint star. On which position of the retina should the image of the star fall for it to be seen most easily?",
+    "imageUrl": "q18.png",
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 19,
+    "section": "A",
+    "category": "營養和消化/Nutrition and Digestion",
+    "questionText": "某人長期服用一種藥物，這藥物會抑制胃腺分泌氫氯酸。以下哪項最可能是這藥物的影響？\nA person takes a drug for a long period. The drug inhibits the secretion of hydrochloric acid by the gastric glands. Which of the following is the most likely effect of the drug?",
+    "imageUrl": "q19.png",
+    "options": {
+      "A": "胃內脂肪的乳化作用減少。\nLess fat is emulsified in the stomach.",
+      "B": "小腸內澱粉的消化完全停止。\nStarch digestion in the small intestine stops completely.",
+      "C": "小腸吸收葡萄糖的速率大幅下降。\nThe rate of glucose absorption in the small intestine decreases greatly.",
+      "D": "胃內蛋白質的消化減慢，而隨食物進入胃的細菌較易存活。\nProtein digestion in the stomach slows down, and bacteria entering the stomach with food survive more easily."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 20,
+    "section": "A",
+    "category": "物質轉運/Transport",
+    "questionText": "醫護人員把一種藥物注射入病人手臂的靜脈。這藥物到達腎內的微血管之前，最少要經過多少個微血管網？\nA drug is injected into a vein in a patient's arm. What is the minimum number of capillary networks the drug must pass through before it reaches the capillaries in the kidney?",
+    "imageUrl": "q20.png",
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "2",
+      "D": "3"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 21,
+    "section": "A",
+    "category": "生殖、生長和發育/Reproduction, Growth and Development",
+    "questionText": "指示：參考下圖，解答第 21 和 22 題。\n下圖顯示一粒已浸水的豆種子剖開後的構造，以及它萌發數日後的幼苗。\n\n哪個標示的構造會發育成幼苗的枝條？\nDirections: Questions 21 and 22 refer to the diagram below, which shows a soaked bean seed opened up and the seedling a few days after germination.\n\nWhich labelled structure develops into the shoot of the seedling?",
+    "imageUrl": "q21.png",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 22,
+    "section": "A",
+    "category": "生殖、生長和發育/Reproduction, Growth and Development",
+    "questionText": "指示：參考下圖，解答第 21 和 22 題。\n下圖顯示一粒已浸水的豆種子剖開後的構造，以及它萌發數日後的幼苗。\n\n把這些種子放在黑暗中萌發。以下哪個組合正確顯示首 5 日內各部分乾重的變化？\nDirections: Questions 21 and 22 refer to the diagram below, which shows a soaked bean seed opened up and the seedling a few days after germination.\n\nThe seeds were germinated in darkness. Which of the following combinations correctly shows the changes in dry mass during the first 5 days?",
+    "imageUrl": "q22.png",
+    "options": {
+      "A": "構造 3：減少；胚根和胚芽：增加；整株幼苗：不變\nstructure 3: decreases; radicle and plumule: increase; whole seedling: unchanged",
+      "B": "構造 3：減少；胚根和胚芽：增加；整株幼苗：增加\nstructure 3: decreases; radicle and plumule: increase; whole seedling: increases",
+      "C": "構造 3：不變；胚根和胚芽：增加；整株幼苗：增加\nstructure 3: unchanged; radicle and plumule: increase; whole seedling: increases",
+      "D": "構造 3：減少；胚根和胚芽：增加；整株幼苗：減少\nstructure 3: decreases; radicle and plumule: increase; whole seedling: decreases"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 23,
+    "section": "A",
+    "category": "協調和反應/Coordination and Response",
+    "questionText": "以下哪些有關人體肌肉骨骼系統的描述是正確的？\n(1) 骨骼肌兩端連接在同一塊骨上。\n(2) 骨骼肌只能拉動骨，不能推動骨。\n(3) 肘關節是鉸鏈關節，只容許前臂在一個平面上活動。\nWhich of the following descriptions about the human musculo-skeletal system are correct?\n(1) Both ends of a skeletal muscle are attached to the same bone.\n(2) Skeletal muscles can only pull bones; they cannot push bones.\n(3) The elbow joint is a hinge joint which allows the forearm to move in one plane only.",
+    "imageUrl": "q23.png",
+    "options": {
+      "A": "只有 (1) 和 (2)\n(1) and (2) only",
+      "B": "只有 (1) 和 (3)\n(1) and (3) only",
+      "C": "只有 (2) 和 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 和 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 24,
+    "section": "A",
+    "category": "健康與疾病/Health and Diseases",
+    "questionText": "病毒 V 會侵入人體呼吸道的上皮細胞，並在細胞內增殖。以下哪些有關人體對抗病毒 V 的描述是正確的？\n(1) 某些 T 細胞能辨認並破壞受病毒 V 感染的細胞。\n(2) 先天缺乏 T 細胞的人完全沒有任何防禦病毒 V 的能力。\n(3) 抗體主要對付體液中的病毒 V，較難對付已在細胞內增殖的病毒。\nVirus V invades the epithelial cells of the human respiratory tract and multiplies inside the cells. Which of the following descriptions about how the human body fights virus V are correct?\n(1) Some T cells can recognise and destroy cells infected by virus V.\n(2) A person born without T cells has no defence at all against virus V.\n(3) Antibodies mainly act on virus V in body fluids and are less effective against viruses multiplying inside cells.",
+    "imageUrl": "q24.png",
+    "options": {
+      "A": "只有 (1) 和 (2)\n(1) and (2) only",
+      "B": "只有 (1) 和 (3)\n(1) and (3) only",
+      "C": "只有 (2) 和 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 和 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 25,
+    "section": "A",
+    "category": "健康與疾病/Health and Diseases",
+    "questionText": "以下哪項不能減少流行性感冒的傳播？\nWhich of the following can NOT reduce the spread of influenza?",
+    "imageUrl": "q25.png",
+    "options": {
+      "A": "戴上口罩\nwearing a mask",
+      "B": "經常洗手\nwashing hands frequently",
+      "C": "保持室內空氣流通\nkeeping indoor air well ventilated",
+      "D": "出現病徵時服用抗生素\ntaking antibiotics when symptoms appear"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 26,
+    "section": "A",
+    "category": "體內平衡/Homeostasis",
+    "questionText": "指示：參考下圖，解答第 26 和 27 題。\n下圖顯示人體調節血液葡萄糖水平的部分機制。P 和 T 代表細胞，Q 和 U 代表激素，R 代表器官，S 代表一種物質。\n\n某人的細胞 P 受自身的免疫系統破壞，不能再分泌 Q。與健康的人相比，他進食富含澱粉的一餐後兩小時，以下哪項最可能出現？\nDirections: Questions 26 and 27 refer to the diagram below, which shows part of the mechanism regulating the blood glucose level in humans. P and T represent cells, Q and U represent hormones, R represents an organ and S represents a substance.\n\nThe cells P of a person are destroyed by his own immune system and can no longer secrete Q. Compared with a healthy person, which of the following is most likely to be observed two hours after he eats a starchy meal?",
+    "imageUrl": "q26.png",
+    "options": {
+      "A": "血液葡萄糖水平較高，而 R 內形成的 S 較少。\nThe blood glucose level is higher and less S is formed in R.",
+      "B": "血液葡萄糖水平較高，而 T 分泌較多 U，令血液葡萄糖水平回落。\nThe blood glucose level is higher and T secretes more U, which lowers the blood glucose level.",
+      "C": "血液葡萄糖水平正常，因為 T 會分泌較多 U 作補償。\nThe blood glucose level is normal because T secretes more U to compensate.",
+      "D": "血液葡萄糖水平較低，因為葡萄糖不能被吸收進入血液。\nThe blood glucose level is lower because glucose cannot be absorbed into the blood."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 27,
+    "section": "A",
+    "category": "體內平衡/Homeostasis",
+    "questionText": "指示：參考下圖，解答第 26 和 27 題。\n下圖顯示人體調節血液葡萄糖水平的部分機制。P 和 T 代表細胞，Q 和 U 代表激素，R 代表器官，S 代表一種物質。\n\n以下哪些有關上述機制的描述是正確的？\n(1) 細胞 P 和 T 都位於胰臟內。\n(2) 激素 U 促使 R 把 S 轉變成葡萄糖。\n(3) 血液葡萄糖水平上升時，即使沒有 Q，R 仍會因血液葡萄糖水平高而大量把葡萄糖轉變成 S。\nDirections: Questions 26 and 27 refer to the diagram below, which shows part of the mechanism regulating the blood glucose level in humans. P and T represent cells, Q and U represent hormones, R represents an organ and S represents a substance.\n\nWhich of the following descriptions about the mechanism above are correct?\n(1) Both cells P and T are located in the pancreas.\n(2) Hormone U stimulates R to convert S into glucose.\n(3) When the blood glucose level rises, R converts large amounts of glucose into S because of the high blood glucose level, even in the absence of Q.",
+    "imageUrl": "q27.png",
+    "options": {
+      "A": "只有 (1) 和 (2)\n(1) and (2) only",
+      "B": "只有 (1) 和 (3)\n(1) and (3) only",
+      "C": "只有 (2) 和 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 和 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 28,
+    "section": "A",
+    "category": "生物多樣性和進化/Biodiversity and Evolution",
+    "questionText": "指示：參考以下資料，解答第 28 和 29 題。\n下圖顯示在郊野公園收集的四片葉 W、X、Y 和 Z。學生用以下的二叉式檢索表鑒定它們所屬的物種。\n1a 葉是複葉（由多片小葉組成）……… 2\n1b 葉是單葉 ……… 3\n2a 小葉邊緣有鋸齒 ……… 物種 A\n2b 小葉邊緣平滑 ……… 物種 B\n3a 葉脈平行 ……… 物種 C\n3b 葉脈呈網狀 ……… 4\n4a 葉片分裂成裂片 ……… 物種 D\n4b 葉片不分裂 ……… 物種 E\n\n以下哪個組合正確顯示這四片葉所屬的物種？\nDirections: Questions 28 and 29 refer to the information below.\nThe diagram below shows four leaves, W, X, Y and Z, collected in a country park. A student used the following dichotomous key to identify the species to which they belong.\n1a Compound leaf (made up of several leaflets) ……… 2\n1b Simple leaf ……… 3\n2a Margin of leaflets toothed ……… Species A\n2b Margin of leaflets smooth ……… Species B\n3a Parallel veins ……… Species C\n3b Net veins ……… 4\n4a Leaf blade divided into lobes ……… Species D\n4b Leaf blade not divided ……… Species E\n\nWhich of the following combinations correctly shows the species to which the four leaves belong?",
+    "imageUrl": "q28.png",
+    "options": {
+      "A": "W：物種 A；X：物種 D；Y：物種 C；Z：物種 B\nW: species A; X: species D; Y: species C; Z: species B",
+      "B": "W：物種 B；X：物種 E；Y：物種 C；Z：物種 A\nW: species B; X: species E; Y: species C; Z: species A",
+      "C": "W：物種 B；X：物種 D；Y：物種 E；Z：物種 A\nW: species B; X: species D; Y: species E; Z: species A",
+      "D": "W：物種 B；X：物種 D；Y：物種 C；Z：物種 A\nW: species B; X: species D; Y: species C; Z: species A"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 29,
+    "section": "A",
+    "category": "生物多樣性和進化/Biodiversity and Evolution",
+    "questionText": "指示：參考以下資料，解答第 28 和 29 題。\n下圖顯示在郊野公園收集的四片葉 W、X、Y 和 Z。學生用以下的二叉式檢索表鑒定它們所屬的物種。\n1a 葉是複葉（由多片小葉組成）……… 2\n1b 葉是單葉 ……… 3\n2a 小葉邊緣有鋸齒 ……… 物種 A\n2b 小葉邊緣平滑 ……… 物種 B\n3a 葉脈平行 ……… 物種 C\n3b 葉脈呈網狀 ……… 4\n4a 葉片分裂成裂片 ……… 物種 D\n4b 葉片不分裂 ……… 物種 E\n\n以下哪項有關這二叉式檢索表的描述是正確的？\nDirections: Questions 28 and 29 refer to the information below.\nThe diagram below shows four leaves, W, X, Y and Z, collected in a country park. A student used the following dichotomous key to identify the species to which they belong.\n1a Compound leaf (made up of several leaflets) ……… 2\n1b Simple leaf ……… 3\n2a Margin of leaflets toothed ……… Species A\n2b Margin of leaflets smooth ……… Species B\n3a Parallel veins ……… Species C\n3b Net veins ……… 4\n4a Leaf blade divided into lobes ……… Species D\n4b Leaf blade not divided ……… Species E\n\nWhich of the following descriptions about this dichotomous key is correct?",
+    "imageUrl": "q29.png",
+    "options": {
+      "A": "物種 A 和 B 在檢索表中最後才被分開，所以兩者的親緣關係必定比物種 B 和 C 接近。\nSpecies A and B are separated at the last step, so they must be more closely related than species B and C.",
+      "B": "這檢索表可用來鑒定在香港郊野找到的所有植物。\nThis key can be used to identify all plants found in the countryside of Hong Kong.",
+      "C": "檢索表中各步驟的次序必須反映物種進化的先後次序。\nThe order of the steps in the key must reflect the order in which the species evolved.",
+      "D": "檢索表所用的特徵，應是同一物種的個體之間差異不大的特徵。\nThe features used in the key should be those that do not vary much among individuals of the same species."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 30,
+    "section": "A",
+    "category": "植物/Plants",
+    "questionText": "指示：參考以下探究，解答第 30 和 31 題。\n藍色的氯化鈷試紙吸收水分後會變成粉紅色。學生把乾燥的氯化鈷試紙分別貼在三個物種 P、Q 和 R 的葉片的上表皮和下表皮，再用透明膠紙覆蓋，記錄試紙由藍色變成粉紅色所需的時間。結果如下圖所示。\n\n哪個物種最可能是葉片浮在水面上的水生植物？\nDirections: Questions 30 and 31 refer to the investigation below.\nBlue cobalt chloride paper turns pink when it absorbs water. A student attached dry cobalt chloride paper to the upper and lower epidermis of leaves of three species, P, Q and R, covered the paper with transparent tape, and recorded the time taken for the paper to turn from blue to pink. The results are shown below.\n\nWhich species is most likely to be an aquatic plant with leaves floating on the water surface?",
+    "imageUrl": "q30.png",
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "不能從結果判斷\nIt cannot be determined from the results"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 31,
+    "section": "A",
+    "category": "植物/Plants",
+    "questionText": "指示：參考以下探究，解答第 30 和 31 題。\n藍色的氯化鈷試紙吸收水分後會變成粉紅色。學生把乾燥的氯化鈷試紙分別貼在三個物種 P、Q 和 R 的葉片的上表皮和下表皮，再用透明膠紙覆蓋，記錄試紙由藍色變成粉紅色所需的時間。結果如下圖所示。\n\n以下哪項是這個探究必須的步驟？\nDirections: Questions 30 and 31 refer to the investigation below.\nBlue cobalt chloride paper turns pink when it absorbs water. A student attached dry cobalt chloride paper to the upper and lower epidermis of leaves of three species, P, Q and R, covered the paper with transparent tape, and recorded the time taken for the paper to turn from blue to pink. The results are shown below.\n\nWhich of the following is a necessary step in this investigation?",
+    "imageUrl": "q31.png",
+    "options": {
+      "A": "實驗開始前把氯化鈷試紙放在乾燥器內，確保試紙完全乾燥。\nKeep the cobalt chloride paper in a desiccator before the experiment to make sure it is completely dry.",
+      "B": "用手指把氯化鈷試紙壓在葉面上，確保試紙緊貼葉面。\nPress the cobalt chloride paper onto the leaf surface with the fingers to make sure it is in close contact with the leaf.",
+      "C": "實驗前把植物放在黑暗中，使所有氣孔張開。\nKeep the plants in darkness before the experiment so that all stomata open.",
+      "D": "實驗前把葉片浸在水中，確保葉片含足夠水分。\nSoak the leaves in water before the experiment to make sure they contain enough water."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 32,
+    "section": "A",
+    "category": "生態系/Ecosystems",
+    "questionText": "以下哪些有關草地生態系內能量流的描述是正確的？\n(1) 能量在生態系內循環再用。\n(2) 照射到生產者的光能，只有小部分轉變成化學能。\n(3) 每個營養級所損失的能量，包括未被消化而排遺的物質所含的能量。\nWhich of the following descriptions about energy flow in a grassland ecosystem are correct?\n(1) Energy is recycled within the ecosystem.\n(2) Only a small proportion of the light energy reaching the producers is converted into chemical energy.\n(3) The energy lost from each trophic level includes the energy in undigested materials that are egested.",
+    "imageUrl": "q32.png",
+    "options": {
+      "A": "只有 (1) 和 (2)\n(1) and (2) only",
+      "B": "只有 (1) 和 (3)\n(1) and (3) only",
+      "C": "只有 (2) 和 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 和 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 33,
+    "section": "A",
+    "category": "生態系/Ecosystems",
+    "questionText": "指示：參考下圖，解答第 33 和 34 題。\n下圖顯示某菜田中兩種昆蟲 I 和 II 的種群大小在 12 個月內的變化。農夫在第 6 個月噴灑了一次殺蟲劑。\n\n以下哪項推論最合理？\nDirections: Questions 33 and 34 refer to the graph below, which shows the changes in the population sizes of two insect species, I and II, in a vegetable field over 12 months. The farmer sprayed an insecticide once in month 6.\n\nWhich of the following deductions is most reasonable?",
+    "imageUrl": "q33.png",
+    "options": {
+      "A": "昆蟲 I 是昆蟲 II 的捕食者，因為昆蟲 I 的數量較多。\nInsect I is the predator of insect II because insect I is more numerous.",
+      "B": "兩種昆蟲互相競爭，因為噴灑殺蟲劑後兩者的數量同時下降。\nThe two insects compete with each other because both populations fell at the same time after spraying.",
+      "C": "昆蟲 II 寄生在昆蟲 I 身上，因為昆蟲 II 的數量較少。\nInsect II is a parasite of insect I because insect II is less numerous.",
+      "D": "昆蟲 II 是昆蟲 I 的捕食者，因為昆蟲 II 數量的高峰在昆蟲 I 的高峰之後出現。\nInsect II is the predator of insect I because the peaks of insect II appear after the peaks of insect I."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 34,
+    "section": "A",
+    "category": "生態系/Ecosystems",
+    "questionText": "指示：參考下圖，解答第 33 和 34 題。\n下圖顯示某菜田中兩種昆蟲 I 和 II 的種群大小在 12 個月內的變化。農夫在第 6 個月噴灑了一次殺蟲劑。\n\n噴灑殺蟲劑後，昆蟲 I 的數量在第 8 個月上升至高於噴灑前的水平。以下哪項最能解釋這現象？\nDirections: Questions 33 and 34 refer to the graph below, which shows the changes in the population sizes of two insect species, I and II, in a vegetable field over 12 months. The farmer sprayed an insecticide once in month 6.\n\nAfter spraying, the population of insect I rose in month 8 to a level higher than before spraying. Which of the following best explains this?",
+    "imageUrl": "q34.png",
+    "options": {
+      "A": "殺蟲劑刺激昆蟲 I 加快繁殖。\nThe insecticide stimulated insect I to reproduce faster.",
+      "B": "殺蟲劑令昆蟲 I 發生突變，使牠們適應殺蟲劑。\nThe insecticide caused mutations in insect I so that they adapted to the insecticide.",
+      "C": "昆蟲 II 的數量回升較慢，昆蟲 I 受到的捕食壓力較低，而且昆蟲 I 繁殖較快。\nInsect II recovered more slowly, so insect I faced less predation, and insect I reproduces faster.",
+      "D": "殺蟲劑殺死了與昆蟲 I 競爭的植物。\nThe insecticide killed the plants that compete with insect I."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 35,
+    "section": "A",
+    "category": "生態系/Ecosystems",
+    "questionText": "指示：參考下圖，解答第 35 和 36 題。\n下圖顯示一個池塘的碳循環。數字 1 至 9 代表不同的過程。\n\n在哪些過程中，碳是以有機化合物的形式轉移的？\nDirections: Questions 35 and 36 refer to the diagram below, which shows the carbon cycle of a pond. Numbers 1 to 9 represent different processes.\n\nIn which processes is carbon transferred in the form of organic compounds?",
+    "imageUrl": "q35.png",
+    "options": {
+      "A": "只有 3、5 和 6\n3, 5 and 6 only",
+      "B": "只有 3、5、6 和 8\n3, 5, 6 and 8 only",
+      "C": "只有 1、3、5 和 6\n1, 3, 5 and 6 only",
+      "D": "只有 3、5、6 和 7\n3, 5, 6 and 7 only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 36,
+    "section": "A",
+    "category": "生態系/Ecosystems",
+    "questionText": "指示：參考下圖，解答第 35 和 36 題。\n下圖顯示一個池塘的碳循環。數字 1 至 9 代表不同的過程。\n\n池塘淤積後，池底長期處於缺氧及積水的狀態。以下哪個組合正確顯示哪個過程會減慢，以及哪個過程會因此增加？\nDirections: Questions 35 and 36 refer to the diagram below, which shows the carbon cycle of a pond. Numbers 1 to 9 represent different processes.\n\nAfter the pond becomes silted up, the bottom remains waterlogged and lacks oxygen for a long time. Which of the following combinations correctly shows which process will slow down and which process will increase as a result?",
+    "imageUrl": "q36.png",
+    "options": {
+      "A": "減慢：7；增加：8\nslows down: 7; increases: 8",
+      "B": "減慢：8；增加：7\nslows down: 8; increases: 7",
+      "C": "減慢：1；增加：9\nslows down: 1; increases: 9",
+      "D": "減慢：7；增加：1\nslows down: 7; increases: 1"
+    },
+    "correctAnswer": "A"
+  }
+]

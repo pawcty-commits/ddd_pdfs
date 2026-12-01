@@ -1,0 +1,67 @@
+{
+  "paperTitleZh": "生物 全新模擬卷 — 卷二 甲部 人體生理學：調節與控制",
+  "paperTitle": "Biology Mock — Paper 2 Section A Human Physiology: Regulation and Control",
+  "durationMinutes": 60,
+  "totalMarks": 20,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "A",
+      "categoryZh": "人體生理學：調節與控制",
+      "categoryEn": "Human Physiology: Regulation and Control",
+      "difficultyGrade": "中難",
+      "figureSpecId": "B3-P2A-a",
+      "totalMarks": 20,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "描述隊員由海平面到達研究站後第 1 日，換氣率和血紅蛋白氧飽和度的變化。（2 分）",
+          "questionTextEn": "Describe the changes in ventilation rate and oxygen saturation of haemoglobin of the mountaineers from sea level to Day 1 at the station. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "解釋隊員到達研究站後換氣率上升的機制。（3 分）",
+          "questionTextEn": "Explain the mechanism by which the ventilation rate of the mountaineers increases after arriving at the station. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(iii)",
+          "questionTextZh": "雖然第 1 日的血紅蛋白氧飽和度大幅下降，但換氣率只上升約 30%。參考圖 1 R 的數據，解釋為什麼第 1 日的換氣率未能進一步上升。（3 分）",
+          "questionTextEn": "Although the oxygen saturation of haemoglobin fell greatly on Day 1, the ventilation rate rose by only about 30%. With reference to the data in Figure 1 R, explain why the ventilation rate could not increase further on Day 1. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(iv)",
+          "questionTextZh": "計算由海平面至第 14 日血紅蛋白濃度的百分率增幅。據此解釋為什麼隊員靜止時的心搏率由第 1 日至第 14 日逐漸下降。（2 分）",
+          "questionTextEn": "Calculate the percentage increase in haemoglobin concentration from sea level to Day 14. Hence explain why the resting heart rate of the mountaineers fell gradually from Day 1 to Day 14. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "解釋為什麼透析後血漿中的尿素濃度下降。（2 分）",
+          "questionTextEn": "Explain why the urea concentration in the plasma decreased after dialysis. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "解釋為什麼新鮮透析液的葡萄糖濃度與血漿相同。（2 分）",
+          "questionTextEn": "Explain why the glucose concentration of fresh dialysis fluid is the same as that of plasma. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "新鮮透析液的鉀離子濃度刻意低於正常範圍，但不是零。參考上表，解釋這設計。（3 分）",
+          "questionTextEn": "The potassium ion concentration of fresh dialysis fluid is deliberately set below the normal range, but not at zero. With reference to the table, explain this design. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(iv)",
+          "questionTextZh": "透析後血漿中的蛋白質濃度反而上升。解釋原因。（3 分）",
+          "questionTextEn": "The protein concentration in the plasma actually increased after dialysis. Explain why. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    }
+  ]
+}

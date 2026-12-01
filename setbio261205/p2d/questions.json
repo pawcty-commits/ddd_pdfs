@@ -1,0 +1,67 @@
+{
+  "paperTitleZh": "生物 全新模擬卷 — 卷二 丁部 生物工程",
+  "paperTitle": "Biology Mock — Paper 2 Section D Biotechnology",
+  "durationMinutes": 60,
+  "totalMarks": 20,
+  "questions": [
+    {
+      "questionNumber": 4,
+      "section": "D",
+      "categoryZh": "生物工程",
+      "categoryEn": "Biotechnology",
+      "difficultyGrade": "中難",
+      "figureSpecId": "B3-P2D-a",
+      "totalMarks": 20,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "描述激素濃度比例對組織反應的影響。（2 分）",
+          "questionTextEn": "Describe the effect of the ratio of hormone concentrations on the response of the tissue. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "參考上表，提出由少量莖尖組織培育出大量可移植到野外的植株的步驟，並說明理由。（3 分）",
+          "questionTextEn": "With reference to the table, suggest the steps to produce a large number of plants that can be transplanted to the field from a small amount of shoot tip tissue, and give reasons. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(iii)",
+          "questionTextZh": "解釋為什麼用組織培養得到的植株在遺傳上與親株相同，並寫出這對保育植物 K 的一項不利之處。（3 分）",
+          "questionTextEn": "Explain why the plants obtained by tissue culture are genetically identical to the parent plant, and state one disadvantage of this for the conservation of plant K. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(iv)",
+          "questionTextZh": "野外的植物 K 受一種病毒感染。研究人員發現，以莖尖最頂端的分生組織作培養，得到的植株較少帶有病毒。提出兩個可能的原因。（2 分）",
+          "questionTextEn": "The wild plants of K are infected by a virus. Researchers found that plants grown from the meristem at the very tip of the shoot were less likely to carry the virus. Suggest two possible reasons. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "解釋為什麼步驟 2 必須以同一種限制酶切割基因和質粒，以及步驟 3 中 DNA 連接酶的作用。（3 分）",
+          "questionTextEn": "Explain why the same restriction enzyme must be used to cut the gene and the plasmid in step 2, and the role of DNA ligase in step 3. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "參考圖 2，比較兩種疫苗所引起的抗體反應。（2 分）",
+          "questionTextEn": "With reference to Figure 2, compare the antibody responses produced by the two vaccines. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "解釋為什麼重組疫苗較滅活病毒疫苗安全。（2 分）",
+          "questionTextEn": "Explain why the recombinant vaccine is safer than the inactivated virus vaccine. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(iv)",
+          "questionTextZh": "有人在網上聲稱：「用基因改造酵母生產的疫苗會改變接種者的基因。」評價這說法。（3 分）",
+          "questionTextEn": "Someone claimed online: 'Vaccines produced by genetically modified yeast will change the genes of the people who receive them.' Evaluate this claim. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    }
+  ]
+}

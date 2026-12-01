@@ -1,0 +1,327 @@
+{
+  "paperTitleZh": "生物 全新模擬卷 — 卷一乙部",
+  "paperTitle": "Biology Mock — Paper 1 Section B",
+  "durationMinutes": 150,
+  "totalMarks": 84,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "B",
+      "categoryZh": "協調和反應",
+      "categoryEn": "Coordination and Response",
+      "difficultyGrade": "中",
+      "figureSpecId": null,
+      "totalMarks": 3,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "醫生以針輕刺病人的腳底，測試縮腳反射，並檢查病人的痛覺和隨意動作。下表顯示三名病人的測試結果。\n\n| 病人 | 測試結果 | 反射弧中最可能受損的部分 |\n|---|---|---|\n| X | 腳底被刺時有痛覺，但腳沒有縮開，亦不能隨意移動這隻腳；以電直接刺激腿部肌肉時，肌肉能正常收縮。 | |\n| Y | 腳底被刺時沒有痛覺，腳亦沒有縮開，但能隨意移動這隻腳。 | |\n| Z | 腳底被刺時有痛覺；儀器顯示神經脈衝能經運動神經元到達腿部肌肉，但腳仍沒有縮開。 | |\n完成上表，寫出每名病人的反射弧中最可能受損的部分。（3 分）",
+          "questionTextEn": "A doctor pricked the sole of a patient's foot lightly with a needle to test the withdrawal reflex, and also checked the patient's sensation of pain and voluntary movement. The table below shows the results of three patients.\n\n| Patient | Test results | Part of the reflex arc most likely damaged |\n|---|---|---|\n| X | Feels pain when the sole is pricked, but the foot is not withdrawn and the patient cannot move this foot voluntarily; the leg muscles contract normally when stimulated directly by electricity. | |\n| Y | Feels no pain when the sole is pricked and the foot is not withdrawn, but the patient can move this foot voluntarily. | |\n| Z | Feels pain when the sole is pricked; an instrument shows that nerve impulses reach the leg muscles through the motor neurone, but the foot is still not withdrawn. | |\nComplete the table above to give the part of the reflex arc most likely damaged in each patient. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "section": "B",
+      "categoryZh": "細胞",
+      "categoryEn": "Cells",
+      "difficultyGrade": "中",
+      "figureSpecId": null,
+      "totalMarks": 3,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "海藻 S 細胞內的碘離子濃度約為周圍海水的 1000 倍。研究人員在黑暗中把海藻 S 放在海水中，然後加入化學物 C，化學物 C 會抑制線粒體的功能。加入化學物 C 後，海藻 S 吸收碘離子的速率下降至接近零；但物質 Y 進入海藻 S 細胞的速率沒有明顯改變。物質 Y 只會由海水進入細胞，直至細胞內外的濃度相同為止。\n解釋化學物 C 對碘離子和物質 Y 進入細胞的不同影響。（3 分）",
+          "questionTextEn": "The concentration of iodide ions in the cells of seaweed S is about 1000 times that of the surrounding seawater. In darkness, researchers placed seaweed S in seawater and then added chemical C, which inhibits the function of mitochondria. After chemical C was added, the rate of uptake of iodide ions by seaweed S dropped to nearly zero, but the rate at which substance Y entered the cells of seaweed S showed no obvious change. Substance Y only enters the cells from seawater until its concentrations inside and outside the cells are equal.\nExplain the different effects of chemical C on the entry of iodide ions and substance Y into the cells. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "section": "B",
+      "categoryZh": "生殖、生長和發育",
+      "categoryEn": "Reproduction, Growth and Development",
+      "difficultyGrade": "中",
+      "figureSpecId": "B3-P1BQ3",
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "下圖顯示一種穀類農作物 X 的花，以及它的一粒花粉粒（已放大）。\n寫出花 X 的傳粉媒介。（1 分）",
+          "questionTextEn": "The diagram below shows a flower of a cereal crop X and one of its pollen grains (magnified).\nState the agent of pollination of flower X. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b",
+          "questionTextZh": "參考圖中所示，描述花 X 如何適應這種傳粉方式。（4 分）",
+          "questionTextEn": "With reference to the diagram, describe how flower X is adapted to this method of pollination. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "c",
+          "questionTextZh": "育種員把農作物 X 的兩個品種雜交，以培育兼具兩者優良特徵的新品種。他們在花藥成熟之前除去母本花朵的雄蕊，然後用紙袋把花套住，只在人手傳粉時才打開。解釋這兩個步驟的作用。（2 分）",
+          "questionTextEn": "To breed a new variety with the desirable features of two varieties of crop X, breeders crossed the two varieties. Before the anthers matured, they removed the stamens of the flowers of the female parent and covered the flowers with paper bags, which were opened only during hand pollination. Explain the purpose of these two steps. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "section": "B",
+      "categoryZh": "細胞",
+      "categoryEn": "Cells",
+      "difficultyGrade": "中",
+      "figureSpecId": "B3-P1BQ4-a",
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "圖 1 是某植物根尖一個正進行有絲分裂的細胞的顯微照片示意圖。\n寫出構造 P 和 Q 的名稱。（2 分）",
+          "questionTextEn": "Figure 1 is a schematic photomicrograph of a cell in a plant root tip undergoing mitosis.\nName structures P and Q. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "圖 1 中每條染色體由兩條染色單體組成，兩條染色單體帶有相同的遺傳資訊。解釋原因。（2 分）",
+          "questionTextEn": "In Figure 1, each chromosome consists of two chromatids which carry identical genetic information. Explain why. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "化學物 Z 會阻止構造 P 的形成。研究人員把根尖浸在 Z 溶液中 12 小時，發現染色體排列在細胞中央（如圖 1）的細胞由佔全部細胞的 5% 增至 38%；浸了 48 小時後，部分細胞（圖 2）的染色體數目是正常細胞的兩倍。參考你在 (a) 的答案，解釋這兩項結果。（4 分）",
+          "questionTextEn": "Chemical Z prevents the formation of structure P. Researchers immersed root tips in a solution of Z. After 12 hours, the percentage of cells with chromosomes lined up at the centre of the cell (as in Figure 1) increased from 5% to 38% of all cells. After 48 hours, some cells (Figure 2) had twice the normal number of chromosomes. With reference to your answer in (a), explain these two results. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "section": "B",
+      "categoryZh": "氣體交換",
+      "categoryEn": "Gas Exchange",
+      "difficultyGrade": "中",
+      "figureSpecId": "B3-P1BQ5",
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "下圖顯示一個氣囊及環繞它的微血管的一部分。\n描述氧如何由氣囊內的空氣進入紅血細胞。（4 分）",
+          "questionTextEn": "The diagram below shows part of an alveolus and a capillary surrounding it.\nDescribe how oxygen moves from the air in the alveolus into the red blood cells. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b",
+          "questionTextZh": "香煙的煙含一氧化碳，一氧化碳會與血紅蛋白緊密結合。解釋為什麼吸煙者運動時較易氣喘。（2 分）",
+          "questionTextEn": "Cigarette smoke contains carbon monoxide, which binds tightly to haemoglobin. Explain why smokers become breathless more easily during exercise. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "section": "B",
+      "categoryZh": "生物多樣性和進化",
+      "categoryEn": "Biodiversity and Evolution",
+      "difficultyGrade": "中",
+      "figureSpecId": null,
+      "totalMarks": 5,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "表 1 顯示在北美洲同一地區找到的五種已滅絕及現存的馬的資料；表 2 顯示該地區草原佔陸地面積的估計百分率。草含堅硬的矽質，會磨蝕牙齒。\n\n表 1\n\n| 物種 | 生存年代（百萬年前） | 肩高 (m) | 前腳趾數目 | 牙冠高度 (mm) |\n|---|---|---|---|---|\n| J | 55 | 0.35 | 4 | 6 |\n| K | 35 | 0.60 | 3 | 9 |\n| L | 20 | 1.00 | 3 | 22 |\n| M | 10 | 1.25 | 3（兩側趾細小） | 38 |\n| N | 現存 | 1.55 | 1 | 75 |\n\n表 2\n\n| 年代（百萬年前） | 55 | 35 | 20 | 10 | 現今 |\n|---|---|---|---|---|---|\n| 草原佔陸地面積的百分率 (%) | 5 | 10 | 30 | 60 | 70 |\n根據表 1，寫出一項證據支持「現存的馬是由祖先逐漸進化而成」。（1 分）",
+          "questionTextEn": "Table 1 shows information about five extinct and living horses found in the same region of North America. Table 2 shows the estimated percentage of land area covered by grassland in that region. Grass contains hard silica which wears down teeth.\n\nTable 1\n\n| Species | Time (million years ago) | Shoulder height (m) | Number of toes on forefoot | Height of tooth crown (mm) |\n|---|---|---|---|---|\n| J | 55 | 0.35 | 4 | 6 |\n| K | 35 | 0.60 | 3 | 9 |\n| L | 20 | 1.00 | 3 | 22 |\n| M | 10 | 1.25 | 3 (side toes small) | 38 |\n| N | Living | 1.55 | 1 | 75 |\n\nTable 2\n\n| Time (million years ago) | 55 | 35 | 20 | 10 | Present |\n|---|---|---|---|---|---|\n| Percentage of land covered by grassland (%) | 5 | 10 | 30 | 60 | 70 |\nUsing Table 1, state one piece of evidence that supports the idea that living horses evolved gradually from their ancestors. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b",
+          "questionTextZh": "參考表 1 和表 2，以自然選擇解釋馬的牙冠高度增加的原因。（4 分）",
+          "questionTextEn": "With reference to Tables 1 and 2, explain the increase in the height of the tooth crown of horses in terms of natural selection. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "section": "B",
+      "categoryZh": "光合作用",
+      "categoryEn": "Photosynthesis",
+      "difficultyGrade": "中",
+      "figureSpecId": "B3-P1BQ7",
+      "totalMarks": 9,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "學生用打孔器從菜心葉片切出大小相同的葉圓片，並用針筒抽走葉圓片氣隙中的空氣，使葉圓片沉在 1% 碳酸氫鈉溶液的底部。學生把每組 10 片葉圓片放入盛有溶液的燒杯，以同一盞燈經不同顏色的濾光片照射（下圖），記錄 5 片葉圓片浮上水面所需的時間。結果如下表所示。\n\n| 濾光片 | 沒有濾光片（白光） | 藍色 | 紅色 | 綠色 | 放在黑暗中 |\n|---|---|---|---|---|---|\n| 5 片葉圓片浮起所需時間 (min) | 7.0 | 9.5 | 11.5 | 31.0 | 60 分鐘後仍沒有葉圓片浮起 |\n解釋為什麼葉圓片在光照下會浮起。（2 分）",
+          "questionTextEn": "A student used a cork borer to cut identical leaf discs from the leaves of flowering Chinese cabbage, and used a syringe to remove the air from the air spaces of the discs so that they sank to the bottom of a 1% sodium hydrogencarbonate solution. The student put 10 discs into each beaker of solution and illuminated them with the same lamp through filters of different colours (see diagram below). The time taken for 5 discs to float to the surface was recorded. The results are shown in the table below.\n\n| Filter | No filter (white light) | Blue | Red | Green | Kept in darkness |\n|---|---|---|---|---|---|\n| Time for 5 discs to float (min) | 7.0 | 9.5 | 11.5 | 31.0 | No disc floated after 60 minutes |\nExplain why the leaf discs float when illuminated. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "提出三項可以改善這實驗的有效性或可靠性的方法。（3 分）",
+          "questionTextEn": "Suggest three ways to improve the validity or reliability of this experiment. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "參考結果，解釋為什麼在綠光下葉圓片浮起所需的時間最長。（4 分）",
+          "questionTextEn": "With reference to the results, explain why the leaf discs took the longest time to float under green light. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "section": "B",
+      "categoryZh": "生態系",
+      "categoryEn": "Ecosystems",
+      "difficultyGrade": "中難",
+      "figureSpecId": "B3-P1BQ8-a",
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "薇甘菊（*Mikania micrantha*）是一種在香港郊野常見的外來攀緣植物，生長迅速，常覆蓋其他植物。研究人員進行了以下兩項研究。\n\n研究 1：把乾薇甘菊葉磨碎浸水，製成不同濃度的提取液。把本地草本植物 G 的種子每 50 粒一組，放在以不同提取液浸濕的濾紙上，7 日後記錄萌發百分率（圖 1）。\n\n研究 2：在郊野公園選取三組樣地，種植同一種本地樹木 H 的幼苗。樣地 I 沒有任何覆蓋；樣地 II 被薇甘菊覆蓋；樣地 III 移除薇甘菊後以遮光網覆蓋，令到達幼苗的光強度與樣地 II 相同。研究人員在 10 星期內量度幼苗的平均乾重（圖 2）。\n描述圖 1 的結果。（3 分）",
+          "questionTextEn": "Mile-a-minute (*Mikania micrantha*) is an alien climbing plant commonly found in the countryside of Hong Kong. It grows rapidly and often covers other plants. Researchers carried out the following two studies.\n\nStudy 1: Dried *Mikania* leaves were ground and soaked in water to prepare extracts of different concentrations. Groups of 50 seeds of a native herb G were placed on filter paper moistened with the different extracts. The percentage germination was recorded after 7 days (Figure 1).\n\nStudy 2: Three groups of plots were chosen in a country park and seedlings of the same native tree H were planted. Plot I had no cover; plot II was covered by *Mikania*; in plot III the *Mikania* was removed and the plot was covered with a shade net so that the light intensity reaching the seedlings was the same as in plot II. The mean dry mass of the seedlings was measured over 10 weeks (Figure 2).\nDescribe the results shown in Figure 1. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "有人認為研究 1 的結果不足以證明薇甘菊在野外會抑制植物 G 的萌發。提出兩個理由。（2 分）",
+          "questionTextEn": "Some people think that the results of Study 1 are not enough to show that *Mikania* inhibits the germination of plant G in the field. Suggest two reasons. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "寫出薇甘菊與樹木 H 之間的種間關係。（1 分）",
+          "questionTextEn": "State the interspecific relationship between *Mikania* and tree H. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "參考圖 2，提出薇甘菊抑制 H 幼苗生長的兩種方式，並以數據支持你的答案。（2 分）",
+          "questionTextEn": "With reference to Figure 2, suggest two ways in which *Mikania* inhibits the growth of H seedlings. Support your answer with data. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "d",
+          "questionTextZh": "一個環保團體計劃清除一片薇甘菊後，立即在原地播下植物 G 的種子以恢復植被。參考你在 (a) 和 (c)(ii) 的答案，提出這計劃可能失敗的一個原因，並提出一項改善方法。（2 分）",
+          "questionTextEn": "A conservation group plans to clear an area of *Mikania* and immediately sow seeds of plant G there to restore the vegetation. With reference to your answers in (a) and (c)(ii), suggest one reason why the plan may fail, and suggest one improvement. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "section": "B",
+      "categoryZh": "健康與疾病",
+      "categoryEn": "Health and Diseases",
+      "difficultyGrade": "中難",
+      "figureSpecId": "B3-P1BQ9-a",
+      "totalMarks": 9,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "兩名病人 A 和 B 感染了同一種細菌。醫生為兩人處方同一種抗生素，療程為 7 日。病人 A 完成整個療程；病人 B 在第 3 日感到好轉後便停藥。圖 1 顯示兩人體內這種細菌的數目；圖 2 顯示病人 B 體內的細菌之中，對這抗生素具抗性的細菌所佔的百分率。\n寫出病人 B 在第 3 日感到好轉的原因。（1 分）",
+          "questionTextEn": "Two patients, A and B, were infected by the same species of bacterium. The doctor prescribed the same antibiotic to both of them for a 7-day course. Patient A completed the whole course; patient B stopped taking the antibiotic on day 3 when he felt better. Figure 1 shows the number of these bacteria in the two patients. Figure 2 shows the percentage of bacteria in patient B that are resistant to this antibiotic.\nState why patient B felt better on day 3. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b",
+          "questionTextZh": "參考圖 1 和圖 2，解釋病人 B 停藥後細菌數目的變化，以及為什麼再用同一種抗生素治療病人 B 的效果可能較差。（4 分）",
+          "questionTextEn": "With reference to Figures 1 and 2, explain the change in the number of bacteria in patient B after he stopped taking the antibiotic, and why treating patient B again with the same antibiotic may be less effective. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "c",
+          "questionTextZh": "在第 0 日，病人 B 體內已有少量具抗性的細菌，雖然他從未服用過這種抗生素。提出這些具抗性的細菌的來源。（1 分）",
+          "questionTextEn": "On day 0, a small number of resistant bacteria were already present in patient B although he had never taken this antibiotic before. Suggest the origin of these resistant bacteria. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "d(i)",
+          "questionTextZh": "解釋這做法如何令人類較易感染具抗生素抗性的細菌。（2 分）",
+          "questionTextEn": "Explain how this practice makes humans more likely to be infected by antibiotic-resistant bacteria. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "d(ii)",
+          "questionTextZh": "提出一項香港可以採取的措施，以減慢抗生素抗性細菌的出現。（1 分）",
+          "questionTextEn": "Suggest one measure Hong Kong can take to slow down the emergence of antibiotic-resistant bacteria. (1 mark)",
+          "totalMarks": 1
+        }
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "section": "B",
+      "categoryZh": "基礎遺傳學",
+      "categoryEn": "Basic Genetics",
+      "difficultyGrade": "中難",
+      "figureSpecId": null,
+      "totalMarks": 13,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "果蠅的性別決定方式與人類相同（雌性 XX、雄性 XY）。1910 年，美國科學家摩根（Morgan）在一群紅眼果蠅中發現一隻白眼雄果蠅。當時摩根對孟德爾的遺傳理論存疑，亦懷疑遺傳因子位於染色體上的說法。他進行了以下雜交。\n\n表 1\n\n| 雜交 | 親代 | 後代 |\n|---|---|---|\n| 1 | 白眼雄果蠅 × 紅眼雌果蠅 | 第一子代：全部紅眼（雌、雄都有） |\n| 2 | 第一子代雌果蠅 × 第一子代雄果蠅 | 第二子代：紅眼雌 2459、紅眼雄 1011、白眼雄 782、白眼雌 0 |\n\n表 2\n\n| 雜交 | 親代 | 後代 |\n|---|---|---|\n| 3 | 第一子代紅眼雌果蠅 × 原本的白眼雄果蠅 | 紅眼雌 129、紅眼雄 132、白眼雌 88、白眼雄 86 |\n解釋紅眼是顯性特徵。（2 分）",
+          "questionTextEn": "Fruit flies have the same method of sex determination as humans (female XX, male XY). In 1910, the American scientist Morgan found a white-eyed male fruit fly in a population of red-eyed flies. At that time, Morgan was sceptical of Mendel's theory of inheritance and doubted the idea that heredity factors are located on chromosomes. He carried out the following crosses.\n\nTable 1\n\n| Cross | Parents | Offspring |\n|---|---|---|\n| 1 | white-eyed male × red-eyed female | F1: all red-eyed (both females and males) |\n| 2 | F1 female × F1 male | F2: red-eyed females 2459, red-eyed males 1011, white-eyed males 782, white-eyed females 0 |\n\nTable 2\n\n| Cross | Parents | Offspring |\n|---|---|---|\n| 3 | F1 red-eyed female × the original white-eyed male | red-eyed females 129, red-eyed males 132, white-eyed females 88, white-eyed males 86 |\nExplain why red eye is the dominant trait. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "摩根推論控制眼色的基因位於 X 染色體上，而 Y 染色體上沒有這基因。參考雜交 2 的結果，解釋這推論。（2 分）",
+          "questionTextEn": "Morgan deduced that the gene controlling eye colour is located on the X chromosome and is absent from the Y chromosome. With reference to the results of cross 2, explain this deduction. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "另一位科學家提出另一解釋：「控制白眼的等位基因位於體染色體上，但只會在雄性中表現。」參考表 2，評價這解釋。（2 分）",
+          "questionTextEn": "Another scientist proposed an alternative explanation: 'The allele for white eye is located on an autosome but is expressed only in males.' With reference to Table 2, evaluate this explanation. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "解釋為什麼果蠅適合用來研究遺傳。寫出兩個原因。（2 分）",
+          "questionTextEn": "Explain why fruit flies are suitable for studying inheritance. Give two reasons. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "按摩根的推論，雜交 2 第二子代中紅眼雄果蠅與白眼雄果蠅的數目應該相等，但實際是 1011 和 782。有人認為這結果否定了摩根的推論。參考表 1 和表 2，評價這說法。（2 分）",
+          "questionTextEn": "According to Morgan's deduction, the numbers of red-eyed and white-eyed males in the F2 of cross 2 should be equal, but they were actually 1011 and 782. Someone claims that this result disproves Morgan's deduction. With reference to Tables 1 and 2, evaluate this claim. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "d(i)",
+          "questionTextZh": "摩根原本對孟德爾的理論存疑，但這些實驗結果令他改變了看法。評價這段歷史反映了科學本質的哪些方面。（2 分）",
+          "questionTextEn": "Morgan was originally sceptical of Mendel's theory, but the results of these experiments changed his view. Evaluate what this piece of history shows about the nature of science. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "d(ii)",
+          "questionTextZh": "解釋為什麼其他科學家重複摩根的實驗並得到相同的結果，對這理論被廣泛接受十分重要。（1 分）",
+          "questionTextEn": "Explain why it was important for the acceptance of this theory that other scientists repeated Morgan's experiments and obtained the same results. (1 mark)",
+          "totalMarks": 1
+        }
+      ]
+    },
+    {
+      "questionNumber": 11,
+      "section": "B",
+      "categoryZh": "物質轉運",
+      "categoryEn": "Transport",
+      "difficultyGrade": "中難",
+      "figureSpecId": null,
+      "totalMarks": 11,
+      "parts": [
+        {
+          "label": "",
+          "questionTextZh": "考生須以短文形式回答以下題目。評分準則包括內容切題，鋪排合乎邏輯，以及表達清晰。\n\n心臟病是香港的主要死因之一。某保健品廣告聲稱：\n「每日服用本公司的魚油膠囊，就能清除血管內積聚的脂肪。即使維持原有的飲食和生活習慣，也不會患上冠心病。」\n描述心肌如何獲得所需的氧，並解釋冠狀動脈阻塞如何引致心臟病發作。根據你的生物學知識，評價上述廣告的說法。（11 分）",
+          "questionTextEn": "You are required to present your answer to the following question in essay form. Criteria for marking will include relevant content, logical presentation and clarity of expression.\n\nHeart disease is one of the leading causes of death in Hong Kong. An advertisement for a health product claims:\n'Taking our fish oil capsules every day removes the fat deposited in your blood vessels. Even if you keep your usual diet and lifestyle, you will not develop coronary heart disease.'\nDescribe how heart muscle obtains the oxygen it needs, and explain how blockage of a coronary artery leads to a heart attack. Using your biological knowledge, evaluate the claim in the advertisement above. (11 marks)",
+          "totalMarks": 11
+        }
+      ]
+    }
+  ]
+}

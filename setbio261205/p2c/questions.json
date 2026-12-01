@@ -1,0 +1,67 @@
+{
+  "paperTitleZh": "生物 全新模擬卷 — 卷二 丙部 微生物與人類",
+  "paperTitle": "Biology Mock — Paper 2 Section C Microorganisms and Humans",
+  "durationMinutes": 60,
+  "totalMarks": 20,
+  "questions": [
+    {
+      "questionNumber": 3,
+      "section": "C",
+      "categoryZh": "微生物與人類",
+      "categoryEn": "Microorganisms and Humans",
+      "difficultyGrade": "中",
+      "figureSpecId": "B3-P2C",
+      "totalMarks": 20,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "描述溫度對麵糰體積增加的影響。（2 分）",
+          "questionTextEn": "Describe the effect of temperature on the increase in volume of the dough. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "解釋為什麼麵糰的體積會增加。（3 分）",
+          "questionTextEn": "Explain why the volume of the dough increases. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(iii)",
+          "questionTextZh": "解釋 55°C 麵糰的結果。（3 分）",
+          "questionTextEn": "Explain the results of the dough at 55°C. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(iv)",
+          "questionTextZh": "40°C 的麵糰在 60 分鐘後體積增加的速率減慢。學生提出假說：「這是因為麵糰中可供酵母使用的糖已差不多用盡。」以相同的材料和儀器，設計一個簡單的實驗驗證這假說，並寫出支持這假說的預期結果。（2 分）",
+          "questionTextEn": "The rate of increase in volume of the dough at 40°C slowed down after 60 minutes. A student proposed the hypothesis: 'This is because the sugar available to the yeast in the dough is nearly used up.' Using the same materials and apparatus, design a simple experiment to test this hypothesis, and state the expected result that would support it. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "比較 P 和 Q 的結果，並解釋真空包裝如何延長魚柳的保存期。（2 分）",
+          "questionTextEn": "Compare the results of P and Q, and explain how vacuum packing extends the shelf life of the fish fillets. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "參考 P 和 R，解釋為什麼冷藏能延長魚柳的保存期。（3 分）",
+          "questionTextEn": "With reference to P and R, explain why refrigeration extends the shelf life of the fish fillets. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "一間超級市場建議顧客：「真空包裝的魚柳只要聞起來沒有腐臭，就可以安全食用。」參考 S 的結果，評價這建議。（3 分）",
+          "questionTextEn": "A supermarket advises customers: 'Vacuum-packed fish fillets are safe to eat as long as they do not smell spoiled.' With reference to the results of S, evaluate this advice. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(iv)",
+          "questionTextZh": "提出一項家居處理方法，以減低食用真空包裝魚柳的風險，並解釋其作用。（2 分）",
+          "questionTextEn": "Suggest one way of handling at home that can reduce the risk of eating vacuum-packed fish fillets, and explain how it works. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    }
+  ]
+}
