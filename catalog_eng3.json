@@ -84,6 +84,27 @@
         "script": "tapescript.pdf"
       },
       "audio": "audio.mp3"
+    },
+    {
+      "id": "ENG3-005",
+      "title": "Lost property",
+      "theme": "Returning lost belongings to their owners: the Latchfold Returns Desk helps people get their lost belongings back",
+      "examDate": "2026-12-04",
+      "examStartTime": "09:15",
+      "examEndTime": "12:10",
+      "pdfOpenHours": 14,
+      "dir": "eng3/ENG3-005",
+      "pdfs": {
+        "partA": "partA_qab.pdf",
+        "b1df": "partB1_datafile.pdf",
+        "b1qab": "partB1_qab.pdf",
+        "b2df": "partB2_datafile.pdf",
+        "b2qab": "partB2_qab.pdf",
+        "msA": "partA_markingscheme.pdf",
+        "msB": "partB_markingscheme.pdf",
+        "script": "tapescript.pdf"
+      },
+      "audio": "audio.mp3"
     }
   ]
 }
