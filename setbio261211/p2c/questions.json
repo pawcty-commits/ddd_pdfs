@@ -1,0 +1,67 @@
+{
+  "paperTitleZh": "生物 全新模擬卷 — 卷二 丙部 微生物與人類",
+  "paperTitle": "Biology Mock — Paper 2 Section C Microorganisms and Humans",
+  "durationMinutes": 60,
+  "totalMarks": 20,
+  "questions": [
+    {
+      "questionNumber": 3,
+      "section": "C",
+      "categoryZh": "微生物與人類",
+      "categoryEn": "Microorganisms and Humans",
+      "difficultyGrade": "中難",
+      "figureSpecId": "B4-P2C",
+      "totalMarks": 20,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "(a) 麵包坊以相同麵粉、糖、水及食用麵包酵母製作兩款麵糰。兩款只有揉搓方法不同，初始體積相同。研究員在相同溫度和時間內分別量度逸出及留在麵糰內的二氧化碳。兩量均已換算成相同溫度和壓力下的體積，並已校正起初混入的空氣；溶於液體的二氧化碳可忽略。\n(b) 一條密封飲品包裝線用不含微生物的螢光微粒模擬從包裝接縫外側進入的污染。微粒只塗在已封好包裝的接縫外側。圖表列不同封口條件下，包裝內壁在運輸模擬前後檢得微粒的包數，每組用不同的包裝。\n\n| 麵糰 | 保留氣體（mL） | 逸出氣體（mL） |\n| --- | --- | --- |\n| H | $63$ | $21$ |\n| J | $45$ | $39$ |\n\n| 封口 | 有標記運輸前（陽性包數／60 包） | 有標記運輸後（陽性包數／60 包） | 無標記運輸後（陽性包數／60 包） |\n| --- | --- | --- | --- |\n| 舊 | $1$ | $9$ | $0$ |\n| 新 | $1$ | $3$ | $0$ |\n計算兩款麵糰各自保留了所產生二氧化碳的百分之幾。（2 分）",
+          "questionTextEn": "(a) A bakery makes two doughs using identical flour, sugar, water and baker’s yeast. Only kneading differs and the starting volumes are equal. Carbon dioxide escaping from and retained inside each dough is measured over equal times at the same temperature. Both volumes are expressed at the same temperature and pressure and corrected for air mixed in initially. Dissolved carbon dioxide is negligible.\n(b) A sealed beverage line uses microbe-free fluorescent particles to model contamination entering through a seam. Particles are applied only to the outside seam of sealed packs. The table gives counts of packs with particles detected inside before and after simulated transport, using different packs for each group.\n\n| Dough | Gas retained (mL) | Gas escaped (mL) |\n| --- | --- | --- |\n| H | $63$ | $21$ |\n| J | $45$ | $39$ |\n\n| Seam | Labelled before transit (positive packs in 60) | Labelled after transit (positive packs in 60) | Unlabelled after transit (positive packs in 60) |\n| --- | --- | --- | --- |\n| Old | $1$ | $9$ | $0$ |\n| New | $1$ | $3$ | $0$ |\nCalculate the percentage of the carbon dioxide produced that each dough retains. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "在氧不足時，解釋麵包酵母如何使未經烘焙的麵糰膨脹。（3 分）",
+          "questionTextEn": "Under oxygen limitation, explain how baker’s yeast makes unbaked dough expand. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(iii)",
+          "questionTextZh": "利用 (a)(i) 及原始讀數，評價「H 較大幅膨脹便代表酵母在 H 發酵較快」的說法。（2 分）",
+          "questionTextEn": "Using (a)(i) and the original readings, evaluate the claim that greater expansion in H would demonstrate faster fermentation. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(iv)",
+          "questionTextZh": "分辨兩種解釋：「揉搓主要改變持氣能力」及「揉搓只改變酵母產氣的時間分布」。提出一項無活酵母的測試和一項有酵母的配對量度，並列出各解釋的預期組合。（3 分）",
+          "questionTextEn": "Distinguish a kneading effect mainly on retention from one only on the timing of yeast gas production. Give a yeast-free test, a matched measurement with yeast and the joint prediction for each explanation. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "計算運輸後新舊封口檢出率相差多少個百分點。（2 分）",
+          "questionTextEn": "Calculate the difference in detection rates after transit, in percentage points. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "解釋為何需要未經運輸的標記組和經運輸的不加標記組，並以結果評價封口改動。（3 分）",
+          "questionTextEn": "Explain the need for labelled packs without transit and unlabelled packs with transit, and assess the seam change using the results. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "解釋妥善封口為何不能取代填充前對飲品及容器的滅菌。（2 分）",
+          "questionTextEn": "Explain why an effective seal cannot replace sterilisation of the product and container before filling. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(iv)",
+          "questionTextZh": "新封口組較少檢出螢光微粒，也可能因該組內壁令螢光較難被檢出。用不含微生物的材料設計一項能分辨「進入較少」與「檢出率較低」的測試。給出兩種預期結果及此測試對貯存安全推論的局限。（3 分）",
+          "questionTextEn": "Fewer positive new packs could also reflect weaker fluorescence detection on their inner surfaces. Design a microbe-free test discriminating reduced entry from reduced detectability. Give both predictions and one limit on inference about storage. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "paperTitleZh": "企會財 全新模擬卷 — 卷一甲",
+  "paperTitle": "BAFS Mock — Paper 1A",
+  "durationMinutes": 60,
+  "totalMarks": 24,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "B",
+      "categoryZh": "營商環境",
+      "categoryEn": "Business Environment",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港小企「隨手扣」按用家手指活動幅度改裝衣扣。它與社區中心合作試用。連鎖店願意大量訂購同一款式，但要求停止接個別改裝訂單。\n指出現有業務為香港社區提供的兩項不同貢獻。 (2 分)",
+          "questionTextEn": "SnapFit, a Hong Kong small business, adapts fastenings to each user’s finger movement. It pilots designs at a community centre. A chain offers a large order for a standard design on condition that individual modifications cease.\nState two distinct contributions the existing business makes to the local community. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "從訂單穩定性及服務用家的角度，各解釋接受連鎖店條件的一項影響，並據此提出建議。 (6 分)",
+          "questionTextEn": "Explain one effect of accepting the condition on order stability and one on service to users. Give a supported recommendation. (6 marks)",
+          "totalMarks": 6
+        }
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "section": "B",
+      "categoryZh": "個人理財",
+      "categoryEn": "Personal Financial Management",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港燈光師韻竹的工作按演出收費，下季有兩個月未有預約。她要按月交租。她持有可即時提取的儲蓄，也考慮把全數儲蓄存入到期前不能提取的定期存款。\n解釋流動資金對韻竹的意義。 (2 分)",
+          "questionTextEn": "Wan Chuk, a Hong Kong lighting technician, is paid per show. She has no bookings for two months next season and pays monthly rent. She has accessible savings and is considering placing them all in a term deposit that cannot be withdrawn early.\nExplain what liquidity means for Wan Chuk. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "建議韻竹如何分配兩類存款。解釋這項安排如何應付兩項不同的財務需要。 (6 分)",
+          "questionTextEn": "Recommend an allocation between the two deposits. Explain how it serves two distinct financial needs. (6 marks)",
+          "totalMarks": 6
+        }
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "section": "B",
+      "categoryZh": "基礎管理",
+      "categoryEn": "Introduction to Management",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港一家木偶劇社要在開場前處理吊線纏結。舞台監督直接分派當晚的工作。翌日檢討長期防止纏線的方法時，他讓操作員試演各自的方案，再共同選擇。\n分別指出兩個階段的領導風格，並就每個答案引述一項事例。 (4 分)",
+          "questionTextEn": "At a Hong Kong puppet theatre the stage supervisor assigns tasks directly when strings tangle just before curtain-up. At the next day’s review, operators demonstrate their own preventive methods and select one jointly.\nIdentify the leadership style at each stage and support each with one fact. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b",
+          "questionTextZh": "若兩個階段互換領導風格，分別解釋對演出及改善工序的一項可能影響。 (4 分)",
+          "questionTextEn": "If the styles were swapped, explain one likely effect on the performance and one on process improvement. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    }
+  ],
+  "subjectCode": "bafs",
+  "paperPart": "1A",
+  "part": "B",
+  "answerRuleZh": "全部試題均須作答。",
+  "answerRuleEn": "Answer ALL questions."
+}

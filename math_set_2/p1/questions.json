@@ -1,0 +1,736 @@
+{
+  "paperTitleZh": "數學必修部分全新模擬卷",
+  "paperTitle": "Mathematics Compulsory Part Mock",
+  "durationMinutes": 135,
+  "totalMarks": 105,
+  "subjectCode": "math",
+  "year": "MATH-SET-2",
+  "noticeZh": "非官方模擬練習 · 只供溫習之用",
+  "noticeEn": "Unofficial mock paper · for revision only",
+  "instructionsZh": "考試開始宣布後，考生須先在第 1 頁的空位填寫考生編號。\n本試卷分三部分：甲部 (1)、甲部 (2) 及乙部。\n全部題目均須作答。考生須在試題答題簿提供的空位填寫答案。切勿在邊界寫上答案。在邊界寫上的答案將不予評閱。\n如有需要，可向監考員索取方格紙及補充答題紙。考生須在每張紙上填寫考生編號，註明題號，並用繩繫於本試題答題簿內。\n除特別指明外，須詳細列出所有算式。\n除特別指明外，數值答案須用真確值，或準確至三位有效數字的近似值表示。\n本試卷的附圖不一定依比例繪成。\n「考試完畢」宣布後，考生不會獲得額外時間填寫題號方格。",
+  "instructionsEn": "After the announcement of the start of the examination, you should first write your Candidate Number in the space provided on Page 1.\nThis paper consists of THREE sections, A(1), A(2) and B.\nAttempt ALL questions in this paper. Write your answers in the spaces provided in this Question-Answer Book. Do not write in the margins. Answers written in the margins will not be marked.\nGraph paper and supplementary answer sheets will be supplied on request. Write your Candidate Number and mark the question number box on each sheet, and fasten them with string INSIDE this book.\nUnless otherwise specified, all working must be clearly shown.\nUnless otherwise specified, numerical answers should be either exact or correct to 3 significant figures.\nThe diagrams in this paper are not necessarily drawn to scale.\nNo extra time will be given to candidates for filling in the question number boxes after the 'Time is up' announcement.",
+  "paperNo": 1,
+  "part": "",
+  "questionCount": 19,
+  "mathDelimiter": "$",
+  "sections": [
+    {
+      "id": "sectionA1",
+      "titleZh": "甲部 (1)（35 分）",
+      "titleEn": "Section A(1) (35 marks)"
+    },
+    {
+      "id": "sectionA2",
+      "titleZh": "甲部 (2)（35 分）",
+      "titleEn": "Section A(2) (35 marks)"
+    },
+    {
+      "id": "sectionB",
+      "titleZh": "乙部（35 分）",
+      "titleEn": "Section B (35 marks)"
+    }
+  ],
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "sectionA1",
+      "categoryZh": "代數分式",
+      "categoryEn": "Algebraic Fractions",
+      "difficultyGrade": 3,
+      "figureSpecId": null,
+      "totalMarks": 3,
+      "parts": [
+        {
+          "label": "",
+          "questionTextZh": "化簡 $\\dfrac{3}{2x+5}-\\dfrac{1}{3x-4}$。",
+          "questionTextEn": "Simplify $\\dfrac{3}{2x+5}-\\dfrac{1}{3x-4}$.",
+          "totalMarks": 3,
+          "marks": 3
+        }
+      ],
+      "topicCode": "ALG",
+      "crossTopics": [],
+      "marks": 3,
+      "difficultyScore": 3,
+      "difficultyBand": "B",
+      "designId": "MATH-SET-2-Q1",
+      "isClaimQuestion": false,
+      "usesHence": false,
+      "hasImage": false
+    },
+    {
+      "questionNumber": 2,
+      "section": "sectionA1",
+      "categoryZh": "公式主項",
+      "categoryEn": "Subject of a Formula",
+      "difficultyGrade": 3,
+      "figureSpecId": null,
+      "totalMarks": 3,
+      "parts": [
+        {
+          "label": "",
+          "questionTextZh": "令 $x$ 成為公式 $\\dfrac{3x+5a}{4}=2x-a$ 的主項。",
+          "questionTextEn": "Make $x$ the subject of the formula $\\dfrac{3x+5a}{4}=2x-a$.",
+          "totalMarks": 3,
+          "marks": 3
+        }
+      ],
+      "topicCode": "ALG",
+      "crossTopics": [],
+      "marks": 3,
+      "difficultyScore": 3,
+      "difficultyBand": "B",
+      "designId": "MATH-SET-2-Q2",
+      "isClaimQuestion": false,
+      "usesHence": false,
+      "hasImage": false
+    },
+    {
+      "questionNumber": 3,
+      "section": "sectionA1",
+      "categoryZh": "因式分解",
+      "categoryEn": "Factorisation",
+      "difficultyGrade": 3,
+      "figureSpecId": null,
+      "totalMarks": 3,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "因式分解 $8x^2+10xy-3y^2$。",
+          "questionTextEn": "Factorize $8x^2+10xy-3y^2$.",
+          "totalMarks": 1,
+          "marks": 1
+        },
+        {
+          "label": "b",
+          "questionTextZh": "利用 (a)，因式分解 $8x^2+10xy-3y^2+12x-3y$。",
+          "questionTextEn": "Using (a), factorize $8x^2+10xy-3y^2+12x-3y$.",
+          "totalMarks": 2,
+          "marks": 2
+        }
+      ],
+      "topicCode": "ALG",
+      "crossTopics": [],
+      "marks": 3,
+      "difficultyScore": 3,
+      "difficultyBand": "B",
+      "designId": "MATH-SET-2-Q3",
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "hasImage": false
+    },
+    {
+      "questionNumber": 4,
+      "section": "sectionA1",
+      "categoryZh": "複合不等式",
+      "categoryEn": "Compound Inequalities",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 4,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "解以下複合不等式 $(*)$：$\\dfrac{7x+1}{3}<3x-2$ 及 $4x-5\\ge 2x+1$。",
+          "questionTextEn": "Solve the following compound inequality $(*)$: $\\dfrac{7x+1}{3}<3x-2$ and $4x-5\\ge 2x+1$.",
+          "totalMarks": 3,
+          "marks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "寫出滿足 $(*)$ 的最小整數。",
+          "questionTextEn": "Write down the least integer satisfying $(*)$.",
+          "totalMarks": 1,
+          "marks": 1
+        }
+      ],
+      "topicCode": "INEQ",
+      "crossTopics": [],
+      "marks": 4,
+      "difficultyScore": 3.5,
+      "difficultyBand": "B+",
+      "designId": "MATH-SET-2-Q4",
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "hasImage": false
+    },
+    {
+      "questionNumber": 5,
+      "section": "sectionA1",
+      "categoryZh": "比",
+      "categoryEn": "Ratio",
+      "difficultyGrade": 3,
+      "figureSpecId": null,
+      "totalMarks": 4,
+      "parts": [
+        {
+          "label": "",
+          "questionTextZh": "已知 $3a=5b$ 及 $\\dfrac{2b+9c}{b+3c}=\\dfrac{5}{2}$。求 $\\dfrac{2a-b}{b+2c}$。",
+          "questionTextEn": "It is given that $3a=5b$ and $\\dfrac{2b+9c}{b+3c}=\\dfrac{5}{2}$. Find $\\dfrac{2a-b}{b+2c}$.",
+          "totalMarks": 4,
+          "marks": 4
+        }
+      ],
+      "topicCode": "RATIO",
+      "crossTopics": [],
+      "marks": 4,
+      "difficultyScore": 3,
+      "difficultyBand": "B",
+      "designId": "MATH-SET-2-Q5",
+      "isClaimQuestion": false,
+      "usesHence": false,
+      "hasImage": false
+    },
+    {
+      "questionNumber": 6,
+      "section": "sectionA1",
+      "categoryZh": "百分數：盈利與虧損",
+      "categoryEn": "Percentages: Gain and Loss",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 4,
+      "parts": [
+        {
+          "label": "",
+          "questionTextZh": "某耳機的標價較其成本高 $45\\%$。該耳機以其標價九折售出，獲利 $61$ 元。求該耳機的標價及成本。",
+          "questionTextEn": "The marked price of a pair of earphones is 45% higher than its cost. The earphones are sold at a discount of 10% on the marked price and the profit is 61 dollars. Find the marked price and the cost of the earphones.",
+          "totalMarks": 4,
+          "marks": 4
+        }
+      ],
+      "topicCode": "PCT",
+      "crossTopics": [],
+      "marks": 4,
+      "difficultyScore": 3.5,
+      "difficultyBand": "B+",
+      "designId": "MATH-SET-2-Q6",
+      "isClaimQuestion": false,
+      "usesHence": false,
+      "hasImage": false
+    },
+    {
+      "questionNumber": 7,
+      "section": "sectionA1",
+      "categoryZh": "極坐標",
+      "categoryEn": "Polar Coordinates",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 4,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "在某極坐標系中，$O$ 為極點。點 $P$、點 $Q$ 及點 $R$ 的極坐標分別為 $(5,35^\\circ)$、$(12,125^\\circ)$ 及 $(13,215^\\circ)$。求 $\\angle POQ$。",
+          "questionTextEn": "In a polar coordinate system, $O$ is the pole. The polar coordinates of the points $P$, $Q$ and $R$ are $(5,35^\\circ)$, $(12,125^\\circ)$ and $(13,215^\\circ)$ respectively. Find $\\angle POQ$.",
+          "totalMarks": 1,
+          "marks": 1
+        },
+        {
+          "label": "b",
+          "questionTextZh": "某人宣稱 $P$、$O$ 及 $R$ 共線。你是否同意？試解釋你的答案。",
+          "questionTextEn": "Someone claims that $P$, $O$ and $R$ are collinear. Do you agree? Explain your answer.",
+          "totalMarks": 1,
+          "marks": 1
+        },
+        {
+          "label": "c",
+          "questionTextZh": "求 $\\triangle PQR$ 的周界，答案準確至三位有效數字。",
+          "questionTextEn": "Find the perimeter of $\\triangle PQR$, correct to 3 significant figures.",
+          "totalMarks": 2,
+          "marks": 2
+        }
+      ],
+      "topicCode": "COORD",
+      "crossTopics": [],
+      "marks": 4,
+      "difficultyScore": 4,
+      "difficultyBand": "A-",
+      "designId": "MATH-SET-2-Q7",
+      "isClaimQuestion": true,
+      "usesHence": true,
+      "hasImage": false
+    },
+    {
+      "questionNumber": 8,
+      "section": "sectionA1",
+      "categoryZh": "全等三角形",
+      "categoryEn": "Congruent Triangles",
+      "difficultyGrade": 3.5,
+      "figureSpecId": "MC2-Q8",
+      "totalMarks": 5,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "在圖中，$ABCD$ 為一四邊形。已知 $\\angle ABC=\\angle ADC=90^\\circ$ 及 $AB=AD$。證明 $\\triangle ABC\\cong\\triangle ADC$。",
+          "questionTextEn": "In the figure, $ABCD$ is a quadrilateral. It is given that $\\angle ABC=\\angle ADC=90^\\circ$ and $AB=AD$. Prove that $\\triangle ABC\\cong\\triangle ADC$.",
+          "totalMarks": 3,
+          "marks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "已知 $AB=6\\text{ cm}$ 及 $BC=8\\text{ cm}$。求四邊形 $ABCD$ 的面積。",
+          "questionTextEn": "It is given that $AB=6\\text{ cm}$ and $BC=8\\text{ cm}$. Find the area of the quadrilateral $ABCD$.",
+          "totalMarks": 2,
+          "marks": 2
+        }
+      ],
+      "topicCode": "PLANE",
+      "crossTopics": [],
+      "marks": 5,
+      "difficultyScore": 3.5,
+      "difficultyBand": "B+",
+      "designId": "MATH-SET-2-Q8",
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "hasImage": true,
+      "imageUrl": "figures/MC2-Q8.png",
+      "imageDescription": "Quadrilateral ABCD with diagonal AC; right angles at B and D; AB and AD marked equal. No lengths are labelled."
+    },
+    {
+      "questionNumber": 9,
+      "section": "sectionA1",
+      "categoryZh": "統計：頻數分佈",
+      "categoryEn": "Statistics: Frequency Distributions",
+      "difficultyGrade": 5,
+      "figureSpecId": null,
+      "totalMarks": 5,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "下表顯示一些學生在一個月內從圖書館借閱的書籍數目的分佈。\n書籍數目：$3$、$4$、$5$、$6$、$7$\n學生人數：$8$、$s$、$7$、$10$、$5$\n已知該分佈的中位數是 $5$。\n求 $s$ 的最小可取值。",
+          "questionTextEn": "The table below shows the distribution of the numbers of books borrowed from the library in a month by some students.\nNumber of books: $3$, $4$, $5$, $6$, $7$\nNumber of students: $8$, $s$, $7$, $10$, $5$\nIt is given that the median of the distribution is $5$.\nFind the least possible value of $s$.",
+          "totalMarks": 2,
+          "marks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "求 $s$ 的最大可取值。",
+          "questionTextEn": "Find the greatest possible value of $s$.",
+          "totalMarks": 1,
+          "marks": 1
+        },
+        {
+          "label": "c",
+          "questionTextZh": "求該分佈的最大可取標準差，答案準確至三位有效數字。",
+          "questionTextEn": "Find the greatest possible standard deviation of the distribution, correct to 3 significant figures.",
+          "totalMarks": 2,
+          "marks": 2
+        }
+      ],
+      "topicCode": "DISP",
+      "crossTopics": [],
+      "marks": 5,
+      "difficultyScore": 5,
+      "difficultyBand": "A+",
+      "designId": "MATH-SET-2-Q9",
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "hasImage": false
+    },
+    {
+      "questionNumber": 10,
+      "section": "sectionA2",
+      "categoryZh": "變分",
+      "categoryEn": "Variation",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "已知 $g(x)$ 部分為常數，部分隨 $\\dfrac{1}{x^2}$ 而變。設 $g(1)=11$ 及 $g(2)=5$。以 $x$ 表示 $g(x)$。",
+          "questionTextEn": "It is given that $g(x)$ is partly constant and partly varies as $\\dfrac{1}{x^2}$. Suppose that $g(1)=11$ and $g(2)=5$. Express $g(x)$ in terms of $x$.",
+          "totalMarks": 3,
+          "marks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "設 $h(x)=xg(x)+k$，其中 $k$ 為常數。求 $k$ 的取值範圍，使得方程 $h(x)=0$ 的所有根均為實數。",
+          "questionTextEn": "Let $h(x)=xg(x)+k$, where $k$ is a constant. Find the range of values of $k$ such that all the roots of the equation $h(x)=0$ are real.",
+          "totalMarks": 3,
+          "marks": 3
+        }
+      ],
+      "topicCode": "VAR",
+      "crossTopics": [],
+      "marks": 6,
+      "difficultyScore": 3.5,
+      "difficultyBand": "B+",
+      "designId": "MATH-SET-2-Q10",
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "hasImage": false
+    },
+    {
+      "questionNumber": 11,
+      "section": "sectionA2",
+      "categoryZh": "幹葉圖及四分位數間距",
+      "categoryEn": "Stem-and-Leaf Diagrams and Inter-quartile Range",
+      "difficultyGrade": 4.5,
+      "figureSpecId": null,
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "下面的幹葉圖顯示一群學生每日做運動的時間（以分鐘為單位）的分佈。\n莖（十位） | 葉（個位）\n$1\\mid a\\quad 5\\quad 8$\n$2\\mid 1\\quad 3\\quad 6\\quad 9$\n$3\\mid 0\\quad b\\quad 8$\n$4\\mid 5$\n已知上述分佈的平均值是 $27$ 分鐘。\n寫出 $a$ 及 $b$ 的所有可取值。",
+          "questionTextEn": "The stem-and-leaf diagram below shows the distribution of the numbers of minutes spent on doing exercise in a day by a group of students.\nStem (tens) | Leaf (units)\n$1\\mid a\\quad 5\\quad 8$\n$2\\mid 1\\quad 3\\quad 6\\quad 9$\n$3\\mid 0\\quad b\\quad 8$\n$4\\mid 5$\nIt is given that the mean of the above distribution is $27$ minutes.\nWrite down all the possible values of $a$ and $b$.",
+          "totalMarks": 3,
+          "marks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "寫出該分佈的最小可取分佈域。",
+          "questionTextEn": "Write down the least possible range of the distribution.",
+          "totalMarks": 1,
+          "marks": 1
+        },
+        {
+          "label": "c",
+          "questionTextZh": "現將該分佈的每個數據乘以 $3$ 再減去 $10$。求新分佈的最大可取四分位數間距。",
+          "questionTextEn": "Each datum of the distribution is now multiplied by $3$ and then decreased by $10$. Find the greatest possible inter-quartile range of the new distribution.",
+          "totalMarks": 3,
+          "marks": 3
+        }
+      ],
+      "topicCode": "DISP",
+      "crossTopics": [],
+      "marks": 7,
+      "difficultyScore": 4.5,
+      "difficultyBand": "A",
+      "designId": "MATH-SET-2-Q11",
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "hasImage": false
+    },
+    {
+      "questionNumber": 12,
+      "section": "sectionA2",
+      "categoryZh": "坐標幾何",
+      "categoryEn": "Coordinate Geometry",
+      "difficultyGrade": 5,
+      "figureSpecId": "MC2-Q12",
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $A$ 為直線 $y=mx$（其中 $m>1$）在第一象限上的一點。$B$ 為 $A$ 繞原點 $O$ 逆時針旋轉 $90^\\circ$ 所得的點。$P$ 為一點使得 $OAPB$ 為一正方形。以 $m$ 表 $OP$ 的斜率。",
+          "questionTextEn": "Let $A$ be a point lying on the straight line $y=mx$ (where $m>1$) in the first quadrant. $B$ is the point obtained by rotating $A$ anticlockwise about the origin $O$ through $90^\\circ$. $P$ is a point such that $OAPB$ is a square. Express the slope of $OP$ in terms of $m$.",
+          "totalMarks": 3,
+          "marks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "設 $U$ 及 $V$ 的坐標分別為 $(8,4)$ 及 $(12,0)$。$P$ 為 $OU$ 上的一點，$Q$ 為 $UV$ 上的一點，而 $R$ 及 $S$ 為 $x$ 軸上的點，使得 $PQRS$ 為一正方形。求 $P$ 的 $x$ 坐標。",
+          "questionTextEn": "Let the coordinates of $U$ and $V$ be $(8,4)$ and $(12,0)$ respectively. $P$ is a point lying on $OU$, $Q$ is a point lying on $UV$, and $R$ and $S$ are points lying on the $x$-axis such that $PQRS$ is a square. Find the $x$-coordinate of $P$.",
+          "totalMarks": 4,
+          "marks": 4
+        }
+      ],
+      "topicCode": "COORD",
+      "crossTopics": [],
+      "marks": 7,
+      "difficultyScore": 5,
+      "difficultyBand": "A+",
+      "designId": "MATH-SET-2-Q12",
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "hasImage": true,
+      "imageUrl": "figures/MC2-Q12.png",
+      "imageDescription": "Rectangular coordinate plane with origin O, the line OU and the segment UV, and the square PQRS drawn in outline. No coordinates or lengths are labelled."
+    },
+    {
+      "questionNumber": 13,
+      "section": "sectionA2",
+      "categoryZh": "度量：平截頭體",
+      "categoryEn": "Mensuration: Frustums",
+      "difficultyGrade": 4.5,
+      "figureSpecId": null,
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "某實心直立角錐體的底為一正方形，其邊長為 $30\\text{ cm}$，高為 $20\\text{ cm}$。將該角錐體以一平行於其底的平面分成一平截頭體 $X$ 及一角錐體 $Y$，其中 $Y$ 的高為 $8\\text{ cm}$。求 $X$ 的體積。",
+          "questionTextEn": "The base of a solid right pyramid is a square of side $30\\text{ cm}$ and the height of the pyramid is $20\\text{ cm}$. The pyramid is divided into a frustum $X$ and a pyramid $Y$ by a plane which is parallel to its base, where the height of $Y$ is $8\\text{ cm}$. Find the volume of $X$.",
+          "totalMarks": 3,
+          "marks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "將 $X$ 熔鑄成另一平截頭體 $Z$。已知 $Z$ 的高及總表面面積分別為 $6\\text{ cm}$ 及 $576\\text{ cm}^2$。$X$ 與 $Z$ 是否相似？試解釋你的答案。",
+          "questionTextEn": "$X$ is melted and recast into another frustum $Z$. It is given that the height and the total surface area of $Z$ are $6\\text{ cm}$ and $576\\text{ cm}^2$ respectively. Are $X$ and $Z$ similar? Explain your answer.",
+          "totalMarks": 4,
+          "marks": 4
+        }
+      ],
+      "topicCode": "MENS",
+      "crossTopics": [],
+      "marks": 7,
+      "difficultyScore": 4.5,
+      "difficultyBand": "A",
+      "designId": "MATH-SET-2-Q13",
+      "isClaimQuestion": true,
+      "usesHence": true,
+      "hasImage": false
+    },
+    {
+      "questionNumber": 14,
+      "section": "sectionA2",
+      "categoryZh": "多項式：餘式及因式定理",
+      "categoryEn": "Polynomials: Remainder and Factor Theorems",
+      "difficultyGrade": 4.5,
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $F(x)=(3x^2+qx+r)(2x^2+4x+3)$，其中 $q$ 及 $r$ 為常數。已知 $F(x)$ 的常數項為 $108$。寫出 $r$ 的值。",
+          "questionTextEn": "Let $F(x)=(3x^2+qx+r)(2x^2+4x+3)$, where $q$ and $r$ are constants. It is given that the constant term of $F(x)$ is $108$. Write down the value of $r$.",
+          "totalMarks": 1,
+          "marks": 1
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "當 $F(x)$ 除以 $x+2$ 時，餘數為 $270$。已知 $x-3$ 為 $F(x)$ 的因式。求 $q$。",
+          "questionTextEn": "When $F(x)$ is divided by $x+2$, the remainder is $270$. It is given that $x-3$ is a factor of $F(x)$. Find $q$.",
+          "totalMarks": 3,
+          "marks": 3
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "某人宣稱方程 $F(x)=0$ 有 $4$ 個無理根。該宣稱是否正確？試解釋你的答案。",
+          "questionTextEn": "Someone claims that the equation $F(x)=0$ has $4$ irrational roots. Is the claim correct? Explain your answer.",
+          "totalMarks": 4,
+          "marks": 4
+        }
+      ],
+      "topicCode": "POLY",
+      "crossTopics": [],
+      "marks": 8,
+      "difficultyScore": 4.5,
+      "difficultyBand": "A",
+      "designId": "MATH-SET-2-Q14",
+      "isClaimQuestion": true,
+      "usesHence": true,
+      "hasImage": false
+    },
+    {
+      "questionNumber": 15,
+      "section": "sectionB",
+      "categoryZh": "對數",
+      "categoryEn": "Logarithms",
+      "difficultyGrade": 4.5,
+      "figureSpecId": null,
+      "totalMarks": 3,
+      "parts": [
+        {
+          "label": "",
+          "questionTextZh": "已知 $\\log_8 y$ 為 $\\log_2 x$ 的線性函數。該線性函數的圖像記為 $L$，其斜率為 $3$，並通過點 $(4,14)$。以 $x$ 表示 $y$。",
+          "questionTextEn": "It is given that $\\log_8 y$ is a linear function of $\\log_2 x$. The graph of the linear function, denoted by $L$, has slope $3$ and passes through the point $(4,14)$. Express $y$ in terms of $x$.",
+          "totalMarks": 3,
+          "marks": 3
+        }
+      ],
+      "topicCode": "EXPLOG",
+      "crossTopics": [],
+      "marks": 3,
+      "difficultyScore": 4.5,
+      "difficultyBand": "A",
+      "designId": "MATH-SET-2-Q15",
+      "isClaimQuestion": false,
+      "usesHence": false,
+      "hasImage": false
+    },
+    {
+      "questionNumber": 16,
+      "section": "sectionB",
+      "categoryZh": "概率",
+      "categoryEn": "Probability",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 4,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "求恰好抽出 $1$ 支有氣水的概率。",
+          "questionTextEn": "Find the probability that exactly $1$ bottle of sparkling water is drawn.",
+          "totalMarks": 2,
+          "marks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "求至多抽出 $4$ 支無氣水的概率。",
+          "questionTextEn": "Find the probability that at most $4$ bottles of still water are drawn.",
+          "totalMarks": 2,
+          "marks": 2
+        }
+      ],
+      "topicCode": "PROB",
+      "crossTopics": [],
+      "marks": 4,
+      "difficultyScore": 4,
+      "difficultyBand": "A-",
+      "designId": "MATH-SET-2-Q16",
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "hasImage": false,
+      "stemZh": "一個紙箱內有 $24$ 支樽裝水，其中 $19$ 支為無氣水，$5$ 支為有氣水。現從紙箱中同時隨機抽出 $6$ 支水。",
+      "stemEn": "A carton contains $24$ bottles of water, of which $19$ are still water and $5$ are sparkling water. $6$ bottles are drawn at random from the carton at the same time."
+    },
+    {
+      "questionNumber": 17,
+      "section": "sectionB",
+      "categoryZh": "軌跡及圓方程",
+      "categoryEn": "Locus and Equations of Circles",
+      "difficultyGrade": 5,
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "描述 $\\Gamma$。",
+          "questionTextEn": "Describe $\\Gamma$.",
+          "totalMarks": 1,
+          "marks": 1
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "求 $\\Gamma$ 的方程。",
+          "questionTextEn": "Find the equation of $\\Gamma$.",
+          "totalMarks": 2,
+          "marks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "求 $C$ 的方程。",
+          "questionTextEn": "Find the equation of $C$.",
+          "totalMarks": 2,
+          "marks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "設 $U$ 的坐標為 $(12,11)$。$U$ 在 $C$ 外。設由 $U$ 至 $C$ 的兩條切線分別切 $C$ 於 $V$ 及 $W$。設 $O$ 為 $C$ 的圓心。證明 $O$、$V$、$U$ 及 $W$ 共圓，並求通過 $O$、$V$、$U$ 及 $W$ 的圓的方程。",
+          "questionTextEn": "Let the coordinates of $U$ be $(12,11)$. $U$ lies outside $C$. Let the two tangents from $U$ to $C$ touch $C$ at $V$ and $W$ respectively. Let $O$ be the centre of $C$. Prove that $O$, $V$, $U$ and $W$ are concyclic, and find the equation of the circle passing through $O$, $V$, $U$ and $W$.",
+          "totalMarks": 3,
+          "marks": 3
+        }
+      ],
+      "topicCode": "LOCUS",
+      "crossTopics": [
+        "CIRCEQ"
+      ],
+      "marks": 8,
+      "difficultyScore": 5,
+      "difficultyBand": "A+",
+      "designId": "MATH-SET-2-Q17",
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "hasImage": false,
+      "stemZh": "設 $A$ 及 $B$ 的坐標分別為 $(8,3)$ 及 $(2,9)$。$P$ 為直角坐標平面上的一動點，使得 $PA=PB$。記 $P$ 的軌跡為 $\\Gamma$。圓 $C$ 通過 $A$、$B$ 及 $(10,9)$。",
+      "stemEn": "Let the coordinates of $A$ and $B$ be $(8,3)$ and $(2,9)$ respectively. $P$ is a moving point in the rectangular coordinate plane such that $PA=PB$. Denote the locus of $P$ by $\\Gamma$. A circle $C$ passes through $A$, $B$ and $(10,9)$."
+    },
+    {
+      "questionNumber": 18,
+      "section": "sectionB",
+      "categoryZh": "立體三角學",
+      "categoryEn": "Trigonometry in Three Dimensions",
+      "difficultyGrade": 5,
+      "figureSpecId": "MC2-Q18",
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "求 $BC$ 的長度。",
+          "questionTextEn": "Find the length of $BC$.",
+          "totalMarks": 2,
+          "marks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "求 $VB$ 與底 $ABC$ 之間的角，答案準確至三位有效數字。",
+          "questionTextEn": "Find the angle between $VB$ and the base $ABC$, correct to 3 significant figures.",
+          "totalMarks": 2,
+          "marks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "求 $C$ 至平面 $VAB$ 的最短距離，答案準確至三位有效數字。",
+          "questionTextEn": "Find the shortest distance from $C$ to the plane $VAB$, correct to 3 significant figures.",
+          "totalMarks": 2,
+          "marks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "某人宣稱平面 $VBC$ 與底 $ABC$ 之間的二面角大於 $45^\\circ$。你是否同意？試解釋你的答案。",
+          "questionTextEn": "Someone claims that the dihedral angle between the plane $VBC$ and the base $ABC$ is greater than $45^\\circ$. Do you agree? Explain your answer.",
+          "totalMarks": 2,
+          "marks": 2
+        }
+      ],
+      "topicCode": "TRIG",
+      "crossTopics": [
+        "MENS"
+      ],
+      "marks": 8,
+      "difficultyScore": 5,
+      "difficultyBand": "A+",
+      "designId": "MATH-SET-2-Q18",
+      "isClaimQuestion": true,
+      "usesHence": true,
+      "hasImage": true,
+      "imageUrl": "figures/MC2-Q18.png",
+      "imageDescription": "Tetrahedron VABC in perspective: scalene triangular base ABC with A at the lower left, B at the lower right and C above; apex V directly above A with the vertical edge VA drawn and a right-angle mark at A between VA and AB; edges AB, AC, BC, VA, VB and VC drawn; vertices labelled. No lengths and no angles are labelled.",
+      "stemZh": "在圖中，$VABC$ 為一四面體。$VA$ 垂直於底 $ABC$。$AB=6\\text{ cm}$，$AC=8\\text{ cm}$，$VA=5\\text{ cm}$，而 $\\angle BAC=60^\\circ$。",
+      "stemEn": "In the figure, $VABC$ is a tetrahedron. $VA$ is perpendicular to the base $ABC$. $AB=6\\text{ cm}$, $AC=8\\text{ cm}$, $VA=5\\text{ cm}$ and $\\angle BAC=60^\\circ$."
+    },
+    {
+      "questionNumber": 19,
+      "section": "sectionB",
+      "categoryZh": "二次函數",
+      "categoryEn": "Quadratic Functions",
+      "difficultyGrade": 5,
+      "figureSpecId": null,
+      "totalMarks": 12,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "利用配方法，以 $m$ 及 $n$ 表示 $P$ 的坐標。",
+          "questionTextEn": "Using the method of completing the square, express the coordinates of $P$ in terms of $m$ and $n$.",
+          "totalMarks": 2,
+          "marks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "曲線 $y=f(x)$ 經變換成為 $y=f\\left(\\frac{x}{5}\\right)+7$ 的圖像。設 $Q$ 為變換後圖像的頂點。描述該變換，並以 $m$ 及 $n$ 表示 $Q$ 的坐標。",
+          "questionTextEn": "The curve $y=f(x)$ is transformed to the graph of $y=f\\left(\\frac{x}{5}\\right)+7$. Let $Q$ be the vertex of the transformed graph. Describe the transformation and express the coordinates of $Q$ in terms of $m$ and $n$.",
+          "totalMarks": 2,
+          "marks": 2
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "設 $P=(a_1,b_1)$ 及 $Q=(a_2,b_2)$。已知 $a_1$、$1+n$、$a_2$ 成等差數列，而 $b_1$、$6-m$、$b_2$ 成等比數列。求 $m$ 及 $n$ 的值，從而求 $P$ 及 $Q$ 的坐標。由此，求以 $b_1$ 為首項、$6-m$ 為第二項的等比數列的無限項和。",
+          "questionTextEn": "Let $P=(a_1,b_1)$ and $Q=(a_2,b_2)$. It is given that $a_1$, $1+n$, $a_2$ form an arithmetic sequence, while $b_1$, $6-m$, $b_2$ form a geometric sequence. Find the values of $m$ and $n$, and hence find the coordinates of $P$ and $Q$. Hence find the sum to infinity of the geometric sequence with first term $b_1$ and second term $6-m$.",
+          "totalMarks": 5,
+          "marks": 5
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "設 $R$ 及 $S$ 的坐標分別為 $(t+11,-2t-6)$ 及 $(2t+5,-t-15)$，其中 $t$ 為實數。某人宣稱存在 $t$ 的值，使得 $PQRS$ 為菱形。你是否同意？試解釋你的答案。",
+          "questionTextEn": "Let the coordinates of $R$ and $S$ be $(t+11,-2t-6)$ and $(2t+5,-t-15)$ respectively, where $t$ is a real number. Someone claims that there is a value of $t$ such that $PQRS$ is a rhombus. Do you agree? Explain your answer.",
+          "totalMarks": 3,
+          "marks": 3
+        }
+      ],
+      "topicCode": "FUNC",
+      "crossTopics": [
+        "SEQ"
+      ],
+      "marks": 12,
+      "difficultyScore": 5,
+      "difficultyBand": "A+",
+      "designId": "MATH-SET-2-Q19",
+      "isClaimQuestion": true,
+      "usesHence": true,
+      "hasImage": false,
+      "stemZh": "設 $f(x)=2x^2-(4m+28)x+2m^2+27m+n+74$，其中 $m$ 及 $n$ 為實數，且 $mn<0$。設 $P$ 為曲線 $y=f(x)$ 的頂點。",
+      "stemEn": "Let $f(x)=2x^2-(4m+28)x+2m^2+27m+n+74$, where $m$ and $n$ are real numbers such that $mn<0$. Let $P$ be the vertex of the curve $y=f(x)$."
+    }
+  ]
+}

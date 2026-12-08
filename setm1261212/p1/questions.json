@@ -1,0 +1,356 @@
+{
+  "paperTitleZh": "數學延伸部分 單元一（微積分與統計）全新模擬卷",
+  "paperTitle": "Mathematics Extended Part Module 1 (Calculus and Statistics) Mock",
+  "durationMinutes": 150,
+  "totalMarks": 100,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "A",
+      "categoryZh": "離散隨機變量",
+      "categoryEn": "Discrete random variables",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $X$ 為一離散隨機變量，其概率分佈如下表所示，其中 $a$ 及 $b$ 均為常數。\n$\\begin{array}{c|cccc}x&-9&-7&6&13\\\\\\hline P(X=x)&a&0.18&b&0.22\\end{array}$\n已知 $E(X^2)=78.4$。\n求 $a$ 及 $b$。",
+          "questionTextEn": "Let $X$ be a discrete random variable with the probability distribution shown in the following table, where $a$ and $b$ are constants.\n$\\begin{array}{c|cccc}x&-9&-7&6&13\\\\\\hline P(X=x)&a&0.18&b&0.22\\end{array}$\nIt is given that $E(X^2)=78.4$.\nFind $a$ and $b$.",
+          "totalMarks": 4
+        },
+        {
+          "label": "b",
+          "questionTextZh": "設 $U$ 及 $V$ 為 $X$ 的兩個獨立隨機觀察。已知 $U=V$，利用 (a) 的結果，求 $U$ 為負數的概率。",
+          "questionTextEn": "Let $U$ and $V$ be two independent random observations of $X$. Given that $U=V$, using the result of (a), find the probability that $U$ is negative.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "section": "A",
+      "categoryZh": "概率",
+      "categoryEn": "Probability",
+      "difficultyGrade": 3,
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "某手工藝展覽會設有入口 $A$、$B$ 及 $C$。每名訪客只經其中一個入口進入展覽會。經入口 $A$、$B$ 及 $C$ 進入的訪客分別佔全部訪客的 $27\\%$、$31\\%$ 及 $42\\%$。經入口 $A$ 進入的訪客中，有 $61\\%$ 借用語音導賞器；經入口 $B$ 進入的訪客中，有 $33\\%$ 借用語音導賞器。全部訪客中，有 $54\\%$ 借用語音導賞器。從該展覽會隨機選取一名訪客。\n已知該訪客經入口 $C$ 進入，求該訪客借用語音導賞器的概率。",
+          "questionTextEn": "A craft exhibition has entrances $A$, $B$ and $C$. Each visitor enters the exhibition through exactly one of the entrances. Of all visitors, $27\\%$, $31\\%$ and $42\\%$ enter through $A$, $B$ and $C$ respectively. Of the visitors entering through $A$, $61\\%$ borrow an audio guide, while of those entering through $B$, $33\\%$ borrow an audio guide. Of all visitors, $54\\%$ borrow an audio guide. A visitor is randomly selected from the exhibition.\nGiven that the visitor entered through $C$, find the probability that the visitor borrowed an audio guide.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "已知該訪客借用了語音導賞器，利用 (a) 的結果，求該訪客經入口 $C$ 進入的概率。",
+          "questionTextEn": "Given that the visitor borrowed an audio guide, using the result of (a), find the probability that the visitor entered through $C$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "某人宣稱，在沒有借用語音導賞器的訪客中，經入口 $C$ 進入的比例高於在借用語音導賞器的訪客中的相應比例。你是否同意？解釋你的答案。",
+          "questionTextEn": "Someone claims that the proportion entering through $C$ among visitors who did not borrow an audio guide is greater than the corresponding proportion among visitors who borrowed an audio guide. Do you agree? Explain your answer.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "section": "A",
+      "categoryZh": "二項分佈",
+      "categoryEn": "Binomial distribution",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "某研究員使用兩部文字辨識器辨識古代碑文。每段碑文均由第一部辨識器辨識；若第一部辨識器未能成功辨識某段碑文，該段碑文便由第二部辨識器辨識。第一部辨識器成功辨識某段碑文的概率為 $0.74$。對於第一部辨識器未能成功辨識的每段碑文，第二部辨識器成功辨識該段碑文的概率為 $0.55$。假設不同碑文的辨識結果互相獨立。該研究員以這方式辨識 $9$ 段碑文。\n求至少 $7$ 段碑文被成功辨識的概率。",
+          "questionTextEn": "A researcher uses two text recognition devices to decipher ancient inscriptions. Every inscription is processed by the first device. If the first device fails to decipher an inscription, that inscription is processed by the second device. The probability that the first device successfully deciphers an inscription is $0.74$. For each inscription that the first device fails to decipher, the probability that the second device successfully deciphers it is $0.55$. Assume that the results for different inscriptions are independent. The researcher processes $9$ inscriptions in this way.\nFind the probability that at least $7$ inscriptions are successfully deciphered.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "求恰有 $6$ 段碑文由第一部辨識器成功辨識，且至少 $7$ 段碑文被成功辨識的概率。",
+          "questionTextEn": "Find the probability that exactly $6$ inscriptions are successfully deciphered by the first device and at least $7$ inscriptions are successfully deciphered in total.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "已知至少 $7$ 段碑文被成功辨識，利用 (a) 及 (b) 的結果，求恰有 $6$ 段碑文由第一部辨識器成功辨識的概率。",
+          "questionTextEn": "Given that at least $7$ inscriptions are successfully deciphered, using the results of (a) and (b), find the probability that exactly $6$ inscriptions are successfully deciphered by the first device.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "section": "A",
+      "categoryZh": "置信區間",
+      "categoryEn": "Confidence intervals",
+      "difficultyGrade": 3,
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "某圖書館欲估計其持證讀者中使用自助還書機的讀者的比例 $p$。從該圖書館的持證讀者中隨機選取一個 $175$ 名讀者的樣本，其中 $77$ 名讀者使用自助還書機。\n求使用自助還書機的讀者的樣本比例。",
+          "questionTextEn": "A library wishes to estimate the proportion $p$ of its registered readers who use the self-service book return machine. A random sample of $175$ registered readers of the library is selected, of whom $77$ use the self-service book return machine.\nFind the sample proportion of readers who use the self-service book return machine.",
+          "totalMarks": 1
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "設 $d$ 為使用自助還書機的持證讀者的比例減去不使用自助還書機的持證讀者的比例。構作 $d$ 的 $94\\%$ 近似置信區間。",
+          "questionTextEn": "Let $d$ be the proportion of registered readers who use the self-service book return machine minus the proportion who do not use it. Construct a $94\\%$ approximate confidence interval for $d$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "該圖書館擬在原樣本以外再隨機選取一些持證讀者，每次選取 $17$ 名尚未被選取的讀者，以擴大的樣本構作 $p$ 的 $98\\%$ 近似置信區間。利用 (a)(i) 所得的樣本比例作為 $p$ 的估計值，求須額外選取的最少讀者數目，使新置信區間的預計寬度不超過 (a)(ii) 中置信區間的未經捨入的寬度的 $37\\%$。",
+          "questionTextEn": "The library intends to randomly select additional registered readers in batches of $17$, each batch consisting of readers not previously selected, and construct a $98\\%$ approximate confidence interval for $p$ using the enlarged sample. Using the sample proportion in (a)(i) as an estimate of $p$, find the least number of additional readers to be selected so that the estimated width of the new confidence interval does not exceed $37\\%$ of the unrounded width of the confidence interval in (a)(ii).",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "section": "A",
+      "categoryZh": "定積分及面積",
+      "categoryEn": "Definite integrals and areas",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $f(x)=\\frac{338-7x}{(7x+23)^{3/2}}$，其中 $x>-\\frac{23}{7}$。設 $u=\\sqrt{7x+23}$ 及 $g(u)=u+\\frac{361}{u}$。\n藉考慮 $g(u)$，求常數 $\\beta$ 的值，使得 $\\frac{dg(u)}{dx}=\\beta f(x)$。",
+          "questionTextEn": "Let $f(x)=\\frac{338-7x}{(7x+23)^{3/2}}$, where $x>-\\frac{23}{7}$. Let $u=\\sqrt{7x+23}$ and $g(u)=u+\\frac{361}{u}$.\nBy considering $g(u)$, find the value of the constant $\\beta$ such that $\\frac{dg(u)}{dx}=\\beta f(x)$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "利用 (a) 的結果，計算曲線 $y=f(x)$、$x$ 軸及直線 $x=11$ 所圍成的有限區域的面積的真確值。",
+          "questionTextEn": "Using the result of (a), evaluate the exact area of the finite region bounded by the curve $y=f(x)$, the $x$-axis and the line $x=11$.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "section": "A",
+      "categoryZh": "二項式展開",
+      "categoryEn": "Binomial expansion",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 5,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "依 $x$ 的升冪次序展開 $(1-7x)^4$ 至含 $x^3$ 的項為止。",
+          "questionTextEn": "Expand $(1-7x)^4$ in ascending powers of $x$ up to and including the term in $x^3$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "設 $k$ 為一實常數。已知在 $(1-7x)^4(1+kx)^2$ 的展開式中，$x^3$ 的係數是 $x^2$ 的係數的 $14$ 倍。利用 (a) 的結果，求 $k$ 的所有可能值。",
+          "questionTextEn": "Let $k$ be a real constant. In the expansion of $(1-7x)^4(1+kx)^2$, the coefficient of $x^3$ is $14$ times the coefficient of $x^2$. Using the result of (a), find all possible values of $k$.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "section": "A",
+      "categoryZh": "導數的應用",
+      "categoryEn": "Applications of differentiation",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $f(u)=u^{\\frac14}(7-\\ln u)$，其中 $u>0$。\n求 $f\\prime(u)$。",
+          "questionTextEn": "Let $f(u)=u^{\\frac14}(7-\\ln u)$, where $u>0$.\nFind $f\\prime(u)$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "考慮 $y=f((x-11)^2+7)$，其中 $7\\le x\\le17$。利用 (a) 的結果，求 $y$ 的最大值及最小值的真確值，並求取得該兩個值時 $x$ 的所有可能值的真確值。",
+          "questionTextEn": "Consider $y=f((x-11)^2+7)$, where $7\\le x\\le17$. Using the result of (a), find the exact maximum and minimum values of $y$ and all the exact values of $x$ at which they are attained.",
+          "totalMarks": 5
+        }
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "section": "A",
+      "categoryZh": "求導法則",
+      "categoryEn": "Rules of differentiation",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $f(x)$ 為一函數，其中 $x\\ge0$，而 $f\\prime(x)=\\frac{kx}{\\sqrt{x+4}(\\sqrt{x+4}+5)^2}$，$k$ 為一正常數。直線 $5x-12y+132=0$ 在點 $A$ 與曲線 $y=f(x)$ 相切。設 $B$ 為點 $(0,21)$。已知 $AB=13$。\n求 $k$。",
+          "questionTextEn": "Let $f(x)$ be a function defined for $x\\ge0$, with $f\\prime(x)=\\frac{kx}{\\sqrt{x+4}(\\sqrt{x+4}+5)^2}$, where $k$ is a positive constant. The line $5x-12y+132=0$ is tangent to the curve $y=f(x)$ at the point $A$. Let $B$ be the point $(0,21)$. It is given that $AB=13$.\nFind $k$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "利用 (a) 的結果，求 $f(x)$。",
+          "questionTextEn": "Using the result of (a), find $f(x)$.",
+          "totalMarks": 5
+        }
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "section": "B",
+      "categoryZh": "正態分佈",
+      "categoryEn": "Normal distribution",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 11,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "某批音叉的振動頻率 $F$（以 Hz 為單位）依循一平均值為 $460$ 及標準差為 $\\sigma$ 的正態分佈。音叉按下表分類。\n$\\begin{array}{c|ccc}\\text{振動頻率 }F\\ (\\mathrm{Hz})&F<434&434\\le F<486&F\\ge486\\\\\\hline\\text{類別}&\\text{低頻}&\\text{中頻}&\\text{高頻}\\end{array}$\n已知該批音叉中 $48.44\\%$ 為中頻音叉。假設隨機選取的各音叉的分類結果互相獨立。本題以題給百分比作計算。\n求 $\\sigma$ 的估計值及一個隨機選取的音叉為高頻音叉的概率。",
+          "questionTextEn": "The vibration frequency $F$ (in Hz) of tuning forks in a large batch follows a normal distribution with mean $460$ and standard deviation $\\sigma$. The tuning forks are classified according to the following table.\n$\\begin{array}{c|ccc}\\text{Frequency }F\\ (\\mathrm{Hz})&F<434&434\\le F<486&F\\ge486\\\\\\hline\\text{Class}&\\text{Low}&\\text{Medium}&\\text{High}\\end{array}$\nIt is given that $48.44\\%$ of the tuning forks in the batch are medium-frequency tuning forks. Assume that the classifications of randomly selected tuning forks are independent. In this question, use the given percentage in calculations.\nFind an estimate of $\\sigma$ and the probability that a randomly selected tuning fork is a high-frequency tuning fork.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "從該批音叉中逐個隨機選取及檢查音叉。利用 (a) 的結果，求第 $7$ 個被檢查的音叉為第 $3$ 個高頻音叉，且首 $6$ 個被檢查的音叉中恰有 $2$ 個低頻音叉的概率。",
+          "questionTextEn": "Tuning forks are randomly selected and examined one at a time. Using the result of (a), find the probability that the $7$th tuning fork examined is the $3$rd high-frequency tuning fork and that exactly $2$ of the first $6$ examined are low-frequency tuning forks.",
+          "totalMarks": 3
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "求該 $9$ 個音叉中恰有 $3$ 個高頻音叉及 $2$ 個低頻音叉的概率。",
+          "questionTextEn": "Find the probability that exactly $3$ of the $9$ tuning forks are high-frequency and exactly $2$ are low-frequency.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "已知該 $9$ 個音叉中至少有一個高頻音叉及至少有一個低頻音叉。利用 (c)(i) 的結果，求該 $9$ 個音叉中恰有 $3$ 個高頻音叉及 $2$ 個低頻音叉的概率。",
+          "questionTextEn": "Given that among the $9$ tuning forks there is at least one high-frequency tuning fork and at least one low-frequency tuning fork, using the result of (c)(i), find the probability that exactly $3$ are high-frequency and exactly $2$ are low-frequency.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "section": "B",
+      "categoryZh": "泊松分佈",
+      "categoryEn": "Poisson distribution",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 14,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "在某自然保護區的一條觀測線，研究員記錄飛越觀測線的兩類蝴蝶 $A$ 及 $B$ 的數目。每 $15$ 分鐘飛越觀測線的 $A$ 類及 $B$ 類蝴蝶數目分別依循平均值為 $1.6$ 及 $2.7$ 的泊松分佈。假設兩類蝴蝶的數目互相獨立，各個互不重疊的時段的記錄亦互相獨立，而兩類蝴蝶的平均出現速率各自維持不變。\n求在某 $15$ 分鐘內，至多有一隻 $A$ 類蝴蝶飛越觀測線的概率。",
+          "questionTextEn": "At an observation line in a nature reserve, a researcher records the numbers of butterflies of types $A$ and $B$ crossing the line. The numbers of type $A$ and type $B$ butterflies crossing the line in each $15$-minute period follow Poisson distributions with means $1.6$ and $2.7$ respectively. Assume that the counts for the two types are independent, that records for disjoint time intervals are independent, and that the mean crossing rates for the two types remain constant.\nFind the probability that at most one type $A$ butterfly crosses the observation line in a particular $15$-minute period.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "求在某 $75$ 分鐘內，恰有 $11$ 隻 $B$ 類蝴蝶飛越觀測線的概率。",
+          "questionTextEn": "Find the probability that exactly $11$ type $B$ butterflies cross the observation line in a particular $75$-minute period.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "求在某 $15$ 分鐘內，恰有 $4$ 隻蝴蝶飛越觀測線的概率。",
+          "questionTextEn": "Find the probability that exactly $4$ butterflies cross the observation line in a particular $15$-minute period.",
+          "totalMarks": 3
+        },
+        {
+          "label": "d",
+          "questionTextZh": "已知在某 $15$ 分鐘內恰有 $4$ 隻蝴蝶飛越觀測線。利用 (c) 的結果，求其中至多有一隻為 $A$ 類蝴蝶的概率。",
+          "questionTextEn": "Given that exactly $4$ butterflies cross the observation line in a particular $15$-minute period, using the result of (c), find the probability that at most one of them is of type $A$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "e",
+          "questionTextZh": "已知在某 $15$ 分鐘內，飛越觀測線的蝴蝶總數不多於 $4$，且 $A$ 類蝴蝶不多於一隻。利用 (a)、(c) 及 (d) 的結果，求在該時段內恰有 $4$ 隻蝴蝶飛越觀測線的概率。",
+          "questionTextEn": "Given that in a particular $15$-minute period the total number of butterflies crossing the observation line does not exceed $4$ and at most one is of type $A$, using the results of (a), (c) and (d), find the probability that exactly $4$ butterflies cross the observation line in that period.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 11,
+      "section": "B",
+      "categoryZh": "梯形法則",
+      "categoryEn": "Trapezoidal rule",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 11,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一塊展覽用的裝飾板的底邊為水平線段。沿底邊取水平坐標 $x$（以 cm 為單位），裝飾板在該坐標處的高度為 $f(x)$ cm，其中 $f(x)=\\sqrt{x+13}+\\frac7{\\sqrt{x+13}}$，$12\\le x\\le36$。\n求 $f\\prime(x)$ 及 $f\\prime\\prime(x)$。",
+          "questionTextEn": "A decorative exhibition panel has a horizontal base. Let $x$ (in cm) be the horizontal coordinate along the base. The height of the panel at that coordinate is $f(x)$ cm, where $f(x)=\\sqrt{x+13}+\\frac7{\\sqrt{x+13}}$, $12\\le x\\le36$.\nFind $f\\prime(x)$ and $f\\prime\\prime(x)$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "利用梯形法則，將區間 $[12,22]$ 分成 $5$ 個相等的子區間，求 $J$ 的估計值。",
+          "questionTextEn": "Using the trapezoidal rule with $5$ equal subintervals of $[12,22]$, find an estimate of $J$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "利用 (b)(i) 的結果，求 $K$ 的估計值。",
+          "questionTextEn": "Using the result of (b)(i), find an estimate of $K$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "某人宣稱裝飾板在 $12\\le x\\le22$ 的平均高度不超過其在 $22\\le x\\le36$ 的平均高度的 $89\\%$。你是否同意？利用 (a) 及 (b)(i)、(ii) 的結果解釋你的答案，而不另行計算定積分。",
+          "questionTextEn": "Someone claims that the average height of the panel over $12\\le x\\le22$ does not exceed $89\\%$ of its average height over $22\\le x\\le36$. Do you agree? Explain your answer using the results of (a), (b)(i) and (ii), without further evaluation of definite integrals.",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 12,
+      "section": "B",
+      "categoryZh": "導數的應用",
+      "categoryEn": "Applications of differentiation",
+      "difficultyGrade": 4.5,
+      "figureSpecId": null,
+      "totalMarks": 14,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "在一項蠟燭製作示範中，液態蠟被注入一個容器。設 $t$ 為注入開始後所經過的分鐘數，而 $V$ dm$^3$ 為容器內液態蠟的體積。假設沒有液態蠟流出，且體積的變率滿足 $\\frac{dV}{dt}=\\frac{23e^{\\frac t5}(19-e^{\\frac t5})(e^{\\frac t5}+9)}{(e^{\\frac t5}+13)^3}$，其中 $0\\le t\\le14$。當 $t=0$ 時，$V=\\frac{17}{4}$。設 $T$ 為在該段時間內 $\\frac{dV}{dt}$ 取得最大值時的 $t$ 值。\n求 $T$ 的真確值。",
+          "questionTextEn": "In a candle-making demonstration, liquid wax is poured into a container. Let $t$ be the number of minutes elapsed since pouring began, and let $V$ dm$^3$ be the volume of liquid wax in the container. Assume no liquid wax flows out and its volume satisfies $\\frac{dV}{dt}=\\frac{23e^{\\frac t5}(19-e^{\\frac t5})(e^{\\frac t5}+9)}{(e^{\\frac t5}+13)^3}$, where $0\\le t\\le14$. When $t=0$, $V=\\frac{17}{4}$. Let $T$ be the value of $t$ at which $\\frac{dV}{dt}$ attains its maximum during this period.\nFind the exact value of $T$.",
+          "totalMarks": 4
+        },
+        {
+          "label": "b",
+          "questionTextZh": "利用 (a) 的結果，計算當 $t=T$ 時 $V$ 的真確值。",
+          "questionTextEn": "Using the result of (a), evaluate the exact value of $V$ when $t=T$.",
+          "totalMarks": 5
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "求常數 $Q$ 的值，使得 $\\frac{dV}{dt}=Qh^2\\frac{dh}{dt}$。",
+          "questionTextEn": "Find the value of the constant $Q$ such that $\\frac{dV}{dt}=Qh^2\\frac{dh}{dt}$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "利用 (a)、(b) 及 (c)(i) 的結果，求當 $t=T$ 時，容器與液態蠟接觸的內曲面面積的變率。",
+          "questionTextEn": "Using the results of (a), (b) and (c)(i), find the rate of change of the area of the inner curved surface of the container in contact with the liquid wax when $t=T$.",
+          "totalMarks": 2
+        }
+      ]
+    }
+  ]
+}

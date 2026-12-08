@@ -1,0 +1,357 @@
+{
+  "paperTitleZh": "生物 全新模擬卷 — 卷一乙部",
+  "paperTitle": "Biology Mock — Paper 1 Section B",
+  "durationMinutes": 150,
+  "totalMarks": 84,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "B",
+      "categoryZh": "營養和消化",
+      "categoryEn": "Nutrition and Digestion",
+      "difficultyGrade": "中難",
+      "figureSpecId": "B4-P1BQ1",
+      "totalMarks": 5,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "圖中以側面顯示一排牙齒。學生以模型比較兩份質量相同、表面乾燥的澱粉薄餅。一份磨碎，另一份只切成數大片。兩份各加入等量新鮮唾液，在相同溫度下停留相同的短時間。\n\n兩份薄餅的總外露面積（大片／磨碎）分別為 24、72 cm²。加入活性唾液後的麥芽糖增量為 3.6、9.0 mg；以失活唾液代替時，兩者增量為 0.72、0.36 mg。其他條件相同。\n另以相同質量的薄餅作粗磨組。在相同條件下，總外露面積為 48 cm²；加入活性或失活唾液時，麥芽糖分別增加 6.48 或 0.72 mg。\n寫出 X 所示牙齒的類別。（1 分）",
+          "questionTextEn": "The diagram shows a row of teeth in side view. A model uses equal masses of dry starch cracker. One portion is ground finely and the other cut into a few large pieces. Equal amounts of fresh saliva are added and both are left for the same short time at the same temperature.\n\nExposed areas of large pieces and ground cracker are 24 and 72 cm². Maltose gains with active saliva are 3.6 and 9.0 mg; corresponding gains with inactivated saliva are 0.72 and 0.36 mg. Other conditions are matched.\nA third preparation uses the same mass of coarsely ground cracker under the same conditions. Its total exposed area is 48 cm². Maltose gains with active and inactivated saliva are 6.48 and 0.72 mg respectively.\nName the type of tooth labelled X. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b",
+          "questionTextZh": "計算大片、粗磨及磨碎三組中，每單位外露面積可歸因於活性唾液的額外麥芽糖增量。用三個結果解釋研磨如何影響酶促產物總量及每單位面積的酶作用。（4 分）",
+          "questionTextEn": "For large pieces, coarse grinding and fine grinding, calculate the extra maltose attributable to active saliva per unit of exposed area. Use all three results to explain the effects of grinding on total enzyme-attributable product and on enzyme action per unit area. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "section": "B",
+      "categoryZh": "協調和反應",
+      "categoryEn": "Coordination and Response",
+      "difficultyGrade": "中難",
+      "figureSpecId": "B4-P1BQ2",
+      "totalMarks": 5,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "圖中同一人交替看清遠處招牌及近處時刻表。環境光度固定。示意圖顯示看招牌時晶體旁的構造 X；連接晶體和 X 的纖維完好。\n\n一個受傷眼的模型只能在晶體弧度不變時看清遠物。測試只考慮睫狀肌不收縮、懸韌帶不鬆弛、晶體彈性下降三個單一原因。改看近物時，X 的環直徑減小，纖維張力亦下降，但晶體弧度沒有增加。\n寫出 X 所示肌肉的名稱。（1 分）",
+          "questionTextEn": "A person alternately focuses on a distant sign and a nearby timetable in constant light. The figure shows structure X beside the lens during distance vision. The fibres joining X to the lens are intact.\n\nAn injured-eye model retains distance focus but cannot accommodate. Consider a single defect in contraction of the ciliary muscle, relaxation of the ligaments or elasticity of the lens. On near viewing, the ring at X narrows and fibre tension falls, but lens curvature does not increase.\nName the muscle at X. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "寫出 X 的活動變化。（1 分）",
+          "questionTextEn": "State how the activity of X changes. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "用兩項觀察解釋為何三個候選原因中有兩個可排除。（2 分）",
+          "questionTextEn": "Use two observations to eliminate two candidate causes. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "利用 (b) 的排除結果，指出功能受損的構造及其異常反應。（1 分）",
+          "questionTextEn": "Using the exclusions in (b), identify the faulty structure and its abnormal response. (1 mark)",
+          "totalMarks": 1
+        }
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "section": "B",
+      "categoryZh": "物質轉運",
+      "categoryEn": "Transport",
+      "difficultyGrade": "中難",
+      "figureSpecId": "B4-P1BQ3",
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "在下肢靜脈的模型中，袋狀瓣膜將可擠壓的管段和上、下兩段管分隔，管內充滿液體。圖顯示擠壓中央管段前後的壓力，相鄰上段維持 $9$ 個壓力單位，下段維持 $12$ 個壓力單位。模型的正常淨流向為向上。\n\n| 中央管段 | 壓力（隨意單位） |\n| --- | --- |\n| 擠壓前 | $10$ |\n| 最高點 | $17$ |\n| 放鬆後最低點 | $6$ |\n\n另一次較弱的擠壓把中央壓力升至 11 個壓力單位；放鬆時降至 6。上段仍為 9，下段仍為 12。流量計錄得上段每循環前向 2.40 mL，回流 0.65 mL；原強擠壓時為前向 3.10 mL、回流 1.55 mL。這兩次流量測試均使用有裂縫的上瓣。\n比較中央管段與上段的壓力。（1 分）",
+          "questionTextEn": "In a leg-vein model, pocket valves separate a compressible central segment from the upper and lower segments of a liquid-filled tube. The graph shows pressure in the central segment during compression and release. Adjacent upper and lower segments remain at $9$ and $12$ pressure units respectively. Normal net flow in the model is upwards.\n\n| Central segment | Pressure (arbitrary units) |\n| --- | --- |\n| Before compression | $10$ |\n| Peak | $17$ |\n| Minimum after release | $6$ |\n\nA weaker compression raises central pressure to 11 units, falling to 6 on release. Upper and lower pressures remain 9 and 12. An upper flow meter measures forward and backward volumes of 2.40 and 0.65 mL per weak cycle; the original stronger compression gives 3.10 and 1.55 mL. Both flow measurements use a leaky upper valve.\nCompare central and upper pressures. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "利用 (a)(i)，解釋上瓣及液流在該時刻的情況。（2 分）",
+          "questionTextEn": "Using (a)(i), explain the state of the upper valve and flow at that instant. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "比較兩種擠壓。預測弱擠壓峰值時上瓣的狀態，解釋放鬆後裂縫造成的流動，再以每循環淨輸送量判斷較強擠壓是否較有效。（4 分）",
+          "questionTextEn": "Compare the two compressions. Predict the upper valve state at the weak peak, explain flow through the tear during release, and decide from net delivery per cycle whether the stronger compression is more effective. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "section": "B",
+      "categoryZh": "呼吸作用",
+      "categoryEn": "Respiration",
+      "difficultyGrade": "難",
+      "figureSpecId": "B4-P1BQ4",
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "研究員在黑暗中比較萌發油料種子早、晚兩期的需氧呼吸。每組按相同乾重比較，同時量度耗氧及釋出二氧化碳的體積，已扣除空儀器的變化。每組均有氧氣充足。下表為相同時間內的平均值。若只分解脂質，兩氣體的體積比（二氧化碳／氧）約為 $0.70$，只分解碳水化合物則約為 $1.00$。第三種可能受質為蛋白質。分類模型以 0.70、0.80、1.00 分別代表純脂質、蛋白質、碳水化合物的端點；混合比值是以各受質耗氧量加權的平均，沒有其他受質。\n\n| 階段 | 耗氧體積（mL） | 釋出二氧化碳體積（mL） |\n| --- | --- | --- |\n| 早期 | $8.40$ | $6.05$ |\n| 晚期 | $7.50$ | $7.20$ |\n求晚期的二氧化碳釋出體積與耗氧體積之比。（1 分）",
+          "questionTextEn": "Researchers compare aerobic respiration of germinating oilseeds early and late in germination in darkness. Equal dry masses are compared with adequate oxygen. Oxygen consumption and carbon dioxide release are measured over equal intervals and corrected for empty apparatus. The table gives means. Carbon dioxide volume divided by oxygen volume is about $0.70$ for lipid alone and $1.00$ for carbohydrate alone. Protein is a third possible substrate. For classification take 0.70, 0.80 and 1.00 as the pure lipid, protein and carbohydrate endpoints. Mixtures give oxygen-use-weighted means; no other substrates contribute.\n\n| Stage | Oxygen consumed (mL) | Carbon dioxide released (mL) |\n| --- | --- | --- |\n| Early | $8.40$ | $6.05$ |\n| Late | $7.50$ | $7.20$ |\nCalculate the late-stage ratio of carbon dioxide released to oxygen consumed. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b",
+          "questionTextZh": "將兩階段數值放在三個參考端點之間。分別判斷哪種受質必定有貢獻，再以一個不含脂質的晚期混合例子評價「晚期仍必定使用脂質」。（4 分）",
+          "questionTextEn": "Place each stage among the three endpoints. Identify a necessary substrate in each stage, then use one lipid-free late-stage mixture to evaluate the claim that lipid use must persist. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "c",
+          "questionTextZh": "提出一項獨立於氣體量度的數據，以檢驗兩階段使用脂質的推論。（1 分）",
+          "questionTextEn": "Suggest one measurement independent of gas volumes to test the proposed change in lipid use. (1 mark)",
+          "totalMarks": 1
+        }
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "section": "B",
+      "categoryZh": "細胞",
+      "categoryEn": "Cells",
+      "difficultyGrade": "中難",
+      "figureSpecId": "B4-P1BQ5",
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "學生將有色花瓣表皮浸入高濃度蔗糖溶液，讓細胞膜與細胞壁分離。其後改用蒸餾水，按相同時間間隔拍攝同一視野。右表列出三張打亂次序的影像中，細胞膜與細胞壁分離的活細胞數目。觀察期間沒有細胞死亡。\n\n| 影像 | 分離細胞數 | 細胞總數 |\n| --- | --- | --- |\n| U | $9$ | $25$ |\n| V | $21$ | $25$ |\n| W | $3$ | $25$ |\n\n同一視野另有一張影像 T。下列每格為 T 中一個活細胞，● 表示仍分離，○ 表示未分離。\n●○●●○\n○●●○●\n●●○●○\n●○●○●\n○●●●○\n解釋花瓣表皮在濃蔗糖溶液中出現膜壁分離的原因。（2 分）",
+          "questionTextEn": "Students place pigmented petal epidermis in concentrated sucrose until the cell membrane pulls away from the wall. They replace the solution with distilled water and image the same field at equal intervals. A table gives the numbers of living cells showing separation in three unordered images. No cells die during observation.\n\n| Image | Cells showing separation | Total cells |\n| --- | --- | --- |\n| U | $9$ | $25$ |\n| V | $21$ | $25$ |\n| W | $3$ | $25$ |\n\nAn additional image T records the same field. Each symbol represents one living cell; ● denotes separation and ○ no separation.\n●○●●○\n○●●○●\n●●○●○\n●○●○●\n○●●●○\nExplain membrane separation from the wall in concentrated sucrose. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "提出記錄同一視野較每次選取新視野優勝的一個原因。（1 分）",
+          "questionTextEn": "Suggest one advantage of recording the same field throughout. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "按換水後最早至最遲排列四幅影像。（1 分）",
+          "questionTextEn": "Arrange all four images in order after water replacement. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "利用 (c)(i)，求 T 的未分離細胞百分率及它與最早影像相比的百分點增幅。（2 分）",
+          "questionTextEn": "Using (c)(i), calculate the percentage without separation in T and its percentage-point rise relative to the earliest image. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "section": "B",
+      "categoryZh": "健康與疾病",
+      "categoryEn": "Health and Diseases",
+      "difficultyGrade": "難",
+      "figureSpecId": "B4-P1BQ6",
+      "totalMarks": 11,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "某家族有人在小傷口出血較久。研究員比較兩人的血小板。血小板表面的蛋白質 R 可結合血管受損處露出的物質，令血小板黏附。所有測試均用相同數目的血小板及相同表面。兩人的血小板亦分別在互換血漿後重新測試。表中列出結果、R 的一小段 mRNA 和相關密碼子；該段為 R 的結合區，兩者只在所示位置有序列差異。\n\n| 血小板來源 | 每個血小板的表面 R 分子數 | 原有血漿中黏附率（%） | 互換血漿後黏附率（%） | mRNA |\n| --- | --- | --- | --- | --- |\n| J | $395$ | $76$ | $73$ | UCU GAU CCA |\n| K | $402$ | $18$ | $20$ | UCU GUU CCA |\n\nUCU：絲氨酸（Ser）；GAU：天冬氨酸（Asp）；GUU：纈氨酸（Val）；CCA：脯氨酸（Pro）。\n\n另有天然變異 L，其 R 結合區 mRNA 為 UCU GUU CCG；CCG 也指定脯氨酸。除所示片段外 L 與 K 的 R 序列相同。L 的表面 R 數目與 K 相若，L 的黏附率尚未量度。\n解釋為何 K 即使血小板數目正常，受小傷後也可能出血較久。說明互換結果如何幫助判斷問題的來源。（4 分）",
+          "questionTextEn": "Some members of a family bleed for longer from small cuts. Platelet surface protein R binds material exposed at damaged vessel walls, allowing platelets to adhere. Equal numbers of platelets from two people are tested on identical surfaces. Tests are repeated with the two plasma samples exchanged. The table gives results, a short mRNA segment for the binding region of R and a codon key. The two R sequences differ only in the segment shown.\n\n| Platelet source | Surface R molecules per platelet | Adhering in own plasma (%) | Adhering in exchanged plasma (%) | mRNA |\n| --- | --- | --- | --- | --- |\n| J | $395$ | $76$ | $73$ | UCU GAU CCA |\n| K | $402$ | $18$ | $20$ | UCU GUU CCA |\n\nUCU: serine (Ser), GAU: aspartic acid (Asp), GUU: valine (Val), CCA: proline (Pro).\n\nA naturally occurring variant L has binding-region mRNA UCU GUU CCG; CCG also codes for proline. The R sequences of L and K are otherwise identical. Surface R abundance is similar in K and L; L adhesion has not been measured.\nExplain why K might bleed longer from a small cut even with a normal platelet count. Explain how the plasma-exchange results help localise the problem. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b",
+          "questionTextZh": "提出一項在兩人之間也應保持相同的沖洗條件。（1 分）",
+          "questionTextEn": "Suggest one washing condition that should also be matched. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "分別寫出 J、K 所示片段指定的氨基酸序列。（2 分）",
+          "questionTextEn": "Write the amino acid sequences encoded by the segments for J and K. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "利用 (c)(i)，分開評估 J→K 及 K→L 兩個鹼基改變。若只有結合區氨基酸改變才影響黏附，預測 L 的表現；提出可分辨單個 R 的結合能力與表面 R 數量的量度。（4 分）",
+          "questionTextEn": "Using (c)(i), evaluate the J-to-K and K-to-L changes separately. Predict L adhesion if only changes to binding-region amino acids affect adhesion. Give a measurement distinguishing per-molecule binding from surface abundance. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "section": "B",
+      "categoryZh": "植物",
+      "categoryEn": "Plants",
+      "difficultyGrade": "中難",
+      "figureSpecId": "B4-P1BQ7",
+      "totalMarks": 9,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港一所學校的天台苗圃試驗疏孔風障，探討它能否減少新移植幼苗因失水而萎蔫。把相似幼苗隨機分到多個設有風障或空框的苗床，灌溉量相同。表列同日下午各苗床的平均讀數。風障也稍微遮光。\n\n| 苗床 | 風速（m s⁻¹） | 相對光強（%） | 萎蔫率（%） |\n| --- | --- | --- | --- |\n| 空框 | $3.6$ | $100$ | $42$ |\n| 風障 | $1.4$ | $82$ | $19$ |\n\n另設懸空遮光網，實測光強為空框的 82%，風速維持 3.6 m/s。校準資料顯示：其他條件不變，相對光強每降低 6 個百分點，預期萎蔫率降低 2 個百分點。新組實測萎蔫率為 28%。\n解釋風速如何影響新移植幼苗的葉片膨脹度。（3 分）",
+          "questionTextEn": "A Hong Kong school rooftop nursery tests porous windbreaks to reduce wilting of newly transplanted seedlings. Similar seedlings are allocated randomly to replicated beds with a windbreak or an empty frame. Irrigation is matched. The table gives afternoon means. Windbreaks also cast some shade.\n\n| Bed | Wind speed (m s⁻¹) | Relative light (%) | Wilted (%) |\n| --- | --- | --- | --- |\n| Empty frame | $3.6$ | $100$ | $42$ |\n| Windbreak | $1.4$ | $82$ | $19$ |\n\nAn overhead shade net gives 82% of the empty-frame light with wind remaining at 3.6 m/s. In a calibration holding other conditions fixed, a six-percentage-point fall in relative light lowers expected wilting by two percentage points. Observed wilting under the new net is 28%.\nExplain how wind speed can affect leaf turgor in newly transplanted seedlings. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "以校準關係計算單由光強下降所預測的遮光網組萎蔫率。（1 分）",
+          "questionTextEn": "Calculate the wilting percentage predicted for the shade-net group from the light change alone. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "利用 (b)(i)，指出遮光網未能與光強分開的一個微氣候因素。說明如何用量度及配對比較分辨其作用，並指出甚麼結果會支持你的解釋。（4 分）",
+          "questionTextEn": "Using (b)(i), identify a microclimate variable confounded with light by the net. Specify a measurement and matched comparison to isolate its effect, and a result supporting your explanation. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "c",
+          "questionTextZh": "為何應以苗床為單位比較重複結果？（1 分）",
+          "questionTextEn": "Why should replicate results be compared at bed level? (1 mark)",
+          "totalMarks": 1
+        }
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "section": "B",
+      "categoryZh": "光合作用",
+      "categoryEn": "Photosynthesis",
+      "difficultyGrade": "難",
+      "figureSpecId": "B4-P1BQ8",
+      "totalMarks": 9,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "溫室內比較同一品種葉片在上午與正午的狀況。表列葉面光強、氣孔平均寬度和淨碳吸收。另一組實驗使用正午取得的同類葉片，在固定溫度和光強下量度總光合作用。圖列出不同外界二氧化碳濃度下的結果。\n\n| 時段 | 光強（相對單位） | 平均氣孔寬度（µm） | 淨碳吸收（µmol m⁻² s⁻¹） |\n| --- | --- | --- | --- |\n| 上午 | $64$ | $5.8$ | $11.4$ |\n| 正午 | $91$ | $2.7$ | $8.1$ |\n\n| 二氧化碳濃度（ppm） | 總碳吸收（µmol m⁻² s⁻¹） |\n| --- | --- |\n| $200$ | $5.2$ |\n| $400$ | $9.1$ |\n| $600$ | $11.7$ |\n| $800$ | $12.4$ |\n\n研究員亦想估算 500 及 1000 ppm 的淨吸收。表中的總吸收只量至 800 ppm。作估算時，以相鄰數據的直線斜率代表各小段的變化。\n比較上午和正午的葉面光強及淨碳吸收。（2 分）",
+          "questionTextEn": "Leaves of the same variety are compared in a greenhouse in the morning and at noon. The table gives incident light, mean stomatal width and net carbon uptake. Other leaves collected at noon are used to measure gross photosynthesis at fixed light and temperature over a range of external carbon dioxide concentrations.\n\n| Period | Light (relative units) | Mean stomatal width (µm) | Net uptake (µmol m⁻² s⁻¹) |\n| --- | --- | --- | --- |\n| Morning | $64$ | $5.8$ | $11.4$ |\n| Noon | $91$ | $2.7$ | $8.1$ |\n\n| Carbon dioxide (ppm) | Gross uptake (µmol m⁻² s⁻¹) |\n| --- | --- |\n| $200$ | $5.2$ |\n| $400$ | $9.1$ |\n| $600$ | $11.7$ |\n| $800$ | $12.4$ |\n\nResearchers also want estimates at 500 and 1000 ppm. Gross uptake was measured only up to 800 ppm. For estimation, use the straight-line slope between neighbouring readings within each segment.\nCompare incident light and net carbon uptake between morning and noon. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "比較兩個時段的氣孔。（1 分）",
+          "questionTextEn": "Compare the stomata at the two times. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "利用 (b)(i)，提出正午淨碳吸收較低的原因。（1 分）",
+          "questionTextEn": "Using (b)(i), suggest a reason for the lower net uptake at noon. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "提出一項在固定光強及溫度下的比較，以直接檢驗 (b)(ii) 的氣體供應解釋。（2 分）",
+          "questionTextEn": "Suggest a comparison at fixed light and temperature to test directly the gas-supply explanation in (b)(ii). (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "分別按 400–600 ppm 的斜率估算 500 ppm 的淨吸收，以及按 600–800 ppm 的末段斜率延伸估算 1000 ppm 的淨吸收。（1 分）",
+          "questionTextEn": "Estimate net uptake at 500 ppm using the 400–600 ppm slope and at 1000 ppm by extending the 600–800 ppm slope. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "在原方格繪出四個原濃度的淨吸收曲線，另以不同符號標示 (i) 的兩個估值。說明哪一估值依賴範圍外假設，以及一個令該假設失效的生物學原因。（2 分）",
+          "questionTextEn": "Plot the four original net rates on the grid and distinguish the two estimates in (i) with a different symbol. Identify the estimate that depends on a beyond-range assumption and a biological reason it may fail. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "section": "B",
+      "categoryZh": "生態系",
+      "categoryEn": "Ecosystems",
+      "difficultyGrade": "中難",
+      "figureSpecId": "B4-P1BQ9",
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港郊野公園的教育徑旁有枯葉堆積。學生探討厚枯葉層是否主要藉遮光影響草本幼苗出土。把同批種子播於等量本地土壤，隨機分組。圖列四種裝置和每組出土結果；溫度、含水量及播種深度相同。數據是重複花盆的平均值。\n\n| 組別 | 覆蓋方式 | 土面相對光強（%） | 出土率（%） |\n| --- | --- | --- | --- |\n| K | 無覆蓋 | $100$ | $78$ |\n| L | 枯葉 | $18$ | $29$ |\n| M | 懸空遮光網 | $18$ | $64$ |\n| N | 接觸土面的透光軟網，穿越阻力近似枯葉 | $94$ | $42$ |\n\n第五組 P 不覆蓋土面，只加入經過濾的枯葉浸出液。K、L、M、N 所加水量相同；P 的光強為 K 的 100%，出土率為 70%。P 與 K 除有無浸出物外其他條件相同。\n用三個近似單因素比較估算遮光、阻力和浸出物各自的跌幅，再評價能否把三個跌幅相加來解釋 L。（4 分）",
+          "questionTextEn": "Leaf litter accumulates beside an education trail in a Hong Kong country park. Students test whether thick litter affects herb seedling emergence mainly through shading. Seeds from one batch are sown at the same depth in equal quantities of local soil in randomly allocated pots. Temperature and moisture are matched. Results are means from replicated pots.\n\n| Group | Cover | Relative light at soil surface (%) | Emergence (%) |\n| --- | --- | --- | --- |\n| K | No cover | $100$ | $78$ |\n| L | Leaf litter | $18$ | $29$ |\n| M | Raised shade mesh | $18$ | $64$ |\n| N | Transparent mesh touching soil, with penetration resistance similar to litter | $94$ | $42$ |\n\nA fifth treatment P leaves soil uncovered and adds filtered litter leachate. Water additions to K, L, M and N are volume-matched. P receives 100% of K light and gives 70% emergence. P and K differ only in the leachate solutes.\nUse three near-single-factor comparisons to estimate the declines due to shade, resistance and leachate, then assess whether their sum explains L. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b",
+          "questionTextZh": "提出一項能更直接測試光強與阻力會否互相影響的實驗設計。（2 分）",
+          "questionTextEn": "Suggest a design to test more directly whether light and resistance interact. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "如何檢查低出土率是否主要反映已萌發的幼苗未能穿過覆蓋層？（2 分）",
+          "questionTextEn": "How could the students check whether low emergence mainly reflects germinated seedlings failing to penetrate the cover? (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "section": "B",
+      "categoryZh": "營養和消化",
+      "categoryEn": "Nutrition and Digestion",
+      "difficultyGrade": "難",
+      "figureSpecId": "B4-P1BQ10",
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "兩種豆的儲存蛋白由同一基因的不同等位基因指定，氨基酸序列稍有不同。研究員從種子提取等質量的純蛋白 J、K，各分成保留原有形狀及預先展開兩組。隨後加入同量蛋白酶，在相同條件下反應。表列每克蛋白短時間內新釋出的小肽質量；另有已展開再容許重新摺疊的一組。無酶空白已扣除。\n\n| 蛋白 | 原有形狀（mg g⁻¹） | 展開（mg g⁻¹） | 容許重新摺疊（mg g⁻¹） |\n| --- | --- | --- | --- |\n| J | $18.2$ | $35.6$ | $17.9$ |\n| K | $8.7$ | $34.9$ | $9.0$ |\n\n重複量度之間的差通常不超過 $1.5$ mg g⁻¹。\n\n第三種豆蛋白 T 的原有形狀及展開後讀數為 13.2、35.3 mg/g。有人提出「任何蛋白重新摺疊後會保留其與 J 在原形組差距的相同比例」。先用已知的 J、K 校準此比例。\n第四種蛋白 U 的原有形狀及展開讀數分別為 15.6、35.0 mg/g。判斷模型時，以預測的復摺差 ±1.5 mg/g 作為可接受的重複量度範圍；所有差均以 J 減去比較蛋白表示。\n解釋為何不同等位基因可令保留原有形狀的蛋白在相同蛋白酶作用下釋出不同量的小肽。（3 分）",
+          "questionTextEn": "Two bean storage proteins encoded by different alleles of one gene have slightly different amino acid sequences. Equal masses of purified J and K are tested with their native shape retained or after unfolding. Equal amounts of protease are added under identical conditions. The table shows newly released small peptides per gram in a short interval after subtraction of enzyme-free blanks. A third preparation is unfolded and then allowed to refold.\n\n| Protein | Native (mg g⁻¹) | Unfolded (mg g⁻¹) | Allowed to refold (mg g⁻¹) |\n| --- | --- | --- | --- |\n| J | $18.2$ | $35.6$ | $17.9$ |\n| K | $8.7$ | $34.9$ | $9.0$ |\n\nReplicates typically differ by no more than $1.5$ mg g⁻¹.\n\nA third bean protein T gives 13.2 mg/g native and 35.3 mg/g unfolded. A proposed model says every protein retains the same fraction of its native gap from J after refolding. Calibrate that fraction from J and K.\nA fourth protein U gives 15.6 mg/g native and 35.0 mg/g unfolded. For this test use the predicted refolded gap ±1.5 mg/g as the accepted replicate band. All gaps are J minus the comparison protein.\nExplain how different alleles could lead native proteins to release different amounts of peptide with the same protease. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "哪種保留原有形狀的蛋白在本測試中較難消化？（1 分）",
+          "questionTextEn": "Which native protein is less readily digested here? (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "a(iii)",
+          "questionTextZh": "利用 J、K 的結果，預測 J–T 及 J–U 兩個重新摺疊後的讀數差，列出計算。就 T 或 U 舉出一個具體的復摺差實測結果，說明它為何會推翻將此規律套用到該蛋白的做法。（2 分）",
+          "questionTextEn": "Using J and K, predict both refolded gaps, J–T and J–U, showing your calculations. For either T or U, give one specific measured refolded gap and explain why it would falsify the extension to that protein. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "提出一條可用新實驗回答、關於烹調與這兩種豆蛋白消化的科學問題。（1 分）",
+          "questionTextEn": "Pose a scientific question about cooking and digestion of these proteins that a new experiment could answer. (1 mark)",
+          "totalMarks": 1
+        }
+      ]
+    },
+    {
+      "questionNumber": 11,
+      "section": "B",
+      "categoryZh": "生物多樣性和進化",
+      "categoryEn": "Biodiversity and Evolution",
+      "difficultyGrade": "難",
+      "figureSpecId": null,
+      "totalMarks": 11,
+      "parts": [
+        {
+          "label": "",
+          "questionTextZh": "考生須以短文形式回答以下題目。評分準則包括內容切題，鋪排合乎邏輯，以及表達清晰。\n一種一年生草本植物有重籽和輕籽個體。有人在向風坡採得的種子普遍較重，便斷言「強風令植株產生可遺傳的重籽特徵」。有些重籽比輕籽更常留在適合萌發的石縫。\n\n將兩來源的植物在同一環境繁殖兩代後，把每個家系的同胞隨機種於有風及避風區。在有風／避風區收穫的平均種子質量（mg）分別為：向風坡來源 5.4／4.8，背風坡來源 4.1／3.5。各組平均的不確定幅度均為 ±0.15 mg。其後石縫被沙覆蓋。在新環境每株重籽植物平均產 60 粒種子，每粒有 0.12 機會成為繁殖成株；輕籽植物的相應值為 110 粒及 0.09。假設交配機會及其他繁殖條件相同。\n根據共同環境試驗評價採集者對重籽遺傳成因的聲稱，再用沙覆蓋後的數據預測種群的改變，並界定預測成立的條件。（11 分）",
+          "questionTextEn": "You are required to present your answer to the following question in essay form. Criteria for marking will include relevant content, logical presentation and clarity of expression.\nAn annual herb has heavy-seeded and light-seeded individuals. Seeds collected on a windy slope are generally heavier. A collector claims that wind has induced a heritable heavy-seed trait. Some heavy seeds are more likely than light seeds to remain in crevices suitable for germination.\n\nAfter two generations in a common environment, siblings in each family are randomly assigned to windy or sheltered plots. Mean seed masses (mg) in windy/sheltered plots are 5.4/4.8 for windward-origin families and 4.1/3.5 for leeward-origin families; uncertainty on each mean is ±0.15 mg. Sand then covers the crevices. In the new habitat a heavy-seeded plant produces 60 seeds, each with a 0.12 chance of becoming a reproductive adult. Corresponding figures for light-seeded plants are 110 and 0.09. Assume equal mating opportunities and other reproductive conditions.\nEvaluate the collector’s causal claim from the common-environment trial. Predict the population response after sand deposition using the new data and state the conditions for that prediction. (11 marks)",
+          "totalMarks": 11
+        }
+      ]
+    }
+  ]
+}

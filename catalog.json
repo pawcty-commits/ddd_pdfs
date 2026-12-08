@@ -157,6 +157,58 @@
       "imageBaseUrl": "set261206/p2",
       "solutionUrl": "set261206/p2/answers_solutions_{lang}.pdf",
       "pdfUrl": "set261206/p2/paper_{lang}.pdf"
+    },
+    {
+      "id": "math_set_2_p1",
+      "title": "今日試卷",
+      "subject": "數學 (必修部分) / Mathematics (Compulsory)",
+      "type": "longQuestion",
+      "examDate": "2026-12-07",
+      "timedExam": true,
+      "source": "both",
+      "jsonPath": "math_set_2/p1/questions.json",
+      "imageBaseUrl": "math_set_2/p1",
+      "markingSchemeUrl": "math_set_2/p1/markingscheme_{lang}.pdf",
+      "pdfUrl": "math_set_2/p1/paper_{lang}.pdf"
+    },
+    {
+      "id": "math_set_2_p2",
+      "title": "今日試卷",
+      "subject": "數學 (必修部分) / Mathematics (Compulsory)",
+      "type": "mc",
+      "examDate": "2026-12-07",
+      "timedExam": true,
+      "source": "both",
+      "jsonPath": "math_set_2/p2/questions.json",
+      "imageBaseUrl": "math_set_2/p2",
+      "solutionUrl": "math_set_2/p2/answers_solutions_{lang}.pdf",
+      "pdfUrl": "math_set_2/p2/paper_{lang}.pdf"
+    },
+    {
+      "id": "math_set_3_p1",
+      "title": "今日試卷",
+      "subject": "數學 (必修部分) / Mathematics (Compulsory)",
+      "type": "longQuestion",
+      "examDate": "TO_BE_CONFIRMED",
+      "timedExam": true,
+      "source": "both",
+      "jsonPath": "math_set_3/p1/questions.json",
+      "imageBaseUrl": "math_set_3/p1",
+      "markingSchemeUrl": "math_set_3/p1/markingscheme_{lang}.pdf",
+      "pdfUrl": "math_set_3/p1/paper_{lang}.pdf"
+    },
+    {
+      "id": "math_set_3_p2",
+      "title": "今日試卷",
+      "subject": "數學 (必修部分) / Mathematics (Compulsory)",
+      "type": "mc",
+      "examDate": "TO_BE_CONFIRMED",
+      "timedExam": true,
+      "source": "both",
+      "jsonPath": "math_set_3/p2/questions.json",
+      "imageBaseUrl": "math_set_3/p2",
+      "solutionUrl": "math_set_3/p2/answers_solutions_{lang}.pdf",
+      "pdfUrl": "math_set_3/p2/paper_{lang}.pdf"
     }
   ]
 }

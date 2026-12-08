@@ -1,0 +1,1813 @@
+{
+  "subjectCode": "geog",
+  "paperNo": 1,
+  "year": "GEOG-SET-3",
+  "format": "2025",
+  "paperTitleZh": "地理 全新模擬卷 — 卷一",
+  "durationMinutes": 165,
+  "totalMarks": 86,
+  "sectionMarks": {
+    "A": 20,
+    "B": 18,
+    "C": 36,
+    "D": 12
+  },
+  "noticeZh": "非官方模擬練習 · 只供溫習之用",
+  "noticeEn": "Unofficial mock paper · for revision only",
+  "instructionsZh": "甲部每題選一個答案，每題一分。第 1 至 6 題參閱隨卷地形圖。\n除另有指示外，須清楚列出所有運算步驟。數值答案須為準確值或取三位有效數字。\n本卷示意圖未必按比例繪畫。",
+  "instructionsEn": "Select one answer for each question in Section A. Each question carries one mark. Use the accompanying topographic map for Questions 1 to 6.\nUnless otherwise specified, all working must be clearly shown. Unless otherwise specified, numerical answers should be either exact or correct to 3 significant figures.\nThe diagrams in this paper are not necessarily drawn to scale.",
+  "answerRule": "甲部及乙部各題均須作答。丙部選答兩題，丁部選答一題。",
+  "answerRuleEn": "Answer ALL questions in Sections A and B, any TWO questions in Section C and any ONE question in Section D.",
+  "mapSpec": {
+    "figureSpecId": "G3-MAP",
+    "nameZh": "雙弦灣",
+    "nameEn": "Twin Chord Bay",
+    "scale": 20000,
+    "contourInterval": 20,
+    "grid": {
+      "eastMin": 62,
+      "eastMax": 67,
+      "northMin": 81,
+      "northMax": 85
+    },
+    "points": {
+      "P": {
+        "ref": "625832",
+        "height": 40.0,
+        "labelZh": "西徑起點",
+        "labelEn": "West trailhead",
+        "kind": "spot"
+      },
+      "K": {
+        "ref": "635832",
+        "height": 80.0,
+        "labelZh": "轉角 K",
+        "labelEn": "Bend K",
+        "kind": "spot"
+      },
+      "L": {
+        "ref": "635838",
+        "height": 80.0,
+        "labelZh": "轉角 L",
+        "labelEn": "Bend L",
+        "kind": "spot"
+      },
+      "T": {
+        "ref": "640838",
+        "height": 120.0,
+        "labelZh": "脊頂測站",
+        "labelEn": "Crest station",
+        "kind": "trig"
+      },
+      "U": {
+        "ref": "630842",
+        "height": 60.0,
+        "labelZh": "西標柱",
+        "labelEn": "West post",
+        "kind": "spot"
+      },
+      "V": {
+        "ref": "650842",
+        "height": 60.0,
+        "labelZh": "東標柱",
+        "labelEn": "East post",
+        "kind": "spot"
+      },
+      "H": {
+        "ref": "640842",
+        "height": 120.0,
+        "labelZh": "脊頂高程點",
+        "labelEn": "Crest spot height",
+        "kind": "spot"
+      },
+      "F": {
+        "ref": "652835",
+        "height": 52.0,
+        "labelZh": "觀測點",
+        "labelEn": "Observation point",
+        "kind": "spot"
+      },
+      "M": {
+        "ref": "660841",
+        "height": 20.0,
+        "labelZh": "風車塔",
+        "labelEn": "Windmill tower",
+        "kind": "tower"
+      },
+      "J": {
+        "ref": "658827",
+        "height": 28.0,
+        "labelZh": "界標",
+        "labelEn": "Boundary marker",
+        "kind": "marker"
+      },
+      "D": {
+        "ref": "645818",
+        "height": 80.0,
+        "labelZh": "出發點",
+        "labelEn": "Start",
+        "kind": "spot"
+      },
+      "S": {
+        "ref": "662828",
+        "height": 12.0,
+        "labelZh": "貨倉",
+        "labelEn": "Depot",
+        "kind": "depot"
+      },
+      "stake655": {
+        "ref": "655814",
+        "height": 40.0,
+        "labelZh": "樣帶定位點",
+        "labelEn": "Transect construction point",
+        "kind": "constructionOnly"
+      },
+      "sample641": {
+        "ref": "641814",
+        "height": 112.0,
+        "labelZh": "樣帶定位點",
+        "labelEn": "Transect construction point",
+        "kind": "constructionOnly"
+      }
+    },
+    "routes": {
+      "R1": {
+        "via": [
+          "K",
+          "L",
+          "T"
+        ],
+        "descZh": "北折徑 K 至 T",
+        "descEn": "North-bend trail, K to T"
+      },
+      "R0": {
+        "via": [
+          "P",
+          "K",
+          "L",
+          "T"
+        ],
+        "descZh": "西徑全段",
+        "descEn": "Entire west trail"
+      }
+    },
+    "areas": {
+      "O": {
+        "descZh": "果園",
+        "descEn": "Orchard",
+        "polygon": [
+          "624811",
+          "632811",
+          "632816",
+          "624816"
+        ]
+      },
+      "G": {
+        "descZh": "牧場",
+        "descEn": "Pasture",
+        "polygon": [
+          "632811",
+          "643811",
+          "643816",
+          "632816"
+        ]
+      },
+      "W": {
+        "descZh": "林地",
+        "descEn": "Woodland",
+        "polygon": [
+          "643811",
+          "651811",
+          "651816",
+          "643816"
+        ]
+      },
+      "E": {
+        "descZh": "草地",
+        "descEn": "Grassland",
+        "polygon": [
+          "651811",
+          "662811",
+          "662816",
+          "651816"
+        ]
+      },
+      "B": {
+        "descZh": "魚塘",
+        "descEn": "Fish pond",
+        "polygon": [
+          "660829",
+          "663829",
+          "663831",
+          "660831"
+        ]
+      }
+    },
+    "coastline": [
+      "665810",
+      "665818",
+      "663822",
+      "665826",
+      "665850"
+    ],
+    "seaSide": "east",
+    "contours": [
+      {
+        "height": 20,
+        "index": false,
+        "coordinates": [
+          [
+            62.0,
+            81.0
+          ],
+          [
+            62.0,
+            81.8
+          ],
+          [
+            61.8,
+            82.2
+          ],
+          [
+            62.0,
+            82.6
+          ],
+          [
+            62.0,
+            85.0
+          ]
+        ]
+      },
+      {
+        "height": 40,
+        "index": false,
+        "coordinates": [
+          [
+            62.5,
+            81.0
+          ],
+          [
+            62.5,
+            81.8
+          ],
+          [
+            62.3,
+            82.2
+          ],
+          [
+            62.5,
+            82.6
+          ],
+          [
+            62.5,
+            85.0
+          ]
+        ]
+      },
+      {
+        "height": 60,
+        "index": false,
+        "coordinates": [
+          [
+            63.0,
+            81.0
+          ],
+          [
+            63.0,
+            81.8
+          ],
+          [
+            62.8,
+            82.2
+          ],
+          [
+            63.0,
+            82.6
+          ],
+          [
+            63.0,
+            85.0
+          ]
+        ]
+      },
+      {
+        "height": 80,
+        "index": false,
+        "coordinates": [
+          [
+            63.5,
+            81.0
+          ],
+          [
+            63.5,
+            81.8
+          ],
+          [
+            63.3,
+            82.2
+          ],
+          [
+            63.5,
+            82.6
+          ],
+          [
+            63.5,
+            85.0
+          ]
+        ]
+      },
+      {
+        "height": 100,
+        "index": true,
+        "coordinates": [
+          [
+            63.75,
+            81.0
+          ],
+          [
+            63.75,
+            81.8
+          ],
+          [
+            63.55,
+            82.2
+          ],
+          [
+            63.75,
+            82.6
+          ],
+          [
+            63.75,
+            85.0
+          ]
+        ]
+      },
+      {
+        "height": 100,
+        "index": true,
+        "coordinates": [
+          [
+            64.25,
+            81.0
+          ],
+          [
+            64.25,
+            81.8
+          ],
+          [
+            64.05,
+            82.2
+          ],
+          [
+            64.25,
+            82.6
+          ],
+          [
+            64.25,
+            85.0
+          ]
+        ]
+      },
+      {
+        "height": 80,
+        "index": false,
+        "coordinates": [
+          [
+            64.5,
+            81.0
+          ],
+          [
+            64.5,
+            81.8
+          ],
+          [
+            64.3,
+            82.2
+          ],
+          [
+            64.5,
+            82.6
+          ],
+          [
+            64.5,
+            85.0
+          ]
+        ]
+      },
+      {
+        "height": 60,
+        "index": false,
+        "coordinates": [
+          [
+            65.0,
+            81.0
+          ],
+          [
+            65.0,
+            81.8
+          ],
+          [
+            64.8,
+            82.2
+          ],
+          [
+            65.0,
+            82.6
+          ],
+          [
+            65.0,
+            85.0
+          ]
+        ]
+      },
+      {
+        "height": 40,
+        "index": false,
+        "coordinates": [
+          [
+            65.5,
+            81.0
+          ],
+          [
+            65.5,
+            81.8
+          ],
+          [
+            65.3,
+            82.2
+          ],
+          [
+            65.5,
+            82.6
+          ],
+          [
+            65.5,
+            85.0
+          ]
+        ]
+      },
+      {
+        "height": 20,
+        "index": false,
+        "coordinates": [
+          [
+            66.0,
+            81.0
+          ],
+          [
+            66.0,
+            81.8
+          ],
+          [
+            65.8,
+            82.2
+          ],
+          [
+            66.0,
+            82.6
+          ],
+          [
+            66.0,
+            85.0
+          ]
+        ]
+      }
+    ],
+    "roads": [
+      {
+        "labelZh": "環路南段",
+        "labelEn": "South road",
+        "via": [
+          "645818",
+          "650818",
+          "658818"
+        ]
+      },
+      {
+        "labelZh": "西橋道",
+        "labelEn": "West bridge road",
+        "via": [
+          "650818",
+          "650822",
+          "650828"
+        ]
+      },
+      {
+        "labelZh": "東橋道",
+        "labelEn": "East bridge road",
+        "via": [
+          "658818",
+          "658822",
+          "658828"
+        ]
+      },
+      {
+        "labelZh": "貨倉道",
+        "labelEn": "Depot road",
+        "via": [
+          "650828",
+          "658828",
+          "662828"
+        ]
+      }
+    ],
+    "bridges": {
+      "W": "650822",
+      "E": "658822"
+    },
+    "buildings": {
+      "old": [
+        "623829",
+        "625828",
+        "627829",
+        "629828",
+        "631833",
+        "633834"
+      ],
+      "added": [
+        "624827",
+        "628833",
+        "630834",
+        "632835",
+        "634834",
+        "636835"
+      ]
+    },
+    "streams": [
+      {
+        "labelZh": "弦溪",
+        "labelEn": "Chord Brook",
+        "via": [
+          "640822",
+          "645822",
+          "650822",
+          "658822",
+          "663822"
+        ]
+      },
+      {
+        "labelZh": "北支流",
+        "labelEn": "North tributary",
+        "via": [
+          "643826",
+          "646825",
+          "650822"
+        ]
+      }
+    ],
+    "legend": {
+      "old": [
+        "早期房屋",
+        "Earlier house",
+        "solid black square"
+      ],
+      "added": [
+        "其後增建的房屋",
+        "House added later",
+        "hollow square"
+      ],
+      "other": [
+        "其他空地",
+        "Other open land",
+        "white"
+      ],
+      "orchard": "regular dots",
+      "pasture": "short horizontal dashes",
+      "woodland": "tree symbols",
+      "grassland": "paired fine strokes",
+      "pond": "blue polygon"
+    },
+    "scaleBar": {
+      "value": 1,
+      "unit": "km",
+      "gridSquares": 1
+    },
+    "terrain": {
+      "description": "格網座標以 100 米為一單位。每一北行位置，把基準剖面平移下列東移量，按相鄰節點作線性內插。海岸以東為海。等高線按格網邊界裁切。",
+      "eastProfile": [
+        [
+          618,
+          12
+        ],
+        [
+          620,
+          20
+        ],
+        [
+          625,
+          40
+        ],
+        [
+          630,
+          60
+        ],
+        [
+          635,
+          80
+        ],
+        [
+          640,
+          120
+        ],
+        [
+          645,
+          80
+        ],
+        [
+          650,
+          60
+        ],
+        [
+          655,
+          40
+        ],
+        [
+          660,
+          20
+        ],
+        [
+          665,
+          0
+        ],
+        [
+          672,
+          -28
+        ]
+      ],
+      "eastShiftByNorth": [
+        [
+          810,
+          0
+        ],
+        [
+          818,
+          0
+        ],
+        [
+          822,
+          -2
+        ],
+        [
+          826,
+          0
+        ],
+        [
+          850,
+          0
+        ]
+      ]
+    },
+    "imageDescription": "【構圖】北在上，東行線 62–67、北行線 81–85，每格邊長 5 cm。東面為海，弦溪向東入海。圖外列雙語圖例、北箭嘴及一格長的比例尺條。【數據】按本物件繪製所有折線、多邊形、點、房屋及地形。20 m 等高距，100 m 線加粗及標高；山脊最高處以 T、H 標示 120 m。點位座標取符號中心。【標示】標 W、E 兩橋及道路轉角；道路沒有其他出口。標 P、K、L、T、U、V、H、F、M、J、D、S 及高程。沿北行 81.4 標各樣帶起點白色短刻度；不用字母標出樣方位置。果園、牧場、林地、草地、魚塘用相異圖紋。房屋按兩期用實心及空心方塊表示。圖例區與主圖分開，禁止在圖內另印圖號。 constructionOnly 為定位數據，不另畫符號或文字。格網按公里標示；縱橫比為 1:1。普通高程點與地物共址時，把地物符號放在點旁。 海岸線以東填淡藍色，河流繪為藍線，兩橋以橋符號跨河，西徑畫虛線。河流、道路及地物使用其雙語標籤。房屋圖例只指住宅，貨倉另設符號。",
+    "transectStakes": [
+      "636814",
+      "648814",
+      "655814",
+      "661814"
+    ]
+  },
+  "figureSpecs": [
+    {
+      "figureSpecId": "G3-P1Q2-mc",
+      "kind": "fieldsketch",
+      "titleZh": "圖 2　觀測點 F 的視野",
+      "titleEn": "Figure 2. View from F",
+      "imageDescription": "【構圖】窄幅線描，中央豎刻線穿過 M 風車塔的中軸，塔在低地，後方為海面；左下方標 F 為觀測點。中央刻線代表視野中線，無羅盤刻度。【數據】F 與 M 的位置取自地形圖。【標示】F、M；不畫轉向箭嘴。"
+    },
+    {
+      "figureSpecId": "G3-P1Q6-mc",
+      "kind": "diagram",
+      "titleZh": "圖 6　樣帶記錄",
+      "titleEn": "Figure 6. Transect record",
+      "imageDescription": "【構圖】從起點 0 向行進方向繪水平距離軸，三個獨立的樣方符號置於軸上方；樣方之間留白。【數據】距起點 200、800、1400 m 依次為草地、林地、牧場。刻度等距，單位 m。【標示】只用數字、m 及地形圖的三種圖紋，圖外另列中英圖例。"
+    },
+    {
+      "figureSpecId": "G3-P1Q7-mc",
+      "kind": "cross-section",
+      "titleZh": "圖 7　斷層兩側的岩層",
+      "titleEn": "Figure 7. Rock layers across a fault",
+      "imageDescription": "【構圖】正西至正東的垂直剖面，同一薄灰層被一條向東傾斜的斷層切開。地表水平，灰層兩段均水平；無移動箭嘴。【數據】剖面地表海拔 160 m。灰層中線在斷層西側海拔 96 m、東側 72 m；斷層面自地表向東下傾 60°。【標示】W、E，兩端各設同一海拔軸（m），以不同紋理區分灰層與圍岩；灰層頂底與斷層面精確相交。"
+    },
+    {
+      "figureSpecId": "G3-P1Q9-mc",
+      "kind": "graph",
+      "titleZh": "圖 9　兩條支流的流量",
+      "titleEn": "Figure 9. Discharge of two tributaries",
+      "imageDescription": "【構圖】同軸折線，實線 P、虛線 Q，逐時標點。【數據】t（h）=0,1,2,3,4,5,6；P（m³/s）=4,10,18,12,6,4,4；Q（m³/s）=4,4,8,14,16,8,4。兩軸從零起，縱軸刻度 2，標 0 至 20。【標示】t (h)、Qᵥ (m³/s)、P、Q。"
+    },
+    {
+      "figureSpecId": "G3-P1Q10-mc",
+      "kind": "diagram",
+      "titleZh": "圖 10　分洪區的入流與出流",
+      "titleEn": "Figure 10. Inflow and outflow at a flood storage basin",
+      "imageDescription": "【構圖】單一河道，上游 U、分流閘 G、下游匯流點 D；離線蓄洪區由 G 入水，經另一出口在 D 回流，主河道亦通往 D。【數據】圖上以兩欄 X、Y 表示相連的兩個 1 h 時段。U：70、40；G 入蓄洪區：22、0；蓄洪區出口：0、12，單位 m³/s，各時段內均保持不變。【標示】U、G、D、X、Y、m³/s；用箭嘴區分流向，不寫 D 的流量。"
+    },
+    {
+      "figureSpecId": "G3-P1Q13-mc",
+      "kind": "table",
+      "titleZh": "表 13　兩個固定區域的人口",
+      "titleEn": "Table 13. Population of two fixed areas",
+      "tableData": {
+        "columnsZh": [
+          "區域",
+          "期初人口",
+          "期末人口"
+        ],
+        "columnsEn": [
+          "Area",
+          "Population at start",
+          "Population at end"
+        ],
+        "rows": [
+          {
+            "cellsZh": [
+              "舊市界內",
+              "72000",
+              "73800"
+            ],
+            "cellsEn": [
+              "Within old city boundary",
+              "72000",
+              "73800"
+            ]
+          },
+          {
+            "cellsZh": [
+              "併入地帶",
+              "9000",
+              "10800"
+            ],
+            "cellsEn": [
+              "Annexed belt",
+              "9000",
+              "10800"
+            ]
+          }
+        ]
+      },
+      "imageDescription": "【構圖】三欄人口表，表頭分別為區域、期初人口、期末人口；欄名和區域名稱按 tableData 並列中英文字，人口以人為單位。【數據】舊市界內一列依次為 72000、73800；併入地帶一列依次為 9000、10800。【標示】數字在同一欄內右對齊；表題由卷面列出，表內不列計算結果。"
+    },
+    {
+      "figureSpecId": "G3-P1Q15-mc",
+      "kind": "sketchmap",
+      "titleZh": "圖 15　三個糧食供應區",
+      "titleEn": "Figure 15. Three food supply zones",
+      "imageDescription": "【構圖】三個毗連區域 K、L、M；K—L—M 有雙向道路，K 與 M 之間沒有直路。【數據】區內寫當日可供應量／當日需求量（t）：K 46/30、L 18/24、M 12/20。路段旁寫每日雙向合計運量上限（t）：K—L 14，L—M 6。【標示】K、L、M，圖例以雙語說明兩類數值；不標運輸方案。"
+    },
+    {
+      "figureSpecId": "G3-P1Q17-mc",
+      "kind": "diagram",
+      "titleZh": "圖 17　林隙中的幼苗試驗",
+      "titleEn": "Figure 17. Seedling trial in a canopy gap",
+      "imageDescription": "【構圖】同一林隙中畫兩個相鄰苗床 A、B；A 上方空曠，B 上方裝透雨遮光網。每床相同幼苗圖示，圖示數目不代表樣本數。【數據】林隙萌生種每床 30 株；A、B 的光量相對林冠上方分別為 68%、14%，六週後存活分別為 24、12 株。【標示】A、B、%、數值、雙語圖例；不畫原因箭嘴。"
+    },
+    {
+      "figureSpecId": "G3-P1Q20-mc",
+      "kind": "graph",
+      "titleZh": "圖 20　兩個冰雪地表的輻射",
+      "titleEn": "Figure 20. Radiation over two snow and ice surfaces",
+      "imageDescription": "【構圖】在兩個地表 P、Q 各畫一對直柱，分別表示入射及反射短波輻射，同一縱軸由 0 至 500 W/m²，每格 50。【數據】P 入射 400、反射 240；Q 入射 300、反射 90。柱頂印精確數字。【標示】P、Q、W/m²，以實心／斜紋配雙語圖例，無吸收量柱。"
+    }
+  ],
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "B",
+      "topicCode": "FW",
+      "crossTopics": [
+        "FA"
+      ],
+      "marks": 18,
+      "stemZh": "新界虛構的禾紋圃種植芥蘭。圖 1a 顯示苗圃的滴灌系統。六條滴灌支管長度相同，位於平地上，並使用相同型號的滴頭。水箱在灌溉期間會不定時補水。學生想研究同一支管上不同位置的供水情況。\n（資料來源：虛構數據，只供練習）",
+      "stemEn": "Kai lan is grown at Wo Man Nursery, a fictional farm in the New Territories. Figure 1a shows its drip irrigation system. The six lateral pipes are of equal length, lie on level ground and use the same model of emitter. The tank is topped up at irregular intervals during irrigation. Students wish to investigate water delivery at different positions along the same lateral.\n(Source: fictional data for practice only.)",
+      "figures": [
+        {
+          "id": "F1a",
+          "kind": "sketchmap",
+          "titleZh": "圖 1a　禾紋圃的滴灌系統",
+          "titleEn": "Figure 1a. Drip irrigation system at Wo Man Nursery",
+          "figureSpecId": "G3-P1Q1-a",
+          "imageDescription": "【構圖】俯視，北在上，所有支管按同一比例繪畫。以米為平面單位，向東為正 x、向北為正 y。供水主管位於 x=0，由 y=0 延伸至 y=24；西北方水箱中心 (−4,24)，以水平管接至 (0,24)。從北至南畫六條水平支管 A 至 F，其西端分別位於 y=20、16、12、8、4、0，各由 x=0 延伸至 x=24。每條支管所在苗床用淺灰底色表示。【數據】每條支管的入水口位於 x=0；在 x=3、9、15、21 各置一個相同空心圓，表示滴頭。用尺寸線在 A 上方標出四個滴頭距各自入水口的距離（m），另設 0–6 m 比例尺及北箭嘴。圖例說明六條支管的滴頭間距相同。【標示】支管左端標 A–F；以雙語標水箱 / Tank、主管 / Main、入水口 / Inlet、滴頭 / Emitter。在主管上標由水箱流向各支管的箭嘴，支管箭嘴向東。圖外印標題。各樣本及讀數只見於表 1b，略圖不突出任何一條支管。"
+        },
+        {
+          "id": "F1b",
+          "kind": "table",
+          "titleZh": "表 1b　每個滴頭在三分鐘內的集水量",
+          "titleEn": "Table 1b. Volume collected from each emitter in three minutes",
+          "figureSpecId": "G3-P1Q1-b",
+          "imageDescription": "【構圖】原生三欄數據表，以支管為列；兩個數值欄各標滴頭位置及單位。【數據】按 A、C、F 排列，距入水口 3 m／21 m 的集水量（mL）分別為 154／130、146／128、142／148。所有數值為每個滴頭連續三分鐘的讀數。【標示】表題在表外。兩語共用相同數值及列次序；不加入平均值或差額。",
+          "tableData": {
+            "columnsZh": [
+              "支管",
+              "距入水口 3 m 的集水量（mL）",
+              "距入水口 21 m 的集水量（mL）"
+            ],
+            "columnsEn": [
+              "Lateral",
+              "Volume at 3 m from inlet (mL)",
+              "Volume at 21 m from inlet (mL)"
+            ],
+            "rows": [
+              {
+                "cellsZh": [
+                  "A",
+                  "154",
+                  "130"
+                ],
+                "cellsEn": [
+                  "A",
+                  "154",
+                  "130"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "C",
+                  "146",
+                  "128"
+                ],
+                "cellsEn": [
+                  "C",
+                  "146",
+                  "128"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "F",
+                  "142",
+                  "148"
+                ],
+                "cellsEn": [
+                  "F",
+                  "142",
+                  "148"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 4,
+          "task": "suggest",
+          "questionTextZh": "參考圖 1a，就滴頭的位置與供水情況擬定一個可在田間驗證的方向性假設，並界定自變量及因變量。 (4 分)",
+          "questionTextEn": "With reference to Figure 1a, formulate a directional hypothesis about emitter position and water delivery that can be tested in the field. Define the independent and dependent variables. (4 marks)"
+        },
+        {
+          "label": "b",
+          "marks": 4,
+          "task": "describe",
+          "questionTextZh": "學生只能選取三條支管，並可在每條支管選取兩個滴頭。參考圖 1a，描述他們應如何選取樣本、量度及記錄數據，以比較不同位置的供水情況。 (4 分)",
+          "questionTextEn": "The students can select only three laterals and two emitters on each selected lateral. With reference to Figure 1a, describe how they should select their sample, take measurements and record the data to compare water delivery at different positions. (4 marks)"
+        },
+        {
+          "label": "c",
+          "marks": 4,
+          "task": "calc",
+          "questionTextZh": "學生在同一天蒐集了表 1b 的數據。計算三條支管的平均集水量差額（每條支管以 3 m 處讀數減去 21 m 處讀數）。有學生認為每條受測支管近入水口的滴頭供水都較多。根據結果，判斷這個說法是否成立，並引用一條支管的數據說明。 (4 分)",
+          "questionTextEn": "Table 1b gives readings taken on one day. Calculate the mean difference in collected volume across the three laterals (for each lateral, subtract the 21 m reading from the 3 m reading). A student claims that the emitter nearer the inlet delivered more water on every lateral tested. Decide whether the claim holds and use data from one lateral to explain your decision. (4 marks)"
+        },
+        {
+          "label": "d",
+          "marks": 6,
+          "task": "evaluate",
+          "questionTextZh": "實際考察時，學生隨機抽出 A、C、F 三條支管，當天上午八時在三條支管的 3 m 處同時量度，上午十時才在三條支管的 21 m 處同時量度。每個滴頭只量度一次，期間沒有記錄水箱水位。評估這次考察用來判斷滴頭位置對供水影響的效度和信度，並建議相應的改善方法。 (6 分)",
+          "questionTextEn": "In the actual investigation the students randomly selected laterals A, C and F. On that day they measured all three 3 m emitters simultaneously at 8 am and all three 21 m emitters simultaneously at 10 am. Each emitter was measured once and tank level was not recorded. Evaluate the validity and reliability of the investigation for judging the effect of emitter position on water delivery, and suggest corresponding improvements. (6 marks)"
+        }
+      ],
+      "isFieldwork": true,
+      "isLocalContext": true,
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "_verify": {
+        "reference": "2021 P1 Q1（Section B，CT）— 城市蠶食與農地變化的考察。",
+        "referenceSkeleton": "說明地點適切性 → 記錄土地利用並製圖 → 設計訪問 → 用二手資料驗證已知假設。",
+        "skeleton": "把滴頭位置與供水量界定為可量度變量 → 在抽中的支管內配對取樣 → 計算有正負號的平均差並檢驗逐管主張 → 判別時段混淆與重複量度不足，改良設計。",
+        "skeleton-differs": "新增獨立擬定假設的分題、從一手配對讀數計算並辨認例外的分題，以及評估效度與信度並提出改善的六分分題。",
+        "difficultyRationale": "計算只涉及三組差額，但學生須分辨平均趨勢與逐管結論，並分別處理時間混淆及單次讀數的限制。",
+        "run": {
+          "source": "G3-P1Q1-b",
+          "unit": "mL per 3 min",
+          "order": [
+            "A",
+            "C",
+            "F"
+          ],
+          "pairedDifferences": [
+            24,
+            18,
+            -6
+          ],
+          "meanDifference": 12,
+          "working": "[(154 − 130) + (146 − 128) + (142 − 148)] / 3 = (24 + 18 − 6) / 3 = 12 mL. F: 142 < 148 mL."
+        }
+      },
+      "hasEssay": false
+    },
+    {
+      "questionNumber": 2,
+      "section": "C",
+      "topicCode": "OR",
+      "crossTopics": [],
+      "marks": 18,
+      "stemZh": "虛構的榆盆地區發生一次淺源地震。圖 2a 和圖 2b 分別顯示震央位置及兩區的地層，表 2c 為震後首輪巡查記錄。\n（資料來源：虛構數據，只供練習）",
+      "stemEn": "A shallow earthquake occurs in the fictional Elm Basin region. Figures 2a and 2b show the epicentral setting and ground conditions. Table 2c records the first round of inspections.\n(Source: fictional data for practice only.)",
+      "figures": [
+        {
+          "id": "F2a",
+          "kind": "sketchmap",
+          "titleZh": "圖 2a　榆盆地區的板塊運動與震央",
+          "titleEn": "Figure 2a. Plate movement and epicentre in Elm Basin",
+          "figureSpecId": "G3-P1Q2-a",
+          "imageDescription": "【構圖】北在上；以 km 為單位，震央 O 位於 (0,0)，兩大陸板塊的共同邊界為南北向直線 x=0。R 區中心 (−6,0)，S 區中心 (6,0)；用相同大小的社區符號，不畫受災範圍。【數據】西側板塊箭嘴向北，東側箭嘴向南，兩箭均平行邊界；比例尺 0–6 km。【標示】O、R、S、北箭嘴、震央及板塊運動雙語圖例；O 至 R、S 的水平距離分別標 6 km。"
+        },
+        {
+          "id": "F2b",
+          "kind": "cross-section",
+          "titleZh": "圖 2b　兩區測站下的地層",
+          "titleEn": "Figure 2b. Ground beneath the two recording stations",
+          "figureSpecId": "G3-P1Q2-b",
+          "imageDescription": "【構圖】同一比例的 R、S 兩個地柱並排，縱軸為地面下深度 0–36 m，地面各有相同的儀器符號。【數據】R 自地面至底部均為堅硬基岩；S 自地面至 28 m 為鬆散沉積物，以下為相同的基岩。【標示】R、S、0、28、36、m。兩種地層用不同黑白圖紋並附雙語圖例。"
+        },
+        {
+          "id": "F2c",
+          "kind": "table",
+          "titleZh": "表 2c　同一次地震的觀測及巡查記錄",
+          "titleEn": "Table 2c. Observations and inspections after the same earthquake",
+          "figureSpecId": "G3-P1Q2-c",
+          "imageDescription": "【構圖】原生數據表，一列一項記錄。【數據】地面最大加速度（g）／0.22／0.38；已巡查樓宇（幢）／960／360；當中評為不宜使用（幢）／144／90；已巡查樓宇中無加固磚石樓宇所佔百分比／26／68；仍待巡查的公共服務設施（所）／8／2。【標示】欄名依次為「項目、R 區、S 區」。英文欄名及單位見 tableData；兩語列序相同，表題置於表外。",
+          "tableData": {
+            "columnsZh": [
+              "項目",
+              "R 區",
+              "S 區"
+            ],
+            "columnsEn": [
+              "Item",
+              "District R",
+              "District S"
+            ],
+            "rows": [
+              {
+                "cellsZh": [
+                  "地面最大加速度（g）",
+                  "0.22",
+                  "0.38"
+                ],
+                "cellsEn": [
+                  "Peak ground acceleration (g)",
+                  "0.22",
+                  "0.38"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "已巡查樓宇（幢）",
+                  "960",
+                  "360"
+                ],
+                "cellsEn": [
+                  "Buildings inspected",
+                  "960",
+                  "360"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "當中評為不宜使用（幢）",
+                  "144",
+                  "90"
+                ],
+                "cellsEn": [
+                  "Among them: buildings classed as unfit for use",
+                  "144",
+                  "90"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "已巡查樓宇中無加固磚石樓宇所佔百分比",
+                  "26",
+                  "68"
+                ],
+                "cellsEn": [
+                  "Unreinforced masonry buildings among those inspected (%)",
+                  "26",
+                  "68"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "仍待巡查的公共服務設施（所）",
+                  "8",
+                  "2"
+                ],
+                "cellsEn": [
+                  "Public service facilities still awaiting inspection",
+                  "8",
+                  "2"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "task": "explain",
+          "questionTextZh": "參考圖 2a，分析這次地震的構造背景。 (6 分)",
+          "questionTextEn": "Use Figure 2a to analyse the tectonic setting of the earthquake. (6 marks)",
+          "figureRefs": [
+            "G3-P1Q2-a"
+          ],
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "task": "compare",
+              "questionTextZh": "參考圖 2a，比較 R、S 兩區中心相對於震央及板塊邊界的位置。 (2 分)",
+              "questionTextEn": "With reference to Figure 2a, compare the district centres of R and S in relation to the epicentre and the plate boundary. (2 marks)",
+              "figureRefs": [
+                "G3-P1Q2-a"
+              ]
+            },
+            {
+              "label": "ii",
+              "marks": 4,
+              "task": "explain",
+              "questionTextZh": "引用圖 2a 的證據，解釋這次地震如何在 O 所在的板塊邊界發生。 (4 分)",
+              "questionTextEn": "Quoting evidence from Figure 2a, explain how the earthquake occurred at the plate boundary passing through O. (4 marks)",
+              "figureRefs": [
+                "G3-P1Q2-a"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 8,
+          "task": "explain",
+          "questionTextZh": "分析 R、S 兩區的樓宇損毀紀錄。 (8 分)",
+          "questionTextEn": "Analyse the building damage records for districts R and S. (8 marks)",
+          "figureRefs": [
+            "G3-P1Q2-c",
+            "G3-P1Q2-a",
+            "G3-P1Q2-b"
+          ],
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "task": "compare",
+              "questionTextZh": "參考表 2c，按不宜使用樓宇的幢數，以及其佔各區已巡查樓宇的百分比，比較兩區的損毀情況。 (2 分)",
+              "questionTextEn": "Using Table 2c, compare damage in R and S by both the number of buildings unfit for use and their percentage of buildings inspected in each district. (2 marks)",
+              "figureRefs": [
+                "G3-P1Q2-c"
+              ]
+            },
+            {
+              "label": "ii",
+              "marks": 6,
+              "task": "explain",
+              "questionTextZh": "引用圖 2a、圖 2b 及表 2c 的證據，解釋為何不能單憑震央距離預測兩區不宜使用樓宇的比率。 (6 分)",
+              "questionTextEn": "Quoting evidence from Figures 2a and 2b and Table 2c, explain why epicentral distance alone cannot predict the proportion of buildings unfit for use in the two districts. (6 marks)",
+              "figureRefs": [
+                "G3-P1Q2-a",
+                "G3-P1Q2-b",
+                "G3-P1Q2-c"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "marks": 4,
+          "task": "discuss",
+          "questionTextZh": "試討論是否應在下一輪巡查中，把所有流動巡查隊先派往 S 區。 (4 分)",
+          "questionTextEn": "Discuss whether all mobile inspection teams should be sent to S first in the next round of inspections. (4 marks)",
+          "figureRefs": [
+            "G3-P1Q2-c"
+          ]
+        }
+      ],
+      "isFieldwork": false,
+      "hasEssay": false,
+      "usesMap": false,
+      "isLocalContext": false,
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "_verify": {
+        "reference": "2018 P1 Q1（Section B）— 兩宗地震的位置、後果及觸發關係。",
+        "referenceSkeleton": "比較兩次地震 → 解釋其中一震 → 比較損失 → 討論跨區觸發。",
+        "skeleton": "固定同一次地震與震央距離 → 對照幢數和比率 → 配對場地與樓宇證據 → 分配巡查人手。",
+        "skeleton-differs": "以同震等距比較控制震源差異，由兩種損毀指標作資源分配判斷。",
+        "difficultyRationale": "須辨別絕對幢數及區內比率，並將相同距離下的搖動和建築物易損程度分開解釋。",
+        "run": {
+          "damageRatesPercent": [
+            "144/960 × 100 = 15",
+            "90/360 × 100 = 25"
+          ],
+          "distanceKm": [
+            "abs(−6) = 6",
+            "abs(6) = 6"
+          ]
+        }
+      }
+    },
+    {
+      "questionNumber": 3,
+      "section": "C",
+      "topicCode": "RC",
+      "crossTopics": [],
+      "marks": 18,
+      "stemZh": "弦溪流入虛構的雙弦灣。在地形圖的格網座標 665828，考察隊沿同一測線量度風暴前後的灘面（圖 3a）。圖 3b 記錄河口沙粒的去向，圖 3c 顯示令上灘可繼續使用的一項試驗。\n（資料來源：虛構數據，只供練習）",
+      "stemEn": "Chord Brook enters fictional Twin Chord Bay. At grid reference 665828 on the topographic map, a team surveyed the same beach profile before and after a storm (Figure 3a). Figure 3b tracks sand from the mouth. Figure 3c shows a trial to keep the upper beach in use.\n(Source: fictional data for practice only.)",
+      "figures": [
+        {
+          "id": "FMap",
+          "kind": "map",
+          "titleZh": "雙弦灣地形圖（甲部附圖）",
+          "titleEn": "Twin Chord Bay topographic map (Section A insert)",
+          "figureSpecId": "G3-MAP",
+          "imageDescription": "【構圖】北在上，東行線 62–67、北行線 81–85，每格邊長 5 cm。東面為海，弦溪向東入海。圖外列雙語圖例、北箭嘴及一格長的比例尺條。【數據】按本物件繪製所有折線、多邊形、點、房屋及地形。20 m 等高距，100 m 線加粗及標高；山脊最高處以 T、H 標示 120 m。點位座標取符號中心。【標示】標 W、E 兩橋及道路轉角；道路沒有其他出口。標 P、K、L、T、U、V、H、F、M、J、D、S 及高程。沿北行 81.4 標各樣帶起點白色短刻度；不用字母標出樣方位置。果園、牧場、林地、草地、魚塘用相異圖紋。房屋按兩期用實心及空心方塊表示。圖例區與主圖分開，禁止在圖內另印圖號。 constructionOnly 為定位數據，不另畫符號或文字。格網按公里標示；縱橫比為 1:1。普通高程點與地物共址時，把地物符號放在點旁。 海岸線以東填淡藍色，河流繪為藍線，兩橋以橋符號跨河，西徑畫虛線。河流、道路及地物使用其雙語標籤。房屋圖例只指住宅，貨倉另設符號。"
+        },
+        {
+          "id": "F3a",
+          "kind": "cross-section",
+          "titleZh": "圖 3a　同一測線在風暴前後的海灘剖面",
+          "titleEn": "Figure 3a. Beach profiles on the same line before and after a storm",
+          "figureSpecId": "G3-P1Q3-a",
+          "imageDescription": "【構圖】測線在地形圖格網座標 665828 穿過海岸，從西向東望海方向量距；橫軸為由岸後固定標樁向海的距離（m），縱軸為相對當地平均海面的高度（m）。兩次測量用同一基準及水平位置。圖外註明固定標樁和細小地貌在地形圖比例尺下不另設符號。【數據】距離 0、8、16、23、36、50、60、76、94 m；風暴前高度依次為 2.1、2.5、2.5、2.3、1.1、0、−0.8、−1.5、−2.2 m；風暴後為 2.0、1.8、1.7、1.4、0.5、−0.6、−1.5、−0.7、−2.2 m。以折線連接各點，在 0 m 高度畫平均海面線。【標示】P 箭嘴指向風暴前 8–16 m 的平坦沙質台階，圖例註有浪沖痕；Q 指向風暴後距標樁 76 m 的水下沙質隆起。風暴前後分用虛線及實線，標軸單位。"
+        },
+        {
+          "id": "F3b",
+          "kind": "sketchmap",
+          "titleZh": "圖 3b　河口的標記沙粒調查",
+          "titleEn": "Figure 3b. Survey of marked sand at the river mouth",
+          "figureSpecId": "G3-P1Q3-b",
+          "imageDescription": "【構圖】取地形圖東岸局部，北在上，海在東。由同一 mapSpec 的海岸線、河流折點作底；河口 663822，北面海岸測線 665828。以兩個色調同時兼有形狀差別的符號，分別表示起點和採樣點。【數據】在河口既有沙粒中選取一批作標記後放回原處。其後在北面測線的上灘採集 80 粒，當中有 14 粒帶該標記。觀測期數次浪峰由東南斜向岸邊，圖中以指向西北的箭嘴表示來浪。【標示】弦溪 / Chord Brook、河口 / Mouth、測線 / Survey line、14/80、北箭嘴及來浪雙語圖例；不畫沿岸搬運的答案箭嘴。"
+        },
+        {
+          "id": "F3c",
+          "kind": "fieldsketch",
+          "titleZh": "圖 3c　海灘試驗段的工程及用途",
+          "titleEn": "Figure 3c. Works and use of a beach trial section",
+          "figureSpecId": "G3-P1Q3-c",
+          "imageDescription": "【構圖】同一測線附近的小型試驗段，用黑白側視線描。運輸車把從外地運來、粒徑與本地相近的沙鋪在上灘；以細線標原灘面，新鋪沙粒用點紋。在上灘岸側畫可搬動的海藻晾曬架。【數據】相同潮位下量得可用乾灘闊度：鋪沙前 7 m、完工後 19 m、首場風暴後 9 m；晾曬架正常運作需至少 8 m 乾灘。把四個量值列於素描旁的雙語數據框。【標示】外來沙 / Imported sand、原灘面 / Former surface、晾曬架 / Drying racks；不印工程名稱。"
+        }
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 11,
+          "task": "explain",
+          "questionTextZh": "分析河口與海灘之間的泥沙搬運。 (11 分)",
+          "questionTextEn": "Analyse sediment movement between the river mouth and the beach. (11 marks)",
+          "figureRefs": [
+            "G3-P1Q3-a",
+            "G3-MAP",
+            "G3-P1Q3-b"
+          ],
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "task": "identify",
+              "questionTextZh": "指出圖 3a 的沉積地貌 P 及 Q。 (2 分)",
+              "questionTextEn": "Identify depositional features P and Q in Figure 3a. (2 marks)",
+              "figureRefs": [
+                "G3-P1Q3-a"
+              ]
+            },
+            {
+              "label": "ii",
+              "marks": 6,
+              "task": "explain",
+              "questionTextZh": "引用雙弦灣地形圖及圖 3b 的證據，解釋弦溪為何是測線上灘的一個可能沙源，以及沙粒如何從河口到達該處。 (6 分)",
+              "questionTextEn": "Quoting evidence from the Twin Chord Bay map and Figure 3b, explain why Chord Brook is a possible source of upper-beach sand at the survey line and how sand can reach it from the mouth. (6 marks)",
+              "figureRefs": [
+                "G3-MAP",
+                "G3-P1Q3-b"
+              ]
+            },
+            {
+              "label": "iii",
+              "marks": 3,
+              "task": "explain",
+              "questionTextZh": "參考圖 3a，解釋一場風暴如何促成 Q 的形成。 (3 分)",
+              "questionTextEn": "With reference to Figure 3a, explain how the storm could have produced Q. (3 marks)",
+              "figureRefs": [
+                "G3-P1Q3-a"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 7,
+          "task": "explain",
+          "questionTextZh": "評估上灘的管理試驗。 (7 分)",
+          "questionTextEn": "Assess the upper-beach management trial. (7 marks)",
+          "figureRefs": [
+            "G3-P1Q3-c",
+            "G3-P1Q3-a"
+          ],
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 3,
+              "task": "explain",
+              "questionTextZh": "指出圖 3c 的海岸管理方法，並解釋它如何在完工初期減少波浪對晾曬場地的侵蝕。 (3 分)",
+              "questionTextEn": "Identify the coastal management method in Figure 3c and explain how it initially reduces wave erosion at the drying area. (3 marks)",
+              "figureRefs": [
+                "G3-P1Q3-c"
+              ]
+            },
+            {
+              "label": "ii",
+              "marks": 4,
+              "task": "discuss",
+              "questionTextZh": "試討論是否可只靠入冬前一次補沙，維持晾曬架整個冬季在原址運作。冬季可能有多場風暴，預算只容許補沙一次；架子可搬往離卸貨點較遠的岸後空地。 (4 分)",
+              "questionTextEn": "Discuss whether one application of sand before winter can be relied on to keep the drying racks operating at their present site all winter. Several storms are possible, the budget allows one application, and the racks could be moved inland, farther from the unloading point. (4 marks)",
+              "figureRefs": [
+                "G3-P1Q3-a",
+                "G3-P1Q3-c"
+              ]
+            }
+          ]
+        }
+      ],
+      "isFieldwork": false,
+      "hasEssay": false,
+      "usesMap": true,
+      "isLocalContext": false,
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "_verify": {
+        "reference": "2018 P1 Q2（Section B）— 海岸地貌成因及硬性保護工程的適切性。",
+        "referenceSkeleton": "辨認兩處地貌 → 引用地圖解釋成因 → 判斷工程能否保護另一地點。",
+        "skeleton": "用共同地形圖追溯沙源 → 用標記追蹤沿岸搬運 → 用重測剖面辨認向海搬運 → 以最低可用闊度檢驗一次補沙。",
+        "skeleton-differs": "把沿岸輸沙與風暴時向海搬運分開，再用實測門檻及預算評估同一場地的持續用途。",
+        "difficultyRationale": "要區分標記沙粒證明的路徑與無法證明的來源比例，並以風暴後的剩餘闊度作有限度推論。",
+        "run": {
+          "riverMouthRef": "663822",
+          "surveyRef": "665828",
+          "markerRecovered": "14 of 80",
+          "barBedRiseM": "−0.7 − (−1.5) = 0.8",
+          "trialMarginM": "9 − 8 = 1",
+          "initialWideningM": "19 − 7 = 12"
+        }
+      }
+    },
+    {
+      "questionNumber": 4,
+      "section": "C",
+      "topicCode": "CT",
+      "crossTopics": [],
+      "marks": 18,
+      "stemZh": "虛構的陶井城擬在舊區地段 X 設雨水花園及有蓋街市。原址日間用途見圖 4a；傍晚供 24 個持牌菜檔使用。所有原有菜販都希望繼續營業。市方訪問附近 80 戶常客，54 戶表示通常在 17:30 後才來買菜。\n（資料來源：虛構數據，只供練習）",
+      "stemEn": "Fictional Kilnwell City proposes a rain garden and a covered market at site X in its old district. Figure 4a shows the daytime use. In the evening the site serves 24 licensed produce stalls. All current traders wish to continue. Of 80 regular customer households surveyed nearby, 54 normally buy vegetables after 17:30.\n(Source: fictional data for practice only.)",
+      "figures": [
+        {
+          "id": "F4a",
+          "kind": "fieldsketch",
+          "titleZh": "圖 4a　陶井城舊區地段 X 的日間情況",
+          "titleEn": "Figure 4a. Site X in the old district of Kilnwell City by day",
+          "figureSpecId": "G3-P1Q4-a",
+          "imageDescription": "【構圖】從出入口斜望地段 X，可見車閘、繳費機、劃有白線的車位和停泊車輛。鋪裝地面微向路邊雨水渠口傾斜。將現有渠口至鄰近水道的地下管畫成小剖面，沒有中途蓄水設施。【數據】入口標誌只印 07:00–16:00 及車輛按時計費符號，不印土地利用名稱。【標示】X、雨水渠 / Storm drain、水道 / Watercourse；圖外標題不入畫。"
+        },
+        {
+          "id": "F4b",
+          "kind": "diagram",
+          "titleZh": "圖 4b　擬建雨水花園的集水及排水安排",
+          "titleEn": "Figure 4b. Proposed rain garden and drainage layout",
+          "figureSpecId": "G3-P1Q4-b",
+          "imageDescription": "【構圖】平面配合小剖面。屋頂及鋪裝區的徑流由淺溝流入低窪種植區；剖面畫透水種植土、凹池及位於儲水上限的溢流口，溢流管通往原有水道。用箭嘴標流向。【數據】在標準短時暴雨測試中，共有 44 m³ 徑流抵達空池，流入時間內忽略入滲及受控排水。溢流前可用蓄水空間為 32 m³。測試結束後池水可慢慢入滲。數據框中英並列。【標示】種植區 / Planted bed、溢流口 / Overflow、土壤 / Soil、水道 / Watercourse；不標計算結果。"
+        },
+        {
+          "id": "F4c",
+          "kind": "table",
+          "titleZh": "表 4c　晚市現況及有蓋街市首年安排",
+          "titleEn": "Table 4c. Evening market today and first-year arrangements for the covered market",
+          "figureSpecId": "G3-P1Q4-c",
+          "imageDescription": "【構圖】原生數據表，一列一項記錄。【數據】菜檔數目／24／17；月租安排（元）／每檔 900／11 檔 950；其餘 6 檔 1600；每日營業時間／17:00–21:00／09:00–17:30；下雨時可繼續營業的檔位／0／17。【標示】欄名依次為「項目、現況、首年方案」。英文欄名及單位見 tableData；兩語列序相同，表題置於表外。",
+          "tableData": {
+            "columnsZh": [
+              "項目",
+              "現況",
+              "首年方案"
+            ],
+            "columnsEn": [
+              "Item",
+              "Present",
+              "Year-one plan"
+            ],
+            "rows": [
+              {
+                "cellsZh": [
+                  "菜檔數目",
+                  "24",
+                  "17"
+                ],
+                "cellsEn": [
+                  "Produce stalls",
+                  "24",
+                  "17"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "月租安排（元）",
+                  "每檔 900",
+                  "11 檔 950；其餘 6 檔 1600"
+                ],
+                "cellsEn": [
+                  "Monthly rent ($)",
+                  "900 for each stall",
+                  "950 for 11 stalls and 1600 for the other 6"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "每日營業時間",
+                  "17:00–21:00",
+                  "09:00–17:30"
+                ],
+                "cellsEn": [
+                  "Daily opening hours",
+                  "17:00–21:00",
+                  "09:00–17:30"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "下雨時可繼續營業的檔位",
+                  "0",
+                  "17"
+                ],
+                "cellsEn": [
+                  "Stalls able to trade in rain",
+                  "0",
+                  "17"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 4,
+          "task": "explain",
+          "questionTextZh": "參考圖 4a，分析地段 X 的現況。 (4 分)",
+          "questionTextEn": "Use Figure 4a to analyse the present use of site X. (4 marks)",
+          "figureRefs": [
+            "G3-P1Q4-a"
+          ],
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "task": "identify",
+              "questionTextZh": "指出圖 4a 中地段 X 在日間的主要土地利用。 (1 分)",
+              "questionTextEn": "Identify the main daytime land use of site X in Figure 4a. (1 mark)",
+              "figureRefs": [
+                "G3-P1Q4-a"
+              ]
+            },
+            {
+              "label": "ii",
+              "marks": 3,
+              "task": "explain",
+              "questionTextZh": "引用圖 4a 的證據，解釋地段 X 的地面及排水安排如何影響暴雨時鄰近水道的流量峰值。 (3 分)",
+              "questionTextEn": "Quoting evidence from Figure 4a, explain how the surface and drainage at X affect peak discharge in the nearby watercourse during a rainstorm. (3 marks)",
+              "figureRefs": [
+                "G3-P1Q4-a"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 6,
+          "task": "explain",
+          "questionTextZh": "參考圖 4b，評估擬建雨水花園的蓄水表現。 (6 分)",
+          "questionTextEn": "Use Figure 4b to assess the storage performance of the proposed rain garden. (6 marks)",
+          "figureRefs": [
+            "G3-P1Q4-b"
+          ],
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 3,
+              "task": "calc",
+              "questionTextZh": "按圖 4b 的標準測試，計算經溢流口排走的水量，並判斷全數徑流能否留在園內。 (3 分)",
+              "questionTextEn": "For the standard test in Figure 4b, calculate the volume discharged through the overflow and decide whether all runoff can be retained in the garden. (3 marks)",
+              "figureRefs": [
+                "G3-P1Q4-b"
+              ]
+            },
+            {
+              "label": "ii",
+              "marks": 3,
+              "task": "explain",
+              "questionTextZh": "假設第一場雨後不久再有一場相同的暴雨。利用圖 4b，解釋兩場雨之間的間隔如何影響雨水花園在第二場雨中削減徑流的能力。 (3 分)",
+              "questionTextEn": "Suppose an identical storm follows soon after the first. Using Figure 4b, explain how the interval between storms affects the ability of the garden to reduce runoff in the second storm. (3 marks)",
+              "figureRefs": [
+                "G3-P1Q4-b"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "marks": 4,
+          "task": "explain",
+          "questionTextZh": "引用表 4c 的證據，解釋新街市的安排為何可減少部分菜販的營業中斷，卻可能令另一些原有菜販退出。 (4 分)",
+          "questionTextEn": "Quoting evidence from Table 4c, explain why the arrangements can reduce interruptions for some traders yet may cause other existing traders to leave. (4 marks)",
+          "figureRefs": [
+            "G3-P1Q4-c"
+          ]
+        },
+        {
+          "label": "d",
+          "marks": 4,
+          "task": "discuss",
+          "questionTextZh": "試討論是否應以現有的首年方案取代晚市，以維持舊區居民購買平價蔬菜的機會。 (4 分)",
+          "questionTextEn": "Discuss whether the evening market should be replaced by the first-year plan as it stands to maintain residents’ access to affordable vegetables. (4 marks)",
+          "figureRefs": [
+            "G3-P1Q4-c"
+          ]
+        }
+      ],
+      "isFieldwork": false,
+      "hasEssay": false,
+      "usesMap": false,
+      "isLocalContext": false,
+      "difficultyGrade": 3,
+      "difficultyScore": 3,
+      "_verify": {
+        "reference": "2018 P1 Q3（Section B）— 新發展區的土地用途、交通及可持續發展。",
+        "referenceSkeleton": "辨認原有用途 → 比較規劃前後用地 → 解釋交通帶動經濟 → 評論整區發展。",
+        "skeleton": "辨認分時用地 → 以空池測試計溢流 → 改變起始蓄水狀態 → 比較承租及購物機會 → 判斷首年方案。",
+        "skeleton-differs": "將前後兩場雨的蓄水限制和不同使用者的營業、購物時間納入決策。",
+        "difficultyRationale": "學生須把一次空池測試轉用於未排清的池，並以檔租和營業時間評估不同使用者。",
+        "run": {
+          "overflowM3": "44 − 32 = 12",
+          "placesShort": "24 − 17 = 7",
+          "lateShoppingShare": "54 / 80 × 100 = 67.5%",
+          "rentDifference": "1600 − 900 = 700"
+        }
+      }
+    },
+    {
+      "questionNumber": 5,
+      "section": "C",
+      "topicCode": "RF",
+      "crossTopics": [],
+      "marks": 18,
+      "stemZh": "虛構的熱帶霧鈴島有兩個西坡雨林區。L 保留成熟大樹；R 曾採伐大樹，現正自然更新。當地一種留鳥在樹洞內繁殖，育雛期主要取食成熟果樹的果實。圖 5b 的素描各取林區內一條等長樣帶，表 5c 則涵蓋整個 R 林區。\n（資料來源：虛構數據，只供練習）",
+      "stemEn": "Two rainforest plots lie on the west slope of fictional tropical Mistbell Island. L retains mature trees. Large trees were felled in R, which is regenerating naturally. A resident bird breeds in cavities and feeds mainly on fruit from mature trees while rearing its young. Figure 5b samples one strip of equal length in each plot. Table 5c covers all of R.\n(Source: fictional data for practice only.)",
+      "figures": [
+        {
+          "id": "F5a",
+          "kind": "cross-section",
+          "titleZh": "圖 5a　霧鈴島的地形、風及植被",
+          "titleEn": "Figure 5a. Relief, wind and vegetation on Mistbell Island",
+          "figureSpecId": "G3-P1Q5-a",
+          "imageDescription": "【構圖】由西向東畫穿過熱帶島嶺的剖面，西面有海；山頂位於中段。西、東兩測站均在海拔 240 m，全年盛行風自西面海上吹向山嶺。用相同大小的樹形和不同間距表示西坡連續常綠林、東坡疏林；不畫降雨機制的答案箭嘴。【數據】西站最乾月份雨量 132 mm，東站 34 mm；兩地各月平均氣溫均介乎 25 至 28°C。【標示】西 / West、東 / East、盛行風 / Prevailing wind、240 m、兩站氣候讀數及植被圖例；林區 L、R 均位於西站附近。"
+        },
+        {
+          "id": "F5b",
+          "kind": "fieldsketch",
+          "titleZh": "圖 5b　西坡兩段等長林帶",
+          "titleEn": "Figure 5b. Equal-length strips in two western forest plots",
+          "figureSpecId": "G3-P1Q5-b",
+          "imageDescription": "【構圖】並排畫 L、R 的林帶側面素描，各闊 40 m；共用 0–40 m 垂直刻度。L 為從未採伐的林段；R 曾採伐大樹，停伐後自然更新。兩幅均畫六棵前景樹，背景只以林冠線表示；不是整個林區的普查。【數據】L 的前景樹頂高度依次 12、34、21、38、16、28 m；其中三棵大樹有可作巢的樹洞。R 的樹頂高度依次 15、16、14、18、17、15 m，六棵均未見適合作巢的大樹洞。地面各有低矮植物。樹洞以同一黑色橢圓表示；各樹旁以數字標出樹高（m），數字不得與洞位重疊。【標示】L、R、m 及樹洞 / Nest cavity；不標示層次或哪一林段較適合雀鳥。"
+        },
+        {
+          "id": "F5c",
+          "kind": "table",
+          "titleZh": "表 5c　R 林區的繁殖季記錄",
+          "titleEn": "Table 5c. Breeding-season records for plot R",
+          "figureSpecId": "G3-P1Q5-c",
+          "imageDescription": "【構圖】原生數據表，一列一項記錄。【數據】可用天然樹洞／6／6；可用巢箱／0／16；有雀鳥築巢的天然樹洞／6／5；有雀鳥築巢的巢箱／0／7；成功離巢的幼鳥總數／8／13；可供取食的成熟果樹／11／11。【標示】欄名依次為「項目、安裝前一季、安裝後首季」。英文欄名及單位見 tableData；兩語列序相同，表題置於表外。",
+          "tableData": {
+            "columnsZh": [
+              "項目",
+              "安裝前一季",
+              "安裝後首季"
+            ],
+            "columnsEn": [
+              "Item",
+              "Season before installation",
+              "First season after installation"
+            ],
+            "rows": [
+              {
+                "cellsZh": [
+                  "可用天然樹洞",
+                  "6",
+                  "6"
+                ],
+                "cellsEn": [
+                  "Usable natural cavities",
+                  "6",
+                  "6"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "可用巢箱",
+                  "0",
+                  "16"
+                ],
+                "cellsEn": [
+                  "Usable nest boxes",
+                  "0",
+                  "16"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "有雀鳥築巢的天然樹洞",
+                  "6",
+                  "5"
+                ],
+                "cellsEn": [
+                  "Natural cavities used for nesting",
+                  "6",
+                  "5"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "有雀鳥築巢的巢箱",
+                  "0",
+                  "7"
+                ],
+                "cellsEn": [
+                  "Nest boxes used for nesting",
+                  "0",
+                  "7"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "成功離巢的幼鳥總數",
+                  "8",
+                  "13"
+                ],
+                "cellsEn": [
+                  "Total young fledged",
+                  "8",
+                  "13"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "可供取食的成熟果樹",
+                  "11",
+                  "11"
+                ],
+                "cellsEn": [
+                  "Mature fruit trees available for feeding",
+                  "11",
+                  "11"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 4,
+          "task": "explain",
+          "questionTextZh": "引用圖 5a 的證據，描述霧鈴島兩坡植被的差別，並解釋為何相同海拔可以出現這個差別。 (4 分)",
+          "questionTextEn": "Quoting evidence from Figure 5a, describe the contrast in vegetation between the two slopes of Mistbell Island and explain why it can occur at the same elevation. (4 marks)",
+          "figureRefs": [
+            "G3-P1Q5-a"
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 7,
+          "task": "explain",
+          "questionTextZh": "比較兩段林帶並解釋自然更新的時間差。 (7 分)",
+          "questionTextEn": "Compare the forest strips and explain the time lag in natural regeneration. (7 marks)",
+          "figureRefs": [
+            "G3-P1Q5-b"
+          ],
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 4,
+              "task": "compare",
+              "questionTextZh": "參考圖 5b，比較 L 與 R 的樹高結構及所見的天然巢位。 (4 分)",
+              "questionTextEn": "With reference to Figure 5b, compare tree-height structure and the natural nesting sites visible in L and R. (4 marks)",
+              "figureRefs": [
+                "G3-P1Q5-b"
+              ]
+            },
+            {
+              "label": "ii",
+              "marks": 3,
+              "task": "explain",
+              "questionTextZh": "R 停伐後已再形成樹冠。解釋為何適合洞巢鳥的天然巢位可能要更長時間才會恢復。 (3 分)",
+              "questionTextEn": "A canopy has re-formed in R since felling ceased. Explain why suitable natural nesting sites for cavity-nesting birds may take longer to recover. (3 marks)",
+              "figureRefs": [
+                "G3-P1Q5-b"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "marks": 3,
+          "task": "calc",
+          "questionTextZh": "按表 5c，計算安裝巢箱後首季 R 的築巢地點總數較前一季增加多少個。這個淨增數與被使用的巢箱數為何不同？ (3 分)",
+          "questionTextEn": "Using Table 5c, calculate the net increase in the number of nesting sites actually used in R in the first season after installation. Why does this increase differ from the number of boxes used? (3 marks)",
+          "figureRefs": [
+            "G3-P1Q5-c"
+          ]
+        },
+        {
+          "label": "d",
+          "marks": 4,
+          "task": "discuss",
+          "questionTextZh": "試討論是否應把 R 林區下一季的全部經費用於再裝一批巢箱，以增加成功離巢的幼鳥數目。 (4 分)",
+          "questionTextEn": "Discuss whether the entire budget for next season in R should be spent on another batch of nest boxes to increase the number of young that fledge. (4 marks)",
+          "figureRefs": [
+            "G3-P1Q5-b",
+            "G3-P1Q5-c"
+          ]
+        }
+      ],
+      "isFieldwork": false,
+      "hasEssay": false,
+      "usesMap": false,
+      "isLocalContext": false,
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "_verify": {
+        "reference": "2018 P1 Q4（Section B）— 全球雨林、種植園變化與面積規管。",
+        "referenceSkeleton": "全球位置與氣候 → 植被、能量流比較 → 出口及面積變化 → 討論限制種植園。",
+        "skeleton": "由等高兩坡推斷水分限制 → 分開樣帶與整區記錄 → 解釋樹洞恢復時差 → 核算實際新增巢位 → 判斷增設巢箱的邊際效益。",
+        "skeleton-differs": "以同一雨林內不同恢復速度及完整的築巢記錄，評估下一筆經費能否改善繁殖結果。",
+        "difficultyRationale": "須分辨樣帶和整區、可用與已用巢位，並評估一次前後比較可支持的結論。",
+        "run": {
+          "treeHeightRangesM": [
+            "38 − 12 = 26",
+            "18 − 14 = 4"
+          ],
+          "usedSiteChange": "(5 + 7) − (6 + 0) = 6",
+          "unusedBoxes": "16 − 7 = 9",
+          "fledglingChange": "13 − 8 = 5"
+        }
+      }
+    },
+    {
+      "questionNumber": 6,
+      "section": "D",
+      "topicCode": "IN",
+      "crossTopics": [],
+      "marks": 12,
+      "hasEssay": true,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": false,
+      "figures": [],
+      "stemZh": "虛構的弓木鎮有多家獨立弦樂器工場。工場按樂手要求少量製作，常把半製成品交給附近師傅調校。工場及唯一的工具維修室共用一條供電線。鄰谷另有獨立電網，兩地公路在過往停電時仍可通行。工會有經費增設一間維修室。",
+      "stemEn": "Independent string-instrument workshops in fictional Bowwood make small batches to musicians’ specifications. Nearby specialists often adjust partly finished instruments. The workshops and their sole tool repair room share one power feeder. The neighbouring valley has an independent grid, and the road between the valleys stayed open during past outages. The guild can fund one additional repair room.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "task": "explain",
+          "questionTextZh": "解釋少量訂製的生產方式，如何令多家弦樂器工場即使各自經營，仍受惠於在弓木鎮集聚。 (6 分)",
+          "questionTextEn": "Explain how small-batch custom production allows independently owned string-instrument workshops to benefit from clustering in Bowwood. (6 marks)",
+          "figureRefs": []
+        },
+        {
+          "label": "b",
+          "marks": 6,
+          "task": "evaluate",
+          "questionTextZh": "從維持交貨的角度看，工會應在多大程度上把新維修室設於鄰谷，而非繼續集中在弓木鎮？ (6 分)",
+          "questionTextEn": "To what extent should the guild locate its new repair room in the neighbouring valley rather than concentrate it in Bowwood, if its aim is to maintain deliveries? (6 marks)",
+          "figureRefs": []
+        }
+      ],
+      "difficultyGrade": 3,
+      "difficultyScore": 3,
+      "_verify": {
+        "reference": "2018 P1 Q5（Section C）— 兩個國家的不同工業集聚。",
+        "referenceSkeleton": "解釋一地工業集聚 → 將同一組因素套用另一地工業。",
+        "skeleton": "從小批量訂單推導共享服務 → 找出共同停電風險 → 選擇哪項功能分散。",
+        "skeleton-differs": "在同一生產系統內評估部分工序分散的作用。",
+        "difficultyRationale": "須把鄰近帶來的效率與後備設施能支援的實際工序分開。",
+        "run": {
+          "basis": "Qualitative location comparison; no numerical answer."
+        }
+      }
+    },
+    {
+      "questionNumber": 7,
+      "section": "D",
+      "topicCode": "FA",
+      "crossTopics": [],
+      "marks": 12,
+      "hasEssay": true,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": false,
+      "figures": [],
+      "stemZh": "虛構的岬穗島因客運碼頭停工，散工暫時失去工資。他們平日逐日買米，部分農戶則保留上季收穫自用。糧店有存米，新的商業米糧只由貨運渡船運入。下一班船可能如期抵達，也可能因維修延遲至店內存糧耗盡後才抵達。糧券可在島上糧店按指定米量兌換。",
+      "stemEn": "Casual workers on fictional Capesheaf Island temporarily lose their wages when the passenger wharf closes. They normally buy grain daily. Some farm households retain part of their last harvest. Shops hold grain and new commercial supplies arrive only by freight ferry. The next ferry may arrive on time or be delayed by repairs until shop stocks run out. Island shops accept vouchers for a specified quantity of grain.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "task": "explain",
+          "questionTextZh": "解釋在岬穗島糧店仍有存糧時，為何靠散工維生的家庭會先出現糧食不安全，而自有糧田的家庭所受影響可能較小。 (6 分)",
+          "questionTextEn": "Explain why casual-worker households on Capesheaf Island can face food insecurity while grain remains in shops, and why households with grain fields of their own may initially be less affected. (6 marks)",
+          "figureRefs": []
+        },
+        {
+          "label": "b",
+          "marks": 6,
+          "task": "discuss",
+          "questionTextZh": "在渡船如期恢復和延遲恢復的情況下，試討論發放購糧券與預先在島上存放公糧對保障散工家庭的相對重要性。 (6 分)",
+          "questionTextEn": "Discuss the relative importance of grain vouchers and a public stock of grain placed on the island in advance for protecting casual-worker households if ferry services resume on time or are delayed. (6 marks)",
+          "figureRefs": []
+        }
+      ],
+      "difficultyGrade": 3,
+      "difficultyScore": 3,
+      "_verify": {
+        "reference": "2018 P1 Q6（Section C）— 饑荒自然成因與生物科技。",
+        "referenceSkeleton": "列舉自然限制 → 評論農作物技術。",
+        "skeleton": "區分市場有糧與家庭取得糧食 → 改變補貨時間 → 比較糧券與預置儲備。",
+        "skeleton-differs": "以收入及供應的時序差異判斷兩項援助的適用條件。",
+        "difficultyRationale": "須按貨運中斷長短改變措施排序。",
+        "run": {
+          "basis": "Two stated resupply scenarios; no numerical answer."
+        }
+      }
+    },
+    {
+      "questionNumber": 8,
+      "section": "D",
+      "topicCode": "CC",
+      "crossTopics": [],
+      "marks": 12,
+      "hasEssay": true,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": false,
+      "figures": [],
+      "stemZh": "虛構的蒲紋低地把部分排水泥炭飼料田回濕。相鄰對照田繼續排水。首年每公頃的二氧化碳、甲烷淨排放分別為：排水田 27、1；回濕田 9、7。數值均為噸二氧化碳當量／公頃／年，忽略其他氣體。水閘須定期維修；若停產飼料，買家可能改向同一區域內其他農戶採購。\n（資料來源：虛構數據，只供練習）",
+      "stemEn": "Part of the drained peatland used for fodder in fictional Reedmark Lowland has been rewetted. An adjacent control field remains drained. First-year net emissions of carbon dioxide and methane respectively were 27 and 1 on the drained field, and 9 and 7 on the rewetted field. All values are tonnes of CO₂ equivalent per hectare per year. Ignore other gases. Sluices need regular maintenance. If fodder production stops here, buyers may switch to other farms in the same region.\n(Source: fictional data for practice only.)",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "task": "explain",
+          "questionTextZh": "解釋回濕如何改變泥炭地產生兩種氣體的過程，並利用首年資料說明整體排放效果。 (6 分)",
+          "questionTextEn": "Explain how rewetting alters the processes producing the two gases in peatland and use the first-year data to explain the combined emissions outcome. (6 marks)",
+          "figureRefs": []
+        },
+        {
+          "label": "b",
+          "marks": 6,
+          "task": "evaluate",
+          "questionTextZh": "首年地塊的結果在多大程度上足以支持「把整個泥炭區回濕能長期減少區域排放」這個判斷？ (6 分)",
+          "questionTextEn": "To what extent do the first-year plot results justify the claim that rewetting the entire peat district would reduce regional emissions in the long term? (6 marks)",
+          "figureRefs": []
+        }
+      ],
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "_verify": {
+        "reference": "2018 P1 Q7（Section C）— 特定國家組別的排放增長及減排限制。",
+        "referenceSkeleton": "解釋排放增長 → 概述政策限制。",
+        "skeleton": "比較兩種氣體的相反變化 → 求同單位淨差 → 檢驗跨年及區內轉移後的論斷。",
+        "skeleton-differs": "從對照地塊的減排量檢驗區域主張的時間及空間界線。",
+        "difficultyRationale": "須辨別減排與吸碳，並檢驗由地塊推論至整區的成立條件。",
+        "run": {
+          "totals": [
+            "27 + 1 = 28",
+            "9 + 7 = 16"
+          ],
+          "avoided": "28 − 16 = 12 t CO₂e/ha/yr"
+        }
+      }
+    }
+  ]
+}

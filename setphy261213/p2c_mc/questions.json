@@ -1,0 +1,114 @@
+[
+  {
+    "questionNumber": 1,
+    "section": "C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "圖中兩小光源 J、K 照射水平工作面 X，不計反射。兩者在各方向光強度相同。J 全功率時，其正下方照明度為 $520\\ \\text{lx}$（K 關掉）；J 可維持全光強度或調至原來的 85%。工作要求兩源同開時 X 照明度介乎 180 與 $185\\ \\text{lx}$，而 K 單獨在其正下方造成的照明度不超過 $350\\ \\text{lx}$。哪組 J 設定及 K 光強度合格？\nTwo small sources J and K illuminate point X on a horizontal work surface (see diagram); neglect reflection. Each has the same luminous intensity in all directions. At full output J gives $520\\ \\text{lx}$ directly beneath it with K off; J can operate at full intensity or 85% of that intensity. With both on, X requires illuminance between 180 and $185\\ \\text{lx}$, while K alone must give at most $350\\ \\text{lx}$ directly below K. Which J setting and K luminous intensity qualify?",
+    "imageUrl": "q1.png",
+    "options": {
+      "A": "100%；$3500\\ \\text{cd}$\n100%; $3500\\ \\text{cd}$",
+      "B": "85%；$5200\\ \\text{cd}$\n85%; $5200\\ \\text{cd}$",
+      "C": "100%；$4100\\ \\text{cd}$\n100%; $4100\\ \\text{cd}$",
+      "D": "85%；$4800\\ \\text{cd}$\n85%; $4800\\ \\text{cd}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 2,
+    "section": "C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "圖中的太陽能電池在黑暗中接駁預先反向充電的電容器，S 起初開路。照射後每秒有 $6.00\\times10^{15}$ 對電子與電洞被分離。反向期每秒有未知但恆定的復合數（至少 $1.00\\times10^{15}$ 對），電容器電荷歸零後每秒有 $0.500\\times10^{15}$ 對復合；其餘分離對改變電荷。初始反向電荷量值 1.20 mC；照射後 1.40 s，儀器只顯示電荷量值 0.100 mC，不能顯示符號。歸零後累積正向電荷 0.400 mC 時 S 自動閉合，負荷運作。計時器於照射後 1.80 s 閃亮。下列事件首次發生的次序是甚麼？\n(1) 負荷開始接收電能。\n(2) 光子產生載流子。\n(3) 連接處電場分離載流子。\n(4) 電容器電荷首次歸零。\n(5) 計時器閃亮。\nThe solar cell shown is connected in darkness to a precharged capacitor with voltage opposing the photovoltage; S is initially open. Under illumination $6.00\\times10^{15}$ electron–hole pairs are separated per second. During reverse charging the constant recombination rate is unknown but at least $1.00\\times10^{15}$ pairs per second; after charge reaches zero, $0.500\\times10^{15}$ pairs per second recombine. The remaining separated pairs change capacitor charge. Initial reverse charge magnitude is 1.20 mC. At 1.40 s the meter shows charge magnitude 0.100 mC but not its sign. S closes and the load works when forward charge has accumulated to 0.400 mC after zero. A timer flashes at 1.80 s. What is the order in which the events first occur?\n(1) The load starts receiving electrical energy.\n(2) Photons generate carriers.\n(3) The junction field separates carriers.\n(4) Capacitor charge first reaches zero.\n(5) The timer flashes.",
+    "imageUrl": "q2.png",
+    "options": {
+      "A": "$(2)\\to(3)\\to(4)\\to(5)\\to(1)$",
+      "B": "$(2)\\to(3)\\to(5)\\to(4)\\to(1)$",
+      "C": "$(2)\\to(4)\\to(3)\\to(5)\\to(1)$",
+      "D": "$(2)\\to(3)\\to(4)\\to(1)\\to(5)$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 3,
+    "section": "C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "每塊太陽能板面積 $3.40\\ \\text{m}^2$。首 $45\\ \\text{min}$ 輻照度為 $720\\ \\text{W m}^{-2}$、效率 $18\\%$；其後 $75\\ \\text{min}$ 為 $460\\ \\text{W m}^{-2}$、$22\\%$。有固定方向 X、Y 兩種板，兩時段入射光與法線的夾角分別為 X：$40^\\circ,55^\\circ$；Y：$65^\\circ,20^\\circ$。貯能器保留輸入電能的 $85\\%$，任何時刻總輸入不得超過 $1.75\\ \\text{kW}$，不准切斷板或削減輸入。要安裝最多板，並在此前提下令兩時段總貯能最大，應安裝多少塊 X、Y？\nEach solar panel has area $3.40\\ \\text{m}^2$. For the first $45\\ \\text{min}$ the irradiance is $720\\ \\text{W m}^{-2}$ and efficiency is $18\\%$; for the next $75\\ \\text{min}$ these are $460\\ \\text{W m}^{-2}$ and $22\\%$. Fixed orientations X and Y give angles to the normal in the two periods of X: $40^\\circ,55^\\circ$; Y: $65^\\circ,20^\\circ$. Storage retains $85\\%$ of electrical input; total instantaneous input must not exceed $1.75\\ \\text{kW}$, with no disconnection or clipping. Install as many panels as possible and, subject to that, maximise total energy stored over both periods. How many X and Y panels should be installed?",
+    "imageUrl": "q3.png",
+    "options": {
+      "A": "X: 4; Y: 2",
+      "B": "X: 3; Y: 4",
+      "C": "X: 2; Y: 4",
+      "D": "X: 3; Y: 3"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 4,
+    "section": "C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "加工設備每週期接收 $360\\ \\text{kJ}$ 電能，供電站耗源能 $600\\ \\text{kJ}$。設備提供 $144\\ \\text{kJ}$ 有用機械能，其餘為熱。修改後，回收比例 $x$ 的廢熱，其中 $75\\%$ 真正供有用加熱；回收器額外消耗 $36.0x\\ \\text{kJ}$ 電能（由同一供電站提供），全數散失，原機械輸出不變。終端效率須至少 $55.0\\%$，且總電能輸入不超過 $378\\ \\text{kJ}$。哪個 $x$ 合規？\nA processing unit receives $360\\ \\text{kJ}$ of electricity per cycle from a station using $600\\ \\text{kJ}$ of source energy. It delivers $144\\ \\text{kJ}$ of useful mechanical energy; the remainder is heat. A modification recovers fraction $x$ of this waste heat, of which $75\\%$ serves useful heating. The recovery device consumes an extra $36.0x\\ \\text{kJ}$ of electricity (from the same station), all dissipated; mechanical output is unchanged. End-use efficiency must be at least $55.0\\%$ and total delivered electrical input at most $378\\ \\text{kJ}$. Which $x$ is feasible?",
+    "imageUrl": "q4.png",
+    "options": {
+      "A": "$0.30$",
+      "B": "$0.36$",
+      "C": "$0.42$",
+      "D": "$0.54$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 5,
+    "section": "C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "圖中列出三塊假想窗片的可見光和紅外線吸收率 A、反射率 R，波段內各率恆定。入射可見光及紅外線功率分別為 240 W、420 W。窗片前可選無吸收的反射式遮光片（兩波段均透射 90%），或不裝。窗片吸收能量的四分之一傳入室內。要求透入室內的可見光功率介乎 150 與 160 W，並使紅外線得熱最少。只計紅外線得熱。選哪個組合？ 忽略多次反射。\nThe diagram gives absorptance A and reflectance R of three hypothetical panes in visible and infrared bands, constant within each band. Incident visible and infrared powers are 240 W and 420 W. An optional non-absorbing reflective shade transmits 90% of both bands before they reach the pane; otherwise no shade is fitted. One quarter of energy absorbed by the pane flows indoors. Transmitted visible power indoors must be between 150 and 160 W. Which combination minimises infrared heat gain, considering infrared heat gain only? Neglect multiple reflections.",
+    "imageUrl": "q5.png",
+    "options": {
+      "A": "J；裝遮光片\nJ; shade fitted",
+      "B": "J；不裝遮光片\nJ; shade omitted",
+      "C": "L；不裝遮光片\nL; shade omitted",
+      "D": "K；不裝遮光片\nK; shade omitted"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 6,
+    "section": "C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "兩板 J、K 如圖相接，等截面，外面維持 $41^\\circ$C 和 $17^\\circ$C，熱阻為 $2R$ 和 $3R$（整塊板的溫差除以熱流率）。現於接觸面加一薄電熱器，恆定供熱 $6/R$（以 $R$ 的數值用 K W$^{-1}$ 計，功率用 W）。忽略側面熱散失。哪些正確？\n(1) 加熱後 J 的熱流率仍由左向右。\n(2) 加熱後接觸面溫度為 $38.6^\\circ$C。\n(3) 電熱器的熱量全數向右流，左外面不再供熱。\n(4) 電熱器功率加倍後，J 的熱流方向反轉。\nSlabs J and K touch as shown, with equal cross-sections, outer faces fixed at $41^\\circ$C and $17^\\circ$C and thermal resistances $2R$ and $3R$ (whole-slab temperature difference divided by heat transfer rate). A thin heater at their interface now supplies constant power $6/R$ (with $R$ in K W$^{-1}$ and power in W). Neglect lateral losses. Which statements are correct?\n(1) With the heater, heat still flows left to right through J.\n(2) The heated interface temperature is $38.6^\\circ$C.\n(3) All heater energy flows rightwards and the left outer face no longer supplies heat.\n(4) Doubling heater power reverses the heat flow through J.",
+    "imageUrl": "q6.png",
+    "options": {
+      "A": "只有 (1)、(2) 及 (4)\n(1), (2) and (4) only",
+      "B": "只有 (1) 及 (3)\n(1) and (3) only",
+      "C": "只有 (2) 及 (4)\n(2) and (4) only",
+      "D": "只有 (2)、(3) 及 (4)\n(2), (3) and (4) only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 7,
+    "section": "C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "一個假想抽水蓄能設施的有效水頭固定為 $84.0\\ \\text{m}$。兩時段的剩餘電功率如圖，抽水效率 $78\\%$，發電效率 $86\\%$。上池原有 $1.80\\times10^7\\ \\text{kg}$ 水，最大容量 $9.30\\times10^7\\ \\text{kg}$；充能後發電時必須保留至少 $2.10\\times10^7\\ \\text{kg}$。達上池容量後停止抽水。兩段充能後，可向外輸出的最大電能是多少？取 $g=9.81\\ \\text{m s}^{-2}$。\nA hypothetical pumped storage installation has fixed effective head $84.0\\ \\text{m}$. Surplus electrical power in two intervals is shown. Pumping efficiency is $78\\%$ and generating efficiency $86\\%$. The upper reservoir initially holds $1.80\\times10^7\\ \\text{kg}$ and its capacity is $9.30\\times10^7\\ \\text{kg}$. After charging, generation must leave at least $2.10\\times10^7\\ \\text{kg}$ in the upper reservoir. Pumping stops at capacity. What maximum electrical energy can be delivered after both charging intervals? Take $g=9.81\\ \\text{m s}^{-2}$.",
+    "imageUrl": "q7.png",
+    "options": {
+      "A": "$12.9\\ \\text{MWh}$",
+      "B": "$14.2\\ \\text{MWh}$",
+      "C": "$15.4\\ \\text{MWh}$",
+      "D": "$17.9\\ \\text{MWh}$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 8,
+    "section": "C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "假想核裂變教學模型中，減速劑 J 使 70% 入射快中子減速、10% 直接被吸收，其餘逸出；K 的相應比率為 90%、6%。已減速中子之中 J 有 80%、K 有 55% 引發裂變，其他已減速中子離開試驗，不再回收。起初比例 x 的快中子通過 J，其餘通過 K。所有首次逸出的快中子再通過 K 一次，與首次通過 K 時的比例相同；其後不再回收。全部裂變數與直接吸收數（兩次合計）分別須至少為初始中子數的 0.600 及不超過 0.0930。哪個 x 合格？每個中子至多計一次裂變。\nIn a hypothetical fission teaching model moderator J slows 70% of incident fast neutrons and directly absorbs 10%; the rest escape. Corresponding fractions for K are 90% and 6%. Of slowed neutrons, 80% for J and 55% for K induce fission; other slowed neutrons leave the trial without recycling. Initially fraction x of fast neutrons passes through J and the rest through K. All fast neutrons escaping the first pass undergo one further pass through K with the same fractions as on the first pass, with no subsequent recycling. Fissions and direct absorptions (both passes combined) must respectively be at least 0.600 and no more than 0.0930 of initial neutron number. Which x qualifies? Each neutron counts towards at most one fission.",
+    "imageUrl": "q8.png",
+    "options": {
+      "A": "$0.45$",
+      "B": "$0.60$",
+      "C": "$0.74$",
+      "D": "$0.85$"
+    },
+    "correctAnswer": "B"
+  }
+]

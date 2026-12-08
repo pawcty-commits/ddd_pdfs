@@ -1,0 +1,67 @@
+{
+  "paperTitleZh": "生物 全新模擬卷 — 卷二 丁部 生物工程",
+  "paperTitle": "Biology Mock — Paper 2 Section D Biotechnology",
+  "durationMinutes": 60,
+  "totalMarks": 20,
+  "questions": [
+    {
+      "questionNumber": 4,
+      "section": "D",
+      "categoryZh": "生物工程",
+      "categoryEn": "Biotechnology",
+      "difficultyGrade": "中難",
+      "figureSpecId": "B4-P2D",
+      "totalMarks": 20,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "(a) 一個種質保存園以植物組織培養保存不易靠種子繁殖的本地薯類。每個來源植株是一條獨立品系。同一品系內的苗均由該來源的芽組織經有絲分裂而來。兩種安排各育成相同總數的苗，但分配給各品系的名額不同。記錄顯示移栽後有些品系的苗全部未能存活。\n(b) 保存園亦收藏已嫁接的果樹。一株果樹地面以上接穗的舊標籤脫落。技術員分析接穗的葉、嫁接點以下砧木的嫩芽，以及兩棵有可靠標籤的參照樹的葉。圖表列出兩個互不相關的 DNA 指紋標記位置的片段長度；每個樣本均來自同一株的一種組織。\n\n| 配置 | 來源品系數 | 每個品系的苗數 | 存活苗數 | 仍有存活苗的品系數 |\n| --- | --- | --- | --- | --- |\n| U | $6$ | $18$ | $90$ | $5$ |\n| V | $12$ | $9$ | $84$ | $10$ |\n\n| 樣本 | 標記 I 片段長度（bp） | 標記 II 片段長度（bp） |\n| --- | --- | --- |\n| S | $142,168$ | $205,219$ |\n| R | $150,168$ | $197,219$ |\n| F | $142,168$ | $205,219$ |\n| G | $142,168$ | $197,219$ |\n計算 U 及 V 的幼苗移栽存活率。（2 分）",
+          "questionTextEn": "(a) A germplasm garden uses plant tissue culture to conserve a local tuber crop that is difficult to propagate from seed. Each source plant represents one distinct line. Plantlets within each line arise by mitosis from buds of that source. Two allocations produce equal total numbers of plantlets, but allocate places differently across lines. Some lines have no survivors after transplanting.\n(b) The garden also maintains grafted fruit trees. The label of a scion has fallen off. Staff analyse leaves from the scion, a shoot of the rootstock below the graft and leaves of two reliably labelled reference trees. Two unrelated DNA fingerprint loci are shown as fragment lengths. Each sample comes from one tissue on one tree.\n\n| Allocation | Source lines | Plantlets per line | Surviving plantlets | Lines with survivors |\n| --- | --- | --- | --- | --- |\n| U | $6$ | $18$ | $90$ | $5$ |\n| V | $12$ | $9$ | $84$ | $10$ |\n\n| Sample | Locus I fragment lengths (bp) | Locus II fragment lengths (bp) |\n| --- | --- | --- |\n| S | $142,168$ | $205,219$ |\n| R | $150,168$ | $197,219$ |\n| F | $142,168$ | $205,219$ |\n| G | $142,168$ | $197,219$ |\nCalculate transplant survival of plantlets in U and V. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "解釋以芽進行組織培養，為何既可保存某來源的特徵，又未必能保存整個作物的多樣性。（3 分）",
+          "questionTextEn": "Explain why tissue culture from buds can preserve traits of one source yet fail to conserve diversity across the crop. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(iii)",
+          "questionTextZh": "利用 (a)(i) 和表中品系資料，比較哪個安排較符合保存不同來源品系的目標。（2 分）",
+          "questionTextEn": "Using (a)(i) and the line records, compare the allocations for retaining distinct source lines. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(iv)",
+          "questionTextZh": "某品系的幼苗在單一花床存活率低。設計保留品系身分的移栽比較，分辨「品系本身存活率低」與「只因該花床條件差」，並說明在哪種結果下兩個單一解釋均不足。（3 分）",
+          "questionTextEn": "One line survives poorly in one bed. Design a traceable transplant comparison distinguishing a line effect from a bed effect alone. State also which outcome would make both simple explanations inadequate. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "比較 S 與參照 F 和 G 在兩個標記位置的結果。（2 分）",
+          "questionTextEn": "Compare S with references F and G at the two loci. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "解釋為何不能單靠 R 的指紋判定接穗身分，即使 R 的嫩芽與接穗生長在同一棵樹上。（3 分）",
+          "questionTextEn": "Explain why R alone cannot identify the scion, although both shoots grow on the same grafted tree. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "評價「S 在兩個位置符合 F，所以足以證明它一定源自 F 那一棵樹」的說法。（2 分）",
+          "questionTextEn": "Evaluate the claim that a match at both loci proves S came from the individual tree F. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(iv)",
+          "questionTextZh": "研究員核對另一棵來源不明的嫁接樹。首次取樣時，標記為接穗及砧木的兩份樣本在兩個標記上均吻合。有兩個解釋：取錯嫁接點以下的組織，或正確接穗與砧木在這兩個標記恰巧吻合。設計可追溯的重測，說明能分辨兩者的預期模式及仍不能判定的情況。（3 分）",
+          "questionTextEn": "Researchers audit a different grafted tree of unknown origin. The first samples labelled scion and rootstock match at both loci. Competing explanations are sampling below the graft and a genuine scion that happens to match its rootstock at the two loci. Design a traceable retest, give the contrasting expected patterns and identify an inconclusive outcome. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1784 @@
+{
+  "subjectCode": "math",
+  "paperNo": 2,
+  "part": "",
+  "year": "MATH-SET-2",
+  "paperTitleZh": "數學必修部分全新模擬卷 — 卷二",
+  "paperTitle": "Mathematics Compulsory Part Mock — Paper 2",
+  "durationMinutes": 75,
+  "totalMarks": 45,
+  "questionCount": 45,
+  "sections": [
+    {
+      "id": "A",
+      "titleZh": "甲部",
+      "titleEn": "Section A",
+      "count": 30
+    },
+    {
+      "id": "B",
+      "titleZh": "乙部",
+      "titleEn": "Section B",
+      "count": 15
+    }
+  ],
+  "mathDelimiter": "$",
+  "noticeZh": "非官方模擬練習 · 只供溫習之用",
+  "noticeEn": "Unofficial mock paper · for revision only",
+  "instructionsZh": "考生須先細閱答題紙上的指示。考試開始宣布後，考生須先在答題紙的空位填寫所需資料。「考試完畢」宣布後，考生不會獲得額外時間。\n當獲告知可以翻開本試卷時，考生應檢查試題是否齊全。留意最後一題之後的「試卷完」字樣。\n本試卷各題佔分相等。\n全部題目均須作答。考生宜用 HB 鉛筆在答題紙上填畫答案，以便用潔淨的橡皮擦去錯誤的標記。考生必須清楚填畫答案，否則若答案未能被讀取，將會失分。\n每題只可填畫一個答案。若填畫多個答案，則該題不給分。\n答案錯，不另扣分。",
+  "instructionsEn": "Read carefully the instructions on the Answer Sheet. After the announcement of the start of the examination, you should first insert the information required in the spaces provided. No extra time will be given after the 'Time is up' announcement.\nWhen told to open this book, you should check that all the questions are there. Look for the words 'END OF PAPER' after the last question.\nAll questions carry equal marks.\nANSWER ALL QUESTIONS. You are advised to use an HB pencil to mark all the answers on the Answer Sheet, so that wrong marks can be completely erased with a clean rubber. You must mark the answers clearly; otherwise you will lose marks if the answers cannot be captured.\nYou should mark only ONE answer for each question. If you mark more than one answer, you will receive NO MARKS for that question.\nNo marks will be deducted for wrong answers.",
+  "questions": [
+    {
+      "questionNumber": 1,
+      "topicCode": "ALG",
+      "crossTopics": [],
+      "categoryZh": "展開",
+      "categoryEn": "Expansion",
+      "questionTextZh": "$(2p+3q)^{2}-(2p-3q)^{2}-5pq=$",
+      "questionTextEn": "$(2p+3q)^{2}-(2p-3q)^{2}-5pq=$",
+      "options": {
+        "A": "$-19pq$",
+        "B": "$19pq$",
+        "C": "$24pq$",
+        "D": "$29pq$"
+      },
+      "answer": "B",
+      "correctAnswer": "B",
+      "optionsEn": {
+        "A": "$-19pq$",
+        "B": "$19pq$",
+        "C": "$24pq$",
+        "D": "$29pq$"
+      },
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 3,
+      "difficultyScore": 3,
+      "designId": "MATH-SET-2-P2Q1",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "把平方差誤作 $-24pq$ 再加 $5pq$（得 $-19pq$）；或漏了 $-5pq$（得 $24pq$）；或把減 $5pq$ 當作加 $5pq$（得 $29pq$）。",
+        "reasoning": "$(2p+3q)^{2}-(2p-3q)^{2}=24pq$，再減 $5pq$ 得 $19pq$。"
+      }
+    },
+    {
+      "questionNumber": 2,
+      "topicCode": "IND",
+      "crossTopics": [],
+      "categoryZh": "指數律",
+      "categoryEn": "Laws of Indices",
+      "questionTextZh": "$(5m^{-3})^{2}\\div (2m^{2})^{-1}=$",
+      "questionTextEn": "$(5m^{-3})^{2}\\div (2m^{2})^{-1}=$",
+      "options": {
+        "A": "$50m^{4}$",
+        "B": "$\\dfrac{25}{2m^{4}}$",
+        "C": "$\\dfrac{50}{m^{4}}$",
+        "D": "$\\dfrac{50}{m^{8}}$"
+      },
+      "answer": "C",
+      "correctAnswer": "C",
+      "optionsEn": {
+        "A": "$50m^{4}$",
+        "B": "$\\dfrac{25}{2m^{4}}$",
+        "C": "$\\dfrac{50}{m^{4}}$",
+        "D": "$\\dfrac{50}{m^{8}}$"
+      },
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "designId": "MATH-SET-2-P2Q2",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "最後指數的符號弄錯（得 $50m^{4}$）；或把 $(2m^{2})^{-1}$ 誤作 $2m^{-2}$，只把變數部分倒轉（得 $\\frac{25}{2m^{4}}$）；或除法時指數相加而不是相減（得 $\\frac{50}{m^{8}}$）。",
+        "reasoning": "$(5m^{-3})^{2}=25m^{-6}$，$(2m^{2})^{-1}=\\dfrac{1}{2m^{2}}$，故 $25m^{-6}\\div\\dfrac{1}{2m^{2}}=50m^{-4}=\\dfrac{50}{m^{4}}$。"
+      }
+    },
+    {
+      "questionNumber": 3,
+      "topicCode": "ALG",
+      "crossTopics": [],
+      "categoryZh": "公式的主項",
+      "categoryEn": "Change of Subject",
+      "questionTextZh": "若 $s=\\dfrac{4}{t+1}+\\dfrac{2t}{t+1}$，則 $t=$",
+      "questionTextEn": "If $s=\\dfrac{4}{t+1}+\\dfrac{2t}{t+1}$, then $t=$",
+      "options": {
+        "A": "$\\dfrac{s-4}{s-2}$",
+        "B": "$\\dfrac{6-s}{s-2}$",
+        "C": "$\\dfrac{4-s}{s+2}$",
+        "D": "$\\dfrac{4-s}{s-2}$"
+      },
+      "answer": "D",
+      "correctAnswer": "D",
+      "optionsEn": {
+        "A": "$\\dfrac{s-4}{s-2}$",
+        "B": "$\\dfrac{6-s}{s-2}$",
+        "C": "$\\dfrac{4-s}{s+2}$",
+        "D": "$\\dfrac{4-s}{s-2}$"
+      },
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "designId": "MATH-SET-2-P2Q3",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "通分後分子 $4-s$ 的符號弄錯（得 $\\frac{s-4}{s-2}$）；或把第二項 $\\frac{2t}{t+1}$ 誤作常數 $2$（得 $\\frac{6-s}{s-2}$）；或移項時 $2t$ 的符號弄錯（得 $\\frac{4-s}{s+2}$）。",
+        "reasoning": "$s=\\dfrac{4+2t}{t+1}$，故 $s(t+1)=4+2t$，$st-2t=4-s$，$t(s-2)=4-s$，$t=\\dfrac{4-s}{s-2}$。"
+      }
+    },
+    {
+      "questionNumber": 4,
+      "topicCode": "APPROX",
+      "crossTopics": [],
+      "categoryZh": "近似與誤差",
+      "categoryEn": "Approximation and Errors",
+      "questionTextZh": "下列有關 $\\sqrt{410}$ 的敘述，何者正確？",
+      "questionTextEn": "Which of the following statements about $\\sqrt{410}$ is true?",
+      "options": {
+        "A": "準確至兩位小數為 $20.24$。",
+        "B": "準確至最接近的整數為 $21$。",
+        "C": "準確至三位有效數字為 $20.2$。",
+        "D": "準確至一位小數為 $20.3$。"
+      },
+      "answer": "C",
+      "correctAnswer": "C",
+      "optionsEn": {
+        "A": "It is $20.24$ correct to 2 decimal places.",
+        "B": "It is $21$ correct to the nearest integer.",
+        "C": "It is $20.2$ correct to 3 significant figures.",
+        "D": "It is $20.3$ correct to 1 decimal place."
+      },
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 3,
+      "difficultyScore": 3,
+      "designId": "MATH-SET-2-P2Q4",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "誤把 $20.248\\dots$ 捨入：兩位小數誤作 $20.24$（應為 $20.25$）；整數誤作 $21$；一位小數誤作 $20.3$（應為 $20.2$）。",
+        "reasoning": "$\\sqrt{410}=20.248\\dots$，故準確至兩位小數為 $20.25$、至最接近的整數為 $20$、至三位有效數字為 $20.2$、至一位小數為 $20.2$。"
+      }
+    },
+    {
+      "questionNumber": 5,
+      "topicCode": "ALG",
+      "crossTopics": [],
+      "categoryZh": "聯立方程",
+      "categoryEn": "Simultaneous Equations",
+      "questionTextZh": "某水果店售賣橙及梨。$2$ 個橙及 $3$ 個梨售 $\\$41$，$3$ 個橙及 $2$ 個梨售 $\\$44$。求 $5$ 個橙及 $4$ 個梨的售價。",
+      "questionTextEn": "A fruit shop sells oranges and pears. $2$ oranges and $3$ pears cost $\\$41$, while $3$ oranges and $2$ pears cost $\\$44$. Find the cost of $5$ oranges and $4$ pears.",
+      "options": {
+        "A": "$\\$75$",
+        "B": "$\\$78$",
+        "C": "$\\$81$",
+        "D": "$\\$84$"
+      },
+      "answer": "B",
+      "correctAnswer": "B",
+      "optionsEn": {
+        "A": "$\\$75$",
+        "B": "$\\$78$",
+        "C": "$\\$81$",
+        "D": "$\\$84$"
+      },
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 3,
+      "difficultyScore": 3,
+      "designId": "MATH-SET-2-P2Q5",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "未解出橙及梨的單價便亂配組合：$4$ 橙 $+5$ 梨 $=\\$75$；$6$ 橙 $+3$ 梨 $=\\$81$；$7$ 橙 $+2$ 梨 $=\\$84$。",
+        "reasoning": "設橙每個 $\\$x$，梨每個 $\\$y$，則 $2x+3y=41$，$3x+2y=44$。相加得 $x+y=17$，相減得 $x-y=3$，故 $x=10$，$y=7$。$5x+4y=78$。",
+        "optionValues": [
+          75.0,
+          78.0,
+          81.0,
+          84.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 6,
+      "topicCode": "POLY",
+      "crossTopics": [],
+      "categoryZh": "恆等式",
+      "categoryEn": "Identities",
+      "questionTextZh": "若 $2(x+3)^{2}+5(x-1)\\equiv ax^{2}+bx+c$，其中 $a$、$b$ 及 $c$ 為常數，則 $a-b-c=$",
+      "questionTextEn": "If $2(x+3)^{2}+5(x-1)\\equiv ax^{2}+bx+c$, where $a$, $b$ and $c$ are constants, then $a-b-c=$",
+      "options": {
+        "A": "$-28$",
+        "B": "$-2$",
+        "C": "$2$",
+        "D": "$32$"
+      },
+      "answer": "A",
+      "correctAnswer": "A",
+      "optionsEn": {
+        "A": "$-28$",
+        "B": "$-2$",
+        "C": "$2$",
+        "D": "$32$"
+      },
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 3,
+      "difficultyScore": 3,
+      "designId": "MATH-SET-2-P2Q6",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "展開後把常數項 $13$ 誤作 $18-5$ 的符號組合：$a-b+c=-2$；$b-a-c=2$；$a+b+c=32$（問錯組合）。",
+        "reasoning": "展開得 $2x^{2}+12x+18+5x-5=2x^{2}+17x+13$，故 $a=2$、$b=17$、$c=13$，$a-b-c=-28$。",
+        "optionValues": [
+          -28.0,
+          -2.0,
+          2.0,
+          32.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 7,
+      "topicCode": "QUAD",
+      "crossTopics": [],
+      "categoryZh": "二次方程",
+      "categoryEn": "Quadratic Equations",
+      "questionTextZh": "設 $k$ 為常數。方程 $x^{2}-5x=(2k+1)^{2}-5(2k+1)$ 的兩根之積為",
+      "questionTextEn": "Let $k$ be a constant. The product of the two roots of the equation $x^{2}-5x=(2k+1)^{2}-5(2k+1)$ is",
+      "options": {
+        "A": "$-4k^{2}+6k+4$",
+        "B": "$-4k^{2}+6k-4$",
+        "C": "$-4k^{2}-6k+4$",
+        "D": "$4k^{2}+6k+4$"
+      },
+      "answer": "A",
+      "correctAnswer": "A",
+      "optionsEn": {
+        "A": "$-4k^{2}+6k+4$",
+        "B": "$-4k^{2}+6k-4$",
+        "C": "$-4k^{2}-6k+4$",
+        "D": "$4k^{2}+6k+4$"
+      },
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "designId": "MATH-SET-2-P2Q7",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "代換後另一根誤作 $2k-4$ 或 $5-(2k+1)$ 的符號弄錯：常數項符號錯得 $-4k^{2}+6k-4$；$6k$ 項符號錯得 $-4k^{2}-6k+4$；$k^{2}$ 項符號錯得 $4k^{2}+6k+4$。",
+        "reasoning": "設 $u=2k+1$，方程化為 $x^{2}-5x=u^{2}-5u$，即 $(x-u)(x+u-5)=0$，兩根為 $2k+1$ 及 $4-2k$，其積為 $(2k+1)(4-2k)=-4k^{2}+6k+4$。"
+      }
+    },
+    {
+      "questionNumber": 8,
+      "topicCode": "FUNC",
+      "crossTopics": [],
+      "categoryZh": "函數",
+      "categoryEn": "Functions",
+      "questionTextZh": "設 $h(x)=(x-2)(x+b)$，其中 $b$ 為常數。若 $h(2)=h(4)$，則 $h(b)=$",
+      "questionTextEn": "Let $h(x)=(x-2)(x+b)$, where $b$ is a constant. If $h(2)=h(4)$, then $h(b)=$",
+      "options": {
+        "A": "$-48$",
+        "B": "$0$",
+        "C": "$48$",
+        "D": "$96$"
+      },
+      "answer": "C",
+      "correctAnswer": "C",
+      "optionsEn": {
+        "A": "$-48$",
+        "B": "$0$",
+        "C": "$48$",
+        "D": "$96$"
+      },
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "designId": "MATH-SET-2-P2Q8",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "求 $b$ 時 $h(4)=2(4+b)$ 誤作 $0$ 以外的數；或把 $h(b)$ 誤作 $h(2)=0$；或把 $(b-2)$ 誤作 $2(b-2)$（得 $96$）；或一因式符號錯（得 $-48$）。",
+        "reasoning": "$h(2)=0$，$h(4)=2(4+b)$，故 $4+b=0$，$b=-4$。$h(-4)=(-6)(-8)=48$。",
+        "optionValues": [
+          -48.0,
+          0.0,
+          48.0,
+          96.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 9,
+      "topicCode": "POLY",
+      "crossTopics": [],
+      "categoryZh": "餘式定理",
+      "categoryEn": "Remainder Theorem",
+      "questionTextZh": "設 $f(x)=x^{3}+ax^{2}+4x+8$，其中 $a$ 為常數。若 $x+a$ 是 $f(x)$ 的因式，求 $f(x)$ 除以 $x-4$ 時的餘數。",
+      "questionTextEn": "Let $f(x)=x^{3}+ax^{2}+4x+8$, where $a$ is a constant. If $x+a$ is a factor of $f(x)$, find the remainder when $f(x)$ is divided by $x-4$.",
+      "options": {
+        "A": "$56$",
+        "B": "$88$",
+        "C": "$104$",
+        "D": "$120$"
+      },
+      "answer": "D",
+      "correctAnswer": "D",
+      "optionsEn": {
+        "A": "$56$",
+        "B": "$88$",
+        "C": "$104$",
+        "D": "$120$"
+      },
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "designId": "MATH-SET-2-P2Q9",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "$a$ 的符號弄錯（取 $a=-2$，餘數 $56$）；或計 $f(4)$ 時漏了 $16a$ 一項（得 $88$）；或常數項符號錯（得 $104$）。",
+        "reasoning": "$f(-a)=-a^{3}+a^{3}-4a+8=-4a+8=0$，故 $a=2$。餘數為 $f(4)=64+32+16+8=120$。",
+        "optionValues": [
+          56.0,
+          88.0,
+          104.0,
+          120.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 10,
+      "topicCode": "INEQ",
+      "crossTopics": [],
+      "categoryZh": "不等式",
+      "categoryEn": "Inequalities",
+      "questionTextZh": "不等式 $\\dfrac{3-x}{2}\\ge 5$ 或 $2x+7<-5$ 的解為",
+      "questionTextEn": "The solution of the inequalities $\\dfrac{3-x}{2}\\ge 5$ or $2x+7<-5$ is",
+      "options": {
+        "A": "$x<-6$",
+        "B": "$x\\le -7$",
+        "C": "$-7\\le x<-6$",
+        "D": "$x>-6$"
+      },
+      "answer": "A",
+      "correctAnswer": "A",
+      "optionsEn": {
+        "A": "$x<-6$",
+        "B": "$x\\le -7$",
+        "C": "$-7\\le x<-6$",
+        "D": "$x>-6$"
+      },
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "designId": "MATH-SET-2-P2Q10",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "只解出其中一式（得 $x\\le -7$）；或把「或」當作「且」（得 $-7\\le x<-6$）；或除以負數時沒有把不等號反向（得 $x>-6$）。",
+        "reasoning": "$\\dfrac{3-x}{2}\\ge 5$ 得 $x\\le -7$；$2x+7<-5$ 得 $x<-6$。兩者以「或」連接，解為 $x<-6$。"
+      }
+    },
+    {
+      "questionNumber": 11,
+      "topicCode": "PCT",
+      "crossTopics": [],
+      "categoryZh": "百分法",
+      "categoryEn": "Percentages",
+      "questionTextZh": "某商品的原價為 $\\$260$。商店先把該商品減價 $15\\%$，再在減價後的售價上減價 $p\\%$。若該商品的最終售價為 $\\$176.8$，則 $p=$",
+      "questionTextEn": "The original price of a product is $\\$260$. A shop first reduces the price of the product by $15\\%$, and then reduces the reduced price further by $p\\%$. If the final price of the product is $\\$176.8$, then $p=$",
+      "options": {
+        "A": "$10$",
+        "B": "$15$",
+        "C": "$20$",
+        "D": "$25$"
+      },
+      "answer": "C",
+      "correctAnswer": "C",
+      "optionsEn": {
+        "A": "$10$",
+        "B": "$15$",
+        "C": "$20$",
+        "D": "$25$"
+      },
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "designId": "MATH-SET-2-P2Q11",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "照抄第一次減價的百分率 $15$；或把最終售價誤作第一次減價後售價的 $90\\%$（得 $10$）或 $75\\%$（得 $25$）。",
+        "reasoning": "第一次減價後售價 $=260\\times(1-15\\%)=221$。$221\\times(1-p\\%)=176.8$，故 $1-p\\%=0.8$，$p=20$。",
+        "optionValues": [
+          10.0,
+          15.0,
+          20.0,
+          25.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 12,
+      "topicCode": "MENS",
+      "crossTopics": [],
+      "categoryZh": "平均速率",
+      "categoryEn": "Average Speed",
+      "questionTextZh": "某汽車以 $72$ km/h 的速率行駛 $20$ 分鐘，再以 $36$ km/h 的速率行駛 $30$ 分鐘，最後以 $30$ km/h 的速率行駛 $10$ 分鐘。求該汽車全程的平均速率。",
+      "questionTextEn": "A car travels at $72$ km/h for $20$ minutes, then at $36$ km/h for $30$ minutes, and finally at $30$ km/h for $10$ minutes. Find the average speed of the car for the whole journey.",
+      "options": {
+        "A": "$42$ km/h",
+        "B": "$45$ km/h",
+        "C": "$46$ km/h",
+        "D": "$47$ km/h"
+      },
+      "answer": "D",
+      "correctAnswer": "D",
+      "optionsEn": {
+        "A": "$42$ km/h",
+        "B": "$45$ km/h",
+        "C": "$46$ km/h",
+        "D": "$47$ km/h"
+      },
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "designId": "MATH-SET-2-P2Q12",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "漏了第三段路程（得 $42$ km/h）；或把 $10$ 分鐘誤作 $0.1$ 小時（第三段距離誤作 $3$ km，總距離 $45$ km）；或直接取三個速率的簡單平均數 $46$ km/h。",
+        "reasoning": "三段距離分別為 $72\\times\\dfrac{1}{3}=24$ km、$36\\times\\dfrac{1}{2}=18$ km、$30\\times\\dfrac{1}{6}=5$ km，總距離 $47$ km，總時間 $1$ 小時，平均速率 $47$ km/h。",
+        "optionValues": [
+          42.0,
+          45.0,
+          46.0,
+          47.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 13,
+      "topicCode": "VAR",
+      "crossTopics": [],
+      "categoryZh": "變分",
+      "categoryEn": "Variation",
+      "questionTextZh": "設 $z$ 隨 $x$ 正變及隨 $y^{2}$ 反變。若 $x$ 增加 $25\\%$，而 $z$ 減少 $20\\%$，則 $y$ 的百分變化為",
+      "questionTextEn": "Let $z$ vary directly as $x$ and inversely as $y^{2}$. If $x$ is increased by $25\\%$ and $z$ is decreased by $20\\%$, then the percentage change in $y$ is",
+      "options": {
+        "A": "減少 $25\\%$",
+        "B": "增加 $20\\%$",
+        "C": "增加 $25\\%$",
+        "D": "增加 $50\\%$"
+      },
+      "answer": "C",
+      "correctAnswer": "C",
+      "optionsEn": {
+        "A": "decreased by $25\\%$",
+        "B": "increased by $20\\%$",
+        "C": "increased by $25\\%$",
+        "D": "increased by $50\\%$"
+      },
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 3,
+      "difficultyScore": 3,
+      "designId": "MATH-SET-2-P2Q13",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "誤以為 $y$ 與 $z$ 同向變化（得減少 $25\\%$）；或照抄 $z$ 的百分變化（得增加 $20\\%$）；或把 $(y'/y)^{2}=1.5625$ 誤作 $y'/y=1.5$（得增加 $50\\%$）。",
+        "reasoning": "$z=k\\dfrac{x}{y^{2}}$。$x$ 變為 $1.25$ 倍，$z$ 變為 $0.8$ 倍，故 $\\dfrac{1.25}{(y'/y)^{2}}=0.8$，$(y'/y)^{2}=1.5625$，$y'/y=1.25$，即 $y$ 增加 $25\\%$。"
+      }
+    },
+    {
+      "questionNumber": 14,
+      "topicCode": "FUNC",
+      "crossTopics": [],
+      "categoryZh": "二次函數的圖像",
+      "categoryEn": "Graphs of Quadratic Functions",
+      "questionTextZh": "下列有關 $y=3x^{2}-12x+11$ 的圖像的敘述，何者正確？",
+      "questionTextEn": "Which of the following statements about the graph of $y=3x^{2}-12x+11$ is true?",
+      "options": {
+        "A": "該圖像與 $x$ 軸相交於兩點。",
+        "B": "該圖像的對稱軸為 $x=-2$。",
+        "C": "該圖像的頂點的 $y$ 坐標為 $1$。",
+        "D": "該圖像的 $y$ 截距為 $-9$。"
+      },
+      "answer": "A",
+      "correctAnswer": "A",
+      "optionsEn": {
+        "A": "The graph intersects the $x$-axis at two points.",
+        "B": "The axis of symmetry of the graph is $x=-2$.",
+        "C": "The $y$-coordinate of the vertex of the graph is $1$.",
+        "D": "The $y$-intercept of the graph is $-9$."
+      },
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "designId": "MATH-SET-2-P2Q14",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "誤以為頂點的 $y$ 坐標為負便不與 $x$ 軸相交（判別式 $144-132=12>0$，相交於兩點）；或把頂點 $x$ 坐標的符號弄錯；或把 $y$ 截距誤作 $-9$。",
+        "reasoning": "$y=3(x-2)^{2}-1$，頂點為 $(2,-1)$，對稱軸為 $x=2$，$y$ 截距為 $11$。判別式 $b^{2}-4ac=144-132=12>0$，故圖像與 $x$ 軸相交於兩點。"
+      }
+    },
+    {
+      "questionNumber": 15,
+      "topicCode": "MENS",
+      "crossTopics": [],
+      "categoryZh": "扇形",
+      "categoryEn": "Sectors",
+      "questionTextZh": "某扇形所在圓的直徑為 $16$ cm，弧長為該圓圓周的 $\\dfrac{1}{4}$。求該扇形的面積。",
+      "questionTextEn": "The diameter of the circle containing a sector is $16$ cm, and the arc length of the sector is $\\dfrac{1}{4}$ of the circumference of the circle. Find the area of the sector.",
+      "options": {
+        "A": "$8\\pi$ cm$^{2}$",
+        "B": "$16\\pi$ cm$^{2}$",
+        "C": "$32\\pi$ cm$^{2}$",
+        "D": "$64\\pi$ cm$^{2}$"
+      },
+      "answer": "B",
+      "correctAnswer": "B",
+      "optionsEn": {
+        "A": "$8\\pi$ cm$^{2}$",
+        "B": "$16\\pi$ cm$^{2}$",
+        "C": "$32\\pi$ cm$^{2}$",
+        "D": "$64\\pi$ cm$^{2}$"
+      },
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "designId": "MATH-SET-2-P2Q15",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "弧長誤作圓周的 $\\frac{1}{8}$（得 $8\\pi$）；或用半徑 $\\times$ 弧長而忘記乘 $\\frac{1}{2}$（得 $32\\pi$）；或誤用整個圓的面積 $\\pi r^{2}$（得 $64\\pi$）。",
+        "reasoning": "半徑 $=16\\div 2=8$ cm，圓周 $=16\\pi$ cm，弧長 $=\\dfrac{16\\pi}{4}=4\\pi$ cm。扇形面積 $=\\dfrac{1}{2}\\times 8\\times 4\\pi=16\\pi$ cm$^{2}$。",
+        "optionValues": [
+          8.0,
+          16.0,
+          32.0,
+          64.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 16,
+      "topicCode": "MENS",
+      "crossTopics": [],
+      "categoryZh": "立體的求積",
+      "categoryEn": "Mensuration",
+      "questionTextZh": "某直立圓柱體與某直立圓錐體的底半徑分別為 $4$ cm 及 $r$ cm。若兩者的高之比為 $9:8$，圓錐體與圓柱體的體積之比為 $2:3$，則 $r=$",
+      "questionTextEn": "The base radii of a right circular cylinder and a right circular cone are $4$ cm and $r$ cm respectively. If the ratio of their heights is $9:8$ and the ratio of the volume of the cone to the volume of the cylinder is $2:3$, then $r=$",
+      "options": {
+        "A": "$4$ cm",
+        "B": "$6$ cm",
+        "C": "$9$ cm",
+        "D": "$12$ cm"
+      },
+      "answer": "B",
+      "correctAnswer": "B",
+      "optionsEn": {
+        "A": "$4$ cm",
+        "B": "$6$ cm",
+        "C": "$9$ cm",
+        "D": "$12$ cm"
+      },
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "designId": "MATH-SET-2-P2Q16",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "把體積比的次序弄錯（以圓柱體比圓錐體為 $2:3$，得 $r=9$）；或照抄圓柱體的底半徑 $4$；或誤把求得的半徑當作直徑（得 $12$）；或圓錐體積漏了 $\\frac{1}{3}$。",
+        "reasoning": "圓錐體與圓柱體的體積之比為 $2:3$，即圓柱體與圓錐體的體積之比為 $3:2$。設圓柱體高 $9h$，圓錐體高 $8h$，則 $\\dfrac{\\pi(4^{2})(9h)}{\\frac{1}{3}\\pi r^{2}(8h)}=\\dfrac{3}{2}$，即 $\\dfrac{54}{r^{2}}=\\dfrac{3}{2}$，$r^{2}=36$，$r=6$。",
+        "optionValues": [
+          4.0,
+          6.0,
+          9.0,
+          12.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 17,
+      "topicCode": "PLANE",
+      "crossTopics": [],
+      "categoryZh": "面積與相似",
+      "categoryEn": "Areas and Similarity",
+      "questionTextZh": "圖中，$ABCD$ 為一正方形，邊長 $12$ cm。$P$ 及 $Q$ 分別為 $AB$ 及 $CD$ 的中點。$AQ$ 與 $DP$ 相交於 $R$。求五邊形 $PBCQR$ 的面積。",
+      "questionTextEn": "In the figure, $ABCD$ is a square of side $12$ cm. $P$ and $Q$ are the midpoints of $AB$ and $CD$ respectively. $AQ$ and $DP$ intersect at $R$. Find the area of pentagon $PBCQR$.",
+      "options": {
+        "A": "$54$ cm$^{2}$",
+        "B": "$72$ cm$^{2}$",
+        "C": "$90$ cm$^{2}$",
+        "D": "$108$ cm$^{2}$"
+      },
+      "answer": "C",
+      "correctAnswer": "C",
+      "optionsEn": {
+        "A": "$54$ cm$^{2}$",
+        "B": "$72$ cm$^{2}$",
+        "C": "$90$ cm$^{2}$",
+        "D": "$108$ cm$^{2}$"
+      },
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "designId": "MATH-SET-2-P2Q17",
+      "hasImage": true,
+      "figureSpecId": "MC2-P2Q17",
+      "imageUrl": "figures/MC2-P2Q17.png",
+      "imageDescription": "Square ABCD with P midpoint of AB, Q midpoint of CD; lines AQ and DP crossing at R. Pentagon PBCQR is the region on the right; no areas marked.",
+      "_verify": {
+        "correctCount": 1,
+        "note": "只計三個小三角形的面積之和而忘記由正方形面積減去（得 $54$）；或把五邊形誤作 $\\triangle ABQ$（得 $72$）；或以正方形面積減去四邊形 $ADQR$（得 $108$）。",
+        "reasoning": "$\\triangle APR\\sim\\triangle DQR$（線性比 $1:1$），$R$ 為 $AQ$ 及 $DP$ 的中點。$\\triangle APR$、$\\triangle ADR$ 及 $\\triangle DQR$ 的面積各為 $18$ cm$^{2}$，故五邊形 $PBCQR$ 的面積 $=144-3\\times 18=90$ cm$^{2}$。",
+        "optionValues": [
+          54.0,
+          72.0,
+          90.0,
+          108.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 18,
+      "topicCode": "PLANE",
+      "crossTopics": [],
+      "categoryZh": "畢氏定理",
+      "categoryEn": "Pythagoras' Theorem",
+      "questionTextZh": "圖中，$\\angle ABC=\\angle ACD=90^{\\circ}$。若 $AB=9$ cm、$BC=12$ cm 及 $AD=25$ cm，則四邊形 $ABCD$ 的周界為",
+      "questionTextEn": "In the figure, $\\angle ABC=\\angle ACD=90^{\\circ}$. If $AB=9$ cm, $BC=12$ cm and $AD=25$ cm, then the perimeter of quadrilateral $ABCD$ is",
+      "options": {
+        "A": "$46$ cm",
+        "B": "$56$ cm",
+        "C": "$66$ cm",
+        "D": "$71$ cm"
+      },
+      "answer": "C",
+      "correctAnswer": "C",
+      "optionsEn": {
+        "A": "$46$ cm",
+        "B": "$56$ cm",
+        "C": "$66$ cm",
+        "D": "$71$ cm"
+      },
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 3,
+      "difficultyScore": 3,
+      "designId": "MATH-SET-2-P2Q18",
+      "hasImage": true,
+      "figureSpecId": "MC2-P2Q18",
+      "imageUrl": "figures/MC2-P2Q18.png",
+      "imageDescription": "Quadrilateral ABCD with right angles at B and C; AB=9 cm, BC=12 cm, AD=25 cm marked. CD is not marked.",
+      "_verify": {
+        "correctCount": 1,
+        "note": "漏了 $CD$ 一邊（得 $46$）；或以減法 $AD-AC$ 求 $CD$（得 $CD=10$，周界 $56$）；或把 $CD$ 誤作 $AD$（得 $71$）。",
+        "reasoning": "在 $\\triangle ABC$ 中，$AC=\\sqrt{9^{2}+12^{2}}=15$ cm。在 $\\triangle ACD$ 中，$CD=\\sqrt{25^{2}-15^{2}}=20$ cm。周界 $=9+12+20+25=66$ cm。",
+        "optionValues": [
+          46.0,
+          56.0,
+          66.0,
+          71.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 19,
+      "topicCode": "PLANE",
+      "crossTopics": [],
+      "categoryZh": "平行線與角",
+      "categoryEn": "Parallel Lines and Angles",
+      "questionTextZh": "圖中，$AB\\parallel CD$。$P$ 為 $AB$ 上的一點，$R$ 為 $CD$ 上的一點，$Q$ 為 $AB$ 與 $CD$ 之間的一點。若 $\\angle APQ=100^{\\circ}$ 及 $\\angle PQR=150^{\\circ}$，則 $\\angle QRC=$",
+      "questionTextEn": "In the figure, $AB\\parallel CD$. $P$ is a point on $AB$, $R$ is a point on $CD$ and $Q$ is a point between $AB$ and $CD$. If $\\angle APQ=100^{\\circ}$ and $\\angle PQR=150^{\\circ}$, then $\\angle QRC=$",
+      "options": {
+        "A": "$30^{\\circ}$",
+        "B": "$50^{\\circ}$",
+        "C": "$100^{\\circ}$",
+        "D": "$130^{\\circ}$"
+      },
+      "answer": "B",
+      "correctAnswer": "B",
+      "optionsEn": {
+        "A": "$30^{\\circ}$",
+        "B": "$50^{\\circ}$",
+        "C": "$100^{\\circ}$",
+        "D": "$130^{\\circ}$"
+      },
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "designId": "MATH-SET-2-P2Q19",
+      "hasImage": true,
+      "figureSpecId": "MC2-P2Q19",
+      "imageUrl": "figures/MC2-P2Q19.png",
+      "imageDescription": "Two parallel lines AB (top) and CD (bottom) with a folded line PQR between them; angles APQ=100 deg and PQR=150 deg marked.",
+      "_verify": {
+        "correctCount": 1,
+        "note": "誤以為 $\\angle QRC$ 與 $\\angle NQR$ 為同旁內角（得 $130^{\\circ}$，實為 $\\angle QRD$）；或誤用 $180^{\\circ}-\\angle PQR$（得 $30^{\\circ}$）；或照抄 $\\angle APQ=100^{\\circ}$。",
+        "reasoning": "過 $Q$ 作平行於 $AB$ 的直線 $MN$：$\\angle PQN=\\angle APQ=100^{\\circ}$（錯角），故 $\\angle NQR=150^{\\circ}-100^{\\circ}=50^{\\circ}$。$\\angle QRC=\\angle NQR=50^{\\circ}$（錯角）。",
+        "optionValues": [
+          30.0,
+          50.0,
+          100.0,
+          130.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 20,
+      "topicCode": "PLANE",
+      "crossTopics": [],
+      "categoryZh": "正多邊形",
+      "categoryEn": "Regular Polygons",
+      "questionTextZh": "某正多邊形的每個外角為 $36^{\\circ}$。下列何者正確？/ I. 該多邊形有 $35$ 條對角線。/ II. 該多邊形的每個內角為 $144^{\\circ}$。/ III. 該多邊形的旋轉對稱摺疊為 $5$ 次。",
+      "questionTextEn": "Each exterior angle of a regular polygon is $36^{\\circ}$. Which of the following is true? / I. The polygon has $35$ diagonals. / II. Each interior angle of the polygon is $144^{\\circ}$. / III. The order of rotational symmetry of the polygon is $5$.",
+      "options": {
+        "A": "只有 I",
+        "B": "只有 II",
+        "C": "只有 I 及 III",
+        "D": "只有 I 及 II"
+      },
+      "answer": "D",
+      "correctAnswer": "D",
+      "optionsEn": {
+        "A": "I only",
+        "B": "II only",
+        "C": "I and III only",
+        "D": "I and II only"
+      },
+      "section": "A",
+      "mcType": "statements",
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "designId": "MATH-SET-2-P2Q20",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "未先由外角求出邊數 $n=10$ 便直接判斷；或把對角線數目誤作 $10\\times 7=70$（忘記除以 $2$）；或把旋轉對稱摺疊誤作 $5$（以為每兩邊一摺）。",
+        "reasoning": "邊數 $n=\\dfrac{360^{\\circ}}{36^{\\circ}}=10$。對角線數目 $=\\dfrac{10\\times 7}{2}=35$（I 正確）。每個內角 $=180^{\\circ}-36^{\\circ}=144^{\\circ}$（II 正確）。正十邊形的旋轉對稱摺疊為 $10$ 次，不是 $5$ 次（III 錯誤）。"
+      }
+    },
+    {
+      "questionNumber": 21,
+      "topicCode": "PLANE",
+      "crossTopics": [],
+      "categoryZh": "菱形與長方形",
+      "categoryEn": "Rhombuses and Rectangles",
+      "questionTextZh": "圖中，$ABCD$ 為一菱形，$CDEF$ 為一長方形。若 $AC$ 為 $ABCD$ 的一條對角線，且 $\\angle BAD=80^{\\circ}$，下列何者正確？/ I. $AC$ 平分 $\\angle BAD$。/ II. $\\angle ABC=\\angle DEF$。/ III. $\\triangle ABC\\cong\\triangle CDA$。",
+      "questionTextEn": "In the figure, $ABCD$ is a rhombus and $CDEF$ is a rectangle. If $AC$ is a diagonal of $ABCD$ and $\\angle BAD=80^{\\circ}$, which of the following is true? / I. $AC$ bisects $\\angle BAD$. / II. $\\angle ABC=\\angle DEF$. / III. $\\triangle ABC\\cong\\triangle CDA$.",
+      "options": {
+        "A": "只有 I",
+        "B": "只有 I 及 II",
+        "C": "只有 II 及 III",
+        "D": "只有 I 及 III"
+      },
+      "answer": "D",
+      "correctAnswer": "D",
+      "optionsEn": {
+        "A": "I only",
+        "B": "I and II only",
+        "C": "II and III only",
+        "D": "I and III only"
+      },
+      "section": "A",
+      "mcType": "statements",
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "designId": "MATH-SET-2-P2Q21",
+      "hasImage": true,
+      "figureSpecId": "MC2-P2Q21",
+      "imageUrl": "figures/MC2-P2Q21.png",
+      "imageDescription": "Rhombus ABCD with diagonal AC, angle BAD=80 deg marked, and rectangle CDEF sharing side CD above the rhombus.",
+      "_verify": {
+        "correctCount": 1,
+        "note": "誤以為菱形的鄰角與長方形的角相等（$\\angle ABC=180^{\\circ}-80^{\\circ}=100^{\\circ}\\ne\\angle DEF=90^{\\circ}$）；或誤以為對角線只把菱形分成面積相等但不全等的三角形。",
+        "reasoning": "菱形的對角線平分頂角，故 I 正確。菱形的鄰角互補，$\\angle ABC=180^{\\circ}-80^{\\circ}=100^{\\circ}$，而 $\\angle DEF=90^{\\circ}$，故 II 錯誤。對角線 $AC$ 把菱形分成兩個全等三角形（SSS），故 III 正確。"
+      }
+    },
+    {
+      "questionNumber": 22,
+      "topicCode": "CIRC",
+      "crossTopics": [],
+      "categoryZh": "圓的性質",
+      "categoryEn": "Properties of Circles",
+      "questionTextZh": "圖中，$AB$ 為圓的直徑，$C$ 及 $D$ 位於圓上。若 $\\angle CAB=32^{\\circ}$ 及 $\\angle DAB=53^{\\circ}$，則 $\\angle ACD=$",
+      "questionTextEn": "In the figure, $AB$ is a diameter of the circle and $C$ and $D$ lie on the circle. If $\\angle CAB=32^{\\circ}$ and $\\angle DAB=53^{\\circ}$, then $\\angle ACD=$",
+      "options": {
+        "A": "$32^{\\circ}$",
+        "B": "$37^{\\circ}$",
+        "C": "$53^{\\circ}$",
+        "D": "$58^{\\circ}$"
+      },
+      "answer": "B",
+      "correctAnswer": "B",
+      "optionsEn": {
+        "A": "$32^{\\circ}$",
+        "B": "$37^{\\circ}$",
+        "C": "$53^{\\circ}$",
+        "D": "$58^{\\circ}$"
+      },
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "designId": "MATH-SET-2-P2Q22",
+      "hasImage": true,
+      "figureSpecId": "MC2-P2Q22",
+      "imageUrl": "figures/MC2-P2Q22.png",
+      "imageDescription": "Circle with diameter AB; points C and D on the circle above AB; angles CAB=32 deg and DAB=53 deg marked at A.",
+      "_verify": {
+        "correctCount": 1,
+        "note": "照抄 $\\angle CAB=32^{\\circ}$ 或 $\\angle DAB=53^{\\circ}$；或誤用 $90^{\\circ}-32^{\\circ}=58^{\\circ}$（把 $\\angle ACD$ 當作 $\\angle ACB$ 的餘角）。",
+        "reasoning": "$\\angle ADB=90^{\\circ}$（半圓上的圓周角），故 $\\angle ABD=180^{\\circ}-90^{\\circ}-53^{\\circ}=37^{\\circ}$。$\\angle ACD$ 與 $\\angle ABD$ 同對弧 $AD$，故 $\\angle ACD=37^{\\circ}$。",
+        "optionValues": [
+          32.0,
+          37.0,
+          53.0,
+          58.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 23,
+      "topicCode": "TRIG",
+      "crossTopics": [],
+      "categoryZh": "三角學",
+      "categoryEn": "Trigonometry",
+      "questionTextZh": "圖中，$ABCD$ 為一四邊形，其中 $\\angle B=\\angle D=90^{\\circ}$。$AC$ 為該四邊形的一條對角線。若 $\\angle BAC=\\theta$ 及 $\\angle DAC=\\varphi$，則 $\\dfrac{CD^{2}+AB^{2}}{AC^{2}}=$",
+      "questionTextEn": "In the figure, $ABCD$ is a quadrilateral with $\\angle B=\\angle D=90^{\\circ}$. $AC$ is a diagonal of the quadrilateral. If $\\angle BAC=\\theta$ and $\\angle DAC=\\varphi$, then $\\dfrac{CD^{2}+AB^{2}}{AC^{2}}=$",
+      "options": {
+        "A": "$\\sin^{2}\\varphi+\\cos^{2}\\theta$",
+        "B": "$\\cos^{2}\\varphi+\\sin^{2}\\theta$",
+        "C": "$1$",
+        "D": "$\\sin^{2}\\varphi-\\cos^{2}\\theta$"
+      },
+      "answer": "A",
+      "correctAnswer": "A",
+      "optionsEn": {
+        "A": "$\\sin^{2}\\varphi+\\cos^{2}\\theta$",
+        "B": "$\\cos^{2}\\varphi+\\sin^{2}\\theta$",
+        "C": "$1$",
+        "D": "$\\sin^{2}\\varphi-\\cos^{2}\\theta$"
+      },
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "designId": "MATH-SET-2-P2Q23",
+      "hasImage": true,
+      "figureSpecId": "MC2-P2Q23",
+      "imageUrl": "figures/MC2-P2Q23.png",
+      "imageDescription": "Quadrilateral ABCD with right angles at B and D; diagonal AC drawn; angle theta between AB and AC, angle phi between AC and AD.",
+      "_verify": {
+        "correctCount": 1,
+        "note": "把 $\\sin$ 與 $\\cos$ 對調（得 $\\cos^{2}\\varphi+\\sin^{2}\\theta$）；或誤用恆等式 $\\sin^{2}+\\cos^{2}=1$（$\\varphi$ 與 $\\theta$ 並非同一角）；或把加號誤作減號。",
+        "reasoning": "在 $\\triangle ABC$ 中，$AB=AC\\cos\\theta$；在 $\\triangle ADC$ 中，$CD=AC\\sin\\varphi$。故 $\\dfrac{CD^{2}+AB^{2}}{AC^{2}}=\\sin^{2}\\varphi+\\cos^{2}\\theta$。"
+      }
+    },
+    {
+      "questionNumber": 24,
+      "topicCode": "COORD",
+      "crossTopics": [],
+      "categoryZh": "變換幾何",
+      "categoryEn": "Transformation Geometry",
+      "questionTextZh": "點 $P(5,-2)$ 先向上平移 $3$ 個單位，再對 $y$ 軸反射，再繞原點順時針旋轉 $90^{\\circ}$，所得點的 $x$ 坐標為",
+      "questionTextEn": "The point $P(5,-2)$ is first translated upwards by $3$ units, then reflected in the $y$-axis, and then rotated clockwise about the origin through $90^{\\circ}$. The $x$-coordinate of the image is",
+      "options": {
+        "A": "$-2$",
+        "B": "$-1$",
+        "C": "$1$",
+        "D": "$5$"
+      },
+      "answer": "C",
+      "correctAnswer": "C",
+      "optionsEn": {
+        "A": "$-2$",
+        "B": "$-1$",
+        "C": "$1$",
+        "D": "$5$"
+      },
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "designId": "MATH-SET-2-P2Q24",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "漏了平移一步（得 $-2$）；或把旋轉方向弄反（逆時針得像 $(-1,-5)$，$x$ 坐標為 $-1$）；或三個變換都漏了（得 $5$）。",
+        "reasoning": "向上平移 $3$ 個單位後得 $(5,1)$。對 $y$ 軸反射後得 $(-5,1)$。順時針旋轉 $90^{\\circ}$：$(x,y)\\to(y,-x)$，得 $(1,5)$。故 $x$ 坐標為 $1$。",
+        "optionValues": [
+          -2.0,
+          -1.0,
+          1.0,
+          5.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 25,
+      "topicCode": "LOCUS",
+      "crossTopics": [],
+      "categoryZh": "軌跡",
+      "categoryEn": "Locus",
+      "questionTextZh": "設 $A(1,5)$ 及 $B(7,1)$。$P$ 為直線 $x+2y-11=0$ 上的一點，使得 $AP=BP$。求 $P$ 的 $x$ 坐標。",
+      "questionTextEn": "Let $A(1,5)$ and $B(7,1)$. $P$ is a point on the straight line $x+2y-11=0$ such that $AP=BP$. Find the $x$-coordinate of $P$.",
+      "options": {
+        "A": "$4$",
+        "B": "$4.25$",
+        "C": "$4.75$",
+        "D": "$5$"
+      },
+      "answer": "B",
+      "correctAnswer": "B",
+      "optionsEn": {
+        "A": "$4$",
+        "B": "$4.25$",
+        "C": "$4.75$",
+        "D": "$5$"
+      },
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "designId": "MATH-SET-2-P2Q25",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "把 $P$ 誤作 $AB$ 的中點（得 $x=4$）；或求中點時把 $y$ 坐標算作 $\\frac{5-1}{2}=2$（得垂直平分線 $3x-2y-8=0$，聯立得 $x=4.75$）；或誤取中點的 $y$ 坐標 $3$ 作 $P$ 的 $y$ 坐標（得 $x=5$）。",
+        "reasoning": "$P$ 與 $A$、$B$ 等距，故 $P$ 在 $AB$ 的垂直平分線上。$AB$ 的中點為 $(4,3)$，$AB$ 的斜率為 $-\\frac{2}{3}$，故垂直平分線為 $3x-2y-6=0$。與 $x+2y-11=0$ 聯立得 $x=4.25$。",
+        "optionValues": [
+          4.0,
+          4.25,
+          4.75,
+          5.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 26,
+      "topicCode": "LINE",
+      "crossTopics": [],
+      "categoryZh": "直線的方程",
+      "categoryEn": "Equations of Straight Lines",
+      "questionTextZh": "若直線 $3x+ky=9$ 與通過點 $(1,0)$ 及 $(3,1)$ 的直線互不相交，則 $k=$",
+      "questionTextEn": "If the straight line $3x+ky=9$ does not intersect the straight line passing through the points $(1,0)$ and $(3,1)$, then $k=$",
+      "options": {
+        "A": "$-6$",
+        "B": "$-\\dfrac{3}{2}$",
+        "C": "$\\dfrac{3}{2}$",
+        "D": "$6$"
+      },
+      "answer": "A",
+      "correctAnswer": "A",
+      "optionsEn": {
+        "A": "$-6$",
+        "B": "$-\\dfrac{3}{2}$",
+        "C": "$\\dfrac{3}{2}$",
+        "D": "$6$"
+      },
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "designId": "MATH-SET-2-P2Q26",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "求兩點直線斜率時出錯；或誤把平行條件當作斜率之積為 $1$（得 $-\\frac{3}{2}$）；或誤用垂直條件（斜率之積為 $-1$，得 $\\frac{3}{2}$）；或平行條件的符號弄錯（得 $6$）。",
+        "reasoning": "過 $(1,0)$ 及 $(3,1)$ 的直線的斜率為 $\\dfrac{1-0}{3-1}=\\dfrac{1}{2}$。直線 $3x+ky=9$ 的斜率為 $-\\dfrac{3}{k}$。互不相交即互相平行，故 $-\\dfrac{3}{k}=\\dfrac{1}{2}$，$k=-6$。",
+        "optionValues": [
+          -6.0,
+          -1.5,
+          1.5,
+          6.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 27,
+      "topicCode": "CIRCEQ",
+      "crossTopics": [],
+      "categoryZh": "圓的方程",
+      "categoryEn": "Equations of Circles",
+      "questionTextZh": "設圓 $C:x^{2}+y^{2}+8x-6y+15=0$。下列何者正確？/ I. 原點在 $C$ 外。/ II. $C$ 的周界大於 $20$。/ III. $C$ 的圓心至 $y$ 軸的距離為 $4$。",
+      "questionTextEn": "Let $C:x^{2}+y^{2}+8x-6y+15=0$ be a circle. Which of the following is true? / I. The origin lies outside $C$. / II. The circumference of $C$ is greater than $20$. / III. The distance from the centre of $C$ to the $y$-axis is $4$.",
+      "options": {
+        "A": "只有 I",
+        "B": "只有 I 及 II",
+        "C": "只有 II 及 III",
+        "D": "只有 I 及 III"
+      },
+      "answer": "D",
+      "correctAnswer": "D",
+      "optionsEn": {
+        "A": "I only",
+        "B": "I and II only",
+        "C": "II and III only",
+        "D": "I and III only"
+      },
+      "section": "A",
+      "mcType": "statements",
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "designId": "MATH-SET-2-P2Q27",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "把 $\\sqrt{10}$ 誤估為 $3.2$ 以上（得周界 $>20$）；或配方法時常數項符號錯（得圓心 $(4,-3)$）；或誤以為原點代入得 $15<0$。",
+        "reasoning": "配方法：$(x+4)^{2}+(y-3)^{2}=10$。圓心 $(-4,3)$，半徑 $\\sqrt{10}$。原點代入左式得 $15>0$，故原點在圓外（I 正確）。周界 $=2\\pi\\sqrt{10}\\approx 19.87<20$（II 錯誤）。圓心至 $y$ 軸的距離為 $|-4|=4$（III 正確）。"
+      }
+    },
+    {
+      "questionNumber": 28,
+      "topicCode": "PROB",
+      "crossTopics": [],
+      "categoryZh": "概率",
+      "categoryEn": "Probability",
+      "questionTextZh": "由編號 $1$ 至 $8$ 的卡片中同時隨機抽出兩張卡片。求兩張卡片上的數之和為偶數的概率。",
+      "questionTextEn": "Two cards are drawn at random at the same time from cards numbered $1$ to $8$. Find the probability that the sum of the numbers on the two cards is even.",
+      "options": {
+        "A": "$\\dfrac{3}{14}$",
+        "B": "$\\dfrac{3}{7}$",
+        "C": "$\\dfrac{1}{2}$",
+        "D": "$\\dfrac{4}{7}$"
+      },
+      "answer": "B",
+      "correctAnswer": "B",
+      "optionsEn": {
+        "A": "$\\dfrac{3}{14}$",
+        "B": "$\\dfrac{3}{7}$",
+        "C": "$\\dfrac{1}{2}$",
+        "D": "$\\dfrac{4}{7}$"
+      },
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "designId": "MATH-SET-2-P2Q28",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "只計兩數皆為奇數（得 $\\frac{3}{14}$）；或誤以為和為奇數與偶數的機會均等（得 $\\frac{1}{2}$）；或誤取和為奇數的概率 $\\frac{4}{7}$。",
+        "reasoning": "奇數卡有 $4$ 張，偶數卡有 $4$ 張。和為偶數須兩數同為奇數或同為偶數，方法數 $=\\binom{4}{2}+\\binom{4}{2}=12$，總方法數 $=\\binom{8}{2}=28$，概率 $=\\dfrac{12}{28}=\\dfrac{3}{7}$。",
+        "optionValues": [
+          0.21428571428571427,
+          0.42857142857142855,
+          0.5,
+          0.5714285714285714
+        ]
+      }
+    },
+    {
+      "questionNumber": 29,
+      "topicCode": "DISP",
+      "crossTopics": [],
+      "categoryZh": "統計圖",
+      "categoryEn": "Statistical Diagrams",
+      "questionTextZh": "下面的框線圖顯示某次測驗分數的分佈。已知該分佈的全距為四分位數間距的 $2$ 倍。求該分佈的上四分位數。",
+      "questionTextEn": "The box-and-whisker diagram below shows the distribution of the scores in a test. It is given that the range of the distribution is $2$ times the inter-quartile range. Find the upper quartile of the distribution.",
+      "options": {
+        "A": "$63$",
+        "B": "$77$",
+        "C": "$83$",
+        "D": "$95$"
+      },
+      "answer": "B",
+      "correctAnswer": "B",
+      "optionsEn": {
+        "A": "$63$",
+        "B": "$77$",
+        "C": "$83$",
+        "D": "$95$"
+      },
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 3,
+      "difficultyScore": 3,
+      "designId": "MATH-SET-2-P2Q29",
+      "hasImage": true,
+      "figureSpecId": "MC2-P2Q29",
+      "imageUrl": "figures/MC2-P2Q29.png",
+      "imageDescription": "Box-and-whisker diagram: min 24, Q1 38, median 57, max 102; upper quartile not labelled.",
+      "_verify": {
+        "correctCount": 1,
+        "note": "誤用最大值減四分位數間距（$102-39=63$）；或誤用最大值減（中位數 $-$ 下四分位數）（$102-19=83$）；或誤把下四分位數與中位數相加（$38+57=95$）。",
+        "reasoning": "全距 $=102-24=78$，故四分位數間距 $=\\dfrac{78}{2}=39$。上四分位數 $=38+39=77$。",
+        "optionValues": [
+          63.0,
+          77.0,
+          83.0,
+          95.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 30,
+      "topicCode": "DISP",
+      "crossTopics": [],
+      "categoryZh": "集中趨勢與離散程度",
+      "categoryEn": "Measures of Central Tendency and Dispersion",
+      "questionTextZh": "數據 $2$、$2$、$5$、$6$、$7$、$8$、$9$、$11$、$n$ 的平均數為 $6$。設該數據的眾數為 $q$、中位數為 $r$、標準差為 $s$。下列何者正確？/ I. $r=6$。/ II. $q=2$。/ III. $s>4$。",
+      "questionTextEn": "The mean of the data $2$, $2$, $5$, $6$, $7$, $8$, $9$, $11$, $n$ is $6$. Let $q$, $r$ and $s$ be the mode, the median and the standard deviation of the data respectively. Which of the following is true? / I. $r=6$. / II. $q=2$. / III. $s>4$.",
+      "options": {
+        "A": "只有 I",
+        "B": "只有 II",
+        "C": "只有 I 及 III",
+        "D": "只有 I 及 II"
+      },
+      "answer": "D",
+      "correctAnswer": "D",
+      "optionsEn": {
+        "A": "I only",
+        "B": "I and II only",
+        "C": "I and III only",
+        "D": "I and II only"
+      },
+      "section": "A",
+      "mcType": "statements",
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "designId": "MATH-SET-2-P2Q30",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "未先由平均數求出 $n=4$ 便直接判斷中位數（誤以為中位數是 $7$，把 I 判為錯誤）；或誤以為數據中有兩個 $2$ 不足以定眾數；或估計標準差時只看極端值 $11$ 而高估（實為 $2.91<4$）。",
+        "reasoning": "已知八數之和為 $50$，九數之和為 $54$，故 $n=4$。排序後中位數為 $6$（I 正確），眾數為 $2$（II 正確）。離差平方和為 $76$，方差 $=\\dfrac{76}{9}$，標準差 $\\approx 2.91<4$（III 錯誤）。"
+      }
+    },
+    {
+      "questionNumber": 31,
+      "topicCode": "ALG",
+      "crossTopics": [],
+      "categoryZh": "最高公因式",
+      "categoryEn": "H.C.F.",
+      "questionTextZh": "$36a^{3}b^{2}c$、$54a^{2}b^{4}c^{3}$、$84a^{4}bc^{2}$ 及 $60a^{2}b^{3}c$ 的最高公因式為",
+      "questionTextEn": "The H.C.F. of $36a^{3}b^{2}c$, $54a^{2}b^{4}c^{3}$, $84a^{4}bc^{2}$ and $60a^{2}b^{3}c$ is",
+      "options": {
+        "A": "$18a^{2}bc$",
+        "B": "$6a^{2}b^{2}c$",
+        "C": "$6a^{3}b^{4}c^{3}$",
+        "D": "$6a^{2}bc$"
+      },
+      "answer": "D",
+      "correctAnswer": "D",
+      "optionsEn": {
+        "A": "$18a^{2}bc$",
+        "B": "$6a^{2}b^{2}c$",
+        "C": "$6a^{3}b^{4}c^{3}$",
+        "D": "$6a^{2}bc$"
+      },
+      "section": "B",
+      "mcType": "single",
+      "difficultyGrade": 4.0,
+      "difficultyScore": 4.0,
+      "designId": "MATH-SET-2-P2Q31",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "A 只求首兩項係數的最高公因數 $18$（漏了其餘兩項）；B 取 $b$ 的最高指數；C 取各變數的最高指數。",
+        "reasoning": "gcd(36, 54, 84, 60) = 6; lowest powers are $a^2$, $b$, $c$. Hence the H.C.F. is $6a^2bc$.",
+        "optionValues": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 32,
+      "topicCode": "NUMSYS",
+      "crossTopics": [],
+      "categoryZh": "進制",
+      "categoryEn": "Number Systems",
+      "questionTextZh": "設 $8A000000003E_{16}=a\\times 16^{10}+b$，其中 $a$ 及 $b$ 為整數，且 $0\\le b<16^{10}$。則 $a\\times 16^{10}+b$ 為",
+      "questionTextEn": "Let $8A000000003E_{16}=a\\times 16^{10}+b$, where $a$ and $b$ are integers with $0\\le b<16^{10}$. Then $a\\times 16^{10}+b$ is",
+      "options": {
+        "A": "$138\\times 16^{10}+62$",
+        "B": "$138\\times 16^{10}+227$",
+        "C": "$138\\times 16^{11}+62$",
+        "D": "$142\\times 16^{10}+62$"
+      },
+      "answer": "A",
+      "correctAnswer": "A",
+      "optionsEn": {
+        "A": "$138\\times 16^{10}+62$",
+        "B": "$138\\times 16^{10}+227$",
+        "C": "$138\\times 16^{11}+62$",
+        "D": "$142\\times 16^{10}+62$"
+      },
+      "section": "B",
+      "mcType": "single",
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "designId": "MATH-SET-2-P2Q32",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "B 把末兩位十六進制數字掉轉（$E\\times 16+3=227$）；C 數錯位值，用 $16^{11}$；D 把 $A$ 誤讀為 $E$（$8E_{16}=142$）。",
+        "reasoning": "$8A_{16}=8\\times 16+10=138$ in the $16^{10}$ place and $3E_{16}=3\\times 16+14=62$. Hence $138\\times 16^{10}+62$.",
+        "optionValues": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 33,
+      "topicCode": "EXPLOG",
+      "crossTopics": [],
+      "categoryZh": "對數",
+      "categoryEn": "Logarithms",
+      "questionTextZh": "已知 $x=\\log_{3}y-2$ 及 $(\\log_{3}y)^{2}=5\\log_{3}y+x-6$。若 $y<30$，則 $y=$",
+      "questionTextEn": "It is given that $x=\\log_{3}y-2$ and $(\\log_{3}y)^{2}=5\\log_{3}y+x-6$. If $y<30$, then $y=$",
+      "options": {
+        "A": "$3$",
+        "B": "$9$",
+        "C": "$27$",
+        "D": "$81$"
+      },
+      "answer": "B",
+      "correctAnswer": "B",
+      "optionsEn": {
+        "A": "$3$",
+        "B": "$9$",
+        "C": "$27$",
+        "D": "$81$"
+      },
+      "section": "B",
+      "mcType": "single",
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "designId": "MATH-SET-2-P2Q33",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "D 為另一根 $y=81$，不合 $y<30$；C 取兩根的對數平均值 $\\log_{3}y=3$；A 為因式分解時符號出錯所得的根（$u=1$）。",
+        "reasoning": "Let $u=\\log_{3}y$. Then $u^2=5u+(u-2)-6=6u-8$, so $u^2-6u+8=0$, $u=2$ or $4$. Hence $y=9$ or $81$; with $y<30$, $y=9$.",
+        "optionValues": [
+          3.0,
+          9.0,
+          27.0,
+          81.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 34,
+      "topicCode": "GRAPH",
+      "crossTopics": [],
+      "categoryZh": "函數圖像",
+      "categoryEn": "Graphs of Functions",
+      "questionTextZh": "圖中，$y^{2}$ 對 $x$ 的圖像為一直線。該直線通過 $(2,28)$ 及 $(6,12)$。當 $x=8$ 時，$y=$（其中 $y>0$）",
+      "questionTextEn": "In the figure, the graph of $y^{2}$ against $x$ is a straight line. The straight line passes through $(2,28)$ and $(6,12)$. When $x=8$, $y=$ (where $y>0$)",
+      "options": {
+        "A": "$2$",
+        "B": "$4$",
+        "C": "$6$",
+        "D": "$8$"
+      },
+      "answer": "A",
+      "correctAnswer": "A",
+      "optionsEn": {
+        "A": "$2$",
+        "B": "$4$",
+        "C": "$6$",
+        "D": "$8$"
+      },
+      "section": "B",
+      "mcType": "single",
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "designId": "MATH-SET-2-P2Q34",
+      "hasImage": true,
+      "figureSpecId": "MC2-P2Q34",
+      "imageUrl": "figures/MC2-P2Q34.png",
+      "imageDescription": "Straight-line graph of $y^{2}$ against $x$ through the points $(2,28)$ and $(6,12)$; no other values marked.",
+      "_verify": {
+        "correctCount": 1,
+        "note": "B 為 $y^{2}$ 的值（忘記開方）；C 為 $y^{2}$ 截距的平方根 $\\sqrt{36}$；D 把 $x=8$ 的值當作答案。",
+        "reasoning": "The slope is $\\frac{12-28}{6-2}=-4$, so the line is $y^2=-4x+36$. At $x=8$, $y^2=4$, so $y=2$ (as $y>0$).",
+        "optionValues": [
+          2.0,
+          4.0,
+          6.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 35,
+      "topicCode": "CPLX",
+      "crossTopics": [],
+      "categoryZh": "複數",
+      "categoryEn": "Complex Numbers",
+      "questionTextZh": "設 $z=(b+2)+\\dfrac{(b-4)+(b+2)i}{1+2i}$，其中 $b$ 為實數。若 $z$ 為實數，則 $b-z=$",
+      "questionTextEn": "Let $z=(b+2)+\\dfrac{(b-4)+(b+2)i}{1+2i}$, where $b$ is a real number. If $z$ is a real number, then $b-z=$",
+      "options": {
+        "A": "$-18$",
+        "B": "$-8$",
+        "C": "$8$",
+        "D": "$18$"
+      },
+      "answer": "B",
+      "correctAnswer": "B",
+      "optionsEn": {
+        "A": "$-18$",
+        "B": "$-8$",
+        "C": "$8$",
+        "D": "$18$"
+      },
+      "section": "B",
+      "mcType": "single",
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "designId": "MATH-SET-2-P2Q35",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "A 為 $-z$（符號出錯）；C 為 $z-b$（減法次序掉轉）；D 為 $z$（求出 $z$ 後便停步）。",
+        "reasoning": "$\\frac{(b-4)+(b+2)i}{1+2i}=\\frac{3b+(10-b)i}{5}$. The imaginary part is $\\frac{10-b}{5}=0$, so $b=10$ and $z=12+\\frac{30}{5}=18$. Hence $b-z=-8$.",
+        "optionValues": [
+          -18.0,
+          -8.0,
+          8.0,
+          18.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 36,
+      "topicCode": "SEQ",
+      "crossTopics": [],
+      "categoryZh": "數列",
+      "categoryEn": "Sequences",
+      "questionTextZh": "某數列的首 $n$ 項之和為 $3n^{2}-n$。下列何者正確？/ I. $38$ 為該數列的一項。/ II. 該數列的第 $n$ 項為 $6n+2$。/ III. 該數列為一等差數列。",
+      "questionTextEn": "The sum of the first $n$ terms of a sequence is $3n^{2}-n$. Which of the following is/are true? / I. $38$ is a term of the sequence. / II. The $n$th term of the sequence is $6n+2$. / III. The sequence is an arithmetic sequence.",
+      "options": {
+        "A": "只有 I 及 III",
+        "B": "只有 I",
+        "C": "只有 I 及 II",
+        "D": "I、II 及 III"
+      },
+      "answer": "A",
+      "correctAnswer": "A",
+      "optionsEn": {
+        "A": "I and III only",
+        "B": "I only",
+        "C": "I and II only",
+        "D": "I, II and III"
+      },
+      "section": "B",
+      "mcType": "statements",
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "designId": "MATH-SET-2-P2Q36",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "II 把第 $n$ 項誤作 $6n+2$（正確為 $6n-4$）；以為 II 正確會選 C 或 D。",
+        "reasoning": "$a_n=S_n-S_{n-1}=6n-4$. $38=6n-4$ gives $n=7$ (I true); $a_n=6n-4\\ne 6n+2$ (II false); $d=6$ (III true).",
+        "optionValues": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 37,
+      "topicCode": "INEQ",
+      "crossTopics": [],
+      "categoryZh": "線性規劃",
+      "categoryEn": "Linear Programming",
+      "questionTextZh": "設 $R$ 為由 $x\\ge 0$、$y\\ge 0$、$x+2y\\le 14$ 及 $2x+y\\le 16$ 所定義的區域。若 $c$ 為一常數，且 $4x-3y+c$ 在 $R$ 內的最小值為 $-9$，則 $c=$",
+      "questionTextEn": "Let $R$ be the region defined by $x\\ge 0$, $y\\ge 0$, $x+2y\\le 14$ and $2x+y\\le 16$. If $c$ is a constant and the minimum value of $4x-3y+c$ in $R$ is $-9$, then $c=$",
+      "options": {
+        "A": "$-30$",
+        "B": "$-21$",
+        "C": "$12$",
+        "D": "$32$"
+      },
+      "answer": "C",
+      "correctAnswer": "C",
+      "optionsEn": {
+        "A": "$-30$",
+        "B": "$-21$",
+        "C": "$12$",
+        "D": "$32$"
+      },
+      "section": "B",
+      "mcType": "single",
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "designId": "MATH-SET-2-P2Q37",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "A 在 $c=-9-(-21)$ 時符號出錯；B 把最小值 $-21$ 當作 $c$；D 把最大值 $32$ 當作 $c$。",
+        "reasoning": "Vertices of $R$: $(0,0)$, $(0,7)$, $(8,0)$, $(6,4)$. $4x-3y$ is $0$, $-21$, $32$, $12$; the minimum is $-21$ at $(0,7)$. Hence $-9=-21+c$, $c=12$.",
+        "optionValues": [
+          -30.0,
+          -21.0,
+          12.0,
+          32.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 38,
+      "topicCode": "CIRC",
+      "crossTopics": [],
+      "categoryZh": "圓的切線",
+      "categoryEn": "Tangents to Circles",
+      "questionTextZh": "圖中，$TA$ 為圓在 $A$ 點的切線。$B$、$C$ 及 $D$ 位於圓上。$AC$ 與 $BD$ 相交於 $E$。若 $\\angle TAC=50^{\\circ}$ 及 $\\angle ACD=35^{\\circ}$，則 $\\angle CBE=$",
+      "questionTextEn": "In the figure, $TA$ is the tangent to the circle at $A$. $B$, $C$ and $D$ lie on the circle. $AC$ and $BD$ intersect at $E$. If $\\angle TAC=50^{\\circ}$ and $\\angle ACD=35^{\\circ}$, then $\\angle CBE=$",
+      "options": {
+        "A": "$35^{\\circ}$",
+        "B": "$95^{\\circ}$",
+        "C": "$130^{\\circ}$",
+        "D": "$165^{\\circ}$"
+      },
+      "answer": "B",
+      "correctAnswer": "B",
+      "optionsEn": {
+        "A": "$35^{\\circ}$",
+        "B": "$95^{\\circ}$",
+        "C": "$130^{\\circ}$",
+        "D": "$165^{\\circ}$"
+      },
+      "section": "B",
+      "mcType": "single",
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "designId": "MATH-SET-2-P2Q38",
+      "hasImage": true,
+      "figureSpecId": "MC2-P2Q38",
+      "imageUrl": "figures/MC2-P2Q38.png",
+      "imageDescription": "Circle with tangent $TA$ at $A$; points $B$, $C$, $D$ on the circle; chords $AC$ and $BD$ intersect at $E$. Labels only, no angle values marked.",
+      "_verify": {
+        "correctCount": 1,
+        "note": "A 為 $\\angle ABD$（錯認所求角）；C 為 $\\angle ABC$（只求出 $\\angle ABC$ 便停步）；D 把兩角相加而非相減。",
+        "reasoning": "$\\angle ADC=\\angle TAC=50^{\\circ}$ (angle in the alternate segment). $B$ lies on the minor arc $AC$, so $\\angle ABC=180^{\\circ}-\\angle ADC=130^{\\circ}$ (opposite angles of a cyclic quadrilateral). $\\angle ABD=\\angle ACD=35^{\\circ}$ (angles in the same segment). Hence $\\angle CBE=130^{\\circ}-35^{\\circ}=95^{\\circ}$.",
+        "optionValues": [
+          35.0,
+          95.0,
+          130.0,
+          165.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 39,
+      "topicCode": "TRIG",
+      "crossTopics": [],
+      "categoryZh": "三角學",
+      "categoryEn": "Trigonometry",
+      "questionTextZh": "方程 $2\\cos^{2}\\theta+\\cos\\theta-1=0$ 在 $0^{\\circ}\\le\\theta\\le 360^{\\circ}$ 內有多少個根？",
+      "questionTextEn": "How many roots does the equation $2\\cos^{2}\\theta+\\cos\\theta-1=0$ have for $0^{\\circ}\\le\\theta\\le 360^{\\circ}$?",
+      "options": {
+        "A": "$2$",
+        "B": "$3$",
+        "C": "$4$",
+        "D": "$5$"
+      },
+      "answer": "B",
+      "correctAnswer": "B",
+      "optionsEn": {
+        "A": "$2$",
+        "B": "$3$",
+        "C": "$4$",
+        "D": "$5$"
+      },
+      "section": "B",
+      "mcType": "single",
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "designId": "MATH-SET-2-P2Q39",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "A 漏了 $\\cos\\theta=-1$ 的根 $180^{\\circ}$；C 以為 $\\cos\\theta=-1$ 有兩個根；D 以為每個 $\\cos\\theta$ 值各有三個根。",
+        "reasoning": "$(2\\cos\\theta-1)(\\cos\\theta+1)=0$, so $\\cos\\theta=\\frac12$ ($60^{\\circ}$, $300^{\\circ}$) or $\\cos\\theta=-1$ ($180^{\\circ}$ only). There are 3 roots.",
+        "optionValues": [
+          2.0,
+          3.0,
+          4.0,
+          5.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 40,
+      "topicCode": "TRIG",
+      "crossTopics": [],
+      "categoryZh": "三維空間的三角學",
+      "categoryEn": "Trigonometry in 3-D",
+      "questionTextZh": "圖中，四面體 $PQRS$ 的底 $PQR$ 在水平地面上。$QS$ 垂直於平面 $PQR$。若 $\\angle PQR=90^{\\circ}$、$PQ=6$ cm、$QR=8$ cm 及 $QS=6$ cm，則 $\\cos\\angle PRS=$",
+      "questionTextEn": "In the figure, the base $PQR$ of the tetrahedron $PQRS$ lies on a horizontal ground. $QS$ is perpendicular to the plane $PQR$. If $\\angle PQR=90^{\\circ}$, $PQ=6$ cm, $QR=8$ cm and $QS=6$ cm, then $\\cos\\angle PRS=$",
+      "options": {
+        "A": "$\\dfrac{1}{2}$",
+        "B": "$\\dfrac{3}{5}$",
+        "C": "$\\dfrac{16}{25}$",
+        "D": "$\\dfrac{4}{5}$"
+      },
+      "answer": "C",
+      "correctAnswer": "C",
+      "optionsEn": {
+        "A": "$\\dfrac{1}{2}$",
+        "B": "$\\dfrac{3}{5}$",
+        "C": "$\\dfrac{16}{25}$",
+        "D": "$\\dfrac{4}{5}$"
+      },
+      "section": "B",
+      "mcType": "single",
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "designId": "MATH-SET-2-P2Q40",
+      "hasImage": true,
+      "figureSpecId": "MC2-P2Q40",
+      "imageUrl": "figures/MC2-P2Q40.png",
+      "imageDescription": "Tetrahedron $PQRS$ with base $PQR$ on the ground, $QS$ vertical above $Q$, right angle at $Q$ between $PQ$ and $QR$. Lengths are given in the question, not marked on the figure.",
+      "_verify": {
+        "correctCount": 1,
+        "note": "A 求 $PS$ 時誤用 $QR$ 代替 $QS$，得 $PS=10$；B 為 $\\cos\\angle QPR=\\frac{PQ}{PR}$（錯認角）；D 為 $\\cos\\angle PRQ=\\frac{QR}{PR}$（錯認角）。",
+        "reasoning": "$PR=\\sqrt{6^2+8^2}=10$, $RS=\\sqrt{8^2+6^2}=10$, $PS=\\sqrt{6^2+6^2}=6\\sqrt2$. By the cosine formula, $\\cos\\angle PRS=\\frac{10^2+10^2-(6\\sqrt2)^2}{2\\times 10\\times 10}=\\frac{128}{200}=\\frac{16}{25}$.",
+        "optionValues": [
+          0.5,
+          0.6,
+          0.64,
+          0.8
+        ]
+      }
+    },
+    {
+      "questionNumber": 41,
+      "topicCode": "PLANE",
+      "crossTopics": [],
+      "categoryZh": "三角形的心",
+      "categoryEn": "Centres of Triangles",
+      "questionTextZh": "在 $\\triangle PQR$ 中，$PQ=8$ cm、$QR=15$ cm 及 $PR=17$ cm。設 $G$、$H$ 及 $O$ 分別為 $\\triangle PQR$ 的形心、垂心及外心。下列何者正確？/ I. 該三角形的外心為 $PR$ 的中點。/ II. 該三角形的垂心為 $Q$。/ III. 該三角形的形心與 $PR$ 的距離為由 $Q$ 至 $PR$ 的高的三分之一。",
+      "questionTextEn": "In $\\triangle PQR$, $PQ=8$ cm, $QR=15$ cm and $PR=17$ cm. Let $G$, $H$ and $O$ be the centroid, the orthocentre and the circumcentre of $\\triangle PQR$ respectively. Which of the following is/are true? / I. The circumcentre of the triangle is the midpoint of $PR$. / II. The orthocentre of the triangle is $Q$. / III. The distance from the centroid of the triangle to $PR$ is one-third of the altitude from $Q$ to $PR$.",
+      "options": {
+        "A": "只有 I",
+        "B": "只有 II",
+        "C": "只有 I 及 II",
+        "D": "I、II 及 III"
+      },
+      "answer": "D",
+      "correctAnswer": "D",
+      "optionsEn": {
+        "A": "I only",
+        "B": "II only",
+        "C": "I and II only",
+        "D": "I, II and III"
+      },
+      "section": "B",
+      "mcType": "statements",
+      "difficultyGrade": 5.0,
+      "difficultyScore": 5.0,
+      "designId": "MATH-SET-2-P2Q41",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "III 須用形心分中線為 $2:1$ 的性質（形心至 $PR$ 的距離為高的三分之一）；以為 III 錯誤會選 C。",
+        "reasoning": "$8^2+15^2=17^2$, so $\\angle Q=90^{\\circ}$. The circumcentre is the midpoint of the hypotenuse $PR$ (I true); the orthocentre is the vertex $Q$ (II true); the centroid divides each median in the ratio $2:1$, so its distance to $PR$ is one-third of the altitude from $Q$ to $PR$ (III true).",
+        "optionValues": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 42,
+      "topicCode": "PERM",
+      "crossTopics": [],
+      "categoryZh": "排列與組合",
+      "categoryEn": "Permutation and Combination",
+      "questionTextZh": "8 人圍坐在圓桌旁，其中主席及秘書不得相鄰而坐。共有多少種不同的坐法？",
+      "questionTextEn": "8 people sit around a round table, with the chairperson and the secretary not sitting next to each other. How many different seatings are there?",
+      "options": {
+        "A": "$1\\,440$",
+        "B": "$2\\,520$",
+        "C": "$3\\,600$",
+        "D": "$5\\,040$"
+      },
+      "answer": "C",
+      "correctAnswer": "C",
+      "optionsEn": {
+        "A": "$1\\,440$",
+        "B": "$2\\,520$",
+        "C": "$3\\,600$",
+        "D": "$5\\,040$"
+      },
+      "section": "B",
+      "mcType": "single",
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "designId": "MATH-SET-2-P2Q42",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "A 為相鄰坐法數（忘記相減）；B 為 $7!\\div 2$（錯誤地把旋轉對稱除多一次）；D 為全部坐法，忽略條件。",
+        "reasoning": "Total seatings $(8-1)!=5040$. With the two together: $6!\\times 2=1440$. Hence $5040-1440=3600$.",
+        "optionValues": [
+          1440.0,
+          2520.0,
+          3600.0,
+          5040.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 43,
+      "topicCode": "PROB",
+      "crossTopics": [],
+      "categoryZh": "概率",
+      "categoryEn": "Probability",
+      "questionTextZh": "某工廠有四個獨立的煙霧探測器。探測器探測到火警的概率分別為 $\\dfrac{5}{6}$、$\\dfrac{4}{5}$、$\\dfrac{3}{4}$ 及 $\\dfrac{2}{3}$。求至少有一個探測器探測到火警的概率。",
+      "questionTextEn": "A factory has four independent smoke detectors. The probabilities that the detectors detect a fire are $\\dfrac{5}{6}$, $\\dfrac{4}{5}$, $\\dfrac{3}{4}$ and $\\dfrac{2}{3}$ respectively. Find the probability that at least one detector detects a fire.",
+      "options": {
+        "A": "$\\dfrac{1}{360}$",
+        "B": "$\\dfrac{29}{30}$",
+        "C": "$\\dfrac{119}{120}$",
+        "D": "$\\dfrac{359}{360}$"
+      },
+      "answer": "D",
+      "correctAnswer": "D",
+      "optionsEn": {
+        "A": "$\\dfrac{1}{360}$",
+        "B": "$\\dfrac{29}{30}$",
+        "C": "$\\dfrac{119}{120}$",
+        "D": "$\\dfrac{359}{360}$"
+      },
+      "section": "B",
+      "mcType": "single",
+      "difficultyGrade": 4.0,
+      "difficultyScore": 4.0,
+      "designId": "MATH-SET-2-P2Q43",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "A 為四個探測器均探測不到的概率；B 只用兩個餘概率相乘；C 只用三個探測器（漏了第四個）。",
+        "reasoning": "$P(\\text{none})=(1-\\frac56)(1-\\frac45)(1-\\frac34)(1-\\frac23)=\\frac16\\times\\frac15\\times\\frac14\\times\\frac13=\\frac1{360}$. Hence $P(\\text{at least one})=1-\\frac1{360}=\\frac{359}{360}$.",
+        "optionValues": [
+          0.002777777777777778,
+          0.9666666666666667,
+          0.9916666666666667,
+          0.9972222222222222
+        ]
+      }
+    },
+    {
+      "questionNumber": 44,
+      "topicCode": "DISP",
+      "crossTopics": [],
+      "categoryZh": "集中趨勢與離差",
+      "categoryEn": "Measures of Central Tendency and Dispersion",
+      "questionTextZh": "某次測驗 12 名考生的分數（分）如下：$14$、$17$、$19$、$22$、$26$、$29$、$31$、$34$、$38$、$41$、$44$、$48$。下列何者正確？/ I. 該組數據的中位數為 $31$ 分。/ II. 每名考生在該測驗的標準分的絕對值均低於 $2$。/ III. 該組數據的標準差大於 $10$ 分。",
+      "questionTextEn": "The scores (in marks) of 12 candidates in a test are as follows: $14$, $17$, $19$, $22$, $26$, $29$, $31$, $34$, $38$, $41$, $44$, $48$. Which of the following is/are true? / I. The median of the data is $31$ marks. / II. The absolute value of the standard score of each candidate in the test is lower than $2$. / III. The standard deviation of the data is greater than $10$ marks.",
+      "options": {
+        "A": "只有 I",
+        "B": "只有 II",
+        "C": "只有 II 及 III",
+        "D": "I、II 及 III"
+      },
+      "answer": "C",
+      "correctAnswer": "C",
+      "optionsEn": {
+        "A": "I only",
+        "B": "II only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "section": "B",
+      "mcType": "statements",
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "designId": "MATH-SET-2-P2Q44",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "I 取第 7 個數據 $31$ 當作中位數（正確為第 6 及第 7 個數據的平均值 $30$）；以為 I 正確會選 A 或 D。",
+        "reasoning": "Median $=\\frac{29+31}{2}=30$ (I false). Mean $=30.25$, S.D. $=\\sqrt{\\frac{5393}{48}}\\approx 10.60>10$ (III true). Largest $|z|=\\frac{17.75}{10.60}\\approx 1.67<2$ (II true).",
+        "optionValues": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 45,
+      "topicCode": "DISP",
+      "crossTopics": [],
+      "categoryZh": "離差的量度",
+      "categoryEn": "Measures of Dispersion",
+      "questionTextZh": "數據 $x_{1}, x_{2}, \\dots, x_{10}$ 的方差為 $12$。先把每個數據乘以 $3$，再減去 $4$，得新數據 $y_{i}=3x_{i}-4$（$i=1, 2, \\dots, 10$）；再把每個 $y_{i}$ 除以 $2$，加上 $1$，得新數據 $z_{i}=\\dfrac{y_{i}}{2}+1$。求 $z_{1}, z_{2}, \\dots, z_{10}$ 的方差。",
+      "questionTextEn": "The variance of the data $x_{1}, x_{2}, \\dots, x_{10}$ is $12$. Each datum is first multiplied by $3$ and then $4$ is subtracted to give the new data $y_{i}=3x_{i}-4$ ($i=1, 2, \\dots, 10$); each $y_{i}$ is then divided by $2$ and $1$ is added to give the new data $z_{i}=\\dfrac{y_{i}}{2}+1$. Find the variance of $z_{1}, z_{2}, \\dots, z_{10}$.",
+      "options": {
+        "A": "$12$",
+        "B": "$27$",
+        "C": "$54$",
+        "D": "$108$"
+      },
+      "answer": "B",
+      "correctAnswer": "B",
+      "optionsEn": {
+        "A": "$12$",
+        "B": "$27$",
+        "C": "$54$",
+        "D": "$108$"
+      },
+      "section": "B",
+      "mcType": "single",
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "designId": "MATH-SET-2-P2Q45",
+      "hasImage": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "A 忽略兩段變換；C 把第二段的 $\\frac12$ 只除一次而非平方；D 只完成第一段變換（$y$ 的方差）。",
+        "reasoning": "$\\mathrm{Var}(y)=3^{2}\\times 12=108$; $\\mathrm{Var}(z)=\\left(\\frac12\\right)^{2}\\times 108=27$.",
+        "optionValues": [
+          12.0,
+          27.0,
+          54.0,
+          108.0
+        ]
+      }
+    }
+  ]
+}

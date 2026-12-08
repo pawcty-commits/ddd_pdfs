@@ -1,0 +1,614 @@
+{
+ "paperTitleZh": "資訊及通訊科技 全新模擬卷 — 卷二",
+ "paperTitle": "",
+ "durationMinutes": 90,
+ "totalMarks": 60,
+ "questions": [
+  {
+   "questionNumber": 1,
+   "section": "A",
+   "categoryZh": "數據庫",
+   "categoryEn": "Databases",
+   "difficultyGrade": 4.5,
+   "figureSpecId": null,
+   "totalMarks": 15,
+   "parts": [
+    {
+     "label": "a(i)",
+     "questionTextZh": "古鐘修復室記錄試鳴。TOLLLOG 每筆記錄代表一次試鳴。Slip 是不會重用的試鳴單號。每口鐘有一個 BellTag；StrikeNo 從每口鐘各自的序列編配，在同一口鐘內不會重用。每口鐘只屬一種合金 AlloyID；每個 AlloyID 只有一個 AlloyLabel，不同合金可以同名。StartTick、EndTick 是同一把計時器在試鳴起止時的整數讀數，計時器在該次試鳴期間不會歸零。除上述規則及其推論外，沒有其他唯一性或函數依賴。\n第二表 TUNERULE 是獨立的驗收規則，每種合金一筆，MinSpan 是合格試鳴的最短持續時間，單位與計時器相同。兩表欄位均必須有值。\n\n表 1：TOLLLOG（試鳴記錄）\nSlip | BellTag | StrikeNo | AlloyID | AlloyLabel | StartTick | EndTick\nH81 | T14 | 1 | AX | Aurum | 12 | 19\nH86 | T14 | 2 | AX | Aurum | 24 | 33\nH91 | T14 | 3 | AX | Aurum | 38 | 44\nG52 | T28 | 1 | AX | Aurum | 16 | 24\nG56 | T28 | 2 | AX | Aurum | 28 | 33\nV34 | T39 | 1 | BQ | Ochre | 11 | 16\nV48 | T39 | 2 | BQ | Ochre | 19 | 24\n\n表 2：TUNERULE（合金驗收規則）\nAlloyID | MinSpan\nAX | 7\nBQ | 5\n按修復室的編號規則及計時方法作答。\n寫出 TOLLLOG 的兩個候選鍵，每個鍵只列出所需欄位。 (2 分)",
+     "questionTextEn": "A bell restoration studio records test strikes. Each TOLLLOG record represents one strike. Slip is a test slip number that is never reused. Each bell has a BellTag. StrikeNo is assigned from a separate sequence for each bell and is never reused within that bell. Each bell has one alloy, AlloyID. Each AlloyID has one AlloyLabel, but different alloys may share a label. StartTick and EndTick are integer readings from the same timer at the start and end of a strike. The timer does not reset during the strike. No uniqueness rules or functional dependencies apply beyond those stated or implied.\nThe separate TUNERULE table contains one acceptance rule per alloy. MinSpan is the minimum qualifying duration in timer ticks. All fields in both tables are mandatory.\n\nTable 1: TOLLLOG (Test strikes)\nSlip | BellTag | StrikeNo | AlloyID | AlloyLabel | StartTick | EndTick\nH81 | T14 | 1 | AX | Aurum | 12 | 19\nH86 | T14 | 2 | AX | Aurum | 24 | 33\nH91 | T14 | 3 | AX | Aurum | 38 | 44\nG52 | T28 | 1 | AX | Aurum | 16 | 24\nG56 | T28 | 2 | AX | Aurum | 28 | 33\nV34 | T39 | 1 | BQ | Ochre | 11 | 16\nV48 | T39 | 2 | BQ | Ochre | 19 | 24\n\nTable 2: TUNERULE (Alloy acceptance rules)\nAlloyID | MinSpan\nAX | 7\nBQ | 5\nUse the studio’s numbering rules and timing method.\nState both candidate keys of TOLLLOG. Give only the fields needed for each key. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "a(ii)",
+     "questionTextZh": "報表需要 Duration 欄。寫出從同一筆 TOLLLOG 記錄計出 Duration 的算式。 (1 分)",
+     "questionTextEn": "A report requires a Duration field. State the expression that derives it from one TOLLLOG record. (1 mark)",
+     "totalMarks": 1
+    },
+    {
+     "label": "b",
+     "questionTextZh": "把 TOLLLOG 分解至第三範式（3NF）。只處理這張表；保留原有欄位和兩個候選鍵的唯一性。列出各表及其欄位，以 PK、FK 標明鍵及參照位置，並解釋哪些依賴令原表需要分解。 (4 分)",
+     "questionTextEn": "Decompose TOLLLOG into third normal form (3NF). Consider only this table. Preserve all its fields and the uniqueness of both candidate keys. Give the relations and fields, mark keys as PK or FK with their references, and explain which dependencies require decomposition. (4 marks)",
+     "totalMarks": 4
+    },
+    {
+     "label": "c",
+     "questionTextZh": "（圖 1：覆聽記錄作答底圖：見題目圖）\n修復室增設覆聽。一次試鳴可暫無覆聽，也可由多名覆聽員評定；一名覆聽員可尚未評定任何試鳴，也可評定多次試鳴。同一人對同一次試鳴只留一個 Verdict。沿用圖中的 STRIKE 與 LISTENER 實體，畫出加入關聯實體後的實體關係圖。標示關聯實體的識別欄位、Verdict 及每條關係兩端的最小和最大數目。覆聽員以 EarID 識別，試鳴可用 (a)(i) 的任一候選鍵識別。 (4 分)",
+     "questionTextEn": "(Figure 1: Listening review diagram to complete: see the question image)\nThe studio introduces listening reviews. A strike may have no review yet or may be reviewed by several listeners. A listener may have reviewed no strike yet or many strikes. A listener gives only one Verdict per strike. Starting with STRIKE and LISTENER in the figure, draw an ER diagram using an associative entity. Show its identifying fields, Verdict, and the minimum and maximum at both ends of each relationship. EarID identifies a listener. Either candidate key from (a)(i) may identify a strike. (4 marks)",
+     "totalMarks": 4
+    },
+    {
+     "label": "d",
+     "questionTextZh": "用原來的 TOLLLOG 及 TUNERULE 編寫一條 SQL，列出至少有兩次合格試鳴的每口鐘之 BellTag 及合格次數，按 BellTag 遞增排列。達到所屬合金的最短持續時間即合格。 (2 分)",
+     "questionTextEn": "Using the original TOLLLOG and TUNERULE, write one SQL statement listing BellTag and the number of qualifying strikes for each bell with at least two qualifying strikes. Sort by BellTag ascending. A strike qualifies when it reaches its alloy’s minimum duration. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "e",
+     "questionTextZh": "一名覆聽員停任。其以往的評語必須保留並能追溯到本人；新評語只可由仍在任的人提交。解釋為何不可直接刪除該名覆聽員的記錄，並提出一個同時符合兩項要求的安排。 (2 分)",
+     "questionTextEn": "A listener steps down. Existing reviews must remain attributable to that listener, while only active listeners may submit new reviews. Explain why the listener record cannot simply be deleted and propose an arrangement meeting both requirements. (2 marks)",
+     "totalMarks": 2
+    }
+   ],
+   "marks": 15,
+   "topicCode": "DB"
+  },
+  {
+   "questionNumber": 2,
+   "section": "A",
+   "categoryZh": "數據庫",
+   "categoryEn": "Databases",
+   "difficultyGrade": 4,
+   "figureSpecId": null,
+   "totalMarks": 15,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "模型鐵路工作隊在數個補給站存放同一款路軌接片。DEPOT 每筆為一個站，DepotID 唯一；DepotName 為顯示名稱，可以重複。POCKET 每筆為一個料格，PocketID 唯一，DepotID 參照所屬站；Units 和 MaxUnits 分別為現存數量和容量，0 ≤ Units ≤ MaxUnits。TOPUP 每筆是一張整批入格的補料單，JobID 唯一，PocketID 參照目的料格；AddQty 為正整數，Stage 只可為 WAIT（待處理）或 DONE（已完成）。所有欄位均必須有值，代號只含大寫英文字母及數字。各小題從表中所示狀態獨立開始；(f) 可使用 (e) 所定義的檢視。SQL 須適用於符合規則的其他記錄。\n\n表 1：DEPOT（補給站）\nDepotID | DepotName\nW2 | West\nE4 | East\nN7 | North\n\n表 2：POCKET（料格現況）\nPocketID | DepotID | Units | MaxUnits\nJ14 | W2 | 4 | 12\nJ19 | W2 | 4 | 14\nK32 | W2 | 9 | 15\nJ22 | E4 | 8 | 12\nK27 | E4 | 3 | 9\nJ31 | N7 | 6 | 6\nK44 | N7 | 9 | 9\n\n表 3：TOPUP（補料單）\nJobID | PocketID | AddQty | Stage\nF81 | J14 | 6 | WAIT\nF82 | J14 | 3 | WAIT\nF83 | J19 | 11 | WAIT\nF84 | J19 | 2 | DONE\nF85 | K32 | 6 | WAIT\nF86 | J22 | 5 | WAIT\nF87 | K27 | 4 | DONE\nF88 | J31 | 1 | WAIT\nF89 | J14 | 1 | DONE\n編寫一條 SQL，列出至少有一個代號以 J 開首且尚可放入最少 4 件接片的料格所屬的補給站。每站只列一次，輸出 DepotID、DepotName，按 DepotID 遞增排列。 (2 分)",
+     "questionTextEn": "A model railway team stocks one type of rail joiner at several depots. Each DEPOT record describes one depot. DepotID is unique but the display name DepotName may repeat. Each POCKET is a storage bin with a unique PocketID and a DepotID referring to its depot. Units is its current stock and MaxUnits its capacity, with 0 ≤ Units ≤ MaxUnits. Each TOPUP job delivers its entire quantity to one bin. JobID is unique, PocketID refers to the destination, AddQty is a positive integer and Stage is either WAIT (pending) or DONE (completed). All fields are mandatory. Codes use only uppercase English letters and digits. Each part starts independently from the sample state. In (f) you may use the view defined in (e). SQL must work for other records satisfying these rules.\n\nTable 1: DEPOT (Depots)\nDepotID | DepotName\nW2 | West\nE4 | East\nN7 | North\n\nTable 2: POCKET (Bin stock)\nPocketID | DepotID | Units | MaxUnits\nJ14 | W2 | 4 | 12\nJ19 | W2 | 4 | 14\nK32 | W2 | 9 | 15\nJ22 | E4 | 8 | 12\nK27 | E4 | 3 | 9\nJ31 | N7 | 6 | 6\nK44 | N7 | 9 | 9\n\nTable 3: TOPUP (Replenishment jobs)\nJobID | PocketID | AddQty | Stage\nF81 | J14 | 6 | WAIT\nF82 | J14 | 3 | WAIT\nF83 | J19 | 11 | WAIT\nF84 | J19 | 2 | DONE\nF85 | K32 | 6 | WAIT\nF86 | J22 | 5 | WAIT\nF87 | K27 | 4 | DONE\nF88 | J31 | 1 | WAIT\nF89 | J14 | 1 | DONE\nWrite one SQL statement to list depots having at least one bin whose code begins with J and which has room for at least 4 more joiners. Show DepotID and DepotName once per depot, in ascending DepotID order. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "編寫一條 SQL，使用 JOIN 及 GROUP BY … HAVING，列出待處理補料單不多於一張的所有料格，包括沒有任何待處理單的料格。輸出 PocketID、待處理單數，按 PocketID 遞增排列。 (3 分)",
+     "questionTextEn": "Write one SQL statement using JOIN and GROUP BY … HAVING to list every bin with at most one pending job, including bins with no pending jobs. Show PocketID and the pending count in ascending PocketID order. (3 marks)",
+     "totalMarks": 3
+    },
+    {
+     "label": "c",
+     "questionTextZh": "以一條含相關子查詢的 SQL，找出每站現存數量最少的料格。並列者全部列出；只有一格的站亦適用。輸出 DepotID、PocketID，先按 DepotID 再按 PocketID 遞增排列。 (3 分)",
+     "questionTextEn": "Write one SQL statement with a correlated subquery to find the lowest-stocked bins within each depot. Return all ties, including the bin of a single-bin depot. Show DepotID and PocketID, sorted ascending by DepotID and then PocketID. (3 marks)",
+     "totalMarks": 3
+    },
+    {
+     "label": "d",
+     "questionTextZh": "新增 F83 時，系統已核實 AddQty 是正整數。解釋即使單號及目的料格都有效，這項驗證仍不足以批准現在整批入格。用樣本數據說明。 (2 分)",
+     "questionTextEn": "When F83 was created, the system checked that AddQty was a positive integer. Explain why that check is insufficient to authorise the entire delivery now, even though the job and destination identifiers are valid. Use the sample data. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "e",
+     "questionTextZh": "編寫一條 SQL 建立檢視 LOADABLE(JobID, PocketID, FreeAfter)。只列目前待處理而且單獨全數加入後不會超出目的料格容量的補料單。FreeAfter 是假設只處理該單後餘下的空間；不同補料單各自獨立評估。 (3 分)",
+     "questionTextEn": "Write one SQL statement creating the view LOADABLE(JobID, PocketID, FreeAfter). Include only pending jobs that would fit in full in the destination bin if processed individually now. FreeAfter is the capacity left after that job alone. Evaluate jobs independently. (3 marks)",
+     "totalMarks": 3
+    },
+    {
+     "label": "f",
+     "questionTextZh": "控制程式已開啟交易，並鎖定本次涉及的記錄。編寫恰好兩句 UPDATE 處理 F85。第一句只在該單現時可全數入格時增加庫存；即使 F85 已完成或不適合入格，也須能安全地重試。第二句將該單由 WAIT 改為 DONE。每句各須影響一筆記錄；若第一句不符，控制程式不執行第二句。任何一步失敗均由控制程式回復整項交易，兩步成功才確認。毋須寫交易控制指令；不可把樣本的料格代號或數量寫死。 (2 分)",
+     "questionTextEn": "The controller has started a transaction and locked the relevant records. Write exactly two UPDATE statements to process F85. The first must increase stock only if the whole job currently fits and is pending. A retry must be safe when F85 is already completed or ineligible. The second changes the job from WAIT to DONE. Each statement must affect exactly one row. The controller skips the second if the first does not. It rolls back on any failure and commits only after both succeed. Omit transaction-control statements. Do not hard-code the sample bin or quantity. (2 marks)",
+     "totalMarks": 2
+    }
+   ],
+   "marks": 15,
+   "topicCode": "DB"
+  },
+  {
+   "questionNumber": 3,
+   "section": "B",
+   "categoryZh": "網絡應用程式開發",
+   "categoryEn": "Web Application Development",
+   "difficultyGrade": 4,
+   "figureSpecId": null,
+   "totalMarks": 15,
+   "parts": [
+    {
+     "label": "a(i)",
+     "questionTextZh": "一家布料公司的試色分站設有收樣櫃位 C、配色間 P 及伺服器室 V。R 的三個內部介面各接一個獨立 IPv4 網段。分站內沒有位址轉換。R 直接為每個網段提供 DHCP。圖中實線為電纜，虛線為無線連接。設備代號及位址見表。\n\n表 1：NET（設備及位址）\n代號 / Code | 設備 / Device | 位址或介面 / Address or interface\nWAN / M | 互聯網／橋接數據機 / Internet and bridged modem | R.W\nR | 路由器 / Router | R.C = 10.54.11.1 | R.P = 10.54.22.1 | R.V = 10.54.33.1\nS / T / L | 櫃位交換器／終端機／標籤打印機 / Counter switch, terminal and label printer | T = 10.54.11.18 | L = 10.54.11.25\nF / A / W | 透明防火牆／無線網絡接達點／量度器 / Transparent firewall, wireless access point and meter | F and A bridge frames | W = 10.54.22.41\nD | 收集及 DNS 伺服器 / Collector and DNS server | 10.54.33.9 | dye.test → 10.54.33.9\n\n（圖 1：試色分站網絡作答圖：見題目圖）\n參閱分站的網絡圖。\n配色間只有 A 提供無線連接。W 與其他網段之間的所有流量必須通過雙埠透明防火牆 F。保留已有線段，在圖上補畫兩條電纜。 (2 分)",
+     "questionTextEn": "A fabric company runs a branch that tests dyes. It has an intake counter C, a mixing room P and a server room V. Each of the three internal interfaces of router R serves a separate IPv4 segment. There is no address translation within the branch. R provides DHCP directly on each segment. Solid lines are cables and dashed lines are wireless links. The table gives the device codes and addresses.\n\nTable 1: NET (Devices and addresses)\n代號 / Code | 設備 / Device | 位址或介面 / Address or interface\nWAN / M | 互聯網／橋接數據機 / Internet and bridged modem | R.W\nR | 路由器 / Router | R.C = 10.54.11.1 | R.P = 10.54.22.1 | R.V = 10.54.33.1\nS / T / L | 櫃位交換器／終端機／標籤打印機 / Counter switch, terminal and label printer | T = 10.54.11.18 | L = 10.54.11.25\nF / A / W | 透明防火牆／無線網絡接達點／量度器 / Transparent firewall, wireless access point and meter | F and A bridge frames | W = 10.54.22.41\nD | 收集及 DNS 伺服器 / Collector and DNS server | 10.54.33.9 | dye.test → 10.54.33.9\n\n(Figure 1: Dye-testing branch network to complete: see the question image)\nRefer to the branch network diagram.\nOnly A provides wireless access in the mixing room. All traffic between W and the other segments must pass through the two-port transparent firewall F. Keep the existing links and draw the two missing cables. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "a(ii)",
+     "questionTextZh": "T 先送標籤至 L，再送試色報告至 D。解釋為何只有第二次傳送需要 R 轉送。 (2 分)",
+     "questionTextEn": "T sends a label to L and then sends a dye report to D. Explain why only the second transmission needs R to forward traffic. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "b(i)",
+     "questionTextZh": "考慮配色間的封包及位址分配。\nW 向 D 發送一個 IPv4 封包。離開 W 時 TTL 為 12。R 每轉送一次便把 TTL 減 1。寫出封包到達 D 時的目標 IP 位址及 TTL，分別解釋原因。 (2 分)",
+     "questionTextEn": "Consider packets and address allocation in the mixing room.\nW sends an IPv4 packet to D with a TTL of 12 when it leaves W. R reduces the TTL by one on each forwarding operation. Give the destination IP address and TTL at D, explaining each value. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "b(ii)",
+     "questionTextZh": "P 的租用範圍由 10.54.22.41 至 10.54.22.46，包括兩端。其中 .44 永久保留給一部現已關機的校準器。另有四部普通量度器各持一個有效租約。現有兩部新量度器同時首次要求位址，其間沒有租約到期。兩部能否都取得位址？以數量解釋。 (2 分)",
+     "questionTextEn": "The lease pool on P runs from 10.54.22.41 to 10.54.22.46, inclusive. Address .44 is exclusively reserved for a calibrator that is switched off. Four ordinary meters each hold a valid lease. Two new meters now request addresses for the first time, with no leases expiring. Can both receive an address? Explain using the numbers. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "b(iii)",
+     "questionTextZh": "P 上一部量度器取得正確的本機位址及遮罩，卻沿用 C 的舊預設閘道 10.54.11.1。它能與 P 上另一部量度器通訊，但不能以 IP 位址接達 D。解釋這個差異，並指出 R 應透過 DHCP 向它提供哪個閘道。 (2 分)",
+     "questionTextEn": "A meter on P has the correct local address and mask but retains the old default gateway 10.54.11.1 from C. It can communicate with a neighbouring meter on P but cannot reach D by IP address. Explain the difference and identify the gateway R should supply to it through DHCP. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "c",
+     "questionTextZh": "F 預設拒絕由 P 向其他內部網段發起的新連線，並自動放行已獲准連線的回應。量度器只需向 D 以 HTTPS 提交數據（TCP 443）。寫出一條給 F 的放行規則，再建議一項 A 與量度器之間的 Wi-Fi 保安設定，以保護無線傳輸的內容。 (2 分)",
+     "questionTextEn": "F rejects new connections initiated from P to other internal segments by default and automatically permits replies to allowed connections. Meters only need to submit readings to D using HTTPS (TCP 443). Give one allow rule for F and one Wi-Fi security setting protecting the contents of transmissions between A and the meters. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "d(i)",
+     "questionTextZh": "在櫃位終端機 T 測試一宗故障。T 應使用 D 作 DNS 伺服器，T 至 D 的 DNS 查詢及回應均獲放行；R.C 會回應 T 的 ICMP 回音要求。\nT 已開機，但其有線網絡連線燈熄滅。把同一條電纜接到另一部終端機而保留 S 上原有的交換器埠，連線燈便亮起；換回 T 後又熄滅。指出應優先檢查 T 的哪一項網絡設定，並根據測試結果解釋原因。 (1 分)",
+     "questionTextEn": "Investigate a fault from counter terminal T. T should use D for DNS. DNS requests and replies between T and D are permitted, and R.C responds to ICMP echo requests from T.\nT is powered on, but its wired link light is off. A second terminal shows a link light using the same cable and the same switch port on S. Reconnecting T leaves its light off again. Identify one network setting on T to check first and explain why the observations support that choice. (1 mark)",
+     "totalMarks": 1
+    },
+    {
+     "label": "d(ii)",
+     "questionTextZh": "在 T 寫出兩個測試指令。第一個須獨立檢查至本機預設閘道的 IP 連通性；第二個須直接向指定的 DNS 伺服器查詢 dye.test。每個指令各寫一個表示該項測試成功的結果。 (2 分)",
+     "questionTextEn": "Write two test commands to run on T. The first must independently test IP reachability of the local default gateway. The second must query the specified DNS server directly for dye.test. Give one result indicating success for each command. (2 marks)",
+     "totalMarks": 2
+    }
+   ],
+   "marks": 15,
+   "topicCode": "WA"
+  },
+  {
+   "questionNumber": 4,
+   "section": "B",
+   "categoryZh": "網絡應用程式開發",
+   "categoryEn": "Web Application Development",
+   "difficultyGrade": 4,
+   "figureSpecId": null,
+   "totalMarks": 15,
+   "parts": [
+    {
+     "label": "a(i)",
+     "questionTextZh": "天文底片索引室把一盒底片的 24 張影像順序編號。義工在共用電腦用表單標記一段連續影像，交給下一班覆核。兩個端點各須為 1 至 24 的整數，以不含前置零的半形十進制數字輸入。可選單張，每段最多五張，包括兩端。正式提交的選段保存在數據庫；未提交的草稿則只供當前工作階段使用。\n\n表 1：FEATURE（可用的介面功能）\n代號 / Code | 功能 / Feature\nK | 可點選並移至對應欄位的文字標籤 / Clickable text label linked to its field\nM | 離開有未儲存改動的頁面前要求確認 / Confirmation before leaving a page with unsaved changes\nR | 顯示目前層級的導覽路徑 / Breadcrumb trail showing the current hierarchy\nU | 按鈕提交後暫停使用，直至收到回覆 / Submit button disabled pending a response\nV | 內容更新時向屏幕閱讀器宣讀狀態 / Status announcement for screen readers when content changes\n研究索引室的介面設計及草稿安排。\n從功能表為以下每項需要各選一個最合適的代號，每個代號最多使用一次。\n(1) 義工等候回覆時再次按提交，產生第二次請求。\n(2) 使用屏幕閱讀器的義工收不到動態載入完畢的消息。\n(3) 義工想由某張影像返回所屬的盒及館藏層。\n(4) 義工誤按離開，尚未提交的修改因而消失。 (4 分)",
+     "questionTextEn": "An astronomical plate archive numbers the 24 images in one box in sequence. On a shared computer, a volunteer uses a form to flag a continuous range for the next shift to review. Each endpoint must be an integer from 1 to 24, entered using ASCII decimal digits without a leading zero. A single image is allowed and a range may contain at most five images, including both endpoints. Submitted ranges are stored in the database. Unsubmitted drafts belong only to the current session.\n\nTable 1: FEATURE (Available interface features)\n代號 / Code | 功能 / Feature\nK | 可點選並移至對應欄位的文字標籤 / Clickable text label linked to its field\nM | 離開有未儲存改動的頁面前要求確認 / Confirmation before leaving a page with unsaved changes\nR | 顯示目前層級的導覽路徑 / Breadcrumb trail showing the current hierarchy\nU | 按鈕提交後暫停使用，直至收到回覆 / Submit button disabled pending a response\nV | 內容更新時向屏幕閱讀器宣讀狀態 / Status announcement for screen readers when content changes\nConsider the interface design and the handling of drafts.\nSelect the most suitable feature code for each need. Use each code at most once.\n(1) A volunteer presses Submit again while waiting, sending a second request.\n(2) A screen-reader user misses the message that loading has finished.\n(3) A volunteer wants to go from an image back to its box and collection.\n(4) A volunteer accidentally leaves and loses unsubmitted edits. (4 marks)",
+     "totalMarks": 4
+    },
+    {
+     "label": "a(ii)",
+     "questionTextZh": "一位只用鍵盤的義工提交空白的第二端點。設計一個錯誤回應，讓他知道要改甚麼，並可立即在適當位置改正，第一端點須保留。 (2 分)",
+     "questionTextEn": "A keyboard-only volunteer submits a blank second endpoint. Design an error response that tells the volunteer what to correct and lets them correct it immediately in the right place, retaining the first endpoint. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "a(iii)",
+     "questionTextZh": "義工可關閉分頁再開啟網站繼續草稿，但交更時會按「結束工作」。解釋應如何利用伺服器端工作階段及瀏覽器內的曲奇，讓按下「結束工作」後接手的人不能經此電腦重新取回上一班的草稿。 (2 分)",
+     "questionTextEn": "A volunteer may close the tab and reopen the site to continue a draft, but presses End shift when handing over. Explain how a server-side session and a browser cookie should be used so that after End shift the next volunteer cannot retrieve the previous draft through this computer. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "b(i)",
+     "questionTextZh": "下列 HTML 表單把數據送往 save-span.php。「提交」時會先執行 arrange。圖中顯示欄內已有兩個未提交的值。\n\n<form method=\"post\" action=\"save-span.php\" onsubmit=\"return arrange(this)\" novalidate>\n  <label for=\"edgeA\">端點 A / End A</label>\n  <input type=\"text\" id=\"edgeA\" name=\"edgeA\" inputmode=\"numeric\">\n  <label for=\"edgeB\">端點 B / End B</label>\n  <input type=\"text\" id=\"edgeB\" name=\"edgeB\" inputmode=\"numeric\">\n  <input type=\"submit\" value=\"提交選段 / Submit range\">\n</form>\n\n（圖 1：底片選段表單（提交前）：見題目圖）\n完成 JavaScript 的兩個空位。若端點倒序，先交換兩個數值；只讓符合選段長度規則的輸入繼續提交。餘下部分已負責把數值寫回表單。 (2 分)\n\nfunction arrange(form) {\n  const first = form.elements.edgeA;\n  const last = form.elements.edgeB;\n  const valid = s => /^(?:[1-9]|1[0-9]|2[0-4])$/.test(s);\n  if (!valid(first.value) || !valid(last.value)) return false;\n  let a = Number(first.value), b = Number(last.value);\n  if (a > b) {\n    ______(i)______\n  }\n  if (______(ii)______) return false;\n  first.value = String(a);\n  last.value = String(b);\n  return true;\n}",
+     "questionTextEn": "The following HTML form sends data to save-span.php. Submitting it first calls arrange. The figure shows two values entered before submission.\n\n<form method=\"post\" action=\"save-span.php\" onsubmit=\"return arrange(this)\" novalidate>\n  <label for=\"edgeA\">端點 A / End A</label>\n  <input type=\"text\" id=\"edgeA\" name=\"edgeA\" inputmode=\"numeric\">\n  <label for=\"edgeB\">端點 B / End B</label>\n  <input type=\"text\" id=\"edgeB\" name=\"edgeB\" inputmode=\"numeric\">\n  <input type=\"submit\" value=\"提交選段 / Submit range\">\n</form>\n\n(Figure 1: Plate range form before submission: see the question image)\nComplete the two JavaScript blanks. Swap the numeric endpoints if reversed, then allow submission only if the range meets the length rule. The remaining lines write the values back to the form. (2 marks)\n\nfunction arrange(form) {\n  const first = form.elements.edgeA;\n  const last = form.elements.edgeB;\n  const valid = s => /^(?:[1-9]|1[0-9]|2[0-4])$/.test(s);\n  if (!valid(first.value) || !valid(last.value)) return false;\n  let a = Number(first.value), b = Number(last.value);\n  if (a > b) {\n    ______(i)______\n  }\n  if (______(ii)______) return false;\n  first.value = String(a);\n  last.value = String(b);\n  return true;\n}",
+     "totalMarks": 2
+    },
+    {
+     "label": "b(ii)",
+     "questionTextZh": "完成 PHP 的五個空位。connect.php 已提供連接 SQLite 的 PDO 物件 $db，並設定數據庫錯誤會引發例外。每次有效 POST 在 PlateSpan(FirstFrame INTEGER, LastFrame INTEGER) 新增一筆，兩欄均必須有值。伺服器須獨立拒絕缺漏、格式錯誤、倒序或超過五張的選段；拒絕時不可寫入。使用兩個按欄序排列的 ? 參數。 (5 分)\n\n表 1：PlateSpan（寫入前的選段表）\nFirstFrame | LastFrame\n3 | 6\n\n<?php\nrequire __DIR__ . '/connect.php';\nif ($_SERVER['REQUEST_METHOD'] !== 'POST') {\n    http_response_code(405);\n    exit;\n}\nfunction endpoint($value) {\n    if (!is_string($value) ||\n        preg_match('/\\A(?:[1-9]|1[0-9]|2[0-4])\\z/', $value) !== 1) {\n        return null;\n    }\n    return (int) $value;\n}\n$a = endpoint(______(i)______);\n$b = endpoint(______(ii)______);\nif (______(iii)______) {\n    http_response_code(422);\n    exit;\n}\n$stmt = $db->prepare(______(iv)______);\n$stmt->execute(______(v)______);\nhttp_response_code(201);",
+     "questionTextEn": "Complete the five PHP blanks. connect.php provides a PDO object $db connected to SQLite with exception mode enabled. Each valid POST inserts one row into PlateSpan(FirstFrame INTEGER, LastFrame INTEGER), both fields mandatory. The server must independently reject missing, malformed, reversed or overlong ranges without writing any row. Use two positional ? parameters in column order. (5 marks)\n\nTable 1: PlateSpan (Range table before insertion)\nFirstFrame | LastFrame\n3 | 6\n\n<?php\nrequire __DIR__ . '/connect.php';\nif ($_SERVER['REQUEST_METHOD'] !== 'POST') {\n    http_response_code(405);\n    exit;\n}\nfunction endpoint($value) {\n    if (!is_string($value) ||\n        preg_match('/\\A(?:[1-9]|1[0-9]|2[0-4])\\z/', $value) !== 1) {\n        return null;\n    }\n    return (int) $value;\n}\n$a = endpoint(______(i)______);\n$b = endpoint(______(ii)______);\nif (______(iii)______) {\n    http_response_code(422);\n    exit;\n}\n$stmt = $db->prepare(______(iv)______);\n$stmt->execute(______(v)______);\nhttp_response_code(201);",
+     "totalMarks": 5
+    }
+   ],
+   "marks": 15,
+   "topicCode": "WA"
+  },
+  {
+   "questionNumber": 5,
+   "section": "C",
+   "categoryZh": "算法與程式編寫",
+   "categoryEn": "Algorithm and Programming",
+   "difficultyGrade": 4,
+   "figureSpecId": null,
+   "totalMarks": 15,
+   "parts": [
+    {
+     "label": "a(i)",
+     "questionTextZh": "排字校樣機有兩個獨立的校樣版面，代號 0 和 1。每次修改會取得一個未曾使用、遞增的正整數編號。每個版面可單獨撤銷最近一次尚未撤銷的修改。兩份修改記錄共用定長陣列 S，索引由 0 開始，0 表示空格。版面 0 的堆疊從左向右增長，版面 1 的堆疊從右向左增長。top[T] 是版面 T 的堆疊頂索引。空堆疊的 top[0] 為 −1，空堆疊的 top[1] 為 len(S)。step = [1, −1] 是兩邊的增長方向。last_id 為最後發出的編號，撤銷不會令它倒退。各小題獨立。\n\n（圖 1：校樣機的初始陣列：見題目圖）\n圖中 last_id = 42。以下程式用於檢查能否再存放 N 項修改，N 是非負整數。\n\ndef batch_fits(N):\n    return N <= top[1] - top[0] - 1\n依圖中狀態，寫出使 batch_fits(N) 傳回 True 的最大 N。 (1 分)",
+     "questionTextEn": "A typesetting proof machine has two independent layouts, numbered 0 and 1. Each edit receives a new, increasing positive integer identifier. Either layout can undo its own latest outstanding edit. Their histories share a fixed-length array S, indexed from 0, with 0 denoting an empty cell. The stack for layout 0 grows from left to right, and the stack for layout 1 grows from right to left. top[T] is the top index of layout T. An empty left stack has top[0] = −1 and an empty right stack has top[1] = len(S). Their growth directions are step = [1, −1]. last_id is the last identifier issued and never decreases on undo. Each part is independent.\n\n(Figure 1: Initial array of the proof machine: see the question image)\nIn the figure, last_id = 42. The following routine checks whether N more edits can be stored. N is a non-negative integer.\n\ndef batch_fits(N):\n    return N <= top[1] - top[0] - 1\nFor the state shown, give the largest N for which batch_fits(N) returns True. (1 mark)",
+     "totalMarks": 1
+    },
+    {
+     "label": "a(ii)",
+     "questionTextZh": "在另一個狀態，兩個堆疊頂分別為 2 和 3。依次寫出 batch_fits(0) 和 batch_fits(1) 的傳回值。 (1 分)",
+     "questionTextEn": "In another state the top indices are 2 and 3 respectively. Give the return values of batch_fits(0) and batch_fits(1), in order. (1 mark)",
+     "totalMarks": 1
+    },
+    {
+     "label": "b(i)",
+     "questionTextZh": "record_edits(T,N) 在版面 T 一次加入 N 項修改。空間足夠時，每項依次取得 last_id 後的下一個編號，整批完成後傳回 True。空間不足時傳回 False，所有格、堆疊頂及 last_id 均保持原值。T 只會是 0 或 1。\n從圖中狀態執行 record_edits(1,2)。寫出執行後 S[2]、S[3] 的值，依索引次序排列。 (1 分)",
+     "questionTextEn": "record_edits(T,N) adds a batch of N edits to layout T. If the batch fits, each edit takes the next identifier after last_id in turn and the call returns True. If it does not fit, the call returns False and all cells, both top indices and last_id keep their previous values. T is either 0 or 1.\nStarting from the figure, run record_edits(1,2). Give the resulting values in S[2] and S[3], in index order. (1 mark)",
+     "totalMarks": 1
+    },
+    {
+     "label": "b(ii)",
+     "questionTextZh": "完成 record_edits 的三個空位，使同一段程式適用於兩個版面，包括零項要求。 (3 分)\n\ndef record_edits(T, N):\n    global last_id\n    if ______(i)______:\n        return False\n    for _ in range(N):\n        top[T] = ______(ii)______\n        last_id += 1\n        S[______(iii)______] = last_id\n    return True",
+     "questionTextEn": "Complete the three blanks in record_edits so the same code handles either layout, including a request for zero edits. (3 marks)\n\ndef record_edits(T, N):\n    global last_id\n    if ______(i)______:\n        return False\n    for _ in range(N):\n        top[T] = ______(ii)______\n        last_id += 1\n        S[______(iii)______] = last_id\n    return True",
+     "totalMarks": 3
+    },
+    {
+     "label": "c",
+     "questionTextZh": "undo_layout(T) 撤銷版面 T 最近一項尚未撤銷的修改，清空其格並傳回原有編號。若該版面的堆疊已空，傳回 0，狀態保持原值。完成三個空位。 (3 分)\n\ndef undo_layout(T):\n    if top[T] == ______(i)______:\n        return 0\n    i = top[T]\n    tag = S[i]\n    S[i] = ______(ii)______\n    top[T] = ______(iii)______\n    return tag",
+     "questionTextEn": "undo_layout(T) undoes the latest outstanding edit on layout T, clears its cell and returns the old identifier. If that layout has an empty stack, it returns 0 with the state unchanged. Complete the three blanks. (3 marks)\n\ndef undo_layout(T):\n    if top[T] == ______(i)______:\n        return 0\n    i = top[T]\n    tag = S[i]\n    S[i] = ______(ii)______\n    top[T] = ______(iii)______\n    return tag",
+     "totalMarks": 3
+    },
+    {
+     "label": "d",
+     "questionTextZh": "另一做法只把 (版面, 編號) 放在無序的定長陣列內，可能有空格，並沒有輔助索引。兩種做法均以同樣成本讀取一格。比較兩者找出版面 T 最近一項修改的最壞情況，並解釋差異。設陣列有 m 格。 (3 分)",
+     "questionTextEn": "An alternative keeps (layout, identifier) pairs in an unordered fixed-length array that may have empty cells and has no auxiliary index. Reading one cell costs the same in both approaches. Compare their worst-case costs for finding the latest edit on layout T and explain the difference. Let the array have m cells. (3 marks)",
+     "totalMarks": 3
+    },
+    {
+     "label": "e",
+     "questionTextZh": "已確認的修改另送往一部校對打印機。它要按確認的先後次序每次處理一項，並可重用已處理項目騰出的格。記憶體只容許定長陣列。建議一種合適的結構，說明加入及取走的位置，並解釋如何重用空間而保持次序。 (3 分)",
+     "questionTextEn": "Confirmed edits go to a proof printer that processes them one at a time in confirmation order and reuses the cells released by processed items. Only a fixed-length array is available. Suggest a suitable structure, state where items enter and leave, and explain how it reuses space while preserving order. (3 marks)",
+     "totalMarks": 3
+    }
+   ],
+   "marks": 15,
+   "topicCode": "AP",
+   "codeLang": "python"
+  },
+  {
+   "questionNumber": 6,
+   "section": "C",
+   "categoryZh": "算法與程式編寫",
+   "categoryEn": "Algorithm and Programming",
+   "difficultyGrade": 4,
+   "figureSpecId": null,
+   "totalMarks": 15,
+   "parts": [
+    {
+     "label": "a(i)",
+     "questionTextZh": "紙廠按厚度檢查一批紙樣。gauges[i] 是第 i 個厚度讀數（微米），正整數，由小至大排列，可有重複值；每個讀數代表一張紙。索引由 0 開始，n = len(gauges)，gauges 可以是空陣列。厚度組別寫作 [L,H)，即包括 L、排除 H，並保證 L ≤ H。本題所有子程式均不改動 gauges。表中數據用於指定的追蹤小題，其餘小題須適用於任何符合條件的 gauges。\n\n表 1：THICK（紙樣厚度）\ni | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8\ngauges[i] (µm) | 71 | 76 | 76 | 82 | 88 | 88 | 88 | 93 | 101\ncount_band(gauges,L,H) 由左至右檢查讀數，傳回屬於 [L,H) 的紙樣數目。\n利用表中 gauges，寫出 count_band(gauges,88,93) 的傳回值。 (1 分)",
+     "questionTextEn": "A paper mill checks a batch of sample sheets by thickness. gauges[i] is a positive integer thickness in micrometres. Readings are sorted in non-decreasing order, with one reading per sheet, so values may repeat. Indexing starts at 0, n = len(gauges), and gauges may be empty. A thickness band [L,H) includes L and excludes H, with L ≤ H. All subroutines in this question leave gauges unchanged. Use the table for the specified traces. Other parts must work for any gauges meeting these conditions.\n\nTable 1: THICK (Sample sheet thicknesses)\ni | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8\ngauges[i] (µm) | 71 | 76 | 76 | 82 | 88 | 88 | 88 | 93 | 101\ncount_band(gauges,L,H) examines the readings from left to right and returns the number of sheets in [L,H).\nUsing gauges in the table, give the value returned by count_band(gauges,88,93). (1 mark)",
+     "totalMarks": 1
+    },
+    {
+     "label": "a(ii)",
+     "questionTextZh": "利用同一個 gauges，寫出 count_band(gauges,88,88) 的傳回值。 (1 分)",
+     "questionTextEn": "Using the same gauges, give the value returned by count_band(gauges,88,88). (1 mark)",
+     "totalMarks": 1
+    },
+    {
+     "label": "a(iii)",
+     "questionTextZh": "完成 count_band 的三個空位。到達右界時必須終止循環。 (3 分)\n\ndef count_band(gauges, L, H):\n    count = 0\n    for v in gauges:\n        if ______(i)______:\n            break\n        if ______(ii)______:\n            count = ______(iii)______\n    return count",
+     "questionTextEn": "Complete the three blanks in count_band. Stop the loop once the upper boundary has been reached. (3 marks)\n\ndef count_band(gauges, L, H):\n    count = 0\n    for v in gauges:\n        if ______(i)______:\n            break\n        if ______(ii)______:\n            count = ______(iii)______\n    return count",
+     "totalMarks": 3
+    },
+    {
+     "label": "b(i)",
+     "questionTextZh": "first_at_least(gauges,x) 傳回第一個不少於 x 的讀數的索引；若沒有，傳回 n。它維持半開的待查索引範圍 [lo,hi)，每次取向下捨入的中點，測試 gauges[mid] < x。\n以表中 gauges 執行 first_at_least(gauges,102)。依次寫出所檢查的 mid 索引及最後傳回的索引。 (1 分)",
+     "questionTextEn": "first_at_least(gauges,x) returns the index of the first reading at least x, or n if none exists. It maintains a half-open search interval [lo,hi), takes the midpoint rounded down and tests gauges[mid] < x each time.\nTrace first_at_least(gauges,102) on the table. Give the mid indices examined in order and the index returned. (1 mark)",
+     "totalMarks": 1
+    },
+    {
+     "label": "b(ii)",
+     "questionTextZh": "完成 first_at_least 的三個空位。相同厚度的第一張紙必須可被找到。 (3 分)\n\ndef first_at_least(gauges, x):\n    lo, hi = 0, len(gauges)\n    while lo < hi:\n        mid = ______(i)______\n        if gauges[mid] < x:\n            lo = ______(ii)______\n        else:\n            hi = ______(iii)______\n    return lo",
+     "questionTextEn": "Complete the three blanks in first_at_least so that the first of several equal readings can be located. (3 marks)\n\ndef first_at_least(gauges, x):\n    lo, hi = 0, len(gauges)\n    while lo < hi:\n        mid = ______(i)______\n        if gauges[mid] < x:\n            lo = ______(ii)______\n        else:\n            hi = ______(iii)______\n    return lo",
+     "totalMarks": 3
+    },
+    {
+     "label": "c",
+     "questionTextZh": "k 為從 1 起計的正整數。rank_index 使用 first_at_least，傳回由第一張厚度不少於 L 的紙起數第 k 張的候選索引，即使索引超出陣列亦照樣傳回。below_ceiling 收到非負候選索引 j，判斷該格是否存在而且讀數低於 H。完成兩個空位，勿讀取陣列範圍外的格。 (2 分)\n\ndef rank_index(gauges, L, k):\n    return ______(i)______\n\ndef below_ceiling(gauges, j, H):\n    return ______(ii)______",
+     "questionTextEn": "k is a positive rank starting at 1. rank_index uses first_at_least and returns the candidate index of the kth sheet starting at the first reading at least L, even if the index is past the end. below_ceiling receives a non-negative candidate index j and tests whether that cell exists and its reading is below H. Complete both blanks without accessing a cell outside the array. (2 marks)\n\ndef rank_index(gauges, L, k):\n    return ______(i)______\n\ndef below_ceiling(gauges, j, H):\n    return ______(ii)______",
+     "totalMarks": 2
+    },
+    {
+     "label": "d",
+     "questionTextZh": "完成 kth_sheet(gauges,L,H,k)，傳回 [L,H) 內按厚度排列第 k 張紙的厚度；若不足 k 張，傳回 0。須用 (b) 的 first_at_least 分別定位 L 和 H，再利用這兩個索引判斷張數，不可逐張掃描。可用 Python、C++ 或 Pascal 作答。\n另比較定位單一界值 x 的成本。當 n = 16，只計「讀數 < x」的測試，每讀一格測試一次。寫出 first_at_least 及由左至右逐格找第一個不少於 x 的方法各自的最壞次數。 (4 分)\n\n# kth_sheet(gauges, L, H, k)\n______(i)______",
+     "questionTextEn": "Complete kth_sheet(gauges,L,H,k). Return the thickness of the kth sheet in [L,H) in thickness order, or 0 if the band contains fewer than k sheets. Use first_at_least from (b) to locate L and H separately, then use those two indices to determine how many sheets qualify without scanning the band. You may answer in Python, C++ or Pascal.\nCompare the costs of locating a single boundary x. For n = 16, count only reading < x tests, one per inspected cell. Give the worst-case count for first_at_least and for a left-to-right scan stopping at the first reading at least x. (4 marks)\n\n# kth_sheet(gauges, L, H, k)\n______(i)______",
+     "totalMarks": 4
+    }
+   ],
+   "marks": 15,
+   "topicCode": "AP",
+   "codeLang": "python"
+  }
+ ],
+ "subjectCode": "ict",
+ "paperNo": 2,
+ "sectionMarks": {
+  "A": 30,
+  "B": 30,
+  "C": 30
+ },
+ "chooseRule": {
+  "sections": 2
+ },
+ "answerRuleZh": "選答 A、B、C 其中兩部分，並須回答所選部分的全部試題。",
+ "answerRuleEn": "Attempt ALL questions in any TWO sections.",
+ "sectionNames": {
+  "A": [
+   "數據庫",
+   "Databases"
+  ],
+  "B": [
+   "網絡應用程式開發",
+   "Web Application Development"
+  ],
+  "C": [
+   "算法與程式編寫",
+   "Algorithm and Programming"
+  ]
+ },
+ "referenceList": [
+  {
+   "titleZh": "SQL 指令",
+   "titleEn": "SQL commands",
+   "items": [
+    {
+     "zh": "SELECT",
+     "en": "SELECT"
+    },
+    {
+     "zh": "DISTINCT",
+     "en": "DISTINCT"
+    },
+    {
+     "zh": "FROM",
+     "en": "FROM"
+    },
+    {
+     "zh": "WHERE",
+     "en": "WHERE"
+    },
+    {
+     "zh": "GROUP BY",
+     "en": "GROUP BY"
+    },
+    {
+     "zh": "HAVING",
+     "en": "HAVING"
+    },
+    {
+     "zh": "ORDER BY",
+     "en": "ORDER BY"
+    },
+    {
+     "zh": "ASC",
+     "en": "ASC"
+    },
+    {
+     "zh": "DESC",
+     "en": "DESC"
+    },
+    {
+     "zh": "INNER JOIN",
+     "en": "INNER JOIN"
+    },
+    {
+     "zh": "LEFT OUTER JOIN",
+     "en": "LEFT OUTER JOIN"
+    },
+    {
+     "zh": "ON",
+     "en": "ON"
+    },
+    {
+     "zh": "AS",
+     "en": "AS"
+    },
+    {
+     "zh": "AND",
+     "en": "AND"
+    },
+    {
+     "zh": "OR",
+     "en": "OR"
+    },
+    {
+     "zh": "NOT",
+     "en": "NOT"
+    },
+    {
+     "zh": "IN",
+     "en": "IN"
+    },
+    {
+     "zh": "BETWEEN",
+     "en": "BETWEEN"
+    },
+    {
+     "zh": "LIKE",
+     "en": "LIKE"
+    },
+    {
+     "zh": "IS NULL",
+     "en": "IS NULL"
+    },
+    {
+     "zh": "COUNT",
+     "en": "COUNT"
+    },
+    {
+     "zh": "SUM",
+     "en": "SUM"
+    },
+    {
+     "zh": "AVG",
+     "en": "AVG"
+    },
+    {
+     "zh": "MIN",
+     "en": "MIN"
+    },
+    {
+     "zh": "MAX",
+     "en": "MAX"
+    },
+    {
+     "zh": "INSERT INTO",
+     "en": "INSERT INTO"
+    },
+    {
+     "zh": "VALUES",
+     "en": "VALUES"
+    },
+    {
+     "zh": "UPDATE",
+     "en": "UPDATE"
+    },
+    {
+     "zh": "SET",
+     "en": "SET"
+    },
+    {
+     "zh": "DELETE FROM",
+     "en": "DELETE FROM"
+    },
+    {
+     "zh": "CREATE TABLE",
+     "en": "CREATE TABLE"
+    }
+   ]
+  },
+  {
+   "titleZh": "試算表函數",
+   "titleEn": "Spreadsheet functions",
+   "items": [
+    {
+     "zh": "ABS",
+     "en": "ABS"
+    },
+    {
+     "zh": "AND",
+     "en": "AND"
+    },
+    {
+     "zh": "AVERAGE",
+     "en": "AVERAGE"
+    },
+    {
+     "zh": "COUNT",
+     "en": "COUNT"
+    },
+    {
+     "zh": "COUNTA",
+     "en": "COUNTA"
+    },
+    {
+     "zh": "COUNTIF",
+     "en": "COUNTIF"
+    },
+    {
+     "zh": "IF",
+     "en": "IF"
+    },
+    {
+     "zh": "INT",
+     "en": "INT"
+    },
+    {
+     "zh": "MAX",
+     "en": "MAX"
+    },
+    {
+     "zh": "MIN",
+     "en": "MIN"
+    },
+    {
+     "zh": "NOT",
+     "en": "NOT"
+    },
+    {
+     "zh": "OR",
+     "en": "OR"
+    },
+    {
+     "zh": "ROUND",
+     "en": "ROUND"
+    },
+    {
+     "zh": "SUM",
+     "en": "SUM"
+    },
+    {
+     "zh": "SUMIF",
+     "en": "SUMIF"
+    },
+    {
+     "zh": "VLOOKUP",
+     "en": "VLOOKUP"
+    }
+   ]
+  },
+  {
+   "titleZh": "附加 SQL",
+   "titleEn": "Additional SQL",
+   "items": [
+    {
+     "zh": "CREATE VIEW",
+     "en": "CREATE VIEW"
+    },
+    {
+     "zh": "COMMIT",
+     "en": "COMMIT"
+    },
+    {
+     "zh": "ROLLBACK",
+     "en": "ROLLBACK"
+    },
+    {
+     "zh": "EXISTS",
+     "en": "EXISTS"
+    },
+    {
+     "zh": "COUNT(DISTINCT ...)",
+     "en": "COUNT(DISTINCT ...)"
+    }
+   ]
+  },
+  {
+   "titleZh": "實體關係圖符號",
+   "titleEn": "ER diagram symbols",
+   "items": [
+    {
+     "zh": "方框／rectangle = 實體／entity",
+     "en": "方框／rectangle = 實體／entity"
+    },
+    {
+     "zh": "PK = primary key",
+     "en": "PK = primary key"
+    },
+    {
+     "zh": "FK = foreign key",
+     "en": "FK = foreign key"
+    },
+    {
+     "zh": "關係線端點／relationship ends: 0..1 = 零或一／zero or one",
+     "en": "關係線端點／relationship ends: 0..1 = 零或一／zero or one"
+    },
+    {
+     "zh": "1..1 = 恰一／exactly one",
+     "en": "1..1 = 恰一／exactly one"
+    },
+    {
+     "zh": "0..* = 零至多／zero or more",
+     "en": "0..* = 零至多／zero or more"
+    },
+    {
+     "zh": "1..* = 一至多／one or more",
+     "en": "1..* = 一至多／one or more"
+    },
+    {
+     "zh": "數字標在被計數的實體一端。 / Place the range next to the entity being counted.",
+     "en": "數字標在被計數的實體一端。 / Place the range next to the entity being counted."
+    }
+   ]
+  }
+ ]
+}

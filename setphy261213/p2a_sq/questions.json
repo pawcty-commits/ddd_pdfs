@@ -1,0 +1,49 @@
+{
+  "paperTitleZh": "物理 全新模擬卷 — 卷二 選修 A 天文學及航天科學（結構題）",
+  "paperTitle": "Physics Mock — Paper 2 Elective A (Structured)",
+  "durationMinutes": 60,
+  "totalMarks": 10,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "A",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F3-P2ASQ",
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "一個質量可略去的發光氣團沿圓形軌道繞一顆假想緻密天體運行。整個系統以恆定徑向速度遠離觀察者。氣團發出靜止波長 $540.20\\ \\text{nm}$ 的譜線。圖 I 為觀察到的波長隨時間的線圖，圖 II 為軌道在天空平面上的投影（橢圓）。投影短半軸與長半軸之比為 $0.60$。忽略相對論效應及其他引力。\n波長儀器讀數減真值的恆定零偏為 $+0.090$ 或 $+0.140\\ \\text{nm}$。以向遠離觀察者為正，獨立測得最低波長時氣團的視線速度為 $+1.0\\times10^4$ 至 $+2.0\\times10^4\\ \\text{m s}^{-1}$。另一報告指整個系統的退行速率不超過 $1.10\\times10^5\\ \\text{m s}^{-1}$。判斷兩報告能否同時成立，並指出哪一報告與正確零偏相容（假設最低波長報告可靠）。（1 分）",
+          "questionTextEn": "A luminous cloud of negligible mass travels in a circular orbit about a hypothetical compact body. The entire system recedes at a constant radial velocity. The cloud emits a line of rest wavelength $540.20\\ \\text{nm}$. Figure I shows observed wavelength against time; Figure II shows the orbital projection on the sky (an ellipse). Its projected minor-to-major semiaxis ratio is $0.60$. Neglect relativistic effects and other gravity.\nThe wavelength instrument has constant offset (reading minus true value) $+0.090$ or $+0.140\\ \\text{nm}$. Taking recession as positive, an independent measurement places the cloud’s radial velocity at minimum wavelength between $+1.0\\times10^4$ and $+2.0\\times10^4\\ \\text{m s}^{-1}$. Another report gives a system recession speed no greater than $1.10\\times10^5\\ \\text{m s}^{-1}$. Decide whether both reports can hold, and identify which report is compatible with the correct offset (assume the minimum-wavelength report is reliable). (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "兩張曝光的讀數均高於平均讀數，且第二張較低。兩張曝光相隔 $T/4$，第一張在首個週期的 $3.25\\ \\text{h}$ 或 $23.5\\ \\text{h}$。選出相容的第一張相位，並指出兩張之間是否曾出現波長最大值。（1 分）",
+          "questionTextEn": "Two exposures both give readings above the mean, with the second lower than the first. They are separated by $T/4$; the first is at either $3.25\\ \\text{h}$ or $23.5\\ \\text{h}$ in the first cycle. Select the compatible first phase and state whether a wavelength maximum occurs between the exposures. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b",
+          "questionTextZh": "只在本小題，圖 I 的波長振幅校準可能須乘 $1.00$ 或 $4/3$，而圖 II 的半軸比可能為 $0.60$ 或 $0.80$（週期讀數不受影響）。在視線軌道速度量值最大時，另測得氣團在天球平面上的速率介乎 $7.0\\times10^4$ 與 $1.10\\times10^5\\ \\text{m s}^{-1}$。獨立尺度量測給軌道半徑上限 $2.00\\times10^9\\ \\text{m}$。判斷四個校準組合哪個相容，求其軌道速率及半徑。必須以兩項限制逐一排除其餘組合。（4 分）",
+          "questionTextEn": "For this part alone, the wavelength amplitude in Figure I may require a calibration multiplier of $1.00$ or $4/3$, and the semiaxis ratio in Figure II may be $0.60$ or $0.80$ (the period is unaffected). When the line-of-sight orbital speed has maximum magnitude, an independent measurement places the speed in the plane of the sky between $7.0\\times10^4$ and $1.10\\times10^5\\ \\text{m s}^{-1}$. A separate scale measurement limits the orbital radius to $2.00\\times10^9\\ \\text{m}$. Identify the compatible one of the four calibration combinations and obtain its orbital speed and radius. Eliminate the others using both constraints. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "c",
+          "questionTextZh": "另一觀測容許投影短長半軸比 $q$ 介乎 $0.58$ 至 $0.62$。保留圖 I 所示週期及波長振幅（以標稱值為準）。在視線軌道速率量值最大的一刻，天球平面速率不得低於 $7.50\\times10^4\\ \\text{m s}^{-1}$。求相容的最小中央質量，指出哪一限制決定此極值，並判斷質量 $4.30\\times10^{29}\\ \\text{kg}$ 是否可能。（2 分）",
+          "questionTextEn": "Another observation permits projected semiaxis ratio $q$ between $0.58$ and $0.62$. Keep the period and wavelength amplitude of Figure I at their nominal values. At the instant of maximum line-of-sight orbital speed, the sky-plane speed must be at least $7.50\\times10^4\\ \\text{m s}^{-1}$. Find the smallest compatible central mass, identify which constraint determines the extremum, and decide whether $4.30\\times10^{29}\\ \\text{kg}$ is possible. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "d",
+          "questionTextZh": "另一儀器只可辨認相差至少 $0.095\\ \\text{nm}$ 的兩個波長。兩次曝光相隔 $T/6$，首張曝光時的軌道相位未知。判斷是否必能辨認兩次波長差異，並以可能的最大和最小波長差支持答案。（2 分）",
+          "questionTextEn": "Another instrument distinguishes two wavelengths only if they differ by at least $0.095\\ \\text{nm}$. Two exposures are separated by $T/6$ and the first orbital phase is unknown. Decide whether a difference is guaranteed to be detectable, using the maximum and minimum possible wavelength differences. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    }
+  ]
+}

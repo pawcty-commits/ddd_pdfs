@@ -1,0 +1,49 @@
+{
+  "paperTitleZh": "物理 全新模擬卷 — 卷二 選修 D 醫學物理學（結構題）",
+  "paperTitle": "Physics Mock — Paper 2 Elective D (Structured)",
+  "durationMinutes": 60,
+  "totalMarks": 10,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "D",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F3-P2DSQ",
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "一個模擬中耳的裝置有大振動膜 A 及小振動膜 B，由槓桿傳遞力。A、B 的有效面積分別為 $54.0\\ \\text{mm}^2$ 和 $3.60\\ \\text{mm}^2$。若無機械能損失，槓桿使力放大 $1.60$ 倍。實際裝置另有一個力傳遞因子 $k$（$0<k\\le1$），表示小膜所得的力為理想值的 $k$ 倍。圖 I 示裝置；圖 II 為裝置在兩種頻率的最小可辨認入射聲強級。假設相同介質內聲強與聲壓振幅的平方成正比。所有測試均為模擬數據。\n在頻率 J，原小振動膜的有效面積為圖示值，量得聲壓振幅增益 $18.0$。求 $k$。改裝時把小膜面積乘以 $x$（$0.70\\le x<1$），力傳遞因子變為原來的 $1-4.80(1-x)^2$ 倍。求縮小面積能提高聲壓增益的 $x$ 範圍；若 $x=0.750$，判斷增益升降並求其新值。（2 分）",
+          "questionTextEn": "A model of the middle ear has a large vibrating membrane A and small membrane B linked by a lever. Effective areas are $54.0\\ \\text{mm}^2$ and $3.60\\ \\text{mm}^2$, respectively. With no mechanical loss, the lever multiplies force by $1.60$. The actual device has an additional force transfer factor $k$ ($0<k\\le1$), so force delivered to B is $k$ times the ideal value. Figure I shows the device and Figure II its minimum detectable incident sound intensity levels at two frequencies. Assume sound intensity in the same medium is proportional to squared pressure amplitude. All test data are simulated.\nAt frequency J the original effective small-membrane area is the value shown, and the measured pressure amplitude gain is $18.0$. Find k. In a modification, the small area is multiplied by x ($0.70\\le x<1$) and the force-transfer factor becomes $1-4.80(1-x)^2$ times its original value. Find the range of x for which reducing area raises pressure gain. For x=0.750 decide whether gain rises or falls and give its new value. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "另一改裝的小膜面積為原來的 $0.680$ 倍，其力傳遞因子可能在原值的 $0.650$ 至 $0.690$ 倍間變動。理想槓桿力增益可乘以 $1.00,1.02,1.04,\\ldots$。要對整個力傳遞範圍保證聲強增益介乎原來的 $95\\%$ 至 $110\\%$，求最小可用槓桿乘數；須說明兩端限制。（1 分）",
+          "questionTextEn": "In another modification the small area is $0.680$ of its original value and the force-transfer factor can vary from $0.650$ to $0.690$ of its original value. The ideal lever force gain can be multiplied by $1.00,1.02,1.04,\\ldots$. To guarantee intensity gain between $95\\%$ and $110\\%$ of the original over the entire force-transfer range, find the smallest usable lever multiplier, explaining both endpoint constraints. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "圖 II 為原裝置的入射聲強級閾值。探測器在 B 的最小可辨認聲強之 K:J 比可能為 1.00 或 2.00。另一次槓桿校準把 K 頻率的力傳遞因子限制於 $0.28$ 至 $0.32$。沿用圖 I 面積及 (a)(i) 的 J 增益。判斷哪個探測器閾值比相容，並求 K 與 J 的原裝置聲壓增益比。（2 分）",
+          "questionTextEn": "Figure II gives incident intensity-level thresholds of the original device. The K:J ratio of the detector’s minimum detectable intensity at B may be 1.00 or 2.00. A separate lever calibration constrains the K-frequency force-transfer factor to $0.28$–$0.32$. Use Figure I areas and the J gain in (a)(i). Decide which detector threshold ratio is compatible, and find the original device’s K:J pressure-gain ratio. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "改裝後 J、K 聲壓增益均乘以 (a)(i) 的改裝比例。外來兩純音 J、K 的聲強級分別 35.0 dB 及 43.6 dB，可獨立辨認而不互相掩蔽。可在裝置前加濾聲器 P 或 Q；P 對 J、K 的聲強級衰減分別為 0.200、1.20 dB，Q 分別為 0.500、0.700 dB。要求 J 可辨、K 不可辨。求 J 的最大容許衰減及 K 的衰減下界，判斷選哪個濾聲器。（2 分）",
+          "questionTextEn": "After modification both J and K pressure gains are multiplied by the ratio in (a)(i). External tones J and K have intensity levels 35.0 and 43.6 dB, independently detectable without masking. Filter P attenuates their intensity levels by 0.200 and 1.20 dB respectively; filter Q by 0.500 and 0.700 dB. J must remain detectable and K must become undetectable. Determine maximum permitted attenuation for J and lower bound on attenuation for K, and select the filter. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "另作防聲測試，兩個互不相干聲音的入射聲強級為 $86.0$、$91.0\\ \\text{dB}$。可選兩種保護器 J、K：第一聲音的透射比例分別為 0.0180、0.0140；第二聲音的固定漏聲比例分別為 0.00600、0.00800，另有一條互不相干路徑，透射比例 $x$ 可藉選擇 30.0 或 31.0 dB 的衰減器調節（對兩保護器均適用）。總到達聲強級不得超過 $72.0\\ \\text{dB}$。判斷哪個保護器配哪個衰減器才相容；以每種保護器可容許的 $x$ 上限及所需最少衰減支持判斷。（3 分）",
+          "questionTextEn": "In a separate protection test, two incoherent incident sounds have intensity levels $86.0$ and $91.0\\ \\text{dB}$. Choose between protectors J and K: first-sound intensity transmission fractions are 0.0180 and 0.0140 respectively; fixed leakage fractions for the second sound are 0.00600 and 0.00800 respectively, with an additional incoherent path of transmission fraction $x$ adjustable by selecting an attenuator of 30.0 or 31.0 dB (available for either protector). Combined arriving intensity level must not exceed $72.0\\ \\text{dB}$. Identify which protector and attenuator combination is compatible; support your judgement with the maximum permissible $x$ and minimum required attenuation for each protector. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    }
+  ]
+}

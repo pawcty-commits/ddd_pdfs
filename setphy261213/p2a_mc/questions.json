@@ -1,0 +1,114 @@
+[
+  {
+    "questionNumber": 1,
+    "section": "A",
+    "category": "天文學及航天科學/Astronomy and Space Science",
+    "questionText": "假想球形行星半徑為 $R$、質量為 $M$。一件質量 $m$ 的儀器由距中心 $1.40R$ 上移，另一件質量 $3m$ 的儀器由 $2.80R$ 下移，兩者終點距中心均為 $r$。下移儀器失去的重力勢能有 $80\\%$ 可供上移儀器使用，其餘散失；不計其他能量改變。若終點重力加速度不得超過 $1.40R$ 處的 $0.450$ 倍，且不准從外界取能，求最大 $r$。若在該最大 $r$ 操作但回收效率降至 $65\\%$，須從外界取能還是有剩餘能量？\nA hypothetical spherical planet has radius $R$ and mass $M$. An instrument of mass $m$ is raised from $1.40R$ from the centre, while another of mass $3m$ is lowered from $2.80R$; both end at radius $r$. Of the gravitational potential energy lost by the descending instrument, $80\\%$ is available to raise the other; the rest is dissipated. Neglect other energy changes. The final gravitational acceleration must not exceed $0.450$ of that at $1.40R$, and no external energy may be supplied. Find the greatest $r$. If operated at that radius with recovery efficiency reduced to $65\\%$, is external energy required or is there a surplus?",
+    "imageUrl": "q1.png",
+    "options": {
+      "A": "$2.09R$；有剩餘\n$2.09R$; surplus",
+      "B": "$2.16R$；有剩餘\n$2.16R$; surplus",
+      "C": "$2.16R$；須取能\n$2.16R$; input required",
+      "D": "$2.31R$；須取能\n$2.31R$; input required"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 2,
+    "section": "A",
+    "category": "天文學及航天科學/Astronomy and Space Science",
+    "questionText": "假想類地行星上 J 站在北緯 $37^\\circ$，K 站在南緯 $23^\\circ$。J 的望遠鏡要求恆星整個自轉周期的地平高度至少 $4^\\circ$，且上中天時高度不超過 $68^\\circ$（受遮擋）。K 只須在每周期內至少一次達地平高度 $8^\\circ$。忽略折射，哪個赤緯符合三個限制？\nOn a hypothetical Earth-like planet station J is at latitude $37^\\circ$ N and K at $23^\\circ$ S. J requires a star to remain at altitude at least $4^\\circ$ throughout a rotation, and its upper-transit altitude must not exceed $68^\\circ$ because of an obstruction. K requires altitude at least $8^\\circ$ at some instant each rotation. Neglect refraction. Which declination satisfies all three restrictions?",
+    "imageUrl": "q2.png",
+    "options": {
+      "A": "$+54^\\circ$",
+      "B": "$+58^\\circ$",
+      "C": "$+59^\\circ$",
+      "D": "$+64^\\circ$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 3,
+    "section": "A",
+    "category": "天文學及航天科學/Astronomy and Space Science",
+    "questionText": "探測器在距假想恆星 $d$ 和 $3d$ 處測得總輻照度 $92$ 和 $28$（同一單位），均包含位置無關的背景。現將探測器 J、K 放在恆星兩側的同一直線上，相距 $4d$，恆星位於兩者之間。J 接收全部恆星輻射，K 的濾片只讓 $25\\%$ 的恆星輻射通過；兩者的背景讀數均不變。調整兩者位置，使較大的總讀數盡可能小。J 距恆星多遠？該最小的較大讀數是否不超過 $30.0$？\nA detector measures total irradiances of $92$ and $28$ (same units) at distances $d$ and $3d$ from a hypothetical star, including a position-independent background. Detectors J and K are now placed on opposite sides of the star along one straight line, $4d$ apart. J receives all stellar radiation, whereas K’s filter transmits $25\\%$ of it; background readings are unchanged. Adjust their positions to minimise the larger of their two total readings. How far is J from the star, and is this minimised larger reading at most $30.0$?",
+    "imageUrl": "q3.png",
+    "options": {
+      "A": "$2d$；是\n$2d$; yes",
+      "B": "$8d/3$；是\n$8d/3$; yes",
+      "C": "$8d/3$；否\n$8d/3$; no",
+      "D": "$16d/5$；否\n$16d/5$; no"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 4,
+    "section": "A",
+    "category": "天文學及航天科學/Astronomy and Space Science",
+    "questionText": "比較兩個假想宇宙模型 G、H。G 預測半年內近星及遠星相對固定基準的位移均為零；H 預測近星位移 $+0.90$、遠星 $+0.060\\ \\text{arcsec}$。兩星的量度位移含相同未知零偏改變 d，且各有獨立誤差不超過 $0.050\\ \\text{arcsec}$。儀器記錄近星 $+0.57$、遠星 $-0.22\\ \\text{arcsec}$，另有校準界限 $-0.35\\le d\\le-0.20\\ \\text{arcsec}$。哪些正確？\n(1) G 不能同時符合兩讀數。\n(2) 在 H 下，d 可為 $-0.20\\ \\text{arcsec}$。\n(3) 在 H 下，兩星讀數可同時符合 d 的校準界限。\n(4) 在 H 下，若 $d=-0.300\\ \\text{arcsec}$，兩個獨立誤差同號。\nCompare hypothetical cosmologies G and H. G predicts zero displacements of near and distant stars relative to a fixed reference over half a year; H predicts $+0.90$ and $+0.060\\ \\text{arcsec}$ respectively. Both measured displacements contain a common unknown change in zero offset d and independent errors each no greater than $0.050\\ \\text{arcsec}$. Recorded displacements are $+0.57$ and $-0.22\\ \\text{arcsec}$; calibration also gives $-0.35\\le d\\le-0.20\\ \\text{arcsec}$. Which are correct?\n(1) G cannot fit both readings.\n(2) Under H, d can equal $-0.20\\ \\text{arcsec}$.\n(3) Under H, both readings can fit the calibration bounds on d.\n(4) Under H, if $d=-0.300\\ \\text{arcsec}$, the two independent errors have the same sign.",
+    "imageUrl": "q4.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (2) 及 (3)\n(2) and (3) only",
+      "C": "只有 (1)、(2) 及 (4)\n(1), (2) and (4) only",
+      "D": "只有 (1) 及 (3)\n(1) and (3) only"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 5,
+    "section": "A",
+    "category": "天文學及航天科學/Astronomy and Space Science",
+    "questionText": "圖中假想內行星 O 上的觀察者在兩時刻觀測外行星 P。各點座標以同一距離單位表示，逆時針為黃經增加方向。第二次記錄的 P 的 y 座標有偏差（記錄值減真值），為 $+0.90$ 或 $-0.90$，其餘座標準確。獨立儀器量得第二次 P 與中央星的較小角距大於 $176^\\circ$。哪個偏差及 P 相對背景恆星的視運動方向正確？\nAn observer on fictional inner planet O observes outer planet P at two instants in the diagram. Coordinates share one distance unit; anticlockwise denotes increasing longitude. The recorded y-coordinate of P at the second instant has an offset (recorded minus true) of $+0.90$ or $-0.90$; other coordinates are accurate. An independent instrument finds that the smaller angular separation of P from the central star at the second instant exceeds $176^\\circ$. Which offset and apparent motion of P against the stars are correct?",
+    "imageUrl": "q5.png",
+    "options": {
+      "A": "$+0.90$；順行\n$+0.90$; prograde",
+      "B": "$-0.90$；順行\n$-0.90$; prograde",
+      "C": "$-0.90$；逆行\n$-0.90$; retrograde",
+      "D": "$+0.90$；逆行\n$+0.90$; retrograde"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 6,
+    "section": "A",
+    "category": "天文學及航天科學/Astronomy and Space Science",
+    "questionText": "在假想觀測站，圖示中央恆星 S 的赤經為 $17\\ \\text{h}$，當地視太陽正午時通過上子午線。不計恆星時與太陽時的微小差異。觀測站位於北緯 $31^\\circ$；J、K、L、M、N 的赤緯依次為 $+9^\\circ,-12^\\circ,-19^\\circ,+5^\\circ,+16^\\circ$。每個標記須在上中天前後各 $0.75\\ \\text{h}$ 的時窗內連續觀測 $1.00\\ \\text{h}$，且其中天高度至少 $42^\\circ$。轉換標記至少需 $0.75\\ \\text{h}$。在當地 19:00 至翌日 06:00 內，須觀測三個不同標記。哪組能使由首次觀測開始至最後觀測結束的總時距最短？該最短時距是多少？\nAt a hypothetical observing site, the central star S in the diagram has right ascension $17\\ \\text{h}$ and transits the upper meridian at local apparent solar noon. Neglect the small difference between sidereal and solar time. The latitude is $31^\\circ$ N; declinations of J, K, L, M and N are respectively $+9^\\circ,-12^\\circ,-19^\\circ,+5^\\circ,+16^\\circ$. Each marker requires one uninterrupted $1.00\\ \\text{h}$ exposure within $0.75\\ \\text{h}$ either side of upper transit, and its transit altitude must be at least $42^\\circ$. Changing markers takes at least $0.75\\ \\text{h}$. Three distinct markers must be observed between local 19:00 and 06:00 next day. Which group achieves the globally shortest elapsed time, and what is that time from the start of the first exposure to the end of the last?",
+    "imageUrl": "q6.png",
+    "options": {
+      "A": "$J,K,M;\\ 7.00\\ \\text{h}$",
+      "B": "$J,K,M;\\ 7.25\\ \\text{h}$",
+      "C": "$K,M,N;\\ 8.00\\ \\text{h}$",
+      "D": "$J,L,M;\\ 7.00\\ \\text{h}$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 7,
+    "section": "A",
+    "category": "天文學及航天科學/Astronomy and Space Science",
+    "questionText": "兩顆假想恆星 J、K 的絕對星等為 $1.3,-0.7$，實測視星等為 $5.3,6.3$。J 的消光量為 $0.4$。另一量測指出 K 與 J 的距離比為 $2.00$ 或 $2.50$，而 K 的消光量介乎 $1.30$ 至 $1.50$。設兩星星等在同一波段量度。哪些陳述正確？\n(1) 距離比為 2.50。\n(2) K 的消光量小於 J。\n(3) 若只移除 K 的星際物質，K 會比實測的 J 光亮。\n(4) 兩星在相同距離且無消光時，K 的亮度約為 J 的 2.51 倍。\nTwo hypothetical stars J and K have absolute magnitudes $1.3,-0.7$ and measured apparent magnitudes $5.3,6.3$. Extinction of J is $0.4$. An independent measurement gives the distance ratio K:J as either $2.00$ or $2.50$, while K’s extinction is between $1.30$ and $1.50$. All magnitudes refer to the same waveband. Which statements are correct?\n(1) The distance ratio is 2.50.\n(2) K has less extinction than J.\n(3) Removing the interstellar material for K alone would make K brighter than J as observed.\n(4) At equal distances without extinction, K would be about 2.51 times as bright as J.",
+    "imageUrl": "q7.png",
+    "options": {
+      "A": "只有 (1) 及 (3)\n(1) and (3) only",
+      "B": "只有 (1)、(2) 及 (4)\n(1), (2) and (4) only",
+      "C": "只有 (2) 及 (3)\n(2) and (3) only",
+      "D": "只有 (3) 及 (4)\n(3) and (4) only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 8,
+    "section": "A",
+    "category": "天文學及航天科學/Astronomy and Space Science",
+    "questionText": "圖示兩假想發光氣團 J、K 的譜線及兩條靜止校準線。儀器讀數 $r=a\\lambda+b$，a、b 未知。J 的靜止波長為 $472.00\\ \\text{nm}$，K 的譜線可能來自靜止波長 $612.50$ 或 $613.00\\ \\text{nm}$ 的躍遷。獨立量測顯示兩氣團視線速率的較大值與較小值之比不超過 1.50。以非相對論近似，哪個 K 的靜止波長及較快氣團的運動正確？\nThe figure shows lines from hypothetical emitting clouds J and K and two stationary calibration lines. Instrument reading $r=a\\lambda+b$, with unknown a and b. J has rest wavelength $472.00\\ \\text{nm}$; K may emit a transition of rest wavelength $612.50$ or $613.00\\ \\text{nm}$. An independent measurement gives a ratio of larger to smaller radial speed no greater than 1.50. In the non-relativistic approximation, which K rest wavelength and motion of the faster cloud are correct?",
+    "imageUrl": "q8.png",
+    "options": {
+      "A": "$613.00\\ \\text{nm}$；J 退行\n$613.00\\ \\text{nm}$; J recedes",
+      "B": "$613.00\\ \\text{nm}$；K 接近\n$613.00\\ \\text{nm}$; K approaches",
+      "C": "$612.50\\ \\text{nm}$；J 退行\n$612.50\\ \\text{nm}$; J recedes",
+      "D": "$612.50\\ \\text{nm}$；K 接近\n$612.50\\ \\text{nm}$; K approaches"
+    },
+    "correctAnswer": "A"
+  }
+]

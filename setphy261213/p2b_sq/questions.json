@@ -1,0 +1,55 @@
+{
+  "paperTitleZh": "物理 全新模擬卷 — 卷二 選修 B 原子世界（結構題）",
+  "paperTitle": "Physics Mock — Paper 2 Elective B (Structured)",
+  "durationMinutes": 60,
+  "totalMarks": 10,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F3-P2BSQ",
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一個假想單電子原子採用圓形穩定軌道模型，其能級如圖，$n=1,2,3,4,5,\\ldots$，電離能級為零。能量由 $E_n=-18.0/n^2\\ \\text{eV}$ 描述，且對每個穩定軌道，電子動能等於 $|E_n|$。只考慮單光子吸收及單次電子碰撞；忽略原子核反沖。每次試驗均由獨立原子開始。\n光源能量 $H$ 為 $13.5$ 或 $16.0\\ \\text{eV}$。照射兩份獨立樣本，首份初態 $n=2$，第二份初態標籤可能是 $n=3$ 或 $n=4$。分析器讀數 $R=sK+b$，其中 K 為光電子真動能，s 未知，$0\\le b\\le1.50\\ \\text{eV}$。兩讀數依次為 9.80、12.30 eV；以真動能 3.00 eV 的電子獨立校準時，讀數介乎 3.65 與 3.90 eV。找出相容的 H 及第二份樣本初態。（1 分）",
+          "questionTextEn": "A hypothetical one-electron atom is modelled with stationary circular orbits and the levels shown, $n=1,2,3,4,5,\\ldots$, with zero at ionisation. Its energies are $E_n=-18.0/n^2\\ \\text{eV}$, and the electron kinetic energy in each stationary orbit equals $|E_n|$. Consider only single-photon absorption and individual electron impacts; neglect nuclear recoil. Each trial starts with an independent atom.\nSource energy $H$ is $13.5$ or $16.0\\ \\text{eV}$. It irradiates independent samples: the first starts at $n=2$, the second is labelled ambiguously $n=3$ or $n=4$. The analyser reads $R=sK+b$, where K is true photoelectron kinetic energy, s is unknown and $0\\le b\\le1.50\\ \\text{eV}$. Readings are 9.80 and 12.30 eV respectively; an independent 3.00 eV electron gives a reading between 3.65 and 3.90 eV. Identify the compatible H and initial state of the second sample. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b",
+          "questionTextZh": "入射電子及光子的能量 H 相同，為 2.50、3.20 或 3.375 eV。電子射向初態 $n=3$ 的原子並使它激發至 $n=4$ 或 5；分析器顯示剩餘動能 2.325 eV，讀數減真值的零偏為 0、+0.230 或 +0.700 eV。光子則射向初態 $n=2$ 的另一原子，不能引起吸收躍遷或電離。確定 H 及零偏，說明排除另外兩個 H 的原因。（1 分）",
+          "questionTextEn": "Incident electrons and photons share energy H of 2.50, 3.20 or 3.375 eV. An electron excites an atom initially at $n=3$ to $n=4$ or 5; the analyser reads residual kinetic energy 2.325 eV, with offset (reading minus true) zero, +0.230 or +0.700 eV. A photon strikes a separate atom initially at $n=2$ and cannot produce an absorption transition or ionisation. Identify H and the offset, explaining rejection of the other two energies. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "c",
+          "questionTextZh": "從 $n=2$ 電離的光電子動量量值須與入射光子相差不多於 1%。兩候選光子能量為 $H_1=4.500020\\ \\text{eV}$ 及 $H_2=1.0219955\\times10^6\\ \\text{eV}$。本模型只接受光電子速率小於 $0.020c$ 的非相對論解。寫出動量比的關係式，判斷哪個候選符合模型及動量限制。可用 $m_ec^2=5.11\\times10^5\\ \\text{eV}$。（2 分）",
+          "questionTextEn": "For ionisation from $n=2$, the photoelectron momentum magnitude must differ from incident photon momentum by no more than 1%. Candidate photon energies are $H_1=4.500020\\ \\text{eV}$ and $H_2=1.0219955\\times10^6\\ \\text{eV}$. The model accepts only non-relativistic solutions with photoelectron speed below $0.020c$. Write a relation for the momentum ratio and decide which candidate meets both model and momentum restrictions. You may use $m_ec^2=5.11\\times10^5\\ \\text{eV}$. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "d(i)",
+          "questionTextZh": "另一電子束的入射動能可能為 $2.80$ 或 $3.675\\ \\text{eV}$。在初態 $n=2$ 的試驗中，觀察到剩餘動能 $0.300\\ \\text{eV}$。在初態 $n=3$ 的獨立試驗中，終態只可能為 $n=3,4,5$，並觀察到剩餘動能 $1.925\\ \\text{eV}$。儀器只接收剩餘動能不少於 $0.250\\ \\text{eV}$ 的電子。判斷哪個入射動能符合兩次觀測，並求初態 $n=2$ 時可接收事件的最高終態 $n$。（2 分）",
+          "questionTextEn": "Another electron beam has incident kinetic energy either $2.80$ or $3.675\\ \\text{eV}$. In a trial starting at $n=2$, residual energy $0.300\\ \\text{eV}$ is observed. In an independent trial starting at $n=3$, final states are restricted to $n=3,4,5$ and residual energy $1.925\\ \\text{eV}$ is observed. The instrument accepts residual energy at least $0.250\\ \\text{eV}$. Identify the incident energy consistent with both observations, and the highest final $n$ in accepted events starting at $n=2$. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "d(ii)",
+          "questionTextZh": "在 (i) 所得的最高能級，假設軌道周長恰容納 $n$ 個德布羅意波長。若再供能使電子進入更高的穩定軌道，裝置要求波長至少 $1.10\\ \\text{nm}$、軌道半徑最多 $0.750\\ \\text{nm}$、所需能量不超過 $1.35\\ \\text{eV}$。推斷原波長，並判斷哪一限制決定可達的最高能級及該能級波長。（2 分）",
+          "questionTextEn": "At the highest level obtained in (i), assume the orbital circumference accommodates exactly n de Broglie wavelengths. If more energy is supplied to place the electron in a higher stationary orbit, the apparatus requires a wavelength of at least $1.10\\ \\text{nm}$, an orbital radius no greater than $0.750\\ \\text{nm}$, and energy supplied no greater than $1.35\\ \\text{eV}$. Infer the original wavelength, and determine which restriction sets the highest accessible level and its wavelength. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "d(iii)",
+          "questionTextZh": "另一批原子由 $n=5$ 返回基態。無能量限制的計數器記錄一次事件發出三個光子。另一光譜儀可記錄能量介乎 $0.700$ 至 $15.0\\ \\text{eV}$ 的光子；每當成功記錄一個光子，它在下一個光子到達時失效（不論該光子能量），然後立即恢復。最初可正常記錄。此次事件只記錄一個能量大於 $3.00\\ \\text{eV}$ 的光子，沒有其他記錄。列出可能的三光子路徑，判斷相容者，並在作圖區以實線箭咀畫成功記錄的躍遷、虛線箭咀畫其他躍遷。（2 分）",
+          "questionTextEn": "Another batch of atoms returns from n=5 to the ground state. An unrestricted counter records three photons in one event. A spectrometer records photons with energies from $0.700$ to $15.0\\ \\text{eV}$ inclusive; after each successful recording it is inactive when the next photon arrives (regardless of that photon’s energy), then immediately recovers. It is initially active. In this event it records exactly one photon of energy greater than $3.00\\ \\text{eV}$ and no others. List the possible three-photon paths, decide which is compatible, and draw the recorded transition with a solid arrow and the other transitions with dashed arrows in the drawing area. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    }
+  ]
+}

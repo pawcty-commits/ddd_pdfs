@@ -1,0 +1,331 @@
+{
+  "paperTitleZh": "企會財 全新模擬卷 — 卷二甲（會計單元）",
+  "paperTitle": "BAFS Mock — Paper 2A (Accounting)",
+  "durationMinutes": 150,
+  "totalMarks": 88,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "A",
+      "categoryZh": "財務會計",
+      "categoryEn": "Financial Accounting",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "香港的霧紋紙業有限公司全年只有表內所列的銷貨及退貨。以期初與期末結餘的平均數計算存貨及應收貨款周轉率；總資產周轉率採用期末總資產。公司沒有優先股，非流動借款為唯一長期債項。各比率計至小數後兩位。\n\n年度資料（$）\n項目 | $\n銷貨（未扣退貨） | 514 800\n現銷（沒有退貨） | 126 400\n賒銷退貨 | 8 400\n銷貨成本 | 248 400\n期初／期末存貨 | 38 600 / 44 200\n期初／期末應收貨款 | 58 600 / 68 100\n期末總資產 | 337 600\n期末股東權益 | 202 400\n期末非流動借款 | 50 600\n\n試：\n存貨周轉率。 (2 分)",
+          "questionTextEn": "Mistgrain Papers Limited of Hong Kong has only the sales and returns shown. Use the mean of opening and closing balances for inventory and receivables turnover and closing assets for total assets turnover. The company has no preference shares and its only long-term debt is the non-current borrowing. Give all ratios to two decimal places.\n\nAnnual data ($)\nItem | $\nSales before returns | 514 800\nCash sales with no returns | 126 400\nCredit sales returns | 8 400\nCost of sales | 248 400\nOpening / closing inventory | 38 600 / 44 200\nOpening / closing receivables | 58 600 / 68 100\nClosing total assets | 337 600\nClosing equity | 202 400\nClosing non-current borrowing | 50 600\n\nREQUIRED:\nInventory turnover in times. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "應收貨款周轉率。 (2 分)",
+          "questionTextEn": "Trade receivables turnover in times. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(iii)",
+          "questionTextZh": "以淨銷貨計算總資產周轉率。 (2 分)",
+          "questionTextEn": "Total assets turnover in times, using net sales. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(iv)",
+          "questionTextZh": "槓桿比率，以長期債項佔所運用資本的百分比表示。 (2 分)",
+          "questionTextEn": "Gearing, as long-term debt as a percentage of capital employed. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "section": "A",
+      "categoryZh": "財務會計",
+      "categoryEn": "Financial Accounting",
+      "difficultyGrade": 4.5,
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "香港石影道具遺失 2025 年 11 月 30 日銀行月結單最後一頁。銀行確認表內各項是當日的全部差異。\n\n銀行往來資料（$）\n項目 | $\n更新前帳面借方結餘 | 32 680\n銀行已代收租金，帳冊未記 | 2 560\n銀行已代付保費，帳冊未記 | 1 460\n購置工具支票：帳冊已貸記／實付 | 1 740 / 2 560\n已入帳而銀行待貸記的存款 | 4 200\n已發出而尚未兌現的支票 | 6 100\n\n試：\n編製更新後的銀行存款帳。 (3 分)",
+          "questionTextEn": "Stone Shadow Props of Hong Kong lost the last page of its bank statement for 30 November 2025. The bank confirmed that the table lists all differences at that date.\n\nBank items ($)\nItem | $\nUnadjusted debit book balance | 32 680\nRent collected by bank, unrecorded | 2 560\nInsurance autopayment, unrecorded | 1 460\nTools cheque: credit recorded / actual amount | 1 740 / 2 560\nLodgement awaiting bank credit | 4 200\nOutstanding cheque | 6 100\n\nREQUIRED:\nPrepare the updated cash at bank account. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "編製銀行往來調節表。 (2 分)",
+          "questionTextEn": "Prepare the bank reconciliation statement. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "翌日銀行把表內的待貸記存款誤作同額扣帳。指出商號是否須在銀行存款帳入帳，並計算銀行須作出的單一更正金額及方向，解釋原因。 (3 分)",
+          "questionTextEn": "The next day the bank debits the lodgement in transit instead of crediting it. State whether the trader needs a cash-at-bank entry. Calculate the amount and direction of the single bank correction and explain it. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "section": "A",
+      "categoryZh": "成本會計",
+      "categoryEn": "Cost Accounting",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港的圓方工房只有 640 小時壓製時間。圓紋已有不可取消的 80 件訂單，已計入最高需求。固定成本不受組合影響。\n\n兩款磁貼的資料\n每件 | 圓紋 | 方紋\n售價 $ | 97 | 82\n變動成本 $ | 53 | 46\n壓製小時 | 4 | 2\n最高需求量（件） | 160 | 200\n\n試：\n計算每款每件的邊際貢獻。 (2 分)",
+          "questionTextEn": "Roundgrid Workshop in Hong Kong has 640 press hours. A binding order for 80 Ring tiles is included in maximum demand. Fixed costs do not vary with mix.\n\nDetails of two magnetic tiles\nPer unit | Ring | Grid\nSelling price $ | 97 | 82\nVariable cost $ | 53 | 46\nPress hours | 4 | 2\nMaximum demand (units) | 160 | 200\n\nREQUIRED:\nCalculate contribution per unit for each tile. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "計算每款每壓製小時的邊際貢獻。 (2 分)",
+          "questionTextEn": "Calculate contribution per press hour for each tile. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "訂出使總邊際貢獻最大的生產組合，並計算總邊際貢獻。 (4 分)",
+          "questionTextEn": "Determine the mix that maximises total contribution and calculate that contribution. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "section": "A",
+      "categoryZh": "財務會計",
+      "categoryEn": "Financial Accounting",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港獨資商號港灣蠟模於 2025 年 9 月 30 日只有表列資產和負債。銀行願意把一年內須還的全部借款延期至三年後，免收費用。\n\n期末結餘（$）\n項目 | $\n設備淨值 | 46 800\n存貨 | 12 300\n銀行存款 | 18 900\n應付貨款 | 16 200\n借款總額 | 15 600\n其中一年內須還 | 8 400\n\n試：\n按延期前的資料編製簡明財務狀況表。 (3 分)",
+          "questionTextEn": "The table lists all assets and liabilities of Harbour Wax Models, a Hong Kong sole trader, at 30 September 2025. The bank offers to extend the whole current portion of borrowing to three years without a fee.\n\nClosing balances ($)\nItem | $\nNet equipment | 46 800\nInventory | 12 300\nCash at bank | 18 900\nTrade payables | 16 200\nTotal borrowings | 15 600\nOf which repayable within one year | 8 400\n\nREQUIRED:\nPrepare a condensed statement of financial position before the extension. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "計算原流動比率至小數後兩位，並評論。 (2 分)",
+          "questionTextEn": "Calculate the original current ratio to two decimal places and comment. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "計算接受延期後的營運資金，並解釋這是否足以即時支付設備訂金 $20 400。 (3 分)",
+          "questionTextEn": "Calculate working capital after the extension and explain whether the firm can immediately pay an equipment deposit of $20 400 from the bank. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "section": "A",
+      "categoryZh": "財務會計",
+      "categoryEn": "Financial Accounting",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港的簧片商號於 2 月 6 日賒銷已扣交易折扣的貨品 $13 440 予松輪商店。2 月 9 日對方退貨，獲發貸項通知單 $1 440。2 月 19 日收到支票並存入銀行，金額為 $11 640，餘款按協議作現金折扣。該客戶月初無欠款，年結日是 2 月 28 日，並無其他折扣。\n試：\n編製並結平客戶帳及銷貨折扣帳。 (5 分)",
+          "questionTextEn": "A Hong Kong reed supplier invoiced Pinewheel Stores $13 440 net of trade discount on 6 February. It issued a $1 440 credit note for returns on 9 February. A cheque received and deposited for $11 640 on 19 February settled the debt, with the remainder allowed as a cash discount. No amount was due at the start of the month. The year ends on 28 February and there were no other discounts.\nREQUIRED:\nPrepare and close the customer and discounts allowed accounts. (5 marks)",
+          "totalMarks": 5
+        },
+        {
+          "label": "b",
+          "questionTextZh": "假設銀行於 3 月 1 日把上述支票退回，簧片商號按協議撤銷該筆現金折扣。計算此時應重新借記客戶帳的金額。 (1 分)",
+          "questionTextEn": "Suppose the bank dishonours the cheque on 1 March and the agreed cash discount is withdrawn. Calculate the amount to debit to the customer’s account to reinstate the debt. (1 mark)",
+          "totalMarks": 1
+        }
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "section": "B",
+      "categoryZh": "財務會計",
+      "categoryEn": "Financial Accounting",
+      "difficultyGrade": 4.5,
+      "figureSpecId": null,
+      "totalMarks": 12,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港碑拓材料有限公司於 2025 年 8 月 31 日結帳。盤點總成本 $31 200 包括供應商寄銷而未售的紙張 $4 800，寄銷紙張未列入購貨。設備成本中 $24 000 是 3 月 1 日購入並即日使用，其餘設備全年使用。所有設備按成本每年 10% 直線折舊，按月計，無殘值。已接受但尚未入帳的校準服務為 $2 600。年內無派息，毋須計稅。\n\n調整前試算表\n帳項 | 借方 $ | 貸方 $\n期初存貨 | 24 800 | \n購貨 | 183 600 | \n營運費用 | 58 400 | \n設備成本 | 96 000 | \n應收貨款 | 28 700 | \n銀行存款 | 55 000 | \n銷貨 |  | 326 400\n期初累積折舊 |  | 19 200\n普通股股本 |  | 64 000\n期初留存利潤 |  | 15 300\n應付貨款 |  | 21 600\n總計 | 446 500 | 446 500\n\n試：\n編製該年度的損益表。 (5 分)",
+          "questionTextEn": "Hong Kong’s Rubbing Supplies Limited closes its books on 31 August 2025. Counted stock costing $31 200 includes $4 800 of unsold paper held on consignment, excluded from purchases. Of equipment cost, $24 000 was acquired and first used on 1 March. The rest was in use all year. Charge straight-line depreciation monthly at 10% of cost annually, with no residual value. Calibration services received costing $2 600 are unrecorded. There were no dividends. Ignore tax.\n\nUnadjusted trial balance\nAccount | Debit $ | Credit $\nOpening inventory | 24 800 | \nPurchases | 183 600 | \nOperating expenses | 58 400 | \nEquipment at cost | 96 000 | \nTrade receivables | 28 700 | \nCash at bank | 55 000 | \nSales |  | 326 400\nOpening accumulated depreciation |  | 19 200\nOrdinary share capital |  | 64 000\nOpening retained profits |  | 15 300\nTrade payables |  | 21 600\nTotal | 446 500 | 446 500\n\nREQUIRED:\nPrepare the income statement for the year. (5 marks)",
+          "totalMarks": 5
+        },
+        {
+          "label": "b",
+          "questionTextZh": "編製年結日的財務狀況表。 (7 分)",
+          "questionTextEn": "Prepare the statement of financial position at year end. (7 marks)",
+          "totalMarks": 7
+        }
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "section": "B",
+      "categoryZh": "財務會計",
+      "categoryEn": "Financial Accounting",
+      "difficultyGrade": 4.5,
+      "figureSpecId": null,
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "香港獨資商號松砂染料行的帳頁受潮，只餘以下已核實資料。買賣均以賒帳進行，應收期末數已扣除撇帳，沒有其他調整或折扣。新設備於年中購入並即時使用，按成本每年 16.25% 折舊，按月計。貨品零售價按成本加成 50%。\n\n年度摘要（$）\n項目 | $\n客戶付款；供應商收款 | 81 720 / 49 860\n期初及期末應收貨款 | 14 680 / 18 360\n期初及期末應付貨款 | 13 840 / 11 640\n已撇銷的客戶欠款 | 1 260\n舊設備期初淨值；本年折舊 | 43 120 / 4 120\n年中購入新設備成本 | 9 600\n東主私人取現；自用貨品零售價 | 6 840 / 3 960\n\n試：\n編製計算表求賒銷淨額。 (2 分)",
+          "questionTextEn": "Damp damaged the records of Hong Kong sole trader Pine Sand Dyes. The verified figures below remain. All purchases and sales were on credit. Closing receivables are after write-offs. There are no other adjustments or discounts. New equipment entered service at midyear and depreciates at 16.25% of cost per annum, charged monthly. Goods are priced at a 50% mark-up on cost.\n\nAnnual summary ($)\nItem | $\nCustomer receipts; supplier payments | 81 720 / 49 860\nOpening and closing receivables | 14 680 / 18 360\nOpening and closing payables | 13 840 / 11 640\nCustomer bad debt written off | 1 260\nOld equipment: opening carrying amount; annual depreciation | 43 120 / 4 120\nCost of new equipment acquired at midyear | 9 600\nOwner’s cash withdrawals; retail value of goods taken | 6 840 / 3 960\n\nREQUIRED:\nPrepare a schedule to determine net credit sales. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "編製計算表求賒購淨額。 (2 分)",
+          "questionTextEn": "Prepare a schedule to determine net credit purchases. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(iii)",
+          "questionTextZh": "編製計算表求設備期末帳面淨值。 (2 分)",
+          "questionTextEn": "Prepare a schedule to determine closing equipment carrying amount. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(iv)",
+          "questionTextZh": "編製計算表求全年提用。 (2 分)",
+          "questionTextEn": "Prepare a schedule to determine total drawings. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "解釋為何東主自用染料並未產生銷貨利潤。 (2 分)",
+          "questionTextEn": "Explain why the owner earns no sales profit by taking dyes for private use. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "section": "B",
+      "categoryZh": "成本會計",
+      "categoryEn": "Cost Accounting",
+      "difficultyGrade": 4.5,
+      "figureSpecId": null,
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港石岸光罩每月一般銷量為 480 件，每件售 $208，變動生產成本 $78，變動分銷成本 $26。原固定成本 $29 120。現有一張不可分拆的 220 件訂單，每件售 $142，買方自取，另需每件 $12 特別包裝。全月產量超過 650 件須加開一班，額外固定成本 $6 240。不影響一般銷售，產銷量相同。\n試：\n計算一般訂單的邊際貢獻比率，以及只售一般產品時的損益兩平銷售額及取得 $31 200 目標淨利所需的銷售額。 (2 分)",
+          "questionTextEn": "Stonebank Shades of Hong Kong normally sells 480 units monthly at $208 each. Variable production and distribution costs are $78 and $26 per unit. Base fixed costs are $29 120. An indivisible order for 220 units offers $142 each, collected by the buyer, with special packaging of $12 per unit. Monthly output above 650 units requires an extra shift costing $6 240 in fixed costs. Regular sales are unaffected. Production equals sales.\nREQUIRED:\nCalculate the regular contribution ratio and, for regular products alone, break-even sales and sales required for a target profit of $31 200. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "編製接納特別訂單後的預算月份邊際成本法損益表。 (5 分)",
+          "questionTextEn": "Prepare the budget monthly marginal costing income statement if the order is accepted. (5 marks)",
+          "totalMarks": 5
+        },
+        {
+          "label": "c",
+          "questionTextZh": "另作假設：接單會擠走部分一般銷售。若分別擠走 49 件和 50 件，計算兩種情況下接單相對於只做原有一般業務的淨利增幅，並解釋為何少售多一件一般產品會出現這個結果。 (3 分)",
+          "questionTextEn": "Assume instead that accepting the order displaces some regular sales. Calculate the profit increase over the original regular-only business if 49 or 50 regular sales are displaced. Explain why losing one more regular sale gives this result. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "section": "C",
+      "categoryZh": "財務會計",
+      "categoryEn": "Financial Accounting",
+      "difficultyGrade": 5,
+      "figureSpecId": null,
+      "totalMarks": 18,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "香港的嶺聲模具由寧及璇合夥，損益比為 5:3，採用變動資本帳。2025 年 7 月 1 日寧退休，陶入夥。雙方同意設備增值 $12 400，存貨減值 $3 600，不計商譽。寧按重估價接收作價 $19 900 的設備，剩餘資本全轉作兩年後一次償還的貸款，年息 8%。陶投入現金 $45 600。新比例璇與陶為 3:2。首季未扣寧貸款利息的利潤為 $23 680，璇可獲季度薪金 $3 240。陶獲保證該季度的餘利分配不少於 $8 700，差額由璇承擔。\n\n改組前結餘（$）\n項目 | $\n設備 | 80 000\n存貨 | 38 000\n銀行存款 | 36 000\n應付貨款 | 24 000\n寧的資本 | 76 400\n璇的資本 | 53 600\n\n試：\n編製重估帳。 (3 分)",
+          "questionTextEn": "Ning and Suen share profits of Hong Kong’s Ridge Resonance Moulds in the ratio 5:3, using fluctuating capital accounts. On 1 July 2025 Ning retires and To joins. Equipment is revalued upwards by $12 400 and inventory downwards by $3 600. No goodwill is recognised. Ning takes equipment at its revalued amount of $19 900. The whole remaining capital becomes a loan repayable in one sum in two years at 8% per annum. To introduces $45 600 in cash. Suen and To share residual profits 3:2. First-quarter profit before interest on Ning’s loan is $23 680. Suen receives a quarterly salary of $3 240. To is guaranteed a residual share of at least $8 700 for the quarter, any deficiency being borne by Suen.\n\nPre-reconstitution balances ($)\nItem | $\nEquipment | 80 000\nInventory | 38 000\nCash at bank | 36 000\nTrade payables | 24 000\nNing, capital | 76 400\nSuen, capital | 53 600\n\nREQUIRED:\nPrepare the revaluation account. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "編製多欄式資本帳。 (4 分)",
+          "questionTextEn": "Prepare columnar capital accounts. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "a(iii)",
+          "questionTextZh": "編製改組後的財務狀況表。 (4 分)",
+          "questionTextEn": "Prepare the statement of financial position immediately after reconstitution. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b",
+          "questionTextZh": "編製首季利潤分配帳。 (4 分)",
+          "questionTextEn": "Prepare the appropriation account for the first quarter. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "c",
+          "questionTextZh": "解釋寧退休後，其收息權和陶的保證分紅在計算利潤時有何分別。 (3 分)",
+          "questionTextEn": "Explain how Ning’s right to interest after retirement differs from To’s guaranteed share when determining profit. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "section": "C",
+      "categoryZh": "財務會計",
+      "categoryEn": "Financial Accounting",
+      "difficultyGrade": 4.5,
+      "figureSpecId": null,
+      "totalMarks": 18,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港染石器材有限公司於 2025 年 11 月 30 日發現下列錯誤。草擬結餘表未列出用以平衡試算表的暫記帳。\n\n草擬結餘（$）\n項目 | $\n設備淨值 | 41 600\n應收貨款 | 23 300\n銀行存款 | 38 100\n負債 | 18 600\n股東權益 | 86 400\n\n(i) 銷貨日記簿總額少計 $3 720，客戶帳已正確入帳。\n(ii) 公司預付 $2 640 購買 40 次價格相同的儀器檢測服務，付款全數誤記維修費。年結時已使用兩次，其餘次數會在下一個月使用。公司將這類服務的已用部分記入「檢測費」。\n(iii) 田徑商店繳款 $1 480 誤貸記沐石商店，銀行存款正確。\n(iv) 已付包裝費 $2 860，銀行存款已正確貸記，包裝費帳亦誤作貸記。\n(v) 本期尚欠的利息 $660 完全漏記。毋須分錄說明，毋須計稅。\n試：\n編製更正日記分錄。 (8 分)",
+          "questionTextEn": "Dyestone Equipment Limited of Hong Kong identified the following errors at 30 November 2025. The draft balances omit the suspense account used to balance the trial balance.\n\nDraft balances ($)\nItem | $\nEquipment at carrying amount | 41 600\nTrade receivables | 23 300\nCash at bank | 38 100\nLiabilities | 18 600\nEquity | 86 400\n\n(i) The sales journal was undercast by $3 720. Customer accounts are correct.\n(ii) The company prepaid $2 640 for 40 equally priced instrument inspections but debited the entire payment to repairs. Two inspections had been used by year end. The rest will be used next month. The company records the used portion as inspection expense.\n(iii) A receipt of $1 480 from Tin King Stores was credited to Mukshek Stores. Bank was correct.\n(iv) Packing expense of $2 860 paid was correctly credited to bank but also credited to packing expense.\n(v) Interest owing for the period of $660 was omitted entirely. No narrations are required. Ignore tax.\nREQUIRED:\nPrepare correcting journal entries. (8 marks)",
+          "totalMarks": 8
+        },
+        {
+          "label": "b",
+          "questionTextZh": "編製暫記帳，列明原差額的方向。 (3 分)",
+          "questionTextEn": "Prepare the suspense account showing the side of the original difference. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "編製更正後的簡明財務狀況表。 (5 分)",
+          "questionTextEn": "Prepare a corrected condensed statement of financial position. (5 marks)",
+          "totalMarks": 5
+        },
+        {
+          "label": "d",
+          "questionTextZh": "解釋為何錯誤 (iii) 不影響應收貨款總額，卻仍須更正。 (2 分)",
+          "questionTextEn": "Explain why error (iii) leaves total receivables unchanged but still requires correction. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    }
+  ],
+  "subjectCode": "bafs",
+  "paperPart": "2A",
+  "sectionMarks": {
+    "A": 38,
+    "B": 32,
+    "C": 18
+  },
+  "answerRuleZh": "甲部及乙部各題均須作答。丙部選答一題。",
+  "answerRuleEn": "Answer ALL questions in Sections A and B. Answer ONE question in Section C."
+}

@@ -1,0 +1,424 @@
+{
+  "paperTitleZh": "經濟 全新模擬卷 — 卷二",
+  "paperTitle": "Economics Mock — Paper 2",
+  "durationMinutes": 150,
+  "totalMarks": 120,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "A",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "中難",
+      "figureSpecId": null,
+      "totalMarks": 9,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "某布景道具修復工作室刊登以下招聘廣告。\n\n招聘廣告：招募修復技工\n\n每組按整組通過驗收的修復件數獲酬，再由組員平分；返工不另獲酬。工作室提供修復台。組員可以自備照明頭燈，亦可向工作室租用。\n假設每組有 3 名技工，每件通過驗收的道具可為整組帶來 $54 酬金。若採用個別計薪，每名技工每件通過驗收的道具亦可獲 $54。某技工可額外付出價值 $25 的努力，使自己多一件道具通過驗收，其他組員的產量不變。另一組的 3 名技工每日分別有 9、6、4 件道具通過驗收；其中產量最高的技工可轉到另一工作室，每日獲 $400（其他工作條件相同）。從原工作室角度，根據這兩個情況，列出整組計薪相對於個別計薪的兩個缺點。 (2 分)",
+          "questionTextEn": "A stage-prop restoration workshop publishes the following recruitment advertisement.\n\nRecruitment advertisement: Restoration technicians wanted\n\nEach team is paid according to the number of restored items accepted for the whole team; earnings are shared equally. Reworking earns no additional pay. Restoration benches are provided. Members may bring their own headlamps or hire them from the workshop.\nSuppose each team has 3 technicians and each accepted prop earns the team $54. Under individual piece rates each technician would also receive $54 per accepted prop of their own. A technician can incur an effort cost valued at $25 to get one additional prop of their own accepted, without changing other members’ output. In another team the 3 technicians have 9, 6 and 4 props accepted per day respectively; the most productive technician could move to another workshop for $400 per day (other working conditions identical). From the original workshop’s viewpoint, use the two situations to list two disadvantages of team pay compared with individual piece rates. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "一名技工的頭燈可反覆使用多年。他在休息日返回工作室，用頭燈檢查自己收藏的布景道具，檢查結果不會交予工作室或顧客，道具亦不供出售。他已與工作室簽訂下星期起出租頭燈的合約，今日尚未開始租期。就今日的使用而言，頭燈屬消費者物品還是資本物品？解釋你的答案。 (2 分)",
+          "questionTextEn": "A technician’s headlamp can be used repeatedly for years. On his day off he returns to the workshop and uses it to inspect props in his own collection. The results will not be passed to the workshop or customers, and the props are not for sale. He has signed a contract to hire out the headlamp to the workshop from next week, but the hire period has not yet started. In terms of today’s use, is the headlamp a consumer good or a capital good? Explain. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "工作室在同一日內可用的修復台數目不變，技工的能力及每人的工時相同。技工人數由 8 增至 9，再增至 10 時，完成修復的總件數分別為 98、117 和 138，但其中分別有 4、6 和 14 件未達固定驗收標準，不能交付。其他生產條件不變。一名經理以完成修復的總件數為依據，認為增加技工不會令可交付產量出現邊際回報遞減。指出並闡述相關經濟定律，並就可交付產量評價經理的推論。 (5 分)",
+          "questionTextEn": "The number of benches available within a day is unchanged, and technicians have equal abilities and working hours. As their number increases from 8 to 9 and then to 10, total completed repairs are 98, 117 and 138 respectively, but 4, 6 and 14 of these items respectively fail a fixed acceptance standard and cannot be delivered. Other production conditions remain unchanged. Using the number of completed repairs, a manager argues that adding technicians will not cause diminishing marginal returns in deliverable output. Identify and state the relevant economic law and evaluate the manager’s inference about deliverable output. (5 marks)",
+          "totalMarks": 5
+        }
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "section": "A",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": null,
+      "totalMarks": 4,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "某水上接駁服務有兩條航線。每名乘客每星期只乘搭固定次數，每次在兩條航線中選擇其一。所有乘客在長航線的終點均須另購一張接駁車票，而短航線毋須。以下為每程收費。假設每名乘客只重視兩種行程的相對貨幣價格，其他因素不變，且相對價格改變會引致部分乘客改乘較便宜的行程。\n\n收費表：| 收費項目 | 原收費 ($) | 新收費 ($) |\n|---|---:|---:|\n| 短航線（3.6 公里） | 24 | 21 |\n| 長航線（11.8 公里） | 57 | 43 |\n| 長航線接駁車票 | 9 | 16 |\n解釋新收費下，乘客每次乘搭水上接駁服務的平均航行距離會如何改變。 (4 分)",
+          "questionTextEn": "A water shuttle service has two routes. Each passenger takes a fixed number of trips per week, choosing one of the routes for each trip. Every passenger on the longer route must also buy a connecting shuttle ticket at the destination; no such ticket is required on the shorter route. Charges per trip are shown below. Assume passengers respond to the relative monetary prices of the two journeys, other things unchanged, and that a change in relative price causes some passengers to switch towards the relatively cheaper journey.\n\nFare schedule: | Charge | Old charge ($) | New charge ($) |\n|---|---:|---:|\n| Short route (3.6 km) | 24 | 21 |\n| Long route (11.8 km) | 57 | 43 |\n| Connecting shuttle ticket for long route | 9 | 16 |\nExplain how the new charges affect the average distance travelled on the water shuttle per trip. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "section": "A",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": null,
+      "totalMarks": 3,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "細閱以下虛構報道。\n\n報道：商用洗衣廠收購業務線\n\n甲洗衣廠收購乙廠的洗滌業務，不包括乙廠出售洗滌劑的業務。平日每天，甲、乙廠分別處理 53 和 17 批訂單；週末每天，兩廠分別處理 19 和 47 批訂單。兩廠原各租用一組設備，每組每天最多處理 76 批；兩廠的訂單可由任何一組設備處理。甲、乙廠每星期分別採購 340 和 280 公升洗滌劑，供應商只向單一買家每星期購買至少 575 公升的訂單提供折扣。\n指出這次擴張的類型，並根據報道列出收購方的兩個不同動機。 (3 分)",
+          "questionTextEn": "Read the following fictional report.\n\nReport: Commercial laundry acquires a business line\n\nLaundry A acquires B’s laundry business, excluding B’s detergent sales business. On each weekday A and B handle 53 and 17 batches of orders respectively; on each weekend day they handle 19 and 47 batches respectively. Each originally hires one set of equipment with a capacity of 76 batches per day; either set can handle orders from both laundries. A and B purchase 340 and 280 litres of detergent respectively each week. The supplier offers a discount only on orders of at least 575 litres per week from a single buyer.\nIdentify the type of expansion and, using the report, list two distinct motives of the acquiring firm. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "section": "A",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": null,
+      "totalMarks": 4,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "某地的工業土壤樣本檢驗市場有多家廠商，全部出具同一標準的檢驗證明。顧客在付款前只可查閱廠商的公開收費表。\n根據上述個案，另假設兩個公開收費方案如下：甲廠每份基本收費 $73，每次重驗收 $49；乙廠每份收費 $91，包括最多一次重驗。每份樣本最多重驗一次。廠商只在顧客付款後才發出是否須重驗的紀錄。新廠商可租用檢驗設備；一間結業廠商獲退還全部設備按金，但為原營運地點支付的 $13,800 檢驗費沒有剩餘可出售的資產，新經營者在同一地點須重新檢驗才可接單。有人以廠商數目及證明標準相同為由，認為市場屬完全競爭。根據兩個收費方案及結業例子，解釋兩個反對理由。 (4 分)",
+          "questionTextEn": "A market for industrial soil-sample testing has many firms that issue certificates meeting the same standard. Before paying, customers can consult only the firms’ published charging schedules.\nIn the case above, suppose the two published charging schemes are: Firm A charges $73 per sample plus $49 for a retest; Firm B charges $91 per sample including up to one retest. Each sample may be retested at most once. Firms issue the record of whether retesting is needed only after customers pay. New firms can hire testing equipment; a firm that closes receives its entire equipment deposit back, but the $13,800 spent on testing its original operating site leaves no asset that can be sold, and a new operator at that site must have it tested again before accepting orders. Someone argues that the market is perfectly competitive because it has many firms and certificates of the same standard. Using the two charging schemes and the closure example, explain two reasons against this view. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "section": "A",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "中難",
+      "figureSpecId": null,
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "甲地的一名常住居民是聲學測試專員。本年度他取得三筆款項：\n（1）為甲地的常住生產單位進行本地測試（客戶全部在海外），獲薪金 $84,000；\n（2）短暫到乙地為乙地的常住生產單位進行測試（客戶全部在甲地），獲薪金 $117,000；\n（3）海外親屬贈予 $26,000，毋須提供任何物品或服務。\n兩筆薪金均由同一家乙地薪酬代理公司匯入他在甲地的銀行戶口，代理公司只負責代為付款。他在全年保持甲地常住居民身分。所有金額已折算為甲地貨幣。\n哪些款項應包括在甲地本年度的本地生產總值內？解釋你的答案。 (2 分)",
+          "questionTextEn": "A usual resident of Economy A is an acoustic testing specialist. During the year he receives three payments:\n(1) a salary of $84,000 for testing in A for a resident production unit of A (all customers are overseas);\n(2) a salary of $117,000 for testing during a temporary stay in B for a resident production unit of B (all customers are in A);\n(3) a gift of $26,000 from overseas relatives, without any goods or services in return.\nBoth salaries are remitted to his bank account in A by the same payroll agency in B, which only acts as a payment intermediary. He remains a usual resident of A throughout the year. All amounts have been converted into A’s currency.\nWhich payment or payments should be included in A’s gross domestic product for the year? Explain your answer. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "哪些款項應包括在甲地本年度的本地居民總收入內？解釋三筆款項的處理方法。 (3 分)",
+          "questionTextEn": "Which payment or payments should be included in A’s gross national income for the year? Explain the treatment of all three payments. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "下一份海外合約提供兩個支薪方案：9,500 單位貨幣 A，或 9,200 單位貨幣 C。甲地維持固定兌換比率 1 A = 0.86 B；目前 1 C = 1 B，期末 1 C 的 B 價值可能在目前水平下跌最多 15% 或上升最多 20%。他須在期末單靠該筆薪金支付 7,450 單位貨幣 B 的設備款項，並保留 500 單位貨幣 C 作下一期按金。兩項用途均在期末兌換；他不能借款或預先兌換，匯兌沒有費用。若要在整個可能匯率範圍內同時滿足兩項要求，你建議哪種支薪貨幣？以每個方案的最不利情況解釋。 (2 分)",
+          "questionTextEn": "The next overseas contract offers either 9,500 units of currency A or 9,200 units of currency C. A maintains the fixed exchange rate 1 A = 0.86 B; currently 1 C = 1 B, and by the end of the contract the value of 1 C in B may fall by up to 15% or rise by up to 20% from its current level. At maturity he must use this salary alone to pay an equipment bill of 7,450 units of B and retain 500 units of C for the next contract’s deposit. Both conversions take place at maturity; he cannot borrow or exchange in advance, and conversion is costless. Which salary currency do you recommend if both requirements must be met throughout the possible range of exchange rates? Explain using the worst case for each option. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "section": "A",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "中難",
+      "figureSpecId": null,
+      "totalMarks": 4,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "某經濟的銀行系統在下列時點持有超額儲備 $72 百萬元。公眾持有的現金為 $138 百萬元。貨幣供應定義為公眾現金加銀行存款。\n\n銀行系統資產負債表：單位：百萬元\n\n| 資產 | 金額 | 負債及資本 | 金額 |\n|---|---:|---|---:|\n| 儲備 | 216 | 存款 | 960 |\n| 貸款 | 806 | 資本 | 180 |\n| 政府債券 | 118 | | |\n| 總額 | 1,140 | 總額 | 1,140 |\n在表列時點之前的另一日，該銀行系統的總儲備為 $231 百萬元，當日的法定儲備比率與表列時點的比率不一定相同。當日存款加兩倍超額儲備為 $966 百萬元；存款減五倍超額儲備為 $525 百萬元。計算當日的法定儲備比率。 (1 分)",
+          "questionTextEn": "At the time shown below, a banking system holds $72 million in excess reserves. Cash held by the public is $138 million. Money supply is defined as cash held by the public plus bank deposits.\n\nBanking system balance sheet: Unit: $ million\n\n| Assets | Amount | Liabilities and capital | Amount |\n|---|---:|---|---:|\n| Reserves | 216 | Deposits | 960 |\n| Loans | 806 | Capital | 180 |\n| Government bonds | 118 | | |\n| Total | 1,140 | Total | 1,140 |\nOn an earlier day, the banking system had total reserves of $231 million; the required reserve ratio on that day need not equal the ratio at the time shown in the table. On that earlier day, deposits plus twice excess reserves amounted to $966 million, while deposits less five times excess reserves amounted to $525 million. Calculate the required reserve ratio on that earlier day. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b",
+          "questionTextZh": "中央銀行向銀行系統購入 $54 百萬元政府債券，並直接向公眾出售 $36 百萬元政府債券，公眾全數以手持現金付款。中央銀行把法定儲備比率降至 12%。假設上述交易後所有超額儲備均用於貸款，貸款所得全數存入銀行，公眾不再改變手持現金，銀行其他資產及資本不變。計算完成存款創造過程後的貨幣供應。列出計算步驟。 (3 分)",
+          "questionTextEn": "The central bank purchases $54 million in government bonds from the banking system and sells $36 million in government bonds directly to the public, who pay entirely with cash in hand. The central bank reduces the required reserve ratio to 12%. Assume that after these transactions all excess reserves are lent out, all loan proceeds are deposited in banks, the public make no further changes to cash holdings, and other bank assets and capital are unchanged. Calculate money supply after deposit creation is complete. Show your working. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "section": "A",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": null,
+      "totalMarks": 4,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "某偏遠工作站的所有交易者均接受可充電電源組作付款，沒有其他支付工具，面值以同一貨幣單位表示，分別為 7 和 11。電源組只可整個交付。某買家持有各面值一個，賣家只持有一個面值 7 的電源組供找續；貨品的標價是 5 單位。面值 11 的電源組在當晚失去支付資格，面值 7 的則翌日仍可付款，貨品價格不變。買家若今日不買貨，可在換領處交回所持電源組，換取不超過原面值總額的面值 7 電源組；餘額不退，且每人最多可攜帶兩個電源組離開。\n除普遍接受性外，分別從今日購買該貨品及將今日持有的購買力保存至翌日兩方面，解釋電源組作為良好貨幣的兩個不足之處。須以可行的面值組合支持答案。 (4 分)",
+          "questionTextEn": "All traders at a remote work station accept rechargeable power packs for payment, with no other payment instrument. Their face values in a common monetary unit are 7 and 11. Packs must be handed over whole. A buyer holds one pack of each denomination, and the seller has only one 7-unit pack to give as change; the listed price of a good is 5 units. The 11-unit packs cease to be eligible for payment that evening, while 7-unit packs remain usable the next day; goods prices are unchanged. If the buyer does not purchase today, he may surrender his packs at an exchange counter for 7-unit packs of total face value no greater than his original holdings; any remainder is forfeited, and each person may carry at most two packs away.\nApart from general acceptability, explain two shortcomings of the packs as good money, considering both the purchase of the good today and preserving today’s purchasing power until tomorrow. Support your answers with feasible denomination combinations. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "section": "A",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": null,
+      "totalMarks": 3,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "甲地與乙地每使用一單位資源可生產以下其中一項物品。兩地的機會成本固定，沒有運輸費用。甲地可向第三地以每個蘆葦籃換取 2.1 袋堆肥；乙地可向第三地以 2.8 袋堆肥換取一個蘆葦籃。第三地的報價適用於所考慮的全部交易量。兩地可自由選擇與第三地或彼此交易。\n\n每單位資源產量：| 地區 | 蘆葦籃（個） | 堆肥（袋） |\n|---|---:|---:|\n| 甲地 | 36 | 63 |\n| 乙地 | 28 | 84 |\n找出甲地向乙地出口蘆葦籃時，令兩地均比自行生產及與第三地交易更有利的貿易比率範圍（以每個蘆葦籃可換取的堆肥袋數表示）。列出計算步驟。 (3 分)",
+          "questionTextEn": "Each of Economies A and B can use one unit of resources to produce either of the goods below. Opportunity costs are constant and there are no transport costs. A can exchange each reed basket for 2.1 sacks of compost with a third economy; B can obtain a reed basket from that third economy for 2.8 sacks of compost. The third economy’s offers apply to the entire volume under consideration. Both A and B are free to trade with the third economy or with each other.\n\nOutput per unit of resources: | Economy | Reed baskets (units) | Compost (sacks) |\n|---|---:|---:|\n| A | 36 | 63 |\n| B | 28 | 84 |\nFind the range of terms of trade (in sacks of compost per reed basket) for A’s exports of reed baskets to B that makes both economies better off than producing for themselves or trading with the third economy. Show your working. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "section": "A",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "E3-P2Q9",
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "某小型開放經濟生產及進口乾海藻。圖 1 顯示本地供需曲線 S₀、D₀ 及世界價格 P_w。政府宣布每星期最多可進口 35 袋。隨後居民收入增加。調查顯示，收入改變前在每袋 $113 時，本地居民每星期計劃購買 37 袋；收入改變後在每袋 $48 時，計劃購買 46 袋。收入變動是唯一令需求曲線移動的因素；需求曲線平行移動（需求量最低為零）。本地供應曲線及世界價格不變，沒有運輸費用。調查的數量是需求量，並非受配額限制的實際交易量。\n對該地居民而言，乾海藻是正常物品還是劣等物品？利用圖 1 及調查結果，分離價格與收入變動的影響，解釋你的答案。 (2 分)",
+          "questionTextEn": "A small open economy produces and imports dried seaweed. Figure 1 shows domestic supply and demand curves S₀ and D₀ and world price P_w. The government announces a weekly import limit of 35 bags. Residents’ income then rises. A survey shows that before the income change, at $113 per bag, residents planned to buy 37 bags per week; after the income change, at $48 per bag, they planned to buy 46 bags. The income change is the only factor shifting demand; the demand curve shifts in parallel (quantity demanded cannot be negative). Domestic supply and the world price are unchanged, and there are no transport costs. The survey quantities are quantities demanded, not actual transactions constrained by the quota.\nFor these residents, is dried seaweed a normal or an inferior good? Using Figure 1 and the survey results, separate the effects of changes in price and income and explain your answer. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "在圖 1 標示進口配額的數量，畫出收入變動後的需求曲線 D₁ 及計及進口配額的總供應曲線 S_T，並標示最終均衡點 E₁。毋須文字解釋。 (4 分)",
+          "questionTextEn": "On Figure 1, indicate the import quota quantity, draw demand curve D₁ after the income change and total supply curve S_T allowing for the import quota, and mark the final equilibrium E₁. No written explanation is required. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "中難",
+      "figureSpecId": null,
+      "totalMarks": 17,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "某地政府規定在多層住宅內使用洗衣機的住戶，須為每部洗衣機裝上防震腳墊，以減少震動傳至其他住宅。低收入住戶組的每戶收入為高收入住戶組的四分之一。在政策實施前，低收入住戶組平均每戶有一部洗衣機，高收入住戶組平均每戶有三部。每部洗衣機所需腳墊組數及安裝價格相同。假設各住戶均自行支付安裝費。\n有人說：「高收入住戶組每戶平均需要支付較多安裝費，所以政策對他們的相對財政負擔較重。」你同意嗎？解釋你的答案。以支出佔住戶收入的比例衡量相對負擔。 (2 分)",
+          "questionTextEn": "A government requires households using washing machines in multi-storey residential buildings to fit vibration-isolating feet to each machine to reduce vibration transmitted to other dwellings. Income per household in the low-income group is one quarter of that in the high-income group. Before the policy, households in the low-income group have one washing machine per household on average, while those in the high-income group have three. The number of sets of feet and installation price per machine are the same. Assume households pay their own installation costs.\nSomeone says, “The high-income group pays more installation costs per household on average, so the policy imposes a heavier relative financial burden on them.” Do you agree? Explain your answer. Measure relative burden as expenditure in proportion to household income. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "假設同一部機械今日尚有 5 小時可用，每小時可製造 13 套腳墊或 17 塊隔音板，不能同時製造兩種物品。今日仍有 34 塊隔音板的訂單可供生產；除機械時間外，其他投入均已備妥、沒有其他用途。政府擬於今日免費派發 52 套新製的腳墊。從社會角度看，製造及派發這批腳墊的最後一套是否屬免費物品？解釋。 (2 分)",
+          "questionTextEn": "Suppose the same machine has 5 hours remaining today and can produce either 13 sets of feet or 17 sound-insulating panels per hour, but cannot produce both simultaneously. Orders for 34 panels remain available for production today; all other inputs are already available and have no alternative use. The government proposes to distribute 52 newly manufactured sets of feet free of charge today. From society’s viewpoint, is the last set of this batch a free good? Explain. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "一套腳墊只能裝在一部洗衣機上，住戶可鎖起自己的洗衣機及腳墊。裝上後，由該洗衣機傳至相連住宅的震動減少；這些住宅的減震程度只取決於傳入樓板的震動，訪客進出不會改變樓板的震動。假設唯一可調節震動來源的方法是移除腳墊；移除後所有相連住宅的原有震動水平均會恢復。比較腳墊本身與這些相連住宅內的減震效益：哪一項屬共用品？分別解釋。 (2 分)",
+          "questionTextEn": "A set of feet can be fitted to only one washing machine, and a household can lock away its own machine and feet. Once installed, less vibration reaches adjoining dwellings from that machine. The reduction in these dwellings depends only on vibration transmitted through the floor, which is unaffected by visitors entering or leaving. Assume the only way to adjust vibration at its source is to remove the feet; removal restores the original vibration level in every adjoining dwelling. Compare the feet themselves with the reduction in vibration in these adjoining dwellings: which is a public good? Explain each classification. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "在另一個本地腳墊市場，沒有補貼或價格管制時，供需曲線均為直線。當價格為 $60 時，需求量和供應量均為 44 套。價格每上升 $3，需求量減少 2 套，供應量增加 3 套。政府同時向生產商提供每套 $18 的從量生產補貼，並設定生產配額為 49 套。所有交易由願付最高價格的買家取得，其他因素不變。自行繪畫供需圖，判斷兩項政策實施後消費者總支出如何改變。在圖中標示增加及減少的支出面積，並由面積比較解釋兩個實際交易點之間的需求彈性。 (7 分)",
+          "questionTextEn": "In another domestic market for the feet, without subsidies or price controls, both demand and supply curves are straight lines. At a price of $60, quantity demanded and quantity supplied are both 44 sets. For every $3 rise in price, quantity demanded falls by 2 sets and quantity supplied rises by 3 sets. The government simultaneously introduces a per-unit production subsidy of $18 per set and a production quota of 49 sets. Transactions go to buyers with the highest willingness to pay, other things unchanged. Draw a demand-and-supply diagram and determine how total consumer expenditure changes after both policies. Mark the areas of increased and decreased expenditure on the diagram, and use their comparison to explain the elasticity of demand between the two actual transaction points. (7 marks)",
+          "totalMarks": 7
+        },
+        {
+          "label": "d",
+          "questionTextZh": "在沒有補貼及強制安裝規定的另一個相同市場內，部分買家購買腳墊後只作備用，其他買家即時安裝。解釋安裝腳墊所產生的界外影響如何影響市場的經濟效率，以及為何單憑增加腳墊的銷售量，未必能判定界外影響引致的無效率已消除。 (4 分)",
+          "questionTextEn": "In another identical market without a subsidy or compulsory installation, some buyers purchase feet as spares while others install them immediately. Explain how the external effect of installing the feet affects economic efficiency, and why an increase in sales of the feet alone does not establish that the inefficiency caused by the external effect has been eliminated. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 11,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "中難",
+      "figureSpecId": "E3-P2Q11",
+      "totalMarks": 13,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "某經濟原處於圖 2 的 E₀ 點，實際總產出低於充分就業產出。總需求（AD）曲線與短期總供應（SRAS）曲線均為直線，斜率的絕對值相同。\n統計資料顯示，實際總產出為充分就業產出的 25/34，兩者合計為 826 單位產出。甚麼是通縮（產出）差距？求出充分就業產出，在圖 2 加上長期總供應曲線 LRAS，並標示原有差距 G₀ 及其數值。 (2 分)",
+          "questionTextEn": "An economy is initially at point E₀ in Figure 2, with actual aggregate output below full-employment output. Its aggregate demand (AD) and short-run aggregate supply (SRAS) curves are straight lines with equal absolute slopes.\nStatistics show that actual aggregate output is 25/34 of full-employment output, and the two levels together total 826 units of output. What is a deflationary (output) gap? Find full-employment output, add the long-run aggregate supply curve LRAS to Figure 2, and label the original gap G₀ and its value. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "短期內，廠商租用冷藏設備的收費下降。在每一物價水平下，總供應量增加的幅度相等於 108 單位產出。同期，住戶提早償還私人貸款，令他們在每一物價水平下的本地產品消費支出減少相等於 93 單位產出；但其他住戶改購本地產品而非進口產品，令在每一物價水平下的本地產品計劃購買量增加相等於 25 單位產出。三項變動均屬暫時性，充分就業產出不變，沒有其他開支或成本變動。原差距 G₀ 為 126 單位產出。以圖 2 輔助，解釋這些變動對短期均衡總產出、物價水平及通縮（產出）差距的影響。在同一圖上加上 AD₁、SRAS₁、E₁ 及新差距 G₁。 (7 分)",
+          "questionTextEn": "In the short run, the rental charge for refrigeration equipment used by firms falls. At each price level, aggregate quantity supplied increases by the equivalent of 108 units of output. Meanwhile, early repayment of private loans reduces households’ consumption expenditure on domestic products at each price level by the equivalent of 93 units of output; other households switch from imports to domestic products, increasing planned purchases of domestic products at each price level by the equivalent of 25 units of output. All three changes are temporary, full-employment output is unchanged, and no other spending or cost changes occur. The original gap G₀ is 126 units of output. With the aid of Figure 2, explain the effects on short-run equilibrium aggregate output, the price level and the deflationary (output) gap. Add AD₁, SRAS₁, E₁ and the new gap G₁ to the same diagram. (7 marks)",
+          "totalMarks": 7
+        },
+        {
+          "label": "c",
+          "questionTextZh": "在 (b) 的新均衡下，中央銀行考慮在公開市場向銀行購入政府債券。交易的款項先記入銀行在中央銀行的儲備戶口，並不立即成為公眾存款。假設銀行有意貸出超額儲備，新增貸款全數存入銀行。毋須繪圖，解釋這項操作如何有助收窄通縮（產出）差距。 (4 分)",
+          "questionTextEn": "At the new equilibrium in (b), the central bank considers purchasing government bonds from banks in the open market. Payment is first credited to banks’ reserve accounts at the central bank and does not immediately become a public deposit. Assume banks are willing to lend out excess reserves and all new loans are deposited in banks. Without using a diagram, explain how this operation can help narrow the deflationary (output) gap. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 12,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": null,
+      "totalMarks": 30,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "細閱有關甲地人口及產業服務的資料 A 至 D，然後回答問題。所有地區、機構、政策及統計數字均屬虛構。\n\n資料 A：人口與家庭照顧安排（虛構調查）\n\n甲地 2021-22 年度人口為 1,930 千人，工作年齡人口的勞動人口參與率為 58%；至 2025-26 年度人口降至 1,840 千人，參與率升至 60%。家庭調查中，有家長在兩種每週安排中選擇：付費照顧服務收費 $168；互助照顧安排收費 $63，但家長須在原可從事有薪工作的時段提供 3 小時照顧服務，原工作時薪為 $43。兩種服務的質素和照顧時數相同，除此之外沒有其他成本差異。\n\n資料來源：甲地家庭調查（虛構）。\n\n資料 B：人口與勞動人口推算（單位：千人，百分率除外）\n\n| 年度 | 人口 | 工作年齡人口 | 勞動人口參與率 | 勞動人口 |\n|---|---:|---:|---:|---:|\n| 2025-26 | 1,840 | 1,260 | 60% | 756 |\n| 2026-27 | 1,810 | 1,275 | 62% | 790.5 |\n| 2027-28 | 1,780 | 1,290 | 64% | 825.6 |\n| 2028-29 | 1,750 | 1,305 | 66% | 861.3 |\n| 2029-30 | 1,720 | 1,320 | 68% | 897.6 |\n\n資料來源：甲地統計處（虛構）。首年為基準估計，其後為推算。參與率以工作年齡人口為分母。\n\n資料 C：不屬勞動人口的工作年齡居民組成（2029-30 年度推算）。總數：422.4 千人。（見圖）\n\n資料 D：甲地產業服務署報告節錄（虛構）\n\n工業管道檢漏業需要合資格檢查員。新一輪定期檢查規定令廠商在每一工資率下額外需要 96 個檢查員職位。同時，148 名原有合資格檢查員暫時失去有效證書，34 名原本不合資格的學員取得證書；假設這些人士在每一工資率下均願意從事檢漏工作。兩條勞力供需曲線均為直線；其他因素不變，工資率每上升 $1，供應量增加 18 人，需求量減少 12 人。\n部分廠商向非甲地居民的海外公司購入遠程數據分析服務。服務由海外人員在海外提供，已預付一筆費用，其中部分服務於本年度完成，其餘留待下一年度。\n策略 1：檢查員資格轉換計劃。 政府以本地資源購買培訓服務，提供 2,400 個培訓名額；其中 900 個名額的上課時間可配合須照顧家人的人士。計劃首年須從檢漏業調派 180 名合資格檢查員擔任全職導師。成功完成者才可取得證書，預計有關職位仍有需求。\n策略 2：共用遠程診斷系統。 政府購入共用診斷終端，總採購及安裝開支中 62% 用於進口終端，其餘為本地安裝服務。廠商另須每年購買海外系統訂閱服務。運作後，每項檢漏訂單所需的檢查員工時預計減少 46%，但可處理的訂單數目最多增加 35%。新系統亦可能讓本地廠商承接海外客戶的診斷訂單。\n部分暫失有效證書的人士已有相關工作經驗；現行續證安排只能在指定期間集中辦理。\n\n資料來源：甲地產業服務署（虛構）。\n參考資料 A。有人認為選擇互助照顧安排必可減低該家長養育孩子的機會成本。根據資料，解釋你是否同意。 (2 分)",
+          "questionTextEn": "Read Sources A to D about population and industrial services in Economy A and answer the questions. All economies, institutions, policies and statistics are fictional.\n\nSource A: Population and family-care arrangements (fictional survey)\n\nIn 2021-22, Economy A had a population of 1,930 thousand, and a labour force participation rate of 58% among its working-age population. By 2025-26, population had fallen to 1,840 thousand and participation had risen to 60%. In a household survey, a parent chooses between two weekly arrangements: paid care costing $168, or mutual care costing $63 but requiring the parent to provide 3 hours of care during time that could otherwise be spent in paid work at $43 per hour. Both services offer the same quality and hours of care, with no other cost differences.\n\nSource: Economy A Household Survey (fictional).\n\nSource B: Population and labour force projections (unit: thousand people, except percentages)\n\n| Year | Population | Working-age population | Labour force participation rate | Labour force |\n|---|---:|---:|---:|---:|\n| 2025-26 | 1,840 | 1,260 | 60% | 756 |\n| 2026-27 | 1,810 | 1,275 | 62% | 790.5 |\n| 2027-28 | 1,780 | 1,290 | 64% | 825.6 |\n| 2028-29 | 1,750 | 1,305 | 66% | 861.3 |\n| 2029-30 | 1,720 | 1,320 | 68% | 897.6 |\n\nSource: Economy A Statistics Office (fictional). The first year is a baseline estimate; subsequent years are projections. Participation is measured relative to the working-age population.\n\nSource C: Composition of working-age residents outside the labour force (2029-30 projection). Total: 422.4 thousand people. (see figure)\n\nSource D: Extract from Economy A Industrial Services Department report (fictional)\n\nIndustrial pipeline leak detection requires qualified inspectors. New periodic inspection requirements increase employers’ demand for inspectors by 96 posts at every wage rate. Meanwhile, 148 previously qualified inspectors temporarily lose valid certificates and 34 previously unqualified trainees obtain certificates; assume these people are willing to do leak detection work at every wage rate. Both labour supply and demand curves are straight lines; other things unchanged, each $1 rise in the wage rate increases quantity supplied by 18 workers and reduces quantity demanded by 12 workers.\nSome firms purchase remote data analysis services from a company resident outside A. Overseas personnel supply the services abroad. A fee has been paid in advance; some services are completed this year and the remainder will be delivered next year.\nStrategy 1: Inspector qualification conversion scheme. The government purchases training services using domestic resources, offering 2,400 places; 900 have class schedules compatible with family care. In the first year, 180 qualified inspectors must be seconded from leak detection to work as full-time instructors. Only successful participants obtain certificates; demand for these jobs is expected to remain.\nStrategy 2: Shared remote diagnostic system. The government purchases shared diagnostic terminals. Of total procurement and installation expenditure, 62% goes to imported terminals, the rest to domestic installation services. Firms must also purchase an annual overseas system subscription. Once operating, inspector hours per leak detection order are expected to fall by 46%, while the number of orders that can be handled can rise by at most 35%. The system may also enable domestic firms to take diagnostic orders from overseas clients.\nSome people whose certificates have temporarily lapsed have relevant work experience; renewals can currently be processed only during a designated period.\n\nSource: Economy A Industrial Services Department (fictional).\nRefer to Source A. Someone argues that choosing mutual care must reduce the parent’s opportunity cost of raising a child. Using the information, explain whether you agree. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "參考資料 B。比較 2025-26 年度與 2029-30 年度：假設參與率先維持於基準年度水平，然後在末年度工作年齡人口不變下改為末年度參與率。分解勞動人口增加的數量，並指出哪項變動貢獻較大，以解釋總人口下降而勞動人口仍上升。 (2 分)",
+          "questionTextEn": "Refer to Source B. Compare 2025-26 and 2029-30: first hold participation at its baseline-year rate, then change participation to its final-year rate with final-year working-age population held constant. Decompose the increase in the labour force and identify which change contributes more, explaining why the labour force rises despite the fall in total population. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "參考資料 D 的首項。假設檢漏業原處均衡，檢查員的工時及其他因素不變。自行繪畫檢漏業勞工市場供需圖，並解釋新檢查規定及證書變動如何影響均衡工資率和就業人數。 (7 分)",
+          "questionTextEn": "Refer to the first bullet of Source D. Assume the leak detection labour market is initially in equilibrium, with hours per inspector and other factors unchanged. Draw a demand-and-supply diagram of the leak detection labour market and explain how the new inspection requirements and certificate changes affect the equilibrium wage rate and employment. (7 marks)",
+          "totalMarks": 7
+        },
+        {
+          "label": "d",
+          "questionTextZh": "參考資料 D 的第二項。指出已於本年度完成的海外數據分析服務如何記入甲地國際收支平衡表的經常帳，並解釋尚未提供的預付服務是否同樣記入本年度經常帳。 (3 分)",
+          "questionTextEn": "Refer to the second bullet of Source D. Identify how the overseas data analysis services completed this year are recorded in A’s balance of payments current account, and explain whether the prepaid services not yet delivered are recorded in this year’s current account in the same way. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "e",
+          "questionTextZh": "參考資料 A 至 D，尤其是資料 C 和 D。以短文形式評價資料 D 所述策略 1「檢查員資格轉換計劃」與策略 2「共用遠程診斷系統」，各自對甲地以下三方面的影響：(1) 檢漏業就業人數、(2) 一般物價水平、(3) 經常帳差額。引用相關資料數字支持論點，並留意短期及較長期影響可能不同。分段作答。評分包括內容（最高 12 分）及有效傳意（最高 2 分）。 (14 分)",
+          "questionTextEn": "Refer to Sources A to D, particularly Sources C and D. In essay form, evaluate the effects of Strategy 1, “Inspector qualification conversion scheme”, and Strategy 2, “Shared remote diagnostic system”, in Source D on each of the following in Economy A: (1) employment in leak detection, (2) the general price level, and (3) the current account balance. Use relevant numerical data from the sources to support your arguments, recognising that short-run and longer-run effects may differ. Write in paragraphs. Marks are awarded for content (maximum 12 marks) and effective communication (maximum 2 marks). (14 marks)",
+          "totalMarks": 14
+        },
+        {
+          "label": "f",
+          "questionTextZh": "參考資料 D。假設主管機構不能增加續證的全年處理名額、職員總工時或政府開支，亦不能放寬證書要求。提出一個 (e) 部兩項策略以外的措施，以紓緩原有工資率下合資格檢查員不足的問題。解釋如何在上述約束下針對資料所顯示的瓶頸。 (2 分)",
+          "questionTextEn": "Refer to Source D. Suppose the responsible authority cannot increase the annual number of renewal appointments, total staff hours or government expenditure, and cannot relax certification requirements. Suggest one measure other than the two strategies in (e) to alleviate the shortage of qualified inspectors at the original wage rate. Explain how it addresses the bottleneck shown in the source within these constraints. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 13,
+      "section": "C",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "中難",
+      "figureSpecId": "E3-P2Q13",
+      "totalMarks": 16,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "選修單元一：壟斷定價\n\n某地只有一間廠商提供大型木構件蒸汽彎曲加工服務。廠商採用單一訂價，圖 3 顯示每期的需求曲線 D、邊際收入曲線 MR 及邊際成本曲線 MC。D 和 MR 均為直線，MC 為水平線。數量可連續變動。假設沒有界外影響。\n\n設 h 為 D 的縱軸截距與 MC 的垂直距離，w 為 D 與 MC 相交所對應的數量，R=h×w。除了圖示邊際成本外，廠商每期營業須向政府繳付相等於 R/8 的營業費；若不營業則不用支付該費，亦無其他成本。該費用及下述稅款均為轉移支付，徵收不涉及資源成本。政府收入計入總社會盈餘。\n未有任何從量稅或最低供應量規定。判斷廠商應否營業；在圖 3 標示其利潤極大化產量 Q₀ 和相應價格 P₀，並解釋。 (3 分)",
+          "questionTextEn": "Elective 1: Monopoly Pricing\n\nIn an economy, only one firm provides steam-bending services for large timber components. The firm adopts uniform pricing. Figure 3 shows its demand curve D, marginal revenue curve MR and marginal cost curve MC per period. D and MR are straight lines and MC is horizontal. Output is continuously divisible. Assume there are no externalities.\n\nLet h be the vertical distance between the vertical intercept of D and MC, w be the quantity corresponding to the intersection of D and MC, and R=h×w. In addition to the marginal cost shown, the firm must pay the government an operating fee equal to R/8 each period in which it operates; if it does not operate, it pays no such fee and incurs no other costs. This fee and the tax below are transfers and their collection uses no resources. Government receipts are included in total social surplus.\nThere is no per-unit tax or minimum supply requirement. Determine whether the firm should operate; mark its profit-maximising output Q₀ and corresponding price P₀ on Figure 3 and explain. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "在圖 3 以斜線標示 (a) 的效率損失。假設政府規定廠商如營業，供應量不得低於具經濟效率產量的四分三，其他條件不變。在同一圖上另以交叉斜線標示實施該規定後仍存在的效率損失。毋須文字解釋。 (2 分)",
+          "questionTextEn": "On Figure 3, hatch the deadweight loss in (a). Suppose the government requires the firm, if operating, to supply at least three quarters of the economically efficient output, with other conditions unchanged. On the same figure cross-hatch the deadweight loss remaining under the requirement. No written explanation is required. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "廠商會否繼續營業？以 R 表示相關金額的比例，解釋。 (2 分)",
+          "questionTextEn": "Will the firm continue to operate? Explain using the relevant amounts as fractions of R. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "在圖 3 畫出計及從量稅的邊際成本曲線 MC_t，標示稅後利潤極大化產量 Q_t 及相應價格 P_t。 (2 分)",
+          "questionTextEn": "On Figure 3, draw the marginal cost curve MC_t allowing for the per-unit tax, and mark post-tax profit-maximising output Q_t and corresponding price P_t. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "d",
+          "questionTextZh": "另考慮一個沒有上述兩項政策的市場。該廠商面對新競爭者進入。設原有每批邊際成本為 k。廠商計劃在推廣期售出 198 批，每批收費為 7k/9；新工序令每批邊際成本減少 k/6。若不推廣，該期可賺取扣除可變成本後的收入 5k。廠商預計只有推廣才可令競爭者退出，並在隨後每期比不推廣多賺取 9k，為期兩期。假設兩方案的固定成本相同，毋須考慮折現，廠商有足夠資金。這項推廣可能涉及哪種反競爭行為？根據資料解釋。 (3 分)",
+          "questionTextEn": "Consider a separate market without the two policies above. The firm faces entry by a new competitor. Let original marginal cost per batch be k. During a promotion it plans to sell 198 batches at 7k/9 each; a new process reduces marginal cost per batch by k/6. Without the promotion it could earn revenue net of variable costs of 5k in that period. It expects the competitor to exit only if it runs the promotion, yielding additional profit of 9k per period compared with no promotion for the next two periods. Fixed costs are the same under both plans, discounting is ignored, and the firm has sufficient funds. What anti-competitive behaviour might this promotion involve? Explain using the information. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "e",
+          "questionTextZh": "回到 (a) 的市場。廠商考慮改用雙部收費，把每單位收費定於原邊際成本。按此收費，17 位低需求顧客各有 $39 消費者盈餘，11 位高需求顧客各有 $107 消費者盈餘。每位顧客只可購買一個會籍，會籍不能轉讓；若會籍費不高於其消費者盈餘，顧客便加入。其他成本不變。若只可選擇 $39 或 $107 的統一會籍費，解釋哪一選擇帶來較高利潤。 (2 分)",
+          "questionTextEn": "Return to the market in (a). The firm considers a two-part tariff with the usage charge set at the original marginal cost. At that charge, each of 17 low-demand customers has consumer surplus of $39, and each of 11 high-demand customers has consumer surplus of $107. Each customer may buy only one membership, which is non-transferable; a customer joins if the membership fee does not exceed their consumer surplus. Other costs are unchanged. If the firm can choose only a uniform membership fee of $39 or $107, explain which gives higher profit. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "f",
+          "questionTextZh": "假設廠商仍採用單一訂價，政府實行 (c) 的從量稅，但同時豁免原營業費。有人說：「與 (a) 相比，這兩項改動可增加廠商的利潤，但減少總社會盈餘。」你同意嗎？解釋兩方面。 (2 分)",
+          "questionTextEn": "Suppose the firm retains uniform pricing and the government introduces the per-unit tax in (c) but also waives the original operating fee. Someone says, “Compared with (a), these two changes increase the firm’s profit but reduce total social surplus.” Do you agree? Explain both aspects. (2 marks)",
+          "totalMarks": 2
+        }
+      ],
+      "elective": "E1"
+    },
+    {
+      "questionNumber": 14,
+      "section": "C",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "E3-P2Q14",
+      "totalMarks": 16,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "選修單元二：貿易理論之延伸、經濟增長及發展\n\n某小型開放經濟只生產軟木板（X，以千塊計）及亞麻纖維（Y，以噸計）。圖 4 為該國生產可能線 PPF；E 是沒有貿易時的生產及消費點，N 是另一生產組合。圖中虛線 AB 顯示以 Y 表示 X 的國際報價，而非該國的消費可能線。\n\n該國可出口 X 換取 Y，但在本題的貿易安排下不能進口 X。每出口一千塊 X，該國須從所得的 Y 扣除 3/4 噸作為運輸費用。沒有其他貿易費用或數量限制（除非另有說明）。X 和 Y 均可連續分割。除 (a) 外，不考慮存貨。\n若該國原在 N 生產，現須在本期交付比 N 多 16 千塊的 X，而 Y 交付量須維持在 N 的 Y 產量。該國有 19 噸可用 Y 存貨，但期末至少須保留 12 噸。假設沒有貿易或 X 存貨，資源及技術不變。有人認為只要使用部分存貨便能完成兩項交付要求。參考圖 4，解釋此說法是否成立。 (2 分)",
+          "questionTextEn": "Elective 2: Extension of Trade Theory, Economic Growth and Development\n\nA small open economy produces only cork boards (X, in thousands of boards) and flax fibre (Y, in tonnes). Figure 4 shows the country’s production possibility frontier PPF; E is its production and consumption point without trade and N is another production combination. Dashed line AB shows the quoted world price of X in terms of Y, not the country’s consumption possibility frontier.\n\nThe country can export X in exchange for Y, but under the trade arrangement in this question it cannot import X. For each thousand boards of X exported, it must deduct 3/4 tonne of Y from its receipts as transport cost. There are no other trading costs or quantity restrictions unless otherwise stated. X and Y are continuously divisible. Ignore inventories except in (a).\nSuppose the country originally produces at N and must now deliver 16 thousand boards of X more than at N this period, while deliveries of Y must remain equal to Y output at N. The country has 19 tonnes of usable Y inventories but must retain at least 12 tonnes at the end of the period. Assume no trade or inventories of X, and unchanged resources and technology. Someone argues that using some inventories suffices to meet both delivery requirements. With reference to Figure 4, explain whether the claim is valid. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "另一貿易夥伴願以每千塊 X 交換 13/4 噸 Y，但運輸費用為每千塊 X 出口扣除 9/8 噸 Y。利用 AB 的斜率找出原國際報價，並比較兩個報價扣除運輸費用後的實收 Y 數量（列出計算步驟）。在 E 點，每增產一千塊 X 的本地機會成本為 5/4 噸 Y。解釋該國應否由 E 開始擴大 X 生產以供出口，以及應選哪個報價。 (3 分)",
+          "questionTextEn": "Another trading partner offers 13/4 tonnes of Y per thousand boards of X, with transport costs of 9/8 tonnes of Y deducted per thousand boards of X exported. Use the slope of AB to find the original quoted world price, and compare net receipts of Y from the two offers after transport costs (show your working). At E the domestic opportunity cost of producing one additional thousand boards of X is 5/4 tonnes of Y. Explain whether the country should expand X production from E for export and which offer it should choose. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "假設兩個報價均沒有數量限制，該國可以自由決定出口量（包括零），但不可進口 X。在圖 4 標示若將全部 X 產量出口，可使 Y 產量及淨進口量之和極大化的生產點 T，並畫出貿易後完整的消費可能線 CPF。毋須文字解釋。 (3 分)",
+          "questionTextEn": "Suppose neither offer has a quantity limit, and the country may freely choose export volume (including zero) but may not import X. On Figure 4 mark production point T that maximises the sum of domestic output and net imports of Y if all X output is exported, and draw the complete post-trade consumption possibility frontier CPF. No written explanation is required. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "d",
+          "questionTextZh": "現假設該國在 T 生產，並簽訂合約須出口至少 19 千塊 X。政府要求本地消費至少 142 噸 Y。在符合兩項條件下，本地 X 的消費量須盡量多。在圖 4 標示最終消費點 C，並解釋哪項條件限制 X 的消費量。 (3 分)",
+          "questionTextEn": "Now suppose the country produces at T and signs a contract to export at least 19 thousand boards of X. The government requires domestic consumption of at least 142 tonnes of Y. Subject to both conditions, domestic consumption of X is to be as large as possible. Mark the final consumption point C on Figure 4 and explain which condition limits consumption of X. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "e(i)",
+          "questionTextZh": "HDI 的哪個非收入範疇的指數必定下降？ (1 分)",
+          "questionTextEn": "Which non-income dimension index of HDI must have fallen? (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "e(ii)",
+          "questionTextZh": "出口行業工資上升，但該行業也提高入職所需學歷；與進口貨品競爭的行業有部分工人失業，而學校向失業工人的子女減免部分學費。就這兩項情況，各提出一個原因，解釋為何兒童的預期受教育年數仍可能下降。每個原因須考慮相反方向的影響。 (4 分)",
+          "questionTextEn": "Wages in the export industry rise, but the industry also raises the educational qualifications required for entry. Some workers in the import-competing industry lose their jobs, while schools waive part of the tuition fees for children of unemployed workers. For each situation, suggest one reason why children’s expected years of schooling may still fall. Each reason should consider the opposing effects. (4 marks)",
+          "totalMarks": 4
+        }
+      ],
+      "elective": "E2"
+    }
+  ],
+  "subjectCode": "econ",
+  "sectionMarks": {
+    "A": 44,
+    "B": 60,
+    "C": 16
+  },
+  "answerRuleZh": "甲部和乙部試題均須回答。丙部只須選答一題。",
+  "answerRuleEn": "Answer ALL questions in Sections A and B. Attempt any ONE question in Section C."
+}

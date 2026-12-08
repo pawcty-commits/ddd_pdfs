@@ -1,0 +1,632 @@
+[
+  {
+    "questionNumber": 1,
+    "section": "",
+    "category": "基本經濟概念/Basic economic concepts",
+    "questionText": "某共用窯爐上午的窯爐及冷卻架容量分別為 18 及 21 批，下午分別為 23 及 16 批。兩段時段分別已有 16 及 15 批獲配名額。甲、乙只能使用上午，丙、丁只能使用下午；每人需一個名額。四人的燒製得益及須放棄的工作收入分別為甲 $84 及 $13、乙 $79 及 $10、丙 $78 及 $11、丁 $74 及 $12。原先免費先到先得、不可轉讓，丁比丙先到。新安排下，上午窯爐容量減至 17 批，下午冷卻架容量增至 17 批。餘下名額改以願付最高金額分配，獲配者支付同一時段最高落選者的願付金額；若沒有人落選，付款為零。使用券可在同一時段轉讓，沒有其他交易費用。各人只按其燒製淨得益作競投。與原安排比較，哪項正確？\nA shared kiln has morning kiln and cooling-rack capacities of 18 and 21 batches respectively, and afternoon capacities of 23 and 16. 16 morning and 15 afternoon places are already allocated. A and B can use only the morning; C and D can use only the afternoon. Each needs one place. Firing benefits and work income forgone are respectively A $84 and $13, B $79 and $10, C $78 and $11, D $74 and $12. Initially allocation is free, first come, first served, and permits are non-transferable; D arrives before C. Under a new arrangement morning kiln capacity falls to 17 batches and afternoon rack capacity rises to 17. Remaining places go to the highest bidders, who each pay the highest unsuccessful bid for that session, or zero if nobody is unsuccessful. Permits are transferable within a session, without other transaction costs. Each bids according to net firing benefit. Compared with the initial arrangement, which is correct?",
+    "imageUrl": "q1.png",
+    "options": {
+      "A": "乙代替丙落選；甲的淨得益低於丁。\nB replaces C as the excluded user; A nets less than D.",
+      "B": "乙代替丙落選；甲的淨得益高於丁。\nB replaces C as the excluded user; A nets more than D.",
+      "C": "甲代替丙落選；乙的淨得益低於丁。\nA replaces C as the excluded user; B nets less than D.",
+      "D": "丙仍然落選；甲的淨得益高於丁。\nC remains excluded; A nets more than D."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 2,
+    "section": "",
+    "category": "基本經濟概念/Basic economic concepts",
+    "questionText": "某展具合作社有 19 塊可摺疊展板。甲期 12 塊出租予攤販營業，7 塊供會員在家作裝飾。乙期，甲期出租的展板有 3 塊未交還，合作社須預留 9 塊供已接訂單使用；有 8 名會員各想免費借一塊作家居裝飾。丙期全部交還，但須留起 11 塊供已接訂單使用。外來承租者只接受每批至少 8 塊，且租金高於額外搬運成本。合作社在乙、丙期不接受其他訂單。\n(1) 甲期兩種展板分別是使用者的資本及消費者物品。\n(2) 乙期免費借用服務仍是經濟物品，但放棄外租並非該期借出的可行替代選擇。\n(3) 丙期若免費借出一塊未預留展板，便會放棄一整批外租的淨收入。\n哪些陳述正確？\nA display-equipment cooperative owns 19 folding panels. In period A, 12 are rented to stallholders for business and 7 are used by members as home decoration. In period B, 3 of the rented panels have not been returned; 9 must be reserved for existing orders, and 8 members each want to borrow one free for home decoration. In period C all panels have returned, but 11 must be reserved for existing orders. An outside renter accepts lots of at least 8 panels, with rent exceeding extra handling costs. The cooperative accepts no other orders in B or C.\n(1) In A the two uses make the panels capital and consumer goods respectively for their users.\n(2) In B free borrowing remains an economic good, but outside rental forgone is not a feasible alternative to lending.\n(3) In C lending one unreserved panel free sacrifices the net receipts of an entire outside rental lot.\nWhich statements are correct?",
+    "imageUrl": "q2.png",
+    "options": {
+      "A": "只有(1)、(2)\n(1) and (2) only",
+      "B": "(1)、(2)及(3)\n(1), (2) and (3)",
+      "C": "只有(1)、(3)\n(1) and (3) only",
+      "D": "只有(2)、(3)\n(2) and (3) only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 3,
+    "section": "",
+    "category": "基本經濟概念/Basic economic concepts",
+    "questionText": "某配音員已預付錄音棚費用，可用一節時段錄製自己的作品、為客戶配音或出租時段，三者互斥。原先配音每段收 $48、需付每段助理費 $11，另付固定交通費 $33，共 9 段；出租時段收 $375，須付四分之一佣金及 $24 清潔費。新安排下配音每段收費增加 $6、助理費增加 $8，固定交通費減少 $15；出租租金增加 $84，佣金改為三分之一，清潔費減少 $17。錄製自己作品的額外成本不變。哪項正確？\nA voice artist has prepaid for a studio session and can record a personal work, voice clips for a client or sublet the session, but not combine them. Originally the client pays $48 per clip, assistant cost is $11 per clip and fixed travel cost is $33, for 9 clips; subletting earns $375 less a quarter commission and $24 cleaning. Under a new arrangement the clip fee rises by $6, assistant cost rises by $8 and fixed travel cost falls by $15; subletting rent rises by $84, commission becomes one third and cleaning falls by $17. Extra costs of recording personal work are unchanged. Which is correct?",
+    "imageUrl": "q3.png",
+    "options": {
+      "A": "機會成本下降；最佳替代用途仍是配音。\nOpportunity cost falls; voicing remains the best alternative.",
+      "B": "機會成本上升；最佳替代用途改為出租。\nOpportunity cost rises; subletting becomes the best alternative.",
+      "C": "機會成本下降；最佳替代用途改為出租。\nOpportunity cost falls; subletting becomes the best alternative.",
+      "D": "機會成本上升；最佳替代用途仍是配音。\nOpportunity cost rises; voicing remains the best alternative."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 4,
+    "section": "",
+    "category": "基本經濟概念/Basic economic concepts",
+    "questionText": "某工匠有 96 公斤陶釉，下一期須有至少 89 公斤才能完成一張不可分割的訂單。他可自行儲存（損耗原量的十二分之一），或借出全部陶釉，下一期收回原量的十六分之十五，沒有違約風險。預期下一期每公斤市價較現時高十二分之一。若沒有其他成本，哪些陳述正確？\n(1) 按原有損耗率，只有借出可完成訂單。\n(2) 如果儲存損耗率降至二十分之一，借出較自行儲存保留更多陶釉。\n(3) 借貸的實物回報為負，預期貨幣回報為正，即使借貸比原來自行儲存保留較多陶釉。\nA craft worker has 96 kg of glaze and needs at least 89 kg next period for an indivisible order. The worker can store it (losing one twelfth of the initial stock), or lend all of it and receive fifteen sixteenths next period without default risk. The expected money price per kg next period is one twelfth higher than now. With no other costs, which statements are correct?\n(1) At the original loss rate, only lending permits the order to be completed.\n(2) If storage loss falls to one twentieth, lending preserves more glaze than storage.\n(3) The loan has a negative return in kind and a positive expected money return, although it preserves more glaze than original storage.",
+    "imageUrl": "q4.png",
+    "options": {
+      "A": "只有(1)、(2)\n(1) and (2) only",
+      "B": "只有(2)、(3)\n(2) and (3) only",
+      "C": "只有(1)、(3)\n(1) and (3) only",
+      "D": "(1)、(2)及(3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 5,
+    "section": "",
+    "category": "基本經濟概念/Basic economic concepts",
+    "questionText": "某刺繡機擁有人與甲訂約，授予甲每節獨家使用權，收取固定租金，原先禁止轉租。甲與圖案設計者乙訂約：甲自行生產時，乙獲售價的四分之一；若准許轉租，乙另有優先承租權，但可拒絕並接受每節淨收入 $18 的另一工作；若乙拒絕，甲可按同一租金轉租予另一顧客，而乙不獲任何轉租收入。第三份合約規定乙轉租後自用須付每節耗材 $28，成品收入 $117，全歸乙。甲自行生產每節售價 $132、耗材 $39。擁有人現准許甲轉租，規定轉租租金 $69，其他條款不變。\n(1) 乙會行使優先承租權。\n(2) 甲會改選轉租，乙的每節淨收入因而上升。\n(3) 擁有人仍保有刺繡機的擁有權，其固定租金收入不變。\n哪些陳述正確？\nAn embroidery-machine owner grants A exclusive use per session for fixed rent, initially forbidding subletting. A contracts with pattern designer B: if A produces, B receives one quarter of the sale price; if subletting becomes permitted, B has first refusal but may refuse and take another job yielding $18 net per session; if B refuses, A can sublet to another customer at the same rent and B receives no share of that rent. Under a third contract, if B rents and produces, materials cost $28 per session and B keeps all $117 of sale receipts. If A produces, sale receipts are $132 and materials cost $39. The owner now permits subletting at $69 per session, with other terms unchanged.\n(1) B exercises first refusal.\n(2) A switches to subletting, thereby increasing B’s net income per session.\n(3) The owner retains ownership of the machine and fixed rental income is unchanged.\nWhich statements are correct?",
+    "imageUrl": "q5.png",
+    "options": {
+      "A": "只有(1)、(3)\n(1) and (3) only",
+      "B": "只有(1)、(2)\n(1) and (2) only",
+      "C": "只有(2)、(3)\n(2) and (3) only",
+      "D": "(1)、(2)及(3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 6,
+    "section": "",
+    "category": "廠商與生產/Firms and production",
+    "questionText": "第 6 至 7 題參考以下資料。某陶瓷檢測工作間租用一個天然岩洞存放標本。租期內不得改變洞穴面積。工作間另租用可隨時增減的探測儀，並按需要聘用技術員。洞內有業主以前修築的固定金屬架，租期內不可增減。\n\n只就第 6 題而言，現租期內，工作間每日可用原探測儀驗收 34 批標本，洞內固定金屬架每日可容納 41 批。所有標本須在驗收後在架上存放一日。工作間可加租一組可隨時拆除的電動傳送帶，使驗收能力增加 12 批；每日租金 $58。每多完成一批標本的淨收入（未計傳送帶租金）為 $9，需求充足。其他條款不變。\n(1) 傳送帶是可變資本；加租可增加每日利潤。\n(2) 加租後再增加探測儀可使每日完成量超過 41 批。\n(3) 即使加租後利潤上升，現租期仍不是長期。\n哪些陳述正確？\nQuestions 6 and 7 refer to the following information. A ceramics testing workshop rents a natural cavern to store specimens. Its area cannot be altered during the lease. The workshop also hires scanners in quantities that can be adjusted at any time and employs technicians as needed. The cavern contains fixed metal racks previously built by the owner, which cannot be added to or removed during the lease.\n\nFor question 6 only: During the current lease, the workshop can inspect 34 batches daily using its existing scanners; fixed metal racks inside the cavern hold 41 batches daily. All specimens must occupy racks for one day after inspection. The workshop can rent a removable powered conveyor, raising inspection capacity by 12 batches, at $58 daily. Additional net receipts before conveyor rent are $9 per extra completed batch, with sufficient demand. Other terms are unchanged.\n(1) The conveyor is variable capital; renting it can raise daily profit.\n(2) After renting it, hiring more scanners can raise daily completed output above 41 batches.\n(3) Even if profit increases after renting, the current lease is not the long run.\nWhich statements are correct?",
+    "imageUrl": "q6.png",
+    "options": {
+      "A": "只有(1)、(2)\n(1) and (2) only",
+      "B": "只有(2)、(3)\n(2) and (3) only",
+      "C": "(1)、(2)及(3)\n(1), (2) and (3)",
+      "D": "只有(1)、(3)\n(1) and (3) only"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 7,
+    "section": "",
+    "category": "廠商與生產/Firms and production",
+    "questionText": "第 6 至 7 題參考以下資料。某陶瓷檢測工作間租用一個天然岩洞存放標本。租期內不得改變洞穴面積。工作間另租用可隨時增減的探測儀，並按需要聘用技術員。洞內有業主以前修築的固定金屬架，租期內不可增減。\n\n原合約在甲日屆滿。工作間可以搬往另一個面積不同、金屬架數量可自由選擇的岩洞，且從甲日起可隨時再次搬遷。技術員的聘用安排不變。工作間亦可隨時增減探測儀，直至乙日一份新合約生效；新合約規定乙日起須租用固定數量的探測儀。乙日後，工作間仍可搬遷及改變金屬架和技術員數量，且探測儀有剩餘的產能。假設只有上述生產要素。下列哪些陳述正確？\n(1) 即使工作間在甲日決定不搬遷，由甲日至乙日前仍屬長期。\n(2) 若工作間在甲日前已訂立於甲日生效的搬遷安排，甲日前的生產已屬長期。\n(3) 若工作間在乙日後透過搬遷及增加技術員而擴產，該期間便屬長期。\nQuestions 6 and 7 refer to the following information. A ceramics testing workshop rents a natural cavern to store specimens. Its area cannot be altered during the lease. The workshop also hires scanners in quantities that can be adjusted at any time and employs technicians as needed. The cavern contains fixed metal racks previously built by the owner, which cannot be added to or removed during the lease.\n\nThe original lease expires on date A. The workshop can move to another cavern of a different area with any chosen number of metal racks, and from date A can relocate again at any time. The arrangements for hiring technicians remain unchanged. The workshop can also vary the number of scanners at any time until a new contract takes effect on date B; that contract requires it to rent a fixed number of scanners from date B. After date B it can still relocate and change the numbers of racks and technicians, and the scanners have spare capacity. Assume it uses only the factors described. Which statements are correct?\n(1) Even if the workshop chooses not to relocate on date A, the period from A until before B is the long run.\n(2) If before A the workshop arranges a relocation effective on A, production before A is already in the long run.\n(3) If after B the workshop expands output by relocating and hiring more technicians, that period is the long run.",
+    "imageUrl": "q7.png",
+    "options": {
+      "A": "只有(1)\n(1) only",
+      "B": "只有(1)、(2)\n(1) and (2) only",
+      "C": "只有(2)、(3)\n(2) and (3) only",
+      "D": "(1)、(2)及(3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 8,
+    "section": "",
+    "category": "廠商與生產/Firms and production",
+    "questionText": "某經濟的勞動人口原有 120,000 人，其中一半每周願意及能夠工作 42 小時，三分之一工作 24 小時，其餘工作 12 小時。其後勞動人口增加四分之一；三組人數佔比依次改為五分之二、五分之二及五分之一，各組每人每周願意及能夠工作的時數依次減少 6、增加 3 及減少 3 小時。實際就業率亦下跌。哪項有關勞力供應的陳述正確？\nAn economy initially has 120,000 people in its labour force. Half are willing and able to work 42 hours weekly, one third 24 hours and the rest 12 hours. The labour force then grows by a quarter; the shares of the three groups become two fifths, two fifths and one fifth, and weekly hours per person willing and able to work change by −6, +3 and −3 respectively. The actual employment rate also falls. Which statement about labour supply is correct?",
+    "imageUrl": "q8.png",
+    "options": {
+      "A": "總供應工時下跌；平均供應工時下跌。\nTotal hours supplied fall; average hours supplied fall.",
+      "B": "總供應工時上升；平均供應工時上升。\nTotal hours supplied rise; average hours supplied rise.",
+      "C": "總供應工時不變；平均供應工時下跌。\nTotal hours supplied stay unchanged; average hours supplied fall.",
+      "D": "總供應工時上升；平均供應工時下跌。\nTotal hours supplied rise; average hours supplied fall."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 9,
+    "section": "",
+    "category": "廠商與生產/Firms and production",
+    "questionText": "某裝裱工現於東區工作，每期淨工資 $680。他可申請西區裝裱工作（每期 $890），或東區紙張修護工作（每期 $960）。西區搬遷費 $310，須在上班前付清；紙張修護資格課程費 $270，亦須預付。他只有 $235，可在新工作開始前獲發西區搬遷津貼 $85，或紙張修護津貼 $29，但不可借款。兩份新工作均已獲聘（須先符合上述條件才可上班），除上述費用外沒有其他轉職代價；只比較首兩期淨收入。哪項正確？\nA mounting technician currently works in the eastern district for net wages of $680 per period. A western-district mounting job pays $890 per period, and an eastern-district paper-conservation job pays $960. Relocation costs $310 upfront; the conservation qualification course costs $270 upfront. The worker has only $235 and may receive an advance relocation allowance of $85 or an advance conservation allowance of $29, but cannot borrow. Both job offers are confirmed, conditional on meeting the stated requirements before starting. With no other switching costs, compare net receipts over the first two periods. Which is correct?",
+    "imageUrl": "q9.png",
+    "options": {
+      "A": "兩份工作皆可行；紙張修護的首兩期淨收入較高。\nBoth jobs are feasible; conservation yields higher net receipts over two periods.",
+      "B": "只可轉往西區；地區流動性提高，但總供應工時未必上升。\nOnly the western job is feasible; geographical mobility improves, but total hours supplied need not rise.",
+      "C": "只可轉往紙張修護；職業流動性提高，但總供應工時未必上升。\nOnly conservation is feasible; occupational mobility improves, but total hours supplied need not rise.",
+      "D": "兩份工作均不可行；預付津貼不能提高流動性。\nNeither job is feasible; advance allowances cannot improve mobility."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 10,
+    "section": "",
+    "category": "廠商與生產/Firms and production",
+    "questionText": "某音訊工作間每更支付 $168 保底工資或每個合格檔案 $14，以較高者為準。慢、中、快三種速度每更分別提交 13、16、20 個檔案，其中分別有 1、3、6 個不合格。每多提交一個檔案的努力代價為 c 元，且 c 為正數。下列哪項正確描述使中速嚴格優於慢速及快速的 c 值範圍？\nAn audio workshop pays the higher of guaranteed earnings of $168 per shift and $14 per accepted file. Slow, medium and fast speeds submit 13, 16 and 20 files respectively, of which 1, 3 and 6 fail inspection. Each additional submission costs the worker c dollars in effort, where c is positive. Which correctly describes the range of c for which medium is strictly preferred to both slow and fast?",
+    "imageUrl": "q10.png",
+    "options": {
+      "A": "c 大於 $0 且小於 $14/3。\nc exceeds $0 and is below $14/3.",
+      "B": "c 大於 $2 且小於 $14/3。\nc exceeds $2 and is below $14/3.",
+      "C": "c 大於 $3.5 且小於 $14。\nc exceeds $3.5 and is below $14.",
+      "D": "c 大於 $3.5 且小於 $14/3。\nc exceeds $3.5 and is below $14/3."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 11,
+    "section": "",
+    "category": "廠商與生產/Firms and production",
+    "questionText": "某保溫包裝廠收購原先配送其產品的貨倉。合併後每批貨可省 $9 合約處理費，但每期增加 $173 內部協調費。原產品每期配送 19 批，另一產品 13 批；各自獨立配送的最低成本分別為 $247 和 $221，合併配送兩種產品的最低成本為 $451（不包括上述處理及協調費）。另一項長期生產計劃中，原產品產量由 76 增至 114 批，最低總成本由 $1,064 增至 $1,573。\n(1) 如只計原產品的合約處理及協調費，合併有淨節省。\n(2) 共同配送兩種產品有範疇經濟。\n(3) 長期生產計劃顯示原產品有規模經濟。\n哪些陳述正確？\nAn insulation-packaging producer acquires its former distribution warehouse. Integration saves $9 in contract-processing cost per batch but adds $173 in internal coordination cost per period. It distributes 19 batches of the original product and 13 of another product per period. Minimum stand-alone distribution costs are $247 and $221; joint distribution costs $451, excluding the processing and coordination costs above. In a separate long-run production plan, original-product output rises from 76 to 114 batches and minimum total cost rises from $1,064 to $1,573.\n(1) Considering only original-product processing and coordination costs, integration yields a net saving.\n(2) Joint distribution exhibits economies of scope.\n(3) The long-run production plan exhibits economies of scale for the original product.\nWhich statements are correct?",
+    "imageUrl": "q11.png",
+    "options": {
+      "A": "只有(1)、(2)\n(1) and (2) only",
+      "B": "只有(2)、(3)\n(2) and (3) only",
+      "C": "只有(1)、(3)\n(1) and (3) only",
+      "D": "(1)、(2)及(3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 12,
+    "section": "",
+    "category": "廠商與生產/Firms and production",
+    "questionText": "某受價金屬箔壓紋廠只可選擇下表的每日產量。固定成本已包括在總成本中；檢驗費可避免，未包括在總成本中。產量達 18 批須另租容量模組，每日租金 $51（未包括在表中），其他產量毋須租用。原市價為每批 $28。其後市場價格上升；若選 16 批，總收入較原市價下同一產量的總收入多 $224。以短期利潤極大化為目標，若市價只取整數元、利潤相同時選擇生產而非停業，新價格的最適產量及令廠商願意生產的最低市價分別為何？\n\n| 產量（批） | 總成本（$） | 檢驗費（$） |\n|---:|---:|---:|\n| 0 | 97 | 0 |\n| 13 | 482 | 20 |\n| 16 | 589 | 29 |\n| 18 | 638 | 17 |\nA price-taking foil-embossing firm can choose only the daily outputs in the table. Fixed cost is included in total cost; avoidable inspection fees are excluded. Output of 18 batches requires an additional capacity module costing $51 daily (not in the table); other outputs do not require it. The initial market price is $28 per batch. It subsequently rises; at output 16, total revenue is $224 above revenue at the same output under the original price. If market prices are whole dollars and the firm produces rather than shuts down when profits tie, what are the optimal output at the new price and the lowest market price at which it would produce?\n\n| Output (batches) | Total cost ($) | Inspection fee ($) |\n|---:|---:|---:|\n| 0 | 97 | 0 |\n| 13 | 482 | 20 |\n| 16 | 589 | 29 |\n| 18 | 638 | 17 |",
+    "imageUrl": "q12.png",
+    "options": {
+      "A": "產量：0 批；最低市價：$32\nOutput: 0 batches; minimum price: $32",
+      "B": "產量：13 批；最低市價：$33\nOutput: 13 batches; minimum price: $33",
+      "C": "產量：16 批；最低市價：$32\nOutput: 16 batches; minimum price: $32",
+      "D": "產量：18 批；最低市價：$31\nOutput: 18 batches; minimum price: $31"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 13,
+    "section": "",
+    "category": "市場與價格/Market and price",
+    "questionText": "某專業畫架租賃市場的需求曲線向右下傾斜，供應曲線向右上傾斜。某期租金上升八分之一，租賃商總收入上升六分之一。只有一條曲線移動。工作枱租賃是替代服務，畫具清洗是輔助服務。下列哪項最能解釋觀察結果及沿未移動曲線的變化？\nA professional easel rental market has downward-sloping demand and upward-sloping supply. Rent rises by one eighth and rental firms’ total revenue rises by one sixth. Only one curve shifts. Workbench rental is a substitute service and brush cleaning a complementary service. Which best explains the observations and the movement along the unchanged curve?",
+    "imageUrl": "q13.png",
+    "options": {
+      "A": "畫架保養成本上升；沿需求曲線的需求量下降。\nEasel maintenance cost rises; quantity demanded falls along demand.",
+      "B": "畫具清洗價格上升；沿供應曲線的供應量下降。\nBrush-cleaning price rises; quantity supplied falls along supply.",
+      "C": "工作枱租金上升；沿需求曲線的需求量增加。\nWorkbench rent rises; quantity demanded rises along demand.",
+      "D": "畫具清洗價格下降；沿供應曲線的供應量增加。\nBrush-cleaning price falls; quantity supplied rises along supply."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 14,
+    "section": "",
+    "category": "市場與價格/Market and price",
+    "questionText": "某本地廠商製作溫度記錄器須使用感應器。新技術令每部記錄器所需的感應器數目減少，並令記錄器產量增加。以感應器的每個可能價格而言，若新增產量也按舊技術生產，其所需感應器數目多於在原有產量上採用新技術所節省的數目；但少於在全部新舊產量上採用新技術所節省的數目。技術改良亦令溫度記錄器租賃價格下降。部分原租用濕度記錄器的顧客可改租溫度記錄器，兩者對這些顧客屬替代服務。其他因素不變。兩個相關市場的需求會如何改變？\nA local producer uses sensors to make temperature recorders. New technology reduces the number of sensors needed per recorder and raises recorder output. At every possible sensor price, if additional output were made with the old technology, its sensor requirement would exceed the saving from applying the new technology to the original output; but would be less than the saving from applying the new technology to all original and additional output. The improvement also lowers the rental price of temperature recorders. Some customers who previously rented humidity recorders can switch to temperature recorders; the services are substitutes for these customers. Other things being equal, how does demand in the two related markets change?",
+    "imageUrl": "q14.png",
+    "options": {
+      "A": "感應器：增加；濕度記錄器租賃：增加\nSensors: rises; humidity-recorder rental: rises",
+      "B": "感應器：增加；濕度記錄器租賃：減少\nSensors: rises; humidity-recorder rental: falls",
+      "C": "感應器：減少；濕度記錄器租賃：增加\nSensors: falls; humidity-recorder rental: rises",
+      "D": "感應器：減少；濕度記錄器租賃：減少\nSensors: falls; humidity-recorder rental: falls"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 15,
+    "section": "",
+    "category": "市場與價格/Market and price",
+    "questionText": "某陶泥市場原本處於均衡。需求及供應曲線均為斜率不變的直線。一次獨立的需求變動令均衡價格由 $46 升至 $58，交易量由 120 公斤升至 156 公斤。市場回復原均衡後，另一次獨立的供應變動令交易量降至 102 公斤，價格升至 $64。以原均衡的價格和交易量為基準，需求彈性（不計負號）與供應彈性的比率約為多少？\nA clay market is initially in equilibrium. Demand and supply curves are straight lines with constant slopes. An isolated demand change raises equilibrium price from $46 to $58 and quantity from 120 kg to 156 kg. After the original equilibrium is restored, a separate supply change reduces quantity to 102 kg and raises price to $64. Using the original equilibrium price and quantity as bases, approximately what is the ratio of the absolute elasticity of demand to the elasticity of supply?",
+    "imageUrl": "q15.png",
+    "options": {
+      "A": "0.33",
+      "B": "0.38",
+      "C": "1.15",
+      "D": "3.00"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 16,
+    "section": "",
+    "category": "市場與價格/Market and price",
+    "questionText": "參考下圖。陶瓷軸承市場原在 R 均衡。原材料成本上升，供應曲線由 S 移至 S₁。新均衡的交易量超過原交易量，但增幅少於原交易量的五分之一。假設新的需求曲線是 D₁ 或 D₂。新需求曲線為 ____，新均衡價格相對原價格 ____。\nRefer to the diagram. The ceramic bearing market is initially at R. Input costs rise and supply shifts from S to S₁. New equilibrium quantity exceeds the original quantity, but the increase is less than one fifth of original quantity. The new demand curve is either D₁ or D₂. The new demand curve is ____ and the new equilibrium price relative to the original price ____ .",
+    "imageUrl": "q16.png",
+    "options": {
+      "A": "D₁ …… 上升\nD₁ ...... rises",
+      "B": "D₁ …… 下降\nD₁ ...... falls",
+      "C": "D₂ …… 上升\nD₂ ...... rises",
+      "D": "D₂ …… 下降\nD₂ ...... falls"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 17,
+    "section": "",
+    "category": "市場與價格/Market and price",
+    "questionText": "在每個工資率下，某地毯染色行業的訂單數增加四分之一。原先每張訂單的技工工時中，五分之二用於調色、四分之一用於檢查，其餘用於修整。新工序使調色工時減少八分之三、檢查工時增加五分之一，而修整工時減少七分之二。所有工序由同一類技工完成。實際工資率其後上升，其他因素不變。哪項正確？\nAt every wage rate, orders in a carpet-dyeing industry grow by a quarter. Initially two fifths of technician hours per order are for colour matching, one quarter for inspection and the remainder for finishing. New processes reduce matching hours by three eighths, increase inspection hours by one fifth and reduce finishing hours by two sevenths. The same type of technician performs all tasks. The actual wage subsequently rises, with other factors unchanged. Which is correct?",
+    "imageUrl": "q17.png",
+    "options": {
+      "A": "勞力需求上升；實際工資上升令需求量上升。\nLabour demand rises; the wage rise increases quantity demanded.",
+      "B": "勞力需求不變；實際工資上升令需求量減少。\nLabour demand is unchanged; the wage rise reduces quantity demanded.",
+      "C": "勞力需求下跌；實際工資上升令需求量減少。\nLabour demand falls; the wage rise reduces quantity demanded.",
+      "D": "勞力需求上升；實際工資上升令需求量減少。\nLabour demand rises; the wage rise reduces quantity demanded."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 18,
+    "section": "",
+    "category": "市場與價格/Market and price",
+    "questionText": "某廉價修補布料是劣等物品。其價格下降，若購買力維持原來水平，需求量會較原來增加四分之一。價格下跌帶來的購買力增加，使這個經補償的需求量減少五分之一。其後名義收入下降，使所得需求量再增加十二分之一。假設上述效應依次發生，其他因素不變。哪項正確？\nA cheap mending fabric is an inferior good. Its price falls. If purchasing power were held at its original level, quantity demanded would increase by a quarter of the original quantity. The purchasing-power gain from the price fall reduces this compensated quantity by a fifth. Nominal income subsequently falls, increasing the resulting quantity by a twelfth. Assume the effects occur in this sequence, other factors unchanged. Which is correct?",
+    "imageUrl": "q18.png",
+    "options": {
+      "A": "價格變動本身令需求量上升；名義收入下跌令需求增加。\nThe price change alone raises quantity demanded; lower nominal income raises demand.",
+      "B": "價格變動本身令需求量不變；名義收入下跌令需求減少。\nThe price change alone leaves quantity demanded unchanged; lower nominal income lowers demand.",
+      "C": "價格變動本身令需求量不變；名義收入下跌令需求增加。\nThe price change alone leaves quantity demanded unchanged; lower nominal income raises demand.",
+      "D": "價格變動本身令需求量下跌；名義收入下跌令需求增加。\nThe price change alone lowers quantity demanded; lower nominal income raises demand."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 19,
+    "section": "",
+    "category": "市場與價格/Market and price",
+    "questionText": "下表顯示某繩網市場的供需表。政府同時設定價格下限 $33 和生產配額 84 件。政府不購買剩餘產品。假設市場價格在合法範圍內調整至均衡，賣家生產的數量等於實際交易量，且由願付最高價格的買家購買。若政府其後取消價格下限但保留生產配額，買家的總支出將如何改變？（表內各相鄰點以直線連接。）\n\n| 單位價格（$） | 需求量（件） | 供應量（件） |\n|---|---|---|\n| 27 | 108 | 78 |\n| 29 | 102 | 84 |\n| 31 | 96 | 90 |\n| 33 | 90 | 96 |\n| 35 | 84 | 102 |\n| 37 | 78 | 108 |\nThe table shows demand and supply for rope nets. The government simultaneously imposes a price floor of $33 and a production quota of 84 nets. It does not purchase unsold output. Assume the market price adjusts to equilibrium within the legal range, sellers produce the quantity actually traded, and buyers with the highest willingness to pay obtain the goods. If the price floor is then abolished but the quota remains, how does buyers’ total expenditure change? (Join adjacent points in the table by straight lines.)\n\n| Unit price ($) | Quantity demanded (nets) | Quantity supplied (nets) |\n|---|---|---|\n| 27 | 108 | 78 |\n| 29 | 102 | 84 |\n| 31 | 96 | 90 |\n| 33 | 90 | 96 |\n| 35 | 84 | 102 |\n| 37 | 78 | 108 |",
+    "imageUrl": "q19.png",
+    "options": {
+      "A": "減少 $30。\nIt decreases by $30.",
+      "B": "維持不變。\nIt remains unchanged.",
+      "C": "增加 $36。\nIt increases by $36.",
+      "D": "增加 $168。\nIt increases by $168."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 20,
+    "section": "",
+    "category": "競爭與市場結構/Competition and market structure",
+    "questionText": "某區只有一間廠商提供 R 型專業壓印服務，另有多間廠商提供功能相同的 T 型服務。顧客轉用 T 型須一次付 $93 轉換費，之後毋須再付。R 型現報價為每期 $64，T 型每期 $47，顧客尚未作轉用決定。甲組 11 名顧客合約各餘 4 期，乙組 3 名顧客各餘 7 期。R 型每名顧客每期可避免成本 $35，固定成本不變。R 型可在所有顧客作決定前，把所有人的每期收費同時改為 $60、$70 或 $71。顧客只比較餘下合約總費用，不計折現；費用相同則留在 R 型。\n(1) 若維持 $64，只有乙組會轉用 T 型。\n(2) 若在顧客決定前把收費改為 $70 而非 $60，R 型餘下合約的總利潤較高。\n(3) 若先改收 $71 而令兩組轉用，即使立即改收 $60，也不能吸引已轉用的顧客回來。\n哪些陳述正確？\nA district has one supplier of specialised R-type embossing services and several suppliers of functionally equivalent T-type services. Switching to T requires a one-off $93 conversion cost, with no subsequent conversion cost. R currently quotes $64 per period and T charges $47; customers have not yet decided whether to switch. Group A consists of 11 customers each with 4 periods left, and group B of 3 customers each with 7 periods left. R's avoidable cost per customer per period is $35, with fixed costs unchanged. Before any customer decides, R may revise its uniform fee to $60, $70 or $71 per period. Customers compare remaining total costs without discounting and stay with R if costs tie.\n(1) At $64 only group B switches to T.\n(2) Revising the fee to $70 rather than $60 before customers decide yields higher total profit for R over the remaining contracts.\n(3) If R first charges $71 and both groups switch, immediately revising the fee to $60 will not bring the converted customers back.\nWhich statements are correct?",
+    "imageUrl": "q20.png",
+    "options": {
+      "A": "只有(1)、(2)\n(1) and (2) only",
+      "B": "只有(2)、(3)\n(2) and (3) only",
+      "C": "只有(1)、(3)\n(1) and (3) only",
+      "D": "(1)、(2)及(3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 21,
+    "section": "",
+    "category": "效率、公平和政府的角色/Efficiency, equity and the role of government",
+    "questionText": "某維修場地的服務以批計。就第 Q 批服務而言，邊際私人利益與邊際私人成本之差（以 $ 計）為 87−3Q，其中 Q 為該批的序號。每增加一批服務，附近工作間的邊際界外利益為 $54，邊際界外成本（以 $ 計）為 18+Q。假設沒有其他界外影響。市場只交易整批服務，當邊際私人利益等於邊際私人成本時該批仍會交易。下列哪項正確？\nA repair site supplies services in batches. For the Qth batch, marginal private benefit minus marginal private cost in dollars is 87−3Q, where Q is the batch number. Each additional batch yields marginal external benefit of $54 to nearby workshops and marginal external cost of 18+Q dollars. Assume no other externalities. Only whole batches are traded, and a batch is traded when its marginal private benefit equals marginal private cost. Which statement is correct?",
+    "imageUrl": "q21.png",
+    "options": {
+      "A": "市場有過度生產；界外成本在現有產量超過界外利益。\nThe market overproduces; external cost exceeds external benefit at current output.",
+      "B": "市場具經濟效率；兩種界外影響在有效率產量互相抵銷。\nThe market is efficient; the two externalities offset at the efficient output.",
+      "C": "市場生產不足；增加至 36 批仍會提高總社會盈餘。\nThe market underproduces; increasing to 36 batches still raises total social surplus.",
+      "D": "市場生產不足；增加至 31 批會提高總社會盈餘。\nThe market underproduces; increasing to 31 batches raises total social surplus."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 22,
+    "section": "",
+    "category": "市場與價格/Market and price",
+    "questionText": "參考下圖。某本地可重用運送箱市場的需求曲線為 D，供應曲線由 S 移至 S₁。需求維持不變，所有交易按均衡價格進行。消費者盈餘及生產者盈餘會如何改變？\nRefer to the diagram. Demand for reusable shipping crates in a local market is D, and supply shifts from S to S₁. Demand is unchanged and all transactions take place at equilibrium prices. How do consumer surplus and producer surplus change?",
+    "imageUrl": "q22.png",
+    "options": {
+      "A": "消費者盈餘：增加；生產者盈餘：增加\nConsumer surplus: rises; producer surplus: rises",
+      "B": "消費者盈餘：增加；生產者盈餘：不變\nConsumer surplus: rises; producer surplus: unchanged",
+      "C": "消費者盈餘：減少；生產者盈餘：增加\nConsumer surplus: falls; producer surplus: rises",
+      "D": "消費者盈餘：減少；生產者盈餘：不變\nConsumer surplus: falls; producer surplus: unchanged"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 23,
+    "section": "",
+    "category": "經濟表現的量度/Measurement of economic performance",
+    "questionText": "下表顯示某經濟的年度資料（百萬元）。海外要素收入流入比流出少四分之一，而海外要素收入流入與流出的總和為 $203 百萬。存貨減少的金額相等於折舊的三分之一。沒有其他有關項目。本地生產總值（以市價計算）為 ____ 百萬元，本地投資淨額（包括存貨變動）為 ____ 百萬元。\n\n| 項目 | 百萬元 |\n|---|---:|\n| 私人消費支出 | 527 |\n| 政府消費支出 | 173 |\n| 物品及服務出口 | 249 |\n| 物品及服務進口 | 183 |\n| 本地居民總收入（以市價計算） | 941 |\n| 本地固定資本形成總額 | 267 |\n| 折舊 | X |\n| 海外要素收入流入及流出總和 | 203 |\nThe table shows annual data for an economy ($ million). Factor income received from abroad is a quarter less than factor income paid abroad; their sum is $203 million. The decrease in inventories equals one third of depreciation. There are no other relevant items. GDP at market prices is ____ million dollars and net domestic investment (including inventory changes) is ____ million dollars.\n\n| Item | $ million |\n|---|---:|\n| Private consumption expenditure | 527 |\n| Government consumption expenditure | 173 |\n| Exports of goods and services | 249 |\n| Imports of goods and services | 183 |\n| GNI at market prices | 941 |\n| Gross domestic fixed capital formation | 267 |\n| Depreciation | X |\n| Sum of factor income received from and paid abroad | 203 |",
+    "imageUrl": "q23.png",
+    "options": {
+      "A": "912 …… −217\n912 ...... −217",
+      "B": "970 …… 15\n970 ...... 15",
+      "C": "970 …… 78\n970 ...... 78",
+      "D": "970 …… 204\n970 ...... 204"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 24,
+    "section": "",
+    "category": "經濟表現的量度/Measurement of economic performance",
+    "questionText": "圖中的 N 和 R 分別是某經濟的名義及實質本地生產總值指數，基期均為 T。V 期的 R 數值缺漏，但由 T 至 V，名義與實質本地生產總值的累計增長百分率相同。以本地生產總值平減物價指數量度物價水平。下列哪項正確？\nN and R in the figure are the nominal and real GDP indices of an economy, both with base period T. The R value for period V is missing, but the cumulative percentage growth of nominal and real GDP from T to V is the same. Measure the price level by the GDP deflator. Which statement is correct?",
+    "imageUrl": "q24.png",
+    "options": {
+      "A": "V 的實質產出低於 W；V 至 W 的物價升幅百分率較 U 至 V 的跌幅百分率大。\nReal output in V is below W; the percentage price rise from V to W is larger than the percentage fall from U to V.",
+      "B": "V 的實質產出高於 W；V 至 W 的物價升幅百分率較 U 至 V 的跌幅百分率小。\nReal output in V is above W; the percentage price rise from V to W is smaller than the percentage fall from U to V.",
+      "C": "V 的實質產出低於 W；V 至 W 的物價升幅百分率較 U 至 V 的跌幅百分率小。\nReal output in V is below W; the percentage price rise from V to W is smaller than the percentage fall from U to V.",
+      "D": "V 的實質產出高於 W；V 至 W 的物價升幅百分率較 U 至 V 的跌幅百分率大。\nReal output in V is above W; the percentage price rise from V to W is larger than the percentage fall from U to V."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 25,
+    "section": "",
+    "category": "宏觀經濟問題和政策/Macroeconomic problems and policies",
+    "questionText": "某經濟原有正數的失業人口及就業人口。某月，一批非勞動人口加入勞動人口，其中部分立即就業；一批原就業人士及原失業人士退出勞動人口；另有部分原失業人士找到工作。新加入者多於退出者，新加入者中的失業者比例低於原失業率，而退出者中的原失業者比例高於原失業率。此外，新加入而成為失業人士的數目多於原失業人士中找到工作及退出勞動人口的人數總和。其餘人士狀況不變。下列哪項正確？\nAn economy initially has positive numbers of unemployed and employed people. During a month, a group of previously inactive people enters the labour force, some immediately finding jobs. A group of previously employed and unemployed people leaves the labour force, and some other previously unemployed people find jobs. Entrants outnumber leavers; the unemployed share of entrants is below the original unemployment rate, while the previously unemployed share of leavers is above it. Moreover, entrants becoming unemployed outnumber previously unemployed people who find jobs or leave the labour force combined. Everyone else remains in the same status. Which statement is correct?",
+    "imageUrl": "q25.png",
+    "options": {
+      "A": "失業人口增加，失業率下降。\nUnemployment increases and the unemployment rate falls.",
+      "B": "失業人口增加，失業率上升。\nUnemployment increases and the unemployment rate rises.",
+      "C": "失業人口下降，失業率下降。\nUnemployment falls and the unemployment rate falls.",
+      "D": "失業人口增加，失業率方向不確定。\nUnemployment increases but the change in the unemployment rate is uncertain."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 26,
+    "section": "",
+    "category": "國民收入決定及價格水平/Determination of national income and price level",
+    "questionText": "某開放經濟在每個物價水平原本有一批 $160 的進口成品消費開支。現時住戶將這筆開支中的四分之三改買本地製品，其餘儲蓄。本地製品的銷售收入有五分之二用於進口原料，其餘形成新增本地收入。下一輪住戶將新增本地收入的一半用於消費，其中三分之一用於進口成品。若只計這兩輪，其他總需求組成不變，總需求及總私人消費支出如何變動？\nAt every price level, households in an open economy initially spend $160 on a group of imported finished goods. They now redirect three quarters of this spending to domestic products and save the rest. Two fifths of domestic product receipts pay for imported inputs; the rest becomes additional domestic income. In the next round households spend half that extra domestic income on consumption, one third of which is spent on imported finished goods. Considering these two rounds only, with other aggregate demand components unchanged, how do aggregate demand and total private consumption change?",
+    "imageUrl": "q26.png",
+    "options": {
+      "A": "總需求增加；私人消費支出增加。\nAggregate demand rises; private consumption rises.",
+      "B": "總需求下降；私人消費支出下降。\nAggregate demand falls; private consumption falls.",
+      "C": "總需求增加；私人消費支出下降。\nAggregate demand rises; private consumption falls.",
+      "D": "總需求下降；私人消費支出增加。\nAggregate demand falls; private consumption rises."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 27,
+    "section": "",
+    "category": "國民收入決定及價格水平/Determination of national income and price level",
+    "questionText": "某經濟原處於長期均衡。安裝新設備時，廠商花 $336 百萬，其中七分之三用於進口設備；餘款用於本地生產的設備。廠商同時取消 $153 百萬的其他本地投資，並提早報廢每期可生產 280,000 批的舊設備；安裝期由其他臨時租來的設備替代其全部產能。完成時新設備每期可生產 710,000 批，但其他設備同時永久退役，每期產能為 460,000 批（包括原已報廢的 280,000 批）；臨時租來的設備退還。完成後總需求回復原位。假設安裝期的替代不改變充分就業產出或總支出，且本地設備沒有進口投入，短期總供應（SRAS）曲線向右上斜，其他因素不變。\n(1) 安裝期總需求（AD）曲線右移。\n(2) 安裝期長期總供應（LRAS）曲線右移。\n(3) 完成後長期均衡物價水平低於原來。\n哪些陳述正確？\nAn economy starts in long-run equilibrium. During installation firms spend $336 million, three sevenths on imported equipment and the rest on domestically produced equipment. They cancel $153 million of other domestic investment and retire old equipment with capacity of 280,000 batches per period early; temporary rented equipment fully replaces that capacity during installation. On completion new equipment provides capacity of 710,000 batches per period, but equipment with capacity of 460,000 batches per period is permanently retired (including the 280,000 already retired); temporary rented equipment is returned. Aggregate demand returns to its original position on completion. Assume temporary replacement does not change full-employment output or aggregate expenditure during installation. Domestic equipment contains no imported inputs, and SRAS slopes upwards; other things are equal.\n(1) The aggregate demand (AD) curve shifts right during installation.\n(2) LRAS shifts right during installation.\n(3) The long-run equilibrium price level after completion is below its original level.\nWhich statements are correct?",
+    "imageUrl": "q27.png",
+    "options": {
+      "A": "只有(1)、(2)\n(1) and (2) only",
+      "B": "只有(1)、(3)\n(1) and (3) only",
+      "C": "只有(2)、(3)\n(2) and (3) only",
+      "D": "(1)、(2)及(3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 28,
+    "section": "",
+    "category": "國民收入決定及價格水平/Determination of national income and price level",
+    "questionText": "某經濟原處長期均衡。住戶支出改變，使原物價水平下的本地總產出需求量增加原充分就業產出的五分之一；同時私人投資減少，使該物價下的需求量減少原充分就業產出的十二分之一。新技術投產後，新增產能為原充分就業產出的四分之一，但永久退役產能為其九分之一。短期內設備尚未投產或退役，短期總供應（SRAS）曲線不變且向右上斜；長期總需求（AD）曲線維持新位置並向右下斜。短期及長期均衡物價水平相對原水平如何變動？\nAn economy starts in long-run equilibrium. Changed household spending raises quantity of domestic aggregate output demanded at the initial price level by one fifth of initial full-employment output; lower private investment reduces it at that price level by one twelfth of initial full-employment output. Once new technology operates, new capacity is one quarter of initial full-employment output, but permanently retired capacity is one ninth of it. In the short run neither installation nor retirement has taken effect, and upward-sloping SRAS is unchanged. In the long run the downward-sloping aggregate demand (AD) curve stays at its new position. How do short-run and long-run equilibrium price levels change relative to the original level?",
+    "imageUrl": "q28.png",
+    "options": {
+      "A": "短期：上升；長期：下降\nShort run: rises; long run: falls",
+      "B": "短期：上升；長期：上升\nShort run: rises; long run: rises",
+      "C": "短期：下降；長期：下降\nShort run: falls; long run: falls",
+      "D": "短期：下降；長期：上升\nShort run: falls; long run: rises"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 29,
+    "section": "",
+    "category": "貨幣與銀行/Money and banking",
+    "questionText": "圖中 J、K 為某經濟貨幣市場先後的均衡。貨幣供應曲線垂直，貨幣需求曲線向右下斜。公眾不持有現金；銀行沒有持有超額儲備。J 時貨幣基礎為 $18 百萬；K 時中央銀行售出 $4 百萬政府債券予銀行，沒有其他影響貨幣基礎的交易，法定儲備比率可能改變。下列哪組貨幣供應、貨幣需求與法定儲備比率的變動符合圖中均衡及資料？\nJ and K in the diagram are successive money-market equilibria in an economy. Money supply curves are vertical and money demand curves slope downwards. The public holds no cash and banks hold no excess reserves. At J the monetary base is $18 million; by K the central bank has sold $4 million of government bonds to banks, with no other transactions affecting the monetary base. The required reserve ratio may change. Which combination of changes in money supply, money demand and the required reserve ratio is consistent with the diagram and data?",
+    "imageUrl": "q29.png",
+    "options": {
+      "A": "貨幣供應增加；貨幣需求增加；法定儲備比率上升。\nMoney supply rises; money demand rises; the required reserve ratio rises.",
+      "B": "貨幣供應減少；貨幣需求增加；法定儲備比率下降。\nMoney supply falls; money demand rises; the required reserve ratio falls.",
+      "C": "貨幣供應增加；貨幣需求減少；法定儲備比率下降。\nMoney supply rises; money demand falls; the required reserve ratio falls.",
+      "D": "貨幣供應增加；貨幣需求增加；法定儲備比率下降。\nMoney supply rises; money demand rises; the required reserve ratio falls."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 30,
+    "section": "",
+    "category": "貨幣與銀行/Money and banking",
+    "questionText": "參考告示。結算券有效期內購買力不變。某顧客在週期開始後 29 小時向參與工場預訂兩項服務。預訂後 18 小時才正式訂立兩份合約。甲合約以 17 張券訂價，訂約後 34 小時以券付款。乙合約以 $187 訂價，訂約後 39 小時付款；若券仍有效則可按每張 $11 付款，否則以現金付款。顧客在預訂時已持有足夠的券。\n(1) 甲合約以券作計價單位及延期支付標準，付款時亦以券作交易媒介。\n(2) 乙合約以金錢作計價單位，但券仍可作實際付款的交易媒介。\n(3) 顧客由預訂起持券至甲付款時能儲存購買力，但持至乙付款時不能。\n哪些陳述正確？\nRefer to the notice. Vouchers retain purchasing power while valid. A customer books two services at participating workshops 29 hours after the cycle starts. The two contracts are concluded 18 hours after booking. Contract A fixes the price at 17 vouchers, payable in vouchers 34 hours after contracting. Contract B fixes the price at $187, payable 39 hours after contracting; valid vouchers may be used at $11 each, otherwise cash must be used. The customer already holds enough vouchers when booking.\n(1) Under A vouchers are the unit of account and standard of deferred payment, and the medium of exchange at settlement.\n(2) Under B dollars are the unit of account but vouchers can still be the actual medium of exchange at settlement.\n(3) Holding vouchers from booking until A settles preserves purchasing power, but holding them until B settles does not.\nWhich statements are correct?",
+    "imageUrl": "q30.png",
+    "options": {
+      "A": "只有(1)、(2)\n(1) and (2) only",
+      "B": "只有(1)、(3)\n(1) and (3) only",
+      "C": "只有(2)、(3)\n(2) and (3) only",
+      "D": "(1)、(2)及(3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 31,
+    "section": "",
+    "category": "貨幣與銀行/Money and banking",
+    "questionText": "某虛構經濟的銀行系統資產負債表如下（百萬元）。往來存款及定期存款的法定儲備比率分別為 18% 及 6%。公眾把部分往來存款轉為定期存款，其後把相同金額的三分之一由定期存款提取為現金。銀行沒有其他交易，提款後超額儲備為 $13.6 百萬元。下列哪項為第一步轉為定期存款的金額（準確至一個小數位）？\n\n| 資產 | 百萬元 | 負債 | 百萬元 |\n|---|---:|---|---:|\n| 儲備 | 174 | 往來存款 | 430 |\n| 貸款 | 866 | 定期存款 | 610 |\nThe banking-system balance sheet of a fictional economy is shown below ($ million). Required reserve ratios are 18% on demand deposits and 6% on time deposits. The public transfers some demand deposits into time deposits and then withdraws one third of the same amount from time deposits in cash. No other bank transactions occur. Excess reserves after the withdrawal are $13.6 million. What amount was transferred into time deposits in the first step (to one decimal place)?\n\n| Assets | $ million | Liabilities | $ million |\n|---|---:|---|---:|\n| Reserves | 174 | Demand deposits | 430 |\n| Loans | 866 | Time deposits | 610 |",
+    "imageUrl": "q31.png",
+    "options": {
+      "A": "$56.6 百萬元\n$56.6 million",
+      "B": "$217.5 百萬元\n$217.5 million",
+      "C": "$240.0 百萬元\n$240.0 million",
+      "D": "$773.3 百萬元\n$773.3 million"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 32,
+    "section": "",
+    "category": "貨幣與銀行/Money and banking",
+    "questionText": "某虛構經濟的貨幣供應定義一（M1）包括公眾現金及持牌銀行往來存款；定義二（M2）另包括持牌銀行其他存款；定義三（M3）另包括接受存款公司的存款。某人先從接受存款公司的定期存款轉出一筆款項，其中四分之三存入持牌銀行往來戶口，其餘以現金持有。其後他把該筆新增往來存款的三分之二轉回接受存款公司的定期存款，再用原來提取現金的一半償還持牌銀行貸款。銀行收到的現金成為儲備，其他款項不變。與交易前比較，哪項正確？\nIn a fictional economy, M1 includes currency held by the public and current-account deposits at licensed banks; M2 also includes other deposits at licensed banks; M3 also includes deposits at deposit-taking companies. A person first transfers funds out of a time deposit at a deposit-taking company, placing three quarters in a current account at a licensed bank and retaining the rest as cash. Subsequently two thirds of the newly added current-account deposit is transferred back to a time deposit at the deposit-taking company. Half of the cash originally withdrawn is used to repay a licensed-bank loan. The bank keeps the cash as reserves; all other balances remain unchanged. Compared with before the transactions, which statement is correct?",
+    "imageUrl": "q32.png",
+    "options": {
+      "A": "M1：增加；M3：增加\nM1: rises; M3: rises",
+      "B": "M1：下降；M3：下降\nM1: falls; M3: falls",
+      "C": "M1：增加；M3：下降\nM1: rises; M3: falls",
+      "D": "M1：不變；M3：不變\nM1: unchanged; M3: unchanged"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 33,
+    "section": "",
+    "category": "貨幣與銀行/Money and banking",
+    "questionText": "某銀行系統的存款大於儲備，並有正數的超額儲備。公眾從銀行提取現金並繼續持有，銀行儲備因而下降；其後銀行系統的貸款淨額增加，新增貸款全數存回銀行，沒有再流失現金。中央銀行沒有改變貨幣基礎，但提高法定儲備比率。期末銀行系統仍有正數的超額儲備。下列哪項與上述情況相容？\nA banking system has deposits greater than reserves and positive excess reserves. The public withdraws cash from banks and keeps it, reducing bank reserves. The banking system then increases net loans; all additional loans are redeposited without further cash leakage. The central bank leaves the monetary base unchanged but raises the required reserve ratio. At the end the system still has positive excess reserves. Which statement is compatible with this situation?",
+    "imageUrl": "q33.png",
+    "options": {
+      "A": "實際銀行乘數上升；新最高可能銀行乘數介乎原實際及原最高可能銀行乘數之間。\nThe actual multiplier rises; the new maximum lies between the original actual and maximum multipliers.",
+      "B": "實際銀行乘數上升；新最高可能銀行乘數低於原實際銀行乘數。\nThe actual multiplier rises; the new maximum is below the original actual multiplier.",
+      "C": "實際銀行乘數下降；新最高可能銀行乘數介乎原實際及原最高可能銀行乘數之間。\nThe actual multiplier falls; the new maximum lies between the original actual and maximum multipliers.",
+      "D": "實際銀行乘數下降；新最高可能銀行乘數高於原最高可能銀行乘數。\nThe actual multiplier falls; the new maximum exceeds the original maximum multiplier."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 34,
+    "section": "",
+    "category": "貨幣與銀行/Money and banking",
+    "questionText": "圖中 S、N 及 R 分別是某經濟的貨幣供應、名義產出及實質產出指數，基期均為 J。獨立記錄顯示貨幣流通速度由 J 至 K 不變，由 K 至 L 增加四分之一；由 L 至 M 則下跌，跌幅百分率等於前一段的升幅百分率。根據貨幣數量方程式及圖中資料，哪一段的貨幣供應與名義產出記錄不相容？由 K 至 L 的物價水平又如何變動？\nS, N and R in the figure are the money supply, nominal output and real output indices of an economy, all with base period J. Independent records show that velocity is unchanged from J to K, increases by one quarter from K to L, and falls from L to M by the same percentage as the preceding increase. Using the quantity equation of money and the figure, in which interval are the money supply and nominal output records incompatible? How does the price level change from K to L?",
+    "imageUrl": "q34.png",
+    "options": {
+      "A": "J 至 K；物價水平上升。\nJ to K; the price level rises.",
+      "B": "K 至 L；物價水平下降。\nK to L; the price level falls.",
+      "C": "L 至 M；物價水平下降。\nL to M; the price level falls.",
+      "D": "L 至 M；物價水平上升。\nL to M; the price level rises."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 35,
+    "section": "",
+    "category": "效率、公平和政府的角色/Efficiency, equity and the role of government",
+    "questionText": "某虛構經濟向個人薪金及存款利息（包括留存利息）徵收入息稅，由付款人代扣。新錶帶每條徵收 $48 銷售稅，由零售商負法定繳稅責任；個人出售用過的錶帶獲豁免。開徵銷售稅後，新錶帶的零售價較原價高 $21，其他因素不變。某居民出售自己的舊錶帶，將售款及已扣稅存款利息用於購買新錶帶。\n(1) 銀行代扣留存利息的入息稅，並不令該稅成為間接稅。\n(2) 新錶帶銷售稅的法定納稅人承擔每條稅款的八分之五以上。\n(3) 即使新錶帶用獲豁免的舊錶帶售款購買，新錶帶仍須納銷售稅，且該稅為間接稅。\n哪些陳述正確？\nA fictional economy levies income tax on personal salaries and deposit interest, including retained interest, withheld by the payer. New watch straps attract a $48 per-unit sales tax for which retailers are legally liable; private sales of used straps are exempt. After tax, the retail price of new straps is $21 above its original price, other things equal. A resident sells a used strap and spends the proceeds and after-tax deposit interest on a new strap.\n(1) Bank withholding of income tax on retained interest does not turn it into an indirect tax.\n(2) The legal taxpayer bears more than five eighths of the sales tax per new strap.\n(3) Even if a new strap is bought using exempt used-strap proceeds, the new strap remains subject to sales tax, an indirect tax.\nWhich statements are correct?",
+    "imageUrl": "q35.png",
+    "options": {
+      "A": "只有(1)、(2)\n(1) and (2) only",
+      "B": "只有(1)、(3)\n(1) and (3) only",
+      "C": "只有(2)、(3)\n(2) and (3) only",
+      "D": "(1)、(2)及(3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 36,
+    "section": "",
+    "category": "效率、公平和政府的角色/Efficiency, equity and the role of government",
+    "questionText": "圖中 T 為某虛構經濟住戶每年繳付的定額稅，B 為每年所得轉移支付。甲、乙住戶原收入分別為 $92 千及 $104 千。只計圖中的稅及轉移支付。T 屬 ____；若以除稅及福利轉移後收入佔原收入的比率計算，兩戶比率的差距 ____ 6 個百分點。\nIn the figure T is a fixed annual tax paid by households in a fictional economy, and B is annual transfers received. Households A and B have original incomes of $92 thousand and $104 thousand respectively. Consider only the tax and transfer shown. T is ____; the difference between the households' ratios of post-tax and post-transfer income to original income is ____ 6 percentage points.",
+    "imageUrl": "q36.png",
+    "options": {
+      "A": "累退稅 …… 大於\nregressive ...... greater than",
+      "B": "累退稅 …… 小於\nregressive ...... less than",
+      "C": "比例稅 …… 大於\nproportional ...... greater than",
+      "D": "比例稅 …… 小於\nproportional ...... less than"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 37,
+    "section": "",
+    "category": "宏觀經濟問題和政策/Macroeconomic problems and policies",
+    "questionText": "某廠商原預期下一期收入 $780（其中 $480 按物價水平部分調整，其餘固定），支出 $650（其中 $520 按物價水平部分調整，其餘固定）。實際物價水平較預期高四分之一；收入的可調整部分較預期增加八分之一，支出的可調整部分增加十三分之一。所有交易量不變。\n(1) 廠商的實際名義盈餘較預期高。\n(2) 廠商的實際實質盈餘較預期低。\n(3) 只要收入的可調整部分增加百分率高於支出的可調整部分，實質盈餘便會上升。\n哪些陳述正確？\nA firm expects next-period receipts of $780 ($480 partially indexed to the price level, the rest fixed) and payments of $650 ($520 partially indexed, the rest fixed). The actual price level is a quarter above expectations. The adjustable portion of receipts rises by an eighth relative to expectations, while the adjustable portion of payments rises by a thirteenth. All transaction quantities are unchanged.\n(1) The firm’s actual nominal surplus exceeds expectations.\n(2) The firm’s actual real surplus is below expectations.\n(3) A higher percentage increase in the adjustable portion of receipts than in the adjustable portion of payments is sufficient for real surplus to rise.\nWhich statements are correct?",
+    "imageUrl": "q37.png",
+    "options": {
+      "A": "只有(1)、(2)\n(1) and (2) only",
+      "B": "只有(1)、(3)\n(1) and (3) only",
+      "C": "只有(2)、(3)\n(2) and (3) only",
+      "D": "(1)、(2)及(3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 38,
+    "section": "",
+    "category": "宏觀經濟問題和政策/Macroeconomic problems and policies",
+    "questionText": "某封閉經濟低於充分就業，物價不變。每增加 $140 可支配收入，住戶消費增加 $91。政府除定額入息稅外，另就每增加 $125 國民收入徵收 $25 入息稅；稅率不變。政府削減購買 $76 百萬及定額入息稅 $119 百萬。投資及其他支出不變。均衡總產出會 ____；計及隨國民收入變動的稅收後，政府財政結餘會 ____。\nA closed economy is below full employment, with a fixed price level. For each additional $140 of disposable income, consumption rises by $91. In addition to lump-sum income tax, for each additional $125 of national income the government collects $25 of income tax; the rate remains unchanged. It cuts purchases by $76 million and lump-sum income tax by $119 million. Investment and other expenditure are unchanged. Equilibrium output will ____; after accounting for tax revenue induced by changes in national income, the fiscal balance will ____.",
+    "imageUrl": "q38.png",
+    "options": {
+      "A": "下降 …… 惡化\nfall ...... deteriorate",
+      "B": "上升 …… 改善\nrise ...... improve",
+      "C": "下降 …… 改善\nfall ...... improve",
+      "D": "上升 …… 惡化\nrise ...... deteriorate"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 39,
+    "section": "",
+    "category": "宏觀經濟問題和政策/Macroeconomic problems and policies",
+    "questionText": "某經濟在物價水平固定時，充分就業產出比現有產出多 $240 百萬元，政府原有財政盈餘 $18 百萬元。政府增加購買開支 $76 百萬元，同時削減定額轉移支付 $24 百萬元。住戶每增加 $1 可支配收入會增加 $0.6 消費；政府另按總產出增加額的四分之一收取入息稅。其他支出及稅收不變，且沒有進出口。政策生效後，通縮差距及政府財政結餘如何改變？\nAt a fixed price level, an economy has full-employment output $240 million above current output and an initial fiscal surplus of $18 million. Government purchases rise by $76 million while lump-sum transfers fall by $24 million. For each additional $1 of disposable income, households spend $0.6 on consumption; the government also collects income tax equal to one quarter of any increase in output. Other spending and tax revenue remain unchanged, with no imports or exports. After the policy, what happens to the deflationary gap and the fiscal balance?",
+    "imageUrl": "q39.png",
+    "options": {
+      "A": "通縮差距：收窄；財政結餘：盈餘\nDeflationary gap: narrows; fiscal balance: surplus",
+      "B": "通縮差距：收窄；財政結餘：赤字\nDeflationary gap: narrows; fiscal balance: deficit",
+      "C": "通縮差距：擴闊；財政結餘：盈餘\nDeflationary gap: widens; fiscal balance: surplus",
+      "D": "通縮差距：消失；財政結餘：赤字\nDeflationary gap: disappears; fiscal balance: deficit"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 40,
+    "section": "",
+    "category": "宏觀經濟問題和政策/Macroeconomic problems and policies",
+    "questionText": "某開放經濟原有財政赤字及貿易逆差。政府削減設備採購開支，私人則增加設備投資，兩者均涉及本地及進口設備。在每個物價水平，政府減少購買的本地設備價值等於私人新增進口設備的價值；政府減少購買的進口設備價值高於私人新增本地設備的價值；私人新增本地設備的價值又高於私人新增進口設備的價值。政府稅收減少的金額小於其採購開支減幅。其他開支、出口及進口均不變，所述本地設備價值不含進口投入。下列哪些陳述正確？\n(1) 儘管稅收減少，財政結餘仍改善。\n(2) 儘管私人投資增加，貿易差額仍改善。\n(3) 政府採購開支減幅高於私人投資增幅，但對本地產出的總需求增加。\nAn open economy initially has a fiscal deficit and a trade deficit. The government cuts equipment procurement while private equipment investment increases; both involve domestic and imported equipment. At each price level the value of reduced government purchases of domestic equipment equals that of additional private purchases of imported equipment. The value of reduced government purchases of imported equipment exceeds that of additional private purchases of domestic equipment, which in turn exceeds that of additional private purchases of imported equipment. Government tax revenue falls by less than the cut in procurement spending. All other expenditure, exports and imports are unchanged, and the stated values of domestic equipment contain no imported inputs. Which statements are correct?\n(1) Despite falling tax revenue, the fiscal balance improves.\n(2) Despite rising private investment, the trade balance improves.\n(3) The cut in government procurement exceeds the rise in private investment, but aggregate demand for domestic output rises.",
+    "imageUrl": "q40.png",
+    "options": {
+      "A": "只有(1)\n(1) only",
+      "B": "只有(1)、(2)\n(1) and (2) only",
+      "C": "只有(2)、(3)\n(2) and (3) only",
+      "D": "(1)、(2)及(3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 41,
+    "section": "",
+    "category": "國際貿易和金融/International trade and finance",
+    "questionText": "下表顯示兩個經濟以相同一單位資源可生產的最高產量。假設機會成本不變，沒有運輸費用。兩地按比較優勢貿易，每批出口 13 個拋光碟，交換整數張防潮墊。甲要求每批的淨得益至少 7 張防潮墊；乙要求每批的淨得益至少 11 張防潮墊。若甲可選所有符合兩項條件的交換量，符合條件的整數交換量共有多少個？\n\n| 經濟 | 拋光碟（個） | 防潮墊（張） |\n|---|---:|---:|\n| 甲 | 26 | 34 |\n| 乙 | 39 | 117 |\nThe table shows maximum outputs from the same unit of resources in two economies. Assume constant opportunity costs and no transport costs. They trade according to comparative advantage, exchanging 13 polishing discs per shipment for a whole number of moisture-proof mats. A requires a net gain of at least 7 mats per shipment; B requires a net gain of at least 11 mats per shipment. How many distinct whole-number quantities of mats satisfy both conditions?\n\n| Economy | Polishing discs (units) | Moisture-proof mats (units) |\n|---|---:|---:|\n| A | 26 | 34 |\n| B | 39 | 117 |",
+    "imageUrl": "q41.png",
+    "options": {
+      "A": "4 個\n4 quantities",
+      "B": "5 個\n5 quantities",
+      "C": "6 個\n6 quantities",
+      "D": "16 個\n16 quantities"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 42,
+    "section": "",
+    "category": "國際貿易和金融/International trade and finance",
+    "questionText": "參考圖。某小型開放經濟原先以圖示世界價格出口礦物顏料，不進口顏料。外地分銷商只把世界價格升幅的五分之三轉給本地生產商。世界價格上升 $35，同時政府徵收每批 $36 出口稅，內銷免稅。生產商可自由選擇內銷或出口，其他因素不變。\n(1) 若仍有正數出口量，本地市場價格須為每批 $116。\n(2) 新安排下出口停止，內銷價格由原來 $131 降至 $117。\n(3) 政府所得出口稅收入為正，因為世界價格升幅接近稅款。\n哪些陳述正確？\nRefer to the diagram. A small open economy initially exports mineral pigments at the world price shown, without importing pigments. Overseas distributors pass only three fifths of a world-price increase to local producers. World price rises by $35 while the government levies a $36 per-batch export tax, exempting domestic sales. Producers may freely choose domestic sales or exports, other things equal.\n(1) If positive exports remained, domestic market price would have to be $116 per batch.\n(2) Under the new arrangement exports cease and the domestic price falls from $131 to $117.\n(3) The government earns positive export-tax revenue because the world-price rise is close to the tax.\nWhich statements are correct?",
+    "imageUrl": "q42.png",
+    "options": {
+      "A": "只有(1)、(3)\n(1) and (3) only",
+      "B": "只有(2)、(3)\n(2) and (3) only",
+      "C": "(1)、(2)及(3)\n(1), (2) and (3)",
+      "D": "只有(1)、(2)\n(1) and (2) only"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 43,
+    "section": "",
+    "category": "國際貿易和金融/International trade and finance",
+    "questionText": "下表顯示某經濟的國際收支資料（百萬元）。假設沒有資本帳交易、誤差與遺漏或估值變動。非儲備金融資本流入是流出的七分之十一；兩者總和為 $432 百萬。海外要素收入流入為流出的五分之三。外匯儲備因交易減少 $27 百萬。海外要素收入流出是多少？\n\n| 項目 | 百萬元 |\n|---|---:|\n| 有形貿易差額 | −143 |\n| 無形貿易差額 | 61 |\n| 經常轉移淨值 | −17 |\n| 海外要素收入流入 | X |\n| 海外要素收入流出 | Z |\nThe table shows balance-of-payments data for an economy ($ million). There are no capital-account transactions, errors and omissions or valuation changes. Non-reserve financial capital inflows are eleven sevenths of outflows; their sum is $432 million. Factor income received from abroad is three fifths of factor income paid abroad. Foreign exchange reserves decrease by $27 million through transactions. What is factor income paid abroad?\n\n| Item | $ million |\n|---|---:|\n| Goods balance | −143 |\n| Services balance | 61 |\n| Net current transfers | −17 |\n| Factor income received from abroad | X |\n| Factor income paid abroad | Z |",
+    "imageUrl": "q43.png",
+    "options": {
+      "A": "$24 百萬\n$24 million",
+      "B": "$36 百萬\n$36 million",
+      "C": "$60 百萬\n$60 million",
+      "D": "$480 百萬\n$480 million"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 44,
+    "section": "",
+    "category": "國際貿易和金融/International trade and finance",
+    "questionText": "某出口商以外幣定出固定出口單價及出口量。原本進口零件開支佔總成本的七成，總成本則佔出口收入的八成。現本地貨幣兌該外幣貶值；每單位外幣的本幣價格增加五分之一。合約期內出口及進口的外幣單價和數量不變，但其餘本地成本增加三分之一。以下哪項正確？\nAn exporter fixes export unit prices and quantities in foreign currency. Initially imported components account for seven tenths of total costs, and total costs are four fifths of export revenue. The domestic currency then depreciates: the domestic-currency price of one unit of foreign currency rises by one fifth. Export and import unit prices in foreign currency and quantities remain fixed during the contract, but other domestic costs rise by one third. Which statement is correct?",
+    "imageUrl": "q44.png",
+    "options": {
+      "A": "出口收入增加；利潤下降。\nExport revenue rises; profit falls.",
+      "B": "出口收入下降；利潤增加。\nExport revenue falls; profit rises.",
+      "C": "出口收入增加；利潤維持不變。\nExport revenue rises; profit stays unchanged.",
+      "D": "出口收入增加；利潤增加。\nExport revenue rises; profit rises."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 45,
+    "section": "",
+    "category": "國際貿易和金融/International trade and finance",
+    "questionText": "下表顯示兩期匯率。某地以 R 元為本地貨幣。進口商以 V 元訂立固定單價合約，原合約費用的四分之一已於甲期按甲期匯率鎖定 R 元成本，其餘於乙期支付。出口商以 U 元訂立固定單價合約，全部於乙期收款。合約原定單價不變，忽略鎖定匯率的費用。與全部按甲期匯率結算比較，進口商以 R 元計的平均單位成本（以 3% 為比較界線）____，出口商以 V 元計的單位收入 ____。\n\n| 匯率 | 甲期 | 乙期 |\n|---|---:|---:|\n| 1 U 元兌 R 元 | 8.6 | 9.2 |\n| 1 V 元兌 U 元 | 1.43 | 1.29 |\nThe table gives exchange rates for two periods. R is the domestic currency. An importer fixes the unit price in V; one quarter of the original contractual amount has its R-currency cost locked at the period A exchange rate and the rest is paid in period B. An exporter fixes the unit price in U and receives all proceeds in period B. Contractual unit prices are unchanged; ignore the cost of locking exchange rates. Compared with settling everything at period A rates, the importer’s average unit cost in R (using 3% as the comparison threshold) ____ and the exporter’s unit receipts in V ____ .\n\n| Exchange rate | Period A | Period B |\n|---|---:|---:|\n| 1 U in R | 8.6 | 9.2 |\n| 1 V in U | 1.43 | 1.29 |",
+    "imageUrl": "q45.png",
+    "options": {
+      "A": "下降至少 3% …… 上升\nfalls by at least 3% ...... rises",
+      "B": "下降至少 3% …… 下降\nfalls by at least 3% ...... falls",
+      "C": "下降不足 3% …… 上升\nfalls by less than 3% ...... rises",
+      "D": "下降不足 3% …… 下降\nfalls by less than 3% ...... falls"
+    },
+    "correctAnswer": "C"
+  }
+]

@@ -1,0 +1,1656 @@
+{
+  "subjectCode": "geog",
+  "paperNo": 1,
+  "year": "GEOG-SET-3",
+  "format": "2025",
+  "paperTitleZh": "地理 全新模擬卷 — 卷一",
+  "durationMinutes": 165,
+  "totalMarks": 86,
+  "sectionMarks": {
+    "A": 20,
+    "B": 18,
+    "C": 36,
+    "D": 12
+  },
+  "noticeZh": "非官方模擬練習 · 只供溫習之用",
+  "noticeEn": "Unofficial mock paper · for revision only",
+  "instructionsZh": "甲部每題選一個答案，每題一分。第 1 至 6 題參閱隨卷地形圖。\n除另有指示外，須清楚列出所有運算步驟。數值答案須為準確值或取三位有效數字。\n本卷示意圖未必按比例繪畫。",
+  "instructionsEn": "Select one answer for each question in Section A. Each question carries one mark. Use the accompanying topographic map for Questions 1 to 6.\nUnless otherwise specified, all working must be clearly shown. Unless otherwise specified, numerical answers should be either exact or correct to 3 significant figures.\nThe diagrams in this paper are not necessarily drawn to scale.",
+  "answerRule": "甲部及乙部各題均須作答。丙部選答兩題，丁部選答一題。",
+  "answerRuleEn": "Answer ALL questions in Sections A and B, any TWO questions in Section C and any ONE question in Section D.",
+  "mapSpec": {
+    "figureSpecId": "G3-MAP",
+    "nameZh": "雙弦灣",
+    "nameEn": "Twin Chord Bay",
+    "scale": 20000,
+    "contourInterval": 20,
+    "grid": {
+      "eastMin": 62,
+      "eastMax": 67,
+      "northMin": 81,
+      "northMax": 85
+    },
+    "points": {
+      "P": {
+        "ref": "625832",
+        "height": 40.0,
+        "labelZh": "西徑起點",
+        "labelEn": "West trailhead",
+        "kind": "spot"
+      },
+      "K": {
+        "ref": "635832",
+        "height": 80.0,
+        "labelZh": "轉角 K",
+        "labelEn": "Bend K",
+        "kind": "spot"
+      },
+      "L": {
+        "ref": "635838",
+        "height": 80.0,
+        "labelZh": "轉角 L",
+        "labelEn": "Bend L",
+        "kind": "spot"
+      },
+      "T": {
+        "ref": "640838",
+        "height": 120.0,
+        "labelZh": "脊頂測站",
+        "labelEn": "Crest station",
+        "kind": "trig"
+      },
+      "U": {
+        "ref": "630842",
+        "height": 60.0,
+        "labelZh": "西標柱",
+        "labelEn": "West post",
+        "kind": "spot"
+      },
+      "V": {
+        "ref": "650842",
+        "height": 60.0,
+        "labelZh": "東標柱",
+        "labelEn": "East post",
+        "kind": "spot"
+      },
+      "H": {
+        "ref": "640842",
+        "height": 120.0,
+        "labelZh": "脊頂高程點",
+        "labelEn": "Crest spot height",
+        "kind": "spot"
+      },
+      "F": {
+        "ref": "652835",
+        "height": 52.0,
+        "labelZh": "觀測點",
+        "labelEn": "Observation point",
+        "kind": "spot"
+      },
+      "M": {
+        "ref": "660841",
+        "height": 20.0,
+        "labelZh": "風車塔",
+        "labelEn": "Windmill tower",
+        "kind": "tower"
+      },
+      "J": {
+        "ref": "658827",
+        "height": 28.0,
+        "labelZh": "界標",
+        "labelEn": "Boundary marker",
+        "kind": "marker"
+      },
+      "D": {
+        "ref": "645818",
+        "height": 80.0,
+        "labelZh": "出發點",
+        "labelEn": "Start",
+        "kind": "spot"
+      },
+      "S": {
+        "ref": "662828",
+        "height": 12.0,
+        "labelZh": "貨倉",
+        "labelEn": "Depot",
+        "kind": "depot"
+      },
+      "stake655": {
+        "ref": "655814",
+        "height": 40.0,
+        "labelZh": "樣帶定位點",
+        "labelEn": "Transect construction point",
+        "kind": "constructionOnly"
+      },
+      "sample641": {
+        "ref": "641814",
+        "height": 112.0,
+        "labelZh": "樣帶定位點",
+        "labelEn": "Transect construction point",
+        "kind": "constructionOnly"
+      }
+    },
+    "routes": {
+      "R1": {
+        "via": [
+          "K",
+          "L",
+          "T"
+        ],
+        "descZh": "北折徑 K 至 T",
+        "descEn": "North-bend trail, K to T"
+      },
+      "R0": {
+        "via": [
+          "P",
+          "K",
+          "L",
+          "T"
+        ],
+        "descZh": "西徑全段",
+        "descEn": "Entire west trail"
+      }
+    },
+    "areas": {
+      "O": {
+        "descZh": "果園",
+        "descEn": "Orchard",
+        "polygon": [
+          "624811",
+          "632811",
+          "632816",
+          "624816"
+        ]
+      },
+      "G": {
+        "descZh": "牧場",
+        "descEn": "Pasture",
+        "polygon": [
+          "632811",
+          "643811",
+          "643816",
+          "632816"
+        ]
+      },
+      "W": {
+        "descZh": "林地",
+        "descEn": "Woodland",
+        "polygon": [
+          "643811",
+          "651811",
+          "651816",
+          "643816"
+        ]
+      },
+      "E": {
+        "descZh": "草地",
+        "descEn": "Grassland",
+        "polygon": [
+          "651811",
+          "662811",
+          "662816",
+          "651816"
+        ]
+      },
+      "B": {
+        "descZh": "魚塘",
+        "descEn": "Fish pond",
+        "polygon": [
+          "660829",
+          "663829",
+          "663831",
+          "660831"
+        ]
+      }
+    },
+    "coastline": [
+      "665810",
+      "665818",
+      "663822",
+      "665826",
+      "665850"
+    ],
+    "seaSide": "east",
+    "contours": [
+      {
+        "height": 20,
+        "index": false,
+        "coordinates": [
+          [
+            62.0,
+            81.0
+          ],
+          [
+            62.0,
+            81.8
+          ],
+          [
+            61.8,
+            82.2
+          ],
+          [
+            62.0,
+            82.6
+          ],
+          [
+            62.0,
+            85.0
+          ]
+        ]
+      },
+      {
+        "height": 40,
+        "index": false,
+        "coordinates": [
+          [
+            62.5,
+            81.0
+          ],
+          [
+            62.5,
+            81.8
+          ],
+          [
+            62.3,
+            82.2
+          ],
+          [
+            62.5,
+            82.6
+          ],
+          [
+            62.5,
+            85.0
+          ]
+        ]
+      },
+      {
+        "height": 60,
+        "index": false,
+        "coordinates": [
+          [
+            63.0,
+            81.0
+          ],
+          [
+            63.0,
+            81.8
+          ],
+          [
+            62.8,
+            82.2
+          ],
+          [
+            63.0,
+            82.6
+          ],
+          [
+            63.0,
+            85.0
+          ]
+        ]
+      },
+      {
+        "height": 80,
+        "index": false,
+        "coordinates": [
+          [
+            63.5,
+            81.0
+          ],
+          [
+            63.5,
+            81.8
+          ],
+          [
+            63.3,
+            82.2
+          ],
+          [
+            63.5,
+            82.6
+          ],
+          [
+            63.5,
+            85.0
+          ]
+        ]
+      },
+      {
+        "height": 100,
+        "index": true,
+        "coordinates": [
+          [
+            63.75,
+            81.0
+          ],
+          [
+            63.75,
+            81.8
+          ],
+          [
+            63.55,
+            82.2
+          ],
+          [
+            63.75,
+            82.6
+          ],
+          [
+            63.75,
+            85.0
+          ]
+        ]
+      },
+      {
+        "height": 100,
+        "index": true,
+        "coordinates": [
+          [
+            64.25,
+            81.0
+          ],
+          [
+            64.25,
+            81.8
+          ],
+          [
+            64.05,
+            82.2
+          ],
+          [
+            64.25,
+            82.6
+          ],
+          [
+            64.25,
+            85.0
+          ]
+        ]
+      },
+      {
+        "height": 80,
+        "index": false,
+        "coordinates": [
+          [
+            64.5,
+            81.0
+          ],
+          [
+            64.5,
+            81.8
+          ],
+          [
+            64.3,
+            82.2
+          ],
+          [
+            64.5,
+            82.6
+          ],
+          [
+            64.5,
+            85.0
+          ]
+        ]
+      },
+      {
+        "height": 60,
+        "index": false,
+        "coordinates": [
+          [
+            65.0,
+            81.0
+          ],
+          [
+            65.0,
+            81.8
+          ],
+          [
+            64.8,
+            82.2
+          ],
+          [
+            65.0,
+            82.6
+          ],
+          [
+            65.0,
+            85.0
+          ]
+        ]
+      },
+      {
+        "height": 40,
+        "index": false,
+        "coordinates": [
+          [
+            65.5,
+            81.0
+          ],
+          [
+            65.5,
+            81.8
+          ],
+          [
+            65.3,
+            82.2
+          ],
+          [
+            65.5,
+            82.6
+          ],
+          [
+            65.5,
+            85.0
+          ]
+        ]
+      },
+      {
+        "height": 20,
+        "index": false,
+        "coordinates": [
+          [
+            66.0,
+            81.0
+          ],
+          [
+            66.0,
+            81.8
+          ],
+          [
+            65.8,
+            82.2
+          ],
+          [
+            66.0,
+            82.6
+          ],
+          [
+            66.0,
+            85.0
+          ]
+        ]
+      }
+    ],
+    "roads": [
+      {
+        "labelZh": "環路南段",
+        "labelEn": "South road",
+        "via": [
+          "645818",
+          "650818",
+          "658818"
+        ]
+      },
+      {
+        "labelZh": "西橋道",
+        "labelEn": "West bridge road",
+        "via": [
+          "650818",
+          "650822",
+          "650828"
+        ]
+      },
+      {
+        "labelZh": "東橋道",
+        "labelEn": "East bridge road",
+        "via": [
+          "658818",
+          "658822",
+          "658828"
+        ]
+      },
+      {
+        "labelZh": "貨倉道",
+        "labelEn": "Depot road",
+        "via": [
+          "650828",
+          "658828",
+          "662828"
+        ]
+      }
+    ],
+    "bridges": {
+      "W": "650822",
+      "E": "658822"
+    },
+    "buildings": {
+      "old": [
+        "623829",
+        "625828",
+        "627829",
+        "629828",
+        "631833",
+        "633834"
+      ],
+      "added": [
+        "624827",
+        "628833",
+        "630834",
+        "632835",
+        "634834",
+        "636835"
+      ]
+    },
+    "streams": [
+      {
+        "labelZh": "弦溪",
+        "labelEn": "Chord Brook",
+        "via": [
+          "640822",
+          "645822",
+          "650822",
+          "658822",
+          "663822"
+        ]
+      },
+      {
+        "labelZh": "北支流",
+        "labelEn": "North tributary",
+        "via": [
+          "643826",
+          "646825",
+          "650822"
+        ]
+      }
+    ],
+    "legend": {
+      "old": [
+        "早期房屋",
+        "Earlier house",
+        "solid black square"
+      ],
+      "added": [
+        "其後增建的房屋",
+        "House added later",
+        "hollow square"
+      ],
+      "other": [
+        "其他空地",
+        "Other open land",
+        "white"
+      ],
+      "orchard": "regular dots",
+      "pasture": "short horizontal dashes",
+      "woodland": "tree symbols",
+      "grassland": "paired fine strokes",
+      "pond": "blue polygon"
+    },
+    "scaleBar": {
+      "value": 1,
+      "unit": "km",
+      "gridSquares": 1
+    },
+    "terrain": {
+      "description": "格網座標以 100 米為一單位。每一北行位置，把基準剖面平移下列東移量，按相鄰節點作線性內插。海岸以東為海。等高線按格網邊界裁切。",
+      "eastProfile": [
+        [
+          618,
+          12
+        ],
+        [
+          620,
+          20
+        ],
+        [
+          625,
+          40
+        ],
+        [
+          630,
+          60
+        ],
+        [
+          635,
+          80
+        ],
+        [
+          640,
+          120
+        ],
+        [
+          645,
+          80
+        ],
+        [
+          650,
+          60
+        ],
+        [
+          655,
+          40
+        ],
+        [
+          660,
+          20
+        ],
+        [
+          665,
+          0
+        ],
+        [
+          672,
+          -28
+        ]
+      ],
+      "eastShiftByNorth": [
+        [
+          810,
+          0
+        ],
+        [
+          818,
+          0
+        ],
+        [
+          822,
+          -2
+        ],
+        [
+          826,
+          0
+        ],
+        [
+          850,
+          0
+        ]
+      ]
+    },
+    "imageDescription": "【構圖】北在上，東行線 62–67、北行線 81–85，每格邊長 5 cm。東面為海，弦溪向東入海。圖外列雙語圖例、北箭嘴及一格長的比例尺條。【數據】按本物件繪製所有折線、多邊形、點、房屋及地形。20 m 等高距，100 m 線加粗及標高；山脊最高處以 T、H 標示 120 m。點位座標取符號中心。【標示】標 W、E 兩橋及道路轉角；道路沒有其他出口。標 P、K、L、T、U、V、H、F、M、J、D、S 及高程。沿北行 81.4 標各樣帶起點白色短刻度；不用字母標出樣方位置。果園、牧場、林地、草地、魚塘用相異圖紋。房屋按兩期用實心及空心方塊表示。圖例區與主圖分開，禁止在圖內另印圖號。 constructionOnly 為定位數據，不另畫符號或文字。格網按公里標示；縱橫比為 1:1。普通高程點與地物共址時，把地物符號放在點旁。 海岸線以東填淡藍色，河流繪為藍線，兩橋以橋符號跨河，西徑畫虛線。河流、道路及地物使用其雙語標籤。房屋圖例只指住宅，貨倉另設符號。",
+    "transectStakes": [
+      "636814",
+      "648814",
+      "655814",
+      "661814"
+    ]
+  },
+  "figureSpecs": [
+    {
+      "figureSpecId": "G3-P1Q2-mc",
+      "kind": "fieldsketch",
+      "titleZh": "圖 2　觀測點 F 的視野",
+      "titleEn": "Figure 2. View from F",
+      "imageDescription": "【構圖】窄幅線描，中央豎刻線穿過 M 風車塔的中軸，塔在低地，後方為海面；左下方標 F 為觀測點。中央刻線代表視野中線，無羅盤刻度。【數據】F 與 M 的位置取自地形圖。【標示】F、M；不畫轉向箭嘴。"
+    },
+    {
+      "figureSpecId": "G3-P1Q6-mc",
+      "kind": "diagram",
+      "titleZh": "圖 6　樣帶記錄",
+      "titleEn": "Figure 6. Transect record",
+      "imageDescription": "【構圖】從起點 0 向行進方向繪水平距離軸，三個獨立的樣方符號置於軸上方；樣方之間留白。【數據】距起點 200、800、1400 m 依次為草地、林地、牧場。刻度等距，單位 m。【標示】只用數字、m 及地形圖的三種圖紋，圖外另列中英圖例。"
+    },
+    {
+      "figureSpecId": "G3-P1Q7-mc",
+      "kind": "cross-section",
+      "titleZh": "圖 7　斷層兩側的岩層",
+      "titleEn": "Figure 7. Rock layers across a fault",
+      "imageDescription": "【構圖】正西至正東的垂直剖面，同一薄灰層被一條向東傾斜的斷層切開。地表水平，灰層兩段均水平；無移動箭嘴。【數據】剖面地表海拔 160 m。灰層中線在斷層西側海拔 96 m、東側 72 m；斷層面自地表向東下傾 60°。【標示】W、E，兩端各設同一海拔軸（m），以不同紋理區分灰層與圍岩；灰層頂底與斷層面精確相交。"
+    },
+    {
+      "figureSpecId": "G3-P1Q9-mc",
+      "kind": "graph",
+      "titleZh": "圖 9　兩條支流的流量",
+      "titleEn": "Figure 9. Discharge of two tributaries",
+      "imageDescription": "【構圖】同軸折線，實線 P、虛線 Q，逐時標點。【數據】t（h）=0,1,2,3,4,5,6；P（m³/s）=4,10,18,12,6,4,4；Q（m³/s）=4,4,8,14,16,8,4。兩軸從零起，縱軸刻度 2，標 0 至 20。【標示】t (h)、Qᵥ (m³/s)、P、Q。"
+    },
+    {
+      "figureSpecId": "G3-P1Q10-mc",
+      "kind": "diagram",
+      "titleZh": "圖 10　分洪區的入流與出流",
+      "titleEn": "Figure 10. Inflow and outflow at a flood storage basin",
+      "imageDescription": "【構圖】單一河道，上游 U、分流閘 G、下游匯流點 D；離線蓄洪區由 G 入水，經另一出口在 D 回流，主河道亦通往 D。【數據】圖上以兩欄 X、Y 表示相連的兩個 1 h 時段。U：70、40；G 入蓄洪區：22、0；蓄洪區出口：0、12，單位 m³/s，各時段內均保持不變。【標示】U、G、D、X、Y、m³/s；用箭嘴區分流向，不寫 D 的流量。"
+    },
+    {
+      "figureSpecId": "G3-P1Q13-mc",
+      "kind": "table",
+      "titleZh": "表 13　兩個固定區域的人口",
+      "titleEn": "Table 13. Population of two fixed areas",
+      "tableData": {
+        "columnsZh": [
+          "區域",
+          "期初人口",
+          "期末人口"
+        ],
+        "columnsEn": [
+          "Area",
+          "Population at start",
+          "Population at end"
+        ],
+        "rows": [
+          {
+            "cellsZh": [
+              "舊市界內",
+              "72000",
+              "73800"
+            ],
+            "cellsEn": [
+              "Within old city boundary",
+              "72000",
+              "73800"
+            ]
+          },
+          {
+            "cellsZh": [
+              "併入地帶",
+              "9000",
+              "10800"
+            ],
+            "cellsEn": [
+              "Annexed belt",
+              "9000",
+              "10800"
+            ]
+          }
+        ]
+      },
+      "imageDescription": "【構圖】三欄人口表，表頭分別為區域、期初人口、期末人口；欄名和區域名稱按 tableData 並列中英文字，人口以人為單位。【數據】舊市界內一列依次為 72000、73800；併入地帶一列依次為 9000、10800。【標示】數字在同一欄內右對齊；表題由卷面列出，表內不列計算結果。"
+    },
+    {
+      "figureSpecId": "G3-P1Q15-mc",
+      "kind": "sketchmap",
+      "titleZh": "圖 15　三個糧食供應區",
+      "titleEn": "Figure 15. Three food supply zones",
+      "imageDescription": "【構圖】三個毗連區域 K、L、M；K—L—M 有雙向道路，K 與 M 之間沒有直路。【數據】區內寫當日可供應量／當日需求量（t）：K 46/30、L 18/24、M 12/20。路段旁寫每日雙向合計運量上限（t）：K—L 14，L—M 6。【標示】K、L、M，圖例以雙語說明兩類數值；不標運輸方案。"
+    },
+    {
+      "figureSpecId": "G3-P1Q17-mc",
+      "kind": "diagram",
+      "titleZh": "圖 17　林隙中的幼苗試驗",
+      "titleEn": "Figure 17. Seedling trial in a canopy gap",
+      "imageDescription": "【構圖】同一林隙中畫兩個相鄰苗床 A、B；A 上方空曠，B 上方裝透雨遮光網。每床相同幼苗圖示，圖示數目不代表樣本數。【數據】林隙萌生種每床 30 株；A、B 的光量相對林冠上方分別為 68%、14%，六週後存活分別為 24、12 株。【標示】A、B、%、數值、雙語圖例；不畫原因箭嘴。"
+    },
+    {
+      "figureSpecId": "G3-P1Q20-mc",
+      "kind": "graph",
+      "titleZh": "圖 20　兩個冰雪地表的輻射",
+      "titleEn": "Figure 20. Radiation over two snow and ice surfaces",
+      "imageDescription": "【構圖】在兩個地表 P、Q 各畫一對直柱，分別表示入射及反射短波輻射，同一縱軸由 0 至 500 W/m²，每格 50。【數據】P 入射 400、反射 240；Q 入射 300、反射 90。柱頂印精確數字。【標示】P、Q、W/m²，以實心／斜紋配雙語圖例，無吸收量柱。"
+    }
+  ],
+  "mc": [
+    {
+      "questionNumber": 1,
+      "topicCode": "MAP",
+      "categoryZh": "地圖技能",
+      "categoryEn": "Map Skills",
+      "questionTextZh": "雙弦灣的西橋 W 暫停通行。一輛貨車從 D（格網座標 645818）沿道路前往貨倉 S。貨車經過仍然開放的橋後，首次轉彎的位置在哪個格網方格內？",
+      "questionTextEn": "West Bridge W in Twin Chord Bay is closed. A lorry travels by road from D (grid reference 645818) to depot S. In which grid square does it first turn after crossing the open bridge?",
+      "options": {
+        "A": "6481",
+        "B": "6581",
+        "C": "6582",
+        "D": "6682"
+      },
+      "optionsEn": {
+        "A": "6481",
+        "B": "6581",
+        "C": "6582",
+        "D": "6682"
+      },
+      "answer": "C",
+      "mcType": "map",
+      "sharedStemId": "G3-Map",
+      "figureRefs": [
+        "G3-MAP"
+      ],
+      "usesMap": true,
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "reference": "2018 P1 Q1 — 劃定方格 → 查符號 → 找缺少的設施",
+        "referenceSkeleton": "劃定方格 → 查符號 → 找缺少的設施",
+        "skeleton": "剔除封橋 → 沿東橋道追蹤 → 定位橋後轉角 → 讀方格",
+        "skeleton-differs": "原題在指定方格內查找缺少的設施；本題須剔除封閉道路，沿仍可通行的路線定位轉角，再讀出該處方格。",
+        "difficultyRationale": "須先排除已封的過河路線，再把轉角而非起終點換成四位方格號。",
+        "reasoning": "貨車從南面的道路經 E 向北，再於 658828 轉向東。該點在東行線 65 與北行線 82 的東北方，屬方格 6582。",
+        "note": "A 取出發方格；B 取上橋前的路口；D 取貨倉方格。",
+        "setting": "雙弦灣封橋運貨",
+        "blueprintReference": "2018 P1 Q1 — 劃定方格 → 查符號 → 找缺少的設施",
+        "blueprintDifference": "須追蹤封橋後仍接通的道路並定位轉角。"
+      }
+    },
+    {
+      "questionNumber": 2,
+      "topicCode": "MAP",
+      "categoryZh": "地圖技能",
+      "categoryEn": "Map Skills",
+      "questionTextZh": "在 F（格網座標 652835）所見的景物如圖 2。測線從 F 出發，其方向由視野中線順時針轉 90°。這條測線的方位角最接近哪個數值？",
+      "questionTextEn": "Figure 2 shows the view from F (grid reference 652835). A survey line starts at F, 90° clockwise from the centre of the view. Which bearing is closest to that of the survey line?",
+      "options": {
+        "A": "053°",
+        "B": "143°",
+        "C": "233°",
+        "D": "323°"
+      },
+      "optionsEn": {
+        "A": "053°",
+        "B": "143°",
+        "C": "233°",
+        "D": "323°"
+      },
+      "answer": "B",
+      "mcType": "map",
+      "sharedStemId": "G3-Map",
+      "figureRefs": [
+        "G3-MAP",
+        "G3-P1Q2-mc"
+      ],
+      "usesMap": true,
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "reference": "2018 P1 Q2 — 把觀景位置與地物配對 → 讀觀景方向",
+        "referenceSkeleton": "把觀景位置與地物配對 → 讀觀景方向",
+        "skeleton": "對準視野中線 → 由格網求觀景方位 → 順時針旋轉",
+        "skeleton-differs": "原題由地物配對讀出觀景方向；本題還須由視野中線順時針轉向，求出測線的方位角。",
+        "difficultyRationale": "須把視野中線對準地圖地物，再按指定旋轉方向處理方位角。",
+        "reasoning": "F 至 M 向東 800 m、向北 600 m，方位角為 53.13°。順時針轉 90° 得 143.13°，與 F 至 J 的方向一致。",
+        "note": "A 忽略轉向；C 取反方位；D 逆時針轉。",
+        "setting": "風車塔旁的垂直測線",
+        "blueprintReference": "2018 P1 Q2 — 把觀景位置與地物配對 → 讀觀景方向",
+        "blueprintDifference": "讀取視野中線後還要轉向另一條測線。",
+        "mapCalc": {
+          "type": "bearing",
+          "from": "F",
+          "to": "J",
+          "answer": "143°"
+        },
+        "run": "atan2(800,600) + 90° = 143.130° = atan2(600,-800), expressed clockwise from north."
+      }
+    },
+    {
+      "questionNumber": 3,
+      "topicCode": "MAP",
+      "categoryZh": "地圖技能",
+      "categoryEn": "Map Skills",
+      "questionTextZh": "一名步行者由 P（格網座標 625832）沿小徑經 K、L 前往 T。他從首次轉向正北的一刻起量度至 T。所量路段的平均坡度最接近哪一項？",
+      "questionTextEn": "A walker follows the trail from P (grid reference 625832) through K and L to T. Measurement starts at the first turn to due north and ends at T. Which value is closest to the average gradient of the measured section?",
+      "options": {
+        "A": "1:13",
+        "B": "1:20",
+        "C": "1:53",
+        "D": "1:28"
+      },
+      "optionsEn": {
+        "A": "1:13",
+        "B": "1:20",
+        "C": "1:53",
+        "D": "1:28"
+      },
+      "answer": "D",
+      "mcType": "map",
+      "sharedStemId": "G3-Map",
+      "figureRefs": [
+        "G3-MAP"
+      ],
+      "usesMap": true,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "reference": "2018 P1 Q3 — 沿指定道路量距 → 由兩端高差計全段坡度",
+        "referenceSkeleton": "沿指定道路量距 → 由兩端高差計全段坡度",
+        "skeleton": "找第一次北折 → 截取餘下折線 → 累計平距 → 配對端點高差",
+        "skeleton-differs": "原題沿指定道路量度全段坡度；本題先找出小徑首次北折的位置，再以該處至終點的路長和高差計算。",
+        "difficultyRationale": "須從方向變化定出量度起點，並保留不升高的路段。",
+        "reasoning": "由 K 起計，KL 長 600 m、LT 長 500 m，高差為 120 − 80 = 40 m。平均坡度為 1:(1100 ÷ 40)，把 27.5 四捨五入得 1:28。",
+        "note": "A 漏計水平路段；B 用起終點直線距離；C 套用全徑長度及局部高差。",
+        "setting": "西徑分段量度",
+        "blueprintReference": "2018 P1 Q3 — 沿指定道路量距 → 由兩端高差計全段坡度",
+        "blueprintDifference": "須先從行進方向找出子路段的真正起點。",
+        "mapCalc": {
+          "type": "routeGradient",
+          "from": "K",
+          "to": "T",
+          "route": "R1",
+          "answer": "1:28"
+        }
+      }
+    },
+    {
+      "questionNumber": 4,
+      "topicCode": "MAP",
+      "categoryZh": "地圖技能",
+      "categoryEn": "Map Skills",
+      "questionTextZh": "U（格網座標 630842）與 V（650842）各豎起一支垂直標桿。兩桿頂之間的視線只受地形影響。以下哪些陳述正確？\n(1) 兩桿各高 50 m 時，山脊會阻擋視線。\n(2) 兩桿原高 30 m，只把 U 桿加高至 60 m，兩桿頂便可互見。\n(3) 兩桿各高 70 m 時，兩桿頂可以互見。\n(4) 兩桿各高 70 m 時，把其中一桿降低 60 m，視線仍可越過山脊。",
+      "questionTextEn": "Vertical poles stand at U (grid reference 630842) and V (650842). Only the terrain can obstruct the line joining their tips. Which of the following statements are correct?\n(1) With two 50 m poles, the ridge obstructs the view.\n(2) Starting with two 30 m poles, raising only the pole at U to 60 m gives intervisibility.\n(3) With two 70 m poles, the tips are intervisible.\n(4) With two 70 m poles, lowering one by 60 m still gives clearance over the ridge.",
+      "options": {
+        "A": "只有(1)及(3)",
+        "B": "只有(1)、(2)及(3)",
+        "C": "只有(2)及(4)",
+        "D": "只有(1)、(3)及(4)"
+      },
+      "optionsEn": {
+        "A": "(1) and (3) only",
+        "B": "(1), (2) and (3) only",
+        "C": "(2) and (4) only",
+        "D": "(1), (3) and (4) only"
+      },
+      "answer": "A",
+      "mcType": "statements",
+      "sharedStemId": "G3-Map",
+      "figureRefs": [
+        "G3-MAP"
+      ],
+      "usesMap": true,
+      "difficultyGrade": 5,
+      "difficultyScore": 5,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "reference": "2018 P1 Q4 — 逐一連接觀測點與三個地點 → 檢查地形遮擋",
+        "referenceSkeleton": "逐一連接觀測點與三個地點 → 檢查地形遮擋",
+        "skeleton": "固定剖面 → 改變桿高 → 內插脊頂視線 → 判別互見",
+        "skeleton-differs": "原題逐一判斷不同地點的視線有否被地形遮擋；本題固定兩個地點，改變標桿高度，比較視線與脊頂的海拔。",
+        "difficultyRationale": "須用兩端桿頂海拔內插山脊位置的視線高度，並重驗不對稱的改動。",
+        "reasoning": "U、V 地面均為 60 m，中點 H 為 120 m。四種情況在 H 的視線海拔依次為 110、105、130、100 m；只有第三種高於脊頂，故陳述 (1)、(3) 成立。",
+        "note": "B 把單端增高全數加在中點；C 同時倒轉兩項互見判斷；D 忽略單端降低對中點的影響。",
+        "setting": "同一山脊兩端標桿",
+        "blueprintReference": "2018 P1 Q4 — 逐一連接觀測點與三個地點 → 檢查地形遮擋",
+        "blueprintDifference": "改變兩端標誌高度，比較同一剖面的不同視線。",
+        "run": "Sightline at midpoint = 60 + (height of pole U + height of pole V)/2. Compare with 120 m at H: 110, 105, 130 and 100 m. Straight profile sections on either side of H have no higher obstruction."
+      }
+    },
+    {
+      "questionNumber": 5,
+      "topicCode": "MAP",
+      "categoryZh": "地圖技能",
+      "categoryEn": "Map Skills",
+      "questionTextZh": "參閱地形圖西部的房屋符號。以北行線 83 為界，只計房屋圖例所示的住宅。以下哪些陳述正確？\n(1) 早期房屋以界線以南的數目較多。\n(2) 增建完成後，界線以北佔全部房屋的一半以上。\n(3) 南面的房屋佔比下降，是由於南面的房屋數目減少。\n(4) 增建期間，北面每增加一間房屋，南面也增加一間。",
+      "questionTextEn": "Refer to the house symbols in the western part of the map. Use northing 83 as the dividing line and count only dwellings shown by the house symbols. Which of the following statements are correct?\n(1) More of the earlier houses stood south of the line than north of it.\n(2) After construction, more than half of all houses stand north of the line.\n(3) The southern share fell because the number of houses in the south fell.\n(4) During construction, one house was added in the south for each one added in the north.",
+      "options": {
+        "A": "只有(1)及(3)",
+        "B": "只有(2)、(3)及(4)",
+        "C": "只有(1)及(2)",
+        "D": "只有(1)、(2)及(4)"
+      },
+      "optionsEn": {
+        "A": "(1) and (3) only",
+        "B": "(2), (3) and (4) only",
+        "C": "(1) and (2) only",
+        "D": "(1), (2) and (4) only"
+      },
+      "answer": "C",
+      "mcType": "statements",
+      "sharedStemId": "G3-Map",
+      "figureRefs": [
+        "G3-MAP"
+      ],
+      "usesMap": true,
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "reference": "2018 P1 Q7 — 圈定聚落 → 判讀形態與所處地表",
+        "referenceSkeleton": "圈定聚落 → 判讀形態與所處地表",
+        "skeleton": "以界線分組 → 將新增數加入原有存量 → 區分數量與比例",
+        "skeleton-differs": "比較兩期相同空間單位內的存量和佔比。",
+        "difficultyRationale": "須分開增量和累計存量，再判斷房屋數目與佔比可否朝相反方向改變。",
+        "reasoning": "北面由 2 間增至 7 間，南面由 4 間增至 5 間。北面最終佔 7/12；南面房屋增加，但其佔比由 4/6 降至 5/12。",
+        "note": "A 把佔比下降等同房屋減少；B 忽略早期基數；D 把兩邊均有增建當作增幅相同。",
+        "setting": "雙弦灣兩期住宅",
+        "run": "Earlier N:S = 2:4. Additions N:S = 5:1. Final N:S = 7:5."
+      }
+    },
+    {
+      "questionNumber": 6,
+      "topicCode": "MAP",
+      "categoryZh": "地圖技能",
+      "categoryEn": "Map Skills",
+      "questionTextZh": "沿北行位置 81.4 有四支樣帶起點樁。學生從其中一支向西走，在圖 6 所示距離記錄土地利用。哪個格網座標是他們的起點？",
+      "questionTextEn": "Four possible starting stakes lie on northing 81.4. Students walked west from one stake and recorded land use at the distances shown in Figure 6. Which grid reference marks their start?",
+      "options": {
+        "A": "655814",
+        "B": "648814",
+        "C": "636814",
+        "D": "661814"
+      },
+      "optionsEn": {
+        "A": "655814",
+        "B": "648814",
+        "C": "636814",
+        "D": "661814"
+      },
+      "answer": "A",
+      "mcType": "map",
+      "sharedStemId": "G3-Map",
+      "figureRefs": [
+        "G3-MAP",
+        "G3-P1Q6-mc"
+      ],
+      "usesMap": true,
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "reference": "2018 P1 Q8 — 對照指定樣帶與地圖 → 找錯置標籤",
+        "referenceSkeleton": "對照指定樣帶與地圖 → 找錯置標籤",
+        "skeleton": "讀三個偏距及圖紋 → 逆向配準 → 選唯一起點",
+        "skeleton-differs": "以疏落的樣點反定未知起樁，而非找出一個錯誤標籤。",
+        "difficultyRationale": "須由三次定距記錄反推可產生整個次序的起點。",
+        "reasoning": "由 655814 向西，三點東行位置為 65.3、64.7、64.1，依次為草地、林地、牧場。由 661814 出發首點也在草地，但第二點仍在草地。",
+        "note": "B 首點在林地；C 首點在牧場；D 只符合首個樣方。",
+        "setting": "三個樣方反推樣帶起樁",
+        "run": "65.5 − [0.2,0.8,1.4] km = [65.3,64.7,64.1] km.",
+        "mapCalc": {
+          "type": "distance",
+          "from": "stake655",
+          "to": "sample641",
+          "answer": "1400 m"
+        }
+      }
+    },
+    {
+      "questionNumber": 7,
+      "topicCode": "OR",
+      "categoryZh": "機會與風險",
+      "categoryEn": "Opportunities and Risks",
+      "questionTextZh": "圖 7 顯示某地一層原本水平且連續的薄灰層。斷層只有沿傾斜方向的位移。若把東側岩塊移回斷裂前的相對位置，應沿斷層面向哪個方向移動？ （資料來源：虛構數據，只供練習）",
+      "questionTextEn": "Figure 7 shows a formerly continuous horizontal ash bed. Motion was entirely along the dip of the fault. In which direction along the fault should the eastern block be moved to restore its original relative position? (Source: fictional data for practice only.)",
+      "options": {
+        "A": "向西方下降",
+        "B": "向東下方",
+        "C": "向東上方",
+        "D": "向西上方"
+      },
+      "optionsEn": {
+        "A": "Downwards towards the western side",
+        "B": "Down towards the east",
+        "C": "Up towards the east",
+        "D": "Up towards the west"
+      },
+      "answer": "D",
+      "mcType": "figure",
+      "sharedStemId": "G3-Fault",
+      "figureRefs": [
+        "G3-P1Q7-mc"
+      ],
+      "usesMap": false,
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "reference": "2018 P1 Q10 — 比較事件前後的地表 → 命名新地貌",
+        "referenceSkeleton": "比較事件前後的地表 → 命名新地貌",
+        "skeleton": "比對標誌層 → 判定相對下移側 → 沿斷層反向復位",
+        "skeleton-differs": "從現存岩層推演復位方向。",
+        "difficultyRationale": "要把位移方向倒轉，並兼顧斷層面的傾向。",
+        "reasoning": "東側灰層比西側低 24 m。沿向東下傾的斷層上移，東側岩塊會同時向西移，兩段灰層才會對齊。",
+        "note": "A、C 的方向離開斷層面；B 是東側原來相對移動的方向。",
+        "setting": "斷層錯移灰層復位",
+        "run": "96 − 72 = 24 m (east side lower)."
+      }
+    },
+    {
+      "questionNumber": 8,
+      "topicCode": "OR",
+      "categoryZh": "機會與風險",
+      "categoryEn": "Opportunities and Risks",
+      "questionTextZh": "參考圖 7。兩側岩塊在灰層形成後均沒有轉動。除圖示灰層外，沒有相對海平面的早期高度記錄。以下哪些陳述正確？\n(1) 可以判斷東側岩塊相對西側下降。\n(2) 假如兩側曾一同升高相同距離，圖中的灰層高差仍可保持不變。\n(3) 西側岩塊在整段期間必定維持現時的海拔。\n(4) 沿斷層面的相對位移量等於灰層的垂直高差。 （資料來源：虛構數據，只供練習）",
+      "questionTextEn": "Refer to Figure 7. Neither block rotated after the ash bed formed. Apart from the ash bed, there is no earlier elevation record relative to sea level. Which of the following statements are correct?\n(1) The eastern block moved down relative to the western block.\n(2) Uplift of both blocks by the same amount could leave the difference in ash-bed elevation unchanged.\n(3) The western block must have remained at its present elevation throughout.\n(4) Relative displacement along the fault equals the vertical separation of the ash bed. (Source: fictional data for practice only.)",
+      "options": {
+        "A": "只有(1)及(3)",
+        "B": "只有(1)及(2)",
+        "C": "只有(1)、(2)及(4)",
+        "D": "只有(2)、(3)及(4)"
+      },
+      "optionsEn": {
+        "A": "(1) and (3) only",
+        "B": "(1) and (2) only",
+        "C": "(1), (2) and (4) only",
+        "D": "(2), (3) and (4) only"
+      },
+      "answer": "B",
+      "mcType": "statements",
+      "sharedStemId": "G3-Fault",
+      "figureRefs": [
+        "G3-P1Q7-mc"
+      ],
+      "usesMap": false,
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "reference": "2018 P1 Q11 — 辨認一次構造事件 → 選可能後果",
+        "referenceSkeleton": "辨認一次構造事件 → 選可能後果",
+        "skeleton": "分離相對與絕對運動 → 測試共同抬升後觀測量 → 檢查位移分量",
+        "skeleton-differs": "評估同一證據可以辨別哪些運動歷史。",
+        "difficultyRationale": "須辨別相對位移、絕對海拔和沿斷層的位移長度。",
+        "reasoning": "高差只記錄相對運動；兩側同升不會改變高差，西側也不一定靜止。斷層面傾斜，沿面的相對位移大於垂直分量。",
+        "note": "A 把西側當固定基準；C 把傾斜長度等同垂直分量；D 忽略可觀察的相對運動。",
+        "setting": "標誌層與共同抬升"
+      }
+    },
+    {
+      "questionNumber": 9,
+      "topicCode": "RC",
+      "categoryZh": "河流環境",
+      "categoryEn": "River Environments",
+      "questionTextZh": "圖 9 顯示兩條支流在匯合處的流量。下游流量等於同一時刻兩者之和。若 P 的整條流量曲線延遲一小時，Q 則不變；圖示時段以外兩河均維持 4 m³/s。（資料來源：虛構數據，只供練習）以下哪些陳述正確？\n(1) 原來下游最高流量持續一小時。\n(2) 延遲後，下游最高流量出現在第 4 小時。\n(3) 延遲後，下游最高流量比原來高。\n(4) 延遲令 P 在整場洪水期間的額外來水總量增加。",
+      "questionTextEn": "Figure 9 shows tributary discharges at their confluence. Downstream discharge is their sum at each instant. Suppose the entire curve for P shifts one hour later while Q stays unchanged. Outside the period shown, both rivers carry 4 m³/s. (Source: fictional data for practice only.) Which of the following statements are correct?\n(1) The original downstream maximum lasts one hour.\n(2) After the delay, the downstream maximum occurs at hour 4.\n(3) The delay raises the downstream maximum.\n(4) The delay increases the total volume of water supplied by P above base flow over the whole event.",
+      "options": {
+        "A": "只有(1)、(2)及(3)",
+        "B": "只有(2)及(4)",
+        "C": "只有(1)及(3)",
+        "D": "只有(1)、(3)及(4)"
+      },
+      "optionsEn": {
+        "A": "(1), (2) and (3) only",
+        "B": "(2) and (4) only",
+        "C": "(1) and (3) only",
+        "D": "(1), (3) and (4) only"
+      },
+      "answer": "C",
+      "mcType": "statements",
+      "sharedStemId": "",
+      "figureRefs": [
+        "G3-P1Q9-mc"
+      ],
+      "usesMap": false,
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "reference": "2018 P1 Q13 — 讀植被與水文變量的關係 → 辨認縱軸",
+        "referenceSkeleton": "讀植被與水文變量的關係 → 辨認縱軸",
+        "skeleton": "逐時疊加 → 平移一條曲線 → 比較峰形及總水量",
+        "skeleton-differs": "由兩條實測序列推演時差改變後的合成曲線。",
+        "difficultyRationale": "曲線須按同一時間疊加，尤其要辨認原有峰頂是一段平台。",
+        "reasoning": "原來第 2、3 小時均為 26 m³/s，直線內插後中間一直保持 26。延遲後第 3 小時為 18 + 14 = 32，第 4 小時為 12 + 16 = 28；平移曲線不改變全場額外水量。",
+        "note": "A 把 Q 的峰時當合流峰時；B 同時混淆峰時和水量；D 把較高洪峰等同較多來水。",
+        "setting": "支流洪峰錯時"
+      }
+    },
+    {
+      "questionNumber": 10,
+      "topicCode": "RC",
+      "categoryZh": "河流環境",
+      "categoryEn": "River Environments",
+      "questionTextZh": "圖 10 的蓄洪區起初沒有積水。假設水流從 U 至 D 所需時間可忽略，期間沒有其他來水或損失。D 的警戒流量為 50 m³/s。（資料來源：虛構數據，只供練習）以下哪些陳述正確？\n(1) X 時段 D 的流量低於警戒值。\n(2) Y 時段即使 U 的流量較低，D 的流量仍超過警戒值。\n(3) Y 時段結束時，蓄洪區內仍有水。\n(4) 兩個時段經 D 的總水量等於同期經 U 的總水量。",
+      "questionTextEn": "The flood storage basin in Figure 10 is initially empty. Travel time from U to D is negligible, with no other inflow or losses. The alert threshold at D is 50 m³/s. (Source: fictional data for practice only.) Which of the following statements are correct?\n(1) Discharge at D stays below the threshold in period X.\n(2) Despite lower discharge at U in period Y, discharge at D exceeds the threshold.\n(3) Water remains in the basin at the end of period Y.\n(4) The total volume passing D in the two periods equals that passing U.",
+      "options": {
+        "A": "只有(1)、(2)及(4)",
+        "B": "只有(1)及(3)",
+        "C": "只有(2)、(3)及(4)",
+        "D": "只有(1)、(2)及(3)"
+      },
+      "optionsEn": {
+        "A": "(1), (2) and (4) only",
+        "B": "(1) and (3) only",
+        "C": "(2), (3) and (4) only",
+        "D": "(1), (2) and (3) only"
+      },
+      "answer": "D",
+      "mcType": "statements",
+      "sharedStemId": "",
+      "figureRefs": [
+        "G3-P1Q10-mc"
+      ],
+      "usesMap": false,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "reference": "2018 P1 Q16 — 辨認河道工程 → 選出防洪機制",
+        "referenceSkeleton": "辨認河道工程 → 選出防洪機制",
+        "skeleton": "分時計算下游流量 → 對照警戒值 → 累計期末蓄量",
+        "skeleton-differs": "把工程操作轉化為兩期定量守恆及超標判斷。",
+        "difficultyRationale": "須逐段閉合水量收支，同時分辨瞬時警戒值與累計蓄水量。",
+        "reasoning": "D 在 X 為 70 − 22 = 48，在 Y 為 40 + 12 = 52 m³/s。餘水為 (22 − 12) × 3600 = 36 000 m³，故下游總水量較上游少。",
+        "note": "A、C 均忽略期末蓄量，分別漏判餘水或首段警戒情況；B 漏計回流水令 Y 超標。",
+        "setting": "離線蓄洪區回流"
+      }
+    },
+    {
+      "questionNumber": 11,
+      "topicCode": "IN",
+      "categoryZh": "工業區位的轉變",
+      "categoryEn": "Changing Industrial Location",
+      "questionTextZh": "一家製磚廠比較近採泥場的甲址和近建築市場的乙址。每交付一批磚，在甲址生產可節省運泥費 84 元，但運磚費多 58 元。若磚在運送途中破損，甲址每批的預期補貨成本較乙址多 32 元。其他成本相同。以交貨總成本計，應選哪一址？（資料來源：虛構數據，只供練習）",
+      "questionTextEn": "A brickmaker compares site A near a clay pit with site B near its market. Per consignment, A saves $84 in clay haulage but adds $58 in brick haulage. Expected replacement cost for transit breakage is $32 higher at A. Other costs are equal. Which site minimises total delivery cost? (Source: fictional data for practice only.)",
+      "options": {
+        "A": "乙址，每批節省 6 元",
+        "B": "甲址，每批可少付 26 元",
+        "C": "乙址，每批節省 90 元",
+        "D": "甲址，每批節省 58 元"
+      },
+      "optionsEn": {
+        "A": "Site B saves $6 per consignment",
+        "B": "Site A costs $26 less per consignment",
+        "C": "Site B saves $90 per consignment",
+        "D": "Site A saves $58 per consignment"
+      },
+      "answer": "A",
+      "mcType": "single",
+      "sharedStemId": "",
+      "figureRefs": [],
+      "usesMap": false,
+      "difficultyGrade": 3,
+      "difficultyScore": 3,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "reference": "2018 P1 Q20 — 辨認行業 → 判斷主導區位因素",
+        "referenceSkeleton": "辨認行業 → 判斷主導區位因素",
+        "skeleton": "計運費淨差 → 加回破損補貨 → 選成本較低廠址",
+        "skeleton-differs": "要求從每批交貨的淨成本作廠址決定。",
+        "difficultyRationale": "須把途中破損納入區位比較，原料運費優勢才會逆轉。",
+        "reasoning": "甲址相對乙址的成本差為 −84 + 58 + 32 = 6 元。乙址每批便宜 6 元。",
+        "note": "B 漏計補貨；C 漏計運泥節省；D 把補貨差額當作節省。",
+        "setting": "採泥場與磚廠交貨成本"
+      }
+    },
+    {
+      "questionNumber": 12,
+      "topicCode": "IN",
+      "categoryZh": "工業區位的轉變",
+      "categoryEn": "Changing Industrial Location",
+      "questionTextZh": "甲工業區內，陶瓷廠可全年向毗鄰烘乾廠供應廢熱。藉此每年共省燃料費 90 萬元，但兩廠要分擔專用管道年費 36 萬元。兩廠遷入甲區須各多付租金 20 萬元一年。在乙區則無法交換廢熱。假設乙區其他條件相同，且管道沒有其他用戶。（資料來源：虛構數據，只供練習）以下哪些陳述正確？\n(1) 兩廠同設於甲區，合計成本每年較乙區低 14 萬元。\n(2) 兩廠只要平分管道年費，便必定各自節省 7 萬元。\n(3) 若陶瓷廠停產而烘乾廠仍須付管道年費，烘乾廠會失去原來的燃料節省。\n(4) 管道年費已列作共同開支，因此比較兩區時可以略去。",
+      "questionTextEn": "At industrial estate A a ceramics works can supply waste heat year-round to a neighbouring drying plant. Together they save $900,000 per year on fuel, but share an annual pipe charge of $360,000. Each pays $200,000 more annual rent at A than at estate B, where heat exchange is impossible. All other conditions are equal and the pipe has no other users. (Source: fictional data for practice only.) Which of the following statements are correct?\n(1) Together the plants spend $140,000 less per year at A than at B.\n(2) Sharing the pipe charge equally guarantees each plant a saving of $70,000.\n(3) If the ceramics works shuts and the drying plant still pays the pipe charge, the drying plant loses its original fuel saving.\n(4) The pipe charge can be omitted from the location comparison because it is shared.",
+      "options": {
+        "A": "只有(1)及(2)",
+        "B": "只有(1)及(3)",
+        "C": "只有(1)、(2)及(3)",
+        "D": "只有(2)、(3)及(4)"
+      },
+      "optionsEn": {
+        "A": "(1) and (2) only",
+        "B": "(1) and (3) only",
+        "C": "(1), (2) and (3) only",
+        "D": "(2), (3) and (4) only"
+      },
+      "answer": "B",
+      "mcType": "statements",
+      "sharedStemId": "",
+      "figureRefs": [],
+      "usesMap": false,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "reference": "2018 P1 Q21 — 辨認製造業回流政策 → 判定政策組合",
+        "referenceSkeleton": "辨認製造業回流政策 → 判定政策組合",
+        "skeleton": "核算集聚淨利 → 區分合計與個別利益 → 移除關鍵供應商",
+        "skeleton-differs": "用企業間的實物流與成本分配檢驗集聚利益。",
+        "difficultyRationale": "須由兩廠合計利益分辨個別收益，並推論供應方退出的後果。",
+        "reasoning": "合計年省 90 − 36 − 2 × 20 = 14 萬元。沒有資料顯示兩廠平分利益；陶瓷廠停產便沒有廢熱，而管道費用本為甲區特有。",
+        "note": "A 把平均值當個別所得；C 同樣假定利益平分；D 同時略去專用成本並否定合計節省。",
+        "setting": "陶瓷與烘乾工業共用廢熱"
+      }
+    },
+    {
+      "questionNumber": 13,
+      "topicCode": "CT",
+      "categoryZh": "建設一個可持續發展的城市",
+      "categoryEn": "Building a Sustainable City",
+      "questionTextZh": "表 13 顯示某市及其鄰近地帶的人口。期初的行政市界只包括舊市；期末才把整個鄰近地帶併入。若兩期均按期末市界統計，以同一範圍量得的人口增幅佔行政市錄得的人口增幅（以人數計）的幾分之幾？（資料來源：虛構數據，只供練習）",
+      "questionTextEn": "Table 13 shows populations for a city and a neighbouring belt. At the start, the administrative city included only the old city. The belt was annexed at the end. What fraction of the published increase in administrative city population is the increase obtained by using the final boundary for both dates? (Source: fictional data for practice only.)",
+      "options": {
+        "A": "1/7",
+        "B": "6/7",
+        "C": "2/7",
+        "D": "1/2"
+      },
+      "optionsEn": {
+        "A": "1/7",
+        "B": "6/7",
+        "C": "2/7",
+        "D": "1/2"
+      },
+      "answer": "C",
+      "mcType": "figure",
+      "sharedStemId": "",
+      "figureRefs": [
+        "G3-P1Q13-mc"
+      ],
+      "usesMap": false,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "reference": "2018 P1 Q23 — 比較兩期城鄉人口總量與比例 → 辨認城市過程",
+        "referenceSkeleton": "比較兩期城鄉人口總量與比例 → 辨認城市過程",
+        "skeleton": "重建固定範圍基數 → 算同界增幅 → 除以異界人數增幅",
+        "skeleton-differs": "重建兩套統計口徑，再量化界線效應。",
+        "difficultyRationale": "分子須固定空間範圍，分母則須保留兩期行政市界的差異。",
+        "reasoning": "同界增幅為 (73 800 + 10 800) − (72 000 + 9000) = 3600 人。行政市錄得的增幅為 84 600 − 72 000 = 12 600 人，所得比例為 3600/12 600 = 2/7。",
+        "note": "A 只計舊市增幅；B 把期末併入地帶總人口作分子；D 把舊市增幅除以同界增幅。",
+        "setting": "市界擴大與人口增幅"
+      },
+      "tableData": {
+        "columnsZh": [
+          "區域",
+          "期初人口",
+          "期末人口"
+        ],
+        "columnsEn": [
+          "Area",
+          "Population at start",
+          "Population at end"
+        ],
+        "rows": [
+          {
+            "cellsZh": [
+              "舊市界內",
+              "72000",
+              "73800"
+            ],
+            "cellsEn": [
+              "Within old city boundary",
+              "72000",
+              "73800"
+            ]
+          },
+          {
+            "cellsZh": [
+              "併入地帶",
+              "9000",
+              "10800"
+            ],
+            "cellsEn": [
+              "Annexed belt",
+              "9000",
+              "10800"
+            ]
+          }
+        ]
+      },
+      "tableTitleZh": "表 13　兩個固定區域的人口",
+      "tableTitleEn": "Table 13. Population of two fixed areas",
+      "figureSpecId": "G3-P1Q13-mc"
+    },
+    {
+      "questionNumber": 14,
+      "topicCode": "CT",
+      "categoryZh": "建設一個可持續發展的城市",
+      "categoryEn": "Building a Sustainable City",
+      "questionTextZh": "兩條街道原來同樣炎熱，街道形態亦相近。甲街增設樹蔭後，研究員在同一晴天下午量度兩街的路面溫度。甲街的測點全在樹蔭下，乙街的測點各半位於日照和建築物陰影下。以下哪些陳述正確？\n(1) 現有比較足以得出兩街所有路面當日下午的平均溫差。\n(2) 樹蔭可減少直達路面的短波輻射。\n(3) 路面溫度較低便足以證明整條街的行人高度氣溫同樣下降。\n(4) 若要估計各街整體平均路面溫度，可按各光照類別所佔路面面積加權抽樣。",
+      "questionTextEn": "Two streets were initially equally hot and have similar layouts. After shade trees were added on Street A, researchers measured pavement temperatures on both streets on the same sunny afternoon. All A sites were in tree shade. Half the B sites were in sunlight and half in building shade. Which of the following statements are correct?\n(1) The existing comparison establishes the difference in mean temperature over all pavement on the two streets that afternoon.\n(2) Tree shade can reduce the direct shortwave radiation reaching the pavement.\n(3) Cooler pavement establishes an equal fall in pedestrian-level air temperature along the entire street.\n(4) To estimate a street-wide pavement mean, sampling can be weighted by the pavement area in each shade or sun category.",
+      "options": {
+        "A": "只有(1)、(2)及(4)",
+        "B": "只有(2)及(3)",
+        "C": "只有(1)、(3)及(4)",
+        "D": "只有(2)及(4)"
+      },
+      "optionsEn": {
+        "A": "(1), (2) and (4) only",
+        "B": "(2) and (3) only",
+        "C": "(1), (3) and (4) only",
+        "D": "(2) and (4) only"
+      },
+      "answer": "D",
+      "mcType": "statements",
+      "sharedStemId": "",
+      "figureRefs": [],
+      "usesMap": false,
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "reference": "2018 P1 Q26 — 逐一判斷街道交通措施 → 選改善空氣質素的組合",
+        "referenceSkeleton": "逐一判斷街道交通措施 → 選改善空氣質素的組合",
+        "skeleton": "檢查抽樣範圍 → 區分地面與空氣 → 辨認估算全街均值的方法",
+        "skeleton-differs": "評估措施成效的量度設計與可推論尺度。",
+        "difficultyRationale": "要同時處理遮蔭機制、抽樣代表性及地面與空氣溫度的區別。",
+        "reasoning": "遮蔭可減少直射短波。現有測點比例未必反映各類路面的面積；以面積配額抽樣可改善全街估算。路面測溫也不能代替行人高度的氣溫量度。",
+        "note": "A 高估現有樣本代表性；B 把地溫當作氣溫；C 把兩類量度及空間範圍混為一談。",
+        "setting": "街道遮蔭與路面測溫"
+      }
+    },
+    {
+      "questionNumber": 15,
+      "topicCode": "FA",
+      "categoryZh": "對抗饑荒",
+      "categoryEn": "Fighting Famine",
+      "questionTextZh": "參考圖 15。三區在同一天先保留本區所需糧食，其餘可經公路運送；L 可在當日轉運由 K 收到的糧食。沒有外來供應、庫存或途中損耗。（資料來源：虛構數據，只供練習）以下哪些陳述正確？\n(1) 即使三區總供應多於總需求，M 仍有短缺。\n(2) 只把 K 至 L 的運量上限提高至 18 t，便足以消除 M 的短缺。\n(3) 若只把 L 至 M 的上限提高至 8 t，三區的需求均可滿足。\n(4) L 需要從 K 收取全部 16 t 剩餘糧食，才可在滿足自身需求後運出 8 t。",
+      "questionTextEn": "Refer to Figure 15. Each zone first reserves food for its own daily needs. Surplus can travel by road, and L may forward food received from K on the same day. There are no outside supplies, stocks or losses. (Source: fictional data for practice only.) Which of the following statements are correct?\n(1) M still faces a shortage although total supply exceeds total need.\n(2) Raising only the K–L limit to 18 t is sufficient to eliminate the shortage at M.\n(3) Raising only the L–M limit to 8 t allows all three zones to meet their needs.\n(4) L must receive all 16 t of surplus from K to meet its own needs and then forward 8 t.",
+      "options": {
+        "A": "只有(1)及(3)",
+        "B": "只有(1)、(2)及(3)",
+        "C": "只有(2)及(4)",
+        "D": "只有(1)、(3)及(4)"
+      },
+      "optionsEn": {
+        "A": "(1) and (3) only",
+        "B": "(1), (2) and (3) only",
+        "C": "(2) and (4) only",
+        "D": "(1), (3) and (4) only"
+      },
+      "answer": "A",
+      "mcType": "statements",
+      "sharedStemId": "",
+      "figureRefs": [
+        "G3-P1Q15-mc"
+      ],
+      "usesMap": false,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "reference": "2018 P1 Q29 — 讀各國位置及程度 → 歸納糧食問題的空間形態",
+        "referenceSkeleton": "讀各國位置及程度 → 歸納糧食問題的空間形態",
+        "skeleton": "核算地區餘缺 → 扣除中轉地需求 → 測試單一路段擴容",
+        "skeleton-differs": "以流向和路段容量判斷可及性。",
+        "difficultyRationale": "須把區際餘缺與兩段道路上限配合，才可辨別真正的運輸瓶頸。",
+        "reasoning": "K 多 16 t，L 缺 6 t，M 缺 8 t，總供應多 2 t。K 至 L 可送 14 t，足以補 L 並留下 8 t，但 L 至 M 現只能送 6 t；只須把該段上限升至 8 t。",
+        "note": "B 擴闊錯誤路段；C 同時錯判上游容量及所需調撥量；D 把全部剩餘量當作必須運出量。",
+        "setting": "三區調糧與中轉"
+      }
+    },
+    {
+      "questionNumber": 16,
+      "topicCode": "FA",
+      "categoryZh": "對抗饑荒",
+      "categoryEn": "Fighting Famine",
+      "questionTextZh": "兩個種植區都只種穀物。每公頃收割量甲為 4.8 t、乙為 4.0 t，貯存期損耗分別佔各自收割量的 25% 和 5%。兩區耕地面積未明。假設新糧倉只會改變甲區的損耗率。（資料來源：虛構數據，只供練習）以下哪些陳述正確？\n(1) 現時甲區收割量較高，因此每公頃可供食用的穀物也較多。\n(2) 若甲區損耗率降至 20%，其每公頃可供食用的穀物便會超越乙區。\n(3) 只要甲區損耗率較乙區高，甲區每公頃可供食用的穀物便較少。\n(4) 單憑現有數據不能判斷哪一區目前可供食用的穀物總量較多。",
+      "questionTextEn": "Two areas grow only grain. Harvests are 4.8 t/ha in A and 4.0 t/ha in B. Storage losses are respectively 25% and 5% of each harvest. The areas of farmland are unknown. A new store would change only the loss rate in A. (Source: fictional data for practice only.) Which of the following statements are correct?\n(1) The larger harvest per hectare in A currently leaves more edible grain per hectare.\n(2) If the loss rate in A falls to 20%, its edible grain per hectare will exceed that in B.\n(3) As long as the loss rate in A exceeds that in B, A must supply less edible grain per hectare.\n(4) The data do not establish which area currently supplies more edible grain in total.",
+      "options": {
+        "A": "只有(1)、(2)及(4)",
+        "B": "只有(2)及(4)",
+        "C": "只有(2)及(3)",
+        "D": "只有(1)、(3)及(4)"
+      },
+      "optionsEn": {
+        "A": "(1), (2) and (4) only",
+        "B": "(2) and (4) only",
+        "C": "(2) and (3) only",
+        "D": "(1), (3) and (4) only"
+      },
+      "answer": "B",
+      "mcType": "statements",
+      "sharedStemId": "",
+      "figureRefs": [],
+      "usesMap": false,
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "reference": "2018 P1 Q31 — 把個別農業措施配對生產力效果 → 選措施組合",
+        "referenceSkeleton": "把個別農業措施配對生產力效果 → 選措施組合",
+        "skeleton": "折算收割後淨量 → 改變單一損耗率 → 檢查面積資料能否支持總量結論",
+        "skeleton-differs": "從收割後損耗推算兩種情景的可供食用量。",
+        "difficultyRationale": "須用不同收割量作損耗基數，並分清每公頃與全區總量。",
+        "reasoning": "甲、乙現時每公頃分別餘 4.8 × 0.75 = 3.6 t、4.0 × 0.95 = 3.8 t。甲若把損耗率降至 20%，每公頃餘 3.84 t；兩區面積未知，無法比較全區總量。",
+        "note": "A 把毛產量當作淨量；C 只比較損耗率；D 同時混淆收割量與留存量。",
+        "setting": "穀倉損耗與可食用產量"
+      }
+    },
+    {
+      "questionNumber": 17,
+      "topicCode": "RF",
+      "categoryZh": "消失中的綠色林冠",
+      "categoryEn": "Disappearing Green Canopy",
+      "questionTextZh": "參考圖 17。研究員將同一雨林樹種的幼苗隨機分到兩個苗床。兩床水分、土壤及初始幼苗大小相若，只有光量不同。哪項結論最符合這次試驗的證據？（資料來源：虛構數據，只供練習）",
+      "questionTextEn": "Refer to Figure 17. Seedlings of one rainforest species were randomly allocated to two beds. Moisture, soil and initial seedling sizes were similar. Only light levels differed. Which conclusion is best supported by this trial? (Source: fictional data for practice only.)",
+      "options": {
+        "A": "光量愈高，所有雨林樹種的幼苗便愈易存活。",
+        "B": "網下幼苗的平均生長速度為另一床的一半。",
+        "C": "此樹種在較光亮的苗床有較高存活率。",
+        "D": "提高光量會令此樹種的幼苗全年存活率加倍。"
+      },
+      "optionsEn": {
+        "A": "More light improves seedling survival in every tree species in the rainforest.",
+        "B": "Seedlings under the mesh grew at half the mean rate of those in the open bed.",
+        "C": "This species survived better in the brighter bed.",
+        "D": "Increasing the light level doubles the annual survival rate of seedlings of this species."
+      },
+      "answer": "C",
+      "mcType": "figure",
+      "sharedStemId": "",
+      "figureRefs": [
+        "G3-P1Q17-mc"
+      ],
+      "usesMap": false,
+      "difficultyGrade": 3,
+      "difficultyScore": 3,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "reference": "2018 P1 Q32 — 辨認樹木構造 → 配對主要功能",
+        "referenceSkeleton": "辨認樹木構造 → 配對主要功能",
+        "skeleton": "換算存活率 → 辨別反應變項 → 限定推論範圍",
+        "skeleton-differs": "用有對照的幼苗資料判斷可以支持的生態推論。",
+        "difficultyRationale": "要從計數辨別所量度的變項，同時限定物種和觀察期。",
+        "reasoning": "六週存活率在 A 為 24/30 = 80%，在 B 為 12/30 = 40%。數據只涉及一個樹種和這段時間，亦沒有量度生長速度。",
+        "note": "A 推廣至所有樹種；B 把存活與生長混淆；D 把六週觀察外推至全年。",
+        "setting": "林隙遮光幼苗試驗"
+      }
+    },
+    {
+      "questionNumber": 18,
+      "topicCode": "RF",
+      "categoryZh": "消失中的綠色林冠",
+      "categoryEn": "Disappearing Green Canopy",
+      "questionTextZh": "雨林中三塊殘存林地 K、L、M 沿一條直線排列。林緣之間的空地闊度 K–L 為 80 m，L–M 為 120 m。某散播種子的動物每次最多橫越 70 m 空地，可在林地或林帶停留後再橫越下一段。假設只可沿該直線移動。（資料來源：虛構數據，只供練習）以下哪些陳述正確？\n(1) 只在 L–M 空地中央種一條闊 20 m 的林帶，動物便可由 K 移至 M。\n(2) 在每段空地中央各種一條闊 20 m 的林帶，可接通 K 至 M 的路線。\n(3) 只從 K 林緣向 L 延伸林地 20 m，便可讓動物由 K 到達 L。\n(4) 兩段空地的總闊度超過 70 m，即使在途中有陳述 (2) 所述的林帶，動物也不能到達 M。",
+      "questionTextEn": "Rainforest fragments K, L and M lie in that order on a straight line. The open gaps between forest edges are 80 m for K–L and 120 m for L–M. A seed disperser can cross at most 70 m of open ground at a time and can rest in a fragment or wooded strip before crossing again. Assume it can move only along this line. (Source: fictional data for practice only.) Which of the following statements are correct?\n(1) A 20 m wooded strip at the centre of L–M alone enables movement from K to M.\n(2) A 20 m wooded strip at the centre of each gap connects the route from K to M.\n(3) Extending the forest edge of K by 20 m towards L alone allows movement from K to L.\n(4) As the total gap width exceeds 70 m, the animal cannot reach M even with the intervening wooded strips in statement (2).",
+      "options": {
+        "A": "只有(1)及(2)",
+        "B": "只有(1)、(3)及(4)",
+        "C": "只有(2)、(3)及(4)",
+        "D": "只有(2)及(3)"
+      },
+      "optionsEn": {
+        "A": "(1) and (2) only",
+        "B": "(1), (3) and (4) only",
+        "C": "(2), (3) and (4) only",
+        "D": "(2) and (3) only"
+      },
+      "answer": "D",
+      "mcType": "statements",
+      "sharedStemId": "",
+      "figureRefs": [],
+      "usesMap": false,
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "reference": "2018 P1 Q34 — 辨認管理措施 → 區分恢復與其他目標",
+        "referenceSkeleton": "辨認管理措施 → 區分恢復與其他目標",
+        "skeleton": "將林帶插入空隙 → 找沿途最大單一間隙 → 判斷路線連通性",
+        "skeleton-differs": "用物種的移動限制測試修復位置是否接通林地。",
+        "difficultyRationale": "須逐段比較動物能跨越的最大空隙，不能把整條路線的空地相加。",
+        "reasoning": "兩個中央林帶使最大空隙分別為 (80 − 20)/2 = 30 m 和 (120 − 20)/2 = 50 m，均可橫越。只延伸 K 可把第一段縮至 60 m；只修復第二段則第一段仍闊 80 m。",
+        "note": "A 忽略第一段仍斷開；B 忽略中途可停留；C 把全程空隙總和當作一次跨越距離。",
+        "setting": "雨林殘片與傳種動物"
+      }
+    },
+    {
+      "questionNumber": 19,
+      "topicCode": "CC",
+      "categoryZh": "氣候變化",
+      "categoryEn": "Climate Change",
+      "questionTextZh": "某城市的年度碳收支表只計市界內的直接排放，以及市內植被從大氣吸收的二氧化碳。市內電廠停用後，由界外電廠供應同量電力；用戶用電量及市內植被吸收量不變。兩座電廠每單位供電的排放量相同，忽略輸電損耗和其他變化。以下哪些陳述正確？\n(1) 市內的直接排放減少。\n(2) 為這些用戶發電所造成的總排放減少。\n(3) 即使市內植被吸收量不變，按上述口徑所得的市內淨排放仍會減少。\n(4) 界外新增的發電排放會自動計入這份市內直接排放收支表。",
+      "questionTextEn": "A city carbon budget counts only direct emissions inside the boundary and atmospheric carbon dioxide taken up by local vegetation. A local power station closes and a station outside the city supplies the same electricity. Consumption and local vegetation uptake stay constant. The stations emit equal amounts per unit supplied. Ignore transmission losses and other changes. Which of the following statements are correct?\n(1) Direct emissions inside the city fall.\n(2) Total power-generation emissions attributable to these consumers fall.\n(3) Net city emissions under the stated accounting boundary fall even with unchanged vegetation uptake.\n(4) The additional generation emissions outside the city enter this direct-emissions budget automatically.",
+      "options": {
+        "A": "只有(1)、(2)及(3)",
+        "B": "只有(1)及(3)",
+        "C": "只有(2)及(4)",
+        "D": "只有(1)、(3)及(4)"
+      },
+      "optionsEn": {
+        "A": "(1), (2) and (3) only",
+        "B": "(1) and (3) only",
+        "C": "(2) and (4) only",
+        "D": "(1), (3) and (4) only"
+      },
+      "answer": "B",
+      "mcType": "statements",
+      "sharedStemId": "",
+      "figureRefs": [],
+      "usesMap": false,
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "reference": "2018 P1 Q37 — 辨認輻射種類 → 判別地面向大氣的能量傳送",
+        "referenceSkeleton": "辨認輻射種類 → 判別地面向大氣的能量傳送",
+        "skeleton": "固定需求與排放強度 → 改變排放位置 → 重算不同界線下的結論",
+        "skeleton-differs": "分析碳收支界線，而非辨認輻射傳送方向。",
+        "difficultyRationale": "同一供電轉移須在市界及用電需求兩個核算範圍作不同判斷。",
+        "reasoning": "直接排放移出市界，吸收量固定，因此市內淨排放下降。供電量和排放強度不變，為用戶發電的總排放不變；界外排放不計入這份表。",
+        "note": "A 混淆市內減排與整體減排；C 混淆消費與直接排放核算；D 把界外排放加回市內收支。",
+        "setting": "跨界供電碳收支"
+      }
+    },
+    {
+      "questionNumber": 20,
+      "topicCode": "CC",
+      "categoryZh": "氣候變化",
+      "categoryEn": "Climate Change",
+      "questionTextZh": "圖 20 顯示某一時刻兩個不透光冰雪地表的短波輻射。若 P 的地表變暗，使其反射比例降至 Q 的現有水平，而兩地入射量不變。（資料來源：虛構數據，只供練習）以下哪些陳述正確？\n(1) 變暗前，P 比 Q 吸收較多短波能量。\n(2) 變暗後，P 的反射量等於 Q 的反射量。\n(3) 變暗後，P 每平方米吸收的短波輻射較之前增加 120 W。\n(4) 若其他能量收支項目均不變，這項改變有利 P 的冰雪融化。",
+      "questionTextEn": "Figure 20 shows shortwave radiation at two opaque snow and ice surfaces at one instant. Suppose P darkens until its reflected fraction equals the present fraction at Q, with incident radiation unchanged at both sites. (Source: fictional data for practice only.) Which of the following statements are correct?\n(1) Initially P absorbs more shortwave energy than Q.\n(2) After darkening, the reflected flux at P equals that at Q.\n(3) After darkening, the shortwave power absorbed at P rises by 120 W per square metre.\n(4) With other energy-budget terms unchanged, the change favours melting at P.",
+      "options": {
+        "A": "只有(3)及(4)",
+        "B": "只有(1)、(2)及(3)",
+        "C": "只有(2)及(4)",
+        "D": "只有(1)、(3)及(4)"
+      },
+      "optionsEn": {
+        "A": "(3) and (4) only",
+        "B": "(1), (2) and (3) only",
+        "C": "(2) and (4) only",
+        "D": "(1), (3) and (4) only"
+      },
+      "answer": "A",
+      "mcType": "statements",
+      "sharedStemId": "",
+      "figureRefs": [
+        "G3-P1Q20-mc"
+      ],
+      "usesMap": false,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "reference": "2018 P1 Q38 — 讀地軸和光照方向 → 辨認季節與直射位置",
+        "referenceSkeleton": "讀地軸和光照方向 → 辨認季節與直射位置",
+        "skeleton": "分開通量及比例 → 移植反射比例 → 計吸收量的變化 → 推論融雪效應",
+        "skeleton-differs": "在入射條件不等時檢驗改變地表反射特性的後果。",
+        "difficultyRationale": "須以各自入射量換算反射比例，再把 Q 的比例施於 P 的入射量。",
+        "reasoning": "原來 P 吸收 400 − 240 = 160，Q 吸收 300 − 90 = 210 W/m²。Q 的反射比例為 0.30；P 變暗後反射 120、吸收 280 W/m²，比原來多吸收 120，有利融雪。",
+        "note": "B 把入射量當吸收量，並把比例相等當通量相等；C 混淆比例與通量；D 忽略原來反射量的差異。",
+        "setting": "積雪變暗與短波收支"
+      }
+    }
+  ]
+}

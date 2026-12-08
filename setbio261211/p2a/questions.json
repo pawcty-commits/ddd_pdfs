@@ -1,0 +1,67 @@
+{
+  "paperTitleZh": "生物 全新模擬卷 — 卷二 甲部 人體生理學：調節與控制",
+  "paperTitle": "Biology Mock — Paper 2 Section A Human Physiology: Regulation and Control",
+  "durationMinutes": 60,
+  "totalMarks": 20,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "A",
+      "categoryZh": "人體生理學：調節與控制",
+      "categoryEn": "Human Physiology: Regulation and Control",
+      "difficultyGrade": "中難",
+      "figureSpecId": "B4-P2A",
+      "totalMarks": 20,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "(a) 一個透析教學模型以循環液代替血液。已知透析膜讓尿素及葡萄糖通過，但不能讓蛋白質通過。初時透析液無尿素，葡萄糖濃度與循環液相同。兩種設定在相同時間內處理相同體積、起始成分相同的循環液。P 的透析液循環再用，Q 的透析液持續更新。兩邊均維持相同壓力，沒有淨水流。\n(b) 另一項教學研究比較相同人士在兩個冷室時段、休息時穿相同衣物的熱量收支。核心溫度原先相同；手臂表面的肌電活動用作不隨意肌肉收縮的指標。數據在圖中。\n\n| 設定 | 循環液體積（L） | 起始尿素（mmol L⁻¹） | 終尿素（mmol L⁻¹） |\n| --- | --- | --- | --- |\n| P | $1.50$ | $7.20$ | $4.80$ |\n| Q | $1.50$ | $7.20$ | $2.90$ |\n\n| 時段 | 肌電（相對單位） | 全身產熱（W） | 向環境失熱（W） |\n| --- | --- | --- | --- |\n| U | $1.1$ | $82$ | $109$ |\n| V | $3.4$ | $118$ | $121$ |\n計算 Q 從循環液移除的尿素量。（2 分）",
+          "questionTextEn": "(a) A dialysis model uses recirculating fluid in place of blood. The membrane passes urea and glucose but retains proteins. Fresh dialysate is urea-free and matches the circulating glucose concentration. The two arrangements process equal volumes of identical starting fluid for the same time. P recycles its dialysate and Q renews it continuously. Equal pressures prevent net water flow.\n(b) In a separate teaching study the same resting people wear the same clothing during two cold-room sessions starting at the same core temperature. Surface muscle activity on the arm indicates involuntary contraction. Heat-balance data are shown.\n\n| Setup | Circulating volume (L) | Initial urea (mmol L⁻¹) | Final urea (mmol L⁻¹) |\n| --- | --- | --- | --- |\n| P | $1.50$ | $7.20$ | $4.80$ |\n| Q | $1.50$ | $7.20$ | $2.90$ |\n\n| Session | Muscle activity (relative units) | Heat production (W) | Heat loss (W) |\n| --- | --- | --- | --- |\n| U | $1.1$ | $82$ | $109$ |\n| V | $3.4$ | $118$ | $121$ |\nCalculate the amount of urea removed from Q’s circulating fluid. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "以粒子的移動解釋為何 Q 的終尿素濃度較 P 低。（3 分）",
+          "questionTextEn": "Explain in terms of particle movement why Q ends with a lower urea concentration than P. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(iii)",
+          "questionTextZh": "另用兩塊面積相同的膜測試。膜甲孔徑為 4 單位，膜乙為 8 單位。尿素及蛋白質的有效直徑分別為 2 及 6 單位，只有直徑小於孔徑者能通過。兩側初時只有循環液含蛋白質。預測兩組透析液蛋白質濃度的初期變化，並解釋其差異。（2 分）",
+          "questionTextEn": "In a separate test, membranes of equal area have pores 4 and 8 units wide. Effective diameters are 2 for urea and 6 for protein; only smaller particles pass. Initially only circulating fluid contains protein. Predict the early change in dialysate protein concentration with each membrane and explain the difference. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(iv)",
+          "questionTextZh": "有人認為把 P 的透析液泵速加倍便可長時間取代更換透析液。評價這個建議，並提出一項可檢驗其局限的量度。（3 分）",
+          "questionTextEn": "Evaluate doubling P’s dialysate pump speed as a lasting substitute for renewal. Suggest one measurement testing its limitation. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "分別計算 U 和 V 每秒的淨熱儲存量，以 W 表示。（2 分）",
+          "questionTextEn": "Calculate net heat storage per second in U and V in W. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "解釋寒冷如何令肌電及產熱上升。（3 分）",
+          "questionTextEn": "Explain how cold can increase muscle activity and heat production. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "利用 (b)(i)，解釋肌電較高是否表示身體在該時段一定升溫。（2 分）",
+          "questionTextEn": "Using (b)(i), explain whether greater muscle activity means the body must be gaining heat in that interval. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(iv)",
+          "questionTextZh": "在另一試驗中，受試者分別穿普通衣物及保溫衣；穿保溫衣時肌電較低。分辨「隔熱減少所需顫抖」與「量度電極因衣物而低估肌電，但實際產熱和失熱均沒有改變」。設計配對測試，給出獨立於肌電的量度及兩個解釋各自的預測。（3 分）",
+          "questionTextEn": "In a separate trial with ordinary and insulated garments, recorded muscle activity is lower with insulation. Distinguish reduced shivering demand from electrode under-reading with unchanged actual production and loss. Design a paired test with a measurement independent of the electrodes and predictions for both explanations. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    }
+  ]
+}

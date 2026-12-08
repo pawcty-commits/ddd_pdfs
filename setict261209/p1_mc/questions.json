@@ -1,0 +1,648 @@
+[
+ {
+  "questionNumber": 1,
+  "section": "A",
+  "category": "資訊處理\nInformation Processing",
+  "questionText": "陶瓷工房驗證窯位代號：必須有輸入、格式為 K 加兩個半形十進制數字、數值介乎 14 至 38（包括兩端），且代號列於當日開放名單。四項均須通過。名單由另一系統匯入，今日載有 K14、K38 及一項過時記錄 K39。\n(1) K38 在數值上限，而且在名單內，系統會接納它。\n(2) 若明日只把 K39 從名單移除，K39 便會由今天獲接納變為明天被拒絕。\n(3) 若把數值上限擴至 39 但沿用今日名單，K39 會獲接納，K37 仍會被拒絕。\n以上哪些陳述正確？ (1 分)\nA ceramics workshop checks that a kiln code is present, consists of K followed by two ASCII decimal digits, has a numeric part from 14 to 38 inclusive, and appears on the daily open list. All four checks must pass. The list is imported from another system. Today it contains K14, K38 and a stale entry K39.\n(1) K38 is at the numeric upper limit and appears on the list, so it is accepted.\n(2) If the only change tomorrow is removing K39 from the list, K39 changes from accepted today to rejected tomorrow.\n(3) If the upper limit is raised to 39 with today’s list unchanged, K39 is accepted but K37 is still rejected.\nWhich of the statements above are correct? (1 mark)",
+  "imageUrl": "q1.png",
+  "options": {
+   "A": "只有 (1)\n(1) only",
+   "B": "只有 (1) 及 (3)\n(1) and (3) only",
+   "C": "只有 (2) 及 (3)\n(2) and (3) only",
+   "D": "(1)、(2) 及 (3)\n(1), (2) and (3) together"
+  },
+  "correctAnswer": "B",
+  "mcType": "statements",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 2,
+  "section": "A",
+  "category": "資訊處理\nInformation Processing",
+  "questionText": "兩個 8 位元二進制補碼加法器分別儲存 01101101 和 01110100。兩者各自加上同一個非負整數 k（0 至 127，包括兩端）。有多少個 k 值會令恰好一個加法器出現有符號溢出？ (1 分)\nTwo 8-bit two’s complement adders hold 01101101 and 01110100 respectively. Each separately adds the same non-negative integer k, from 0 to 127 inclusive. For how many values of k does exactly one adder incur signed overflow? (1 mark)",
+  "imageUrl": "q2.png",
+  "options": {
+   "A": "6",
+   "B": "7",
+   "C": "12",
+   "D": "19"
+  },
+  "correctAnswer": "B",
+  "mcType": "calc",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 3,
+  "section": "A",
+  "category": "資訊處理\nInformation Processing",
+  "questionText": "標記機讀入 j4 和 k9 兩個標記。對每個標記，它先輸出下一個數字字符（9 之後回到 0），再輸出原字母的大寫形式。每個輸出字符以兩位十六進制 ASCII 碼儲存。機器比較轉換後的兩個標記，依次比較第一、第二個位元組的無符號數值，只傳送排在較前的一個。已知 0 和 A 的十進制 ASCII 碼分別為 48 和 65，數字及大寫字母各自連續編碼。傳送的兩個位元組依次是甚麼？ (1 分)\nA labeller reads two tags, j4 and k9. For each tag it outputs the next digit character (9 wraps to 0), followed by the uppercase form of the original letter. Each output character is stored as a two-digit hexadecimal ASCII code. The machine compares the converted tags by their unsigned byte values, first byte first and then the second in case of a tie. It transmits only the tag that sorts first. The decimal ASCII codes for 0 and A are 48 and 65. Digits and uppercase letters each have consecutive codes. Which two bytes are transmitted, in order? (1 mark)",
+  "imageUrl": "q3.png",
+  "options": {
+   "A": "354A",
+   "B": "394B",
+   "C": "304B",
+   "D": "4A35"
+  },
+  "correctAnswer": "C",
+  "mcType": "calc",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 4,
+  "section": "A",
+  "category": "資訊處理\nInformation Processing",
+  "questionText": "鐘錶維修室甲已有代號 007 和 7 的兩個抽屜。乙室已有代號 7，現依次登記代號 007 的新抽屜，再嘗試把甲室的 007 原號調往乙室。搬遷須通過檢查才改記錄。哪項設計及其預測均正確？ (1 分)\nWatch repair room East has two drawers coded 007 and 7. West already has 7. A new drawer coded 007 is first registered in West. East then attempts to transfer its 007 drawer to West without changing its code. A transfer updates the record only if accepted. Which design and prediction are both correct? (1 mark)",
+  "imageUrl": "q4.png",
+  "options": {
+   "A": "整數代號、室內唯一：可保存甲室兩格，乙室首次登記成功。\nInteger code, unique per room: both East drawers fit, and West’s registration succeeds.",
+   "B": "文字代號、全表唯一：可保存兩室的 7，其後搬遷失敗。\nText code, unique globally: both rooms can hold 7, and the transfer fails.",
+   "C": "文字代號、室內唯一：首次登記成功，其後原號搬遷亦成功。\nText code, unique per room: registration succeeds, and the unchanged-code transfer succeeds.",
+   "D": "文字代號、室內唯一：首次登記成功，其後原號搬遷失敗。\nText code, unique per room: registration succeeds, but the unchanged-code transfer fails."
+  },
+  "correctAnswer": "D",
+  "mcType": "single",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 5,
+  "section": "A",
+  "category": "資訊處理\nInformation Processing",
+  "questionText": "口述歷史館的 UTF-8 原稿依次有罕用字甲、原有方框「□」、罕用字乙。輸出 Big5 時，系統把不能表示的兩個罕用字各換成「□」，原有方框則可原樣儲存。館方逐次把這份 Big5 副本轉回 UTF-8，再轉為 Big5；全程沒有讀取原稿，也沒有保留替換記錄。\n(1) 只要最後的 Big5 檔與首次輸出的 Big5 檔逐位元組相同，便可證明首次輸出保留了全部原字。\n(2) 即使三個位置在最後仍各有一個方框，單看最後檔案也無法辨別哪個方框原本就是方框。\n(3) 配合支援兩個罕用字的字型，轉回 UTF-8 的中間檔便能顯示甲、乙兩個原字。\n以上哪些陳述正確？ (1 分)\nAn oral history archive’s UTF-8 original contains, in order, rare character X, a literal square □ and rare character Y. On export to Big5, X and Y are each replaced with □, which Big5 can store unchanged. The archive converts that copy back to UTF-8 and then to Big5 again, without consulting the original or storing a replacement log.\n(1) If the final Big5 file is byte-for-byte identical to the first Big5 export, this proves that the first export preserved all original characters.\n(2) Even if all three positions still contain a square, the final file alone cannot identify which square was originally literal.\n(3) With a font supporting X and Y, the intermediate UTF-8 file will display both original rare characters.\nWhich of the statements above are correct? (1 mark)",
+  "imageUrl": "q5.png",
+  "options": {
+   "A": "只有 (2)\n(2) only",
+   "B": "只有 (1) 及 (2)\n(1) and (2) only",
+   "C": "只有 (1) 及 (3)\n(1) and (3) only",
+   "D": "只有 (2) 及 (3)\n(2) and (3) only"
+  },
+  "correctAnswer": "A",
+  "mcType": "statements",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 6,
+  "section": "A",
+  "category": "資訊處理\nInformation Processing",
+  "questionText": "染布工房沿用表內的布長、用量率及 F1 的共同系數。製表員在原本空白的 C3、D3 分別填入該顏料每批的固定損耗 0.8 和 1.2。每格新預算為「（本行布長 × 本欄第 2 行的用量率 ＋ 本欄第 3 行的固定損耗）× 共同系數」。應在 C4 輸入哪條公式，才可複製至 C4:D5 的其餘各格？ (1 分)\n\n表 1：DyeGrid（顏料預算）\n | A | B | C | D | E | F\n1 |  |  |  |  |  | 1.08\n2 |  |  | 0.32 | 0.46 |  | \n3 |  |  |  |  |  | \n4 |  | 18 |  |  |  | \n5 |  | 26 |  |  |  | \nThe dye workshop keeps the lengths, usage rates and common factor F1 shown in the table. The planner enters fixed losses of 0.8 and 1.2 per batch for the respective dyes in the previously empty cells C3 and D3. Each revised estimate is (this row’s length × this column’s rate on row 2 + this column’s fixed loss on row 3) × the common factor. Which formula should be entered in C4 for copying to every other cell in C4:D5? (1 mark)\n\nTable 1: DyeGrid (Pigment estimate)\n | A | B | C | D | E | F\n1 |  |  |  |  |  | 1.08\n2 |  |  | 0.32 | 0.46 |  | \n3 |  |  |  |  |  | \n4 |  | 18 |  |  |  | \n5 |  | 26 |  |  |  | ",
+  "imageUrl": "q6.png",
+  "options": {
+   "A": "=($B4*C$2+C$3)*$F$1",
+   "B": "=($B4*C$2+C3)*$F$1",
+   "C": "=($B4*C$2+$C$3)*$F$1",
+   "D": "=($B$4*C$2+C$3)*$F$1"
+  },
+  "correctAnswer": "A",
+  "mcType": "single",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 7,
+  "section": "A",
+  "category": "互聯網及其應用\nInternet and its Applications",
+  "questionText": "義工用終端讀取值班表。防火牆只准已登記的終端連到值班服務。連線會核實伺服器身分並加密傳輸，服務本身不查核用戶。甲是獲准讀表的義工，使用未登記的私人終端；乙是無讀表權限的訪客，使用已登記的共用終端。\n(1) 按現行設定，甲被防火牆阻擋，乙卻能讀表。\n(2) 若服務加入個人登入及讀表權限檢查，其他設定不變，乙會被拒絕，甲仍無法用該私人終端讀表。\n(3) 乙能透過共用終端讀表，表示知道服務位址的旁觀者也能從傳輸中讀到明文。\n以上哪些陳述正確？ (1 分)\nVolunteers use terminals to read a duty roster. The firewall allows only registered terminals to connect to the roster service. The connection authenticates the server and encrypts the traffic. The service does not check users. Jo is authorised to read the roster but uses an unregistered personal terminal. Pat is an unauthorised visitor using a registered shared terminal.\n(1) Under the current settings the firewall blocks Jo, while Pat can read the roster.\n(2) If the service adds personal sign-in and a roster-permission check with all other settings unchanged, Pat will be denied and Jo will still be unable to read the roster on that personal terminal.\n(3) Pat can read the roster on the shared terminal, so an observer who knows the service address can also read the plaintext in transit.\nWhich of the statements above are correct? (1 mark)",
+  "imageUrl": "q7.png",
+  "options": {
+   "A": "只有 (1)\n(1) only",
+   "B": "只有 (2) 及 (3)\n(2) and (3) only",
+   "C": "(1)、(2) 及 (3)\n(1), (2) and (3) together",
+   "D": "只有 (1) 及 (2)\n(1) and (2) only"
+  },
+  "correctAnswer": "D",
+  "mcType": "statements",
+  "topicCode": "IN"
+ },
+ {
+  "questionNumber": 8,
+  "section": "A",
+  "category": "資訊處理\nInformation Processing",
+  "questionText": "燈具試驗室有兩個測試名額。下表按收到申請的先後排列，列出試算表實際儲存的評分。畫面只顯示一位小數。條件格式以儲存值比較，凡評分達到第二高申請的分數，該列便會着色，包括同分的列。名額按儲存的評分由高至低分配，同分時較早申請者優先。哪項申請會着色但不獲名額？ (1 分)\n\n表 1：LIGHT_TRIAL（按申請先後排列的試算表記錄）\n申請代號 / Application | 儲存的評分 / Stored score\nK7 | 8.641\nL3 | 8.646\nM5 | 8.641\nN2 | 8.639\nA lighting laboratory has two test slots. The table lists applications in the order received and gives the scores stored in a spreadsheet. Scores are displayed to one decimal place. A conditional formatting rule highlights every row whose stored score is at least that of the second-ranked application, including ties. Slots go to the two highest stored scores, with earlier applications taking priority in a tie. Which application is highlighted but receives no slot? (1 mark)\n\nTable 1: LIGHT_TRIAL (Spreadsheet records in order of receipt)\n申請代號 / Application | 儲存的評分 / Stored score\nK7 | 8.641\nL3 | 8.646\nM5 | 8.641\nN2 | 8.639",
+  "imageUrl": "q8.png",
+  "options": {
+   "A": "M5",
+   "B": "L3",
+   "C": "K7",
+   "D": "N2"
+  },
+  "correctAnswer": "A",
+  "mcType": "single",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 9,
+  "section": "A",
+  "category": "互聯網及其應用\nInternet and its Applications",
+  "questionText": "錄音室的網上預約系統以同一日開始後的整數分鐘記錄時段。新預約由 s 至 e，已有預約由 a 至 b，每段都包括開始分鐘、排除結束分鐘，且開始早於結束。系統已檢查四個數值的範圍，也拒絕開始時間相同的預約，例如已有預約為第 35 至 58 分鐘，新預約為第 20 至 46 分鐘，系統仍然接納。應以哪個條件取代「開始時間相同」，才會恰好拒絕所有重疊的預約，並容許首尾相接的預約？ (1 分)\nA recording studio takes online bookings in whole minutes from the start of the same day. A new booking runs from s to e and an existing one from a to b. Each includes its start minute and excludes its end minute, and each start precedes its end. The system checks all four values are in range and rejects bookings with identical start times, but accepts a new booking from minute 20 to 46 when an existing booking runs from minute 35 to 58. Which condition should replace the identical-start test to reject exactly the overlapping bookings while allowing back-to-back sessions? (1 mark)",
+  "imageUrl": "q9.png",
+  "options": {
+   "A": "s ≤ a 且 b ≤ e\ns ≤ a AND b ≤ e",
+   "B": "a ≤ s 且 s < b\na ≤ s AND s < b",
+   "C": "s < b 且 a < e\ns < b AND a < e",
+   "D": "s ≤ b 且 a ≤ e\ns ≤ b AND a ≤ e"
+  },
+  "correctAnswer": "C",
+  "mcType": "single",
+  "topicCode": "IN"
+ },
+ {
+  "questionNumber": 10,
+  "section": "A",
+  "category": "資訊處理\nInformation Processing",
+  "questionText": "潮汐觀測站每天一個檔案。每筆記錄含測點、讀數編號、觀測員及水位。同一日「測點、讀數編號」的組合須唯一。星期二的記錄為 (東,17,林,82)、(西,17,何,86)；星期三另有 (東,17,林,79)。現有兩項獨立更正，均指星期二第一筆：水位應改為 84，測點應改為西。只執行符合唯一性規則的更正，並保留其他記錄。應如何處理？ (1 分)\nA tide station keeps one file per day. Each record contains a gauge, reading number, observer and water level. The pair (gauge, reading number) must be unique within a day. Tuesday contains (East,17,Lam,82) and (West,17,Ho,86). Wednesday includes (East,17,Lam,79). Two independent corrections concern Tuesday’s first record: change its level to 84 and its gauge to West. Apply every correction that respects uniqueness and preserve the other records. What should be done? (1 mark)",
+  "imageUrl": "q10.png",
+  "options": {
+   "A": "同時改測點及水位，因為觀測員仍然不同。\nChange both gauge and level because the observers still differ.",
+   "B": "只改測點並保留水位，因為兩筆記錄的水位不同。\nChange only the gauge because the levels of the two records differ.",
+   "C": "兩項均不改，因為兩項更正涉及同一筆記錄。\nReject both corrections because they concern the same record.",
+   "D": "只改星期二首筆的水位，保留原有測點。\nChange only the level of Tuesday’s first record and retain its gauge."
+  },
+  "correctAnswer": "D",
+  "mcType": "single",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 11,
+  "section": "A",
+  "category": "資訊處理\nInformation Processing",
+  "questionText": "劇團以表格登記戲服。款式選單以名稱顯示，把 K2 等代號寫入記錄。表格新記錄的保養狀態預填「待檢」；職員可改動，儲存時會明確提交畫面上的狀態。數據表另有預設值「未分類」，只在新增記錄沒有提交狀態欄位時使用。匯入程式直接新增記錄，完全省略該欄位。\n(1) 由於表格及匯入程式寫入同一張表，匯入記錄會自動套用表格的「待檢」。\n(2) 職員在表格選擇款式名稱且保留預填狀態，所得記錄可同時存有 K2 及「待檢」。\n(3) 若只把數據表預設值改為「已接收」，其後新匯入的記錄會用新值，而表格明確提交的「待檢」仍有效。\n以上哪些陳述正確？ (1 分)\nA theatre registers costumes with a form. Its style menu displays names and writes codes such as K2. The form prefills the care status as Pending inspection. Staff may edit it and the form explicitly submits the displayed status when saved. The table has a separate default, Unclassified, used only when an insert omits the status field. An import program inserts directly and omits that field entirely.\n(1) Since both routes write to the same table, an imported row automatically receives the form’s Pending inspection status.\n(2) Choosing a style by name and keeping the prefilled status can store both K2 and Pending inspection in the same row.\n(3) If only the table default changes to Received, later imported rows use that value, while forms explicitly submitting Pending inspection still store Pending inspection.\nWhich of the statements above are correct? (1 mark)",
+  "imageUrl": "q11.png",
+  "options": {
+   "A": "只有 (1) 及 (2)\n(1) and (2) only",
+   "B": "只有 (2) 及 (3)\n(2) and (3) only",
+   "C": "只有 (1)\n(1) only",
+   "D": "(1)、(2) 及 (3)\n(1), (2) and (3) together"
+  },
+  "correctAnswer": "B",
+  "mcType": "statements",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 12,
+  "section": "A",
+  "category": "資訊處理\nInformation Processing",
+  "questionText": "圖示為包裹分流站。R 是讀碼器的輸出，M 是控制器依路線表選出的滑槽指令，G 是閘門實際採用的滑槽。一次測試只出現一處故障。包裹標籤為 LM；路線表指定 LM 用 H，LN 用 J。下列哪組觀察只顯示處理階段出錯？選項依次為 R、M、G。 (1 分)\nThe diagram shows a parcel diverter. R is the reader output, M is the chute command selected by the controller using the route table, and G is the chute actually used by the gate. A test has exactly one fault. The parcel is labelled LM. The route table assigns LM to H and LN to J. Which observations locate the fault in processing alone? Options give R, M and G in order. (1 mark)",
+  "imageUrl": "q12.png",
+  "options": {
+   "A": "LN, J, J",
+   "B": "LM, H, J",
+   "C": "LM, J, J",
+   "D": "LN, H, H"
+  },
+  "correctAnswer": "C",
+  "mcType": "single",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 13,
+  "section": "A",
+  "category": "資訊處理\nInformation Processing",
+  "questionText": "圖表記錄玻璃工房每批檢查的杯數（N）及其中有裂紋的杯數（F）。每個杯只屬一批，T 是窯爐代號。樞紐分析表按 T 分組，現取各批 F/N 的算術平均數。工房要讓每個杯的比重相同。根據表內批量，哪組須修正其結果？應改用哪個算式？ (1 分)\n\n表 1：KilnLots（窯爐檢查記錄）\nT | N | F\nKL | 16 | 4\nMR | 50 | 5\nKL | 64 | 4\nMR | 50 | 15\nThe table records the cups inspected (N) and the cracked cups among them (F) in each batch. Each cup belongs to one batch and T identifies the kiln. A pivot table groups by T and averages the batch ratios F/N. The workshop wants each inspected cup to carry equal weight. Given the batch sizes shown, which group needs its result corrected, and how? (1 mark)\n\nTable 1: KilnLots (Kiln inspection records)\nT | N | F\nKL | 16 | 4\nMR | 50 | 5\nKL | 64 | 4\nMR | 50 | 15",
+  "imageUrl": "q13.png",
+  "options": {
+   "A": "只修正 MR，將 F 的總和除以 N 的總和。\nMR only. Divide total F by total N.",
+   "B": "只修正 KL，將 F 的總和除以 N 的總和。\nKL only. Divide total F by total N.",
+   "C": "只修正 KL，將 F 的總和除以該組的批次數目。\nKL only. Divide total F by the number of batches in that group.",
+   "D": "兩組都要修正，改用有裂紋杯的批次佔該組批次的比例。\nBoth groups. Divide the number of batches containing cracked cups by the total number of batches."
+  },
+  "correctAnswer": "B",
+  "mcType": "single",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 14,
+  "section": "A",
+  "category": "電腦系統基礎\nComputer System Fundamentals",
+  "questionText": "掃描器的光學設定只有 300 和 600 dpi，軟件可在掃描後插值至 1200 dpi。掃描同一尺寸紙張時，每面在 300 dpi 佔 8 MiB；兩個方向的取樣密度均隨 dpi 成正比。32 MiB 緩衝區須同時容納整張紙的所有原始影像，不壓縮，沒有其他開銷。雙面模式每次送一張紙並讀取兩面，ipm 按面計算。\n(1) 雙面掃描後插值至 1200 dpi，可補回光學掃描時未能分辨的筆畫。\n(2) 單面可以選 600 dpi，雙面則最高只可選 300 dpi；雙面每送一張紙仍計兩個影像。\n(3) 若可用設定下雙面的 ipm 是單面的兩倍，雙面每分鐘送入的紙張數也是單面的兩倍。\n以上哪些陳述正確？ (1 分)\nA scanner offers optical settings of 300 and 600 dpi. Its software can interpolate to 1200 dpi after capture. For a sheet of the same size, one face at 300 dpi uses 8 MiB. Sampling density in each direction is proportional to dpi. A 32 MiB buffer must hold all raw images of one sheet at once, without compression or overhead. Duplex mode captures both faces in one feed. The ipm rating counts faces.\n(1) Interpolation to 1200 dpi after a duplex scan can recover strokes that the optical scan did not resolve.\n(2) Simplex can use 600 dpi, but duplex can use at most 300 dpi. Each duplex sheet still counts as two images.\n(3) If duplex ipm at a usable setting is twice the simplex ipm, duplex must feed twice as many sheets per minute.\nWhich of the statements above are correct? (1 mark)",
+  "imageUrl": "q14.png",
+  "options": {
+   "A": "只有 (1) 及 (2)\n(1) and (2) only",
+   "B": "只有 (1) 及 (3)\n(1) and (3) only",
+   "C": "只有 (2)\n(2) only",
+   "D": "只有 (2) 及 (3)\n(2) and (3) only"
+  },
+  "correctAnswer": "C",
+  "mcType": "statements",
+  "topicCode": "CS"
+ },
+ {
+  "questionNumber": 15,
+  "section": "A",
+  "category": "電腦系統基礎\nComputer System Fundamentals",
+  "questionText": "字幕員把腳踏控制器接到新電腦。安裝廠方支援套件前，廠方測試工具只顯示普通按鍵。安裝後重新測試：同一部新電腦上，測試工具及另一個音效程式都能連續顯示壓力由輕變重；剪輯軟件的輸入記錄亦顯示壓力數值，但字幕預覽速度不變。其設定只把「按鍵」連到播放動作，「壓力」尚未連到任何動作。哪項處理最有針對性？ (1 分)\nA subtitler connects a foot controller to a new computer. Before the manufacturer’s support package is installed, its test utility reports ordinary keystrokes only. After installation, that utility and a separate audio application both track a gradual increase in pressure on the same machine. The editing application’s input log also shows pressure values, but subtitle preview speed stays fixed. Its settings link a keystroke to playback and link pressure to no action. Which action best addresses the remaining problem? (1 mark)",
+  "imageUrl": "q15.png",
+  "options": {
+   "A": "重新安裝相同的支援套件，再測試踏板讀數。\nReinstall the same support package and test the pedal readings again.",
+   "B": "在剪輯軟件把壓力數值連到字幕預覽速度。\nMap pressure values to subtitle preview speed in the editing application.",
+   "C": "在操作系統提高按鍵重複速度，再測試預覽。\nIncrease keyboard repeat speed in the operating system and test preview again.",
+   "D": "更換踏板的壓力感應器，再沿用現有動作設定。\nReplace the pedal’s pressure sensor and retain the current action settings."
+  },
+  "correctAnswer": "B",
+  "mcType": "single",
+  "topicCode": "CS"
+ },
+ {
+  "questionNumber": 16,
+  "section": "A",
+  "category": "電腦系統基礎\nComputer System Fundamentals",
+  "questionText": "織機須在每次斷線後 2 秒內停下，包括剛好 2 秒。早班統計在 18:00 前量得的布長，按量度時間歸班；記錄最遲可於 18:05 送達，之後才產生正式報表。測試中兩次停機分別用了 1 秒和 3 秒。另有一筆 6 米讀數於 17:59 量得、18:02 送達。哪個驗收結果正確？ (1 分)\nA loom must stop within 2 seconds of each thread break, including exactly 2 seconds. The early shift counts lengths measured before 18:00, using measurement time to assign the shift. Records may arrive up to 18:05. The final report is produced after that. In a test, two stops take 1 and 3 seconds. A 6-metre reading measured at 17:59 arrives at 18:02. Which acceptance result is correct? (1 mark)",
+  "imageUrl": "q16.png",
+  "options": {
+   "A": "停機通過；6 米計入早班。\nStops pass; count the 6 metres in the early shift.",
+   "B": "停機通過；6 米計入下一班。\nStops pass; count the 6 metres in the next shift.",
+   "C": "停機不通過；6 米計入下一班。\nStops fail; count the 6 metres in the next shift.",
+   "D": "停機不通過；6 米計入早班。\nStops fail; count the 6 metres in the early shift."
+  },
+  "correctAnswer": "D",
+  "mcType": "single",
+  "topicCode": "CS"
+ },
+ {
+  "questionNumber": 17,
+  "section": "A",
+  "category": "電腦系統基礎\nComputer System Fundamentals",
+  "questionText": "展亭把操作系統原樣複製到新儲存裝置。開機測試顯示，大部分等候時間來自依次讀取散在不同位置的小區塊，沒有同時發出的讀取要求。哪項改良最能直接縮短這部分等候時間？ (1 分)\nA kiosk copies its operating system unchanged to a new storage device. A boot test shows most waiting time comes from reading scattered small blocks one after another, with no overlapping requests. Which improvement most directly reduces this waiting time? (1 mark)",
+  "imageUrl": "q17.png",
+  "options": {
+   "A": "增加裝置可儲存的區塊總數。\nIncrease the total number of blocks the device can store.",
+   "B": "提高連續寫入大型檔案的速度。\nIncrease the speed of sequential writes to large files.",
+   "C": "縮短單次隨機讀取的延遲。\nReduce latency per random read.",
+   "D": "增加同時處理讀取要求的數目上限。\nIncrease the maximum number of read requests handled concurrently."
+  },
+  "correctAnswer": "C",
+  "mcType": "single",
+  "topicCode": "CS"
+ },
+ {
+  "questionNumber": 18,
+  "section": "A",
+  "category": "電腦系統基礎\nComputer System Fundamentals",
+  "questionText": "校色系統有四個相同核心。先處理八幅獨立色卡，每幅佔用一個核心 2 秒。全部色卡完成後才可開始兩項局部合併，兩者互不相依，分別須連續佔用一個核心 3 秒和 5 秒。最後一次合併須待兩項局部合併均完成，另佔用一個核心 2 秒。個別工作不可拆細，忽略分配開銷。最短總時間是多少？ (1 分)\nA colour calibration system has four identical cores. It first processes eight independent charts, each using one core for 2 seconds. Only after all charts finish may two independent partial merges start. They occupy one core each for 3 and 5 uninterrupted seconds respectively. A final merge requires both partial results and takes another 2 seconds on one core. Individual tasks cannot be split. Ignore scheduling overhead. What is the shortest total time? (1 mark)",
+  "imageUrl": "q18.png",
+  "options": {
+   "A": "9 秒\n9 seconds",
+   "B": "11 秒\n11 seconds",
+   "C": "12 秒\n12 seconds",
+   "D": "14 秒\n14 seconds"
+  },
+  "correctAnswer": "B",
+  "mcType": "single",
+  "topicCode": "CS"
+ },
+ {
+  "questionNumber": 19,
+  "section": "A",
+  "category": "互聯網及其應用\nInternet and its Applications",
+  "questionText": "小劇場直播綵排。播放器每秒消耗 1 秒內容，不能跳播、加快或調低畫質。預測由現在起，首 4 秒每秒只可下載 0.5 秒內容，接着斷線 3 秒，其後每秒可下載 1 秒內容。各段內的速率穩定，下載內容可即時播放。若要一直連續播放，現在至少須已緩衝多久的內容？ (1 分)\nA theatre streams a live rehearsal. Playback consumes one second of content per second. Viewers cannot skip, speed up or reduce quality. For the next 4 seconds the connection will deliver 0.5 seconds of content per second, followed by a 3-second outage. It will then deliver 1 second of content per second. Rates are constant within each interval and incoming content is immediately playable. How much content must already be buffered now to avoid any interruption? (1 mark)",
+  "imageUrl": "q19.png",
+  "options": {
+   "A": "2 秒\n2 seconds",
+   "B": "3 秒\n3 seconds",
+   "C": "4 秒\n4 seconds",
+   "D": "5 秒\n5 seconds"
+  },
+  "correctAnswer": "D",
+  "mcType": "single",
+  "topicCode": "IN"
+ },
+ {
+  "questionNumber": 20,
+  "section": "A",
+  "category": "電腦系統基礎\nComputer System Fundamentals",
+  "questionText": "海岸圖鑑以四種色相標示 P、Q、R、S 四區。在日光下的灰階電子紙屏幕上，P、Q 同為淺灰，R、S 同為深灰；淺灰與深灰清晰可辨。每區另可使用直線或點紋，兩款紋理在兩種灰階上均清晰可辨。讀者要單憑每區的灰階與紋理識別四區。\n(1) 只在 P 加直線、Q 加點紋而讓 R、S 均沒有紋理，四區已可區分。\n(2) 若 P、R 都用直線，即使它們的灰階不同，讀者也必然無法分辨兩者。\n(3) 讓 P、R 都用直線而 Q、S 都用點紋，便可只用兩款紋理區分四區。\n以上哪些陳述正確？ (1 分)\nA coastal field guide uses four hues for zones P, Q, R and S. On its greyscale e-paper display in daylight, P and Q both appear light grey, while R and S both appear dark grey. Light and dark are clearly distinguishable. A stripe or dot texture can be added to any zone, and both are clear on either shade. Readers must identify each zone by its shade and texture alone.\n(1) Giving P stripes and Q dots while leaving R and S both untextured distinguishes all four zones.\n(2) Giving P and R stripes necessarily makes them indistinguishable even if their shades differ.\n(3) Giving P and R stripes and Q and S dots distinguishes all four zones using just two textures.\nWhich of the statements above are correct? (1 mark)",
+  "imageUrl": "q20.png",
+  "options": {
+   "A": "只有 (3)\n(3) only",
+   "B": "只有 (1) 及 (2)\n(1) and (2) only",
+   "C": "只有 (1) 及 (3)\n(1) and (3) only",
+   "D": "只有 (2) 及 (3)\n(2) and (3) only"
+  },
+  "correctAnswer": "A",
+  "mcType": "statements",
+  "topicCode": "CS"
+ },
+ {
+  "questionNumber": 21,
+  "section": "A",
+  "category": "電腦系統基礎\nComputer System Fundamentals",
+  "questionText": "一枚教學處理器依次執行「比較兩數」及「若相等則跳往 L」。技術員逐步觀察到兩數相等、相等訊號已送達指令控制部分、目的地 L 亦已正確讀入，但下一次取指令時卻仍讀取緊接的指令。哪項故障最能解釋整段觀察？ (1 分)\nA teaching processor executes “compare two numbers” followed by “branch to L if equal”. The numbers match, the equality signal reaches the instruction control circuitry, and destination L is read correctly. Yet the next fetch reads the instruction immediately after the branch. Which fault best explains all these observations? (1 mark)",
+  "imageUrl": "q21.png",
+  "options": {
+   "A": "比較電路把相等的兩數誤判為不相等。\nThe comparison circuit reports unequal values when the two inputs are equal.",
+   "B": "下一次取指令時仍選用了順序位址。\nThe next fetch still selects the sequential address.",
+   "C": "目的地欄位在讀入前已被改成順序位址。\nThe destination field changes to the sequential address before the destination is read.",
+   "D": "比較結果在送往指令控制部分之前已遺失。\nThe equality signal is lost before it reaches the instruction control circuitry."
+  },
+  "correctAnswer": "B",
+  "mcType": "single",
+  "topicCode": "CS"
+ },
+ {
+  "questionNumber": 22,
+  "section": "A",
+  "category": "互聯網及其應用\nInternet and its Applications",
+  "questionText": "裁衣室與試身室各用一個不同的 IP 網絡，共用一部有兩個網絡界面的轉送裝置。裁衣室終端經該裝置發出請求，試身室終端已收到並產生回覆。記錄顯示，試身室終端把前往其他網絡的回覆交給一部已停用的舊裝置。應更改哪項設定？ (1 分)\nA cutting room and a fitting room use different IP networks linked by a forwarding device with an interface on each network. A request from the cutting room reaches the fitting-room terminal, which generates a reply. Its log shows that it sends replies for other networks to a retired device. Which setting should be changed? (1 mark)",
+  "imageUrl": "q22.png",
+  "options": {
+   "A": "在裁衣室終端，把外送請求改交給已停用的裝置。\nOn the cutting-room terminal, send outgoing requests to the retired device as its new default gateway.",
+   "B": "在試身室終端，把預設閘道改為轉送裝置在裁衣室的界面位址。\nSet the fitting-room terminal’s default gateway to the interface address on the cutting-room side of the forwarding device.",
+   "C": "在轉送裝置，把兩個網絡界面改設為同一個位址。\nOn the forwarding device, assign the same interface address to both of its separate network connections.",
+   "D": "在試身室終端，把預設閘道改為轉送裝置在該室的界面位址。\nSet the fitting-room terminal’s default gateway to the local interface address of the forwarding device."
+  },
+  "correctAnswer": "D",
+  "mcType": "single",
+  "topicCode": "IN"
+ },
+ {
+  "questionNumber": 23,
+  "section": "A",
+  "category": "計算思維與程式編寫\nComputational Thinking and Programming",
+  "questionText": "膠片目錄的舊部分按編號遞增排列。今天收到的新膠片按收件次序加在末端，編號可穿插於舊編號之間，各編號均不同。兩部分的分界已知，搜尋期間不可更動目錄。要保證查到任何已登記的編號，同時避免在找不到時逐項讀完整個舊部分，應選哪個方法？ (1 分)\nThe old section of a film catalogue is sorted by increasing number. New films are appended in arrival order, and their numbers can fall between old numbers. Numbers are unique. The boundary is known and the catalogue cannot be changed during a search. Which method guarantees finding any registered number while avoiding a full linear scan of the old section on an unsuccessful search? (1 mark)",
+  "imageUrl": "q23.png",
+  "options": {
+   "A": "對舊部分作對分檢索；未找到才逐項檢索新增部分。\nSearch the old section by binary search, then scan new entries if needed.",
+   "B": "先比較目標與最後一個舊編號，只檢索推定包含目標的那一部分。\nCompare the target with the final old number and search only the section selected by that comparison.",
+   "C": "對整份目錄作對分檢索，遇上新增項目時才改在餘下區間逐項檢索。\nUse binary search on the entire catalogue and switch to a linear scan of the remaining interval upon reaching a new entry.",
+   "D": "逐項檢索舊部分，未找到才在新增部分由兩端向中間逐項檢索。\nScan the old section linearly, then scan the new section from both ends towards its centre if needed."
+  },
+  "correctAnswer": "A",
+  "mcType": "single",
+  "topicCode": "CT"
+ },
+ {
+  "questionNumber": 24,
+  "section": "A",
+  "category": "資訊及通訊科技對社會的影響\nSocial Implications of ICT",
+  "questionText": "排練預約表可填多個時段。使用鍵盤及讀屏軟件的用戶提交後，同時出現兩項錯誤：時段甲缺日期，時段乙已選日期但結束時間的格式錯誤。其他資料有效。目前焦點返回頁首，旁邊的錯誤文字沒有被讀出。要求用戶能定位及改正兩個欄位，並保留已有效的資料。\n(1) 若錯誤摘要把兩條訊息都連到時段甲的日期欄，兩個錯誤就都有直接通往出錯欄位的連結。\n(2) 把焦點移到可讀出的摘要，分別提供「甲：補日期」及「乙：更正結束時間格式」的連結，有助用鍵盤定位。\n(3) 乙的連結可移到保留原輸入的時間欄並讀出所需格式，讓用戶更正該值而毋須重選乙的有效日期。\n以上哪些陳述正確？ (1 分)\nA rehearsal form accepts multiple slots. A keyboard and screen-reader user submits two errors together: slot A has no date, and slot B has a valid date but a wrongly formatted end time. Other entries are valid. Focus currently returns to the page top and the error text beside the fields is not announced. Users must be able to locate and fix both fields while retaining valid entries.\n(1) If both error-summary links go to the date field in A, each error has a direct link to its faulty field.\n(2) Focusing an announced summary with separate links for “A: supply the date” and “B: correct the end-time format” helps keyboard users locate each error.\n(3) B’s link can move to the time field with its original entry retained and announce the required format, allowing correction without reselecting B’s valid date.\nWhich of the statements above are correct? (1 mark)",
+  "imageUrl": "q24.png",
+  "options": {
+   "A": "只有 (1)\n(1) only",
+   "B": "只有 (1) 及 (2)\n(1) and (2) only",
+   "C": "只有 (2) 及 (3)\n(2) and (3) only",
+   "D": "(1)、(2) 及 (3)\n(1), (2) and (3) together"
+  },
+  "correctAnswer": "C",
+  "mcType": "statements",
+  "topicCode": "SI"
+ },
+ {
+  "questionNumber": 25,
+  "section": "A",
+  "category": "互聯網及其應用\nInternet and its Applications",
+  "questionText": "蘭圃控制器斷線時，本機和圃外服務可各自修改排程。同步以斷線前的共用版本為準。只有一方改動的項目會採用其新值。若雙方對同一項目改成不同的值，系統固定採用以下四種規則之一：取本機值、取圃外值、取較遲編輯的值、取較遲開簾的值。兩邊時鐘一致。以下時間均為同一天。\n過往兩次衝突記錄如下（編輯時刻 → 所設開簾時刻）。\n甲：本機 14:02 → 07:40，圃外 14:08 → 07:50；同步後為 07:50。\n乙：本機 15:06 → 10:20，圃外 15:01 → 10:50；同步後為 10:20。\n本次斷線前，東、西、南簾分別設於 08:00、09:00、11:00。東簾：本機 16:08 → 08:20，圃外 16:02 → 08:40。西簾：本機 16:01 → 09:40，圃外 16:09 → 09:10。南簾只有本機改為 10:55。\n本次同步完成後：\n(1) 東簾設於 08:20。\n(2) 西簾設於 09:40。\n(3) 南簾設於 10:55。\n以上哪些陳述正確？ (1 分)\nWhile an orchid nursery controller is offline, its local schedule and an off-site service can be edited separately. Sync uses the common pre-disconnection version. If only one side changes an entry, that edit is adopted. If both sides change an entry to different values, the system always uses one of four rules: take the local value, the off-site value, the more recently edited value, or the later scheduled opening time. The clocks agree. All times below are on the same day.\nTwo earlier conflicts are shown as edit time → scheduled opening time.\nX: local 14:02 → 07:40, off-site 14:08 → 07:50. Result: 07:50.\nY: local 15:06 → 10:20, off-site 15:01 → 10:50. Result: 10:20.\nBefore the current disconnection, east, west and south were set to 08:00, 09:00 and 11:00 respectively. East: local 16:08 → 08:20, off-site 16:02 → 08:40. West: local 16:01 → 09:40, off-site 16:09 → 09:10. Only the local south entry was changed, to 10:55.\nAfter the current sync:\n(1) East is set to 08:20.\n(2) West is set to 09:40.\n(3) South is set to 10:55.\nWhich of the statements above are correct? (1 mark)",
+  "imageUrl": "q25.png",
+  "options": {
+   "A": "只有 (2) 及 (3)\n(2) and (3) only",
+   "B": "只有 (1) 及 (3)\n(1) and (3) only",
+   "C": "只有 (3)\n(3) only",
+   "D": "(1)、(2) 及 (3)\n(1), (2) and (3) together"
+  },
+  "correctAnswer": "B",
+  "mcType": "statements",
+  "topicCode": "IN"
+ },
+ {
+  "questionNumber": 26,
+  "section": "A",
+  "category": "互聯網及其應用\nInternet and its Applications",
+  "questionText": "漆藝工房的所有工作站同步同一資料夾。服務只保留最近一份夜間快照，每次還原均替換整個資料夾。星期一夜快照只有底稿 F；星期二早上新增 G，再刪除 F。星期二夜的新快照已取代舊快照。星期三早上刪除 G，再新增 H。現已完成同步，沒有其他備份。\n(1) 若現在直接還原，資料夾只會有 G，沒有 F 或 H。\n(2) 若要保留 H 並尋回 G，可先將 H 複製到同步資料夾以外，還原後再放回。\n(3) 只要連續還原兩次，第二次便會回到星期一夜的快照並找回 F。\n以上哪些陳述正確？ (1 分)\nA lacquer studio’s workstations synchronise the same folder. The service keeps only the latest nightly snapshot, and restore replaces the whole folder. Monday night’s snapshot contained only draft F. On Tuesday morning G was added and F deleted. Tuesday night’s snapshot then replaced Monday’s. On Wednesday morning G was deleted and H added. Synchronisation is complete and there are no other backups.\n(1) Restoring directly now leaves only G in the folder, with neither F nor H.\n(2) To keep H and recover G, copy H outside the synchronised folder before restoring, then put H back.\n(3) Restoring twice in succession goes back to Monday night’s snapshot on the second restore and recovers F.\nWhich of the statements above are correct? (1 mark)",
+  "imageUrl": "q26.png",
+  "options": {
+   "A": "只有 (1) 及 (3)\n(1) and (3) only",
+   "B": "只有 (2) 及 (3)\n(2) and (3) only",
+   "C": "(1)、(2) 及 (3)\n(1), (2) and (3) together",
+   "D": "只有 (1) 及 (2)\n(1) and (2) only"
+  },
+  "correctAnswer": "D",
+  "mcType": "statements",
+  "topicCode": "IN"
+ },
+ {
+  "questionNumber": 27,
+  "section": "A",
+  "category": "互聯網及其應用\nInternet and its Applications",
+  "questionText": "瀏覽器曾儲存一份航運公告及其版本標記。再次開啟時，瀏覽器把標記隨請求送往伺服器。雙方約定，標記仍適用便只回覆「未修改」；否則回傳現行公告全文。瀏覽器收到「未修改」，然後顯示全文。顯示的文字來自哪裏？ (1 分)\nA browser previously stored a shipping notice and its version tag. On reopening it, the browser sends the tag in its request. By agreement, the server replies “not modified” alone if the tag still applies. Otherwise it returns the full current notice. The browser receives “not modified” and displays the full text. Where did the displayed text come from? (1 mark)",
+  "imageUrl": "q27.png",
+  "options": {
+   "A": "伺服器在今次回覆的訊息本文中傳來的現行公告。\nThe current notice sent in the body of the server’s reply to this request.",
+   "B": "瀏覽器在送出請求前由版本標記解碼而成的公告。\nA notice the browser decoded from the version tag before sending the request.",
+   "C": "伺服器在收到標記後寫入瀏覽器歷史清單的公告。\nA copy the server placed in the browser’s history list after receiving the version tag.",
+   "D": "瀏覽器先前儲存並經今次回覆確認可用的公告。\nThe previously stored notice validated by the server’s reply."
+  },
+  "correctAnswer": "D",
+  "mcType": "single",
+  "topicCode": "IN"
+ },
+ {
+  "questionNumber": 28,
+  "section": "A",
+  "category": "互聯網及其應用\nInternet and its Applications",
+  "questionText": "傢俬工場的量尺經無線把讀數送至收集站，收集站經網絡線送至辦公室接收器，再由接收器寫入檔案。收集站一收妥讀數便向量尺發出確認。測試結束時，各記錄完整且已停止重試。讀數 U 和 V 都獲確認，亦均在收集站的有線出口出現。辦公室入口只記下 V；檔案內兩者皆無。\n(1) 量尺收到 U 的確認，而檔案沒有 U，足以把問題定位在辦公室寫檔步驟。\n(2) 對 U 應先查有線出口至辦公室入口；對 V 應先查辦公室收妥後的處理。\n(3) 檔案同時缺 U 和 V，足以證明修復有線傳送便可補救兩者。\n以上哪些陳述正確？ (1 分)\nA furniture workshop sends readings wirelessly from a measuring tool to a collector, then by cable to an office receiver, which writes them to a file. The collector acknowledges a reading as soon as it receives it. At the end of the test the logs are complete and retries have stopped. Readings U and V were both acknowledged and observed at the collector’s cable output. Only V was logged at the office input. Neither appears in the file.\n(1) The acknowledgement for U and its absence from the file are sufficient to locate the problem at the office file-writing step.\n(2) For U, first check between cable output and office input. For V, first check office processing after receipt.\n(3) Since both are missing from the file, fixing cable transmission alone is certain to resolve both failures.\nWhich of the statements above are correct? (1 mark)",
+  "imageUrl": "q28.png",
+  "options": {
+   "A": "只有 (2)\n(2) only",
+   "B": "只有 (1) 及 (2)\n(1) and (2) only",
+   "C": "只有 (1) 及 (3)\n(1) and (3) only",
+   "D": "只有 (2) 及 (3)\n(2) and (3) only"
+  },
+  "correctAnswer": "A",
+  "mcType": "statements",
+  "topicCode": "IN"
+ },
+ {
+  "questionNumber": 29,
+  "section": "A",
+  "category": "計算思維與程式編寫\nComputational Thinking and Programming",
+  "questionText": "燈帶編號是一串五進制數字。下列程序從最左一位開始讀取，以 full 及 short 分別累算。\n\nfull ← 0\nshort ← 0\n對字串中每個數位 d，由左至右執行\n    full ← full × 5 + d\n    如果 d ≠ 0 則\n        short ← short × 5 + d\n輸出 full − short\n\n對數字串 2031，程序輸出的十進制數值是多少？ (1 分)\nA light strip has a base-five identifier. The following routine reads its digits from left to right and accumulates full and short separately.\n\nfull ← 0\nshort ← 0\nFOR EACH digit d in the string, from left to right\n    full ← full × 5 + d\n    IF d ≠ 0 THEN\n        short ← short × 5 + d\nOUTPUT full − short\n\nWhat decimal value is output for the digit string 2031? (1 mark)",
+  "imageUrl": "q29.png",
+  "options": {
+   "A": "50",
+   "B": "66",
+   "C": "200",
+   "D": "266"
+  },
+  "correctAnswer": "C",
+  "mcType": "trace",
+  "topicCode": "CT",
+  "codeLang": "pseudo"
+ },
+ {
+  "questionNumber": 30,
+  "section": "A",
+  "category": "計算思維與程式編寫\nComputational Thinking and Programming",
+  "questionText": "配音工作室修正了清單 X 的倒序問題，並在同一版本新增「停頓」指令。用同一組聲效重試：X 原應先播雷聲後播雨聲，舊版本倒轉播放，新版本次序正確。清單 Y 的要求一直是連播兩次鐘聲；舊版本通過，新版本只播一次。清單 Z 專為新指令而設，新版本首次測試時略過了指定停頓。\n(1) 若只核對每款指定聲效是否曾播放，便會漏掉 X 的舊錯誤及 Y 的現有錯誤。\n(2) Y 的結果顯示改版後出現功能倒退，即使它的錯誤與 X 的播放次序無關。\n(3) Z 首次測試失敗，同樣足以證明舊版本原已通過的功能出現倒退。\n以上哪些陳述正確？ (1 分)\nA dubbing studio fixes reversed playlist X and introduces a pause command in the same release. The recordings used in the tests are unchanged. X should play thunder then rain. The old version reversed them and the new version plays them in order. Y has always required two successive bells. It passed before the change but now plays only one bell. Z was written specifically for the new command. Its first test skips the specified pause.\n(1) Checking only whether each required sound played at least once would miss both the old fault in X and the current fault in Y.\n(2) Y shows a regression after the release, even though its fault is unrelated to the order fault in X.\n(3) Z failing its first test is also sufficient to establish a regression in behaviour that passed in the old version.\nWhich of the statements above are correct? (1 mark)",
+  "imageUrl": "q30.png",
+  "options": {
+   "A": "只有 (2)\n(2) only",
+   "B": "只有 (1) 及 (2)\n(1) and (2) only",
+   "C": "只有 (1) 及 (3)\n(1) and (3) only",
+   "D": "(1)、(2) 及 (3)\n(1), (2) and (3) together"
+  },
+  "correctAnswer": "B",
+  "mcType": "statements",
+  "topicCode": "CT"
+ },
+ {
+  "questionNumber": 31,
+  "section": "A",
+  "category": "計算思維與程式編寫\nComputational Thinking and Programming",
+  "questionText": "一個展品以五個開關組成一個五位元輸入 b4 b3 b2 b1 b0。每個開關可獨立取 0 或 1，所有組合均可出現。展品只在下列布爾算式為真時亮燈。\n\n((b4 = 1) OR (b3 = 1)) AND\n((b2 = 1) OR (b1 = 1)) AND\nNOT ((b4 = 1) AND (b0 = 1))\n\n共有多少個不同輸入會亮燈？ (1 分)\nAn exhibit uses five switches as a five-bit input b4 b3 b2 b1 b0. Each switch independently takes 0 or 1 and every combination is possible. The exhibit lights up only when the Boolean expression below is true.\n\n((b4 = 1) OR (b3 = 1)) AND\n((b2 = 1) OR (b1 = 1)) AND\nNOT ((b4 = 1) AND (b0 = 1))\n\nHow many distinct inputs light it up? (1 mark)",
+  "imageUrl": "q31.png",
+  "options": {
+   "A": "9",
+   "B": "12",
+   "C": "15",
+   "D": "18"
+  },
+  "correctAnswer": "B",
+  "mcType": "calc",
+  "topicCode": "CT",
+  "codeLang": "pseudo"
+ },
+ {
+  "questionNumber": 32,
+  "section": "A",
+  "category": "計算思維與程式編寫\nComputational Thinking and Programming",
+  "questionText": "遊蹤活動每個站牌都列明下一站。陣列 link 依站號順序為 [3, 0, 4, 2, 2]。link 及到站清單 trail 的下標均由 0 開始。\n\npos ← 0\ntrail ← 空清單\n當 trail 不包含 pos 執行\n    將 pos 加在 trail 末端\n    pos ← link[pos]\n輸出 trail 的長度 − pos 在 trail 中首次出現的下標\n\n下列程序由第 0 站出發，最後輸出甚麼？ (1 分)\nEach trail marker indicates the next station. In station order the array link is [3, 0, 4, 2, 2]. Both link and the visit list trail are indexed from 0.\n\npos ← 0\ntrail ← empty list\nWHILE trail does not contain pos DO\n    APPEND pos TO trail\n    pos ← link[pos]\nOUTPUT length of trail − index of first occurrence of pos in trail\n\nWhat does the routine output when it starts at station 0? (1 mark)",
+  "imageUrl": "q32.png",
+  "options": {
+   "A": "2",
+   "B": "3",
+   "C": "4",
+   "D": "5"
+  },
+  "correctAnswer": "A",
+  "mcType": "trace",
+  "topicCode": "CT",
+  "codeLang": "pseudo"
+ },
+ {
+  "questionNumber": 33,
+  "section": "A",
+  "category": "計算思維與程式編寫\nComputational Thinking and Programming",
+  "questionText": "一個環形刻度盤有位置 0 至 16。指針向前越過位置 16 時，圈數加 1。程序在圈數第三次增加的那一輪結束後輸出 step。\n\npos ← 0\nstep ← 3\nlaps ← 0\n重複\n    pos ← pos + step\n    如果 pos ≥ 17 則\n        pos ← pos − 17\n        laps ← laps + 1\n    step ← step + 3\n直至 laps = 3\n輸出 step\n\n輸出的數值是多少？ (1 分)\nA circular dial has positions 0 to 16. Each forward crossing from position 16 to position 0 adds one to the lap counter. The routine outputs step after the iteration registering the third crossing.\n\npos ← 0\nstep ← 3\nlaps ← 0\nREPEAT\n    pos ← pos + step\n    IF pos ≥ 17 THEN\n        pos ← pos − 17\n        laps ← laps + 1\n    step ← step + 3\nUNTIL laps = 3\nOUTPUT step\n\nWhat value is output? (1 mark)",
+  "imageUrl": "q33.png",
+  "options": {
+   "A": "15",
+   "B": "18",
+   "C": "21",
+   "D": "24"
+  },
+  "correctAnswer": "C",
+  "mcType": "trace",
+  "topicCode": "CT",
+  "codeLang": "pseudo"
+ },
+ {
+  "questionNumber": 34,
+  "section": "A",
+  "category": "計算思維與程式編寫\nComputational Thinking and Programming",
+  "questionText": "下列程序由左至右調整布景板的標記數。陣列 tag 的下標由 0 開始，初值為 [3, 1, 4, 2, 5]。每輪只執行首個符合的分支，立即寫回同一陣列。\n\n設 k 由 1 至 4 執行\n    如果 tag[k] < tag[k − 1] 則\n        tag[k] ← tag[k] + tag[k − 1]\n    否則如果 tag[k] = tag[k − 1] 則\n        tag[k] ← 2 × tag[k]\n輸出 tag[4]\n\n程序輸出甚麼？ (1 分)\nThe following procedure adjusts stage-panel labels from left to right. Array tag starts at index 0 with values [3, 1, 4, 2, 5]. On each iteration only the first matching branch is taken and its result is written back immediately.\n\nFOR k FROM 1 TO 4 DO\n    IF tag[k] < tag[k − 1] THEN\n        tag[k] ← tag[k] + tag[k − 1]\n    ELSE IF tag[k] = tag[k − 1] THEN\n        tag[k] ← 2 × tag[k]\nOUTPUT tag[4]\n\nWhat is the output? (1 mark)",
+  "imageUrl": "q34.png",
+  "options": {
+   "A": "5",
+   "B": "7",
+   "C": "11",
+   "D": "15"
+  },
+  "correctAnswer": "D",
+  "mcType": "trace",
+  "topicCode": "CT",
+  "codeLang": "pseudo"
+ },
+ {
+  "questionNumber": 35,
+  "section": "A",
+  "category": "計算思維與程式編寫\nComputational Thinking and Programming",
+  "questionText": "裝框工場用下列程序分配墊片，每輪只可完成一整組。現以 55 塊墊片執行一次。\n\nleft ← 初始墊片數目\nneed ← 5\ngroups ← 0\n當 left ≥ need 執行\n    left ← left − need\n    groups ← groups + 1\n    如果 groups MOD 3 = 0 則\n        need ← need + 3\n\n若重新執行時只增加最初的墊片數目，最多可增加多少塊而仍然完成相同組數？ (1 分)\nA framing workshop allocates spacers using this routine. Each iteration completes one whole group. It first runs with 55 spacers.\n\nleft ← initial spacer count\nneed ← 5\ngroups ← 0\nWHILE left ≥ need DO\n    left ← left − need\n    groups ← groups + 1\n    IF groups MOD 3 = 0 THEN\n        need ← need + 3\n\nIf only the initial supply is increased for a fresh run, what is the largest number of extra spacers that leaves the completed group count unchanged? (1 mark)",
+  "imageUrl": "q35.png",
+  "options": {
+   "A": "5",
+   "B": "8",
+   "C": "10",
+   "D": "11"
+  },
+  "correctAnswer": "A",
+  "mcType": "trace",
+  "topicCode": "CT",
+  "codeLang": "pseudo"
+ },
+ {
+  "questionNumber": 36,
+  "section": "A",
+  "category": "資訊及通訊科技對社會的影響\nSocial Implications of ICT",
+  "questionText": "民間天文台接手星圖工具。主程式的開放源碼授權准許修改及公開分發。重建時必須把星表套件併入執行檔。按題設，該套件的另一份授權准許天文台內部使用及建置，但禁止向公眾分發套件或含有它的執行檔。天文台未獲其他授權，原環境及執行檔仍可用。\n(1) 原開發團隊停止維護後，天文台須重新編譯才可繼續在原環境使用現有執行檔。\n(2) 若隨下載檔附上主程式的源碼，即可公開分發含原星表套件的執行檔。\n(3) 接手者可用原套件在天文台內重建；若改用功能相容且准許公開分發的替代套件重新建置，在題設授權下便可分發該新版。\n以上哪些陳述正確？ (1 分)\nA community observatory takes over a star-chart tool. The open-source licence of the main program permits modification and public redistribution. Rebuilding it requires incorporating a star-catalogue package into the executable. Under the stated terms, the package has a separate licence permitting internal use and building at the observatory but prohibiting public distribution of the package or an executable containing it. No other permission has been granted. The original environment and executable still work.\n(1) Once the original team stops maintenance, the observatory must recompile to keep using its existing executable in that environment.\n(2) Including the main program’s source with the download permits public distribution of an executable containing the original catalogue package.\n(3) The successor can rebuild internally with the original package. Rebuilding with a functionally compatible replacement licensed for public redistribution would allow distribution of that version under the stated terms.\nWhich of the statements above are correct? (1 mark)",
+  "imageUrl": "q36.png",
+  "options": {
+   "A": "只有 (1) 及 (2)\n(1) and (2) only",
+   "B": "只有 (1) 及 (3)\n(1) and (3) only",
+   "C": "只有 (2) 及 (3)\n(2) and (3) only",
+   "D": "只有 (3)\n(3) only"
+  },
+  "correctAnswer": "D",
+  "mcType": "statements",
+  "topicCode": "SI"
+ },
+ {
+  "questionNumber": 37,
+  "section": "A",
+  "category": "資訊及通訊科技對社會的影響\nSocial Implications of ICT",
+  "questionText": "研究員要確定舊船塢首次向公眾開放的月份。網站甲、乙各用生成式人工智能改寫同一份預告，均報稱五月開放。預告只寫「預計五月」。另有兩份已核實、獨立編製的同期記錄：值勤簿記有六月的「首次公眾開放日」；攝影師的底片袋標有五月的「受邀人士預覽」。網站丙引述值勤簿寫「六月向公眾開放」，並用該底片的照片證明五月已有訪客。\n(1) 對「六月首次向公眾開放」這項主張，值勤簿與網站丙合計只提供一個獨立來源。\n(2) 即使撤去預告及甲、乙兩篇摘要，仍有同期資料支持「五月已有訪客」。\n(3) 即使撤去值勤簿及丙對它的引述，五月的預告與底片仍足以確定公眾開放已在五月發生。\n以上哪些陳述正確？ (1 分)\nA researcher wants to establish the month when an old dock first opened to the public. Websites A and B each use generative AI to paraphrase the same announcement and report a May opening. The announcement says only “expected in May”. Two authenticated contemporary records were produced independently: a duty log records the “first public opening day” in June, and a photographer’s negative sleeve labels a May event an “invited preview”. Website C cites the log for its claim that the dock opened to the public in June and uses a photo from the negative as evidence that visitors were present in May.\n(1) For the claim that the dock first opened to the public in June, the log and website C together supply one independent source.\n(2) Even if the announcement and summaries A and B are withdrawn, contemporary evidence still supports the presence of visitors in May.\n(3) Even if the log and C’s citation of it are withdrawn, the May forecast and the negative still establish that public opening took place in May.\nWhich of the statements above are correct? (1 mark)",
+  "imageUrl": "q37.png",
+  "options": {
+   "A": "只有 (1)\n(1) only",
+   "B": "只有 (1) 及 (2)\n(1) and (2) only",
+   "C": "只有 (2) 及 (3)\n(2) and (3) only",
+   "D": "(1)、(2) 及 (3)\n(1), (2) and (3) together"
+  },
+  "correctAnswer": "B",
+  "mcType": "statements",
+  "topicCode": "SI"
+ },
+ {
+  "questionNumber": 38,
+  "section": "A",
+  "category": "資訊及通訊科技對社會的影響\nSocial Implications of ICT",
+  "questionText": "屋苑原以智能電話應用程式接受維修預約，現試辦由職員全程代辦的電話熱線。甲組 50 戶沒有兼容電話，乙組 100 戶有兼容電話但不懂使用程式。兩組均可打電話。每戶最多試用一次：甲組 5 戶致電、4 戶完成；乙組 75 戶致電、45 戶完成。\n(1) 因為甲組完成的戶數較少，所以甲組來電戶的完成率也較低。\n(2) 熱線讓兩組均可繞過各自的障礙；乙組來電戶的完成率為 60%。\n(3) 若以各組全體住戶為分母，經熱線完成預約的比例是甲組 8%、乙組 45%，與只看來電戶完成率所得的高低次序相反。\n以上哪些陳述正確？ (1 分)\nAn estate formerly accepted repair bookings through a smartphone app and now pilots a fully staffed telephone booking line. Group A has 50 households without a compatible phone. Group B has 100 with a compatible phone but without the skills to use the app. Both groups can make calls. Each household could try once. In A, 5 called and 4 completed a booking. In B, 75 called and 45 completed a booking.\n(1) Fewer A households completed a booking, so A also had a lower completion rate among callers.\n(2) The hotline bypasses each group’s barrier. Among B households that called, 60% completed a booking.\n(3) Among all households in each group, 8% of A and 45% of B booked through the hotline. This reverses the ranking based only on completion among callers.\nWhich of the statements above are correct? (1 mark)",
+  "imageUrl": "q38.png",
+  "options": {
+   "A": "只有 (1) 及 (2)\n(1) and (2) only",
+   "B": "只有 (3)\n(3) only",
+   "C": "只有 (2) 及 (3)\n(2) and (3) only",
+   "D": "(1)、(2) 及 (3)\n(1), (2) and (3) together"
+  },
+  "correctAnswer": "C",
+  "mcType": "statements",
+  "topicCode": "SI"
+ },
+ {
+  "questionNumber": 39,
+  "section": "A",
+  "category": "資訊及通訊科技對社會的影響\nSocial Implications of ICT",
+  "questionText": "民間製圖小組準備在公開網站發布可下載的海濱步行圖。以下只按兩位創作者給予的許可判斷。底圖可按原貌在網上再發布，條件是署名；插畫只准用於館內展板。小組沒有其他許可。\n(1) 只發布原貌底圖並署名，符合底圖的許可。\n(2) 底圖已獲網上再發布許可，所以把插畫放在另一個圖層便可連同底圖上載。\n(3) 若要發布含該插畫的下載版，須另取得涵蓋該用途的插畫許可。\n以上哪些陳述正確？ (1 分)\nA mapping group plans to publish a downloadable waterfront map on a public website. Consider only the permissions given by its two creators. The base map may be republished online unchanged with credit. The illustration is permitted only on an exhibition board inside the gallery. The group has no other permission.\n(1) Publishing only the unchanged base map online with credit complies with its permission.\n(2) Permission to republish the base map online allows the illustration to be uploaded with it if kept on a separate layer.\n(3) Publishing a downloadable version containing that illustration requires additional permission covering that use.\nWhich of the statements above are correct? (1 mark)",
+  "imageUrl": "q39.png",
+  "options": {
+   "A": "只有 (1) 及 (3)\n(1) and (3) only",
+   "B": "只有 (1) 及 (2)\n(1) and (2) only",
+   "C": "只有 (2)\n(2) only",
+   "D": "(1)、(2) 及 (3)\n(1), (2) and (3) together"
+  },
+  "correctAnswer": "A",
+  "mcType": "statements",
+  "topicCode": "SI"
+ },
+ {
+  "questionNumber": 40,
+  "section": "A",
+  "category": "互聯網及其應用\nInternet and its Applications",
+  "questionText": "典藏系統可重用已結案的借展申請編號，以「編號、輪次」識別一宗申請。每宗須由一位保育員和一位運送員分別確認，每人只屬其中一個職務。一次有效確認須同時使用該人的通行短語及已登記實體卡。申請 K 的第一輪已結案，現處理第二輪。第二輪只有運送員乙的兩次有效確認，以及保育員丙一次只輸入通行短語的嘗試。保育員甲曾在第一輪有效確認 K。三項陳述各按題述初始記錄獨立判斷。\n(1) 即使把乙的兩次確認分開記錄，第二輪至今仍只有一個職務作出有效確認。\n(2) 甲若在第二輪以兩項憑據有效確認 K，第二輪便符合放行要求。\n(3) 若丙其後以兩項憑據確認另一編號的第二輪申請，K 的第二輪仍欠一次有效的保育員確認。\n以上哪些陳述正確？ (1 分)\nA collection system may reuse a closed loan request number. The pair (number, round) identifies a request. Release requires confirmation by one conservator and one transport officer. Each person has only one role. A valid confirmation uses both the account holder’s passphrase and registered physical card. Round 1 of request K is closed. In round 2 of K, transport officer Bo has confirmed validly twice; conservator Cy has tried with a passphrase alone. Conservator Ari validly confirmed K in round 1. Assess each statement independently from these records.\n(1) Even if Bo’s two confirmations are recorded separately, only one role has validly confirmed round 2 of K so far.\n(2) If Ari validly confirms round 2 of K using both credentials, that round qualifies for release.\n(3) If Cy later uses both credentials to confirm round 2 of a different number, round 2 of K still lacks a valid conservator confirmation.\nWhich of the statements above are correct? (1 mark)",
+  "imageUrl": "q40.png",
+  "options": {
+   "A": "只有 (1) 及 (2)\n(1) and (2) only",
+   "B": "只有 (1) 及 (3)\n(1) and (3) only",
+   "C": "只有 (2) 及 (3)\n(2) and (3) only",
+   "D": "(1)、(2) 及 (3)\n(1), (2) and (3) together"
+  },
+  "correctAnswer": "D",
+  "mcType": "statements",
+  "topicCode": "IN"
+ }
+]

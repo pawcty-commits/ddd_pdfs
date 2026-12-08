@@ -1,0 +1,194 @@
+{
+  "subjectCode": "chem",
+  "paperNo": 2,
+  "year": "CHEM-SET-2",
+  "mathDelimiter": "$",
+  "noticeZh": "非官方模擬練習 · 只供溫習之用",
+  "noticeEn": "Unofficial mock paper · for revision only",
+  "durationMinutes": 60,
+  "totalMarks": 20,
+  "instructionsZh": "本卷共三部，選答其中兩部。每部 20 分，兩部共 40 分，限時共 60 分鐘。列出計算步驟。除精確數目外，數值答案以三位有效數字表示。",
+  "instructionsEn": "Answer two of the three sections in 60 minutes. Each section carries 20 marks, giving 40 marks for two sections. Show your working. Give numerical answers to three significant figures except for exact counts.",
+  "part": "IND",
+  "paperTitleZh": "化學 全新模擬卷 — 卷二 甲部 工業化學",
+  "paperTitle": "Chemistry Mock — Paper 2 Section A Industrial Chemistry",
+  "questions": [
+    {
+      "questionNumber": 1,
+      "part": "elective",
+      "topicCode": "IND",
+      "marks": 20,
+      "totalMarks": 20,
+      "section": "A",
+      "stemZh": "工場分別監測催化劑活性、氨合成循環及甲醇反應器。三組紀錄來自獨立測試。",
+      "stemEn": "A plant monitors catalyst activity, an ammonia synthesis loop and a methanol reactor. The three records come from independent tests.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 5,
+          "totalMarks": 5,
+          "questionTextZh": "一項氣相反應遵從 $r=k[X][Y]$。在 $500.0\\,\\mathrm{K}$，新催化劑在 $[X]=0.200$ $\\mathrm{mol\\,dm^{-3}}$、$[Y]=0.300$ $\\mathrm{mol\\,dm^{-3}}$ 時的初速率為 $0.0120$ $\\mathrm{mol\\,dm^{-3}\\,s^{-1}}$。新催化劑的表觀活化能為 $74.9$ $\\mathrm{kJ\\,mol^{-1}}$。取 $R=8.314$ $\\mathrm{J\\,mol^{-1}\\,K^{-1}}$。同一溫度下，表觀速率常數與尚有活性的催化位數目成正比。",
+          "questionTextEn": "A gas reaction obeys $r=k[X][Y]$. At $500.0\\,\\mathrm{K}$, a fresh catalyst gives an initial rate of $0.0120$ $\\mathrm{mol\\,dm^{-3}\\,s^{-1}}$ when $[X]=0.200$ $\\mathrm{mol\\,dm^{-3}}$ and $[Y]=0.300$ $\\mathrm{mol\\,dm^{-3}}$. Its apparent activation energy is $74.9$ $\\mathrm{kJ\\,mol^{-1}}$. Take $R=8.314$ $\\mathrm{J\\,mol^{-1}\\,K^{-1}}$. At a given temperature the apparent rate constant is proportional to the number of active sites remaining.",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "totalMarks": 1,
+              "taskType": "calc",
+              "questionTextZh": "計算新催化劑在該溫度下的 $k$，並寫出單位。",
+              "questionTextEn": "Calculate $k$ for the fresh catalyst at this temperature. Include its unit.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "taskType": "calc",
+              "questionTextZh": "同一份催化劑經使用後，在 $520.0\\,\\mathrm{K}$ 的 $k$ 為 $0.320$ $\\mathrm{dm^3\\,mol^{-1}\\,s^{-1}}$。計算已失去活性的催化位百分率。",
+              "questionTextEn": "After service, the same catalyst has $k=0.320$ $\\mathrm{dm^3\\,mol^{-1}\\,s^{-1}}$ at $520.0\\,\\mathrm{K}$. Calculate the percentage of sites that have lost activity.",
+              "subParts": []
+            },
+            {
+              "label": "iii",
+              "marks": 2,
+              "totalMarks": 2,
+              "taskType": "short",
+              "questionTextZh": "另一次測試保持溫度及催化劑不變，把 $[X]$ 加倍、$[Y]$ 減半。分別指出初速率和 $k$ 的變化。",
+              "questionTextEn": "In another test at fixed temperature with the same catalyst, $[X]$ is doubled and $[Y]$ is halved. State the changes in the initial rate and in $k$.",
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 8,
+          "totalMarks": 8,
+          "questionTextZh": "在哈柏法裝置中，原料含微量氬。反應器出口的氨經冷凝後移走。餘下的氣體一部分排走，其餘循環再用。",
+          "questionTextEn": "In a Haber plant the feed contains traces of argon. Ammonia is condensed and removed at the reactor outlet. Part of the remaining gas is purged and the rest is recycled.",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "totalMarks": 1,
+              "taskType": "explain",
+              "questionTextZh": "為甚麼正常運作時須持續排走部分氣體？",
+              "questionTextEn": "Why is a continuous purge needed during normal operation?",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 1,
+              "totalMarks": 1,
+              "taskType": "explain",
+              "questionTextZh": "若增大排氣比例，即使每次通過反應器的轉化率不變，每摩爾新鮮氮氣所得的氨仍可能減少。為甚麼？",
+              "questionTextEn": "Why can a larger purge reduce the ammonia obtained per mole of fresh nitrogen even at the same single-pass conversion?",
+              "subParts": []
+            },
+            {
+              "label": "iii",
+              "marks": 1,
+              "totalMarks": 1,
+              "taskType": "explain",
+              "questionTextZh": "把一個只增加活性表面積的鐵催化床換入反應器。在相同溫度和壓強下，平衡混合物的組成會有甚麼變化？解釋答案。",
+              "questionTextEn": "An iron catalyst bed with greater active surface area replaces the original bed. At the same temperature and pressure, how does this affect the equilibrium composition? Explain.",
+              "subParts": []
+            },
+            {
+              "label": "iv",
+              "marks": 5,
+              "totalMarks": 5,
+              "taskType": "explain",
+              "questionTextZh": "在固定壓強、相同入口組成及相同原料流量下，較熱的催化床每小時產出較多氨。兩次測試的出口混合物均未達致平衡。（1）用 Maxwell–Boltzmann 能量分布解釋升溫對能量門檻及超越門檻的分子比例有何影響。（2）解釋觀察所得產量與氨合成的平衡趨勢如何可以並存。已知正反應放熱。",
+              "questionTextEn": "At fixed pressure, inlet composition and feed rate, a hotter catalyst bed produces more ammonia per hour. Neither outlet mixture is at equilibrium. (1) Using the Maxwell–Boltzmann energy distribution, explain the effects of heating on the energy threshold and the fraction of molecules exceeding it. (2) Explain how the observed output is consistent with the equilibrium trend for exothermic ammonia synthesis.",
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "marks": 7,
+          "totalMarks": 7,
+          "questionTextZh": "甲烷經部分氧化製成一氧化碳與氫氣，再按 $\\mathrm{CO(g)+2H_2(g)\\rightleftharpoons CH_3OH(g)}$ 合成甲醇，正反應放熱。密閉活塞反應器內的甲醇全為氣態。圖中 P、Q 依次標示第一次和第二次操作。兩次操作分別為恆溫壓縮及恆壓升溫，次序未知。每次操作前已達致平衡。甲醇的摩爾數依次穩定於 $0.400$、$0.560$ 和 $0.470\\,\\mathrm{mol}$，兩次過渡均連續。",
+          "questionTextEn": "Methane is partially oxidised to carbon monoxide and hydrogen, which form methanol by $\\mathrm{CO(g)+2H_2(g)\\rightleftharpoons CH_3OH(g)}$. The forward reaction is exothermic. All methanol in the closed piston reactor is gaseous. P and Q on the graph mark the first and second operations respectively. Isothermal compression and isobaric heating are performed once each, in unknown order, starting from equilibrium each time. The successive stable methanol amounts are $0.400$, $0.560$ and $0.470\\,\\mathrm{mol}$, with continuous transitions.",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "totalMarks": 1,
+              "taskType": "short",
+              "questionTextZh": "哪一次操作是恆溫壓縮，P 還是 Q？",
+              "questionTextEn": "Which operation is the isothermal compression, P or Q?",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 1,
+              "totalMarks": 1,
+              "taskType": "short",
+              "questionTextZh": "在 P 與 Q 之間，摩爾數再次穩定時，正逆反應速率有甚麼關係？",
+              "questionTextEn": "Between P and Q, what is the relationship between the forward and reverse rates once the amount is steady again?",
+              "subParts": []
+            },
+            {
+              "label": "iii",
+              "marks": 4,
+              "totalMarks": 4,
+              "taskType": "explain",
+              "questionTextZh": "P 前平衡時，容器體積為 1.00 $\\mathrm{dm^3}$，內有 0.500 mol 一氧化碳。P 後緊接的平台的平衡一氧化碳濃度為 0.680 $\\mathrm{mol\\,dm^{-3}}$。用圖中甲醇的變化求 P 後緊接的平台的容器體積。另有儀器記錄甲醇濃度；P 為瞬時活塞操作，其後活塞固定至 P 後緊接的平台。以數值比較 P 前與 P 剛完成但反應尚未調整時的甲醇濃度，並解釋圖中甲醇摩爾數在 P、Q 後的變化方向。",
+              "questionTextEn": "At equilibrium just before P, the volume is 1.00 $\\mathrm{dm^3}$ and the reactor contains 0.500 mol carbon monoxide. At the plateau immediately after P, the equilibrium carbon monoxide concentration is 0.680 $\\mathrm{mol\\,dm^{-3}}$. Use the methanol trace to determine the volume at this plateau. A second instrument records methanol concentration. P is an instantaneous piston operation; the piston then stays fixed until the plateau immediately after P. Compare numerically the concentrations just before and immediately after P, before chemical relaxation, and explain the directions of change in methanol amount after P and Q.",
+              "subParts": []
+            },
+            {
+              "label": "iv",
+              "marks": 1,
+              "totalMarks": 1,
+              "taskType": "equation",
+              "questionTextZh": "寫出由甲烷和氧氣經上述兩階段製成氣態甲醇的總方程式，包括物態符號。",
+              "questionTextEn": "Write the overall equation, including state symbols, for making gaseous methanol from methane and oxygen in the two stages described.",
+              "subParts": []
+            }
+          ],
+          "figureSpecId": "C2-P2IND"
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": true,
+      "isCrossTopic": false,
+      "crossTopics": [],
+      "usesHence": true,
+      "hasImage": true,
+      "imageUrl": "figures/C2-P2IND.png",
+      "figureSpecId": "C2-P2IND",
+      "imageDescription": "【構圖】密閉系統內甲醇摩爾數隨時間變化，P、Q 以虛線標出。【與過往分別】單一時間軸呈現兩次擾動及三個平台。【標籤規範】雙語軸名，縱軸單位 mol，橫軸只標事件。",
+      "designId": "C2-P2IND",
+      "_verify": {
+        "reference": "2021 Chemistry Paper 2, Section A (Industrial Chemistry), supplied blueprint",
+        "referenceSkeleton": "以活化能或溫差推算速率變化，從兩幅轉化率圖判讀操作條件。",
+        "setting": "催化劑老化測試、氨循環排氣及甲醇反應器的兩次擾動",
+        "skeleton": "校正溫度求活性 → 分清循環和反應器效應 → 由物料收支還原活塞體積及兩種訊號",
+        "skeleton-differs": "從時間圖和另一成分的獨立分析還原未量度的瞬態；其餘部件分開考查動力學及產率。",
+        "difficultyRationale": "第二個平台只量得 CO 濃度，必須結合甲醇進度還原體積，再區分壓縮瞬間的濃度跳變與其後摩爾數變化。",
+        "equations": [
+          "2CH4(g) + O2(g) -> 2CH3OH(g)",
+          "CO(g) + 2H2(g) <=> CH3OH(g)",
+          "N2(g) + 3H2(g) <=> 2NH3(g)",
+          "2CH4(g) + O2(g) -> 2CO(g) + 4H2(g)"
+        ]
+      },
+      "figures": [
+        {
+          "figureSpecId": "C2-P2IND",
+          "imageUrl": "figures/C2-P2IND.png",
+          "svgUrl": "figures/C2-P2IND.svg",
+          "imageDescription": "【構圖】密閉系統內甲醇摩爾數隨時間變化，P、Q 以虛線標出。【與過往分別】單一時間軸呈現兩次擾動及三個平台。【標籤規範】雙語軸名，縱軸單位 mol，橫軸只標事件。",
+          "appliesTo": "c"
+        }
+      ]
+    }
+  ],
+  "questionCount": 1,
+  "topicCode": "IND"
+}

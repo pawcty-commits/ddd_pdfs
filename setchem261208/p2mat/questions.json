@@ -1,0 +1,173 @@
+{
+  "subjectCode": "chem",
+  "paperNo": 2,
+  "year": "CHEM-SET-2",
+  "mathDelimiter": "$",
+  "noticeZh": "非官方模擬練習 · 只供溫習之用",
+  "noticeEn": "Unofficial mock paper · for revision only",
+  "durationMinutes": 60,
+  "totalMarks": 20,
+  "instructionsZh": "本卷共三部，選答其中兩部。每部 20 分，兩部共 40 分，限時共 60 分鐘。列出計算步驟。除精確數目外，數值答案以三位有效數字表示。",
+  "instructionsEn": "Answer two of the three sections in 60 minutes. Each section carries 20 marks, giving 40 marks for two sections. Show your working. Give numerical answers to three significant figures except for exact counts.",
+  "part": "MAT",
+  "paperTitleZh": "化學 全新模擬卷 — 卷二 乙部 物料化學",
+  "paperTitle": "Chemistry Mock — Paper 2 Section B Materials Chemistry",
+  "questions": [
+    {
+      "questionNumber": 1,
+      "part": "elective",
+      "topicCode": "MAT",
+      "marks": 20,
+      "totalMarks": 20,
+      "section": "B",
+      "stemZh": "一個材料測試室為可重用的溫度標籤選擇纖維背層、光學組件和固定件。",
+      "stemEn": "A materials laboratory is choosing a fibre backing, optical components and fasteners for a reusable temperature label.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 5,
+          "totalMarks": 5,
+          "questionTextZh": "背層 P、Q 一種是純纖維素，另一種是純甲殼素。只有 Q 含氮。兩者的鏈均有羥基，甲殼素的鏈另有乙酰氨基。標籤內一層液晶的反射顏色隨溫度改變。",
+          "questionTextEn": "Backings P and Q are pure cellulose and pure chitin, one of each. Only Q contains nitrogen. Both chains have hydroxyl groups. Chitin also has acetamido groups. A liquid-crystal layer in the label changes its reflected colour with temperature.",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "totalMarks": 2,
+              "taskType": "explain",
+              "questionTextZh": "一名技術員以「P 的鏈之間有氫鍵」作為鑑別 P 的唯一證據。評價這項證據，並根據元素分析鑑別 P。",
+              "questionTextEn": "A technician offers hydrogen bonding between the chains of P as the sole evidence for its identity. Evaluate that evidence and identify P from the elemental analysis.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 1,
+              "totalMarks": 1,
+              "taskType": "short",
+              "questionTextZh": "寫出液晶即使能像液體般流動，仍保留的一項分子排列特徵。",
+              "questionTextEn": "State one feature of molecular arrangement retained by a liquid crystal that flows like a liquid.",
+              "subParts": []
+            },
+            {
+              "label": "iii",
+              "marks": 2,
+              "totalMarks": 2,
+              "taskType": "short",
+              "questionTextZh": "標籤在升溫時於 $31.0$ 至 $34.0$ ${}^\\circ\\mathrm{C}$ 呈綠色，在兩端以外呈藍色。只看一次顏色。綠色讀數容許報告甚麼？藍色讀數有哪一項歧義？",
+              "questionTextEn": "On heating, the label is green from $31.0$ to $34.0$ ${}^\\circ\\mathrm{C}$ inclusive and blue outside that interval. The colour is read once. What can be reported for a green reading, and what ambiguity remains for a blue reading?",
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 7,
+          "totalMarks": 7,
+          "questionTextZh": "製造透明視窗前，供應商以甲醇和甲基丙烯酸乙酯製備甲基丙烯酸甲酯（MMA），另一生成物是乙醇。四者的化學計量比為 $1:1:1:1$。甲醇、甲基丙烯酸乙酯和 MMA 的摩爾質量依次為 $32.0$、$114$ 和 $100$ $\\mathrm{g\\,mol^{-1}}$。MMA 的結構簡式為 $\\mathrm{CH_{2}=C(CH_{3})COOCH_{3}}$。",
+          "questionTextEn": "Before making the clear window, a supplier reacts methanol with ethyl methacrylate to make methyl methacrylate (MMA) and ethanol. All four stoichiometric coefficients are one. The molar masses of methanol, ethyl methacrylate and MMA are $32.0$, $114$ and $100$ $\\mathrm{g\\,mol^{-1}}$ respectively. The condensed structure of MMA is $\\mathrm{CH_{2}=C(CH_{3})COOCH_{3}}$.",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "totalMarks": 1,
+              "taskType": "calc",
+              "questionTextZh": "計算這一步製備 MMA 的原子經濟，以 MMA 為唯一目標產物。",
+              "questionTextEn": "Calculate the atom economy for preparing MMA in this step, taking MMA as the sole desired product.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 1,
+              "totalMarks": 1,
+              "taskType": "explain",
+              "questionTextZh": "供應商把生成的乙醇全部出售。這會否改變 (i) 的數值？解釋答案。",
+              "questionTextEn": "The supplier sells all the ethanol formed. Does this change the value in (i)? Explain.",
+              "subParts": []
+            },
+            {
+              "label": "iii",
+              "marks": 1,
+              "totalMarks": 1,
+              "taskType": "equation",
+              "questionTextZh": "寫出 MMA 生成聚甲基丙烯酸甲酯（PMMA）的聚合方程式，以結構式表示重複單位。",
+              "questionTextEn": "Write the polymerisation equation forming poly(methyl methacrylate) (PMMA) from MMA, showing the structure of the repeating unit.",
+              "subParts": []
+            },
+            {
+              "label": "iv",
+              "marks": 2,
+              "totalMarks": 2,
+              "taskType": "explain",
+              "questionTextZh": "把線型 PMMA 視窗和具三維共價網絡的熱固性固定夾分別加熱至各自分解溫度以下。解釋為甚麼只有視窗可受熱重新模塑。",
+              "questionTextEn": "A linear PMMA window and a thermosetting clip with a three-dimensional covalent network are separately heated below their decomposition temperatures. Explain why only the window can be remoulded with heat.",
+              "subParts": []
+            },
+            {
+              "label": "v",
+              "marks": 2,
+              "totalMarks": 2,
+              "taskType": "short",
+              "questionTextZh": "視窗邊緣使用輕度硫化天然橡膠作密封圈。指出硫化時形成的一項結構特徵，以及與未硫化天然橡膠相比，在相同適度拉伸後卸力時的一項改善。",
+              "questionTextEn": "The window is sealed with lightly vulcanised natural rubber. State one structural feature formed by vulcanisation and one improvement on releasing the same moderate stretch compared with unvulcanised rubber.",
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "marks": 8,
+          "totalMarks": 8,
+          "questionTextZh": "設計人員檢驗標籤的金屬接點，並為固定件訂定測試準則。",
+          "questionTextEn": "The designers test metal contacts and specify tests for the fasteners.",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 4,
+              "totalMarks": 4,
+              "taskType": "explain",
+              "questionTextZh": "兩批銅接點的內部原子均源自立方最密堆積晶格。甲批有 15.0% 原子位於表面，整體平均每原子有 11.4 個最近鄰；乙批有 45.0% 原子位於表面，整體平均為 10.8。把數據視為精確值。假設兩批的表面原子平均最近鄰數相同，內部原子的平均最近鄰數也相同。供應商指甲批讀數符合「表面每原子有 8 個最近鄰，內部晶格完整」，故兩批均可通過此結構規格。說明完整內部原子的最近鄰在三層中的分布，從兩批數據估計兩類原子的平均最近鄰數，並評價供應商的判斷。",
+              "questionTextEn": "Interior atoms in two batches of copper contacts are based on a cubic close-packed lattice. Batch A has 15.0% surface atoms and an overall mean of 11.4 nearest neighbours per atom. Batch B has 45.0% surface atoms and a mean of 10.8. Treat the data as exact. Assume a common mean for surface atoms in both batches and a common mean for interior atoms. The supplier says batch A fits a specification of eight neighbours per surface atom and an intact interior, so both batches pass. Describe the three-layer neighbour distribution for an intact interior atom, estimate the two category means from both batches, and assess the claim.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 4,
+              "totalMarks": 4,
+              "taskType": "explain",
+              "questionTextZh": "固定件須經多次濕洗。甲建議用含鉻不銹鋼。乙把聚乳酸（PLA）固定件放入溫暖的濕堆肥，取出後發現質量減少，便聲稱 PLA 已完全生物降解。解釋鉻如何有助固定件耐濕洗，並評價乙的證據。提出一項有對照的量度，檢驗微生物有否把 PLA 中的碳轉化為二氧化碳。",
+              "questionTextEn": "Fasteners undergo repeated wet cleaning. One designer proposes chromium-containing stainless steel. Another finds that a PLA fastener loses mass in warm, moist compost and claims complete biodegradation. Explain how chromium helps the fastener withstand cleaning, and assess the evidence. Propose a controlled measurement of microbial conversion of PLA carbon to carbon dioxide.",
+              "subParts": []
+            }
+          ]
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": true,
+      "isCrossTopic": false,
+      "crossTopics": [],
+      "usesHence": true,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P2MAT",
+      "_verify": {
+        "reference": "2021 Chemistry Paper 2, Section B (Materials Chemistry), supplied blueprint",
+        "referenceSkeleton": "由指定路線分析單體合成，比較餐盒物料及指出鐵晶格的配位數。",
+        "setting": "溫度標籤、單體採購、銅接點和固定件",
+        "skeleton": "判讀纖維與聚合物證據 → 用雙批次加權觀察反推表面和內部結構 → 檢驗規格",
+        "skeleton-differs": "把已知配位數的正向運算改為兩個不同試片的逆向推算及獨立核查。",
+        "difficultyRationale": "一批資料可同時符合多個晶格模型；須用表面比例不同的第二批資料分辨模型及評估驗收。",
+        "equations": [
+          "n CH2=C(CH3)COOCH3(l) -> [-CH2-C(CH3)(COOCH3)-]n(s)",
+          "CH2=C(CH3)COOCH2CH3(l) + CH3OH(l) <=> CH2=C(CH3)COOCH3(l) + CH3CH2OH(l)"
+        ]
+      }
+    }
+  ],
+  "questionCount": 1,
+  "topicCode": "MAT"
+}

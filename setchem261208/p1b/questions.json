@@ -1,0 +1,1266 @@
+{
+  "subjectCode": "chem",
+  "paperNo": 1,
+  "part": "B",
+  "year": "CHEM-SET-2",
+  "mathDelimiter": "$",
+  "noticeZh": "非官方模擬練習 · 只供溫習之用",
+  "noticeEn": "Unofficial mock paper · for revision only",
+  "paperTitleZh": "化學 全新模擬卷 — 卷一乙部",
+  "paperTitle": "Chemistry Mock — Paper 1 Section B",
+  "durationMinutes": 150,
+  "totalMarks": 84,
+  "instructionsZh": "回答本部分所有題目。計算題須列出步驟。除另有說明外，非整數的數值答案以三位有效數字表示。150 分鐘為整份卷一的作答時間。",
+  "instructionsEn": "Answer all questions in this section. Show working in calculations. Unless otherwise specified, give non-integer numerical answers to three significant figures. The 150 minutes apply to Paper 1 as a whole.",
+  "questions": [
+    {
+      "questionNumber": 1,
+      "part": "I",
+      "topicCode": "PE",
+      "section": "B",
+      "stemZh": "圖示一個太陽能蒸餾箱。淺盤裝有只含水和不揮發鹽的鹽水，玻璃蓋的內面向集水槽傾斜。日照相同的兩次測試中，淺盤的淨失水量相同。第二次在玻璃內面中段裝上一條凸邊，收集瓶的增重卻較少。",
+      "stemEn": "The diagram shows a solar still. A shallow tray holds water and a non-volatile salt. The inside of the glass cover slopes towards a collecting gutter. Under identical sunlight the brine tray shows the same net loss of water in two trials. In the second trial a raised lip halfway down the inside of the glass reduces the mass gained by the collecting bottle.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "解釋為何正常運作時瓶內收集到的水含鹽量遠低於盤中的水。",
+          "questionTextEn": "Explain why water collected in the bottle during normal operation contains far less salt than the water in the tray.",
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "兩次淺盤各淨失水 32.0 g，集水瓶分別增重 29.0 g 和 24.0 g。遮光並移走凸邊後，第二個瓶再增重 5.00 g，而淺盤質量不變。這 5.00 g 液體蒸乾留下 0.0250 g 鹽。已知其來源只有純水凝結液及含 5.00%（質量計）鹽的飛濺液滴。以質量收支判斷可否把整個延遲收集量計為蒸餾所得的水。",
+          "questionTextEn": "The trays each lose 32.0 g; the bottles gain 29.0 g and 24.0 g respectively. After shading the still and removing the lip, the second bottle gains another 5.00 g while tray mass stays constant. Evaporating this late collection leaves 0.0250 g salt. Its only sources are pure condensate and entrained brine droplets containing 5.00% salt by mass. Use a mass balance to assess whether the entire late collection can be credited as distilled water.",
+          "subParts": []
+        },
+        {
+          "label": "c",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "陽光免費。指出大量供應淡水時，每天產量偏低仍會帶來的一項成本。",
+          "questionTextEn": "Sunlight is free. Identify one cost that low daily output would impose on a large freshwater supply scheme.",
+          "subParts": []
+        }
+      ],
+      "marks": 4,
+      "totalMarks": 4,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": true,
+      "isCrossTopic": false,
+      "crossTopics": [],
+      "usesHence": false,
+      "hasImage": true,
+      "imageUrl": "figures/C2-P1BQ1.png",
+      "figureSpecId": "C2-P1BQ1",
+      "imageDescription": "【構圖】太陽能蒸餾箱剖面、可拆凸邊和收集槽【與過往分別】同一箱內比較玻璃排水【標籤規範】部件中英並列",
+      "designId": "C2-P1B-01",
+      "_verify": {
+        "reference": "2026 P1B Q1 (supplied blueprint)",
+        "setting": "太陽能蒸餾箱的集水凸邊",
+        "skeleton": "以盤瓶差量定位延遲收集 → 以不揮發鹽示蹤區分兩種水源",
+        "skeleton-differs": "以獨立鹽示蹤分辨延遲收集和蒸餾成效。",
+        "difficultyRationale": "追回的質量剛好填補集水差額，但須用鹽量推回整滴鹽水質量，才能辨認真正的凝結水。",
+        "equations": []
+      },
+      "figures": [
+        {
+          "figureSpecId": "C2-P1BQ1",
+          "imageUrl": "figures/C2-P1BQ1.png",
+          "svgUrl": "figures/C2-P1BQ1.svg",
+          "imageDescription": "【構圖】太陽能蒸餾箱剖面、可拆凸邊和收集槽【與過往分別】同一箱內比較玻璃排水【標籤規範】部件中英並列",
+          "appliesTo": "whole"
+        }
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "part": "I",
+      "topicCode": "MET",
+      "section": "B",
+      "stemZh": "一個搪瓷鋼製熱水缸內裝有可更換的鎂棒，鎂棒以金屬螺帽與鋼壁相連。搪瓷有一處缺口，水可接觸該處的鋼。一次維修中，螺帽被尼龍配件取代，鎂棒自此與鋼壁完全電絕緣。",
+      "stemEn": "An enamel-lined steel hot-water cylinder has a replaceable magnesium rod bonded to its steel wall by a metal nut. A chip in the enamel exposes steel to water. During servicing the nut is replaced by a nylon fitting that completely electrically isolates the rod from the steel.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "換上尼龍前，在金屬連接中量得流向鋼壁的電量相當於 0.180 mol 電子；同期鎂棒有 0.120 mol 鎂被氧化成鎂離子。鎂棒其餘的電子在其本身的表面被消耗。求經金屬連接到達鋼壁的電子佔鎂所釋出電子的百分率，並解釋為何換件後即使鎂仍失重，也不足以證明缺口處的鋼受保護。",
+          "questionTextEn": "Before fitting the nylon, charge equivalent to 0.180 mol electrons flowed through the metal connection to the steel while 0.120 mol magnesium was oxidised to magnesium ions. The remaining electrons were consumed at the rod surface. What percentage of the electrons released by magnesium reached the steel? Explain why continued rod mass loss after replacement would be insufficient evidence of protection at the chip.",
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "保留尼龍接頭。技術員把銅箔緊貼鋼壁覆蓋缺口，但箔上有小孔，露出一點鋼。把這項修補與完整防水搪瓷修補比較。哪一項較能保護缺口？以兩項修補在水中所起的作用解釋。",
+          "questionTextEn": "The nylon fitting stays in place. A copper foil patch touches the steel and covers the chip except for a pinhole exposing steel. Compare this repair with an intact waterproof enamel patch. Which better protects the chip? Explain what each repair does in water.",
+          "subParts": []
+        }
+      ],
+      "marks": 4,
+      "totalMarks": 4,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": false,
+      "isCrossTopic": true,
+      "crossTopics": [
+        "RDX"
+      ],
+      "usesHence": false,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1B-02",
+      "_verify": {
+        "reference": "2026 P1B Q2 (supplied blueprint)",
+        "setting": "搪瓷熱水缸維修後失去保護",
+        "skeleton": "由鎂失重計電量 → 分開局部腐蝕及外電路電量 → 比較缺口修補",
+        "skeleton-differs": "加入失重與外電路量度並不等價的證據。",
+        "difficultyRationale": "須用電量審核犧牲陽極的實際保護作用，再判斷接觸銅與完整搪瓷的不同後果。",
+        "equations": [
+          "Mg(s) -> Mg^2+(aq) + 2e^-",
+          "Fe(s) -> Fe^2+(aq) + 2e^-"
+        ]
+      }
+    },
+    {
+      "questionNumber": 3,
+      "part": "I",
+      "topicCode": "MW1",
+      "section": "B",
+      "stemZh": "表一記錄從一批只含三種穩定硅同位素的樣本分出兩份後的資料。表二列出單質硅的物性。以質量數作為各同位素的相對質量。",
+      "stemEn": "Table 1 describes the two fractions obtained from a sample containing three stable silicon isotopes. Table 2 gives properties of elemental silicon. Use each mass number as the relative isotopic mass.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 3,
+          "totalMarks": 3,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "硅的不同同位素，其原子在組成上有何相同和不同？",
+              "questionTextEn": "How do atoms of different silicon isotopes compare in composition?",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "計算原樣本中硅的相對原子質量。",
+              "questionTextEn": "Calculate the relative atomic mass of silicon in the original sample.",
+              "subParts": []
+            }
+          ],
+          "questionTextZh": "",
+          "questionTextEn": "",
+          "figures": [
+            {
+              "figureSpecId": "C2-P1BQ3-a",
+              "imageUrl": "figures/C2-P1BQ3-a.png",
+              "svgUrl": "figures/C2-P1BQ3-a.svg",
+              "imageDescription": "【構圖】分離後兩份原子的比例及同位素組成【與過往分別】同時提供份額和份內組成【標籤規範】欄名中英並列",
+              "appliesTo": "a",
+              "altZh": "第 1 份佔原子總數 20.0%，全為硅-28；第 2 份佔 80.0%，其中硅-28、-29、-30 分別為 25.0%、50.0%、25.0%。",
+              "altEn": "Fraction 1 contains 20.0% of all atoms and is entirely Si-28. Fraction 2 contains 80.0%; within it Si-28, -29 and -30 account for 25.0%, 50.0% and 25.0%."
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "有學生提出固態硅由簡單分子組成。根據表二及硅在周期表的位置，提出較合理的結構並解釋它的高熔點。",
+          "questionTextEn": "A student proposes that solid silicon consists of simple molecules. Using Table 2 and silicon’s position in the Periodic Table, propose a more plausible structure and account for its high melting point.",
+          "subParts": [],
+          "figures": [
+            {
+              "figureSpecId": "C2-P1BQ3-b",
+              "imageUrl": "figures/C2-P1BQ3-b.png",
+              "svgUrl": "figures/C2-P1BQ3-b.svg",
+              "imageDescription": "【構圖】固態硅物性資料【與過往分別】連結族別和整體鍵合【標籤規範】欄名及物性中英並列",
+              "appliesTo": "b",
+              "altZh": "硅的熔點為 1414 ${}^\\circ\\text{C}$，質脆，在室溫下導電性微弱。",
+              "altEn": "Silicon melts at 1414 ${}^\\circ\\text{C}$, is brittle, and conducts weakly at room temperature."
+            }
+          ],
+          "figureSpecId": "C2-P1BQ3-b"
+        },
+        {
+          "label": "c",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "用點和叉繪出 $\\mathrm{Si_{2}H_{6}}$ 的外層電子圖。兩個硅原子直接相連。",
+          "questionTextEn": "Draw a dot-and-cross diagram showing the outer electrons of $\\mathrm{Si_{2}H_{6}}$. The silicon atoms are directly bonded.",
+          "subParts": []
+        }
+      ],
+      "marks": 6,
+      "totalMarks": 6,
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": false,
+      "isCrossTopic": true,
+      "crossTopics": [
+        "PAT"
+      ],
+      "usesHence": false,
+      "hasImage": true,
+      "imageUrl": "figures/C2-P1BQ3-a.png",
+      "figureSpecId": "C2-P1BQ3-a",
+      "imageDescription": "【構圖】分離後兩份原子的比例及同位素組成【與過往分別】同時提供份額和份內組成【標籤規範】欄名中英並列",
+      "designId": "C2-P1B-03",
+      "_verify": {
+        "reference": "2026 P1B Q3 (supplied blueprint)",
+        "setting": "分成兩份的同位素樣本與硅的鍵合",
+        "skeleton": "按兩層原子分率重建平均質量→由物性判定鍵合尺度→以價電子補全雙中心分子",
+        "skeleton-differs": "以分離後的兩份數據還原原樣本，再畫含同元素中心鍵的電子圖。",
+        "difficultyRationale": "必須對分出的原子而非兩份樣本作正確加權。",
+        "equations": []
+      },
+      "figures": [
+        {
+          "figureSpecId": "C2-P1BQ3-a",
+          "imageUrl": "figures/C2-P1BQ3-a.png",
+          "svgUrl": "figures/C2-P1BQ3-a.svg",
+          "imageDescription": "【構圖】分離後兩份原子的比例及同位素組成【與過往分別】同時提供份額和份內組成【標籤規範】欄名中英並列",
+          "appliesTo": "a",
+          "altZh": "第 1 份佔原子總數 20.0%，全為硅-28；第 2 份佔 80.0%，其中硅-28、-29、-30 分別為 25.0%、50.0%、25.0%。",
+          "altEn": "Fraction 1 contains 20.0% of all atoms and is entirely Si-28. Fraction 2 contains 80.0%; within it Si-28, -29 and -30 account for 25.0%, 50.0% and 25.0%."
+        },
+        {
+          "figureSpecId": "C2-P1BQ3-b",
+          "imageUrl": "figures/C2-P1BQ3-b.png",
+          "svgUrl": "figures/C2-P1BQ3-b.svg",
+          "imageDescription": "【構圖】固態硅物性資料【與過往分別】連結族別和整體鍵合【標籤規範】欄名及物性中英並列",
+          "appliesTo": "b",
+          "altZh": "硅的熔點為 1414 ${}^\\circ\\text{C}$，質脆，在室溫下導電性微弱。",
+          "altEn": "Silicon melts at 1414 ${}^\\circ\\text{C}$, is brittle, and conducts weakly at room temperature."
+        }
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "part": "I",
+      "topicCode": "FF",
+      "section": "B",
+      "stemZh": "圖示液態烴 V 的結構。V 的閃點低於室溫。在暗處，將少量溶於惰性溶劑的溴滴入過量 V 中。",
+      "stemEn": "The structure of liquid hydrocarbon V is shown. Its flash point is below room temperature. In the dark, a little bromine in an inert solvent is added to excess V.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 2,
+          "totalMarks": 2,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "寫出立即可見的一項變化。",
+              "questionTextEn": "State one immediately visible change.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "繪出有機生成物的結構；不用表示立體排列。",
+              "questionTextEn": "Draw the organic product, omitting stereochemistry.",
+              "subParts": []
+            }
+          ],
+          "questionTextZh": "",
+          "questionTextEn": ""
+        },
+        {
+          "label": "b",
+          "marks": 3,
+          "totalMarks": 3,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "根據閃點資料，指出應印在 V 瓶上的一個危險象形圖。",
+              "questionTextEn": "From the flash-point information, identify one hazard pictogram for the bottle of V.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "在密閉容器內將 1.50 mol V 與 9.00 mol 氧氣混合。只有部分 V 完全燃燒，氧氣用盡，其餘 V 不變。生成多少摩爾二氧化碳？",
+              "questionTextEn": "A closed vessel contains 1.50 mol of V and 9.00 mol of oxygen. Part of V burns completely until the oxygen runs out; the rest of V remains unchanged. How many moles of carbon dioxide form?",
+              "subParts": []
+            },
+            {
+              "label": "iii",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "在另一次燃燒中，所有氧氣均用盡，生成物只有水蒸氣、一氧化碳及二氧化碳。冷卻並除去水後，所得 100.0 $\\mathrm{cm^3}$ 氣體包含 20.0 $\\mathrm{cm^3}$ 原先加入的惰性氬氣。以過量氫氧化鉀溶液吸收二氧化碳後，乾燥氣體餘下 60.0 $\\mathrm{cm^3}$。各體積均在相同條件下量度。寫出這次燃燒的方程式，包括燃燒溫度下的物態符號。",
+              "questionTextEn": "In a separate burn all oxygen is consumed; the only products are steam, carbon monoxide and carbon dioxide. After cooling and removing water, the 100.0 $\\mathrm{cm^3}$ gas mixture includes 20.0 $\\mathrm{cm^3}$ of argon originally added as an inert tracer. Absorption of carbon dioxide by excess potassium hydroxide leaves 60.0 $\\mathrm{cm^3}$ of dry gas. Volumes are measured under the same conditions. Write the combustion equation, including states for the products at the combustion temperature.",
+              "subParts": []
+            }
+          ],
+          "questionTextZh": "",
+          "questionTextEn": ""
+        }
+      ],
+      "marks": 5,
+      "totalMarks": 5,
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": false,
+      "isCrossTopic": true,
+      "crossTopics": [
+        "ORG"
+      ],
+      "usesHence": false,
+      "hasImage": true,
+      "imageUrl": "figures/C2-P1BQ4.png",
+      "figureSpecId": "C2-P1BQ4",
+      "imageDescription": "【構圖】六碳開鏈烯烴的鍵線結構【與過往分別】單一內部雙鍵和對稱碳骨架【標籤規範】用 V 標識",
+      "designId": "C2-P1B-04",
+      "_verify": {
+        "reference": "2026 P1B Q4 (supplied blueprint)",
+        "setting": "開鏈對稱烯烴的溴加成和兩種供氧條件",
+        "skeleton": "由限量氧決定燃料轉化量 → 從吸收及示蹤氣量分辨兩種碳氧化物 → 配平",
+        "skeleton-differs": "以選擇吸收和示蹤氣量重建碳的去向，再寫不完全燃燒式。",
+        "difficultyRationale": "兩次燃燒分別要辨認限量試劑和乾氣中的旁觀氣體，方能建立碳及氧收支。",
+        "equations": [
+          "C6H12(l) + Br2(soln) -> C6H12Br2(soln)",
+          "C6H12(l) + 9O2(g) -> 6CO2(g) + 6H2O(g)",
+          "2C6H12(l) + 15O2(g) -> 6CO(g) + 6CO2(g) + 12H2O(g)"
+        ]
+      },
+      "figures": [
+        {
+          "figureSpecId": "C2-P1BQ4",
+          "imageUrl": "figures/C2-P1BQ4.png",
+          "svgUrl": "figures/C2-P1BQ4.svg",
+          "imageDescription": "【構圖】六碳開鏈烯烴的鍵線結構【與過往分別】單一內部雙鍵和對稱碳骨架【標籤規範】用 V 標識",
+          "appliesTo": "whole"
+        }
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "part": "I",
+      "topicCode": "AB",
+      "section": "B",
+      "stemZh": "一份 2.50 g 的乾樣本只含無水硫酸鎂和無水氯化鎂。將樣本完全溶於水，配成 200.0 $\\text{cm}^3$ 溶液。取 25.0 $\\text{cm}^3$，加入 10.0 $\\text{cm}^3$ 0.0500 M 硫酸鈉標準溶液，再加入過量氯化鋇溶液。收集沉澱物，清洗並弄乾至質量不變，得 0.467 g 固體。摩爾質量（$\\text{g mol}^{-1}$）：硫酸鈉 142，硫酸鎂 120.4，硫酸鋇 233.4。",
+      "stemEn": "A 2.50 g dry sample contains only anhydrous magnesium sulphate and anhydrous magnesium chloride. It is dissolved and made up to 200.0 $\\text{cm}^3$. To a 25.0 $\\text{cm}^3$ aliquot add 10.0 $\\text{cm}^3$ of 0.0500 M standard sodium sulphate, then excess barium chloride solution. Collect, wash and dry the precipitate to constant mass. Its mass is 0.467 g. Molar masses ($\\text{g mol}^{-1}$): sodium sulphate 142, magnesium sulphate 120.4, barium sulphate 233.4.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "描述如何以無水硫酸鈉及蒸餾水配製 100.0 $\\text{cm}^3$ 上述標準溶液，列明所需固體的質量。",
+          "questionTextEn": "Describe how to prepare 100.0 $\\text{cm}^3$ of the standard solution from anhydrous sodium sulphate and distilled water. Include the required mass.",
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "過濾前，怎樣檢查沉澱反應已完成？",
+          "questionTextEn": "How would you check before filtration that precipitation is complete?",
+          "subParts": []
+        },
+        {
+          "label": "c",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "寫出沉澱反應的離子方程式，顯示物態符號。",
+          "questionTextEn": "Write the ionic equation for precipitation, including state symbols.",
+          "subParts": []
+        },
+        {
+          "label": "d",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "為何沉澱物即使已弄乾至質量不變，稱量前仍須確保曾充分清洗？",
+          "questionTextEn": "Why must the precipitate have been washed thoroughly even if it later dries to constant mass?",
+          "subParts": []
+        },
+        {
+          "label": "e",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "計算原乾樣本中無水硫酸鎂的質量百分率，答案準確至三位有效數字。",
+          "questionTextEn": "Calculate the percentage by mass of anhydrous magnesium sulphate in the original sample, to three significant figures.",
+          "subParts": []
+        },
+        {
+          "label": "f",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "沿用 (e) 的計算。一位學生實際只加入 5.00 $\\text{cm}^3$ 標準溶液，記錄仍是 10.0 $\\text{cm}^3$。指出其百分率將如何偏離真實值，並解釋。",
+          "questionTextEn": "Consider the calculation in (e). A student actually adds only 5.00 $\\text{cm}^3$ of standard but records 10.0 $\\text{cm}^3$. State and explain the direction of the error in the percentage.",
+          "subParts": []
+        }
+      ],
+      "marks": 9,
+      "totalMarks": 9,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": true,
+      "isCrossTopic": true,
+      "crossTopics": [
+        "MET"
+      ],
+      "usesHence": true,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1B-05",
+      "_verify": {
+        "reference": "2026 P1B Q5 (supplied blueprint)",
+        "setting": "向鎂鹽的重量分析樣本加入已知量硫酸根",
+        "skeleton": "配標準液→確認沉澱完全→從總沉澱扣除已加標準→放大至原樣本→由扣除項推定誤差",
+        "skeleton-differs": "沉澱有兩個來源；加標為計算和誤差方向建立新的依存關係。",
+        "difficultyRationale": "須從總沉澱扣除加標量、放大至 200.0 立方厘米，並區分實際加入量與記錄量對誤差的不同影響。",
+        "equations": [
+          "Ba^2+(aq) + SO4^2-(aq) -> BaSO4(s)"
+        ],
+        "dependencies": [
+          [
+            "e",
+            "f"
+          ]
+        ]
+      }
+    },
+    {
+      "questionNumber": 6,
+      "part": "I",
+      "topicCode": "AB",
+      "section": "B",
+      "stemZh": "兩種一元酸 E 和 F 的原液 pH 相同。表一列出配製原液時的酸濃度，表二列出在相同溫度下以蒸餾水稀釋十倍前後的 pH。另取每種原液各 25.0 $\\text{cm}^3$，分別加入 10.0 $\\text{cm}^3$ 0.0100 M 氫氧化鉀。 在實驗溫度下，F 的 $\\mathrm{p}K_a$ 為 3.95。使用的藍色石蕊在 pH 低於 4.5 時呈紅色。",
+      "stemEn": "Two monoprotic acids E and F have the same initial pH. Table 1 gives their prepared concentrations. Table 2 gives pH readings before and after tenfold dilution with distilled water at the same temperature. Separate 25.0 $\\text{cm}^3$ portions of each original solution are each mixed with 10.0 $\\text{cm}^3$ of 0.0100 M potassium hydroxide. At the test temperature F has $\\mathrm{p}K_a=3.95$. The blue litmus used is red below pH 4.5.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "另取 50.0 $\\mathrm{cm^3}$ 的 E 原液及 5.00 $\\mathrm{cm^3}$ 的 F 原液。比較這兩份試液的氫離子數目，並指出完全中和兩份酸所需的鹼量是否相同。",
+          "questionTextEn": "Take separate 50.0 $\\mathrm{cm^3}$ and 5.00 $\\mathrm{cm^3}$ samples of the original E and F solutions respectively. Compare the numbers of hydrogen ions in them, and state whether the amounts of alkali needed for complete neutralisation are equal.",
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "指出哪種是弱酸，並從電離平衡解釋它的 pH 變化為何少於一個單位。",
+          "questionTextEn": "Identify the weak acid and explain in terms of ionisation equilibrium why its pH change is less than one unit.",
+          "subParts": []
+        },
+        {
+          "label": "c",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "按題幹先各加入 10.0 $\\mathrm{cm^3}$ 鹼。指出 E 混合物中哪一張石蕊試紙會變色，並以摩爾數支持答案。向 F 的混合物再加入 12.0 $\\mathrm{cm^3}$ 同一鹼液。技術員指此時 F 尚未完全中和，故仍符合「pH 低於 4.5」的紅色判準。以 F 的酸解離常數資料估計第二次加鹼後的 pH，評價此說法。可忽略活度效應。",
+          "questionTextEn": "First add 10.0 $\\mathrm{cm^3}$ of alkali to each acid as in the stem. For E, identify the litmus paper that changes colour and support the answer with amounts. Add a further 12.0 $\\mathrm{cm^3}$ of the same alkali to the F mixture. A technician argues that because neutralisation of F is incomplete, it still meets the stated red criterion of pH below 4.5. Estimate the pH after the second addition using the dissociation data for F and evaluate the claim. Neglect activity effects.",
+          "subParts": []
+        }
+      ],
+      "marks": 5,
+      "totalMarks": 5,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": false,
+      "isCrossTopic": false,
+      "crossTopics": [],
+      "usesHence": false,
+      "hasImage": true,
+      "imageUrl": "figures/C2-P1BQ6-a.png",
+      "figureSpecId": "C2-P1BQ6-a",
+      "imageDescription": "【構圖】兩種一元酸的配製濃度表【與過往分別】兩種酸初始濃度不等【標籤規範】濃度及單位中英並列",
+      "designId": "C2-P1B-06",
+      "_verify": {
+        "reference": "2026 P1B Q6 (supplied blueprint)",
+        "setting": "相同初始 pH 的兩種酸接受固定鹼量",
+        "skeleton": "分清游離與總酸量 → 比較稀釋 → 求二次加鹼後的緩衝比值及 pH",
+        "skeleton-differs": "用兩次中和將溶液移過指示閾值，終點以平衡定量判斷。",
+        "difficultyRationale": "尚有弱酸與顯色所需 pH 是兩個不同判斷；考生須合併兩次鹼量並以 pKa 檢驗。",
+        "equations": []
+      },
+      "figures": [
+        {
+          "figureSpecId": "C2-P1BQ6-a",
+          "imageUrl": "figures/C2-P1BQ6-a.png",
+          "svgUrl": "figures/C2-P1BQ6-a.svg",
+          "imageDescription": "【構圖】兩種一元酸的配製濃度表【與過往分別】兩種酸初始濃度不等【標籤規範】濃度及單位中英並列",
+          "appliesTo": "whole",
+          "altZh": "配製濃度：E 為 0.00100 M，F 為 0.0100 M。",
+          "altEn": "Prepared concentrations: E 0.00100 M and F 0.0100 M."
+        },
+        {
+          "figureSpecId": "C2-P1BQ6-b",
+          "imageUrl": "figures/C2-P1BQ6-b.png",
+          "svgUrl": "figures/C2-P1BQ6-b.svg",
+          "imageDescription": "【構圖】原液及稀釋後的 pH 表【與過往分別】起始 pH 相同而稀釋反應不同【標籤規範】用 E 和 F 標識",
+          "appliesTo": "whole",
+          "altZh": "稀釋前後的 pH：E 由 3.00 變為 4.00；F 由 3.00 變為 3.55。",
+          "altEn": "pH before and after dilution: E, 3.00 to 4.00; F, 3.00 to 3.55."
+        }
+      ],
+      "figureSpecIds": [
+        "C2-P1BQ6-a",
+        "C2-P1BQ6-b"
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "part": "I",
+      "topicCode": "MW2",
+      "section": "B",
+      "stemZh": "兩種線型分子的原子連接次序分別是 S–C–S 和 O–C–S。兩者均有兩個碳與端原子之間的雙鍵。電負性數值為 C 2.55、S 2.58、O 3.44。",
+      "stemEn": "Two linear molecules have connectivities S–C–S and O–C–S. In both molecules carbon forms a double bond to each terminal atom. Electronegativity values are C 2.55, S 2.58 and O 3.44.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "比較 O–C–S 中兩種雙鍵的極性大小及方向，並從電負性的意義解釋你的判斷。",
+          "questionTextEn": "Compare the magnitude and direction of polarity of the two double bonds in O–C–S. Explain your answer in terms of the meaning of electronegativity.",
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "兩種固定取向的直線形分子，一種是以較重硫同位素取代一端的 S–C–S，另一種是 O–C–S。以任意相同單位量度沿分子軸的帶符號偶極訊號。在強度相等而方向相反的兩個電場中，甲的讀數為 +0.48、−0.48，乙為 +0.90、−0.30。反向電場使誘導偶極等量反向；分子的取向固定。配對兩種樣本與分子，並以鍵偶極解釋，忽略同位素對鍵長的微小影響。",
+          "questionTextEn": "Two linear molecules are held at fixed orientation: S–C–S with a heavier sulphur isotope at one end, and O–C–S. Signed axial dipole signals are measured in common arbitrary units. In two equal and opposite fields, sample A reads +0.48 and −0.48; sample B reads +0.90 and −0.30. Reversing the field reverses the induced dipole with unchanged magnitude. Match each sample to its molecule and explain using bond dipoles. Neglect small isotope effects on bond lengths.",
+          "subParts": []
+        }
+      ],
+      "marks": 5,
+      "totalMarks": 5,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": false,
+      "isCrossTopic": true,
+      "crossTopics": [
+        "MW1"
+      ],
+      "usesHence": false,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1B-07",
+      "_verify": {
+        "reference": "2026 P1B Q7 (supplied blueprint)",
+        "setting": "在線型分子只取代一個端原子",
+        "skeleton": "比較鍵極性 → 分離隨外場反轉及固定的偶極 → 配對同位素與元素取代",
+        "skeleton-differs": "在分子模型中加入可反向的誘導分量，以兩次量度作鑑別。",
+        "difficultyRationale": "兩個樣本的訊號都隨換向變號，必須從雙向量度抽出永久分量，才能聯繫分子對稱性。",
+        "equations": []
+      }
+    },
+    {
+      "questionNumber": 8,
+      "part": "I",
+      "topicCode": "RDX",
+      "section": "B",
+      "stemZh": "圖示錫半電池和鉑電極半電池。鉑接觸含鐵(III)及鐵(II)離子的溶液。電路閉合後，分析顯示右槽每減少 2 mol 鐵(III)離子便增加 2 mol 鐵(II)離子；左槽的錫只生成錫(II)離子。另一裝置是一個可逆的鎳氫化物電池，以 $\\mathrm{MH_{2}}$ 表示儲氫合金充滿氫時的組成，M 表示脫氫合金。",
+      "stemEn": "The diagram shows a tin half-cell connected to a platinum electrode in a solution containing iron(III) and iron(II) ions. During operation, for every 2 mol of iron(III) lost in the right compartment, 2 mol of iron(II) appear there. Tin forms only tin(II) ions on the left. A separate device is a reversible nickel–metal hydride cell. $\\mathrm{MH_{2}}$ denotes the fully hydrogenated alloy and M its dehydrogenated form.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 3,
+          "totalMarks": 3,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "指出圖中哪一電極是陰極，並以右槽的分析結果支持你的選擇。",
+              "questionTextEn": "Identify the cathode in the diagram and support your choice using the analysis of the right compartment.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "就鹽橋中兩種離子各指出其移入哪一槽，並以槽內的電荷變化解釋。",
+              "questionTextEn": "For each salt-bridge ion state which compartment it enters and explain the migration by the charge change in that compartment.",
+              "subParts": []
+            }
+          ],
+          "questionTextZh": "",
+          "questionTextEn": "",
+          "figures": [
+            {
+              "figureSpecId": "C2-P1BQ8",
+              "imageUrl": "figures/C2-P1BQ8.png",
+              "svgUrl": "figures/C2-P1BQ8.svg",
+              "imageDescription": "【構圖】外電路有負載的錫／鉑化學電池【與過往分別】鉑接觸同元素的兩種離子【標籤規範】不預標電極功能或遷移方向",
+              "appliesTo": "a"
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 3,
+          "totalMarks": 3,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "鎳氫化物電池放電時，正極的 $\\mathrm{NiO(OH)}$ 變為 $\\mathrm{Ni(OH)_{2}}$。指出每個鎳原子的氧化數變化。",
+              "questionTextEn": "On discharge, $\\mathrm{NiO(OH)}$ at the positive electrode becomes $\\mathrm{Ni(OH)_{2}}$. State the oxidation-number change for each nickel atom.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "在鹼性電解質中充電時，寫出 M 轉為 $\\mathrm{MH_{2}}$ 的半方程式。",
+              "questionTextEn": "During charging in alkaline electrolyte, write the half-equation for converting M to $\\mathrm{MH_{2}}$.",
+              "subParts": []
+            },
+            {
+              "label": "iii",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "充電時生成 0.300 mol $\\mathrm{MH_{2}}$。負極所接收電量的 75.0% 用於上述儲氫反應，其餘用於副反應。正極的電量全部用於氧化鎳。有人把 0.600 mol 報作正極改變氧化數的鎳原子量。判斷並以計算支持答案。",
+              "questionTextEn": "Charging produces 0.300 mol $\\mathrm{MH_{2}}$. At the negative electrode 75.0% of the charge goes to hydrogen storage and the rest to a side reaction. All charge at the positive electrode oxidises nickel. Assess a reported value of 0.600 mol for the amount of nickel atoms changing oxidation state, supporting your answer by calculation.",
+              "subParts": []
+            }
+          ],
+          "questionTextZh": "",
+          "questionTextEn": ""
+        }
+      ],
+      "marks": 6,
+      "totalMarks": 6,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": true,
+      "isCrossTopic": false,
+      "crossTopics": [],
+      "usesHence": false,
+      "hasImage": true,
+      "imageUrl": "figures/C2-P1BQ8.png",
+      "figureSpecId": "C2-P1BQ8",
+      "imageDescription": "【構圖】外電路有負載的錫／鉑化學電池【與過往分別】鉑接觸同元素的兩種離子【標籤規範】不預標電極功能或遷移方向",
+      "designId": "C2-P1B-08",
+      "_verify": {
+        "reference": "2026 P1B Q8 (supplied blueprint)",
+        "setting": "惰性鉑半電池的離子帳與鎳氫化物電池充電",
+        "skeleton": "由溶液變化追蹤兩槽電荷 → 由半反應求儲氫電量 → 以副反應分流校正鎳量",
+        "skeleton-differs": "在兩極電量守恆下，單側副反應使產物摩爾比不能直接套用。",
+        "difficultyRationale": "須分清負極用於儲氫的電量、流經兩極的總電量及每鎳原子的電子數。",
+        "equations": [
+          "Fe^3+(aq) + e^- -> Fe^2+(aq)",
+          "Sn(s) -> Sn^2+(aq) + 2e^-",
+          "M(s) + 2H2O(l) + 2e^- -> MH2(s) + 2OH^-(aq)"
+        ]
+      },
+      "figures": [
+        {
+          "figureSpecId": "C2-P1BQ8",
+          "imageUrl": "figures/C2-P1BQ8.png",
+          "svgUrl": "figures/C2-P1BQ8.svg",
+          "imageDescription": "【構圖】外電路有負載的錫／鉑化學電池【與過往分別】鉑接觸同元素的兩種離子【標籤規範】不預標電極功能或遷移方向",
+          "appliesTo": "a"
+        }
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "part": "I",
+      "topicCode": "EN",
+      "section": "B",
+      "stemZh": "一個吸熱製氣裝置使用碳酸氫鈉。反應 I 為 $2\\mathrm{NaHCO_3(s)} \\rightarrow \\mathrm{Na_2CO_3(s)+CO_2(g)+H_2O(g)}$，標準反應焓變為 +129 $\\text{kJ mol}^{-1}$（以所寫反應計）。在同一參考溫度，水的摩爾汽化焓為 +44.0 $\\text{kJ mol}^{-1}$。碳酸氫鈉的摩爾質量為 84.0 $\\text{g mol}^{-1}$。",
+      "stemEn": "An endothermic gas generator uses sodium hydrogencarbonate. Reaction I is $2\\mathrm{NaHCO_3(s)} \\rightarrow \\mathrm{Na_2CO_3(s)+CO_2(g)+H_2O(g)}$, with standard reaction enthalpy +129 $\\text{kJ mol}^{-1}$ for the equation as written. At the same reference temperature the molar enthalpy of vaporisation of water is +44.0 $\\text{kJ mol}^{-1}$. The molar mass of sodium hydrogencarbonate is 84.0 $\\text{g mol}^{-1}$.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "說明反應 I 的標準反應焓變為 +129 $\\text{kJ mol}^{-1}$ 的意義。",
+          "questionTextEn": "Explain the meaning of the value +129 $\\text{kJ mol}^{-1}$ for the standard reaction enthalpy of I.",
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "量熱測試由反應 I 的相同參考狀態開始，最後把生成物帶回參考溫度。供應的 17.2 kJ 中，75.0% 為由起始物至最終生成物的淨焓增。最終有 40.0% 的生成水以液態收集，其餘為水蒸氣；二氧化碳和碳酸鈉的物態如 I。分解了多少克碳酸氫鈉？",
+          "questionTextEn": "A calorimetric test starts from the reference conditions of reaction I and returns the products to the reference temperature. Of 17.2 kJ supplied, 75.0% is the net enthalpy increase from reactants to final products. Of the water formed, 40.0% is collected as liquid and the rest as steam; the carbon dioxide and sodium carbonate have the states shown in I. What mass of sodium hydrogencarbonate decomposed?",
+          "subParts": []
+        },
+        {
+          "label": "c",
+          "marks": 3,
+          "totalMarks": 3,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "若以液態水取代反應 I 的水蒸氣作為生成物，求新反應的標準焓變。",
+              "questionTextEn": "Calculate the standard reaction enthalpy if liquid water replaces steam among the products of I.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "在同溫下，2 mol 碳酸氫鈉直接轉為 1 mol 固態一水合碳酸鈉及 1 mol 二氧化碳的標準焓變為 +73.0 kJ。承接 (c)(i)，求無水碳酸鈉與液態水生成一水合碳酸鈉的標準反應焓變，並顯示組合反應的方向。",
+              "questionTextEn": "At the same temperature, direct conversion of 2 mol sodium hydrogencarbonate into 1 mol solid sodium carbonate monohydrate and 1 mol carbon dioxide has a standard enthalpy change of +73.0 kJ. Using (c)(i), obtain the standard reaction enthalpy for forming the monohydrate from anhydrous sodium carbonate and liquid water. Show the directions in which the reactions are combined.",
+              "subParts": []
+            }
+          ],
+          "questionTextZh": "",
+          "questionTextEn": ""
+        }
+      ],
+      "marks": 6,
+      "totalMarks": 6,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": false,
+      "isCrossTopic": false,
+      "crossTopics": [],
+      "usesHence": true,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1B-09",
+      "_verify": {
+        "reference": "2026 P1B Q9 (supplied blueprint)",
+        "setting": "以供熱效率及不同出水物態比較製氣路徑",
+        "skeleton": "由水的物態比例重建每摩爾淨焓變 → 由量熱收支求進度 → 以液態標準態建構赫斯循環",
+        "skeleton-differs": "以部分凝結的混合終態逆求反應量，再以完全凝結的標準狀態完成水合焓循環。",
+        "difficultyRationale": "兩個百分率分別描述量熱的總能量及生成水的物態，須由兩種終態求每摩爾淨焓變。",
+        "equations": [
+          "2NaHCO3(s) -> Na2CO3(s) + CO2(g) + H2O(g)",
+          "H2O(g) -> H2O(l)",
+          "2NaHCO3(s) -> Na2CO3.H2O(s) + CO2(g)",
+          "Na2CO3(s) + H2O(l) -> Na2CO3.H2O(s)"
+        ],
+        "dependencies": [
+          [
+            "c.i",
+            "c.ii"
+          ]
+        ]
+      }
+    },
+    {
+      "questionNumber": 10,
+      "part": "I",
+      "topicCode": "EN",
+      "section": "B",
+      "stemZh": "可用器材為恆壓流通式燃燒量熱器（連水套、攪拌器及可計量輸入能量的電熱器）、電子天平、溫度探針、硬脂酸樣本及足量氧氣。裝置可使產物回到參考溫度，所形成的水為液態。硬脂酸摩爾質量為 284 $\\text{g mol}^{-1}$。在相同水套裝量、起始溫度及量度時段下，三次記錄如下。空白運行溫升 0.100 K；電熱器輸入 2.40 kJ 時溫升 1.50 K；燃燒 0.150 g 硬脂酸時溫升 3.60 K。背景漂移在各次均相同。",
+      "stemEn": "Available materials are a constant-pressure flow combustion calorimeter with a stirred water jacket and a metered electric heater, a balance, a temperature probe, stearic acid and excess oxygen. The apparatus returns the products to the reference temperature, with product water liquid. The molar mass of stearic acid is 284 $\\text{g mol}^{-1}$. With the same jacket filling, initial temperature and run duration, a blank rises by 0.100 K, an electrical input of 2.40 kJ gives a 1.50 K rise, and burning 0.150 g of stearic acid gives a 3.60 K rise. Background drift is the same in all runs.",
+      "parts": [
+        {
+          "label": "",
+          "marks": 6,
+          "totalMarks": 6,
+          "questionTextZh": "＊以連貫文字設計測定硬脂酸燃燒焓變的實驗。交代如何取得可比較的讀數、量度燃料消耗量，並用所給記錄求在該條件下的摩爾燃燒焓變。",
+          "questionTextEn": "＊In connected prose, design an experiment to determine the enthalpy of combustion of stearic acid. Explain how comparable readings and the amount of fuel consumed are obtained, and use the records to determine the molar enthalpy of combustion under these conditions.",
+          "subParts": []
+        }
+      ],
+      "marks": 6,
+      "totalMarks": 6,
+      "difficultyGrade": 5,
+      "difficultyScore": 5,
+      "star": true,
+      "communicationMark": true,
+      "isExperiment": true,
+      "isCrossTopic": false,
+      "crossTopics": [],
+      "usesHence": false,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1B-10",
+      "_verify": {
+        "reference": "2026 P1B Q10 (supplied blueprint)",
+        "setting": "空白及電校準的恆壓燃燒量熱器",
+        "skeleton": "規劃匹配空白和校準→校正兩次溫升→量燃料消耗量→由校準熱容量換算摩爾焓",
+        "skeleton-differs": "以整個量熱器的電校準及共通空白修正熱量，而非以水量及比熱估計。",
+        "difficultyRationale": "雙重空白修正、整個裝置的熱容量、燃料摩爾數及符號須一致。",
+        "equations": [
+          "C18H36O2(s) + 26O2(g) -> 18CO2(g) + 18H2O(l)"
+        ]
+      }
+    },
+    {
+      "questionNumber": 11,
+      "part": "II",
+      "topicCode": "RATE",
+      "section": "B",
+      "stemZh": "在室內條件下，用過量的 40.0 $\\text{cm}^3$ 稀氫氯酸與潔淨鐵粒反應，所生成的鐵離子全為鐵(II)。圖 A 顯示收集的乾氫氣體積。氣體摩爾體積為 24.0 $\\text{dm}^3$。忽略溶液體積變化。",
+      "stemEn": "Clean iron granules react with 40.0 $\\text{cm}^3$ of excess dilute hydrochloric acid at room conditions. Iron(II) is the only iron ion formed. Graph A shows the volume of dry hydrogen collected. Gas molar volume is 24.0 $\\text{dm}^3$. Neglect changes in solution volume.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "由圖 A 的兩個實心數據點，計算 20.0 s 至 60.0 s 期間鐵(II)離子的平均生成速率，以 $\\text{mol dm}^{-3}\\,\\text{min}^{-1}$ 表示。",
+          "questionTextEn": "Using the two solid data points in Graph A, calculate the mean rate of formation of iron(II) ions from 20.0 s to 60.0 s, in $\\text{mol dm}^{-3}\\,\\text{min}^{-1}$.",
+          "subParts": [],
+          "figures": [
+            {
+              "figureSpecId": "C2-P1BQ11-a",
+              "imageUrl": "figures/C2-P1BQ11-a.png",
+              "svgUrl": "figures/C2-P1BQ11-a.svg",
+              "imageDescription": "【構圖】乾氫氣體積隨時間的量度曲線及兩個實心點【與過往分別】用兩個氣相讀數推算液相速率【標籤規範】橫軸秒，縱軸立方厘米，中英並列",
+              "appliesTo": "a"
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 2,
+          "totalMarks": 2,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "改用原來一半質量的細鐵粒，其每克初始外露面積為原顆粒的三倍。酸仍過量，濃度、體積、溫度及收集條件均相同。初速率與初始鐵總外露面積成正比。在圖 B 草繪新曲線，並在平台旁標上體積。",
+              "questionTextEn": "Repeat using half the original mass of finer iron. Its initial exposed area per gram is three times that of the original granules. Acid remains in excess; its concentration and volume, temperature and collection conditions are unchanged. Initial rate is proportional to total initial exposed iron area. Sketch the new curve on Graph B and label its plateau volume.",
+              "subParts": [],
+              "figures": [
+                {
+                  "figureSpecId": "C2-P1BQ11-b",
+                  "imageUrl": "figures/C2-P1BQ11-b.png",
+                  "svgUrl": "figures/C2-P1BQ11-b.svg",
+                  "imageDescription": "【構圖】獨立空白坐標紙【與過往分別】供同質量較細鐵粒試驗作答【標籤規範】與圖 A 使用相同刻度，中英並列",
+                  "appliesTo": "b.i"
+                }
+              ],
+              "figureSpecId": "C2-P1BQ11-b"
+            },
+            {
+              "label": "ii",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "就兩批鐵的總外露面積及所含鐵的摩爾數，解釋為甚麼較大的初始斜率可以對應較低的平台。",
+              "questionTextEn": "In terms of the total exposed area and iron inventory, explain why the steeper initial slope can accompany the lower plateau.",
+              "subParts": []
+            }
+          ],
+          "questionTextZh": "",
+          "questionTextEn": ""
+        }
+      ],
+      "marks": 4,
+      "totalMarks": 4,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": true,
+      "isCrossTopic": true,
+      "crossTopics": [
+        "MOLE"
+      ],
+      "usesHence": false,
+      "hasImage": true,
+      "imageUrl": "figures/C2-P1BQ11-a.png",
+      "figureSpecId": "C2-P1BQ11-a",
+      "imageDescription": "【構圖】乾氫氣體積隨時間的量度曲線及兩個實心點【與過往分別】用兩個氣相讀數推算液相速率【標籤規範】橫軸秒，縱軸立方厘米，中英並列",
+      "designId": "C2-P1B-11",
+      "_verify": {
+        "reference": "2026 P1B Q11 (supplied blueprint)",
+        "setting": "用兩個氣筒讀數測溶液中鐵(II)生成速率",
+        "skeleton": "從兩點求液相生成速率 → 分開每克面積、總面積和總鐵量 → 同時定斜率與平台",
+        "skeleton-differs": "把面積及反應物總量分別改變，要求一條曲線同時滿足兩個約束。",
+        "difficultyRationale": "每克面積增加而鐵量減少，初始斜率與終點體積會向相反方向改變。",
+        "equations": [
+          "Fe(s) + 2H^+(aq) -> Fe^2+(aq) + H2(g)"
+        ]
+      },
+      "figures": [
+        {
+          "figureSpecId": "C2-P1BQ11-a",
+          "imageUrl": "figures/C2-P1BQ11-a.png",
+          "svgUrl": "figures/C2-P1BQ11-a.svg",
+          "imageDescription": "【構圖】乾氫氣體積隨時間的量度曲線及兩個實心點【與過往分別】用兩個氣相讀數推算液相速率【標籤規範】橫軸秒，縱軸立方厘米，中英並列",
+          "appliesTo": "a"
+        },
+        {
+          "figureSpecId": "C2-P1BQ11-b",
+          "imageUrl": "figures/C2-P1BQ11-b.png",
+          "svgUrl": "figures/C2-P1BQ11-b.svg",
+          "imageDescription": "【構圖】獨立空白坐標紙【與過往分別】供同質量較細鐵粒試驗作答【標籤規範】與圖 A 使用相同刻度，中英並列",
+          "appliesTo": "b.i"
+        }
+      ]
+    },
+    {
+      "questionNumber": 12,
+      "part": "II",
+      "topicCode": "EQ",
+      "section": "B",
+      "stemZh": "在固定溫度下，甲酸乙酯和丙-1-醇在均相液體中交換酯基上的烷基，形成甲酸丙酯和乙醇。方程式為 $\\mathrm{HCOOCH_2CH_3(l)+CH_3CH_2CH_2OH(l)} \\rightleftharpoons \\mathrm{HCOOCH_2CH_2CH_3(l)+CH_3CH_2OH(l)}$。本題以濃度表示四種液體的平衡關係，忽略副反應。",
+      "stemEn": "At fixed temperature ethyl methanoate and propan-1-ol exchange the ester alkyl group in a homogeneous liquid, forming propyl methanoate and ethanol. The equation is $\\mathrm{HCOOCH_2CH_3(l)+CH_3CH_2CH_2OH(l)} \\rightleftharpoons \\mathrm{HCOOCH_2CH_2CH_3(l)+CH_3CH_2OH(l)}$. Use molar concentrations for all four liquid components in this question. Neglect side reactions.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "在已達致平衡的另一份混合物中，用痕量甲酸基碳原子帶標記的甲酸乙酯置換等量普通甲酸乙酯。四種物質的總濃度各自維持不變，但稍後在甲酸丙酯中檢出標記。解釋這兩項觀察如何共同支持動態平衡。",
+          "questionTextEn": "In a separate equilibrium mixture, a trace of ethyl methanoate is replaced by an equal amount labelled at the formyl carbon. Each substance maintains its total concentration, yet label later appears in propyl methanoate. Explain how the two observations together support dynamic equilibrium.",
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "在新一輪實驗中，起始時反應式左方兩種物質各有 0.300 mol，右方兩種各有 0.100 mol。達致平衡時乙醇為 0.250 mol。計算此溫度下的濃度平衡常數。",
+          "questionTextEn": "In a fresh run, each species on the left initially amounts to 0.300 mol and each on the right to 0.100 mol. At equilibrium ethanol amounts to 0.250 mol. Calculate the concentration equilibrium constant at this temperature.",
+          "subParts": []
+        },
+        {
+          "label": "c",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "取走 (b) 均勻平衡混合物的一半。在餘液中加入 0.0250 mol 純乙醇，並在反應進度有可測變化前立即再加入若干甲酸乙酯。溫度不變。指出只取樣後及只加乙醇後反應商數相對於平衡常數的大小。甲酸乙酯應加多少摩爾，才可使最後混合物即時處於平衡？解釋答案。",
+          "questionTextEn": "Withdraw half the homogeneous equilibrium mixture from (b). Add 0.0250 mol of pure ethanol to the remainder, then immediately add ethyl methanoate before any measurable reaction occurs. Temperature is constant. Compare the reaction quotient with the equilibrium constant after withdrawal alone and after ethanol addition alone. How many moles of ethyl methanoate should be added so that the final mixture is immediately at equilibrium? Explain.",
+          "subParts": []
+        }
+      ],
+      "marks": 6,
+      "totalMarks": 6,
+      "difficultyGrade": 5,
+      "difficultyScore": 5,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": false,
+      "isCrossTopic": false,
+      "crossTopics": [],
+      "usesHence": false,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1B-12",
+      "_verify": {
+        "reference": "2026 P1B Q12 (supplied blueprint)",
+        "setting": "以標記甲酸基追蹤酯交換及抽取均相等分",
+        "skeleton": "由標記證實雙向反應 → 以進度定平衡組成 → 逆求使兩次擾動互抵的添加量",
+        "skeleton-differs": "把判斷擾動方向改為反向設計，使第二次擾動恰好恢復 Q=K。",
+        "difficultyRationale": "評為 5.0。考生須以示蹤結果及濃度不變解釋動態平衡，由反應進度求出四種物質的平衡量，再分清取走均勻樣本與單獨加乙醇對 Q 的影響。最後須在反應進度尚未改變時，反推令 Q 回到 K 的甲酸乙酯添加量，並解釋為何乙醇與甲酸乙酯的相對增幅須相等。",
+        "equations": [
+          "HCOOCH2CH3(l) + CH3CH2CH2OH(l) <=> HCOOCH2CH2CH3(l) + CH3CH2OH(l)"
+        ]
+      }
+    },
+    {
+      "questionNumber": 13,
+      "part": "II",
+      "topicCode": "ORG",
+      "section": "B",
+      "stemZh": "圖示烯烴 J。其環外雙鍵與水在酸催化下反應，生成主要醇 X。另一瓶醇 Y 的結構簡式是 $\\mathrm{C_{6}H_{11}CH_{2}OH}$，其中 $\\mathrm{C_{6}H_{11}}$ 表示環己基。兩瓶標籤脫落。",
+      "stemEn": "Alkene J is shown. Acid-catalysed addition of water to its exocyclic double bond gives the major alcohol X. Another bottle contains alcohol Y, $\\mathrm{C_{6}H_{11}CH_{2}OH}$, where $\\mathrm{C_{6}H_{11}}$ is cyclohexyl. The two bottle labels have come off.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 2,
+          "totalMarks": 2,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "指出一組能使 J 轉為 X 的試劑和條件。",
+              "questionTextEn": "State a reagent and conditions for converting J to X.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "按馬科尼科夫規則，繪出 X 的結構。",
+              "questionTextEn": "Draw the structure of X formed according to Markovnikov’s rule.",
+              "subParts": []
+            }
+          ],
+          "questionTextZh": "",
+          "questionTextEn": ""
+        },
+        {
+          "label": "b",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "承接 (a)(ii) 的結構，提出一項化學測試辨認兩瓶醇。交代試劑、條件及每瓶的預期觀察，並解釋差異。",
+          "questionTextEn": "Using the structure in (a)(ii), propose a chemical test to identify the two bottles. State the reagent, conditions, expected observations for both and the chemical basis of the difference.",
+          "subParts": []
+        },
+        {
+          "label": "c",
+          "marks": 2,
+          "totalMarks": 2,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "從 X 脫去水後分離出烯烴 P。另一項分析把 P 的雙鍵切開，每個原雙鍵碳均變成羰基碳，其餘碳碳鍵不變。每個 P 分子只生成一個開鏈分子 $\\mathrm{CH_{3}CO(CH_{2})_{4}CHO}$。繪出 P 的結構。",
+              "questionTextEn": "Alkene P is isolated after dehydration of X. An independent analysis cleaves its double bond, converting each alkene carbon to a carbonyl carbon while preserving the other carbon–carbon bonds. Each P molecule gives just one open-chain molecule, $\\mathrm{CH_{3}CO(CH_{2})_{4}CHO}$. Draw the structure of P.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "寫出 P 的系統名稱。若分離出的是原料 J，同一切割測試會得多少個含碳分子（每個 J 計）？以雙鍵位置解釋。",
+              "questionTextEn": "Give the systematic name of P. If the isolated material had been J, how many carbon-containing molecules per molecule of J would the same cleavage test give? Explain in terms of double-bond position.",
+              "subParts": []
+            }
+          ],
+          "questionTextZh": "",
+          "questionTextEn": ""
+        }
+      ],
+      "marks": 6,
+      "totalMarks": 6,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": false,
+      "isCrossTopic": false,
+      "crossTopics": [],
+      "usesHence": true,
+      "hasImage": true,
+      "imageUrl": "figures/C2-P1BQ13.png",
+      "figureSpecId": "C2-P1BQ13",
+      "imageDescription": "【構圖】烯烴 J 的鍵線結構【與過往分別】雙鍵位於環外【標籤規範】僅標 J",
+      "designId": "C2-P1B-13",
+      "_verify": {
+        "reference": "2026 P1B Q13 (supplied blueprint)",
+        "setting": "環外雙鍵水合、醇的區分及由切割產物重建環內雙鍵",
+        "skeleton": "定位水合產物 → 以氧化辨醇 → 逆推兩個羰基在同一鏈的環閉合位置 → 比較 J 的碎片數",
+        "skeleton-differs": "(c) 的結構由獨立切割證據決定，末問考環內外雙鍵的連接方式。",
+        "difficultyRationale": "須由一條開鏈產物重建環內雙鍵，並預測環外雙鍵切割的碎片數。",
+        "equations": [
+          "C7H12(l) + H2O(l) -> C7H14O(l)",
+          "C7H14O(l) -> C7H12(l) + H2O(l)"
+        ],
+        "dependencies": [
+          [
+            "a.ii",
+            "b"
+          ],
+          [
+            "c.i",
+            "c.ii"
+          ]
+        ]
+      },
+      "figures": [
+        {
+          "figureSpecId": "C2-P1BQ13",
+          "imageUrl": "figures/C2-P1BQ13.png",
+          "svgUrl": "figures/C2-P1BQ13.svg",
+          "imageDescription": "【構圖】烯烴 J 的鍵線結構【與過往分別】雙鍵位於環外【標籤規範】僅標 J",
+          "appliesTo": "whole"
+        }
+      ]
+    },
+    {
+      "questionNumber": 14,
+      "part": "II",
+      "topicCode": "PAT",
+      "section": "B",
+      "stemZh": "以相同形狀和大小的樣本，在室溫及黑暗中比較第三周期的鋁、純硅、白磷和斜方硫。儀器以高、低、低於檢測限三個級別表示電導率；它能檢測純硅微弱的導電性。白磷和硫的分子分別為 $\\mathrm{P_{4}}$ 和 $\\mathrm{S_{8}}$。",
+      "stemEn": "Samples of aluminium, pure silicon, white phosphorus and rhombic sulphur from Period 3 have matching dimensions and are tested at room temperature in the dark. The instrument reports high, low or below its detection limit. It can detect the weak conductivity of pure silicon. The molecules of white phosphorus and sulphur are $\\mathrm{P_{4}}$ and $\\mathrm{S_{8}}$ respectively.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 4,
+          "totalMarks": 4,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "在圖中每種元素的位置各標一點，草繪儀器預期顯示的電導率級別。",
+              "questionTextEn": "Sketch the expected conductivity pattern on the grid by marking one point at the instrument level for each element.",
+              "subParts": [],
+              "figures": [
+                {
+                  "figureSpecId": "C2-P1BQ14",
+                  "imageUrl": "figures/C2-P1BQ14.png",
+                  "svgUrl": "figures/C2-P1BQ14.svg",
+                  "imageDescription": "【構圖】四個第三周期元素的空白電導率分級圖【與過往分別】定性檢測限分級【標籤規範】元素符號及中英軸標",
+                  "appliesTo": "a.i"
+                }
+              ]
+            },
+            {
+              "label": "ii",
+              "marks": 3,
+              "totalMarks": 3,
+              "questionTextZh": "用結構及載流子解釋 (i) 的四個分類。另把上述兩個不同的樣本串聯，接觸電阻可忽略；儀器在固定電壓下量得低電流。用導線把樣本 X 短接後，只剩另一樣本決定電流，讀數升至高。任何單獨低於檢測限的樣本，在串聯時仍會使電流低於檢測限。是哪個樣本 X？以這兩次讀數支持答案。",
+              "questionTextEn": "Explain the four classifications in (i) using structure and charge carriers. Two different samples from the set are then placed in series with negligible contact resistance. At fixed voltage the current is low. Bypassing sample X with a wire leaves only the other sample determining the current, which is now high. A sample below detection on its own would also put the series current below detection. Identify X using both readings.",
+              "subParts": []
+            }
+          ],
+          "questionTextZh": "",
+          "questionTextEn": ""
+        },
+        {
+          "label": "b",
+          "marks": 2,
+          "totalMarks": 2,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "銅原子的電子排布為 2,8,18,1。寫出 $\\mathrm{Cu^{2+}}$ 的電子排布。",
+              "questionTextEn": "The shell arrangement of a copper atom is 2,8,18,1. Give the shell arrangement of $\\mathrm{Cu^{2+}}$.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "某溶液的銅只可能呈 +1 或 +2 氧化態；每個銅的平均氧化數為 +1.25。一名學生認為銅(I)的 3d 副電子層全滿，因此這份樣本不能支持銅屬過渡金屬。用樣本中銅(II)所佔的比例及其電子排布評價此說法。",
+              "questionTextEn": "Copper in a solution can be in oxidation state +1 or +2 only, with mean oxidation number +1.25. A student argues that because copper(I) has a full 3d subshell, this sample supplies no evidence that copper is a transition metal. Evaluate the claim using the fraction of copper present as copper(II) and its electronic arrangement.",
+              "subParts": []
+            }
+          ],
+          "questionTextZh": "",
+          "questionTextEn": ""
+        }
+      ],
+      "marks": 6,
+      "totalMarks": 6,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": false,
+      "isCrossTopic": true,
+      "crossTopics": [
+        "MW1"
+      ],
+      "usesHence": false,
+      "hasImage": true,
+      "imageUrl": "figures/C2-P1BQ14.png",
+      "figureSpecId": "C2-P1BQ14",
+      "imageDescription": "【構圖】四個第三周期元素的空白電導率分級圖【與過往分別】定性檢測限分級【標籤規範】元素符號及中英軸標",
+      "designId": "C2-P1B-14",
+      "_verify": {
+        "reference": "2026 P1B Q14 (supplied blueprint)",
+        "setting": "有檢測限的電導率儀與銅的兩個離子",
+        "skeleton": "按載流子分類 → 用短接前後的讀數辨認串聯系統 → 以混合價態判定過渡金屬",
+        "skeleton-differs": "用串聯及旁路作交叉測試，另以實測平均價態確定具不完整 d 副層的離子。",
+        "difficultyRationale": "須由一次短接干預判斷兩個不同樣本，並以檢測限排除兩種分子固體。",
+        "equations": []
+      },
+      "figures": [
+        {
+          "figureSpecId": "C2-P1BQ14",
+          "imageUrl": "figures/C2-P1BQ14.png",
+          "svgUrl": "figures/C2-P1BQ14.svg",
+          "imageDescription": "【構圖】四個第三周期元素的空白電導率分級圖【與過往分別】定性檢測限分級【標籤規範】元素符號及中英軸標",
+          "appliesTo": "a.i"
+        }
+      ]
+    },
+    {
+      "questionNumber": 15,
+      "part": "II",
+      "topicCode": "ORG",
+      "section": "B",
+      "stemZh": "實驗室要由 3-甲基丁-1-醇製備 3-甲基丁酸甲酯，並在途中分離出醛 A 作為檢查樣本。另一瓶無色液體是 A 的酮類結構異構體 3-甲基丁-2-酮。有人提議以這瓶酮代替 A，沿用相同的後續步驟。",
+      "stemEn": "A laboratory needs methyl 3-methylbutanoate from 3-methylbutan-1-ol and must isolate aldehyde A along the way as a check sample. Another colourless liquid is its ketone structural isomer, 3-methylbutan-2-one. A student proposes substituting this ketone for A and keeping the subsequent steps unchanged.",
+      "parts": [
+        {
+          "label": "",
+          "marks": 6,
+          "totalMarks": 6,
+          "questionTextZh": "＊以不多於三個步驟提出合成路線。交代每步的試劑及條件，用結構式或結構簡式表示中間體及最終產物。評價以該酮代替 A 的建議，比較兩者在通常的醇／醛氧化條件下的反應，以及兩者分別被還原時的產物。以至少一條平衡的氧化或還原方程式支持比較。 技術員量得每摩爾檢查樣本在完全催化氫化時吸收 1.00 mol 氫氣，並據此斷定樣本沒有混入該酮。用一個含兩種異構體的具體組成檢驗此判斷，並說明為何這種混合物會影響最終酯的理論產量。",
+          "questionTextEn": "＊Propose a route in no more than three steps. Give reagents and conditions for each step and display the intermediates and final product as structural or condensed structural formulae. Evaluate the substitution by comparing the compounds under ordinary alcohol/aldehyde oxidation conditions and comparing their respective reduction products. Support the comparison with at least one balanced oxidation or reduction equation. Complete catalytic hydrogenation of the check sample consumes 1.00 mol hydrogen per mole of sample. A technician concludes that it contains no ketone. Test this conclusion with a specific mixture of the two isomers and explain its effect on the theoretical yield of the target ester from a fixed total amount of sample.",
+          "subParts": []
+        }
+      ],
+      "marks": 6,
+      "totalMarks": 6,
+      "difficultyGrade": 5,
+      "difficultyScore": 5,
+      "star": true,
+      "communicationMark": true,
+      "isExperiment": false,
+      "isCrossTopic": false,
+      "crossTopics": [],
+      "usesHence": false,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1B-15",
+      "_verify": {
+        "reference": "2026 P1B Q15 (supplied blueprint)",
+        "setting": "指定分離醛的支鏈酯合成與錯瓶替換",
+        "skeleton": "截取醛並設計三步合成 → 以混合物反例檢驗純度判據 → 把可氧化分率連到酯產率",
+        "skeleton-differs": "在必須截取中間體的合成中，要求以同一反例比較分析讀數和實際可用的原料。",
+        "difficultyRationale": "須同時解釋為何氫耗對兩個異構體無選擇性，而同一雜質會降低目標酯產量，並維持三步路線。",
+        "equations": [
+          "CH3CH(CH3)CH2CHO(l) + H2(g) -> CH3CH(CH3)CH2CH2OH(l)",
+          "CH3CH(CH3)COCH3(l) + H2(g) -> CH3CH(CH3)CH(OH)CH3(l)",
+          "3CH3CH(CH3)CH2CH2OH(l) + Cr2O7^2-(aq) + 8H^+(aq) -> 3CH3CH(CH3)CH2CHO(l) + 2Cr^3+(aq) + 7H2O(l)",
+          "3CH3CH(CH3)CH2CHO(l) + Cr2O7^2-(aq) + 8H^+(aq) -> 3CH3CH(CH3)CH2COOH(l) + 2Cr^3+(aq) + 4H2O(l)",
+          "CH3CH(CH3)CH2COOH(l) + CH3OH(l) <=> CH3CH(CH3)CH2COOCH3(l) + H2O(l)"
+        ]
+      }
+    }
+  ],
+  "questionCount": 15,
+  "sections": [
+    {
+      "id": "partI",
+      "titleZh": "第一部分（56 分）",
+      "titleEn": "Part I (56 marks)"
+    },
+    {
+      "id": "partII",
+      "titleZh": "第二部分（28 分）",
+      "titleEn": "Part II (28 marks)"
+    }
+  ]
+}

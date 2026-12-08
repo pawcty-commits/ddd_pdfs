@@ -1,0 +1,1170 @@
+{
+  "subjectCode": "geog",
+  "year": "GEOG-SET-3",
+  "format": "2025",
+  "noticeZh": "非官方模擬練習 · 只供溫習之用",
+  "noticeEn": "Unofficial mock paper · for revision only",
+  "paperNo": 2,
+  "paperTitleZh": "地理 全新模擬卷 — 卷二",
+  "durationMinutes": 75,
+  "totalMarks": 30,
+  "sectionMarks": {
+    "E": 18,
+    "F": 12
+  },
+  "answerRule": "戊部及己部各選答一題。所選兩題可來自相同或不同的選修單元。",
+  "answerRuleEn": "Answer ONE question from Section E and ONE question from Section F. The two questions may be from the same or different electives.",
+  "instructionsZh": "戊部及己部各選答一題。所選兩題可來自相同或不同的選修單元。\n除另有指示外，須清楚列出所有運算步驟。數值答案須為準確值或取三位有效數字。\n本卷示意圖未必按比例繪畫。",
+  "instructionsEn": "Answer ONE question from Section E and ONE question from Section F. The two questions may be from the same or different electives.\nUnless otherwise specified, all working must be clearly shown. Unless otherwise specified, numerical answers should be either exact or correct to 3 significant figures.\nThe diagrams in this paper are not necessarily drawn to scale.",
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "E",
+      "elective": "DE",
+      "topicCode": "DE",
+      "crossTopics": [],
+      "marks": 18,
+      "isFieldwork": false,
+      "hasEssay": false,
+      "usesMap": false,
+      "isLocalContext": false,
+      "stemZh": "虛構的青弧台地以 S 泉水灌溉。考察隊在 H 將可溶示蹤劑放進溪水，投放前 S 泉水及 V 井的地下水均未檢出該示蹤劑。監測期間沒有其他投放或地表洪水。\n（資料來源：虛構數據，只供練習）",
+      "stemEn": "Fictional Greenarc Plateau uses water from spring S for irrigation. A soluble tracer was released into the stream at H. It had been absent from spring water at S and groundwater in the observation well at V beforehand. There were no other releases or surface floods during monitoring.\n(Source: fictional data for practice only.)",
+      "figures": [
+        {
+          "id": "F1a",
+          "kind": "sketchmap",
+          "titleZh": "圖 1a　青弧台地的地質與水系",
+          "titleEn": "Figure 1a. Geology and drainage of Greenarc Plateau",
+          "figureSpecId": "G3-P2Q1-a",
+          "imageDescription": "【構圖】北在上。以泉口 S 為原點、東北為正方向，平面 km 座標為 S(0,0)、落水點 H(−1.8,0)、溪流起點 U(−2.6,0)、旱谷 V(−0.9,0.4)。U 位於頁狀岩層 Y 的露頭，溪流向東跨入岩層 X，於 H 點在地表消失。H 與 S 間為 X 出露區；V 是沒有常流溪水的谷底，設地下水監測井。S 位於 X 與下伏 Y 的接觸線。【數據】擬議管制區為以 S 為中心、半徑 0.6 km 的虛線圓；H 至 S 的平面直線距離標 1.8 km。【標示】只用 X、Y 區別岩性，不寫岩名；泉口、落水點、旱谷、管制區及北箭嘴附雙語圖例。"
+        },
+        {
+          "id": "F1b",
+          "kind": "cross-section",
+          "titleZh": "圖 1b　台地的岩層與岩樣",
+          "titleEn": "Figure 1b. Strata and rock samples beneath the plateau",
+          "figureSpecId": "G3-P2Q1-b",
+          "imageDescription": "【構圖】沿 U–H–S 剖面，自西向東。上層 X 內有節理和緩向 S 下傾的層面，局部裂隙擴闊；下層 Y 相對不透水，接觸面在 S 與坡面相交。不畫連續的地下通道或流向。兩岩樣以素描放在圖旁。【數據】X 有大量碳酸鈣，遇稀酸明顯起泡，含貝殼碎屑；Y 由壓實的極細泥粒組成，易沿薄層裂開，不起泡。【標示】X、Y、U、H、S、節理 / Joint、層面 / Bedding plane；雙語岩樣資料框，不印岩名。"
+        },
+        {
+          "id": "F1c",
+          "kind": "table",
+          "titleZh": "表 1c　H 釋放示蹤劑後的監測",
+          "titleEn": "Table 1c. Monitoring after tracer release at H",
+          "figureSpecId": "G3-P2Q1-c",
+          "imageDescription": "【構圖】原生數據表，一列一項記錄。【數據】S／7／48；V／未檢出／48。【標示】欄名依次為「監測點、首次檢出時間（小時）、監測長度（小時）」。英文欄名及單位見 tableData；兩語列序相同，表題置於表外。",
+          "tableData": {
+            "columnsZh": [
+              "監測點",
+              "首次檢出時間（小時）",
+              "監測長度（小時）"
+            ],
+            "columnsEn": [
+              "Station",
+              "Time to first detection (h)",
+              "Monitoring duration (h)"
+            ],
+            "rows": [
+              {
+                "cellsZh": [
+                  "S",
+                  "7",
+                  "48"
+                ],
+                "cellsEn": [
+                  "S",
+                  "7",
+                  "48"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "V",
+                  "未檢出",
+                  "48"
+                ],
+                "cellsEn": [
+                  "V",
+                  "Not detected",
+                  "48"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 4,
+          "task": "explain",
+          "questionTextZh": "辨認岩性及其對地表排水的影響。 (4 分)",
+          "questionTextEn": "Identify the rocks and interpret their effect on surface drainage. (4 marks)",
+          "figureRefs": [
+            "G3-P2Q1-b",
+            "G3-P2Q1-a"
+          ],
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "task": "identify",
+              "questionTextZh": "根據圖 1b 的岩樣資料，指出 X、Y 的岩石名稱。 (2 分)",
+              "questionTextEn": "Identify rocks X and Y from the sample evidence in Figure 1b. (2 marks)",
+              "figureRefs": [
+                "G3-P2Q1-b"
+              ]
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "task": "explain",
+              "questionTextZh": "參考圖 1a 及圖 1b，解釋溪水跨入 X 後為何在 H 的地表消失。 (2 分)",
+              "questionTextEn": "Refer to Figures 1a and 1b. Explain why the stream disappears from the surface at H after crossing onto X. (2 marks)",
+              "figureRefs": [
+                "G3-P2Q1-a",
+                "G3-P2Q1-b"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 14,
+          "task": "explain",
+          "questionTextZh": "分析地下排水與泉口保護範圍。 (14 分)",
+          "questionTextEn": "Analyse underground drainage and the spring protection area. (14 marks)",
+          "figureRefs": [
+            "G3-P2Q1-b",
+            "G3-P2Q1-a",
+            "G3-P2Q1-c"
+          ],
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 5,
+              "task": "explain",
+              "questionTextZh": "引用圖 1b 的證據，解釋狹窄裂隙如何逐漸擴闊，成為可集中輸送流水的通道。 (5 分)",
+              "questionTextEn": "Quoting evidence from Figure 1b, explain how narrow openings can enlarge into passages carrying concentrated flow. (5 marks)",
+              "figureRefs": [
+                "G3-P2Q1-b"
+              ]
+            },
+            {
+              "label": "ii",
+              "marks": 5,
+              "task": "explain",
+              "questionTextZh": "利用圖 1a、圖 1b 及表 1c，解釋示蹤結果如何支持 H 與 S 的地下連繫，以及為何不能憑這次測試繪出完整的地下水道。 (5 分)",
+              "questionTextEn": "Using Figures 1a and 1b and Table 1c, explain how the results support an underground link from H to S and why this test cannot map the entire underground drainage system. (5 marks)",
+              "figureRefs": [
+                "G3-P2Q1-a",
+                "G3-P2Q1-b",
+                "G3-P2Q1-c"
+              ]
+            },
+            {
+              "label": "iii",
+              "marks": 4,
+              "task": "discuss",
+              "questionTextZh": "試討論只管制圖 1a 虛線圓內的土地用途，是否足以保護 S 泉口的水質。 (4 分)",
+              "questionTextEn": "Discuss whether controlling land use only inside the dashed circle in Figure 1a is sufficient to protect water quality at spring S. (4 marks)",
+              "figureRefs": [
+                "G3-P2Q1-a",
+                "G3-P2Q1-c"
+              ]
+            }
+          ]
+        }
+      ],
+      "difficultyGrade": 3,
+      "difficultyScore": 3,
+      "_verify": {
+        "reference": "2018 P2 Q1（Section D）— 岩性、風化剖面、地貌及塊體崩移。",
+        "referenceSkeleton": "辨岩 → 比較地勢 → 解釋風化地貌 → 判斷崩移。",
+        "skeleton": "以岩樣辨岩 → 解釋溶蝕通道 → 用示蹤檢驗端點連通 → 設定泉口管制界線。",
+        "skeleton-differs": "以有檢出及未檢出的證據界定推論範圍，再評估補給區管理。",
+        "difficultyRationale": "須分開證實端點連通、確定地下路線及辨認補給區三種結論。",
+        "run": {
+          "boundaryCheck": "1.8 km > 0.6 km",
+          "tracerWindow": "7 h < 48 h"
+        }
+      }
+    },
+    {
+      "questionNumber": 2,
+      "section": "E",
+      "elective": "WC",
+      "topicCode": "WC",
+      "crossTopics": [],
+      "marks": 18,
+      "isFieldwork": false,
+      "hasEssay": false,
+      "usesMap": false,
+      "isLocalContext": false,
+      "stemZh": "虛構的棠谷位於北半球。研究員在秋季兩個觀測日 K、M 比較谷底及山肩天氣。K 日日出後至中午持續晴朗；表中時段沒有降雨或懸浮塵埃事件。\n（資料來源：虛構數據，只供練習）",
+      "stemEn": "Fictional Hazel Vale lies in the Northern Hemisphere. Valley-floor and shoulder weather is compared on two autumn days, K and M. Skies stayed clear from sunrise to noon on K, and no rain or airborne dust event occurred during the observations.\n(Source: fictional data for practice only.)",
+      "figures": [
+        {
+          "id": "F2a",
+          "kind": "sketchmap",
+          "titleZh": "圖 2a　棠谷清晨的海平面氣壓",
+          "titleEn": "Figure 2a. Early-morning sea-level pressure around Hazel Vale",
+          "figureSpecId": "G3-P2Q2-a",
+          "imageDescription": "【構圖】同尺度雙幅，分別代表 K 日及 M 日 05:30，兩日均在北半球的秋季。兩幅的觀測區均居中。以等距平行的等壓線表示區域內局部氣壓場，西側氣壓較高。【數據】兩幅從西向東均標 1024、1020、1016 hPa；相鄰等壓線的垂直距離 K 為 280 km、M 為 70 km，兩幅比例尺相同。附夜間雲況：K 晴朗，M 多雲。【標示】K、M、hPa、比例尺、北箭嘴及棠谷 / Hazel Vale；不標地面風速結論。"
+        },
+        {
+          "id": "F2b",
+          "kind": "cross-section",
+          "titleZh": "圖 2b　棠谷的測站位置",
+          "titleEn": "Figure 2b. Weather stations in Hazel Vale",
+          "figureSpecId": "G3-P2Q2-b",
+          "imageDescription": "【構圖】由西向東穿過寬谷，兩側山坡合抱，谷底平坦。測站 L 在谷底、海拔 120 m；測站 U 在鄰近山肩、海拔 370 m。谷底有淺水田，但兩站相同型號的溫度計均設於相同離地高度。【數據】只標兩站海拔，無氣溫曲線或冷空氣流向。【標示】L、U、m、谷底 / Valley floor、山肩 / Shoulder。"
+        },
+        {
+          "id": "F2c",
+          "kind": "table",
+          "titleZh": "表 2c　兩個觀測日的逐站記錄",
+          "titleEn": "Table 2c. Station observations on two days",
+          "figureSpecId": "G3-P2Q2-c",
+          "imageDescription": "【構圖】原生數據表，一列一項記錄。【數據】K 05:30／L／8 / 8／0.3／0.5；K 05:30／U／12 / 8／12／2.3；K 11:30／L／17 / 9／13／2.8；K 11:30／U／15 / 8／14／3.1；M 05:30／L／13 / 10／11／4.8；M 05:30／U／12 / 9／12／5.1。【標示】欄名依次為「日期及時間、測站、氣溫／露點（°C）、能見度（km）、風速（m/s）」。英文欄名及單位見 tableData；兩語列序相同，表題置於表外。",
+          "tableData": {
+            "columnsZh": [
+              "日期及時間",
+              "測站",
+              "氣溫／露點（°C）",
+              "能見度（km）",
+              "風速（m/s）"
+            ],
+            "columnsEn": [
+              "Day and time",
+              "Station",
+              "Air temperature / dew point (°C)",
+              "Visibility (km)",
+              "Wind speed (m/s)"
+            ],
+            "rows": [
+              {
+                "cellsZh": [
+                  "K 05:30",
+                  "L",
+                  "8 / 8",
+                  "0.3",
+                  "0.5"
+                ],
+                "cellsEn": [
+                  "K 05:30",
+                  "L",
+                  "8 / 8",
+                  "0.3",
+                  "0.5"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "K 05:30",
+                  "U",
+                  "12 / 8",
+                  "12",
+                  "2.3"
+                ],
+                "cellsEn": [
+                  "K 05:30",
+                  "U",
+                  "12 / 8",
+                  "12",
+                  "2.3"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "K 11:30",
+                  "L",
+                  "17 / 9",
+                  "13",
+                  "2.8"
+                ],
+                "cellsEn": [
+                  "K 11:30",
+                  "L",
+                  "17 / 9",
+                  "13",
+                  "2.8"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "K 11:30",
+                  "U",
+                  "15 / 8",
+                  "14",
+                  "3.1"
+                ],
+                "cellsEn": [
+                  "K 11:30",
+                  "U",
+                  "15 / 8",
+                  "14",
+                  "3.1"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "M 05:30",
+                  "L",
+                  "13 / 10",
+                  "11",
+                  "4.8"
+                ],
+                "cellsEn": [
+                  "M 05:30",
+                  "L",
+                  "13 / 10",
+                  "11",
+                  "4.8"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "M 05:30",
+                  "U",
+                  "12 / 9",
+                  "12",
+                  "5.1"
+                ],
+                "cellsEn": [
+                  "M 05:30",
+                  "U",
+                  "12 / 9",
+                  "12",
+                  "5.1"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 3,
+          "task": "explain",
+          "questionTextZh": "比較圖 2a 中 K、M 的區域氣壓梯度，並解釋它們與表 2c 清晨風速的關係。 (3 分)",
+          "questionTextEn": "Compare the regional pressure gradients on K and M in Figure 2a and explain how they relate to early-morning winds in Table 2c. (3 marks)",
+          "figureRefs": [
+            "G3-P2Q2-a",
+            "G3-P2Q2-c"
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 4,
+          "task": "explain",
+          "questionTextZh": "引用圖 2a、圖 2b 的證據，解釋 K 日之前一夜為何有利 L 附近形成貼近地面的飽和空氣層。 (4 分)",
+          "questionTextEn": "Quoting evidence from Figures 2a and 2b, explain why conditions overnight before day K favoured a layer of saturated air close to the ground at L. (4 marks)",
+          "figureRefs": [
+            "G3-P2Q2-a",
+            "G3-P2Q2-b"
+          ]
+        },
+        {
+          "label": "c",
+          "marks": 7,
+          "task": "explain",
+          "questionTextZh": "分析不同測站所記錄的霧與氣溫。 (7 分)",
+          "questionTextEn": "Analyse fog and temperature recorded at different stations. (7 marks)",
+          "figureRefs": [
+            "G3-P2Q2-c",
+            "G3-P2Q2-b"
+          ],
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "task": "identify",
+              "questionTextZh": "本次記錄以「氣溫等於露點且能見度低於 1 km」判定有霧。表 2c 中哪一項觀測符合此準則？ (1 分)",
+              "questionTextEn": "For these observations fog is recorded when air temperature equals the dew point and visibility is below 1 km. Which observation in Table 2c meets that rule? (1 mark)",
+              "figureRefs": [
+                "G3-P2Q2-c"
+              ]
+            },
+            {
+              "label": "ii",
+              "marks": 6,
+              "task": "explain",
+              "questionTextZh": "引用表 2c 的證據，描述並解釋 K 日 05:30 至 11:30 兩站氣溫的垂直差異和谷底能見度如何改變。 (6 分)",
+              "questionTextEn": "Quoting evidence from Table 2c, describe and explain how the temperature contrast between the stations and valley-floor visibility changed from 05:30 to 11:30 on K. (6 marks)",
+              "figureRefs": [
+                "G3-P2Q2-b",
+                "G3-P2Q2-c"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "d",
+          "marks": 4,
+          "task": "discuss",
+          "questionTextZh": "試討論是否可只保留山肩 U 的儀器，以記錄棠谷谷底秋季清晨的霧日數目。 (4 分)",
+          "questionTextEn": "Discuss whether retaining instruments only at shoulder station U would be sufficient to count autumn mornings with fog on the valley floor. (4 marks)",
+          "figureRefs": [
+            "G3-P2Q2-a",
+            "G3-P2Q2-b",
+            "G3-P2Q2-c"
+          ]
+        }
+      ],
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "_verify": {
+        "reference": "2018 P2 Q2（Section D）— 大尺度季候風與移動天氣系統。",
+        "referenceSkeleton": "辨認季候風 → 推論系統形成 → 解釋過境時序 → 評估干擾。",
+        "skeleton": "比較氣壓梯度 → 解釋冷空氣積聚 → 檢驗霧的觀測準則 → 重建逆溫消散 → 評估單站代表性。",
+        "skeleton-differs": "以地形及日變化解釋同一天兩站的差異，再判斷監測設計。",
+        "difficultyRationale": "須同時比較海拔及時間，分開逆溫強度與單站升溫幅度。",
+        "run": {
+          "gradientRatio": "(4/70)/(4/280) = 4",
+          "shoulderMinusFloorC": [
+            "12 − 8 = 4",
+            "15 − 17 = −2"
+          ],
+          "lateDewPointDepressionC": "17 − 9 = 8",
+          "fog": "8 = 8 and 0.3 < 1"
+        }
+      }
+    },
+    {
+      "questionNumber": 3,
+      "section": "E",
+      "elective": "TR",
+      "topicCode": "TR",
+      "crossTopics": [],
+      "marks": 18,
+      "isFieldwork": false,
+      "hasEssay": false,
+      "usesMap": false,
+      "isLocalContext": false,
+      "stemZh": "虛構的灣梭島有一批工人乘同一班渡輪再轉鐵路到工場。時間表所示為可下船、開車的時刻；乘客到達月台時若列車正要開出，仍可登車。所有人步程相同，圖示車程固定。兩個建議分別是興建捷徑和讓列車等候渡輪。\n（資料來源：虛構數據，只供練習）",
+      "stemEn": "Workers on fictional Shuttle Bay Island take the same ferry and transfer to rail for work. Timings denote when passengers can disembark or trains depart. A passenger reaching the platform at departure time may board. Walking times are the same for all and the stated ride time is fixed. Two proposals are a shorter passage and holding the train for the ferry.\n(Source: fictional data for practice only.)",
+      "figures": [
+        {
+          "id": "F3a",
+          "kind": "diagram",
+          "titleZh": "圖 3a　灣梭島的渡輪與鐵路接駁",
+          "titleEn": "Figure 3a. Ferry and rail interchange serving Shuttle Bay Island",
+          "figureSpecId": "G3-P2Q3-a",
+          "imageDescription": "【構圖】由左至右依次為島上碼頭 I、對岸碼頭 F、鐵路站 T、工場站 W、工場門口 G。I–F 畫航線，F–T 畫可步行的現有通道及擬建平行捷徑，T–W 畫鐵路，W–G 畫步行線。工場與站之間沒有其他站點。【數據】F–T 原通道由下船至可上車需 6 分鐘，捷徑需 3 分鐘；T–W 車程 22 分鐘，W–G 需 4 分鐘。【標示】I、F、T、W、G、分鐘 / min；現有及擬建通道用實線及虛線，圖外附雙語圖例。"
+        },
+        {
+          "id": "F3b",
+          "kind": "table",
+          "titleZh": "表 3b　工作日上午接駁時間",
+          "titleEn": "Table 3b. Weekday morning connections",
+          "figureSpecId": "G3-P2Q3-b",
+          "imageDescription": "【構圖】原生數據表，一列一項記錄。【數據】渡輪抵 F 可下船時間：準點／延誤／07:30 / 07:34；列車從 T 開出／07:38 / 07:58 / 08:18；工場上班時間／08:15；本班渡輪轉車人數／84；首班列車可再登車人數／72；次班剩餘容量／足以接載全部候車者。【標示】欄名依次為「項目、時間或數量」。英文欄名及單位見 tableData；兩語列序相同，表題置於表外。",
+          "tableData": {
+            "columnsZh": [
+              "項目",
+              "時間或數量"
+            ],
+            "columnsEn": [
+              "Item",
+              "Time or number"
+            ],
+            "rows": [
+              {
+                "cellsZh": [
+                  "渡輪抵 F 可下船時間：準點／延誤",
+                  "07:30 / 07:34"
+                ],
+                "cellsEn": [
+                  "Time passengers can leave ferry at F: punctual / late",
+                  "07:30 / 07:34"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "列車從 T 開出",
+                  "07:38 / 07:58 / 08:18"
+                ],
+                "cellsEn": [
+                  "Departures from T",
+                  "07:38 / 07:58 / 08:18"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "工場上班時間",
+                  "08:15"
+                ],
+                "cellsEn": [
+                  "Shift starts",
+                  "08:15"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "本班渡輪轉車人數",
+                  "84"
+                ],
+                "cellsEn": [
+                  "Passengers transferring from this ferry",
+                  "84"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "首班列車可再登車人數",
+                  "72"
+                ],
+                "cellsEn": [
+                  "Spare capacity on first train",
+                  "72"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "次班剩餘容量",
+                  "足以接載全部候車者"
+                ],
+                "cellsEn": [
+                  "Spare capacity on second train",
+                  "Enough for all waiting passengers"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "F3c",
+          "kind": "table",
+          "titleZh": "表 3c　延遲開車試驗的資料",
+          "titleEn": "Table 3c. Data for a train-holding trial",
+          "figureSpecId": "G3-P2Q3-c",
+          "imageDescription": "【構圖】原生數據表，一列一項記錄。【數據】最近 24 個工作日渡輪延誤日數／6；07:38 班次上已有的乘客／220；試驗日首班車延後開出／2 分鐘；其他列車／按原時間開出；下游接駁／部分原有乘客的轉車餘裕只有 1 分鐘。【標示】欄名依次為「項目、觀測或安排」。英文欄名及單位見 tableData；兩語列序相同，表題置於表外。",
+          "tableData": {
+            "columnsZh": [
+              "項目",
+              "觀測或安排"
+            ],
+            "columnsEn": [
+              "Item",
+              "Observation or trial arrangement"
+            ],
+            "rows": [
+              {
+                "cellsZh": [
+                  "最近 24 個工作日渡輪延誤日數",
+                  "6"
+                ],
+                "cellsEn": [
+                  "Late-ferry days in the last 24 weekdays",
+                  "6"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "07:38 班次上已有的乘客",
+                  "220"
+                ],
+                "cellsEn": [
+                  "Passengers already aboard the 07:38 train",
+                  "220"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "試驗日首班車延後開出",
+                  "2 分鐘"
+                ],
+                "cellsEn": [
+                  "Delay to first departure in trial",
+                  "2 min"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "其他列車",
+                  "按原時間開出"
+                ],
+                "cellsEn": [
+                  "Other trains",
+                  "Run at scheduled times"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "下游接駁",
+                  "部分原有乘客的轉車餘裕只有 1 分鐘"
+                ],
+                "cellsEn": [
+                  "Onward connections",
+                  "Some existing riders have only 1 min to spare for an onward connection"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 10,
+          "task": "explain",
+          "questionTextZh": "分析現時接駁及擬建捷徑。 (10 分)",
+          "questionTextEn": "Analyse existing connections and the proposed shortcut. (10 marks)",
+          "figureRefs": [
+            "G3-P2Q3-a",
+            "G3-P2Q3-b"
+          ],
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "task": "calc",
+              "questionTextZh": "參考圖 3a 和表 3b，計算使用原通道的乘客最遲須於何時在 F 下船，才可趕上 07:38 的列車。 (2 分)",
+              "questionTextEn": "Using Figure 3a and Table 3b, calculate the latest time a passenger can leave the ferry at F and catch the 07:38 train via the existing passage. (2 marks)",
+              "figureRefs": [
+                "G3-P2Q3-a",
+                "G3-P2Q3-b"
+              ]
+            },
+            {
+              "label": "ii",
+              "marks": 4,
+              "task": "compare",
+              "questionTextZh": "使用原通道，一名排在可登車名額內的乘客，乘準點渡輪和延誤渡輪時，分別會乘哪班列車、何時到達工場門口？比較兩種情況。 (4 分)",
+              "questionTextEn": "Using the existing passage, compare the train caught and the time of arrival at the factory gate for punctual and late ferries. Assume the passenger is within the boarding capacity. (4 marks)",
+              "figureRefs": [
+                "G3-P2Q3-a",
+                "G3-P2Q3-b"
+              ]
+            },
+            {
+              "label": "iii",
+              "marks": 4,
+              "task": "explain",
+              "questionTextZh": "引用圖 3a 及表 3b 的證據，解釋捷徑如何改變延誤渡輪乘客的接駁機會，以及為何仍有人遲到。列車按原時間開出。 (4 分)",
+              "questionTextEn": "Quoting evidence from Figure 3a and Table 3b, explain how the shortcut changes connections for passengers on the late ferry and why some would still reach work late. Trains run on schedule. (4 marks)",
+              "figureRefs": [
+                "G3-P2Q3-a",
+                "G3-P2Q3-b"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 8,
+          "task": "explain",
+          "questionTextZh": "參考表 3b 及表 3c，評估列車等候安排。 (8 分)",
+          "questionTextEn": "With reference to Table 3b and Table 3c, assess the proposal to hold the train. (8 marks)",
+          "figureRefs": [
+            "G3-P2Q3-a",
+            "G3-P2Q3-b",
+            "G3-P2Q3-c"
+          ],
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 4,
+              "task": "calc",
+              "questionTextZh": "沿用原通道。在一個渡輪延誤日，首班列車等候兩分鐘。與不等候相比，分別計算成功改搭首班的乘客合共節省多少乘客分鐘，以及車上原有乘客合共增加多少乘客分鐘。只計至 W 站。 (4 分)",
+              "questionTextEn": "Use the existing passage. On a late-ferry day the first train waits two minutes. Relative to no hold, calculate the passenger-minutes saved by those switching to this train and the extra passenger-minutes for those already aboard. Count travel only as far as W. (4 marks)",
+              "figureRefs": [
+                "G3-P2Q3-a",
+                "G3-P2Q3-b",
+                "G3-P2Q3-c"
+              ]
+            },
+            {
+              "label": "ii",
+              "marks": 4,
+              "task": "discuss",
+              "questionTextZh": "試討論鐵路是否應在每個工作日都把 07:38 班次延遲兩分鐘，作為長期接駁安排。 (4 分)",
+              "questionTextEn": "Discuss whether the railway should permanently delay the 07:38 departure by two minutes every weekday to provide the connection. (4 marks)",
+              "figureRefs": [
+                "G3-P2Q3-b",
+                "G3-P2Q3-c"
+              ]
+            }
+          ]
+        }
+      ],
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "_verify": {
+        "reference": "2018 P2 Q3（Section D）— 公路網變化與貨櫃港吞吐量。",
+        "referenceSkeleton": "比較港口總量 → 解釋道路改善 → 評論新大橋。",
+        "skeleton": "倒算接駁期限 → 重建到門時間 → 辨別容量瓶頸 → 計算兩組乘客時間 → 判斷固定或按需等候。",
+        "skeleton-differs": "用離散班次、轉乘容量與不同乘客的時間代價評估服務設計。",
+        "difficultyRationale": "須留意錯過一班車的時間跳幅及受惠人數上限。",
+        "run": {
+          "latest": "07:38 − 6 min = 07:32",
+          "gates": [
+            "07:38 + 26 min = 08:04",
+            "07:58 + 26 min = 08:24"
+          ],
+          "leftBehind": "84 − 72 = 12",
+          "saved": "72 × (18 min) = 1296 passenger-min",
+          "lost": "220 × 2 = 440 passenger-min",
+          "netLateDay": "1296 − 440 = 856",
+          "punctualDays": "24 − 6 = 18"
+        }
+      }
+    },
+    {
+      "questionNumber": 4,
+      "section": "E",
+      "elective": "ZD",
+      "topicCode": "ZD",
+      "crossTopics": [],
+      "marks": 18,
+      "isFieldwork": false,
+      "hasEssay": false,
+      "usesMap": false,
+      "isLocalContext": false,
+      "stemZh": "以下是珠江三角洲一條分流河道的假設規劃個案，A、B 為虛構城市。兩市規定，取水口鹽度高於 0.50 g/L 時暫停取水。表 4c 的可用淡水量已計及這項限制；A 須先滿足本地需求。B 只准以再造水替代工業冷卻用的淡水，居民飲用及飲品製程仍須淡水。假設該日有足夠廢水供再造水廠運作，忽略輸水損失。\n（資料來源：虛構數據，只供練習）",
+      "stemEn": "This hypothetical planning case concerns a distributary in the Zhujiang Delta. A and B are fictional cities. They suspend abstraction when intake salinity exceeds 0.50 g/L. Available fresh water in Table 4c already reflects this rule; A must meet local demand first. B allows reclaimed water to replace fresh water only for industrial cooling. Drinking and beverage processing still require fresh water. Assume sufficient wastewater feed on the stated day and ignore transfer losses.\n(Source: fictional data for practice only.)",
+      "figures": [
+        {
+          "id": "F4a",
+          "kind": "sketchmap",
+          "titleZh": "圖 4a　珠江三角洲假設分流河道的用水地點",
+          "titleEn": "Figure 4a. Water users along a hypothetical distributary in the Zhujiang Delta",
+          "figureSpecId": "G3-P2Q4-a",
+          "imageDescription": "【構圖】上游在西北，河口在東南。單一分流河道由上游 A 市取水口流經下游 B 市取水口，再進入河口灣。兩市之間目前沒有輸水管。B 市內畫居民區、飲品工場、工業冷卻設施及再造水廠擬建地；後兩者相鄰。標出擬建 A 至 B 輸水管，用虛線。【數據】A、B 取水口分別距河口 38、9 km，沿河量度。河口用雙向潮汐箭嘴；河水淨流向指向海洋。【標示】A、B、km、取水口 / Intake、河口 / Estuary、居民區 / Housing、飲品工場 / Beverage works、工業冷卻 / Industrial cooling、擬建工程 / Proposed works。"
+        },
+        {
+          "id": "F4b",
+          "kind": "table",
+          "titleZh": "表 4b　取水口的鹽度監測",
+          "titleEn": "Table 4b. Salinity observations at the intakes",
+          "figureSpecId": "G3-P2Q4-b",
+          "imageDescription": "【構圖】原生數據表，一列一項記錄。【數據】高流量日，低潮／0.06／0.12；高流量日，高潮／0.08／0.34；低流量日，低潮／0.12／0.42；低流量日，高潮／0.24／1.26。【標示】欄名依次為「監測情況、A（g/L）、B（g/L）」。英文欄名及單位見 tableData；兩語列序相同，表題置於表外。",
+          "tableData": {
+            "columnsZh": [
+              "監測情況",
+              "A（g/L）",
+              "B（g/L）"
+            ],
+            "columnsEn": [
+              "Conditions",
+              "A (g/L)",
+              "B (g/L)"
+            ],
+            "rows": [
+              {
+                "cellsZh": [
+                  "高流量日，低潮",
+                  "0.06",
+                  "0.12"
+                ],
+                "cellsEn": [
+                  "High river flow, low tide",
+                  "0.06",
+                  "0.12"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "高流量日，高潮",
+                  "0.08",
+                  "0.34"
+                ],
+                "cellsEn": [
+                  "High river flow, high tide",
+                  "0.08",
+                  "0.34"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "低流量日，低潮",
+                  "0.12",
+                  "0.42"
+                ],
+                "cellsEn": [
+                  "Low river flow, low tide",
+                  "0.12",
+                  "0.42"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "低流量日，高潮",
+                  "0.24",
+                  "1.26"
+                ],
+                "cellsEn": [
+                  "Low river flow, high tide",
+                  "0.24",
+                  "1.26"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "F4c",
+          "kind": "table",
+          "titleZh": "表 4c　低流量日的水量及工程上限",
+          "titleEn": "Table 4c. Water quantities and project limits on the low-flow day",
+          "figureSpecId": "G3-P2Q4-c",
+          "imageDescription": "【構圖】原生數據表，一列一項記錄。【數據】A 現有可用淡水量／本地需求／76 / 68；B 現有可用淡水量／本地需求／46 / 60；擬建 A 至 B 輸水管上限／10；B 擬建再造水廠產量／12；B 可改用再造水的工業冷卻需求（已計入本地需求）／9。【標示】欄名依次為「項目、數量（千 m³／日）」。英文欄名及單位見 tableData；兩語列序相同，表題置於表外。",
+          "tableData": {
+            "columnsZh": [
+              "項目",
+              "數量（千 m³／日）"
+            ],
+            "columnsEn": [
+              "Item",
+              "Quantity (thousand m³/day)"
+            ],
+            "rows": [
+              {
+                "cellsZh": [
+                  "A 現有可用淡水量／本地需求",
+                  "76 / 68"
+                ],
+                "cellsEn": [
+                  "A: available fresh water / local demand",
+                  "76 / 68"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "B 現有可用淡水量／本地需求",
+                  "46 / 60"
+                ],
+                "cellsEn": [
+                  "B: available fresh water / local demand",
+                  "46 / 60"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "擬建 A 至 B 輸水管上限",
+                  "10"
+                ],
+                "cellsEn": [
+                  "Capacity of proposed A-to-B main",
+                  "10"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "B 擬建再造水廠產量",
+                  "12"
+                ],
+                "cellsEn": [
+                  "Proposed reclaimed-water output in B",
+                  "12"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "B 可改用再造水的工業冷卻需求（已計入本地需求）",
+                  "9"
+                ],
+                "cellsEn": [
+                  "B industrial cooling suitable for substitution (included in local demand)",
+                  "9"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 8,
+          "task": "explain",
+          "questionTextZh": "分析三角洲分流河道的鹽度及取水時段。 (8 分)",
+          "questionTextEn": "Analyse salinity and abstraction times along the delta distributary. (8 marks)",
+          "figureRefs": [
+            "G3-P2Q4-a",
+            "G3-P2Q4-b"
+          ],
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 4,
+              "task": "describe",
+              "questionTextZh": "參考圖 4a 及表 4b，描述 B 與 A 的鹽度差異，以及潮汐對這個差異的影響在兩種河川流量下有何不同。 (4 分)",
+              "questionTextEn": "Using Figure 4a and Table 4b, describe how salinity at B differs from A and how the tidal change in that difference varies between the two river-flow conditions. (4 marks)",
+              "figureRefs": [
+                "G3-P2Q4-a",
+                "G3-P2Q4-b"
+              ]
+            },
+            {
+              "label": "ii",
+              "marks": 4,
+              "task": "explain",
+              "questionTextZh": "引用圖 4a 及表 4b 的證據，解釋低流量日為何 B 的取水時段較容易受鹹潮限制。 (4 分)",
+              "questionTextEn": "Quoting evidence from Figure 4a and Table 4b, explain why saltwater intrusion is more likely to restrict abstraction times at B on a low-flow day. (4 marks)",
+              "figureRefs": [
+                "G3-P2Q4-a",
+                "G3-P2Q4-b"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 6,
+          "task": "explain",
+          "questionTextZh": "比較兩市的用水收支及兩項擬建工程。 (6 分)",
+          "questionTextEn": "Compare the cities’ water budgets and the two proposed projects. (6 marks)",
+          "figureRefs": [
+            "G3-P2Q4-c"
+          ],
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "task": "calc",
+              "questionTextZh": "按表 4c，計算沒有新工程時 B 在該低流量日的淡水缺額。 (2 分)",
+              "questionTextEn": "Using Table 4c, calculate B’s freshwater shortfall on the low-flow day without either project. (2 marks)",
+              "figureRefs": [
+                "G3-P2Q4-c"
+              ]
+            },
+            {
+              "label": "ii",
+              "marks": 4,
+              "task": "explain",
+              "questionTextZh": "利用表 4c，解釋只建輸水管或只建再造水廠時，兩項工程各自最多能令 B 的缺額減少多少，以及為何達不到各自的設計容量。 (4 分)",
+              "questionTextEn": "Using Table 4c, explain the maximum reduction in B’s shortfall under each project on its own, and why neither project can use its full design capacity to cut that shortfall. (4 marks)",
+              "figureRefs": [
+                "G3-P2Q4-c"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "marks": 4,
+          "task": "discuss",
+          "questionTextZh": "試討論B 是否應優先興建再造水廠，以提高在屢次出現低流量的時段的供水穩定性。首期經費只足以支付其中一項工程。 (4 分)",
+          "questionTextEn": "Discuss whether B should build the reclaimed-water plant first to improve supply reliability during recurring low-flow periods. The initial budget covers only one project. (4 marks)",
+          "figureRefs": [
+            "G3-P2Q4-a",
+            "G3-P2Q4-b",
+            "G3-P2Q4-c"
+          ]
+        }
+      ],
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "_verify": {
+        "reference": "2018 P2 Q4（Section D）— 跨境生產分工、工業類型及品牌策略。",
+        "referenceSkeleton": "讀生產流向 → 解釋歷史分工 → 比較工業結構 → 討論品牌。",
+        "skeleton": "分解潮汐與流量對兩市取水的影響 → 計供水缺額 → 分別套用上游餘額及下游用途上限 → 排列區域基建次序。",
+        "skeleton-differs": "以三角洲水文及工業用水功能的配合取代生產區位沿革，評估跨市與本地方案。",
+        "difficultyRationale": "須比較兩地差距的潮汐變化，再識別兩項工程各自受約束的環節。",
+        "run": {
+          "interCityGaps_gL": [
+            "0.12 − 0.06 = 0.06",
+            "0.34 − 0.08 = 0.26",
+            "0.42 − 0.12 = 0.30",
+            "1.26 − 0.24 = 1.02"
+          ],
+          "gapIncreases_gL": [
+            "0.26 − 0.06 = 0.20",
+            "1.02 − 0.30 = 0.72"
+          ],
+          "baseDeficit": "60 − 46 = 14",
+          "transfer": "min(76 − 68,10) = 8; 14 − 8 = 6",
+          "reuse": "min(12,9) = 9; 14 − 9 = 5 (thousand m³/day)"
+        }
+      }
+    },
+    {
+      "questionNumber": 5,
+      "section": "F",
+      "topicCode": "DE",
+      "elective": "DE",
+      "crossTopics": [],
+      "marks": 12,
+      "hasEssay": true,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": false,
+      "figures": [],
+      "stemZh": "虛構的絃岸有兩座岩岬。每座都有一層微向海傾的基岩平台，內側舊崖腳有浪蝕凹槽及原地附着的海洋生物殼。定年顯示兩處凹槽同期形成，當時形成高度相差不足 1 m。用同一海平面基準量度，西岬凹槽今天高 24 m，東岬高 12 m；量度誤差可忽略。\n（資料來源：虛構數據，只供練習）",
+      "stemEn": "Two headlands on fictional Chord Coast have gently seaward-sloping bedrock platforms. Each has a notch and attached marine shells at its former cliff foot. Dating places both notches in the same period, and their formation heights differed by less than 1 m. On a common sea-level datum the west notch is now at 24 m and the east at 12 m. Ignore measurement error.\n(Source: fictional data for practice only.)",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "task": "explain",
+          "questionTextZh": "解釋海浪如何形成岩台，以及岩台內側的浪蝕凹槽為何會留在今天高潮線之上。 (6 分)",
+          "questionTextEn": "Explain how waves formed the rock platforms and why the notches at their landward edges now stand above the present high-tide line. (6 marks)",
+          "figureRefs": []
+        },
+        {
+          "label": "b",
+          "marks": 6,
+          "task": "evaluate",
+          "questionTextZh": "區內海面曾一致下降的解釋，在多大程度上能說明兩地同齡凹槽今天的高度？ (6 分)",
+          "questionTextEn": "To what extent can a uniform regional fall in sea level account for the present heights of the two notches of the same age? (6 marks)",
+          "figureRefs": []
+        }
+      ],
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "_verify": {
+        "reference": "2018 P2 Q5（Section E）— 斷層格局、地貌與城市發展。",
+        "referenceSkeleton": "由斷層推論地貌 → 討論城市發展。",
+        "skeleton": "重建海蝕面 → 用同齡舊岸線作比較 → 分辨共同海降與差異垂直運動。",
+        "skeleton-differs": "由兩處同期地貌檢驗地貌成因解釋的充分程度。",
+        "difficultyRationale": "須分開兩地皆出露與同期凹槽高度有別兩項觀察。",
+        "setting": "絃岸兩岬的同齡浪蝕凹槽",
+        "run": {
+          "offsetM": "24 − 12 = 12; 12 > 1"
+        }
+      }
+    },
+    {
+      "questionNumber": 6,
+      "section": "F",
+      "topicCode": "WC",
+      "elective": "WC",
+      "crossTopics": [],
+      "marks": 12,
+      "hasEssay": true,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": false,
+      "figures": [],
+      "stemZh": "虛構的帆汀城西面臨海，舊區在東面的平地。晴熱日有兩種常見記錄：背景風微弱時，沿海站先錄得較涼的向岸風，內陸站有時稍後才錄得；背景離岸風強勁時，整個下午兩站均未錄得向岸風。市方擬保留一條東西向、兩端開放的通風帶。\n（資料來源：虛構數據，只供練習）",
+      "stemEn": "Fictional Sailbank City faces the sea to the west, with its old district on level ground to the east. On clear hot days with light background wind the coast records cooler onshore air first, sometimes followed by the inland station. Under strong offshore flow neither station records onshore winds throughout the afternoon. The city proposes to retain an open east–west ventilation corridor.\n(Source: fictional data for practice only.)",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "task": "explain",
+          "questionTextZh": "解釋為何在背景風微弱的晴天，沿海站下午可能先於內陸站錄得風向轉為由海吹向陸地及氣溫回落。 (6 分)",
+          "questionTextEn": "Explain why, on a clear day with light background wind, the coastal station may record an onshore wind shift and a temperature fall earlier in the afternoon than the inland station. (6 marks)",
+          "figureRefs": []
+        },
+        {
+          "label": "b",
+          "marks": 6,
+          "task": "evaluate",
+          "questionTextZh": "保留由海岸通往舊區的開放通風帶，在多大程度上能在炎熱日子的下午降低舊區街道氣溫？ (6 分)",
+          "questionTextEn": "To what extent would preserving an open ventilation corridor from the coast lower afternoon street temperatures in the old district on hot days? (6 marks)",
+          "figureRefs": []
+        }
+      ],
+      "difficultyGrade": 3,
+      "difficultyScore": 3,
+      "_verify": {
+        "reference": "2018 P2 Q6（Section E）— 南北降雨差異及調水方案。",
+        "referenceSkeleton": "比較不同地區雨量 → 評估跨區調水。",
+        "skeleton": "由海陸熱力差重建風向轉變 → 推論海風鋒到達次序 → 在不同背景風下評估通風帶。",
+        "skeleton-differs": "考核局部環流的推進條件與街區降溫範圍。",
+        "difficultyRationale": "要把通風帶能改善的局部氣流與無法控制的背景風分開。",
+        "setting": "帆汀城海風鋒與通風帶",
+        "run": {
+          "basis": "Qualitative spatial sequence; no numerical answer."
+        }
+      }
+    },
+    {
+      "questionNumber": 7,
+      "section": "F",
+      "topicCode": "TR",
+      "elective": "TR",
+      "crossTopics": [],
+      "marks": 12,
+      "hasEssay": true,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": false,
+      "figures": [],
+      "stemZh": "虛構的窯村及岔嶺人口相同。窯村住戶集中在主路兩旁，多數僱員同時交更。岔嶺住戶散居在多條支路，每日不同時間到同一服務中心，部分人有固定診症時間。現有巴士無須訂位。岔嶺擬改用兩輛小巴，居民須於前一天透過電話或網上訂位；小巴只駛入有預約的支路。\n（資料來源：虛構數據，只供練習）",
+      "stemEn": "The fictional districts of Potters Row and Fork Ridge have equal populations. In Potters Row most homes line a main road and workers have common shift changes. Fork Ridge households live along separate spurs and visit one service centre at different times, some for fixed clinic appointments. Existing buses need no booking. Fork Ridge proposes two minibuses booked by phone or online the day before travel, serving only spurs with bookings.\n(Source: fictional data for practice only.)",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "task": "explain",
+          "questionTextZh": "解釋為何兩區居民數目相同，同一種固定路線、固定班次的巴士服務卻可能有很不同的載客率和步行可達性。 (6 分)",
+          "questionTextEn": "Explain why the same fixed-route, fixed-timetable bus model may give quite different load factors and walking access in two districts with equal populations. (6 marks)",
+          "figureRefs": []
+        },
+        {
+          "label": "b",
+          "marks": 6,
+          "task": "evaluate",
+          "questionTextZh": "在岔嶺，以預約小巴取代所有日間固定班次，在多大程度上能改善沒有私家車的居民前往服務中心的機會？ (6 分)",
+          "questionTextEn": "To what extent would replacing all daytime scheduled trips in Fork Ridge with bookable minibuses improve access to the service centre for residents without cars? (6 marks)",
+          "figureRefs": []
+        }
+      ],
+      "difficultyGrade": 3,
+      "difficultyScore": 3,
+      "_verify": {
+        "reference": "2018 P2 Q7（Section E）— 交通模式、道路擠塞及收費。",
+        "referenceSkeleton": "找擠塞成因 → 評估道路收費。",
+        "skeleton": "固定總人口 → 比較時空需求及服務範圍 → 用不同乘客的時限檢驗預約制。",
+        "skeleton-differs": "從交通可達性及服務公平評估改變營運方式，並區分受惠群體。",
+        "difficultyRationale": "學生要解釋總人口為何不足以決定班次表現，再評估替代方案。",
+        "setting": "窯村與岔嶺的預約小巴",
+        "run": {
+          "basis": "Equal population and two vehicles are given; no calculated quantity."
+        }
+      }
+    },
+    {
+      "questionNumber": 8,
+      "section": "F",
+      "topicCode": "ZD",
+      "elective": "ZD",
+      "crossTopics": [],
+      "marks": 12,
+      "hasEssay": true,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": false,
+      "figures": [],
+      "stemZh": "以下是珠江三角洲一個基塘村落的假設個案。魚塘和塘基耕地分屬不同業主。魚戶把塘泥送往鄰近塘基施肥，種植戶把部分作物副產品交給魚戶作飼料。倉庫營運者願以高於農業收益的租金承租臨路地段，並向部分塘基業主提出收購。擬議補助只付給仍保留水面的魚塘經營者。\n（資料來源：虛構數據，只供練習）",
+      "stemEn": "In this hypothetical dyke–pond village in the Zhujiang Delta, fish ponds and cultivated banks have different owners. Fish farmers supply pond mud to adjacent growers for fertiliser and growers return some crop by-products as feed. Depot operators offer roadside rents above farming returns and have offered to buy some pond banks. A proposed subsidy would pay only pond operators who retain their water area.\n(Source: fictional data for practice only.)",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "task": "explain",
+          "questionTextZh": "解釋只收購部分塘基作倉庫用地，為何仍可改變餘下魚塘與耕地之間的物質流動和生產成本。 (6 分)",
+          "questionTextEn": "Explain why purchasing only some pond embankments for depots can still change material flows and production costs on the remaining ponds and farmland. (6 marks)",
+          "figureRefs": []
+        },
+        {
+          "label": "b",
+          "marks": 6,
+          "task": "evaluate",
+          "questionTextZh": "在維持這個珠江三角洲村落的基塘生產方面，只按保留的魚塘水面面積發放補助，在多大程度上有效？ (6 分)",
+          "questionTextEn": "To what extent would paying a subsidy based only on retained pond-water area sustain dyke–pond production in this Zhujiang Delta village? (6 marks)",
+          "figureRefs": []
+        }
+      ],
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "_verify": {
+        "reference": "2018 P2 Q8（Section E）— 大氣污染變化與跨境合作。",
+        "referenceSkeleton": "解釋污染增加 → 評論跨境合作。",
+        "skeleton": "追蹤基塘雙向物質流 → 評估局部轉用對餘下地段的成本 → 檢驗面積補助與受款者的配合。",
+        "skeleton-differs": "以不同產權下的土地轉用檢驗單一面積指標可否維持生產系統。",
+        "difficultyRationale": "須同時處理交換流中斷及補助受款者與土地決策者不同。",
+        "setting": "珠江三角洲基塘村落補助",
+        "run": {
+          "basis": "Hypothetical ownership and material flows; no numerical answer."
+        }
+      }
+    }
+  ]
+}

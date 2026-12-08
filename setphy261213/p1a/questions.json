@@ -1,0 +1,464 @@
+[
+  {
+    "questionNumber": 1,
+    "section": "A",
+    "category": "熱和氣體/Heat and Gases",
+    "questionText": "兩塊等面積薄片 P、Q 在絕對溫度 $T$ 的等溫真空室內，分別由相同功率的發熱元件維持穩態。P 的發射率為 Q 的三倍。假設各片的吸收率等於發射率，且只與室壁交換輻射；淨放熱功率與發射率及薄片和室壁絕對溫度四次方之差的乘積成正比。以下哪些正確？\n(1) 穩態時 Q 較熱。\n(2) 穩態時 P 不吸收輻射。\n(3) 穩態時兩片淨放熱功率相同。\n(4) 若另將 P、Q 分別維持於 $2T$、$3T$，P 與 Q 的淨放熱功率之比為 $16:27$。\n(5) 若 Q 的穩態溫度為 $2T$，P 的穩態溫度為 $\\sqrt[4]{6}T$；若兩發熱元件功率均加倍，P 的絕對溫度增至原來的不足 $\\sqrt[4]{2}$ 倍。\nTwo sheets P and Q of equal area are maintained at steady temperatures by equal-power heaters in an isothermal evacuated chamber at absolute temperature $T$. P has three times the emissivity of Q. Assume each absorptivity equals its emissivity and radiation exchange occurs only with the walls. Net radiative power loss is proportional to emissivity multiplied by the difference of the fourth powers of sheet and wall absolute temperatures. Which statements are correct?\n(1) Q is hotter at steady state.\n(2) P absorbs no radiation at steady state.\n(3) Both have equal steady net power loss.\n(4) If P and Q are instead held at $2T$ and $3T$ respectively, the net power losses of P and Q are in the ratio $16:27$.\n(5) If the steady temperature of Q is $2T$, that of P is $\\sqrt[4]{6}T$; if both heater powers are doubled, the absolute temperature of P increases by a factor smaller than $\\sqrt[4]{2}$.",
+    "imageUrl": "q1.png",
+    "options": {
+      "A": "只有 (1) 及 (3) 及 (4)\n(1) and (3) and (4) only",
+      "B": "只有 (1) 及 (3) 及 (5)\n(1) and (3) and (5) only",
+      "C": "只有 (1) 及 (2) 及 (3) 及 (5)\n(1) and (2) and (3) and (5) only",
+      "D": "只有 (1) 及 (3) 及 (4) 及 (5)\n(1) and (3) and (4) and (5) only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 2,
+    "section": "A",
+    "category": "熱和氣體/Heat and Gases",
+    "questionText": "一薄壁容器盛 $0.36\\ \\text{kg}$ 假想液體，其比熱容為 $1.1\\times10^3\\ \\text{J kg}^{-1}\\text{K}^{-1}$。容器與液體溫度相同，以恆定功率向外散熱。圖 I 為冷卻線圖；凝固開始時開啟 $6.0\\ \\text{W}$ 發熱器直至凝固完成。圖 II 為空容器在另一絕熱試驗中吸收能量與溫度的關係。求熔解比潛熱。\nA thin-walled vessel contains $0.36\\ \\text{kg}$ of a hypothetical liquid of specific heat capacity $1.1\\times10^3\\ \\text{J kg}^{-1}\\text{K}^{-1}$. Vessel and liquid share a temperature and lose heat at a constant power. Graph I shows cooling; a $6.0\\ \\text{W}$ heater operates only during freezing. Graph II shows energy absorbed against temperature in a separate insulated trial of the empty vessel. Find the specific latent heat of fusion.",
+    "imageUrl": "q2.png",
+    "options": {
+      "A": "$1.35\\times10^4\\ \\text{J kg}^{-1}$",
+      "B": "$1.99\\times10^4\\ \\text{J kg}^{-1}$",
+      "C": "$2.70\\times10^4\\ \\text{J kg}^{-1}$",
+      "D": "$4.05\\times10^4\\ \\text{J kg}^{-1}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 3,
+    "section": "A",
+    "category": "熱和氣體/Heat and Gases",
+    "questionText": "三個剛性密封氣室 M、N、P 盛理想氣體。M 的分子數為 N 的 $1.8$ 倍；P 的分子數為 N 的 $1.35$ 倍。圖示 M、N 的壓強與絕對溫度。當 N 為 $360\\ \\text{K}$、P 為 $480\\ \\text{K}$ 時，P 的壓強為 N 的 $0.75$ 倍。若 M 容積為 $V$，其後從 P 抽走相等於 M 內原有分子數的 $45\\%$ 的氣體，再密封 P 並使其溫度達 $420\\ \\text{K}$。求 P 的容積及其新壓強與 N 在 $360\\ \\text{K}$ 時的壓強之比。\nThree rigid sealed chambers M, N and P contain ideal gases. M contains $1.8$ times as many molecules as N; P contains $1.35$ times as many as N. The graph shows pressure against absolute temperature for M and N. When N is at $360\\ \\text{K}$ and P at $480\\ \\text{K}$, P has $0.75$ times the pressure of N. M has volume $V$. Gas containing $45\\%$ of the original number of molecules in M is then withdrawn from P. P is resealed and brought to $420\\ \\text{K}$. Find the volume of P and its new pressure as a fraction of the pressure of N at $360\\ \\text{K}$.",
+    "imageUrl": "q3.png",
+    "options": {
+      "A": "$(0.370V,\\ 0.263)$",
+      "B": "$(0.889V,\\ 0.263)$",
+      "C": "$(0.889V,\\ 0.656)$",
+      "D": "$(2.40V,\\ 0.361)$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 4,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "質量為 $m$ 的物體向東以速率 $u$ 通過標記 P，向東經過另一標記 Q 時速率為 $1.4u$，其後向西以速率 $u$ 再次通過 P。從首次通過 P 至 Q 的時間為 $t$，從 Q 返回 P 的時間為 $2t$。以下哪些正確？\n(1) 全程平均加速度為零。\n(2) 全程平均速度為零。\n(3) 全程淨功為零。\n(4) 首段平均淨功率的量值為後段的兩倍。\n(5) 首段平均淨功率為 $0.48mu^2/t$。\n(6) 首段與後段的平均淨力的量值之比為 $1:3$，方向分別向東及向西。\nAn object of mass $m$ passes marker P eastwards at speed $u$, passes another marker Q eastwards at speed $1.4u$, and later passes P westwards at speed $u$. The interval from the first crossing of P to Q is $t$ and that from Q back to P is $2t$. Which statements are correct?\n(1) Its overall average acceleration is zero.\n(2) Its overall average velocity is zero.\n(3) The overall net work is zero.\n(4) The magnitude of average net power in the first interval is twice that in the second.\n(5) The average net power in the first interval is $0.48mu^2/t$.\n(6) The magnitudes of the average net forces in the first and second intervals are in the ratio $1:3$, directed eastwards and westwards respectively.",
+    "imageUrl": "q4.png",
+    "options": {
+      "A": "只有 (1) 及 (2) 及 (3) 及 (5) 及 (6)\n(1) and (2) and (3) and (5) and (6) only",
+      "B": "只有 (1) 及 (3) 及 (4) 及 (5) 及 (6)\n(1) and (3) and (4) and (5) and (6) only",
+      "C": "只有 (2) 及 (3) 及 (4) 及 (5)\n(2) and (3) and (4) and (5) only",
+      "D": "只有 (2) 及 (3) 及 (4) 及 (5) 及 (6)\n(2) and (3) and (4) and (5) and (6) only"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 5,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "重 $W$ 的接頭由兩條對稱輕繩懸掛，繩與水平夾角 $\\theta$，$\\sin\\theta=0.60$。接頭下方由三條垂直輕繩依次吊着重 $0.70W$、$0.32W$ 及 $0.45W$ 的物件。每條上繩及由上至下三條垂直繩的張力上限分別為 $3.10W$、$2.80W$、$2.05W$ 及 $1.86W$。若對最下物件施加向下力 $F$，求可保持平衡而不超過任何張力上限的最大 $F$。\nA junction of weight $W$ hangs from two symmetrical light strings at angle $\\theta$ to the horizontal, with $\\sin\\theta=0.60$. Three vertical light strings below the junction suspend objects of weights $0.70W$, $0.32W$ and $0.45W$ in succession. The tension limits of each upper string and the three vertical strings, from top to bottom, are $3.10W$, $2.80W$, $2.05W$ and $1.86W$ respectively. Find the greatest downward force $F$ on the lowest object consistent with equilibrium without exceeding any tension limit.",
+    "imageUrl": "q5.png",
+    "options": {
+      "A": "$1.25W$",
+      "B": "$1.28W$",
+      "C": "$1.33W$",
+      "D": "$1.41W$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 6,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "質量 $8.5\\ \\text{kg}$ 的滑台在光滑斜槽上，受沿斜槽向上的 $74\\ \\text{N}$ 拉力及向下的 $26\\ \\text{N}$ 外力而靜止。撤去向下外力，同時把拉力減至 $65\\ \\text{N}$，維持 $1.5\\ \\text{s}$，然後切斷拉繩。取沿斜槽向上為正。求切斷後首 $2.00\\ \\text{s}$ 內滑台移動的總路程，以及在 $2.00\\ \\text{s}$ 時的速度。\nA sled of mass $8.5\\ \\text{kg}$ rests on a smooth incline under a pull of $74\\ \\text{N}$ uphill and an external force of $26\\ \\text{N}$ downhill. The downhill force is removed and the pull simultaneously reduced to $65\\ \\text{N}$ for $1.5\\ \\text{s}$, after which the string is cut. Take uphill as positive. Find the total distance travelled during the first $2.00\\ \\text{s}$ after the cut and its velocity at $2.00\\ \\text{s}$.",
+    "imageUrl": "q6.png",
+    "options": {
+      "A": "$(5.29\\ \\text{m},\\ -8.29\\ \\text{m s}^{-1})$",
+      "B": "$(6.89\\ \\text{m},\\ +8.29\\ \\text{m s}^{-1})$",
+      "C": "$(6.89\\ \\text{m},\\ -8.29\\ \\text{m s}^{-1})$",
+      "D": "$(11.3\\ \\text{m},\\ -11.3\\ \\text{m s}^{-1})$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 7,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "吊艙先向上加速 $0.25g$，艙內小球相對吊艙靜止，繩向右下傾斜，與豎直夾角的正切為 $0.32$。其後吊艙改為向下加速 $0.20g$，小球再次相對吊艙靜止，繩向左下傾斜，正切為 $0.25$。兩階段的水平加速度改變量值是多少？\nA capsule initially accelerates upwards at $0.25g$. Its suspended bob is stationary relative to it, with the string sloping down to the right and the tangent of its angle to the vertical equal to $0.32$. Later the capsule accelerates downwards at $0.20g$; the bob is again stationary relative to it, with the string sloping down to the left and the tangent equal to $0.25$. What is the magnitude of the change in horizontal acceleration?",
+    "imageUrl": "q7.png",
+    "options": {
+      "A": "$0.10g$",
+      "B": "$0.20g$",
+      "C": "$0.40g$",
+      "D": "$0.60g$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 8,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "質量為 $m$ 的儀器放在豎直運動的測試台上，初始向下速率為 $u$。圖示其法向反作用力 $R$ 隨時間的變化。儀器全程與測試台保持接觸。取向下為正，求 $t=7\\tau$ 時的速度及由 $t=0$ 至 $7\\tau$ 的位移。\nAn instrument of mass $m$ rests on a vertically moving test platform with initial downward speed $u$. The graph shows its normal reaction $R$ against time. Contact is maintained throughout. Taking downwards as positive, find its velocity at $t=7\\tau$ and its displacement from $t=0$ to $7\\tau$.",
+    "imageUrl": "q8.png",
+    "options": {
+      "A": "$(u-1.50g\\tau,\\ 7u\\tau-2.80g\\tau^2)$",
+      "B": "$(u-0.50g\\tau,\\ 7u\\tau-3.50g\\tau^2)$",
+      "C": "$(u-0.50g\\tau,\\ 7u\\tau-2.80g\\tau^2)$",
+      "D": "$(u+0.50g\\tau,\\ 7u\\tau+2.80g\\tau^2)$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 9,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "質量 $3.6\\ \\text{kg}$ 的載件置於光滑水平檯上，左右各以輕繩跨過光滑輕滑輪，分別吊着 $1.4\\ \\text{kg}$ 及 $2.8\\ \\text{kg}$ 的物件。系統由靜止釋放。兩繩張力分別為 $T_L$、$T_R$。下列哪組最接近張力之比 $T_R/T_L$ 及右方懸掛物的重量與 $T_R$ 之差？\nA $3.6\\ \\text{kg}$ carrier on a smooth horizontal bench is attached by separate light strings over smooth light pulleys to hanging masses of $1.4\\ \\text{kg}$ on the left and $2.8\\ \\text{kg}$ on the right. The system is released from rest. The tensions are $T_L$ and $T_R$. Which pair is closest to the ratio $T_R/T_L$ and the difference between the right-hand hanging weight and $T_R$?",
+    "imageUrl": "q9.png",
+    "options": {
+      "A": "$1.39$；$4.93\\ \\text{N}$\n$1.39$; $4.93\\ \\text{N}$",
+      "B": "$1.39$；$2.47\\ \\text{N}$\n$1.39$; $2.47\\ \\text{N}$",
+      "C": "$1.39$；$6.34\\ \\text{N}$\n$1.39$; $6.34\\ \\text{N}$",
+      "D": "$2.00$；$6.34\\ \\text{N}$\n$2.00$; $6.34\\ \\text{N}$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 10,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "滑件沿粗糙直斜槽向下滑。圖示其重力勢能及動能隨沿槽距離的變化。摩擦力的量值恆定。現將同一滑件由圖中終點以該處速率反向推上同一斜槽，隨即放手。滑件再上滑多遠才停止？\nA slider moves down a rough straight incline. The graph shows gravitational potential and kinetic energy against distance along the incline. Friction has constant magnitude. At the final point shown, the same slider is launched back uphill at its speed at that point and then released. How far does it travel uphill before stopping?",
+    "imageUrl": "q10.png",
+    "options": {
+      "A": "$0.185\\ \\text{m}$",
+      "B": "$0.400\\ \\text{m}$",
+      "C": "$0.556\\ \\text{m}$",
+      "D": "$1.20\\ \\text{m}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 11,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "水平氣墊檯上，質量 $M$ 的載件沿東西向光滑導軌向東以速率 $u$ 運動。質量 $0.40M$ 的滑件由西南方撞上載件並黏附；其速度向東和向北的分量分別為 $1.5u$ 和 $0.75u$。除導軌反作用力外忽略其他水平外力。求碰後共同速率、導軌對兩物件的水平衝量，以及碰撞中兩物件總動能的損失佔碰撞前總動能的比例。\nOn a horizontal air table a carrier of mass $M$ travels east at speed $u$ along a smooth east–west guide. A slider of mass $0.40M$ approaches from the south-west and sticks to it; its eastward and northward velocity components are $1.5u$ and $0.75u$. Neglect horizontal external forces other than the guide reaction. Find the common speed after impact, the horizontal impulse of the guide on the objects, and the fraction of their initial total kinetic energy lost in the impact.",
+    "imageUrl": "q11.png",
+    "options": {
+      "A": "$0.857u$；$0.30Mu$ 向北；$0.140$\n$0.857u$; $0.30Mu$ northwards; $0.140$",
+      "B": "$1.14u$；$0.75Mu$ 向北；$0.0391$\n$1.14u$; $0.75Mu$ northwards; $0.0391$",
+      "C": "$1.14u$；$0.30Mu$ 向南；$0.0376$\n$1.14u$; $0.30Mu$ south; $0.0376$",
+      "D": "$1.14u$；$0.30Mu$ 向南；$0.139$\n$1.14u$; $0.30Mu$ south; $0.139$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 12,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "一條均勻橫臂重 $18\\ \\text{N}$，長 $1.8\\ \\text{m}$，左端掛重 $34\\ \\text{N}$ 的物件，右端掛重 $22\\ \\text{N}$ 的物件。支點可調，初時橫臂水平平衡。左物件向右移 $0.37\\ \\text{m}$，右物件同時向左移 $0.29\\ \\text{m}$。求初時支點距左端的距離及恢復平衡所需的支點位移（取向右為正）。\nA uniform arm of weight $18\\ \\text{N}$ and length $1.8\\ \\text{m}$ carries a $34\\ \\text{N}$ object at the left end and a $22\\ \\text{N}$ object at the right end. Its adjustable pivot initially keeps it horizontal and balanced. The left object moves $0.37\\ \\text{m}$ rightwards and the right object moves $0.29\\ \\text{m}$ leftwards. Find the initial distance of the pivot from the left end and the signed pivot shift required to restore balance (rightwards positive).",
+    "imageUrl": "q12.png",
+    "options": {
+      "A": "$(0.754\\ \\text{m},\\ +0.0838\\ \\text{m})$",
+      "B": "$(0.754\\ \\text{m},\\ -0.0838\\ \\text{m})$",
+      "C": "$(0.707\\ \\text{m},\\ +0.111\\ \\text{m})$",
+      "D": "$(0.900\\ \\text{m},\\ +0.256\\ \\text{m})$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 13,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "粒子 P 和 Q 分別從高度 $H$ 和 $3H$ 的位置斜向上拋出，質量分別為 $3m$ 和 $m$。P 的水平及豎直初速度分量分別為 $2.4u$ 和 $u$，Q 的分量分別為 $u$ 和 $u$。兩者均落到同一水平地面。忽略空氣阻力。以下哪些正確？\n(1) Q 的飛行時間較長。\n(2) P 在最高點的動能是 Q 的5.76 倍。\n(3) 兩粒子從拋出至着地的重力勢能減少量相同。\n(4) P 在最高點的動量量值大於 Q 在拋出一刻的動量量值。\n(5) 若 $gH=1.5u^2$，P 由最高點至着地的動能增量是 Q 相應增量的 $1.20$ 倍。\nParticles P and Q are launched obliquely upwards from heights $H$ and $3H$, with masses $3m$ and $m$ respectively. Their initial horizontal and vertical velocity components are $2.4u,u$ for P and $u,u$ for Q. Both land on the same horizontal ground. Neglect air resistance. Which statements are correct?\n(1) Q has the longer flight time.\n(2) At its highest point P has 5.76 times the kinetic energy of Q at its highest point.\n(3) Both lose the same gravitational potential energy from launch to landing.\n(4) The magnitude of P’s momentum at its highest point exceeds that of Q at launch.\n(5) If $gH=1.5u^2$, the kinetic energy gained by P from its highest point to landing is $1.20$ times the corresponding gain of Q.",
+    "imageUrl": "q13.png",
+    "options": {
+      "A": "只有 (1)、(3) 及 (4)\n(1), (3) and (4) only",
+      "B": "只有 (1)、(3)、(4) 及 (5)\n(1), (3), (4) and (5) only",
+      "C": "只有 (2)、(3)、(4) 及 (5)\n(2), (3), (4) and (5) only",
+      "D": "只有 (1)、(2)、(4) 及 (5)\n(1), (2), (4) and (5) only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 14,
+    "section": "A",
+    "category": "波動/Waves",
+    "questionText": "圖示向右傳播的簡諧橫波在某一刻的波形，波速 $7.2\\ \\text{m s}^{-1}$。由此刻起，A 首次向上通過平衡位置、B 首次到達波峰、C 首次向下通過平衡位置的時刻分別為 $t_A$、$t_B$、$t_C$。求 $(t_A-t_C):(t_C-t_B)$，以及在 $t_C$ 時 A 與 C 的粒子速率之比 $|v_A|/|v_C|$ 和各自的運動方向。\nThe graph shows a sinusoidal transverse wave travelling rightwards at speed $7.2\\ \\text{m s}^{-1}$. From this instant, A first crosses equilibrium upwards at $t_A$, B first reaches a crest at $t_B$ and C first crosses equilibrium downwards at $t_C$. Find $(t_A-t_C):(t_C-t_B)$ and, at $t_C$, the ratio of particle speeds $|v_A|/|v_C|$ and their respective directions of motion.",
+    "imageUrl": "q14.png",
+    "options": {
+      "A": "$3:1$；$0.707$；A 向上、C 向下\n$3:1$; $0.707$; A upwards, C downwards",
+      "B": "$1:3$；$1.41$；A 向下、C 向下\n$1:3$; $1.41$; A downwards, C downwards",
+      "C": "$1:3$；$0.707$；A 向下、C 向下\n$1:3$; $0.707$; A down, C down",
+      "D": "$1:3$；$0.707$；A 向上、C 向下\n$1:3$; $0.707$; A up, C down"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 15,
+    "section": "A",
+    "category": "波動/Waves",
+    "questionText": "均勻假想岩層中的脈衝源同時產生縱波及橫波，速率為 $5.6\\ \\text{km s}^{-1}$ 和 $3.2\\ \\text{km s}^{-1}$。三站 J、K、L 與源點位於同一直線，J、K 在源點同一側，L 在另一側。各站時鐘同步。圖示各站兩次到達時刻。求 J、K 的距離及此距離與 J、L 的距離之比。\nIn a hypothetical uniform rock formation a pulse source simultaneously produces longitudinal and transverse waves at $5.6\\ \\text{km s}^{-1}$ and $3.2\\ \\text{km s}^{-1}$. Stations J, K and L lie on a straight line through the source, with J and K on one side and L on the other. Their clocks are synchronised. The graph shows both arrivals at each station. Find the distance JK and the ratio of JK to JL.",
+    "imageUrl": "q15.png",
+    "options": {
+      "A": "$(3.84\\ \\text{km},\\ 0.400)$",
+      "B": "$(8.96\\ \\text{km},\\ 0.400)$",
+      "C": "$(8.96\\ \\text{km},\\ 0.667)$",
+      "D": "$(26.9\\ \\text{km},\\ 1.50)$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 16,
+    "section": "A",
+    "category": "波動/Waves",
+    "questionText": "一束光依次穿過介質 A、B、C，圖示兩不平行界面處的入射角及折射角。另有光束由 A 直接射向 C 的界面，與法線成 $68^\\circ$。以下哪組有關折射率排序及第二束光的描述正確？\nA ray passes through media A, B and C successively; the diagram shows the incidence and refraction angles at two non-parallel interfaces. A separate ray strikes a direct A–C boundary from A at $68^\\circ$ to the normal. Which pair correctly gives the refractive-index ranking and the behaviour of the second ray?",
+    "imageUrl": "q16.png",
+    "options": {
+      "A": "$n_B>n_A>n_C$；全內反射\n$n_B>n_A>n_C$; total internal reflection",
+      "B": "$n_B>n_A>n_C$；折射\n$n_B>n_A>n_C$; refraction",
+      "C": "$n_B>n_C>n_A$；全內反射\n$n_B>n_C>n_A$; total internal reflection",
+      "D": "$n_B>n_C>n_A$；折射\n$n_B>n_C>n_A$; refraction"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 17,
+    "section": "A",
+    "category": "波動/Waves",
+    "questionText": "同一單色光源照射相距 $0.42\\ \\text{mm}$ 的雙縫。屏幕距雙縫 $D$ 時，圖 I 顯示中央附近亮紋；屏幕沿光軸移遠 $0.63\\ \\text{m}$ 後，圖 II 的中央亮紋被窄遮光片完全遮去，遮光片只遮去這一條亮紋。圖 II 兩側最近遮光片的亮紋均可見。採用小角度近似，求波長。\nThe same monochromatic source illuminates two slits separated by $0.42\\ \\text{mm}$. Diagram I shows fringes near the centre at screen distance $D$. After moving the screen $0.63\\ \\text{m}$ farther along the axis, a narrow opaque strip in diagram II completely masks the central bright fringe and no other bright fringe. The nearest bright fringe on each side of the strip is visible. Assuming small angles, find the wavelength.",
+    "imageUrl": "q17.png",
+    "options": {
+      "A": "$280\\ \\text{nm}$",
+      "B": "$420\\ \\text{nm}$",
+      "C": "$560\\ \\text{nm}$",
+      "D": "$840\\ \\text{nm}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 18,
+    "section": "A",
+    "category": "波動/Waves",
+    "questionText": "三束單色光 P、Q、R 垂直照射同一衍射光柵。圖示在 $\\sin\\theta$ 軸上的若干亮紋，$\\theta$ 為衍射角。選出三束光各自的最高級次、Q 與 P 重合的最高非零級次（以 Q 的級次表示），以及該重合亮紋與 R 第三級亮紋的 $\\sin\\theta$ 差值的量值及兩亮紋的角距（以度表示）。\nThree monochromatic beams P, Q and R strike the same diffraction grating normally. The diagram shows selected maxima on a $\\sin\\theta$ axis, where $\\theta$ is the diffraction angle. Select the maximum orders of the three beams, the highest non-zero order of Q coinciding with P, the magnitude of the difference in $\\sin\\theta$ between that common maximum and the third-order maximum of R, and their angular separation in degrees.",
+    "imageUrl": "q18.png",
+    "options": {
+      "A": "P：4；Q：2；R：3；重合：2；$0.065$；$9.27^\\circ$\nP: 4; Q: 2; R: 3; common: 2; $0.065$; $9.27^\\circ$",
+      "B": "P：4；Q：2；R：3；重合：2；$0.065$；$3.73^\\circ$\nP: 4; Q: 2; R: 3; common: 2; $0.065$; $3.73^\\circ$",
+      "C": "P：4；Q：3；R：3；重合：2；$0.065$；$9.27^\\circ$\nP: 4; Q: 3; R: 3; common: 2; $0.065$; $9.27^\\circ$",
+      "D": "P：5；Q：2；R：3；重合：1；$0.505$；$30.3^\\circ$\nP: 5; Q: 2; R: 3; common: 1; $0.505$; $30.3^\\circ$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 19,
+    "section": "A",
+    "category": "波動/Waves",
+    "questionText": "三個同頻同相相干聲源 S、T、U 在水平面上。只開啟 S、T 時，接收器在 P、Q 均測得極大，且沿 PQ 直線移動時沒有其他極大。圖示各聲源至 P、Q 的距離。現開啟 U，並假設各源在兩點產生的聲壓振幅均為 $a$。P、Q 的合成聲壓振幅分別為多少？\nThree coherent in-phase sound sources S, T and U operate at the same frequency in a horizontal plane. With only S and T on, a receiver detects maxima at P and Q and no other maximum along the straight segment PQ. The diagram gives distances from each source to P and Q. U is then switched on. Assume each source produces pressure amplitude $a$ at both points. What are the resultant pressure amplitudes at P and Q respectively?",
+    "imageUrl": "q19.png",
+    "options": {
+      "A": "$a$；$a$\n$a$; $a$",
+      "B": "$a$；$3a$\n$a$; $3a$",
+      "C": "$3a$；$a$\n$3a$; $a$",
+      "D": "$3a$；$3a$\n$3a$; $3a$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 20,
+    "section": "A",
+    "category": "波動/Waves",
+    "questionText": "凸透鏡 P 及凹透鏡 Q 的焦距量值均為 $f$。兩個等高實物分別放於各透鏡左方 $f/2$ 處。另把 Q 移至 P 右方 $3f$ 處，保留 P 左方的實物，移除 Q 原有實物，讓光依次通過 P、Q。以下哪些正確？\n(1) 在分開使用時，兩透鏡均產生虛像。\n(2) P 單獨使用所得像的高度為 Q 單獨使用所得像的三倍。\n(3) 在組合配置中，最終像位於 Q 左方 $0.80f$，且比原物矮。\nConverging lens P and diverging lens Q have focal lengths of equal magnitude $f$. Equal-height real objects are placed $f/2$ to the left of each lens separately. Then Q is moved to $3f$ to the right of P, its original object removed, and the object to the left of P retained, so light passes through P then Q. Which statements are correct?\n(1) Used separately, both lenses form virtual images.\n(2) The image height for P alone is three times that for Q alone.\n(3) In the combined arrangement the final image is $0.80f$ to the left of Q and shorter than the original object.",
+    "imageUrl": "q20.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (1) 及 (2)\n(1) and (2) only",
+      "C": "只有 (2) 及 (3)\n(2) and (3) only",
+      "D": "只有 (1) 及 (2) 及 (3)\n(1) and (2) and (3) only"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 21,
+    "section": "A",
+    "category": "波動/Waves",
+    "questionText": "兩束平行光分別斜射向同一薄透鏡 L。主軸為水平。圖 I 顯示第一束光的兩條出射線及反向延長線交點 P；圖 II 顯示第二束光的兩條入射線及出射線的部分路徑。第二束光的反向延長線交點為 Q。哪組是透鏡種類、焦距量值及 Q 的豎直座標？\nTwo parallel beams separately strike the same thin lens L obliquely. Its principal axis is horizontal. Diagram I shows two emergent rays of the first beam and their backward intersection P. Diagram II shows two incident rays and portions of emergent rays of the second beam. Their backward intersection is Q. Which set gives the lens type, focal-length magnitude and vertical coordinate of Q?",
+    "imageUrl": "q21.png",
+    "options": {
+      "A": "凸；$14\\ \\text{cm}$；$-8\\ \\text{cm}$\nConverging; $14\\ \\text{cm}$; $-8\\ \\text{cm}$",
+      "B": "凹；$14\\ \\text{cm}$；$-4\\ \\text{cm}$\nDiverging; $14\\ \\text{cm}$; $-4\\ \\text{cm}$",
+      "C": "凹；$17.2\\ \\text{cm}$；$-8\\ \\text{cm}$\nDiverging; $17.2\\ \\text{cm}$; $-8\\ \\text{cm}$",
+      "D": "凹；$14\\ \\text{cm}$；$-8\\ \\text{cm}$\nDiverging; $14\\ \\text{cm}$; $-8\\ \\text{cm}$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 22,
+    "section": "A",
+    "category": "波動/Waves",
+    "questionText": "圖示某假想行星的大氣單程吸收率。只可使用圖中標出的五個頻率。探測器以較低頻率向地面轉發站發送訊號，轉發站以較高頻率發回訊號。發回功率與接收功率的比值隨接收頻率而異（見圖中表格）。為免互相干擾，較高頻率須至少是較低頻率的 100 倍。除大氣吸收及轉發站的功率增益外，不計其他功率變化。探測器的發送功率為 $P_0$，轉發站的接收雜訊功率見圖中表格（以 $P_0$ 為單位）。只有轉發站接收訊號功率與雜訊功率之比至少為 10 的組合才可用。只計返回訊號功率，不計返回的雜訊。求最佳可用頻率組合及返回訊號功率與 $P_0$ 之比。\nThe graph shows one-way atmospheric absorption on a hypothetical planet. Only the five marked frequencies may be used. A probe transmits at the lower frequency to a ground relay, which retransmits at the higher frequency. The ratio of retransmitted to received power depends on the receiving frequency (see the table in the figure). To avoid interference, the higher frequency must be at least 100 times the lower one. Apart from atmospheric absorption and relay power gain, neglect other power changes. The probe transmits power $P_0$. Receiver noise power at the relay is given in the table in units of $P_0$. A pair is usable only if the received signal-to-noise power ratio at the relay is at least 10. Count only returned signal power, not returned noise. Find the usable pair maximising returned signal power and its fraction of $P_0$.",
+    "imageUrl": "q22.png",
+    "options": {
+      "A": "$(0.36,\\ 360)\\ \\text{GHz}$；$0.743$\n$(0.36,\\ 360)\\ \\text{GHz}$; $0.743$",
+      "B": "$(3.6,\\ 720)\\ \\text{GHz}$；$0.450$\n$(3.6,\\ 720)\\ \\text{GHz}$; $0.450$",
+      "C": "$(0.36,\\ 3.6)\\ \\text{GHz}$；$0.994$\n$(0.36,\\ 3.6)\\ \\text{GHz}$; $0.994$",
+      "D": "$(3.6,\\ 360)\\ \\text{GHz}$；$0.557$\n$(3.6,\\ 360)\\ \\text{GHz}$; $0.557$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 23,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "四個點電荷固定於正方形四角，如圖所示。P、Q、R 各帶電荷 $+q$，S 帶電荷 $-q$。相鄰電荷間靜電力的量值為 $F$。只考慮四電荷間的靜電力，設 $k=1/(2\\sqrt2)$。以下哪些陳述正確？\n(1) P 的合力量值為 $1.50F$，方向與正西成向北角 $\\tan^{-1}[(1-k)/(1+k)]$。\n(2) Q 的合力量值為 $(\\sqrt2-1/2)F$，方向為東南（與正東成 $45^\\circ$）。\n(3) R 的合力量值為 $1.50F$，方向與正西成向北角 $\\tan^{-1}[(1-k)/(1+k)]$。\n(4) S 的合力量值為 $(\\sqrt2+1/2)F$，方向為東南（與正東成 $45^\\circ$）。\nFour point charges are fixed at the corners of a square as shown. P, Q and R each have charge $+q$, and S has charge $-q$. The magnitude of the electrostatic force between adjacent charges is $F$. Consider only mutual electrostatic forces and let $k=1/(2\\sqrt2)$. Which statements are correct?\n(1) The resultant on P has magnitude $1.50F$ and direction $\\tan^{-1}[(1-k)/(1+k)]$ north of west.\n(2) The resultant on Q has magnitude $(\\sqrt2-1/2)F$ and points south-east ($45^\\circ$ south of east).\n(3) The resultant on R has magnitude $1.50F$ and direction $\\tan^{-1}[(1-k)/(1+k)]$ north of west.\n(4) The resultant on S has magnitude $(\\sqrt2+1/2)F$ and points south-east ($45^\\circ$ south of east).",
+    "imageUrl": "q23.png",
+    "options": {
+      "A": "只有 (1)、(2) 及 (4)\n(1), (2) and (4) only",
+      "B": "只有 (1)、(2) 及 (3)\n(1), (2) and (3) only",
+      "C": "只有 (2)、(3) 及 (4)\n(2), (3) and (4) only",
+      "D": "只有 (1)、(3) 及 (4)\n(1), (3) and (4) only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 24,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "四個小區域 J、K、L、M 的平行場力線採用相同畫法：每條線代表 $0.026\\ \\text{N m}^2\\text{ C}^{-1}$ 的電通量（垂直紙面的厚度同為 $4.0\\ \\text{cm}$），各圖比例尺不同。每區電場均勻。選出電場強度的遞增排列、最強與次強電場的強度比，以及最強電場中一塊面積 $36\\ \\text{cm}^2$、法線與場方向夾角 $\\alpha$（$\\cos\\alpha=0.80$）的平面所穿過的電通量量值。\nParallel field lines in four small regions J, K, L and M follow the same convention: each line represents $0.026\\ \\text{N m}^2\\text{ C}^{-1}$ of electric flux and the out-of-page thickness is $4.0\\ \\text{cm}$ in each panel. The panels have different scales. Each field is uniform. Select the increasing order of field strengths, the ratio of the strongest to the second strongest, and the magnitude of electric flux through a plane of area $36\\ \\text{cm}^2$ in the strongest field, whose normal makes angle $\\alpha$ with the field ($\\cos\\alpha=0.80$).",
+    "imageUrl": "q24.png",
+    "options": {
+      "A": "$E_K<E_M<E_J<E_L$; $E_L:E_J=18:13$; $0.288\\ \\text{N m}^2\\text{ C}^{-1}$",
+      "B": "$E_K<E_J<E_M<E_L$; $E_L:E_M=13:16$; $0.360\\ \\text{N m}^2\\text{ C}^{-1}$",
+      "C": "$E_K<E_J<E_M<E_L$; $E_L:E_M=16:13$; $0.288\\ \\text{N m}^2\\text{ C}^{-1}$",
+      "D": "$E_K<E_J<E_L<E_M$; $E_M:E_L=16:13$; $0.234\\ \\text{N m}^2\\text{ C}^{-1}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 25,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "兩個反接電源 P、Q 的電動勢及內阻分別為 $9.6\\ \\text{V}$、$0.80\\ \\Omega$ 及 $4.8\\ \\text{V}$、$0.60\\ \\Omega$。外接電阻為串聯的 $1.7\\ \\Omega$ 和 $1.7\\ \\Omega$；開關 S 與後者並聯。S 由斷開變為閉合後，求 Q 的端電壓增量，以及 Q 內阻所耗功率的改變（末值減初值）。\nTwo opposing sources P and Q have e.m.f.s and internal resistances $9.6\\ \\text{V}$, $0.80\\ \\Omega$ and $4.8\\ \\text{V}$, $0.60\\ \\Omega$ respectively. The external resistances $1.7\\ \\Omega$ and $1.7\\ \\Omega$ are in series; switch S is in parallel with the latter. When S is closed from open, find the increase in Q’s terminal p.d. and the change in power dissipated in its internal resistance (final minus initial).",
+    "imageUrl": "q25.png",
+    "options": {
+      "A": "$(0.329\\ \\text{V},\\ -0.839\\ \\text{W})$",
+      "B": "$(0.329\\ \\text{V},\\ +0.839\\ \\text{W})$",
+      "C": "$(-0.329\\ \\text{V},\\ +0.839\\ \\text{W})$",
+      "D": "$(0.329\\ \\text{V},\\ +0.180\\ \\text{W})$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 26,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "圖示直流電路一部分。某段時間內，$3.6\\ \\text{C}$ 正電荷由 P 經可調電流源到 Q（各節點電勢由外部裝置維持），再經支路電阻器到 R、S、T。P、Q、R、S、T 的電勢恆為 $18\\ \\text{V}$、$7.5\\ \\text{V}$、$-2.5\\ \\text{V}$、$-0.50\\ \\text{V}$ 及 $1.5\\ \\text{V}$。上支路 Q 至 R、下支路 Q 至 S、第三支路 Q 至 T 的電阻依次為 $15\\ \\Omega$、$24\\ \\Omega$、$9.0\\ \\Omega$。第三支路的開關起初閉合，當總電荷的一半由 P 通過至 Q 時斷開，之後保持斷開。忽略切換瞬間的效應。整段時間內，上支路電阻器得到的電能比下支路多多少？\nThe diagram shows part of a direct-current circuit. During an interval, positive charge $3.6\\ \\text{C}$ flows from P to Q through an adjustable current source (external devices maintain the node potentials), then through branch resistors to R, S and T. The potentials at P, Q, R, S and T remain $18\\ \\text{V}$, $7.5\\ \\text{V}$, $-2.5\\ \\text{V}$, $-0.50\\ \\text{V}$ and $1.5\\ \\text{V}$ respectively. Resistances of the upper branch Q to R, lower branch Q to S and third branch Q to T are $15\\ \\Omega$, $24\\ \\Omega$ and $9.0\\ \\Omega$ respectively. The switch in the third branch is initially closed; it opens when half the total charge has passed from P to Q and remains open. Neglect switching transients. How much more electrical energy is transferred to the upper resistor than to the lower resistor over the whole interval?",
+    "imageUrl": "q26.png",
+    "options": {
+      "A": "$8.64\\ \\text{J}$",
+      "B": "$9.60\\ \\text{J}$",
+      "C": "$11.5\\ \\text{J}$",
+      "D": "$14.4\\ \\text{J}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 27,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "一閉合導電環可沿光滑水平絕緣導軌滑動，並與固定線圈同軸。圖示五次獨立測試中線圈電流 $I$ 隨時間的變化，各次採用相同的正方向。每次均由同一位置靜止釋放導電環。忽略導電環感生電流的滯後，並假設在釋放瞬間線圈與環間的磁力的量值與兩者電流的量值的乘積成正比。哪些測試在開始時導電環受到線圈吸引且其感生電流與線圈電流同向（從同一端觀看）？哪次測試在開始時導電環的加速度量值最大？\nA closed conducting ring can slide along a smooth horizontal insulating guide, coaxial with a fixed coil. The diagram shows coil current $I$ against time in five independent trials, using the same sign convention. In each trial the ring is released from rest at the same position. Neglect lag in induced current and assume that, at release, the magnitude of the magnetic force between coil and ring is proportional to the product of the magnitudes of their currents. In which trials is the ring initially attracted to the coil with its induced current in the same direction as the coil current (viewed from the same end)? In which trial is the magnitude of the initial acceleration greatest?",
+    "imageUrl": "q27.png",
+    "options": {
+      "A": "II、IV；III\nII, IV; III",
+      "B": "II、IV；IV\nII, IV; IV",
+      "C": "I、III；III\nI, III; III",
+      "D": "I、III；II\nI, III; II"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 28,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "兩個純電阻家用電器 P、Q 可各自開啟，並聯接到方均根電動勢為 $168\\ \\text{V}$ 的正弦交流電源，電源串聯內阻為 $11.2\\ \\Omega$。在各自端電壓的方均根值為 $168\\ \\text{V}$ 時，P、Q 的額定平均功率分別為 $840\\ \\text{W}$ 和 $420\\ \\text{W}$。假設電器電阻不隨溫度改變。以下哪些描述正確？\n(1) P 開啟後再開啟 Q，P 的峰值端電壓不變。\n(2) 兩者同時開啟時，P 的實際平均功率是 Q 的兩倍。\n(3) 兩者同時開啟時，總電流的方均根值是只開啟 Q 時的三倍。\n(4) 兩者同時開啟時，總電流峰值是只開啟 Q 時方均根電流的三倍。\n(5) 兩者同時開啟時，總電流峰值約為 $7.07\\ \\text{A}$。\n(6) 若兩者同時開啟 $7.5$ 分鐘，兩電器消耗的總電能為 $252\\ \\text{kJ}$，而電阻之比 P:Q 為 $1:2$。\nTwo purely resistive domestic appliances P and Q can be switched on separately and are connected in parallel to a sinusoidal source of r.m.s. e.m.f. $168\\ \\text{V}$ and series internal resistance $11.2\\ \\Omega$. At a terminal r.m.s. voltage of $168\\ \\text{V}$, their rated average powers are $840\\ \\text{W}$ and $420\\ \\text{W}$ respectively. Assume their resistances do not vary with temperature. Which statements are correct?\n(1) Switching Q on while P is operating leaves the peak terminal voltage of P unchanged.\n(2) When both operate, the actual average power of P is twice that of Q.\n(3) When both operate, total r.m.s. current is three times that when only Q operates.\n(4) When both operate, total peak current is three times the r.m.s. current when only Q operates.\n(5) When both operate, total peak current is approximately $7.07\\ \\text{A}$.\n(6) If both operate for $7.5$ minutes, their total electrical energy consumption is $252\\ \\text{kJ}$ and resistance ratio P:Q is $1:2$.",
+    "imageUrl": "q28.png",
+    "options": {
+      "A": "只有 (1) 及 (2) 及 (5) 及 (6)\n(1) and (2) and (5) and (6) only",
+      "B": "只有 (2) 及 (5) 及 (6)\n(2) and (5) and (6) only",
+      "C": "只有 (2) 及 (3) 及 (5) 及 (6)\n(2) and (3) and (5) and (6) only",
+      "D": "只有 (2) 及 (4) 及 (6)\n(2) and (4) and (6) only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 29,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "一理想變壓器的原線圈有 $720$ 匝，正弦交流電源的峰值電壓為 $96\\sqrt2\\ \\text{V}$。副線圈可選擇單獨接上 $18\\ \\Omega$ 電阻器（平均功率須介乎 $2.70\\ \\text{W}$ 與 $8.0\\ \\text{W}$ 之間，包括兩端值）或單獨接上 $12\\ \\Omega$ 電阻器（平均功率不超過 $5.88\\ \\text{W}$）。求符合兩負載功率要求的完整整數副線圈匝數範圍、所列匝數中符合要求的最大值，以及以該最大值接上恰好達功率上限的負載時原線圈電流的方均根值。\nAn ideal transformer has $720$ primary turns and a sinusoidal supply of peak voltage $96\\sqrt2\\ \\text{V}$. Its secondary can supply either an $18\\ \\Omega$ resistor alone with average power between $2.70\\ \\text{W}$ and $8.0\\ \\text{W}$ inclusive, or a $12\\ \\Omega$ resistor alone with average power not exceeding $5.88\\ \\text{W}$. Find the complete integer range of secondary turn counts meeting both load requirements, the greatest listed count meeting them, and the primary r.m.s. current at that count with the load that exactly reaches its upper power limit.",
+    "imageUrl": "q29.png",
+    "options": {
+      "A": "$1\\text{–}63$；$63$；$0.0613\\ \\text{A}$\n$1\\text{–}63$; $63$; $0.0613\\ \\text{A}$",
+      "B": "$53\\text{–}63$；$63$；$0.0613\\ \\text{A}$\n$53\\text{–}63$; $63$; $0.0613\\ \\text{A}$",
+      "C": "$52\\text{–}63$；$63$；$0.700\\ \\text{A}$\n$52\\text{–}63$; $63$; $0.700\\ \\text{A}$",
+      "D": "$53\\text{–}90$；$90$；$0.0833\\ \\text{A}$\n$53\\text{–}90$; $90$; $0.0833\\ \\text{A}$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 30,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "三粒子 P、Q、R 的電荷量值相同，以速率 $v$、$1.6v$、$2.2v$ 垂直射入同一向紙內的均勻磁場。圖示圓弧半徑之比及彎曲方向。忽略相對論效應。以下哪組正確給出 P 的電荷符號、三粒子動能由小至大的次序，以及作完整圓周運動的週期之比 $T_P:T_Q:T_R$（以 $T_Q$ 為 1）？\nThree particles P, Q and R of equal charge magnitude enter the same uniform magnetic field into the page perpendicularly at speeds $v$, $1.6v$ and $2.2v$. The diagram gives the radius ratios and directions of curvature. Neglect relativistic effects. Which set correctly gives the sign of P, the ranking of kinetic energies in increasing order, and the ratio of complete circular periods $T_P:T_Q:T_R$ (normalised to $T_Q=1$)?",
+    "imageUrl": "q30.png",
+    "options": {
+      "A": "正；$K_Q<K_P<K_R$；$3.84:1:0.873$\nPositive; $K_Q<K_P<K_R$; $3.84:1:0.873$",
+      "B": "正；$K_Q<K_R<K_P$；$3.84:1:0.873$\nPositive; $K_Q<K_R<K_P$; $3.84:1:0.873$",
+      "C": "負；$K_Q<K_P<K_R$；$3.84:1:0.873$\nNegative; $K_Q<K_P<K_R$; $3.84:1:0.873$",
+      "D": "正；$K_Q<K_P<K_R$；$1.60:1:0.727$\nPositive; $K_Q<K_P<K_R$; $1.60:1:0.727$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 31,
+    "section": "A",
+    "category": "放射現象和核能/Radioactivity and Nuclear Energy",
+    "questionText": "一密封樣本初時含有兩種放射性核素 A、B，各有 $N$ 個原子核，半衰期分別為 $T$ 和 $2T$。A、B 各自衰變成不同的穩定核素 X、Y，每次衰變只產生一個相應的穩定原子核。初時 X、Y 原子核數目分別為 $0.40N$ 和 $0.20N$。偵測兩種放射性核素的效率相同且恆定。初時總計數率為 $7R$，包括恆定本底計數率 $R$。以下哪些陳述正確？\n(1) 在 $t=T$ 時總計數率約為 $4.41R$。\n(2) 在 $t=2T$ 時 X、Y 原子核總數約為 $1.85N$。\n(3) 由 $t=T$ 至 $t=2T$，總計數率減半。\n(4) 在 $t=3T$ 時總計數率約為初值的 $31.5\\%$。\nA sealed sample initially contains $N$ nuclei of each of two radioactive nuclides A and B, with half-lives $T$ and $2T$ respectively. A and B decay into different stable nuclides X and Y, each decay producing one nucleus of the respective stable product. Initially X and Y contain $0.40N$ and $0.20N$ nuclei respectively. The detection efficiencies for A and B are equal and constant. Initial total count rate is $7R$, including a constant background count rate $R$. Which statements are correct?\n(1) At $t=T$ the total count rate is about $4.41R$.\n(2) At $t=2T$ the total number of X and Y nuclei is about $1.85N$.\n(3) Between $t=T$ and $t=2T$ the total count rate halves.\n(4) At $t=3T$ the total count rate is about $31.5\\%$ of its initial value.",
+    "imageUrl": "q31.png",
+    "options": {
+      "A": "只有 (1)、(2) 及 (4)\n(1), (2) and (4) only",
+      "B": "只有 (1)、(3) 及 (4)\n(1), (3) and (4) only",
+      "C": "只有 (2)、(3) 及 (4)\n(2), (3) and (4) only",
+      "D": "只有 (1)、(2) 及 (3)\n(1), (2) and (3) only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 32,
+    "section": "A",
+    "category": "放射現象和核能/Radioactivity and Nuclear Energy",
+    "questionText": "某假想核反應的初始總靜止質量為 $13.7420\\ \\text{u}$，初始總動能為 $4.60\\ \\text{MeV}$。每次反應只產生兩粒粒子；其中一粒的靜止質量為 $5.3610\\ \\text{u}$，另一粒可處於基態或三個激發態之一。基態、激發態 X、Y、Z 四個反應分支的末總動能依次為 $9.25\\ \\text{MeV}$、$8.08\\ \\text{MeV}$、$7.53\\ \\text{MeV}$ 及 $6.37\\ \\text{MeV}$。取 $1\\ \\text{u}c^2=931.5\\ \\text{MeV}$。忽略激發態粒子在放出光子時的反沖動能。哪組數值最接近另一粒粒子的基態靜止質量（四個小數位）、X 與 Y 的靜止質量差的量值，以及 Y 與 Z 的靜止質量差的量值（兩個質量差均取三位有效數字），以及由 Y 躍遷至 X 與由 Z 躍遷至 Y 所放出光子的波長之比 $\\lambda_{Y\\to X}/\\lambda_{Z\\to Y}$？\nA hypothetical nuclear reaction has initial total rest mass $13.7420\\ \\text{u}$ and initial total kinetic energy $4.60\\ \\text{MeV}$. Each reaction produces only two particles; one has rest mass $5.3610\\ \\text{u}$ and the other may be in its ground state or one of three excited states. The ground-state, excited-state X, Y and Z branches have final total kinetic energies $9.25\\ \\text{MeV}$, $8.08\\ \\text{MeV}$, $7.53\\ \\text{MeV}$ and $6.37\\ \\text{MeV}$ respectively. Take $1\\ \\text{u}c^2=931.5\\ \\text{MeV}$. Neglect recoil kinetic energy when the excited particle emits a photon. Which set is closest to the ground-state rest mass of the other particle (four decimal places), the magnitude of the rest mass difference between X and Y, and the magnitude of the rest mass difference between Y and Z (both differences to three significant figures), and the photon wavelength ratio $\\lambda_{Y\\to X}/\\lambda_{Z\\to Y}$ for the transitions Y to X and Z to Y?",
+    "imageUrl": "q32.png",
+    "options": {
+      "A": "$8.3711\\ \\text{u}$；$0.000590\\ \\text{u}$；$0.00125\\ \\text{u}$；$2.11$\n$8.3711\\ \\text{u}$; $0.000590\\ \\text{u}$; $0.00125\\ \\text{u}$; $2.11$",
+      "B": "$8.3760\\ \\text{u}$；$0.000590\\ \\text{u}$；$0.00125\\ \\text{u}$；$0.474$\n$8.3760\\ \\text{u}$; $0.000590\\ \\text{u}$; $0.00125\\ \\text{u}$; $0.474$",
+      "C": "$8.3760\\ \\text{u}$；$0.000590\\ \\text{u}$；$0.00125\\ \\text{u}$；$2.11$\n$8.3760\\ \\text{u}$; $0.000590\\ \\text{u}$; $0.00125\\ \\text{u}$; $2.11$",
+      "D": "$8.3760\\ \\text{u}$；$0.000600\\ \\text{u}$；$0.00120\\ \\text{u}$；$2.00$\n$8.3760\\ \\text{u}$; $0.000600\\ \\text{u}$; $0.00120\\ \\text{u}$; $2.00$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 33,
+    "section": "A",
+    "category": "放射現象和核能/Radioactivity and Nuclear Energy",
+    "questionText": "一個假想重核吸收中子後可經 P 或 Q 路徑裂變，均釋放能量。P 產生兩個總靜止質量 $M$ 的較輕核及兩個中子；Q 產生兩個總靜止質量 $M-\\delta$ 的較輕核及三個中子，其中 $0<\\delta<m_n$，$m_n$ 為中子靜止質量。假設兩路徑放出的每個中子都引發另一個相同重核經 P 路徑裂變；每次 P 裂變釋能 $E$，且 $E>(m_n-\\delta)c^2$。只計首兩代裂變的總釋能，哪項正確？\nA hypothetical heavy nucleus absorbs a neutron and can undergo fission by route P or Q, both releasing energy. P produces two lighter nuclei of combined rest mass $M$ and two neutrons; Q produces two lighter nuclei of combined rest mass $M-\\delta$ and three neutrons, where $0<\\delta<m_n$ and $m_n$ is the neutron rest mass. Assume every emitted neutron in either route induces another identical heavy nucleus to undergo P fission; each P fission releases $E$, with $E>(m_n-\\delta)c^2$. Considering only the total energy released in the first two generations, which statement is correct?",
+    "imageUrl": "q33.png",
+    "options": {
+      "A": "P 較大，因首代釋能較多。\nP is greater, as its first generation releases more.",
+      "B": "無法比較，因未知中子質量。\nComparison is impossible without the neutron mass.",
+      "C": "P、Q 相同，因初始核相同。\nP and Q are equal, as the initial nuclei are identical.",
+      "D": "Q 較大，因第二代裂變較多。\nQ is greater, as it induces more second-generation fissions."
+    },
+    "correctAnswer": "D"
+  }
+]

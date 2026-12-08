@@ -1,0 +1,333 @@
+{
+ "paperTitleZh": "資訊及通訊科技 全新模擬卷 — 卷一",
+ "paperTitle": "",
+ "durationMinutes": 120,
+ "totalMarks": 60,
+ "questions": [
+  {
+   "questionNumber": 1,
+   "section": "B",
+   "categoryZh": "互聯網及其應用",
+   "categoryEn": "Internet and its Applications",
+   "difficultyGrade": 4,
+   "figureSpecId": null,
+   "totalMarks": 12,
+   "parts": [
+    {
+     "label": "a(i)",
+     "questionTextZh": "一家人將相片原檔存放在家中的相簿伺服器 N。圖中 T 是家人的平板電腦，U 是訪客手機，H 是有無線功能的家居閘道，S 是交換器，P 是打印機，D 是桌上電腦。B 是異地備份服務。實線為有線連接，虛線為無線連接。B 的唯一連線經 H 的外線 L。家中裝置以本地位址接達 N 和 P。所有裝置各自有電。\n\n（圖 1：家居相簿網絡：見題目圖）\n根據圖中的連線，回答下列問題。\n按傳送次序，寫出 T 從 N 讀取相片時，讀取請求由 T 前往 N 所經的兩部中間設備代號。 (2 分)",
+     "questionTextEn": "A household keeps original photographs on its home album server N. In the diagram T is the family tablet, U a visitor’s phone, H the wireless home gateway, S a switch, P a printer and D a desktop computer. B is an off-site backup service. Solid lines are wired and dashed lines are wireless. B is reachable only over H’s external link L. Home devices use local addresses for N and P. Each device has power.\n\n(Figure 1: Home album network: see the question image)\nUse the connections shown in the diagram.\nIn transmission order, state the two intermediate device labels on the path of a read request from T to N. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "a(ii)",
+     "questionTextZh": "只有 L 中斷。解釋 T 從 N 開啟舊相片及 N 向 B 上載新相片各會有甚麼結果。 (2 分)",
+     "questionTextEn": "Only L fails. Explain what happens when T opens an existing photo from N and when N uploads a new photo to B. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "b(i)",
+     "questionTextZh": "一位家人坐在書桌前用 T 為相片加說明，T 平放桌面。他長時間低頭看屏幕。\n寫出上述姿勢會令身體哪個部位持續彎曲。 (1 分)",
+     "questionTextEn": "A family member captions photos at a desk. T lies flat on the desk, and he keeps his head bent down to view it.\nState which part of the body is held in a bent posture. (1 mark)",
+     "totalMarks": 1
+    },
+    {
+     "label": "b(ii)",
+     "questionTextZh": "T 須留在桌上。建議一項改動，使他觀看屏幕時可保持頭部較直。 (1 分)",
+     "questionTextEn": "T must remain on the desk. Suggest one change that lets him keep his head more upright while viewing it. (1 mark)",
+     "totalMarks": 1
+    },
+    {
+     "label": "c",
+     "questionTextZh": "普通訪客和獲邀整理相片的訪客輪流使用同一部手機 U。兩類訪客均可把自己的相片送到 P 列印。只有獲邀者可在 N 的「待整理」相簿修改相片說明；家庭私人相簿只供家人使用。建議如何設定存取權限，並說明獲邀者把 U 交回普通訪客時，怎樣防止對方沿用其編輯權限。 (2 分)",
+     "questionTextEn": "Ordinary visitors and invited photo editors take turns using the same phone U. Both groups may send their own photos to P for printing. Only invited editors may edit captions in the “To sort” album on N. The private family album is for family members only. Suggest how to assign access rights and explain how to prevent an ordinary visitor from using the editor’s rights when the phone is handed back. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "d(i)",
+     "questionTextZh": "家人亦使用異地服務 B 保存加密備份。\n阿欣交還備份職務，仍須在 N 瀏覽家庭相片。N 的「家人」群組可瀏覽相片，「備份員」群組可匯出原檔。阿欣和接任者各有帳戶，同屬這兩個群組。B 使用獨立帳戶。阿欣在 B 的帳戶已停用，但測試發現，她先前取得、尚餘七天才到期的私人復原連結仍可下載備份。兩項服務均可按人更改存取設定。要即時撤銷阿欣的備份職權，同時保留她的瀏覽權及接任者的工作權限，N 和 B 各須再作哪一項改動？解釋每項改動的作用。 (2 分)",
+     "questionTextEn": "The family also keeps encrypted backups at the off-site service B.\nYan hands over backup duties but still needs to browse family photos on N. On N, the Family group can browse photos and the Backup Operators group can export originals. Yan and her successor have separate accounts and both belong to both groups. B uses separate accounts. Yan’s B account has been disabled, yet a test shows that her personal recovery link still downloads the backup and has seven days left to run. Both services allow per-person access changes. What further change is needed on each of N and B to withdraw Yan’s backup access immediately while preserving her browsing access and her successor’s ability to work? Explain the effect of each change. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "d(ii)",
+     "questionTextZh": "B 只儲存密文，家人可登入 B。唯一的解密金鑰原存於 N，而 N 其後完全損毀。解釋為何未能從備份還原可讀的相片，並說明事前可怎樣保留復原能力。 (2 分)",
+     "questionTextEn": "B stores only ciphertext and the family can log in to B. The sole decryption key was on N, which was later destroyed. Explain why the photos cannot be restored in readable form and how recovery could have been preserved beforehand. (2 marks)",
+     "totalMarks": 2
+    }
+   ],
+   "marks": 12,
+   "topicCode": "IN"
+  },
+  {
+   "questionNumber": 2,
+   "section": "B",
+   "categoryZh": "電腦系統基礎",
+   "categoryEn": "Computer System Fundamentals",
+   "difficultyGrade": 4,
+   "figureSpecId": null,
+   "totalMarks": 12,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "修護員用平板電腦 Aster 或 Birch 檢視展品底稿。規格表以 A、B 分別代表兩機。CORE 是核心數目，RATE 是每個核心在同一測試每秒完成的工作單位，MEM 是應用程式可用的 RAM（GB），FREE 是可用的本機檔案空間（GB），PX 是屏幕像素尺寸，WLAN 是可用的無線網絡頻段（GHz）。DISK 是本機儲存裝置類型，KBD 是兩機均支援的鍵盤連接方式，BT 代表藍牙。各小題的工作獨立。\n\n表 1：TabletSpec（平板規格）\n | A | B\nCORE | 2 | 6\nRATE | 30 | 22\nMEM | 7 | 11\nFREE | 96 | 48\nPX | 2400 × 1600 | 1920 × 1280\nWLAN | 2.4 / 5 | 5\nDISK | SSD | SSD\nKBD | BT | BT\n一項檢查完全按照 RATE 測試的工序運行，每一步須等待上一步完成，全程只用一個核心。其他條件相同。解釋哪部平板較早完成。 (2 分)",
+     "questionTextEn": "Conservators inspect exhibit drawings on an Aster or Birch tablet. A and B in the specification table denote Aster and Birch respectively. CORE is the core count, RATE the work units completed per second by one core in the same test, MEM the RAM available to applications in GB, FREE the available local file space in GB, PX the display dimensions in pixels and WLAN the supported wireless network bands in GHz. DISK gives the type of local storage. KBD shows the supported keyboard connection, with BT denoting Bluetooth. Each part describes a separate job.\n\nTable 1: TabletSpec (Tablet specifications)\n | A | B\nCORE | 2 | 6\nRATE | 30 | 22\nMEM | 7 | 11\nFREE | 96 | 48\nPX | 2400 × 1600 | 1920 × 1280\nWLAN | 2.4 / 5 | 5\nDISK | SSD | SSD\nKBD | BT | BT\nAn inspection runs exactly the workload used for RATE. Each step waits for the previous step and the job uses only one core. All other conditions are equal. Explain which tablet finishes first. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "另一項工作須在同一部平板上執行。編輯期間，圖層和工具須同時佔用 9 GB RAM。本機亦須同時存放 32 GB 的原稿及 20 GB 的暫存檔，完成前均不能移走。表中 FREE 是載入原稿前的數值。計算所需的本機檔案空間，並根據 MEM 和 FREE 判斷 A、B 各能否完成工作。 (2 分)",
+     "questionTextEn": "Another job must run on a single tablet. During editing, the layers and tools require 9 GB of RAM. A 32 GB source file and a 20 GB temporary file must both remain on the tablet until the job finishes. FREE is measured before the source file is loaded. Calculate the local file space required and use MEM and FREE to decide whether each tablet can complete the job. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "c",
+     "questionTextZh": "一幅底稿寬 2100 像素。橫向全屏時每個圖像像素佔一個屏幕像素，沒有工具欄遮擋。解釋用哪部機可在不橫向捲動的情況下比較左右兩端，以及另一部的限制。 (2 分)",
+     "questionTextEn": "A drawing is 2100 pixels wide. In full-screen landscape mode each image pixel uses one screen pixel and no toolbar obscures the drawing. Explain which tablet can show both ends without horizontal scrolling, and the limitation of the other tablet. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "d",
+     "questionTextZh": "B 要在兩節離線工作中使用每套 18 GB 的 R、S、T 三套唯讀底稿。首節同時用 R、S；次節同時用 S、T。開始前及兩節之間可連線更換整套底稿，來源有原本。建議一個不超出 FREE 的安排。 (2 分)",
+     "questionTextEn": "B needs three read-only drawing packs R, S and T of 18 GB each for two offline sessions. The first uses R and S together, the second S and T together. Whole packs can be transferred before the first session and between sessions, with originals retained at source. Suggest a plan within FREE. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "e",
+     "questionTextZh": "工作間只提供 2.4 GHz 無線網絡，沒有其他連線可接達互聯網。B 已成功用藍牙鍵盤輸入說明。解釋為何鍵盤可用，但 B 仍不能經該網絡上載說明。 (2 分)",
+     "questionTextEn": "The workshop provides only a 2.4 GHz wireless network and no other way online. B successfully accepts text from its Bluetooth keyboard. Explain why the keyboard works although B cannot upload through that network. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "f",
+     "questionTextZh": "在另一個有相容網絡的場地，伺服器只在底稿完整寫入後才發出收據。平板在傳送後、收到收據前斷線。解釋為何此時單憑平板上的「已送出」字樣，不能判定底稿是否已存於伺服器。 (2 分)",
+     "questionTextEn": "At another venue with a compatible network, the server sends a receipt only after storing a complete drawing. The tablet disconnects after sending but before receiving a receipt. Explain why “sent” on the tablet cannot establish whether the server stored the drawing. (2 marks)",
+     "totalMarks": 2
+    }
+   ],
+   "marks": 12,
+   "topicCode": "CS"
+  },
+  {
+   "questionNumber": 3,
+   "section": "B",
+   "categoryZh": "計算思維與程式編寫",
+   "categoryEn": "Computational Thinking and Programming",
+   "difficultyGrade": 4.5,
+   "figureSpecId": null,
+   "totalMarks": 12,
+   "parts": [
+    {
+     "label": "a(i)",
+     "questionTextZh": "一個電子學習活動以 1 表示學員在該節交回練習，0 表示沒有交回。教材用以下簡化的二進制加密練習處理這串位元。第一節之前的位元 seed 由雙方預先約定。每一項密文等於該節原位元與前一節原位元的 XOR；相同得 0，相異得 1。所有陣列下標由 0 開始。\n按上述位元規則處理以下各個獨立個案。\nseed = 0，原位元由左至右為 [0, 1, 1, 0]。依次寫出首兩個和末兩個密文位元。 (2 分)",
+     "questionTextEn": "An online learning activity records 1 for a session with a submitted exercise and 0 for a session without a submission. A classroom cipher exercise transforms this bit sequence. Both parties agree on a bit seed preceding the first session. Each ciphertext bit is the XOR of the current and preceding original bits. XOR gives 0 for equal bits and 1 for different bits. All arrays are indexed from 0.\nApply the bit rule to the following independent cases.\nWith seed = 0, the original bits from left to right are [0, 1, 1, 0]. Give the first two and then the last two ciphertext bits in order. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "a(ii)",
+     "questionTextZh": "另一區塊的密文依次為 [0, 1, 0, 1]，另知區塊最後一個原位元是 1。寫出區塊之前緊接的一個原位元，以及整個區塊的原位元（由左至右）。 (2 分)",
+     "questionTextEn": "Another block has ciphertext [0, 1, 0, 1]. Its last original bit is known to be 1. Give the original bit immediately before the block, and the complete original block from left to right. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "a(iii)",
+     "questionTextZh": "以下程序由左至右把密文寫回同一陣列。n 是元素數目。填寫兩個空位；n = 0 時循環不執行。 (2 分)\n\nprev ← seed\n設 j 由 0 至 n − 1 執行\n    raw ← bits[j]\n    bits[j] ← ______(i)______\n    prev ← ______(ii)______",
+     "questionTextEn": "This routine writes ciphertext back into the same array from left to right. There are n elements. Complete both blanks. The loop is skipped when n = 0. (2 marks)\n\nprev ← seed\nFOR j FROM 0 TO n − 1 DO\n    raw ← bits[j]\n    bits[j] ← ______(i)______\n    prev ← ______(ii)______",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "完成 LONGEST(cipher, seed) 的整個函數本體。cipher 是任意長度的密文陣列。只可由左至右讀取一次，不可另建原位元陣列。傳回原位元中最長的連續 1 段長度；空陣列傳回 0。請自行寫出至少五行實質算法，包含終止後的傳回值。可用偽代碼、Python、C++ 或 Pascal 作答。 (4 分)\n\n函數 LONGEST(cipher, seed)\n    ______（完整函數本體）______",
+     "questionTextEn": "Complete the entire body of LONGEST(cipher, seed) for a ciphertext array of any length. Read it once from left to right without building an array of original bits. Return the longest run of original 1s, or 0 for an empty array. Write at least five substantive lines, including the final return. You may use pseudocode, Python, C++ or Pascal. (4 marks)\n\nFUNCTION LONGEST(cipher, seed)\n    ______ (entire function body) ______",
+     "totalMarks": 4
+    },
+    {
+     "label": "c",
+     "questionTextZh": "一名學員離線完成練習，在其後一節才上載。教師擬以最長連續交回段評定學員是否持續學習。解釋即使解碼完全正確，這項評定也可能失準。 (2 分)",
+     "questionTextEn": "A learner completes an exercise offline and uploads it in a later session. The teacher proposes using the longest submission run to judge sustained learning. Explain why the judgement can be inaccurate even with perfect decoding. (2 marks)",
+     "totalMarks": 2
+    }
+   ],
+   "marks": 12,
+   "topicCode": "CT",
+   "codeLang": "pseudo"
+  },
+  {
+   "questionNumber": 4,
+   "section": "B",
+   "categoryZh": "資訊處理",
+   "categoryEn": "Information Processing",
+   "difficultyGrade": 4.5,
+   "figureSpecId": null,
+   "totalMarks": 11,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "紙橋工作坊每次測試一座橋，記下試驗代號、橋款及承重（N）。設計甲為每個橋款開一筆記錄，預設兩個承重欄位；設計乙每次試驗一筆，可為同一橋款加試任意次數。圖的上表是採用乙的 LOADTEST，結構為 Ref 文字（每次試驗唯一）、Bridge 文字、LoadN 非負整數。下表是由同一批記錄匯出的工作表，先按橋款遞增，再按承重遞減；F1 是可調基準。每個小題獨立使用圖中的原始數據。\n\n表 1：LOADTEST（承重試驗數據表）\nRef | Bridge | LoadN\nE17 | Reed | 76\nF23 | Arch | 84\nH31 | Reed | 84\nJ46 | Rib | 68\nK52 | Arch | 72\nM63 | Rib | 84\nN71 | Loop | 79\n\n表 2：TrialSheet（按橋款排序的工作表）\n | A | B | C | D | E | F\n1 | Ref | Bridge | LoadN | Excess |  | 75\n2 | F23 | Arch | 84 |  |  | \n3 | K52 | Arch | 72 |  |  | \n4 | N71 | Loop | 79 |  |  | \n5 | H31 | Reed | 84 |  |  | \n6 | E17 | Reed | 76 |  |  | \n7 | M63 | Rib | 84 |  |  | \n8 | J46 | Rib | 68 |  |  | \n工作坊要求保留每次試驗的代號，並容許同一橋款進行第三次及更多次試驗。評估甲、乙兩種設計，選出較合適的一種並說明理由。 (2 分)",
+     "questionTextEn": "A paper bridge workshop records a trial reference, bridge design and supported load in newtons (N) for each test. Design I uses one record per bridge design with two fixed load fields. Design II uses one record per trial and permits any number of repeat trials. The upper table shows LOADTEST under design II. Ref is unique text for each trial, Bridge is text and LoadN is a non-negative integer. The lower table is a worksheet exported from the same records, sorted first by bridge design ascending and then by load descending. F1 contains an adjustable benchmark. Each part uses the original data independently.\n\nTable 1: LOADTEST (Load test database table)\nRef | Bridge | LoadN\nE17 | Reed | 76\nF23 | Arch | 84\nH31 | Reed | 84\nJ46 | Rib | 68\nK52 | Arch | 72\nM63 | Rib | 84\nN71 | Loop | 79\n\nTable 2: TrialSheet (Worksheet sorted by bridge design)\n | A | B | C | D | E | F\n1 | Ref | Bridge | LoadN | Excess |  | 75\n2 | F23 | Arch | 84 |  |  | \n3 | K52 | Arch | 72 |  |  | \n4 | N71 | Loop | 79 |  |  | \n5 | H31 | Reed | 84 |  |  | \n6 | E17 | Reed | 76 |  |  | \n7 | M63 | Rib | 84 |  |  | \n8 | J46 | Rib | 68 |  |  | \nThe workshop must keep each trial reference and allow third and subsequent trials of the same bridge design. Evaluate designs I and II and justify your choice. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "b(i)",
+     "questionTextZh": "使用圖中已排序的工作表。\n計算 =COUNTIF(C2:C8,\">=80\") 的結果。 (1 分)",
+     "questionTextEn": "Use the sorted worksheet in the figure.\nCalculate the result of =COUNTIF(C2:C8,\">=80\"). (1 mark)",
+     "totalMarks": 1
+    },
+    {
+     "label": "b(ii)",
+     "questionTextZh": "一位職員只選取 C2:C8 重新排序。建議一項能在排序時保持每個承重與其試驗代號正確配對的做法。 (1 分)",
+     "questionTextEn": "A technician selects only C2:C8 for a new sort. Suggest one way to preserve the pairing of every load with its trial reference when sorting. (1 mark)",
+     "totalMarks": 1
+    },
+    {
+     "label": "c(i)",
+     "questionTextZh": "以下查詢在 LOADTEST 上執行。\n\nSELECT Bridge, SUM(LoadN)\nFROM LOADTEST\nWHERE LoadN >= 72\nGROUP BY Bridge\nHAVING MAX(LoadN) >= 80\nORDER BY MAX(LoadN) DESC, MIN(LoadN) ASC, Bridge ASC\n寫出查詢在分組之前用來決定是否保留每筆記錄的完整條件。 (1 分)",
+     "questionTextEn": "The query below runs on LOADTEST.\n\nSELECT Bridge, SUM(LoadN)\nFROM LOADTEST\nWHERE LoadN >= 72\nGROUP BY Bridge\nHAVING MAX(LoadN) >= 80\nORDER BY MAX(LoadN) DESC, MIN(LoadN) ASC, Bridge ASC\nState the full condition that decides whether an individual record is retained before grouping. (1 mark)",
+     "totalMarks": 1
+    },
+    {
+     "label": "c(ii)",
+     "questionTextZh": "按輸出次序寫出查詢結果的每一行（Bridge 及總承重）。 (2 分)",
+     "questionTextEn": "Write every result row in output order, giving Bridge and total load. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "d",
+     "questionTextZh": "把 =IF(C2>$F$1,C2-$F$1,0) 填入 D2 並向下複製至 D8。若 F1 由 75 改為 78，D2:D8 的總和會減少多少？列出運算過程。 (2 分)",
+     "questionTextEn": "Enter =IF(C2>$F$1,C2-$F$1,0) in D2 and copy it down through D8. If F1 changes from 75 to 78, by how much does the sum of D2:D8 decrease? Show your working. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "e",
+     "questionTextZh": "工作坊改為製作全場承重遞減名單，每次匯出後，即使輸入記錄的先後改變，並列的試驗也須保持相同先後。解釋只按 LoadN 排序的不足，並提出完整排序次序。 (2 分)",
+     "questionTextEn": "The workshop now needs a single list in descending load order. Tied trials must always appear in the same order after export, even if the incoming records change order. Explain why sorting by LoadN alone is insufficient and give a complete sort order. (2 marks)",
+     "totalMarks": 2
+    }
+   ],
+   "marks": 11,
+   "topicCode": "IP",
+   "codeLang": "sql"
+  },
+  {
+   "questionNumber": 5,
+   "section": "B",
+   "categoryZh": "資訊處理",
+   "categoryEn": "Information Processing",
+   "difficultyGrade": 4.5,
+   "figureSpecId": null,
+   "totalMarks": 13,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "一塊席位指示板有 3 行，每行 12 個像素。像素位置由左至右編為 0 至 11。圖中實心格代表 1，空心格代表 0。編碼時逐行處理：每行先寫一個起始位元（該行第一個像素），再依次為每段相同的連續像素寫一個三位元無符號整數，數值等於段長減 1。每讀完一段便切換像素值；一行復原至 12 個像素即結束該行，下一位元是下一行的起始位元。此格式只可編入每段長度介乎 1 至 8 的行。不另存行界或表頭；所有行連寫後，只在整份資料最後補 0 至完整位元組。每位元組有 8 位元。\n\n（圖 1：三行席位指示板：見題目圖）\n計算整幅圖按上述格式儲存時所需的位元組數，列出補位前的位元總數。 (2 分)",
+     "questionTextEn": "A seat indicator has 3 rows of 12 pixels. Positions within each row run from 0 to 11 from left to right. A solid cell in the figure is 1 and an unfilled cell is 0. Encode one row at a time. Write its first pixel as a single starting bit, then write one unsigned three-bit integer per run of identical pixels, with value equal to run length minus 1. Toggle the pixel value after each run. A row ends when 12 pixels have been reconstructed, and the next bit starts the next row. This format accepts only rows with run lengths from 1 to 8. No delimiters or header are stored. Concatenate all rows and pad with zero bits to a whole byte only at the end. There are 8 bits per byte.\n\n(Figure 1: Three-row seat indicator: see the question image)\nCalculate the bytes needed for the entire encoded figure and show the total bits before padding. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "另一行起首連續有 10 個 1。有人提議在同一行先寫長度 8，再寫長度 2，便可保持這 10 個 1。根據格式解釋這個提議為何失敗。 (2 分)",
+     "questionTextEn": "Another row begins with 10 consecutive 1s. Someone proposes writing a run of length eight followed by a run of length two in the same row. Explain why this fails under the format. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "c(i)",
+     "questionTextZh": "考慮單行的解碼、檢查及格式選擇。\n一行的起始位元為 1，三個段碼依次為 001、100、100。依次寫出位置 1、2 的像素值，以及位置 6、7 的像素值。 (2 分)",
+     "questionTextEn": "Consider the decoding, checking and choice of format for one row.\nA row starts with bit 1 and has run codes 001, 100, 100 in order. Give the values at positions 1 and 2, then at positions 6 and 7. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "c(ii)",
+     "questionTextZh": "自行編寫函數 pixel(start, codes, p)，以至少五行實質程式碼傳回位置 p 的像素值。start 是起始位元；codes 是一行各段碼的整數值陣列，下標由 0 開始；0 ≤ p < 12。輸入保證有效，解碼後恰有 12 個像素。不得建立逐像素陣列。可用 Python、C++ 或 Pascal 作答。 (2 分)",
+     "questionTextEn": "Write the function pixel(start, codes, p) yourself in at least five substantive lines to return the pixel value at p. start is the starting bit and codes is the zero-indexed array of integer run codes for a row. Here 0 ≤ p < 12. Inputs are valid and decode to exactly 12 pixels. Do not build a pixel array. You may use Python, C++ or Pascal. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "c(iii)",
+     "questionTextZh": "接收器只核對一行的解碼總長是否等於 12。就 (c)(i) 的行，舉出把兩個不同段碼對調的例子，並解釋為何檢查會通過，但至少一個像素會讀錯。 (3 分)",
+     "questionTextEn": "The receiver checks only that a row decodes to a total length of 12. For the row in (c)(i), give an example that swaps two different run codes. Explain why the check passes although at least one pixel is wrong. (3 marks)",
+     "totalMarks": 3
+    },
+    {
+     "label": "c(iv)",
+     "questionTextZh": "新格式在每行之前另加一個模式位元，選擇上述連段方式或每像素直接寫一個位元。只比較某行本身所佔的位元，不計整份資料最後補位。解釋圖中第 3 行應選哪個模式較省位元，並說明模式位元的作用。 (2 分)",
+     "questionTextEn": "A new format adds a mode bit before each row to select either the run format above or one raw bit per pixel. Compare the bits in the row itself, excluding any final file padding. Explain which mode saves bits for row 3 in the figure and what the mode bit does. (2 marks)",
+     "totalMarks": 2
+    }
+   ],
+   "marks": 13,
+   "topicCode": "IP"
+  }
+ ],
+ "subjectCode": "ict",
+ "paperNo": 1,
+ "part": "B",
+ "sectionMarks": {
+  "B": 60
+ },
+ "chooseRule": {
+  "B": "all"
+ },
+ "answerRuleZh": "全部試題均須作答。",
+ "answerRuleEn": "Answer ALL questions.",
+ "referenceList": [
+  {
+   "titleZh": "SQL 指令",
+   "titleEn": "SQL commands",
+   "items": [
+    "SELECT",
+    "DISTINCT",
+    "FROM",
+    "WHERE",
+    "GROUP BY",
+    "HAVING",
+    "ORDER BY",
+    "ASC",
+    "DESC",
+    "INNER JOIN",
+    "LEFT OUTER JOIN",
+    "ON",
+    "AS",
+    "AND",
+    "OR",
+    "NOT",
+    "IN",
+    "BETWEEN",
+    "LIKE",
+    "IS NULL",
+    "COUNT",
+    "SUM",
+    "AVG",
+    "MIN",
+    "MAX",
+    "INSERT INTO",
+    "VALUES",
+    "UPDATE",
+    "SET",
+    "DELETE FROM",
+    "CREATE TABLE"
+   ]
+  },
+  {
+   "titleZh": "試算表函數",
+   "titleEn": "Spreadsheet functions",
+   "items": [
+    "ABS",
+    "AND",
+    "AVERAGE",
+    "COUNT",
+    "COUNTA",
+    "COUNTIF",
+    "IF",
+    "INT",
+    "MAX",
+    "MIN",
+    "NOT",
+    "OR",
+    "ROUND",
+    "SUM",
+    "SUMIF",
+    "VLOOKUP"
+   ]
+  }
+ ]
+}

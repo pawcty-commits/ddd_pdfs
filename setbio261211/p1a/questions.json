@@ -1,0 +1,506 @@
+[
+  {
+    "questionNumber": 1,
+    "section": "A",
+    "category": "新陳代謝和酶/Metabolism and Enzymes",
+    "questionText": "某海藻細胞把儲備多糖分解成單糖，再利用該單糖合成另一種細胞壁多糖。一種處理只令分解儲備多糖的酶失去活性。處理後，研究員把帶標記的同種單糖直接送入細胞。\n\n哪個組合正確描述受阻的過程，以及標記能否進入新造的細胞壁多糖？\nAn algal cell breaks down a reserve polysaccharide into a simple sugar and uses that sugar to build a different wall polysaccharide. A treatment inactivates only the enzyme that breaks down the reserve. The same simple sugar, carrying a label, is then delivered directly into the cell.\n\nWhich combination identifies the blocked process and whether the label can enter newly made wall polysaccharide?",
+    "imageUrl": "q1.png",
+    "options": {
+      "A": "受阻：合成代謝；標記：可以\nBlocked: anabolism / Label: yes",
+      "B": "受阻：合成代謝；標記：不能進入\nBlocked: anabolism / Label: cannot enter",
+      "C": "受阻：分解代謝；標記：可以\nBlocked: catabolism / Label: yes",
+      "D": "受阻：分解代謝；標記：不能\nBlocked: catabolism / Label: no"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 2,
+    "section": "A",
+    "category": "營養和消化/Nutrition and Digestion",
+    "questionText": "第 2 至 4 題參考四支試管。四管的油量、水相體積、溫度及 pH 相同。L、M 含等量脂肪酶，U、V 不含脂肪酶。只有 M、V 加入乳化劑，每管的油滴大小分布維持不變。儀器量度全管的游離脂肪酸，結果以每 mL 水相所對應的質量表示。下圖列出同一段時間前後的讀數。\n\n以下哪些陳述正確？\n(1) M 內的油滴較小，相同油量可提供較大的總接觸面積。\n(2) 與相應無酶試管比較，含酶試管中脂肪酸的淨增加可作為油中脂質受消化的指標。\n(3) 把油分散成較小的油滴，本身已足以將脂質分子分解成脂肪酸。\nDirections: Questions 2 to 4 refer to four tubes with equal amounts of oil and aqueous phase at the same temperature and pH. L and M contain equal amounts of lipase. U and V contain no lipase. Only M and V receive emulsifier. The droplet size distribution remains stable in each tube. An instrument measures all free fatty acids in each vessel and reports their mass per millilitre of aqueous phase. The figure gives readings before and after the same time interval.\n\nWhich statements are correct?\n(1) The smaller droplets in M provide a larger total contact area for the same quantity of oil.\n(2) The net gain in fatty acids relative to the corresponding enzyme-free tube can indicate lipid digestion by lipase.\n(3) Dispersing oil into smaller droplets is itself sufficient to split lipid molecules and release fatty acids.",
+    "imageUrl": "q2.png",
+    "options": {
+      "A": "只有 (1) 和 (2)\n(1) and (2) only",
+      "B": "只有 (1) 和 (3)\n(1) and (3) only",
+      "C": "只有 (2) 和 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 和 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 3,
+    "section": "A",
+    "category": "分子生物學/Molecular Biology",
+    "questionText": "第 2 至 4 題參考四支試管。四管的油量、水相體積、溫度及 pH 相同。L、M 含等量脂肪酶，U、V 不含脂肪酶。只有 M、V 加入乳化劑，每管的油滴大小分布維持不變。儀器量度全管的游離脂肪酸，結果以每 mL 水相所對應的質量表示。下圖列出同一段時間前後的讀數。\n\n另一次量度得到與圖中相同的起始及終濃度，但 L、M、U、V 的水相體積分別為 24.0、18.0、16.0、12.0 mL。U、V 已分別校準，使全管的非酶增量質量與 L、M 配對。兩管及其配對空白的體積各不相同。哪項正確列出 M 比 L 多出的酶促脂肪酸增量及扣除空白的依據？\nDirections: Questions 2 to 4 refer to four tubes with equal amounts of oil and aqueous phase at the same temperature and pH. L and M contain equal amounts of lipase. U and V contain no lipase. Only M and V receive emulsifier. The droplet size distribution remains stable in each tube. An instrument measures all free fatty acids in each vessel and reports their mass per millilitre of aqueous phase. The figure gives readings before and after the same time interval.\n\nA repeat gives the same initial and final concentrations as the figure, but aqueous volumes for L, M, U and V are 24.0, 18.0, 16.0 and 12.0 mL. U and V are calibrated to match the whole-tube non-enzymatic mass gains of L and M respectively. The active tubes and their paired blanks have different volumes. Which gives the excess enzyme-attributable fatty acid gain in M over L and the basis for correcting the blanks?",
+    "imageUrl": "q3.png",
+    "options": {
+      "A": "0.48 mg；各空白與試管配對的是質量增量。\n0.48 mg; each blank matches a mass gain.",
+      "B": "0.48 mg；配對空白的濃度增量可直接從試管濃度增量扣除。\n0.48 mg; paired concentration gains can be subtracted directly even at unequal volumes.",
+      "C": "0.96 mg；各空白與試管配對的是質量增量。\n0.96 mg; each blank matches a mass gain.",
+      "D": "0.96 mg；只要起始濃度已扣除，便可忽略空白。\n0.96 mg; correcting the starting readings makes the blanks unnecessary."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 4,
+    "section": "A",
+    "category": "新陳代謝和酶/Metabolism and Enzymes",
+    "questionText": "第 2 至 4 題參考四支試管。四管的油量、水相體積、溫度及 pH 相同。L、M 含等量脂肪酶，U、V 不含脂肪酶。只有 M、V 加入乳化劑，每管的油滴大小分布維持不變。儀器量度全管的游離脂肪酸，結果以每 mL 水相所對應的質量表示。下圖列出同一段時間前後的讀數。\n\n在另一次試驗中，含乳化劑的 M 比 L 有較高的起始脂肪酸濃度、較小的油滴，反應期間也逐漸較暖。M 在混合後較遲取樣，當時兩管仍在產生脂肪酸。已知在本範圍內，較小油滴及升溫均會加快產酸。若要分辨乳化劑在相同粒徑下的作用，哪套控制及對原終值偏差的判斷正確？各選項均使用配對空白。\nDirections: Questions 2 to 4 refer to four tubes with equal amounts of oil and aqueous phase at the same temperature and pH. L and M contain equal amounts of lipase. U and V contain no lipase. Only M and V receive emulsifier. The droplet size distribution remains stable in each tube. An instrument measures all free fatty acids in each vessel and reports their mass per millilitre of aqueous phase. The figure gives readings before and after the same time interval.\n\nIn a repeat, emulsifier tube M starts with more fatty acid and smaller oil droplets than L and becomes warmer during the reaction. M is sampled later after mixing, while both tubes are still producing fatty acid. Smaller droplets and warming each accelerate production in this range. Which controls isolate emulsifier action at matched droplet size, and how are the original endpoints biased? All options use paired blanks.",
+    "imageUrl": "q4.png",
+    "options": {
+      "A": "配平粒徑、起始溫度、起始濃度及取樣歷時；原比較高估 M。\nMatch size, starting temperature, starting concentration and elapsed time; endpoints overstate M.",
+      "B": "配平粒徑、整段溫度及起始濃度；兩管在同一鐘點取樣，即使混合時間不同；原比較高估 M。\nMatch size, temperature history and starting concentration; sample at the same clock time despite different mixing times. Endpoints understate M.",
+      "C": "配平粒徑、整段溫度及取樣歷時；沿用兩管原有的起始濃度；原比較高估 M。\nMatch size, temperature history and elapsed time; retain the original unequal starting concentrations. Endpoints overstate M.",
+      "D": "配平粒徑、整段溫度、起始濃度及混合至取樣的歷時；原比較高估 M。\nMatch size, temperature history, starting concentration and time since mixing; endpoints overstate M."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 5,
+    "section": "A",
+    "category": "新陳代謝和酶/Metabolism and Enzymes",
+    "questionText": "一間工場把酶固定在可移走的網片上。操作員發現移走網片後，反應液仍含有產物。在這些條件下，受質只會在該酶的作用下轉化成產物。他想知道有沒有具活性的酶從網片脫落。\n\n在下一輪，網片置於小室內，小室的壁讓產物通過，但不讓酶或受質通過。先在小室內加入未標記受質。只在外液加入帶標記受質。假設活酶始終固定在網片上，反應時間足以讓小室內形成的產物擴散至外液。\n另設第三組：待小室內已有未標記產物、但仍有部分尚未擴散出去時，取走網片。隨後才在外液加入帶標記受質。各組起初均無產物。\n\n比較外液：(i) 保留網片；(ii) 加入任何受質前取走網片；(iii) 第三組取走網片後。哪項依次正確區分產物擴散和新產物形成？\nA workshop uses an enzyme attached to a removable mesh. After the mesh is removed, the reaction liquid still contains product. Under these conditions only this enzyme can convert the substrate to the product. An operator wants to know whether any active enzyme has come off the mesh.\n\nIn a second run the mesh sits in a compartment whose wall passes product but excludes enzyme and substrate. Unlabelled substrate is placed inside; labelled substrate is supplied only outside. Assume active enzyme stays attached throughout and allow time for product made inside to diffuse out.\nIn a third case, the mesh is removed after unlabelled product has formed inside but before all of it has diffused out. Labelled substrate is then added outside. Each case starts product-free.\n\nCompare the external liquid with (i) mesh retained, (ii) mesh removed before any substrate, and (iii) mesh removed in the third case. Which sequence distinguishes diffusion from new product formation?",
+    "imageUrl": "q5.png",
+    "options": {
+      "A": "(i) 有標記；(ii) 無產物；(iii) 已形成的未標記產物仍可擴散，並繼續形成帶標記產物。\n(i) Labelled; (ii) none; (iii) existing unlabelled product diffuses and new labelled product continues to form.",
+      "B": "(i) 未標記；(ii) 無產物；(iii) 已形成的未標記產物可擴散，再無新產物形成。\n(i) Unlabelled; (ii) none; (iii) existing unlabelled product diffuses; no further product forms.",
+      "C": "(i) 未標記；(ii) 無產物；(iii) 已形成的未標記產物可擴散，小室內仍會產生更多未標記產物。\n(i) Unlabelled; (ii) none; (iii) existing unlabelled product diffuses and more unlabelled product continues to form inside.",
+      "D": "(i) 未標記；(ii) 有未標記產物；(iii) 網片帶走全部已形成的產物。\n(i) Unlabelled; (ii) unlabelled product; (iii) all previously formed product is removed with the mesh."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 6,
+    "section": "A",
+    "category": "光合作用/Photosynthesis",
+    "questionText": "葉片持續受相同光照。把外界二氧化碳供應調低，稍後恢復。以下為葉片在三段等長時間內固定的碳量，每格代表 2 µmol。\n原供應 ▉▉▉▉▉▉▉▉\n低供應 ▉▉▉\n恢復後 ▉▉▉▉▉▉\n\n以低供應時段為基準，恢復供應後補回了先前跌幅的多少？這支持哪個解釋？\nA leaf remains under constant illumination. Its external carbon dioxide supply is lowered and later restored. The chart shows carbon fixed in three equal intervals. Each block represents 2 µmol.\nOriginal ▉▉▉▉▉▉▉▉\nLow ▉▉▉\nRestored ▉▉▉▉▉▉\n\nWhat fraction of the original loss is regained after supply is restored, and which interpretation does this support?",
+    "imageUrl": "q6.png",
+    "options": {
+      "A": "四分之三；光能供應在最後時段增加。\nThree quarters; the light energy supplied increased in the last interval.",
+      "B": "五分之三；恢復供應使固碳量完全回到原水平。\nThree fifths; restoration returned fixation fully to its original level.",
+      "C": "五分之三；低供應時可用的碳源限制固碳。\nThree fifths; carbon availability limited fixation during low supply.",
+      "D": "二分之一；低供應時葉片已停止所有碳固定。\nOne half; all carbon fixation ceased during low supply."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 7,
+    "section": "A",
+    "category": "呼吸作用/Respiration",
+    "questionText": "某植物細胞可把葡萄糖分配到需氧呼吸或產生乙醇的缺氧呼吸。每處理 1 µmol 葡萄糖的氣體收支如下（耗氧／釋出二氧化碳，µmol）：需氧 6／6，缺氧 0／2。每分鐘 K 處理 8 µmol 葡萄糖，需氧與缺氧分配為 3:1；L 處理 10 µmol，分配為 1:1。\n在 M，每分鐘分別有 4 µmol 葡萄糖走需氧途徑、10 µmol 走產乙醇途徑。\n\n按每分鐘總二氧化碳釋出量由高至低排列 K、L、M。哪一組的呼吸商（二氧化碳釋出量／耗氧量）最高？\nPlant cells split glucose between aerobic respiration and ethanol-producing anaerobic respiration. Gas budget per µmol glucose (oxygen used / carbon dioxide released, in µmol): aerobic 6/6, anaerobic 0/2. Per minute K processes 8 µmol glucose at an aerobic:anaerobic split of 3:1; L processes 10 µmol at 1:1.\nIn M, 4 µmol glucose per minute enters the aerobic route and 10 µmol per minute enters the ethanol route.\n\nRank K, L and M by total carbon dioxide release per minute, highest first. Which case has the greatest respiratory quotient (carbon dioxide released / oxygen taken up)?",
+    "imageUrl": "q7.png",
+    "options": {
+      "A": "M > K = L；M。\nM > K = L; M.",
+      "B": "K = L > M；呼吸商以 M 最高。\nK = L > M; M has the largest quotient.",
+      "C": "M > K = L；L。\nM > K = L; L.",
+      "D": "K > L > M；K。\nK > L > M; K."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 8,
+    "section": "A",
+    "category": "基礎遺傳學/Basic Genetics",
+    "questionText": "某魚的有斑尾鰭對無斑尾鰭為完全顯性，由一對體染色體等位基因控制。一隻無斑雌魚與兩隻有斑雄魚均曾交配。雄魚 K 為純合，雄魚 L 為雜合。其後該雌魚產下有斑及無斑的幼魚。\n\n單憑尾鰭的表現型，哪項關於父本的判斷成立？\nIn a fish species, a spotted tail fin is completely dominant to a plain tail fin at one autosomal locus. A plain female mated with two spotted males. Male K is homozygous and male L is heterozygous. She subsequently produced both spotted and plain offspring.\n\nWhich conclusion about paternity follows from tail-fin phenotype alone?",
+    "imageUrl": "q8.png",
+    "options": {
+      "A": "所有有斑後代的父本均為 K。\nAll spotted offspring were fathered by K.",
+      "B": "所有有斑後代的父本均為 L。\nAll spotted offspring were fathered by L.",
+      "C": "每隻無斑後代的父本均可為 K 或 L。\nEach plain offspring could have been fathered by either K or L.",
+      "D": "每隻無斑後代的父本均為 L。\nEvery plain offspring was fathered by L."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 9,
+    "section": "A",
+    "category": "分子遺傳學/Molecular Genetics",
+    "questionText": "基因片段 H 的編碼鏈三聯體為 CCT GAA，J 為 CCA GAG；其 mRNA 分別為 CCU GAA 和 CCA GAG。CCU、CCA 均指定脯氨酸；GAA、GAG 均指定穀氨酸。檢測 I 同時讀完整編碼鏈及相應多肽；檢測 II 只記錄 mRNA 這六個鹼基中 G 的總數及多肽的氨基酸數目。\n\n哪個組合正確列出每個檢測中能區分 H、J 的讀數？\nThe coding triplets of H and J are CCT GAA and CCA GAG, giving mRNAs CCU GAA and CCA GAG. CCU and CCA both encode proline; GAA and GAG both encode glutamic acid. Assay I reads the full coding DNA and corresponding peptide. Assay II reports only the number of G bases in the six mRNA bases and the peptide length.\n\nWhich combination identifies the readouts that distinguish H from J in each assay?",
+    "imageUrl": "q9.png",
+    "options": {
+      "A": "I：DNA 及多肽；II：兩項均可。\nI: DNA and peptide; II: both readouts.",
+      "B": "I：DNA；II：G 數。\nI: DNA; II: G count.",
+      "C": "I：只有多肽；II：只有多肽長度。\nI: peptide only; II: peptide length only.",
+      "D": "I：DNA 及多肽；II：兩項均不能。\nI: DNA and peptide; II: neither readout."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 10,
+    "section": "A",
+    "category": "生物多樣性和進化/Biodiversity and Evolution",
+    "questionText": "第 10 至 11 題參考兩個相鄰海鳥繁殖棚的紀錄。海鳥可自由往來兩棚。兩棚各有一些鳥蛋在孵化前被隨機選出，互換位置，由另一棚的成鳥養育。圖中只列出有紀錄在其中一棚首次繁殖的換棚後代。\n\n在養育於 J 並有首次繁殖紀錄的鳥中，有 29 隻其後被裝上追蹤器；次年全部尋回，其中 23 隻仍活着。其餘鳥沒有次年存活資料。\n\n哪些陳述獲支持？\n(1) 在養育於 J 且有首次繁殖紀錄的鳥中，首次在 J 繁殖的比例為 33/41。\n(2) 可用 23/41 確定上述整組的次年存活比例。\n(3) 有追蹤器組別的次年存活比例約為 79%；全部換棚鳥蛋存活至繁殖的比例仍無法求得。\nDirections: Questions 10 and 11 refer to two neighbouring seabird breeding shelters. Birds can move freely between them. Randomly selected eggs were exchanged between shelters before hatching and reared by adults at the other shelter. The figure includes only exchanged birds recorded breeding for the first time at either shelter.\n\nOf the birds reared at J with a first-breeding record, 29 subsequently received trackers. All trackers were recovered the next year and 23 of these birds were alive. There are no next-year survival records for the others.\n\nWhich statements are supported?\n(1) Of J-reared birds with a first-breeding record, 33/41 first bred at J.\n(2) The next-year survival fraction of this entire recorded group is known to be 23/41.\n(3) Next-year survival in the tracked subset was about 79%; survival from exchange to breeding for all exchanged eggs remains unknown.",
+    "imageUrl": "q10.png",
+    "options": {
+      "A": "只有 (1) 和 (2)\n(1) and (2) only",
+      "B": "只有 (1) 和 (3)\n(1) and (3) only",
+      "C": "只有 (2) 和 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 和 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 11,
+    "section": "A",
+    "category": "生物多樣性和進化/Biodiversity and Evolution",
+    "questionText": "第 10 至 11 題參考兩個相鄰海鳥繁殖棚的紀錄。海鳥可自由往來兩棚。兩棚各有一些鳥蛋在孵化前被隨機選出，互換位置，由另一棚的成鳥養育。圖中只列出有紀錄在其中一棚首次繁殖的換棚後代。\n\n在養育於 J 並有首次繁殖紀錄的鳥中，有 29 隻其後被裝上追蹤器；次年全部尋回，其中 23 隻仍活着。其餘鳥沒有次年存活資料。\n\n本題以「自然情況下能互相繁殖並持續產生可育後代」作為否定兩棚間完全生殖隔離的準則。另有四項觀察：P 成鳥互換棚；Q 混合配對有受精蛋；R 混合配對的後代在野外再繁殖並育成可繁殖的下一代；S 兩棚鳥求偶期相同。哪項分類正確？\nDirections: Questions 10 and 11 refer to two neighbouring seabird breeding shelters. Birds can move freely between them. Randomly selected eggs were exchanged between shelters before hatching and reared by adults at the other shelter. The figure includes only exchanged birds recorded breeding for the first time at either shelter.\n\nOf the birds reared at J with a first-breeding record, 29 subsequently received trackers. All trackers were recovered the next year and 23 of these birds were alive. There are no next-year survival records for the others.\n\nUse natural interbreeding with continued production of fertile descendants as the criterion for rejecting complete reproductive isolation. Four observations are made: P adults switch shelters; Q mixed pairs produce fertilised eggs; R offspring of mixed pairs breed in the wild and raise descendants that also reproduce; S courtship seasons overlap. Which classification is correct?",
+    "imageUrl": "q11.png",
+    "options": {
+      "A": "P、R 可獨立否定隔離；Q、S 不足。\nP and R each refute isolation; Q and S are insufficient.",
+      "B": "Q、R 可獨立否定隔離；P、S 不足。\nQ and R each refute isolation; P and S are insufficient.",
+      "C": "只有 R 足夠；P、Q、S 均不足。\nR alone is sufficient; P, Q and S are insufficient.",
+      "D": "R、S 可獨立否定隔離；P、Q 不足。\nR and S each refute isolation; P and Q are insufficient."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 12,
+    "section": "A",
+    "category": "生態系/Ecosystems",
+    "questionText": "兩個潮溝有同一種管棲蠕蟲，每條新泥管代表一隻活蟲。學生在每處隨機放置相同數目的等面積樣方，記下每個樣方的新泥管數目。圖中顯示兩組結果。\n\n哪項比較正確描述兩組樣本？\nTwo tidal creeks contain the same tube-dwelling worm. Each fresh tube represents one living worm. Students placed the same number of equal-sized quadrats at random in each creek and counted fresh tubes in each quadrat. The graph summarises the results.\n\nWhich comparison correctly describes the two samples?",
+    "imageUrl": "q12.png",
+    "options": {
+      "A": "K 有蟲的樣方較多，每個樣方的平均蟲數亦較高。\nK has more occupied quadrats and a higher mean count per quadrat.",
+      "B": "K 發現有蟲的樣方較少，每個樣方的平均蟲數亦較低。\nK has fewer quadrats containing worms and a lower mean worm count per quadrat.",
+      "C": "K 有蟲的樣方較少，但每個樣方的平均蟲數較高。\nK has fewer occupied quadrats but a higher mean count per quadrat.",
+      "D": "K 有蟲的樣方較多，但每個樣方的平均蟲數較低。\nK has more occupied quadrats but a lower mean count per quadrat."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 13,
+    "section": "A",
+    "category": "植物/Plants",
+    "questionText": "一株分根植物在短時間內的根細胞水勢維持 −0.40 MPa。向 K 加入不透膜溶質甲，使外液水勢為 −0.70 MPa；L 含另一不透膜溶質乙，稀釋後為 −0.20 MPa。K、L 每 1 MPa 水勢差的水交換量分別為 2.0 及 5.0 mL/h，方向由高水勢至低水勢。根不儲水；枝葉同時以 0.55 mL/h 蒸騰。\n第三根區 M 加入不透膜溶質後外液水勢為 −0.50 MPa，每 1 MPa 水勢差交換 3.0 mL/h。三根區同時接駁同一枝葉。\n\nK、L、M 各吸水還是失水？枝葉水儲量每小時淨改變多少？\nRoot cells of a split-root plant stay at −0.40 MPa briefly. Impermeant solute X brings K to −0.70 MPa; dilution of a different impermeant solute Y brings L to −0.20 MPa. Water exchange per MPa difference is 2.0 and 5.0 mL/h for K and L respectively, from higher to lower potential. Roots store no water; shoot transpiration is 0.55 mL/h.\nIn a third root zone M an impermeant solute gives the external liquid a water potential of −0.50 MPa. Exchange is 3.0 mL/h per MPa difference. All three zones supply the same shoot simultaneously.\n\nDoes each root zone gain or lose water, and what is the net hourly change in shoot water storage?",
+    "imageUrl": "q13.png",
+    "options": {
+      "A": "K 失、L 吸、M 吸；淨得 0.15 mL。\nK loses, L gains, M gains; gain 0.15 mL.",
+      "B": "K 失、L 吸、M 失；淨失 0.45 mL。\nK loses, L gains, M loses; loss 0.45 mL.",
+      "C": "K 失、L 吸、M 失；計入三根區後枝葉淨得 0.10 mL。\nK loses, L gains, M loses; shoot storage rises by 0.10 mL over the hour.",
+      "D": "K 吸、L 失、M 吸；淨失 0.65 mL。\nK gains, L loses, M gains; loss 0.65 mL."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 14,
+    "section": "A",
+    "category": "植物/Plants",
+    "questionText": "第 14 至 16 題參考葉室裝置。乾燥空氣分兩路，分別流經有完整活葉的葉室 K 及空室 L，出口各接一個能吸收全部水蒸氣的筒。量度時流量相同。葉柄穿過密封孔，葉面沒有水滴。\n\n首輪以面積 20 cm² 的葉量度 10 min，K、L 增重為 54、6 mg；另一天以面積 30 cm² 的葉量度 8 min，增重為 57、9 mg。兩次使用相同流量，沒有記錄入室葉片的溫度。\n稱上述兩葉為 A、B。另在同步的一分鐘內量度 B 及葉 C；B 的單位面積速率維持原值，C 面積為 300 cm²，該分鐘扣除背景後失水 60 mg。顯微量度所得 B、C 平均氣孔寬度分別為 3.2、3.2 µm（精確至 0.1 µm）。\n\n哪些陳述正確？\n(1) 扣去背景後，A、B 的速率分別為 0.24、0.20 mg cm⁻² min⁻¹。\n(2) A、B 的淨失水總量相同，足以證明氣孔開度相同。\n(3) 要將速率差歸因於葉片本身，還須量度並配平葉溫。\n(4) C 的速率為 0.20 mg cm⁻² min⁻¹；按顯微量度的精確度，其平均氣孔開度與 B 相同。\nDirections: Questions 14 to 16 refer to a leaf chamber apparatus. Dry air flows through either chamber K, containing an intact living leaf, or empty chamber L. Each outlet feeds a cartridge that traps all water vapour. Flow rates are equal. The petiole passes through a sealed port and the leaf surface is dry.\n\nIn a first run a 20 cm² leaf is observed for 10 min; K and L gain 54 and 6 mg. On another day a 30 cm² leaf is observed for 8 min; gains are 57 and 9 mg. Flow is matched; leaf temperature is unrecorded.\nCall the two leaves A and B. During a separate simultaneous one-minute measurement on B and C, B maintains its original area-specific rate. C has area 300 cm² and loses 60 mg net during this minute. Microscopy gives mean stomatal widths of 3.2 and 3.2 µm in B and C, respectively, to the nearest 0.1 µm.\n\nWhich statements are correct?\n(1) Blank-corrected rates in A and B are 0.24 and 0.20 mg cm⁻² min⁻¹ respectively.\n(2) Equal net masses lost establish equal stomatal apertures.\n(3) Attributing the rate difference to the leaves themselves also requires measuring and matching leaf temperature.\n(4) C loses 0.20 mg cm⁻² min⁻¹, and its mean aperture matches B’s at the precision of the microscopy.",
+    "imageUrl": "q14.png",
+    "options": {
+      "A": "只有 (1) 和 (3)\n(1) and (3) only",
+      "B": "只有 (1)、(3) 和 (4)\n(1), (3) and (4) only",
+      "C": "只有 (1)、(2) 和 (4)\n(1), (2) and (4) only",
+      "D": "只有 (2)、(3) 和 (4)\n(2), (3) and (4) only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 15,
+    "section": "A",
+    "category": "植物/Plants",
+    "questionText": "第 14 至 16 題參考葉室裝置。乾燥空氣分兩路，分別流經有完整活葉的葉室 K 及空室 L，出口各接一個能吸收全部水蒸氣的筒。量度時流量相同。葉柄穿過密封孔，葉面沒有水滴。\n\n首輪以面積 20 cm² 的葉量度 10 min，K、L 增重為 54、6 mg；另一天以面積 30 cm² 的葉量度 8 min，增重為 57、9 mg。兩次使用相同流量，沒有記錄入室葉片的溫度。\n稱上述兩葉為 A、B。另在同步的一分鐘內量度 B 及葉 C；B 的單位面積速率維持原值，C 面積為 300 cm²，該分鐘扣除背景後失水 60 mg。顯微量度所得 B、C 平均氣孔寬度分別為 3.2、3.2 µm（精確至 0.1 µm）。\n\n同一裝置先後量度兩片葉，時間相同。葉 P 的面積是葉 Q 的兩倍；量度 P 時 K、L 吸收筒分別增重 $51$、$7$ mg，量度 Q 時分別增重 $29$、$7$ mg。哪項比較成立？\nDirections: Questions 14 to 16 refer to a leaf chamber apparatus. Dry air flows through either chamber K, containing an intact living leaf, or empty chamber L. Each outlet feeds a cartridge that traps all water vapour. Flow rates are equal. The petiole passes through a sealed port and the leaf surface is dry.\n\nIn a first run a 20 cm² leaf is observed for 10 min; K and L gain 54 and 6 mg. On another day a 30 cm² leaf is observed for 8 min; gains are 57 and 9 mg. Flow is matched; leaf temperature is unrecorded.\nCall the two leaves A and B. During a separate simultaneous one-minute measurement on B and C, B maintains its original area-specific rate. C has area 300 cm² and loses 60 mg net during this minute. Microscopy gives mean stomatal widths of 3.2 and 3.2 µm in B and C, respectively, to the nearest 0.1 µm.\n\nTwo leaves are measured for equal times. Leaf P has twice the area of leaf Q. For P, the K and L traps gain $51$ and $7$ mg respectively. For Q, they gain $29$ and $7$ mg. Which comparison is correct?",
+    "imageUrl": "q15.png",
+    "options": {
+      "A": "每單位面積的平均失水速率，P 高於 Q。\nMean water loss per unit area per unit time is greater in P.",
+      "B": "每單位面積的平均失水速率，Q 高於 P。\nMean water loss per unit area per unit time is greater in Q.",
+      "C": "兩葉每單位面積的平均失水速率相同。\nBoth leaves have the same mean loss rate per unit area.",
+      "D": "兩葉在量度期間經蒸騰作用散失的水量相同。\nBoth leaves lose the same total mass of water by transpiration."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 16,
+    "section": "A",
+    "category": "植物/Plants",
+    "questionText": "第 14 至 16 題參考葉室裝置。乾燥空氣分兩路，分別流經有完整活葉的葉室 K 及空室 L，出口各接一個能吸收全部水蒸氣的筒。量度時流量相同。葉柄穿過密封孔，葉面沒有水滴。\n\n首輪以面積 20 cm² 的葉量度 10 min，K、L 增重為 54、6 mg；另一天以面積 30 cm² 的葉量度 8 min，增重為 57、9 mg。兩次使用相同流量，沒有記錄入室葉片的溫度。\n稱上述兩葉為 A、B。另在同步的一分鐘內量度 B 及葉 C；B 的單位面積速率維持原值，C 面積為 300 cm²，該分鐘扣除背景後失水 60 mg。顯微量度所得 B、C 平均氣孔寬度分別為 3.2、3.2 µm（精確至 0.1 µm）。\n\n維修後，在 X 之後另分出不經葉室的旁路，並在吸收筒前重新匯入。兩個新增取樣口以文字記錄：P 在再分流後、緊貼葉室入口；Q 在葉室出口、旁路匯入前。原來的 Z 現位於匯合點之後。要比較只流經葉室的同一股空氣在進出時的濕度，兩口均須位於第二次分流後、吸收筒前，且不能包括旁路氣流。另設 S，位於第二次分流後、吸收筒之前的旁路內。選出合適的一對，並說明為何 P、S 不合適。\nDirections: Questions 14 to 16 refer to a leaf chamber apparatus. Dry air flows through either chamber K, containing an intact living leaf, or empty chamber L. Each outlet feeds a cartridge that traps all water vapour. Flow rates are equal. The petiole passes through a sealed port and the leaf surface is dry.\n\nIn a first run a 20 cm² leaf is observed for 10 min; K and L gain 54 and 6 mg. On another day a 30 cm² leaf is observed for 8 min; gains are 57 and 9 mg. Flow is matched; leaf temperature is unrecorded.\nCall the two leaves A and B. During a separate simultaneous one-minute measurement on B and C, B maintains its original area-specific rate. C has area 300 cm² and loses 60 mg net during this minute. Microscopy gives mean stomatal widths of 3.2 and 3.2 µm in B and C, respectively, to the nearest 0.1 µm.\n\nAfter repair a bypass splits off after X and rejoins before the trap. Two extra ports are recorded: P is immediately at the leaf inlet after the new split, and Q at its outlet before rejoining. Z is now after the junction. To compare the same leaf-only stream on entry and exit, both samples must be after the second split and before the trap, with no bypass air.  A new port S lies within the bypass between the second split and the trap. Select the valid pair and explain why P with S fails.",
+    "imageUrl": "q16.png",
+    "options": {
+      "A": "X、Q；S 抽取尚未流過葉室的旁路空氣。\nX and Q; S samples bypass air that has not passed through the leaf chamber.",
+      "B": "P、Z；S 在旁路中，未取樣葉室出口。\nP and Z; S is in the bypass and misses the leaf outlet.",
+      "C": "P、Q；S 抽取已流過葉室並在匯合後混合的空氣。\nP and Q; S samples air that has passed the leaf and mixed at the junction.",
+      "D": "P、Q；S 抽取旁路空氣。\nP and Q; S samples bypass air."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 17,
+    "section": "A",
+    "category": "植物/Plants",
+    "questionText": "同一批缺鎂幼苗的等面積葉區隨機接受含鎂溶液或清水。盲評變綠面積：含鎂組由 18% 增至 66%，清水組由 12% 增至 30%。各組「增幅」的最大量讀誤差為 ±4 個百分點，兩誤差方向可不同。\n上述兩組在正常光照下處理。另在遮陰下測得施鎂增幅 30 ± 4 個百分點。同步清水對照在兩種光照下均錄得增幅 18 ± 4 個百分點；誤差為最大界限。\n\n哪些陳述成立？\n(1) 含鎂組變綠的 48 個百分點可全歸因於施鎂。\n(2) 正常光照下兩組增幅相差 30 個百分點；最不利誤差下仍至少相差 22 個百分點。\n(3) 結果支持施鎂使變綠面積額外增加，卻未直接量度葉綠素的質量。\n(4) 遮陰下施鎂仍有優勢；最不利情況下增幅仍比同光照的清水組多 4 個百分點。\nEqual leaf areas on magnesium-deficient seedlings are randomly assigned magnesium solution or water. Blinded readings of green area rise from 18% to 66% with magnesium and from 12% to 30% with water. Each group's gain has a maximum reading error of ±4 percentage points, potentially in opposite directions.\nThe first comparison uses normal light. Under shade the magnesium gain is 30 ± 4 percentage points. Concurrent water controls in both light conditions give 18 ± 4 points; errors are maximum bounds.\n\nWhich statements hold?\n(1) All 48 percentage points of greening in the magnesium group can be attributed to magnesium.\n(2) In normal light the gains differ by 30 percentage points and are still at least 22 points apart at the worst error limits.\n(3) The data support extra green area with magnesium but do not directly measure chlorophyll mass.\n(4) Under shade magnesium still outperforms its matched water control, by 4 percentage points in the worst case.",
+    "imageUrl": "q17.png",
+    "options": {
+      "A": "只有 (2) 和 (3)\n(2) and (3) only",
+      "B": "只有 (1)、(3) 和 (4)\n(1), (3) and (4) only",
+      "C": "只有 (2)、(3) 和 (4)\n(2), (3) and (4) only",
+      "D": "(1)、(2)、(3) 和 (4)\n(1), (2), (3) and (4)"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 18,
+    "section": "A",
+    "category": "物質轉運/Transport",
+    "questionText": "兩組織 X、Y 各在 I、II 兩時段達穩定狀態。下列依次為血流量（mL/min）、流入及流出含氧量（mL 氧/mL 血）：X-I (32,0.18,0.12)，X-II (48,0.18,0.14)，Y-I (24,0.19,0.11)，Y-II (36,0.18,0.14)。各組織均無淨儲氧。\n另量度組織 Z，以相同次序記錄 Z-I (20, 0.20, 0.15)、Z-II (28, 0.20, 0.13)。Z 也沒有淨儲氧。\n\n從 I 至 II，哪個組織雖然血流量增加，氧提取量卻下降？三個組織每分鐘合計耗氧量改變了多少（取三位有效數字）？\nTissues X and Y each reach steady state in periods I and II. Triples give flow (mL/min), incoming and outgoing oxygen content (mL oxygen/mL blood): X-I (32,0.18,0.12), X-II (48,0.18,0.14), Y-I (24,0.19,0.11), Y-II (36,0.18,0.14). Neither tissue stores oxygen overall.\nTissue Z is measured in the same order: Z-I (20, 0.20, 0.15) and Z-II (28, 0.20, 0.13). Z also has no net oxygen storage.\n\nFrom I to II, which tissue extracts less oxygen despite increased flow, and what is the percentage change in combined oxygen use per minute across all three tissues (three significant figures)?",
+    "imageUrl": "q18.png",
+    "options": {
+      "A": "Y；增加 9.92%。\nY; 9.92% increase.",
+      "B": "Y；合計耗氧量減少 12.5%。\nY; total oxygen use decreases by 12.5%.",
+      "C": "Z；增加 9.92%。\nZ; 9.92% increase.",
+      "D": "X；增加 9.02%。\nX; 9.02% increase."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 19,
+    "section": "A",
+    "category": "生殖、生長和發育/Reproduction, Growth and Development",
+    "questionText": "第 19 至 20 題參考一種以昆蟲傳粉的植物。圖中 F 花的花藥在散粉前被移除，柱頭完好。學生用來自另一植株 G 的花粉接觸 F 的柱頭，然後套上透氣袋，阻隔其他花粉。\n\nF 的體細胞有 18 條染色體，G 的體細胞有 36 條。這次雜交可形成種子。兩親代均產生染色體數目減半的配子。胚乳由 F 的兩個細胞核（各含與 F 的卵細胞相同數目的染色體）與 G 的一個精核結合形成。\n\n一粒種子的三個未分裂細胞 X、Y、Z 分別有 36、18、27 條染色體。哪一個配對符合三者的來源？\nDirections: Questions 19 and 20 refer to an insect-pollinated plant. The anthers of flower F are removed before shedding, leaving the stigma intact. Pollen from a different plant G is placed on the stigma of F. A breathable bag then excludes other pollen.\n\nF has 18 chromosomes per somatic cell and G has 36. The cross can produce seeds. Both parents form gametes by halving their somatic chromosome numbers. The endosperm combines two maternal nuclei each with a gametic set and one paternal sperm nucleus.\n\nThree non-dividing cells X, Y and Z from a seed contain 36, 18 and 27 chromosomes respectively. Which assignment fits all three counts?",
+    "imageUrl": "q19.png",
+    "options": {
+      "A": "X 胚；Y 種皮；Z 胚乳\nX embryo; Y seed coat; Z endosperm",
+      "B": "X 胚乳；Y 種皮；Z 胚\nX endosperm; Y seed coat; Z embryo",
+      "C": "X 胚乳；Y 胚；Z 種皮\nX endosperm; Y embryo; Z seed coat",
+      "D": "X 種皮；Y 胚乳；Z 胚\nX seed coat; Y endosperm; Z embryo"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 20,
+    "section": "A",
+    "category": "生殖、生長和發育/Reproduction, Growth and Development",
+    "questionText": "第 19 至 20 題參考一種以昆蟲傳粉的植物。圖中 F 花的花藥在散粉前被移除，柱頭完好。學生用來自另一植株 G 的花粉接觸 F 的柱頭，然後套上透氣袋，阻隔其他花粉。\n\nF 的體細胞有 18 條染色體，G 的體細胞有 36 條。這次雜交可形成種子。兩親代均產生染色體數目減半的配子。胚乳由 F 的兩個細胞核（各含與 F 的卵細胞相同數目的染色體）與 G 的一個精核結合形成。\n\n另在兩批已傳粉的 F 花記錄：J 的花粉粒到達柱頭並萌發，所有花粉管均停在花柱內；K 的花粉管到達胚珠並釋出精核，但未見精核與卵核融合。一直觀察至花朵凋謝。哪項配對能定位每批最早有證據顯示失敗的步驟？\nDirections: Questions 19 and 20 refer to an insect-pollinated plant. The anthers of flower F are removed before shedding, leaving the stigma intact. Pollen from a different plant G is placed on the stigma of F. A breathable bag then excludes other pollen.\n\nF has 18 chromosomes per somatic cell and G has 36. The cross can produce seeds. Both parents form gametes by halving their somatic chromosome numbers. The endosperm combines two maternal nuclei each with a gametic set and one paternal sperm nucleus.\n\nIn two pollinated groups, pollen germinates on J stigmas but all tubes stop in the styles. In K, tubes reach the ovules and release sperm nuclei, but none fuses with the egg nucleus. Flowers are followed until senescence. What is the earliest demonstrated failure in each group?",
+    "imageUrl": "q20.png",
+    "options": {
+      "A": "J：花粉萌發；K：花粉管生長。\nJ: pollen germination; K: pollen-tube growth.",
+      "B": "J：核融合；K：把花粉傳到柱頭。\nJ: nuclear fusion; K: pollen transfer to the stigma.",
+      "C": "J：配子輸送；K：胚形成後的生長。\nJ: gamete delivery; K: growth after embryo formation.",
+      "D": "J：配子輸送；K：核融合。\nJ: gamete delivery; K: nuclear fusion."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 21,
+    "section": "A",
+    "category": "生殖、生長和發育/Reproduction, Growth and Development",
+    "questionText": "第 21 至 23 題參考同一母株兩條匍匐莖上的幼株。顯微照片示意圖 R、S 是幼株同類幼葉的切片。兩圖印出的比例尺長度相同，但標值不同。兩幼株形成期間均未開花。\n\nR 和 S 分離後，一名學生將 R 的印本放大。以下哪些陳述正確？\n(1) 若沒有突變，兩幼株來自同一母株的匍匐莖，其細胞核的遺傳資料相同。\n(2) 若分離後 R 的一個芽細胞出現 S 沒有的新突變，並傳給其子細胞，便不能說 R、S 所有對應細胞的遺傳資料仍完全相同。\n(3) 放大印本會使 R 葉片內細胞的實際長度增加。\nDirections: Questions 21 to 23 refer to plantlets on two runners of the same parent. Micrographs R and S show sections of the same type of young leaf. The scale bars are printed at the same length but represent different distances. No flowering took place during plantlet formation.\n\nAfter R and S separate, a student enlarges the print of R. Which statements are correct?\n(1) In the absence of mutation, the two plantlets have the same nuclear genetic information because both grew on runners from the same parent.\n(2) If a bud cell in R gains a mutation absent from S after separation and passes it to its daughter cells, it is no longer true that all corresponding cells in R and S are genetically identical.\n(3) Enlarging the print increases the actual length of the cells in the R leaf.",
+    "imageUrl": "q21.png",
+    "options": {
+      "A": "只有 (1) 和 (2)\n(1) and (2) only",
+      "B": "只有 (1) 和 (3)\n(1) and (3) only",
+      "C": "只有 (2) 和 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 和 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 22,
+    "section": "A",
+    "category": "細胞/Cells",
+    "questionText": "第 21 至 23 題參考同一母株兩條匍匐莖上的幼株。顯微照片示意圖 R、S 是幼株同類幼葉的切片。兩圖印出的比例尺長度相同，但標值不同。兩幼株形成期間均未開花。\n\n用原印本量度，R、S 的比例尺長度相同。R 的細胞量度線為其比例尺的 1.5 倍，S 的為其比例尺的 4 倍。量度線的讀數誤差各為其比例尺長度的八分之一，比例尺準確。有人聲稱「即使計及讀數誤差，S 所量細胞仍至少比 R 長 25%」。哪項判斷正確？\nDirections: Questions 21 to 23 refer to plantlets on two runners of the same parent. Micrographs R and S show sections of the same type of young leaf. The scale bars are printed at the same length but represent different distances. No flowering took place during plantlet formation.\n\nOn the original print, the two scale bars are printed at the same length. The cell measurement line in R is 1.5 times the length of its scale bar, and the line in S is 4 times the length of its scale bar. Each line has a reading uncertainty equal to one-eighth of the length of its scale bar; the scale bars are exact. A student claims that even allowing for uncertainty the S cell is at least 25% longer than the R cell. Which judgement is correct?",
+    "imageUrl": "q22.png",
+    "options": {
+      "A": "成立；兩個中央估算相差約三分之一。\nSupported; the central estimates differ by about one third.",
+      "B": "不成立；最低比約 1.19。\nUnsupported; minimum ratio ≈ 1.19.",
+      "C": "成立；最小可能長度比約為 1.41。\nSupported; the smallest possible length ratio is about 1.41.",
+      "D": "不成立；誤差範圍容許 S 比 R 短。\nUnsupported; the uncertainty permits S to be shorter than R."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 23,
+    "section": "A",
+    "category": "生殖、生長和發育/Reproduction, Growth and Development",
+    "questionText": "第 21 至 23 題參考同一母株兩條匍匐莖上的幼株。顯微照片示意圖 R、S 是幼株同類幼葉的切片。兩圖印出的比例尺長度相同，但標值不同。兩幼株形成期間均未開花。\n\n切斷匍匐莖後，幼株停止長新葉。擬分辨傷口、失去母株供糖、補液水勢太低及補液缺少礦物質四個解釋。假切口保留母株輸送，已證實能引起相同的傷口反應。可獨立設定補液的糖、礦物質和水勢。以下各設計均記錄新葉數，哪項能分辨四個解釋？\nDirections: Questions 21 to 23 refer to plantlets on two runners of the same parent. Micrographs R and S show sections of the same type of young leaf. The scale bars are printed at the same length but represent different distances. No flowering took place during plantlet formation.\n\nPlantlets stop making new leaves after their runners are cut. Possible causes are wounding, loss of parent-supplied sugar, low water potential of replacement liquid and mineral depletion. A sham wound preserves parental transport and reproduces the measured wound response. Sugar, minerals and water potential can be set independently. Which design distinguishes all four causes using new leaf counts?",
+    "imageUrl": "q23.png",
+    "options": {
+      "A": "假切對完整；切斷組交叉比較糖及水勢；只用無糖缺礦液與含糖完整液比較礦物質作用。\nSham versus intact; cross sugar with water potential in cut plants; compare sugar-free mineral-free liquid with complete sugared liquid to test minerals.",
+      "B": "切斷對完整；切斷組交叉比較糖及水勢；同糖、同水勢下比較缺礦液與完整液。\nCut versus intact; cross sugar with water potential in cut plants; compare mineral-free and complete liquids at matched sugar and water potential.",
+      "C": "假切對完整；切斷組交叉比較糖及水勢；同糖、同水勢下比較含糖缺礦液與完整液。\nSham versus intact; cross sugar and water potential in cut plants; compare sugared mineral-free and complete liquids at matched sugar and water potential.",
+      "D": "假切對完整；切斷組只在低水勢時補糖；另在相同糖量及水勢下比較含糖缺礦液與完整液。\nSham versus intact; supply sugar to cut plants only at low water potential; separately compare sugared mineral-free and complete liquids at identical sugar and water potential."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 24,
+    "section": "A",
+    "category": "生殖、生長和發育/Reproduction, Growth and Development",
+    "questionText": "某昆蟲若蟲在蛻皮後，外骨骼的長度短暫增加，其後變硬。圖中顯示同一若蟲在固定放大倍數下的體長紀錄。\n\n| 觀察時間（h） | 體長（mm） |\n| --- | --- |\n| $0$ | $8.4$ |\n| $13$ | $8.4$ |\n| $14$ | $10.1$ |\n| $31$ | $10.1$ |\n| $32$ | $13.0$ |\n| $41$ | $13.0$ |\n\n以下哪些陳述與紀錄相符？\n(1) 體長的最大增幅出現在第二次躍升。\n(2) 體長維持不變期間，紀錄並不能排除體內組織增長。\n(3) 若只在每次躍升之前量度體長，仍可錄得不同的體長。\nAfter moulting, an insect nymph's exoskeleton briefly expands before hardening. The graph records the length of the same nymph at a fixed magnification.\n\n| Time (h) | Body length (mm) |\n| --- | --- |\n| $0$ | $8.4$ |\n| $13$ | $8.4$ |\n| $14$ | $10.1$ |\n| $31$ | $10.1$ |\n| $32$ | $13.0$ |\n| $41$ | $13.0$ |\n\nWhich statements are consistent with the record?\n(1) The largest increase occurs at the second jump.\n(2) A plateau in body length does not rule out growth of internal tissues.\n(3) Measurements taken just before successive jumps can still give different lengths.",
+    "imageUrl": "q24.png",
+    "options": {
+      "A": "只有 (1) 和 (2)\n(1) and (2) only",
+      "B": "只有 (1) 和 (3)\n(1) and (3) only",
+      "C": "只有 (2) 和 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 和 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 25,
+    "section": "A",
+    "category": "協調和反應/Coordination and Response",
+    "questionText": "第 25 至 26 題參考兩眼瞳孔紀錄。只照射左眼時，兩個瞳孔均收縮。只照射右眼時，兩者均無變化。每次測試前兩眼均已在相同的微弱光線下適應。圖示每次照光前後兩眼的情況。\n\n哪個部位在本測試中肯定能對神經訊息作出正常的收縮反應？\nDirections: Questions 25 and 26 refer to pupil records. Light directed into the left eye alone causes both pupils to constrict. Light into the right eye alone produces no change in either pupil. Both eyes were adapted to the same dim light before each test. The figure shows the pupils before and after illumination.\n\nWhich structure demonstrably contracts in response to a nerve signal in these tests?",
+    "imageUrl": "q25.png",
+    "options": {
+      "A": "右眼虹膜的環肌\nCircular muscle of the right iris",
+      "B": "右眼負責調節晶體弧度的肌肉\nMuscle that adjusts the curvature of the right lens",
+      "C": "左眼帶動眼球轉向光源的肌肉\nMuscle that turns the left eye towards the light",
+      "D": "左眼虹膜中使瞳孔擴大的肌肉\nMuscle that dilates the pupil of the left eye"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 26,
+    "section": "A",
+    "category": "協調和反應/Coordination and Response",
+    "questionText": "第 25 至 26 題參考兩眼瞳孔紀錄。只照射左眼時，兩個瞳孔均收縮。只照射右眼時，兩者均無變化。每次測試前兩眼均已在相同的微弱光線下適應。圖示每次照光前後兩眼的情況。\n\n若只有一處功能異常，哪項最能解釋整組結果？\nDirections: Questions 25 and 26 refer to pupil records. Light directed into the left eye alone causes both pupils to constrict. Light into the right eye alone produces no change in either pupil. Both eyes were adapted to the same dim light before each test. The figure shows the pupils before and after illumination.\n\nIf only one component is impaired, which explanation best fits the entire record?",
+    "imageUrl": "q26.png",
+    "options": {
+      "A": "右眼接收縮瞳指令的運動神經不能傳遞訊息。\nThe motor pathway carrying constriction signals to the right eye is defective.",
+      "B": "左眼接收縮瞳指令的運動神經不能傳遞訊息。\nThe motor pathway carrying constriction signals to the left eye is defective.",
+      "C": "來自左眼的光刺激訊息不能傳到協調中樞。\nLight signals from the left eye fail to reach the coordinating centre.",
+      "D": "來自右眼的光刺激訊息不能傳到協調中樞。\nLight signals from the right eye fail to reach the coordinating centre."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 27,
+    "section": "A",
+    "category": "協調和反應/Coordination and Response",
+    "questionText": "人體屈肘時，肌肉 K 收縮，經腱拉近前臂。L 位於肘的另一側，與 K 構成拮抗肌對。兩條腱中只有一條斷裂。現在學生能屈肘，但無法在阻力下主動伸肘。\n\n哪個組合顯示仍可產生伸肘所需拉力的肌肉，以及該拉力未能傳至骨的斷裂組織？\nDuring elbow flexion, muscle K contracts and pulls the forearm through a tendon. L acts on the opposite side of the elbow and is antagonistic to K. Exactly one of the two muscle tendons is torn. The student can flex the elbow but cannot actively extend it against resistance.\n\nWhich combination identifies the muscle still capable of generating the pull for extension and the torn tissue that fails to transmit this pull to bone?",
+    "imageUrl": "q27.png",
+    "options": {
+      "A": "肌肉 K；肌肉 K 的遠端腱\nMuscle K / distal tendon of muscle K",
+      "B": "肌肉 K；肌肉 L 的腱\nMuscle K / tendon of muscle L",
+      "C": "肌肉 L；肌肉 L 的腱\nMuscle L / tendon of muscle L",
+      "D": "肌肉 L；肌肉 K 連接前臂的腱\nMuscle L / tendon linking muscle K to the forearm"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 28,
+    "section": "A",
+    "category": "協調和反應/Coordination and Response",
+    "questionText": "同一人以同一手進行四次隨機排序的試驗，先分別適應 20、25、30 或 38°C 的水，再移入 30°C 的測試水。每次間隔足以消除前一次的影響。在這個範圍，短時間內感覺的冷暖隨「測試溫度減適應溫度」增加而上升。\n\n將四次試驗按測試水初時感覺由最暖至最涼排列，再指出沒有溫度轉變的試驗（以適應溫度表示）。\nIn four randomly ordered trials the same hand adapts to water at 20, 25, 30 or 38°C and then enters a 30°C test bath. Sufficient time separates trials. Over this range the initial sensation of warmth increases with test temperature minus adaptation temperature.\n\nRank all trials from warmest to coolest initial sensation in the test bath, then identify the zero-step trial. Give adaptation temperatures.",
+    "imageUrl": "q28.png",
+    "options": {
+      "A": "38、30、25、20；沒有轉變的是 30°C 組。\n38, 30, 25, 20; zero step after adaptation to 30°C.",
+      "B": "20、25、30、38；30°C。\n20, 25, 30, 38; 30°C.",
+      "C": "20、25、30、38；25°C。\n20, 25, 30, 38; 25°C.",
+      "D": "25、20、30、38；30°C。\n25, 20, 30, 38; 30°C."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 29,
+    "section": "A",
+    "category": "協調和反應/Coordination and Response",
+    "questionText": "圖中學生在屏幕上見到訊號後按鍵。每次測試同時記錄訊號出現、前臂肌肉首次出現電活動和按鍵閉合的時刻。兩組測試只改變按鍵彈簧。\n\n| 紀錄 | 訊號（ms） | 首次肌電（ms） | 按鍵閉合（ms） |\n| --- | --- | --- | --- |\n| I | $0$ | $186$ | $231$ |\n| II | $0$ | $188$ | $277$ |\n\n新增的電極記錄第二組指肌的首次活動：第一列為 214 ms，第二列為 243 ms。兩列的時間零點均為同一屏幕訊號。\n另一次測試 III 的三段歷時（依次為訊號至前臂、前臂至指肌、指肌至閉合）為 215、36、20 ms。以 I 作共同基準，某段的額外延遲等於該段歷時減去 I 的相應歷時。\n\n按總額外延遲由大至小排列 I、II、III，並指出哪一列的最大正增幅出現在第一段。\nA student presses a key on seeing a screen signal. Signal onset, the first detectable forearm muscle activity and switch closure are recorded together. Only the key spring differs between the two sets.\n\n| Trace | Signal (ms) | Muscle onset (ms) | Switch closure (ms) |\n| --- | --- | --- | --- |\n| I | $0$ | $186$ | $231$ |\n| II | $0$ | $188$ | $277$ |\n\nAn added electrode records first activity of a second finger muscle at 214 ms in trace I and 243 ms in trace II. Both traces use the screen signal as time zero.\nIn trace III the three successive durations (signal to forearm, forearm to finger, finger to closure) are 215, 36 and 20 ms. Use I as the common baseline: the added delay in a segment is its duration minus the corresponding duration in I.\n\nRank I, II and III by total added delay, greatest first. In which trace does the first segment show the largest positive increment among its three segments?",
+    "imageUrl": "q29.png",
+    "options": {
+      "A": "III > II > I；III 的第一段增幅最大。\nIII > II > I; the first increment is largest in III.",
+      "B": "II > III > I；III。\nII > III > I; III.",
+      "C": "II > III > I；II。\nII > III > I; II.",
+      "D": "III > I > II；II。\nIII > I > II; II."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 30,
+    "section": "A",
+    "category": "協調和反應/Coordination and Response",
+    "questionText": "先訓練一名學生聽到短音就舉左手。之後顯示兩張他從未見過的文字指令，第一張要求改舉右手，第二張改回左手。每次只測第一個短音，過程不給獎勵或改正。\n\n哪項觀察最能區分按新規則作出選擇與單靠已習得的「短音—舉左手」反應？\nA student is first trained to raise the left hand to a tone. Two previously unseen written rules are then shown, first switching to the right hand and then back to the left. Only the first tone after each rule is tested, without reward or corrective feedback.\n\nWhich observation best distinguishes use of the new rules from reliance on the previously learned tone–left-hand association alone?",
+    "imageUrl": "q30.png",
+    "options": {
+      "A": "兩次改規則前，均有一次短音令左手舉起。\nA tone elicited a left-hand response before either rule was changed.",
+      "B": "第二次改回舊規則後，第一次短音令左手舉起。\nThe first tone after the second switch elicited the previously trained left response.",
+      "C": "每次改規則後首試依次舉右、左手。\nOn the first trials after each change, right then left.",
+      "D": "經多次獎勵舉右手後，短音亦可令右手舉起。\nAfter repeated rewards for raising the right hand, the tone also elicits that response."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 31,
+    "section": "A",
+    "category": "協調和反應/Coordination and Response",
+    "questionText": "圖中幼苗的直立芽上有三對起初等距的墨點。從一側照光後，學生畫下芽的輪廓及各點的位置。各點均黏附在同一批表面細胞上。\n\n圖中兩側各有三個墨點，依次形成上、下兩段。照光前四段均為 3.0 mm；照光後按圖由上而下，向光側為 3.5、3.6 mm，背光側為 4.6、4.8 mm。合計兩段後，背光側比向光側多伸長多少？哪一段對該差額的貢獻較大？\nThree pairs of initially equally spaced ink marks are shown on an upright seedling shoot. After lighting from one side, the outline and marks are traced again. Each mark stays attached to the same surface cells.\n\nEach surface has three marks defining an upper and lower interval, all initially 3.0 mm. After illumination, the upper and lower lengths are 3.5 and 3.6 mm on the lit side, 4.6 and 4.8 mm on the shaded side. How much greater is total extension on the shaded side and which interval contributes more to this difference?",
+    "imageUrl": "q31.png",
+    "options": {
+      "A": "2.3 mm；下段。\n2.3 mm; lower interval.",
+      "B": "2.3 mm；上段。\n2.3 mm; upper interval.",
+      "C": "3.4 mm；上段的額外伸長較多。\n3.4 mm; greater excess extension in the upper interval.",
+      "D": "1.1 mm；下段。\n1.1 mm; lower interval."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 32,
+    "section": "A",
+    "category": "生態系/Ecosystems",
+    "questionText": "第 32 至 33 題參考沙洲的氮收支。海鳥在海中捕魚，在島上留下鳥糞。研究員以海魚中的一種穩定氮標記追蹤氮；開始時島內其他氮庫沒有該標記。圖中框代表海魚、鳥糞、泥土無機氮及草葉。\n\n另以 ¹³C 標記一批輸入島上的陸源枯葉，海魚只帶 ¹⁵N，枯葉只帶 ¹³C。就碳及氮而言，觀察期內只有上述標記輸入；兩種標記可沿不同路徑轉移。\n另追蹤只存在於岩石的磷標記 ³²P。風化後，在根吸收前分離出帶 ³²P 的無機磷酸鹽，當中沒有 ¹⁵N 或 ¹³C；草葉亦檢出 ³²P。\n\n在島上草葉的有機物中同時檢得 ¹⁵N 和 ¹³C。哪些推論成立？\n(1) 草葉部分氮可追溯至海魚，部分碳可追溯至枯葉。\n(2) 兩者同時出現，證明草根吸收了同一個含雙標記的有機分子。\n(3) 枯葉分解釋出帶標記二氧化碳，再經草葉固定，亦符合紀錄。\n(4) 草葉部分磷可追溯至岩石風化；磷標記以不帶上述氮、碳標記的磷酸鹽進入根。\nDirections: Questions 32 and 33 refer to a sand island's nitrogen budget. Seabirds feed on fish at sea and deposit droppings on land. A stable nitrogen label initially found only in marine fish is traced. Boxes represent fish, droppings, inorganic soil nitrogen and grass leaves.\n\nA separate input of terrestrial litter is enriched with ¹³C. Fish alone carry the ¹⁵N label and litter alone the ¹³C label. These are the only labelled carbon and nitrogen inputs during observation, and the labels may travel along different pathways.\nA third label, ³²P, occurs initially only in rock. After weathering, the labelled inorganic phosphate fraction isolated immediately before root uptake contains neither ¹⁵N nor ¹³C. Grass leaves also contain ³²P.\n\nBoth ¹⁵N and ¹³C occur in organic matter of island grass. Which inferences follow?\n(1) Some grass nitrogen traces to fish and some carbon to litter.\n(2) Their co-occurrence proves that roots absorbed a single molecule carrying both labels.\n(3) Release of labelled carbon dioxide from decomposing litter followed by fixation in grass also fits the observation.\n(4) Some grass phosphorus traces to rock weathering; its phosphate carrier at root entry carries neither the nitrogen nor the carbon label.",
+    "imageUrl": "q32.png",
+    "options": {
+      "A": "只有 (1) 和 (3)\n(1) and (3) only",
+      "B": "只有 (1)、(3) 和 (4)\n(1), (3) and (4) only",
+      "C": "只有 (2)、(3) 和 (4)\n(2), (3) and (4) only",
+      "D": "(1)、(2)、(3) 和 (4)\n(1), (2), (3) and (4)"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 33,
+    "section": "A",
+    "category": "生態系/Ecosystems",
+    "questionText": "第 32 至 33 題參考沙洲的氮收支。海鳥在海中捕魚，在島上留下鳥糞。研究員以海魚中的一種穩定氮標記追蹤氮；開始時島內其他氮庫沒有該標記。圖中框代表海魚、鳥糞、泥土無機氮及草葉。\n\n另以 ¹³C 標記一批輸入島上的陸源枯葉，海魚只帶 ¹⁵N，枯葉只帶 ¹³C。就碳及氮而言，觀察期內只有上述標記輸入；兩種標記可沿不同路徑轉移。\n另追蹤只存在於岩石的磷標記 ³²P。風化後，在根吸收前分離出帶 ³²P 的無機磷酸鹽，當中沒有 ¹⁵N 或 ¹³C；草葉亦檢出 ³²P。\n\n暴雨期間，泥土無機氮庫共減少 54 mg 標記氮。只有植物吸收及徑流流出兩條去路，沒有標記氮再進入此庫。三段徑流的水量及標記氮濃度依次為 (3.0 L，5.0 mg/L)、(6.0 L，2.5 mg/L)、(2.0 L，4.0 mg/L)。徑流共帶走多少標記氮？哪條去路佔較多，相差多少？\nDirections: Questions 32 and 33 refer to a sand island's nitrogen budget. Seabirds feed on fish at sea and deposit droppings on land. A stable nitrogen label initially found only in marine fish is traced. Boxes represent fish, droppings, inorganic soil nitrogen and grass leaves.\n\nA separate input of terrestrial litter is enriched with ¹³C. Fish alone carry the ¹⁵N label and litter alone the ¹³C label. These are the only labelled carbon and nitrogen inputs during observation, and the labels may travel along different pathways.\nA third label, ³²P, occurs initially only in rock. After weathering, the labelled inorganic phosphate fraction isolated immediately before root uptake contains neither ¹⁵N nor ¹³C. Grass leaves also contain ³²P.\n\nDuring a storm the inorganic soil pool loses 54 mg of labelled nitrogen. Plant uptake and runoff are the only exits, with no labelled input. The three runoff pulses have (volume, concentration) of (3.0 L, 5.0 mg/L), (6.0 L, 2.5 mg/L) and (2.0 L, 4.0 mg/L). How much label does runoff export, and which exit dominates by what margin?",
+    "imageUrl": "q33.png",
+    "options": {
+      "A": "30 mg；徑流比植物吸收多 6 mg。\n30 mg; runoff exceeds plant uptake by 6 mg.",
+      "B": "38 mg；植物吸收量較徑流流出量多 22 mg。\n38 mg; plant uptake exceeds the mass carried away in runoff by 22 mg.",
+      "C": "38 mg；徑流比植物吸收多 16 mg。\n38 mg; runoff exceeds plant uptake by 16 mg.",
+      "D": "38 mg；徑流多 22 mg。\n38 mg; runoff by 22 mg."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 34,
+    "section": "A",
+    "category": "生態系/Ecosystems",
+    "questionText": "第 34 至 35 題參考一個海藻床的攝食圖。箭嘴由食物指向攝食者。螺以藻為食；蟹吃螺，亦吃只以藻為食的小蝦；海鳥吃蟹和小蝦。圖中列出本題考慮的全部攝食關係。\n\n在同一食物網作三次獨立移除。試驗甲同時移除螺和蟹；試驗乙同時移除小蝦和蟹。試驗丙同時移除螺和小蝦。只考慮由藻新輸入食物網的能量及圖中取食連線。哪些陳述成立？\n(1) 甲仍有由藻通往海鳥的路線。\n(2) 乙因螺仍能吃藻，海鳥仍有能量輸入。\n(3) 若先單獨移除蟹，繼而再移除小蝦，只有第二次移除後海鳥才完全失去食物連線。\n(4) 丙雖仍有蟹供海鳥捕食，卻沒有一條完整路線可把藻新固定的能量傳至海鳥。\nDirections: Questions 34 and 35 refer to feeding links in an algal bed. Arrows run from food to feeder. Snails graze algae. Crabs eat snails and shrimps, which also graze algae exclusively. Seabirds eat crabs and shrimps. All feeding links considered here are shown.\n\nThree separate removal trials use the same food web. Trial I removes both snails and crabs; trial II removes both shrimps and crabs. Trial III removes both snails and shrimps. Consider newly supplied energy from algae and only the links shown. Which statements hold?\n(1) I leaves a route from algae to seabirds.\n(2) In II the birds still receive energy because snails can eat algae.\n(3) If crabs are removed first and shrimps second, only the second removal disconnects the birds completely.\n(4) In III, crabs remain as bird prey, but no complete route carries newly fixed algal energy to the birds.",
+    "imageUrl": "q34.png",
+    "options": {
+      "A": "只有 (1)、(2) 和 (4)\n(1), (2) and (4) only",
+      "B": "只有 (1)、(3) 和 (4)\n(1), (3) and (4) only",
+      "C": "只有 (1) 和 (3)\n(1) and (3) only",
+      "D": "(1)、(2)、(3) 和 (4)\n(1), (2), (3) and (4)"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 35,
+    "section": "A",
+    "category": "生態系/Ecosystems",
+    "questionText": "第 34 至 35 題參考一個海藻床的攝食圖。箭嘴由食物指向攝食者。螺以藻為食；蟹吃螺，亦吃只以藻為食的小蝦；海鳥吃蟹和小蝦。圖中列出本題考慮的全部攝食關係。\n\n比較有海鳥與無海鳥時的小蝦數目。海鳥直接捕食每天減少 18 至 26 隻；因蟹較少而免被捕食的小蝦每天增加 15 至 31 隻。蟹減少亦改變藻量，令食物供應對小蝦的額外效應為每天 −5 至 +9 隻。三種效應可相加，並可獨立取各自範圍內的數值。哪項給出淨效應的範圍及其轉為正值的條件？\nDirections: Questions 34 and 35 refer to feeding links in an algal bed. Arrows run from food to feeder. Snails graze algae. Crabs eat snails and shrimps, which also graze algae exclusively. Seabirds eat crabs and shrimps. All feeding links considered here are shown.\n\nCompare shrimp numbers with and without seabirds. Direct predation costs 18–26 shrimps per day. Fewer crabs spare 15–31 shrimps per day from predation. Fewer crabs also change algal abundance, adding a food-supply effect of −5 to +9 shrimps per day. All three effects add and vary independently within their ranges. Which gives the net range and the condition for a positive effect?",
+    "imageUrl": "q35.png",
+    "options": {
+      "A": "−16 至 +22 隻／日；免被捕食的增益加食物效應大於直接損失。\n−16 to +22/day; spared prey plus the food effect exceeds direct loss.",
+      "B": "−16 至 +22 隻／日；只要免被蟹捕食的小蝦多於直接損失便足夠，不論食物效應。\n−16 to +22/day; spared prey alone exceeding direct loss suffices at any food-supply value.",
+      "C": "−6 至 +4 隻／日；免被捕食的增益加食物效應大於直接損失。\n−6 to +4/day; spared prey plus the food effect exceeds direct loss.",
+      "D": "−11 至 +13 隻／日；只要食物效應本身大於零便可反轉。\n−11 to +13/day; any positive food effect ensures reversal."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 36,
+    "section": "A",
+    "category": "體內平衡/Homeostasis",
+    "questionText": "肝細胞原先每分鐘攝取及釋出葡萄糖均為 12 µmol。訊息 H 加快糖原分解，使釋出增加 8 µmol/min，攝取不變。胰島素單獨使攝取增加 5 µmol/min，釋出減少 4 µmol/min。在本模型中，兩者同時存在時，各項改變相加。\n\n比較只有 H 及兩種訊息並存時的葡萄糖淨移動。哪個組合正確？\nLiver cells initially take up and release 12 µmol glucose per minute each. Signal H increases glycogen breakdown and raises release by 8 µmol/min without changing uptake. Insulin alone increases uptake by 5 and reduces release by 4 µmol/min. Changes add when both signals are present in this model.\n\nWhich combination compares net glucose movement with H alone and with both signals?",
+    "imageUrl": "q36.png",
+    "options": {
+      "A": "只有 H 時淨移入 8；兩種訊息並存時淨移出 1 µmol/min。\nH alone gives net uptake of 8; both signals give net release of 1 µmol/min.",
+      "B": "只有 H：移出 8；兩者：移出 4 µmol/min。\nH only: 8 outward; both: 4 outward, in µmol/min.",
+      "C": "只有 H：移入 8；兩者：移入 5 µmol/min。\nH only: 8 inward; both: 5 inward, in µmol/min.",
+      "D": "只有 H：移出 8；兩者：移入 1 µmol/min。\nH only: 8 outward; both: 1 inward, in µmol/min."
+    },
+    "correctAnswer": "D"
+  }
+]

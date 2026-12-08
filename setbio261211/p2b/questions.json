@@ -1,0 +1,67 @@
+{
+  "paperTitleZh": "生物 全新模擬卷 — 卷二 乙部 應用生態學",
+  "paperTitle": "Biology Mock — Paper 2 Section B Applied Ecology",
+  "durationMinutes": 60,
+  "totalMarks": 20,
+  "questions": [
+    {
+      "questionNumber": 2,
+      "section": "B",
+      "categoryZh": "應用生態學",
+      "categoryEn": "Applied Ecology",
+      "difficultyGrade": "中難",
+      "figureSpecId": "B4-P2B",
+      "totalMarks": 20,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "(a) 某沿岸漁業比較普通魚籠 K 和設有逃生孔的魚籠 L。成年和未成年魚以長度及已驗證的成熟資料區分。將兩種魚籠交替放置在同區，兩者的使用量均以籠夜記錄；一個魚籠放一晚為一籠夜。\n(b) 同一海灣的處理廠以微生物去除污水有機物。大雨時部分污水繞過處理池，直接排入海灣。表中生化需氧量（BOD）以每 L 水樣所需氧的 mg 數表示；$1$ m³ 等於 $1000$ L。\n\n| 魚籠 | 籠夜 | 成年魚（尾） | 未成年魚（尾） |\n| --- | --- | --- | --- |\n| K | $80$ | $208$ | $144$ |\n| L | $120$ | $288$ | $48$ |\n\n| 支路 | 流量（m³ day⁻¹） | BOD（mg L⁻¹） |\n| --- | --- | --- |\n| 已處理 | $720$ | $12$ |\n| 旁路 | $80$ | $96$ |\n求 K 和 L 每籠夜捕獲的未成年魚數。（2 分）",
+          "questionTextEn": "(a) A coastal fishery compares standard traps K with escape-opening traps L. Adults and juveniles are distinguished using length and validated maturity data. Traps are interspersed in the same area and effort is recorded in trap-nights, one trap set for one night.\n(b) A treatment works on the same bay uses microorganisms to remove organic matter. During heavy rain some sewage bypasses treatment and reaches the bay. Biochemical oxygen demand (BOD) is expressed in mg oxygen per L. One cubic metre is $1000$ L.\n\n| Trap | Trap-nights | Adult fish | Juvenile fish |\n| --- | --- | --- | --- |\n| K | $80$ | $208$ | $144$ |\n| L | $120$ | $288$ | $48$ |\n\n| Path | Flow (m³ day⁻¹) | BOD (mg L⁻¹) |\n| --- | --- | --- |\n| Treated | $720$ | $12$ |\n| Bypass | $80$ | $96$ |\nCalculate the juvenile catch per trap-night for K and L. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "有人說 L 因為捕獲更多成年魚，所以對成年魚的捕撈壓力較大。利用數據評價這個理由。（3 分）",
+          "questionTextEn": "It is claimed that L exerts greater fishing pressure on adults because it caught more adults. Assess the reasoning using the data. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(iii)",
+          "questionTextZh": "解釋未成年魚成功逃出魚籠可如何有助維持未來的漁獲。（2 分）",
+          "questionTextEn": "Explain how successful escape by juveniles could help sustain future catches. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(iv)",
+          "questionTextZh": "推行逃生孔後幼魚漁獲下降。分辨「只因魚籠留不住幼魚，實際補充量不變」與「更多幼魚存活，日後有更多新成魚」。設計跨年比較，寫出能分辨兩者的量度及各自的預期結果。（3 分）",
+          "questionTextEn": "After escape openings are introduced, fewer juveniles are caught. Distinguish reduced trap retention alone with unchanged recruitment from increased juvenile survival leading to more recruits. Design a multi-year comparison, specifying the discriminating measurement and both expected outcomes. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "計算兩支路一天合共排出的 BOD 負荷，以 kg 氧／日表示。（2 分）",
+          "questionTextEn": "Calculate the total daily BOD load from both paths in kg oxygen per day. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "解釋高 BOD 排放如何可能令近岸魚類受壓，即使排放物本身沒有急性毒性。（3 分）",
+          "questionTextEn": "Explain how a high BOD discharge could stress coastal fish even if the material has no acute toxicity. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "以數據解釋為何只監測已處理排水的 BOD 會低估雨天的排放問題。（2 分）",
+          "questionTextEn": "Use the data to explain why monitoring treated effluent alone understates the wet-weather discharge. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(iv)",
+          "questionTextZh": "雨後出口濃度降低可能因暫存後處理，亦可能只因稀釋或延遲排放。設計一項設施改動，指定量度範圍，並說明在兩種解釋下應得到哪兩種結果。（3 分）",
+          "questionTextEn": "Lower outlet concentration after rain could reflect treatment after storage or mere dilution or delayed release. Propose a facility change, define the measurement boundary and give the two contrasting expected results. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    }
+  ]
+}

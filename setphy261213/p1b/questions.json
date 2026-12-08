@@ -1,0 +1,335 @@
+{
+  "paperTitleZh": "物理 全新模擬卷 — 卷一乙部",
+  "paperTitle": "Physics Mock — Paper 1 Section B",
+  "durationMinutes": 150,
+  "totalMarks": 84,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一名學生擬用混合法測定乾燥陶瓷碎片的比熱容 $c$。她有天秤、溫度計、攪拌器、可密封冷藏盒、附蓋量熱器及不與陶瓷反應的液體，其比熱容為 $c_l$。量熱器、蓋及攪拌器的總熱容量 $C$ 未知；溫度計熱容量可略去。她可用同一批陶瓷碎片作兩次試驗，液體質量可按下列方案選擇，液體及量熱器起初均較碎片暖。\n三組建議試驗的預期讀數如下；每列為 $(m_l/\\text{kg},T_s/{}^\\circ\\text{C},T_l/{}^\\circ\\text{C},T_f/{}^\\circ\\text{C})$，同一組的兩次試驗使用相同質量的陶瓷。\n甲：$(0.180,18,48,30)$；$(0.180,24,64,40)$。\n乙：$(0.180,18,48,30)$；$(0.320,42,66,54)$。\n丙：$(0.180,18,48,30)$；$(0.420,53,64,59)$。\n裝置規定任何初溫不得超過 $65\\ ^\\circ\\text{C}$，液體溫降及陶瓷溫升均須至少 $5.0\\ \\text{K}$。以兩次熱平衡方程選出唯一可用組別，說明其餘兩組不適用的原因，推導消去 $C$ 的關係式並證明可唯一求出 $c$ 和 $C$。說明實際量度和一項與讀數限制有關的預防措施。（6 分）",
+          "questionTextEn": "A student wishes to determine the specific heat capacity $c$ of dry ceramic fragments by the method of mixtures. She has a balance, thermometers, a stirrer, a sealable cooling box, a lidded calorimeter and a non-reacting liquid of known specific heat capacity $c_l$. The combined heat capacity $C$ of the calorimeter, lid and stirrer is unknown; thermometer heat capacities are negligible. She can use the same batch of fragments in two trials with liquid masses chosen from the plans below. In each trial the liquid and calorimeter are initially warmer than the fragments.\nThree proposed pairs of trials have the following anticipated readings; each row is $(m_l/\\text{kg},T_s/{}^\\circ\\text{C},T_l/{}^\\circ\\text{C},T_f/{}^\\circ\\text{C})$. The same ceramic mass is used for both trials of a pair.\nA: $(0.180,18,48,30)$; $(0.180,24,64,40)$.\nB: $(0.180,18,48,30)$; $(0.320,42,66,54)$.\nC: $(0.180,18,48,30)$; $(0.420,53,64,59)$.\nNo initial temperature may exceed $65\\ ^\\circ\\text{C}$; both the liquid temperature drop and ceramic temperature rise must be at least $5.0\\ \\text{K}$. Use the two thermal balance equations to select the only usable pair, explain why the others fail, derive a relation eliminating $C$, and prove that $c$ and $C$ are uniquely identifiable. Describe the actual measurements and one precaution linked to the reading constraint. (6 marks)",
+          "totalMarks": 6
+        },
+        {
+          "label": "b",
+          "questionTextZh": "另用此方法進行兩次試驗。兩次試驗的 $m_s=0.375\\ \\text{kg}$，$K_1=1.20$、$K_2=1.80$（$K_i$ 為陶瓷溫升除以液體溫降），液體溫降分別為 $12.0\\ \\text{K}$ 和 $8.00\\ \\text{K}$。轉移碎片時吸熱 $H_i$，混合時向外散熱 $L_i$。已知 $H_1$ 為 $15$ 至 $23\\ \\text{J}$、$L_1$ 為 $25$ 至 $37\\ \\text{J}$；$H_2$ 為 $20$ 至 $32\\ \\text{J}$、$L_2$ 為 $18$ 至 $26\\ \\text{J}$，各範圍獨立。其餘誤差可略去。仍採用 (a) 的關係式，求所得 $c$ 減真值的可能範圍，並判斷誤差量值是否必定不大於 $12\\ \\text{J kg}^{-1}\\ \\text{K}^{-1}$。（2 分）",
+          "questionTextEn": "In a separate pair of trials using this method $m_s=0.375\\ \\text{kg}$, $K_1=1.20$, $K_2=1.80$ (where $K_i$ is the ceramic temperature rise divided by the liquid temperature drop), and the liquid temperature drops are $12.0\\ \\text{K}$ and $8.00\\ \\text{K}$. The fragments gain heat $H_i$ during transfer and the mixture loses heat $L_i$ to its surroundings. The independent ranges of $H_1,L_1,H_2,L_2$ are $15$–$23\\ \\text{J}$, $25$–$37\\ \\text{J}$, $20$–$32\\ \\text{J}$ and $18$–$26\\ \\text{J}$ respectively. Other errors are negligible. Using the relation in (a), find the possible range of the calculated $c$ minus its true value and decide whether the error magnitude must be at most $12\\ \\text{J kg}^{-1}\\ \\text{K}^{-1}$. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F3-P1BQ2",
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一個可調金屬波紋管以硬幼管接駁壓強感應器。圖 2 的 $V$ 為波紋管的顯示容積，$p$ 為絕對壓強。I 線是在 $314\\ \\text{K}$ 時的密閉理想氣體線圖；此時容積顯示有未知恆定零點偏差 $\\delta$（顯示值減實際值）。在同一溫度下把波紋管調至顯示 $74.0\\ \\text{cm}^3$，封閉並抽空原有幼管及感應器內的全部氣體（該部分原與波紋管內氣體處於平衡，波紋管內氣體沒有逸出）。隨後重接抽空的原有空間和一個準確容積為 $23.0\\ \\text{cm}^3$ 的抽空剛硬氣室，並校正顯示零點偏差。把剩餘氣體維持在另一恆溫，得 II 線。只在 (b)(iii) 考慮另一次試驗：以不同抽氣程序達到與 II 線完全相同的氣體狀態，該小題的原分子數指另一次試驗的初始分子數。\n根據兩線的斜率及截距，聯立求原來的分子數目、被抽走的分子比例及 II 線的溫度。解釋為何單用斜率比不足以決定溫度比。（3 分）",
+          "questionTextEn": "An adjustable metal bellows is connected to a pressure sensor by a rigid narrow tube. In Figure 2, $V$ is the displayed bellows volume and $p$ is absolute pressure. Line I is for the sealed ideal gas at $314\\ \\text{K}$; the volume display then has an unknown constant zero offset $\\delta$ (displayed minus actual volume). At the same temperature the bellows is set to a displayed $74.0\\ \\text{cm}^3$. The original tube and sensor space is isolated and all its gas removed (it was in equilibrium with the bellows gas; no gas escapes from the bellows). The evacuated original space and an evacuated rigid cavity of exact volume $23.0\\ \\text{cm}^3$ are then connected, and the display offset is corrected to zero. The remaining gas is maintained at another constant temperature, giving line II. For (b)(iii) only, consider a separate run reaching exactly the same gas state as line II by a different removal procedure; the original population in that sub-part refers to this separate run.\nUsing the slopes and intercepts of both lines, determine jointly the original molecule number, the fraction removed and the temperature for line II. Explain why the slope ratio alone cannot determine the temperature ratio. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "在 II 線裝置中迅速壓縮至 $V=65.0\\ \\text{cm}^3$，瞬時溫度至少比平衡溫度高 $8.00\\%$。求此點在橫軸的最大讀數，並判斷它在 II 線的上方或下方。（1 分）",
+          "questionTextEn": "In apparatus II rapid compression reaches $V=65.0\\ \\text{cm}^3$ and the transient temperature is at least $8.00\\%$ above equilibrium. Find the greatest possible horizontal-axis reading and decide whether the point lies above or below line II. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "一名學生聲稱兩截距的差的量值就是新增氣室容積。以圖中截距及已知氣室容積求原死容積和顯示偏差，判斷此說法；若把 I 線截距的量值誤作原死容積而忽略零偏，抽氣比例會高估還是低估多少個百分點？（1 分）",
+          "questionTextEn": "A student claims that the magnitude of the intercept change equals the added cavity volume. Use the intercepts and known cavity volume to recover the original dead volume and display offset, and judge the claim. If the magnitude of the line-I intercept is wrongly taken as the original dead volume, ignoring the offset, by how many percentage points is the inferred removal fraction too high or too low? (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "保持 II 線的溫度及裝置。此後每次完整抽氣移走最初（接上氣室前及抽走 $20.0\\%$ 前）分子總數的 $6.00\\%$。在 $V=65.0\\ \\text{cm}^3$ 時平衡壓強不得超過 $126\\ \\text{kPa}$。求最少完整抽氣次數，在圖 2 草繪新線及其外推部分。（2 分）",
+          "questionTextEn": "Keep the temperature and apparatus of line II. Each subsequent complete pumping operation removes $6.00\\%$ of the original molecule number before the $20.0\\%$ removal. At $V=65.0\\ \\text{cm}^3$ equilibrium pressure must not exceed $126\\ \\text{kPa}$. Find the minimum number of complete operations and sketch the new line, including its extrapolated portion. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F3-P1BQ3",
+      "totalMarks": 9,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一個機械臂驅動水平托盤，托盤載有測試物體並沿豎直直線運動。物體保持與托盤接觸。圖 3 顯示速度 $v$ 對時間 $t$ 的線圖，取向上為正。未達飽和時，感應器讀數 $S=kF+b$，其中 $F$ 為作用於感應器的法向力的量值，$k$ 和有號零點偏差 $b$ 未知。校準時讀數上限為 $180\\ \\text{N}$。校準時在感應器施加未知的恆定向下預負荷。單有預負荷時讀數為 $53.316\\ \\text{N}$；加上 $7.50\\ \\text{kg}$ 校準質量後為 $141.606\\ \\text{N}$；再加 $4.00\\ \\text{kg}$ 後為 $180\\ \\text{N}$。另一次校準移除預負荷，施加相等於 $5.00\\ \\text{kg}$ 物體重量的力，讀數為 $76.86\\ \\text{N}$。測試前移除預負荷。測試採用相同倍率與偏差而不飽和的量程，$F$ 為物體作用於托盤的法向力的量值。A、B、C 段的讀數（未按次序）為 $258.3$、$384.3$ 及 $312.3\\ \\text{N}$。C 段末物體向下移動，C 段向上淨位移為 $3.20\\ \\text{m}$。空氣阻力可略去。\n指出哪些讀數能識別 $k$ 和 $b$，求兩者並證明未知預負荷不影響所得結果；以計算說明飽和讀數不適用。（2 分）",
+          "questionTextEn": "A robotic arm drives a horizontal tray carrying a test object along a vertical straight line. The object remains in contact with the tray. Figure 3 shows velocity $v$ against time $t$, upward positive. Below saturation the sensor reads $S=kF+b$, where $F$ is the magnitude of the normal force applied to the sensor, and $k$ and signed zero offset $b$ are unknown. In calibration mode the reading is capped at $180\\ \\text{N}$.  In calibration, an unknown constant downward preload is applied to the sensor. With this preload alone the reading is $53.316\\ \\text{N}$; adding a $7.50\\ \\text{kg}$ calibration mass gives $141.606\\ \\text{N}$, and adding a further $4.00\\ \\text{kg}$ gives $180\\ \\text{N}$. In a separate calibration with the preload removed, an applied force equal to the weight of a $5.00\\ \\text{kg}$ mass gives $76.86\\ \\text{N}$. The preload is removed before the test. The test uses a non-saturating range with the same scale and offset; $F$ is then the magnitude of the normal force exerted by the object on the tray. Readings for stages A, B and C, in no particular order, are $258.3$, $384.3$ and $312.3\\ \\text{N}$. At the end of C the object is moving downwards; its net upward displacement during C is $3.20\\ \\text{m}$. Neglect air resistance.\nIdentify the readings that determine $k$ and $b$, find both and show why the unknown preload does not contaminate them; demonstrate numerically why the saturated reading cannot be used. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "將三個讀數配對 A、B、C，利用讀數差和線圖求物件的質量，並以絕對讀數檢查配對是否一致。（3 分）",
+          "questionTextEn": "Assign the three readings to A, B and C, deduce the object mass from a reading difference and the graph, and check the assignment using an absolute reading. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "據此求 $T$，並以 C 段結束時的運動方向排除不合適的數學解。（2 分）",
+          "questionTextEn": "Hence find $T$, using the direction at the end of C to reject the unsuitable mathematical solution. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "求 $t=T$ 時物件高於整段運動最低位置的距離，並比較 A、C 的過零時刻和末端，說明最低點不在 C 段。（2 分）",
+          "questionTextEn": "Find how far above the lowest position of the whole motion the object is at $t=T$. Compare the zero crossings in A and C and the endpoint to justify why the minimum is not in C. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F3-P1BQ4",
+      "totalMarks": 11,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一台設有轉向槽及電熱器的試驗機置於光滑水平路軌上，以水平拉索固定。細小顆粒以 $13.0\\ \\text{m s}^{-1}$ 從左水平進入，出口亦水平，出入口同高。開始時出口向右，拉索向左拉緊；把槽改為向左出口後，拉索仍向左拉緊，張力增至 $246\\ \\text{N}$。兩種設定的質量流率與出口速率量值相同，出口速率未知。穩態時槽內顆粒數目平均不變，顆粒對機器的合力為水平。忽略其他外部水平力。在 (c) 及 (d) 中機器固定。 (b) 明示的額外水平力不在此略去之列。\n以牛頓運動定律及兩種設定的拉索觀察，推斷原設定的出口速率必須大於、等於還是小於入口速率，並解釋改為向左出口後張力增加的原因。說明重量及法向反作用力有否參與此水平動量關係。（3 分）",
+          "questionTextEn": "A test machine containing a reversing chute and an electric heater stands on a smooth horizontal track and is held by a horizontal tether. Granules enter horizontally from the left at $13.0\\ \\text{m s}^{-1}$; the horizontal inlet and outlet are at the same height. Initially the outlet points right and the tether is taut pulling left. After the chute is changed to a leftward outlet, the tether still pulls left and its tension increases to $246\\ \\text{N}$. Mass flow rate and outlet speed magnitude are unchanged between settings; the outlet speed is unknown. In steady flow the mean number of granules inside is constant, and their resultant force on the machine is horizontal. Except where a further force is expressly stated, neglect other external horizontal forces. The machine is fixed in (c) and (d).\nUse Newton’s laws and the tether observations in both settings to infer whether the original outlet speed must exceed, equal or be less than the inlet speed. Explain the increase in tension after reversal and whether weight and normal reaction enter the horizontal momentum relation. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "在向左出口的穩定流動下突然解除拉索，同時接通一個只施加水平力的制動器。流動瞬間不變；測得機身加速度向左。於圖 4 空白側面圖繪畫並標示機身（不包括流動顆粒）的自由體圖，表示兩個水平力的相對量值，另行標示加速度方向。（1 分）",
+          "questionTextEn": "With the leftward outlet in steady flow, the tether is suddenly released and a brake exerting only a horizontal force is engaged. The flow is momentarily unchanged; the measured acceleration of the machine is leftwards. Draw and label a free-body diagram of the machine (excluding flowing granules) in the blank side-view panel of Figure 4, indicating the relative magnitudes of the two horizontal forces; show the acceleration direction separately. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "在另一次測試中，未知出口接駁設定為單一直向左出口，或兩個與向左方向各成 $60.0^\\circ$ 的對稱出口（顆粒均分，兩者速率相同，橫向動量相消）。兩設定的入流速率均為 $13.0\\ \\text{m s}^{-1}$。量得拉索張力 $246\\ \\text{N}$，顆粒每秒損失動能 $676.5\\ \\text{J}$。把出口方向水平反轉（保持流率及速率），測得拉索仍向左拉且張力小於 $90.0\\ \\text{N}$。求兩設定的可能出口速率與總質量流率，並決定實際設定。（2 分）",
+          "questionTextEn": "In a separate test, the unknown outlet setting is either a single straight leftward outlet or two symmetric outlets each at $60.0^\\circ$ to the leftward direction (equal flow and equal speed, so transverse momentum cancels). In both settings the inlet speed is $13.0\\ \\text{m s}^{-1}$. The tether tension is $246\\ \\text{N}$ and the granules lose $676.5\\ \\text{J}$ of kinetic energy per second. Reversing the outlet directions horizontally, with flow rate and speeds unchanged, gives a tether still pulling left with tension less than $90.0\\ \\text{N}$. Find the possible outlet speeds and total mass flow rates for both settings and identify the actual setting. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "在 (c)(i) 選定的向左出口設定中，顆粒損失的動能有未知比例 $f$ 轉化為其內能。顆粒的比熱容為 $720\\ \\text{J kg}^{-1}\\ \\text{K}^{-1}$。電熱器關掉時，出口溫度較入口高 $0.0392\\ \\text{K}$；其他熱交換可略去。電熱器供電能量的 $85.0\\%$ 傳予顆粒。求 $f$，及使出口溫度較入口高 $0.450\\ \\text{K}$ 的所需電功率；若電熱器功率上限為 $4.35\\ \\text{kW}$，判斷在速率不變時能否把流率增加 $5.00\\%$（只考慮電熱器）。（3 分）",
+          "questionTextEn": "In the leftward-outlet setting selected in (c)(i), an unknown fraction $f$ of the lost kinetic energy of the granules becomes their internal energy. Their specific heat capacity is $720\\ \\text{J kg}^{-1}\\ \\text{K}^{-1}$. With the heater off, their outlet temperature is $0.0392\\ \\text{K}$ above the inlet temperature; other heat exchange is negligible. $85.0\\%$ of the electrical energy supplied is transferred to them. Find $f$ and the electrical power needed for an outlet temperature rise of $0.450\\ \\text{K}$. With a heater limit of $4.35\\ \\text{kW}$, decide whether the mass flow rate can be increased by $5.00\\%$ at unchanged speeds (consider the heater only). (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "d",
+          "questionTextZh": "工程師提出單一直向左出口速率 $9.50\\ \\text{m s}^{-1}$，另一方案為 $5.50\\ \\text{m s}^{-1}$。入口速率、所需溫升及能量轉移比例與 (c)(ii) 相同。拉索張力上限為 $268\\ \\text{N}$，電熱器功率上限為 $4.35\\ \\text{kW}$。控制器只容許總質量流率為 $0.500\\ \\text{kg s}^{-1}$ 的正整數倍。求兩方案的最大可設定流率及各自的主導物理限制；若最低生產流率為 $12.0\\ \\text{kg s}^{-1}$，選擇可行方案。（2 分）",
+          "questionTextEn": "An engineer proposes a single straight leftward outlet speed of $9.50\\ \\text{m s}^{-1}$; an alternative is $5.50\\ \\text{m s}^{-1}$. The inlet speed, required temperature rise and energy transfer fractions are as in (c)(ii). Tether tension is limited to $268\\ \\text{N}$ and heater power to $4.35\\ \\text{kW}$. The controller allows only positive integer multiples of $0.500\\ \\text{kg s}^{-1}$ for total mass flow. Find the maximum selectable rate and binding physical limit for each proposal; if the production rate must be at least $12.0\\ \\text{kg s}^{-1}$, select the feasible proposal. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F3-P1BQ5",
+      "totalMarks": 11,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "一套光學測試裝置使用一塊薄透鏡、發光物件及屏幕。校準時取得清晰像，定義有號放大率 $m$：正值表示正立像，負值表示倒立像。圖 5(a) 顯示校準時儀器有號讀數 $r$ 隨正像距 $v$ 的線圖。儀器在 $m=0$ 時讀零，但倍率與極性未知；$r$ 與 $m$ 成正比。在 $v=17.25\\ \\text{cm}$ 時獨立量度得到倒立像，其高度為物件的一半。校準後，物件與屏幕固定在一條水平光軌的未知座標 $x_O$ 和 $x_S$（$x_O<x_S$）。透鏡位於 $x=31.4\\ \\text{cm}$ 或 $51.2\\ \\text{cm}$ 時，均在同一屏幕上形成清晰像。透鏡必須位於物件與屏幕之間。裝置要求屏幕座標介乎 $67.0$ 至 $69.0\\ \\text{cm}$，且像高量值不超過物件高度的 $0.550$ 倍。圖 5(b) 供光路作圖用。\n由獨立量度及圖 5(a) 校準 $r$ 與 $m$ 的關係，據此推導並求薄透鏡的有號焦距。（2 分）",
+          "questionTextEn": "An optical test apparatus uses a thin lens, a luminous object and a screen. In calibration, clear images are formed and signed magnification $m$ is defined: positive for an erect image and negative for an inverted image. Figure 5(a) shows the signed instrument ordinate $r$ against positive image distance $v$ during calibration. The instrument has zero reading at $m=0$, but its gain and polarity are unknown; $r$ is proportional to $m$. At $v=17.25\\ \\text{cm}$ an independent measurement gives an inverted image half the object height. After calibration the object and screen are fixed at unknown coordinates $x_O$ and $x_S$ on a horizontal optical rail ($x_O<x_S$). With the lens at either $x=31.4\\ \\text{cm}$ or $51.2\\ \\text{cm}$, a clear image forms on the same screen. The lens must be between the object and screen. The apparatus requires the screen coordinate to lie between $67.0$ and $69.0\\ \\text{cm}$ and the image-height magnitude to be at most $0.550$ times the object height. Figure 5(b) is provided for ray construction.\nCalibrate the relation between $r$ and $m$ using the independent measurement and Figure 5(a); hence derive and find the signed focal length of the thin lens. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "在另一對共軛位置，第一個像的有號放大率為 $-0.625$。一名學生認為另一個像的放大率為 $+1.60$。以物距的二次關係及像的方向判斷此說法，求另一個有號放大率。（1 分）",
+          "questionTextEn": "For another pair of conjugate positions the first image has signed magnification $-0.625$. A student claims that the other image has magnification $+1.60$. Use the quadratic relation for the object distances and image orientation to judge this claim and find the other signed magnification. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "據此求物件與屏幕之間的距離，並以物理條件排除不合適的數學解。（2 分）",
+          "questionTextEn": "Hence find the object-to-screen distance, rejecting an unsuitable mathematical solution on physical grounds. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "推算 $x_O$ 和 $x_S$，並判斷哪個透鏡位置（如有）符合裝置的兩項限制。（3 分）",
+          "questionTextEn": "Deduce $x_O$ and $x_S$ and decide which lens position, if any, satisfies both apparatus constraints. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "在圖 5(b) 按 (b)(ii) 所選位置標繪高 $4.00\\ \\text{cm}$ 的物件 AB 及其像 A′B′（A 在主軸上），畫出由 B 通過光心的光線。因裝配及比例尺不確定度，B′ 的實際豎直座標可在計算值上下 $0.150\\ \\text{cm}$ 內變動。定位帶必須包含整個可能區間。組件 P 的帶位於主軸下 $1.60$ 至 $2.10\\ \\text{cm}$，Q 位於主軸下 $1.75$ 至 $1.95\\ \\text{cm}$。求區間並選擇組件。（1 分）",
+          "questionTextEn": "In Figure 5(b), plot object AB of height $4.00\\ \\text{cm}$ and its image A′B′ for the position selected in (b)(ii), with A on the axis, and draw the ray from B through the optical centre. Due to mounting and scale uncertainty the actual vertical coordinate of B′ may vary by $0.150\\ \\text{cm}$ either side of its calculated value. The registration band must contain the entire possible interval. Fitting P has its band $1.60$ to $2.10\\ \\text{cm}$ below the axis; Q has its band $1.75$ to $1.95\\ \\text{cm}$ below it. Calculate the interval and select the fitting. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(iv)",
+          "questionTextZh": "現豁免屏幕座標限制，把屏幕向物件移近 $6.40\\ \\text{cm}$，物件不動。透鏡可在兩者之間任何位置移動。能否取得符合原像高限制的清晰像？以計算支持判斷。（2 分）",
+          "questionTextEn": "The screen-coordinate restriction is now waived and the screen is moved $6.40\\ \\text{cm}$ towards the fixed object. The lens can move anywhere between them. Can a clear image meeting the original image-height limit be obtained? Support your judgement by calculation. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F3-P1BQ6",
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "雙縫裝置置於盛有透明液體的長槽內，液體填滿雙縫與屏幕之間的空間。液體折射率 $n$ 未知。單色激光從空氣垂直入射；雙縫中心間距 $0.440\\ \\text{mm}$，屏幕與雙縫相距 $1.35\\ \\text{m}$。圖 6(a) 顯示液體中部分亮紋的位置，一條不透明窄帶恰好遮去一條亮紋，其餘連續亮紋均顯示。排走液體後，保持雙縫及屏幕位置不變，原來首末兩亮紋所對應的同級亮紋中心相距 $8.65\\ \\text{mm}$。雙縫亮紋適用小角近似。空氣折射率取 $1$。\n圖 6(a) 的記錄器橫座標 $r$ 為等距分格，實際每格距離未知。以圖中校準標記（相隔 $4.50$ 格，實距 $3.375\\ \\text{mm}$）及被遮亮紋，推算液體折射率及激光的真空波長。（3 分）",
+          "questionTextEn": "A double-slit apparatus is placed in a long tank of transparent liquid filling the space between the slits and screen. The refractive index $n$ of the liquid is unknown. Monochromatic laser light is incident normally from air. The slit centres are separated by $0.440\\ \\text{mm}$ and the screen is $1.35\\ \\text{m}$ from the slits. Figure 6(a) shows some bright fringe positions in the liquid. An opaque narrow strip conceals exactly one bright fringe; all other successive bright fringes in the figure are shown. After the liquid is drained without moving the slits or screen, the centres of the fringes of the same orders as the original first and last fringes are $8.65\\ \\text{mm}$ apart. The small-angle approximation applies to these double-slit fringes. Take the refractive index of air as $1$.\nThe recorder coordinate $r$ in Figure 6(a) is in equal divisions of unknown physical spacing. Use the calibration marks (separated by $4.50$ divisions, actual separation $3.375\\ \\text{mm}$) and the concealed fringe to deduce the refractive index of the liquid and the vacuum wavelength of the laser. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "原來每條狹縫闊 $0.150\\ \\text{mm}$。排走液體後，把每條狹縫的闊度增至兩倍，縫中心間距不變。比較中央衍射帶的角闊度及相鄰干涉極大值的間距的改變（衍射亦採用小角近似）；判斷第二級干涉極大值是否在改動前及改動後均位於中央衍射帶內。（2 分）",
+          "questionTextEn": "Originally each slit has width $0.150\\ \\text{mm}$. After draining the liquid, each slit is made twice as wide with slit-centre separation unchanged. Compare the changes in angular width of the central diffraction band and spacing of adjacent interference maxima (use small diffraction angles also); decide whether the second-order interference maximum lies within the central diffraction band both before and after the changes. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "把激光移至空氣中並垂直照射間距 $d$ 未知的光柵。垂直於入射光束的大屏幕距光柵 $0.860\\ \\text{m}$。屏幕上以一固定刻度原點量度座標，中央極大值的座標 $z$ 未知。正側第一級及第二級的座標分別為 $0.300$ 及 $0.585\\ \\text{m}$。聯立兩個位置求 $z$ 及 $d$，並預測正側第三級與中央極大值的距離（若存在）。可用試算或插值。（3 分）",
+          "questionTextEn": "The laser is moved into air and directed normally at a grating of unknown spacing $d$. A large screen perpendicular to the beam is $0.860\\ \\text{m}$ from the grating. Coordinates are measured from a fixed scale origin; the coordinate $z$ of the central maximum is unknown. The positive-side first- and second-order spots have coordinates $0.300$ and $0.585\\ \\text{m}$. Use both positions jointly to find $z$ and $d$, then predict the distance of the positive third order from the central maximum if it exists. Trial calculation or interpolation may be used. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "實際屏幕的兩端在上述刻度上的座標為 $-0.850$ 及 $+1.150\\ \\text{m}$，如圖 6(b)。以不等式求光柵所產生的最高級次，判斷正負側各有哪些級次落在屏幕上，並於圖中標繪所有接收到的主亮點及標示級次。（2 分）",
+          "questionTextEn": "The actual screen has endpoints at coordinates $-0.850$ and $+1.150\\ \\text{m}$ on the same scale, as in Figure 6(b). Use an inequality to determine the highest order produced, decide which orders land on the screen on each side, and plot and label all captured principal spots. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F3-P1BQ7",
+      "totalMarks": 9,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "分壓器由電動勢 $13.5\\ \\text{V}$、內阻可略去的電源與串聯電阻器 P、Q 組成。P 的電阻 $R_P$ 未知，Q 的電阻為 $7.70\\ \\text{k}\\Omega$。同一伏特計的電阻 $R_V$ 亦未知，先接於 P 兩端，然後拆除並接於 Q 兩端（圖 7(a)）。兩次讀數依次為 $3.66\\ \\text{V}$ 及 $8.54\\ \\text{V}$；視為精確至所示數字。\n由兩次讀數聯立推算 $R_P$ 和 $R_V$。（3 分）",
+          "questionTextEn": "A potential divider consists of a supply of e.m.f. $13.5\\ \\text{V}$ and negligible internal resistance, with resistors P and Q in series. The resistance $R_P$ of P is unknown and Q has resistance $7.70\\ \\text{k}\\Omega$. The same voltmeter, of unknown resistance $R_V$, is connected across P, then disconnected and connected across Q (Figure 7(a)). The readings are $3.66\\ \\text{V}$ and $8.54\\ \\text{V}$ respectively; treat them as exact to the stated digits.\nDeduce $R_P$ and $R_V$ jointly from the two readings. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "有人聲稱兩次讀數之比正確，故兩次讀數均沒有分流誤差。解釋為甚麼這推論不成立，並指出哪個讀數的絕對誤差較大。（2 分）",
+          "questionTextEn": "Someone argues that because the ratio of the two readings is correct, neither reading has a loading error. Explain why this inference is invalid and identify which reading has the greater absolute error. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "圖 7(b) 的電源電動勢為 $13.5\\ \\text{V}$、內阻可略去；安培計內阻 $R_A$ 未知，伏特計使用 (a) 的同一儀表。接上伏特計時主幹電流為 $2.972\\ \\text{mA}$；只拆走伏特計（其餘不變）後為 $2.509\\ \\text{mA}$。求 $R$ 和 $R_A$，並推導接上伏特計時以其讀數除安培計讀數所得 $R_m$ 與 $R$、$R_V$ 的關係。（2 分）",
+          "questionTextEn": "In Figure 7(b) the supply has e.m.f. $13.5\\ \\text{V}$ and negligible internal resistance, the ammeter resistance $R_A$ is unknown, and the voltmeter is the same as in (a). With the voltmeter connected the main current is $2.972\\ \\text{mA}$; after disconnecting only the voltmeter it is $2.509\\ \\text{mA}$. Find $R$ and $R_A$, and derive the relation between $R_m$ (the voltmeter reading divided by the ammeter reading with the voltmeter connected), $R$ and $R_V$. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "把 (b)(i) 的接線用於兩個分別為 $4.70$ 及 $9.10\\ \\text{k}\\Omega$ 的電阻器，伏特計仍為 (a) 所用的一個。計算兩個 $R_m$ 相對真值的有號百分誤差。若把每個 $R_m$ 增加其自身的 $17.5\\%$，兩結果是否均在真值的 ±$4.00\\%$ 內？以容許的校正百分率區間證明任何單一固定百分率能否同時達標。（2 分）",
+          "questionTextEn": "Use the circuit of (b)(i) for resistors of $4.70$ and $9.10\\ \\text{k}\\Omega$ respectively, keeping the voltmeter from (a). Calculate the signed percentage error of each $R_m$ relative to the true value. If each $R_m$ is increased by $17.5\\%$ of itself, are both corrected results within ±$4.00\\%$ of their true values? Use the allowed correction-percentage intervals to prove whether any one fixed percentage can meet both tolerances. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F3-P1BQ8",
+      "totalMarks": 11,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "閱讀以下短文，然後回答各題。\n\n【磁性標記的速率監測】\n一條試驗路軌上的滑架帶有磁性標記。滑架沿水平直線穿過固定的探測位置時，標記產生的磁場使附近一個固定線圈的磁通量改變，形成電脈衝。若線圈已接上電阻，感生電流亦會對滑架的運動產生作用。\n\n這個假想探測裝置的線圈有 $300$ 匝，每匝面積為 $2.50\\times10^{-4}\\ \\text{m}^2$。在圖 8(a) 所示的觀察方向，穿入紙面的磁通量取正。假設標記的磁場在每匝線圈所圍面積內均勻，磁場的法向分量在滑架通過探測位置時隨其位置 $x$ 改變。當標記完全對準線圈時，磁場強度為 $0.240\\ \\text{T}$，方向垂直穿入線圈平面。\n\n圖 8(b) 顯示標記本身造成的線圈總磁通匝鏈數 $\\Psi$（匝數乘以每匝磁通量）隨 $x$ 的理想化變化。線圈及負載的合計電阻為 $3.60\\ \\Omega$，忽略線圈的自感及其他能量散失。除另有說明外，滑架由外力維持勻速。\n滑架停止於平台內完全對準的位置，線圈靜止。另一次測試使線圈處的均勻磁場在 $0.0720\\ \\text{s}$ 內改變方向，末態磁場與原本穿入紙面的法線成 $120^\\circ$，但磁場強度的量值不變。求平均有號感生電動勢（順時針為正），判斷把末態總磁通匝鏈數視作初態的相反數是否正確。其後恢復原有裝置。（1 分）",
+          "questionTextEn": "Read the following passage and answer the questions.\n\nSpeed monitoring with a magnetic marker\nA carriage on a test track carries a magnetic marker. As the carriage moves along a horizontal straight line past a fixed sensing position, the marker's field changes the magnetic flux through a nearby stationary coil, producing electrical pulses. If the coil is connected to a resistance, the induced current also affects the carriage's motion.\n\nThe coil of this hypothetical sensor has $300$ turns, each of area $2.50\\times10^{-4}\\ \\text{m}^2$. In the viewing direction of Figure 8(a), flux into the page is positive. Assume the marker's field is uniform over the area enclosed by each turn, and its normal component changes with the carriage position $x$ as the marker passes the sensor. When the marker is fully aligned with the coil, the magnetic field is $0.240\\ \\text{T}$, directed normally into the plane of the coil.\n\nFigure 8(b) shows the idealised variation of coil flux linkage $\\Psi$ (the number of turns multiplied by flux per turn) due to the marker alone with $x$. The combined resistance of the coil and load is $3.60\\ \\Omega$. Neglect self-inductance of the coil and other energy losses. Unless otherwise stated, an external force maintains the carriage at constant speed.\nThe carriage stops fully aligned within the plateau and the coil is stationary. In a separate test the uniform magnetic field at the coil changes direction over $0.0720\\ \\text{s}$; the final field makes $120^\\circ$ with the original inward normal and the field magnitude is unchanged. Find the mean signed induced e.m.f. (clockwise positive), and judge whether the final flux linkage is the negative of the initial linkage. Restore the original setup afterwards. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "另一線圈每匝面積相同，與同一標記完全對準時磁場量值相同，但與線圈法線成未知銳角 $\\theta$。要求總磁通匝鏈數至少達原來的 $H$。裝置最多容納 371 匝，測試證實 370 匝不足而 371 匝足夠。求 $\\theta$ 的完整可行範圍，指出端點是否包括。（2 分）",
+          "questionTextEn": "Another coil has the same area per turn. When fully aligned with the same marker, the field has the same magnitude but makes an unknown acute angle $\\theta$ with the coil normal. Its linkage must reach at least the original $H$. At most 371 turns fit; testing establishes that 370 turns are insufficient but 371 suffice. Find the complete feasible interval of $\\theta$, stating whether each endpoint is included. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "使用原來線圈，滑架以恆定速率 $1.65\\ \\text{m s}^{-1}$ 完整通過感應位置。記錄顯示先出現量值較小的電流脈衝，後出現量值較大的電流脈衝。推斷滑架運動方向（沿 $x$ 增大還是減小），並求兩脈衝的電流的量值及從圖 8(a) 觀察的方向（順時針或逆時針）。（3 分）",
+          "questionTextEn": "With the original coil, the carriage passes completely through the sensing region at constant speed $1.65\\ \\text{m s}^{-1}$. The record shows the smaller current pulse first and the larger pulse second. Deduce the direction of carriage motion (increasing or decreasing $x$), and find the current magnitudes and directions of both pulses as viewed in Figure 8(a) (clockwise or anticlockwise). (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "據此求第一脈衝期間滑架所受電磁作用力的量值及方向，並比較第二脈衝的力的量值與第一脈衝之比。（3 分）",
+          "questionTextEn": "Hence find the magnitude and direction of the electromagnetic force on the carriage during the first pulse, and compare the force magnitudes by finding the ratio for the second pulse to the first. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "探測器只記錄達下列門檻的脈衝：逆時針電動勢量值至少 $0.500\\ \\text{V}$，順時針至少 $0.540\\ \\text{V}$。滑架速率限制在 $1.34$ 至 $1.40\\ \\text{m s}^{-1}$。在 (b)(i) 的運動方向，求兩脈衝均被記錄的最低速率及速率範圍，並判斷速率為 $1.37\\ \\text{m s}^{-1}$ 時記錄哪個脈衝（包括先後及方向）。若滑架反向運動，在容許速率範圍內能否記錄兩脈衝？（2 分）",
+          "questionTextEn": "The detector records a pulse only if its e.m.f. magnitude reaches $0.500\\ \\text{V}$ for an anticlockwise pulse or $0.540\\ \\text{V}$ for a clockwise pulse. Carriage speed is restricted to $1.34$–$1.40\\ \\text{m s}^{-1}$. For the direction in (b)(i), find the minimum speed and speed interval for recording both pulses, and decide which pulse is recorded at $1.37\\ \\text{m s}^{-1}$ (including its order and direction). If the carriage travels in the opposite direction, can both pulses be recorded within the permitted speed range? (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F3-P1BQ9",
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一個電腦模擬放射性衰變的模型採用假想核素 X 及穩定核素 Y、W，核符號分別為 ${}^{A+12}_{Z+4}\\mathrm{X}$、${}^{A}_{Z}\\mathrm{Y}$、${}^{A+4}_{Z+2}\\mathrm{W}$。X 有兩條衰變分支，分別經一系列 $\\alpha$ 及 $\\beta^-$ 衰變產生 Y 或 W；中間核素的半衰期相對 X 極短，故每個衰變的 X 可視為立即產生一個穩定核。產生 Y 的分支比例 $b$ 未知但恆定。X 的半衰期為 13.7 日。 \n待測樣本起初含 $N_0$ 個 X 原子核、$0.360N_0$ 個 Y 原子核，沒有 W。記錄時的核數比 Y:X 為 $3.18:1$、W:X 為 $0.940:1$，視數值為準確至所列位數。圖 9 顯示在沒有流失的情況下，自製備起 X 原子核數目隨時間 $t$ 的變化。\n另一樣本初時含 X 及未知數目的 Y，但沒有 W。獨立製備記錄顯示初存 Y 為 85 至 95 個。稍後 X 較初時少 500 個，同時量得 Y 有 420 個、W 有 170 個。有人提出兩種情況：所有核均沒有流失，或恰有 20 個 W 流失而其他核均未流失。以兩組庫存資料及初存範圍判斷哪一情況可行，求初存 Y；再以兩條衰變鏈的核子數及質子數推算這段時間發出的 $\\alpha$ 及 $\\beta^-$ 粒子總數。（2 分）",
+          "questionTextEn": "A computer simulation of radioactive decay uses a hypothetical nuclide X and stable nuclides Y and W, with nuclear symbols ${}^{A+12}_{Z+4}\\mathrm{X}$, ${}^{A}_{Z}\\mathrm{Y}$ and ${}^{A+4}_{Z+2}\\mathrm{W}$ respectively. X has two decay branches, producing either Y or W through series of $\\alpha$ and $\\beta^-$ decays. Intermediate nuclides have very short half-lives compared with X, so each decaying X may be treated as immediately yielding one stable nucleus. The branching fraction $b$ yielding Y is unknown but constant. X has a half-life of 13.7 days.\nThe sample to be dated initially contains $N_0$ nuclei of X, $0.360N_0$ of Y and no W. At the recorded time the population ratios Y:X and W:X are $3.18:1$ and $0.940:1$ respectively; treat the values as exact to the stated digits. Figure 9 shows the number of X nuclei against time $t$ since preparation in the absence of loss.\nA separate sample initially contains X and an unknown number of Y nuclei, but no W. An independent preparation record places the initial Y population between 85 and 95. Later the X population is 500 lower than initially, and simultaneous inventory measurements give 420 Y and 170 W nuclei. Two explanations are proposed: no nuclei have been lost, or exactly 20 W nuclei have escaped with no other loss. Use the inventory observations and initial range to decide which explanation is feasible and find the initial Y population; use nucleon- and proton-number accounting for both chains to deduce the total numbers of $\\alpha$ and $\\beta^-$ particles emitted in the interval. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "假設待測樣本沒有核流失，以兩個實測庫存比聯立求分支比例 $b$ 及記錄時 $N_X/N_0$。（2 分）",
+          "questionTextEn": "Assuming no nuclei have escaped from the sample to be dated, use both measured inventory ratios jointly to find the branching fraction $b$ and the recorded $N_X/N_0$. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "實際上收集器捕獲了全部從待測樣本流失的 Y 核；其核數為樣本內 W 核數的 $9.00\\%$，收集器內沒有 X 或 W，其他流失可略去。以此額外庫存求 Y 的流失比例（相對沒有流失時的 Y 核數），修正 $b$ 及年齡，判斷記錄是否在製備後超過 26.4 日取得。（2 分）",
+          "questionTextEn": "In fact a collector has captured all Y nuclei lost from the sample to be dated; its population is $9.00\\%$ of the W population remaining in the sample. There are no X or W nuclei in the collector and other losses are negligible. Use this additional inventory to find the fraction of Y lost (relative to the Y population without loss), correct $b$ and the age, and decide whether the record was taken more than 26.4 days after preparation. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "以 (b)(ii) 修正的分支比例及沒有流失的模型，在圖 9 草繪 Y 及 W 核數隨時間的變化。標示兩曲線的初值、長時間極限值（以 $N_0$ 表示）及各與 X 曲線的交點時間。另外求 Y 與 W 的核數差達其長時間極限值 $75.0\\%$ 的時間，於圖上標示對應的豎直線段。（2 分）",
+          "questionTextEn": "Using the corrected branching fraction from (b)(ii) and the no-loss model, sketch Y and W populations against time on Figure 9. Label their initial and long-time limiting values (in terms of $N_0$) and the times of both intersections with X. Also calculate when the Y-minus-W population difference reaches $75.0\\%$ of its long-time limit and mark the corresponding vertical segment on the graph. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    }
+  ]
+}

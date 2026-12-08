@@ -96,6 +96,44 @@
       "imageBaseUrl": "setm1261206/p1",
       "markingSchemeUrl": "setm1261206/p1/markingscheme_{lang}.pdf",
       "pdfUrl": "setm1261206/p1/paper_{lang}.pdf"
+    },
+    {
+      "durationMinutes": 150,
+      "examDate": "2026-12-10",
+      "examEndTime": "11:00",
+      "examStartTime": "08:30",
+      "id": "setm2261210_p1",
+      "imageBaseUrl": "setm2261210/p1",
+      "jsonPath": "setm2261210/p1/questions.json",
+      "markingSchemeUrl": "setm2261210/p1/markingscheme_{lang}.pdf",
+      "paperNo": 1,
+      "part": "",
+      "pdfUrl": "setm2261210/p1/paper_{lang}.pdf",
+      "source": "both",
+      "subject": "數學延伸部分 單元二（代數與微積分）/ Mathematics M2",
+      "subjectCode": "m2",
+      "timedExam": true,
+      "title": "今日試卷",
+      "type": "longQuestion"
+    },
+    {
+      "durationMinutes": 150,
+      "examDate": "2026-12-12",
+      "examEndTime": "11:00",
+      "examStartTime": "08:30",
+      "id": "setm1261212_p1",
+      "imageBaseUrl": "setm1261212/p1",
+      "jsonPath": "setm1261212/p1/questions.json",
+      "markingSchemeUrl": "setm1261212/p1/markingscheme_{lang}.pdf",
+      "paperNo": 1,
+      "part": "",
+      "pdfUrl": "setm1261212/p1/paper_{lang}.pdf",
+      "source": "both",
+      "subject": "數學延伸部分 單元一（微積分與統計）/ Mathematics M1",
+      "subjectCode": "m1",
+      "timedExam": true,
+      "title": "今日試卷",
+      "type": "longQuestion"
     }
   ]
 }

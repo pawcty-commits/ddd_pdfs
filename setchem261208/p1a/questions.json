@@ -1,0 +1,1938 @@
+{
+  "subjectCode": "chem",
+  "paperNo": 1,
+  "part": "A",
+  "year": "CHEM-SET-2",
+  "paperTitleZh": "化學 全新模擬卷 — 卷一甲部",
+  "paperTitle": "Chemistry Mock — Paper 1 Section A",
+  "durationMinutes": 150,
+  "totalMarks": 36,
+  "mathDelimiter": "$",
+  "noticeZh": "非官方模擬練習 · 只供溫習之用",
+  "noticeEn": "Unofficial mock paper · for revision only",
+  "instructionsZh": "每題選出一個最佳答案。每題 1 分。150 分鐘為整份卷一的作答時間。",
+  "instructionsEn": "Choose one best answer for each question. Each question carries one mark. The 150 minutes apply to Paper 1 as a whole.",
+  "questions": [
+    {
+      "questionNumber": 1,
+      "part": "I",
+      "topicCode": "PE",
+      "categoryZh": "地球化學",
+      "categoryEn": "Planet Earth",
+      "questionTextZh": "某混合物只含水、紅色不溶的氧化鐵(III)及一種完全溶解的白色鹽。把混合物過濾，濾液蒸乾後有 0.220 g 硝酸鉀。濕濾渣再以蒸餾水洗至洗液不含鹽；合併洗液蒸乾後有 0.080 g 硝酸鉀。洗淨並乾燥的紅色濾渣為 0.400 g。哪項是原來的固體配方？",
+      "questionTextEn": "A mixture contains water, insoluble red iron(III) oxide and one completely dissolved white salt. Evaporation of the first filtrate gives 0.220 g of potassium nitrate. The wet residue is then washed with distilled water until the washings are salt-free. Evaporating the combined washings gives another 0.080 g of potassium nitrate. The washed, dried red residue weighs 0.400 g. Which was the original solids recipe?",
+      "options": {
+        "A": "氧化鐵(III) 0.400 g，硝酸鉀 0.220 g",
+        "B": "氧化鐵(III) 0.400 g，硝酸鉀 0.300 g",
+        "C": "氧化鐵(III) 0.480 g，硝酸鉀 0.220 g",
+        "D": "氧化鐵(III) 0.320 g，硝酸鉀 0.300 g"
+      },
+      "optionsEn": {
+        "A": "Iron(III) oxide 0.400 g, potassium nitrate 0.220 g",
+        "B": "Iron(III) oxide 0.400 g, potassium nitrate 0.300 g",
+        "C": "Iron(III) oxide 0.480 g, potassium nitrate 0.220 g",
+        "D": "Iron(III) oxide 0.320 g, potassium nitrate 0.300 g"
+      },
+      "answer": "B",
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "marks": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1A-01",
+      "_verify": {
+        "exact": "氧化鐵(III) 0.400 g，硝酸鉀 0.300 g",
+        "optionValues": {
+          "A": "氧化鐵(III) 0.400 g，硝酸鉀 0.220 g",
+          "B": "氧化鐵(III) 0.400 g，硝酸鉀 0.300 g",
+          "C": "氧化鐵(III) 0.480 g，硝酸鉀 0.220 g",
+          "D": "氧化鐵(III) 0.320 g，硝酸鉀 0.300 g"
+        },
+        "correctCount": 1,
+        "note": "A 遺漏洗液的鹽；C 把洗出的鹽計入氧化物；D 從已洗淨的氧化物再扣鹽。",
+        "equations": [],
+        "reference": "2023 P1A Q1 (project blueprint)",
+        "skeleton": "區分固體與截留溶液 → 合併兩股溶質回收量",
+        "setting": "紅粉與無色濾液",
+        "skeleton-differs": "以首次濾液及洗液的兩次獨立回收重建配方。",
+        "difficultyRationale": "須判斷洗液中的鹽原來屬於哪一相，才能重建固體配方。"
+      }
+    },
+    {
+      "questionNumber": 2,
+      "part": "I",
+      "topicCode": "PE",
+      "categoryZh": "地球化學",
+      "categoryEn": "Planet Earth",
+      "questionTextZh": "一座鍋爐改用含硫量較低的燃料，耗用的燃料質量、燃燒溫度和供氣量均相同。哪項最能解釋這項改動如何減少酸沉降？",
+      "questionTextEn": "A boiler switches to a fuel with less sulphur. Fuel mass consumed, flame temperature and air supply are unchanged. Which change best accounts for the reduction in acid deposition?",
+      "options": {
+        "A": "燃料中的硫減少，來自空氣的氮便不能在高溫下形成氮氧化物。",
+        "B": "燃料中的硫減少，硫被氧化為二氧化硫的百分率必定減少，即使燃料內的硫全部燃燒亦然。",
+        "C": "燃料中的硫減少，所排放的二氧化硫仍相同，但這種氣體在雨水中的溶解度降低。",
+        "D": "每次燃燒帶入的硫較少，故可經二氧化硫轉化為大氣中硫酸的硫也較少。"
+      },
+      "optionsEn": {
+        "A": "With less sulphur in the fuel, atmospheric nitrogen can no longer form nitrogen oxides at high temperature.",
+        "B": "Less fuel sulphur must lower the percentage of sulphur oxidised to sulphur dioxide, even if all fuel sulphur burns.",
+        "C": "The same amount of sulphur dioxide is emitted, but its solubility in rainwater decreases.",
+        "D": "Less sulphur enters each burn, so less is available for conversion via sulphur dioxide to atmospheric sulphuric acid."
+      },
+      "answer": "D",
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 3,
+      "difficultyScore": 3,
+      "marks": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1A-02",
+      "_verify": {
+        "exact": "每次燃燒帶入的硫較少，故可經二氧化硫轉化為大氣中硫酸的硫也較少。",
+        "optionValues": {
+          "A": "燃料中的硫減少，來自空氣的氮便不能在高溫下形成氮氧化物。",
+          "B": "燃料中的硫減少，硫被氧化為二氧化硫的百分率必定減少，即使燃料內的硫全部燃燒亦然。",
+          "C": "燃料中的硫減少，所排放的二氧化硫仍相同，但這種氣體在雨水中的溶解度降低。",
+          "D": "每次燃燒帶入的硫較少，故可經二氧化硫轉化為大氣中硫酸的硫也較少。"
+        },
+        "correctCount": 1,
+        "note": "A 氮氧化物的形成不以燃料含硫為必要條件。B 混淆轉化百分率與實際生成量。C 把排放量的改變當作氣體溶解度的改變。",
+        "equations": [
+          "S(s) + O2(g) -> SO2(g)"
+        ],
+        "reference": "2023 P1A Q2 (project blueprint)",
+        "skeleton": "追蹤硫元素由燃料經氣體至酸沉降",
+        "setting": "鍋爐燃料改配",
+        "skeleton-differs": "由改變燃料組成追蹤因果鏈。",
+        "difficultyRationale": "須把硫的排放總量與轉化率及溶解度區分。"
+      }
+    },
+    {
+      "questionNumber": 3,
+      "part": "I",
+      "topicCode": "AB",
+      "categoryZh": "酸和鹽基",
+      "categoryEn": "Acids and Bases",
+      "questionTextZh": "白色氧化物 J 與水混合後完全消失，溶液的 pH 為 13。另一白色氧化物 K 幾乎全部留在濾紙上。K 的濾液呈微鹼性，但同批水通過另一張同款濾紙亦得相同 pH。已洗淨的 K 濾渣能與稀酸生成鹽和水。哪項結論有證據支持？",
+      "questionTextEn": "White oxide J disappears in water and gives a solution of pH 13. Almost all of white oxide K remains on its filter. Its filtrate is slightly alkaline, but the same water passed through a fresh filter of the same type gives the same pH. The washed K residue reacts with dilute acid to form salt and water. Which conclusion is supported?",
+      "options": {
+        "A": "J 與水形成鹼，K 的濾渣表現鹽基性。",
+        "B": "J 與水形成鹼，K 的濾液證明 K 也形成可溶性鹼。",
+        "C": "J 溶於水，K 的空白結果證明濾渣是中性氧化物。",
+        "D": "J 與水形成鹼，K 與酸反應足以排除其兩性。"
+      },
+      "optionsEn": {
+        "A": "J forms an alkali with water. The K residue shows basic behaviour.",
+        "B": "J forms an alkali. The K filtrate proves K forms a soluble alkali too.",
+        "C": "J dissolves. The blank establishes that the K residue is a neutral oxide.",
+        "D": "J forms an alkali. Reaction with acid rules out amphoteric behaviour for K."
+      },
+      "answer": "A",
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "marks": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1A-03",
+      "_verify": {
+        "exact": "J 與水形成鹼，K 的濾渣表現鹽基性。",
+        "optionValues": {
+          "A": "J 與水形成鹼，K 的濾渣表現鹽基性。",
+          "B": "J 與水形成鹼，K 的濾液證明 K 也形成可溶性鹼。",
+          "C": "J 溶於水，K 的空白結果證明濾渣是中性氧化物。",
+          "D": "J 與水形成鹼，K 與酸反應足以排除其兩性。"
+        },
+        "correctCount": 1,
+        "note": "B 忽略空白；C 用空白判斷固體；D 未測 K 與鹼的反應。",
+        "equations": [],
+        "reference": "2023 P1A Q3 (project blueprint)",
+        "skeleton": "比較濾液及空白 → 分別判斷溶解性與濾渣的酸鹼行為",
+        "setting": "白色氧化物過濾與濾渣測試",
+        "skeleton-differs": "用對照辨別微弱訊號來源並評價獨立濾渣測試。",
+        "difficultyRationale": "須用空白排除微鹼性讀數，再限制對 K 的分類。"
+      }
+    },
+    {
+      "questionNumber": 4,
+      "part": "I",
+      "topicCode": "MET",
+      "categoryZh": "金屬",
+      "categoryEn": "Metals",
+      "questionTextZh": "試驗區原定施用 30.0 g 肥料 X，現已施用 6.00 g 純硝酸鉀，餘下的氮須由肥料 Y 提供。還需多少克 Y 才能達到原定氮量？圖中所列鹽以外的成分均不含氮。（氮的相對原子質量 = 14.0。）",
+      "questionTextEn": "A plot was allocated 30.0 g of fertiliser X. It has already received 6.00 g of pure potassium nitrate. How many grams of Y will bring it to the originally allocated nitrogen amount? The ingredients other than the salts listed in the table contain no nitrogen. (Relative atomic mass of N = 14.0.)",
+      "options": {
+        "A": "10.0 g",
+        "B": "20.0 g",
+        "C": "26.1 g",
+        "D": "52.3 g"
+      },
+      "optionsEn": {
+        "A": "10.0 g",
+        "B": "20.0 g",
+        "C": "26.1 g",
+        "D": "52.3 g"
+      },
+      "answer": "C",
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "marks": 1,
+      "hasImage": true,
+      "imageUrl": "figures/C2-P1AQ4.png",
+      "figureSpecId": "C2-P1AQ4",
+      "imageDescription": "【構圖】兩種複合肥料的成分表【與過往分別】以混合物的配方比較施肥量【標籤規範】配方、化學式、質量百分率中英並列",
+      "designId": "C2-P1A-04",
+      "_verify": {
+        "exact": "26.1 g",
+        "optionValues": {
+          "A": "10.0 g",
+          "B": "20.0 g",
+          "C": "26.1 g",
+          "D": "52.3 g"
+        },
+        "correctCount": 1,
+        "note": "A、B 混淆肥料與純鹽質量；D 漏算磷酸氫二銨每式單位的第二個氮。",
+        "equations": [],
+        "reference": "2023 P1A Q4 (project blueprint)",
+        "skeleton": "從配方還原目標鹽量 → 扣除已施純鹽 → 換算另一肥料氮量",
+        "setting": "兩款稀釋配方肥料等氮替換",
+        "skeleton-differs": "加入純鹽的已交付量，以成分收支約束肥料替換。",
+        "difficultyRationale": "須辨別純鹽和肥料的質量基準，扣除已供氮，再換算 Y。"
+      }
+    },
+    {
+      "questionNumber": 5,
+      "part": "I",
+      "topicCode": "RDX",
+      "categoryZh": "氧化還原反應、化學電池和電解",
+      "categoryEn": "Redox Reactions, Chemical Cells and Electrolysis",
+      "questionTextZh": "圖中 U 形管只有陽離子帶色。在靜止溶液中，色帶中心相對液體的遷移速率為 $v$。現以泵使溶液以 $0.200v$ 的速率沿管向 R 流動。按圖示極性通電 24.0 s，再以相同電場強度反向通電 6.00 s。泵在整段時間內保持流向及速率。忽略擴散。相對管壁，色帶中心的最終位移相當於在靜止溶液中作哪一種遷移？",
+      "questionTextEn": "Only the cations in the U-tube are coloured. Their migration speed relative to the liquid is $v$. A pump drives the liquid towards R along the tube at $0.200v$. The polarity shown is applied for 24.0 s and then reversed for 6.00 s at the same field strength. The pump runs in the same direction throughout. Neglect diffusion. Which migration in a stationary liquid would give the same final displacement relative to the tube?",
+      "options": {
+        "A": "向 L 側移動，相當於單向通電 24 s",
+        "B": "向 R 側移動，相當於單向通電 12 s",
+        "C": "向 L 側移動，相當於單向通電 12 s",
+        "D": "回到起點"
+      },
+      "optionsEn": {
+        "A": "Towards L, as for 24 s in one direction",
+        "B": "Towards R, as for 12 s in one direction",
+        "C": "Towards L, as for 12 s in one direction",
+        "D": "At its starting point"
+      },
+      "answer": "C",
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "marks": 1,
+      "hasImage": true,
+      "imageUrl": "figures/C2-P1AQ5.png",
+      "figureSpecId": "C2-P1AQ5",
+      "imageDescription": "【構圖】U 形管兩臂、中央色帶和換向開關【與過往分別】以兩段通電時間判斷淨位移【標籤規範】以 L、R 及正負號標示",
+      "designId": "C2-P1A-05",
+      "_verify": {
+        "exact": "向 L 側移動，相當於單向通電 12 s",
+        "optionValues": {
+          "A": "向 L 側移動，相當於單向通電 24 s",
+          "B": "向 R 側移動，相當於單向通電 12 s",
+          "C": "向 L 側移動，相當於單向通電 12 s",
+          "D": "回到起點"
+        },
+        "correctCount": 1,
+        "note": "A 忽略反向時間或液流；B 位移方向倒轉；D 錯當兩項位移相抵。",
+        "equations": [],
+        "reference": "2023 P1A Q5 (project blueprint)",
+        "skeleton": "相對液體計帶符號的遷移 → 疊加全程液流位移",
+        "setting": "U 形管色帶換向",
+        "skeleton-differs": "加入可獨立量度的液流，必須轉換參考系。",
+        "difficultyRationale": "電場反向時液流繼續向 R，兩項位移所用時間不同。"
+      }
+    },
+    {
+      "questionNumber": 6,
+      "part": "I",
+      "topicCode": "MET",
+      "categoryZh": "金屬",
+      "categoryEn": "Metals",
+      "questionTextZh": "一種錳的氧化物受熱，只生成 $\\mathrm{Mn_{3}O_{4}(s)}$ 和氧氣。每 3.00 mol 原氧化物中的錳原子，所得固體的質量為 229 g，放出的氧氣質量為 32.0 g。原氧化物的實驗式是什麼？（相對原子質量：Mn = 55.0，O = 16.0。）",
+      "questionTextEn": "A manganese oxide decomposes on heating to give only $\\mathrm{Mn_{3}O_{4}(s)}$ and oxygen. For every 3.00 mol of Mn atoms in the original oxide, 229 g of solid remains and 32.0 g of oxygen gas is released. What is the empirical formula of the original oxide? (Relative atomic masses: Mn = 55.0, O = 16.0.)",
+      "options": {
+        "A": "$\\mathrm{MnO}$",
+        "B": "$\\mathrm{MnO_{2}}$",
+        "C": "$\\mathrm{Mn_{2}O_{3}}$",
+        "D": "$\\mathrm{Mn_{3}O_{4}}$"
+      },
+      "optionsEn": {
+        "A": "$\\mathrm{MnO}$",
+        "B": "$\\mathrm{MnO_{2}}$",
+        "C": "$\\mathrm{Mn_{2}O_{3}}$",
+        "D": "$\\mathrm{Mn_{3}O_{4}}$"
+      },
+      "answer": "B",
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "marks": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1A-06",
+      "_verify": {
+        "exact": "$\\mathrm{MnO_{2}}$",
+        "optionValues": {
+          "A": "$\\mathrm{MnO}$",
+          "B": "$\\mathrm{MnO_{2}}$",
+          "C": "$\\mathrm{Mn_{2}O_{3}}$",
+          "D": "$\\mathrm{Mn_{3}O_{4}}$"
+        },
+        "correctCount": 1,
+        "note": "A 忽略氧存量。C 把氧分子數當氧原子數或猜中間價態。D 只抄殘渣。",
+        "equations": [
+          "3MnO2(s) -> Mn3O4(s) + O2(g)"
+        ],
+        "reference": "2023 P1A Q6 (project blueprint)",
+        "skeleton": "重建殘渣氧及氣體氧兩個庫存→化簡原子比",
+        "setting": "錳氧化物分解至另一氧化物",
+        "skeleton-differs": "殘渣本身含氧，必須把兩處的氧合計。",
+        "difficultyRationale": "分解殘餘物仍含氧，且氣體氧以雙原子形式量度。"
+      }
+    },
+    {
+      "questionNumber": 7,
+      "part": "I",
+      "topicCode": "AB",
+      "categoryZh": "酸和鹽基",
+      "categoryEn": "Acids and Bases",
+      "questionTextZh": "兩支試管分別含鋅(II)及鎂離子。逐滴加氨水均得白色沉澱，只有 T 在氨水過量時變回澄清。另取 T 的同量白色沉澱分成兩份，向一份加氨水，另一份加等體積水；只有前者澄清。該澄清液逐滴加入稀氫氯酸，在酸過量之前一度再出現白色沉澱。哪項解釋能同時說明對照及沉澱重現？",
+      "questionTextEn": "Separate tubes contain zinc(II) and magnesium ions. Both form white precipitates on adding aqueous ammonia. Only T clears in excess ammonia. In a control, separate equal portions of the white solid from T receive equal volumes of ammonia solution or water. Only the ammonia portion clears. Adding dilute hydrochloric acid dropwise to this clear solution briefly restores the precipitate before acid is in excess. Which account explains the control and reappearance?",
+      "options": {
+        "A": "鎂被還原成金屬，加酸後金屬沉澱。",
+        "B": "鋅的沉澱被稀釋，加酸後溶液重新濃縮。",
+        "C": "鎂與氨配合，加酸提高游離氨濃度。",
+        "D": "鋅與過量氨配合，加酸降低游離氨濃度。"
+      },
+      "optionsEn": {
+        "A": "Magnesium is reduced to metal, which precipitates when acid is added.",
+        "B": "Dilution dissolves the zinc precipitate and adding acid reconcentrates the solution.",
+        "C": "Magnesium forms an ammine complex and acid increases the free ammonia concentration.",
+        "D": "Zinc forms an ammine complex and acid lowers the free ammonia concentration."
+      },
+      "answer": "D",
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "marks": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1A-07",
+      "_verify": {
+        "exact": "鋅與過量氨配合，加酸降低游離氨濃度。",
+        "optionValues": {
+          "A": "鎂被還原成金屬，加酸後金屬沉澱。",
+          "B": "鋅的沉澱被稀釋，加酸後溶液重新濃縮。",
+          "C": "鎂與氨配合，加酸提高游離氨濃度。",
+          "D": "鋅與過量氨配合，加酸降低游離氨濃度。"
+        },
+        "correctCount": 1,
+        "note": "A 沒有金屬生成；B 忽略水對照；C 酸消耗游離氨。",
+        "equations": [
+          "NH3(aq) + H2O(l) <=> NH4^+(aq) + OH^-(aq)",
+          "Zn^2+(aq) + 2OH^-(aq) -> Zn(OH)2(s)",
+          "Zn(OH)2(s) + 4NH3(aq) <=> [Zn(NH3)4]^2+(aq) + 2OH^-(aq)",
+          "Mg^2+(aq) + 2OH^-(aq) -> Mg(OH)2(s)",
+          "NH3(aq) + H^+(aq) -> NH4^+(aq)"
+        ],
+        "reference": "2023 P1A Q7 (project blueprint)",
+        "skeleton": "用水對照排除稀釋 → 追蹤配體被質子化後的鋅物種",
+        "setting": "兩支同色試管追蹤沉澱再溶解",
+        "skeleton-differs": "用體積對照及部分酸化的逆向觀察評價配合模型。",
+        "difficultyRationale": "須把兩次相反的外觀變化聯繫至游離氨及可溶配離子。"
+      }
+    },
+    {
+      "questionNumber": 8,
+      "part": "I",
+      "topicCode": "EN",
+      "categoryZh": "化學反應和能量",
+      "categoryEn": "Chemical Reactions and Energy",
+      "questionTextZh": "兩個相同的袋均由 22.0 ${}^{\\circ}\\mathrm C$ 開始，同時置於較暖的恆溫室。試驗袋內的固體溶解，末溫為 16.0 ${}^{\\circ}\\mathrm C$。以惰性物料代替固體的對照袋在相同時間內升至 24.0 ${}^{\\circ}\\mathrm C$。假設兩袋的有效熱容量均為 100 J 每 K，在量度時段內各自從外界吸收相同熱量。哪項正確描述溶解過程及其後試驗袋留在室內時的熱流？",
+      "questionTextEn": "Two identical pouches start at 22.0 ${}^{\\circ}\\mathrm C$ in a warmer room. Dissolving a solid in the test pouch gives a final temperature of 16.0 ${}^{\\circ}\\mathrm C$. A matched control with inert material reaches 24.0 ${}^{\\circ}\\mathrm C$ over the same interval. Both have effective heat capacity 100 J per K and receive equal heat from outside during that interval. Which description gives the heat of dissolution for this sample and the subsequent heat flow on leaving the test pouch in the room?",
+      "options": {
+        "A": "吸收 800 J；熱流入袋內。",
+        "B": "吸收 600 J；熱流入袋內。",
+        "C": "吸收 800 J；熱流出袋外。",
+        "D": "放出 600 J；熱流出袋外。"
+      },
+      "optionsEn": {
+        "A": "Absorbs 800 J. Heat enters the pouch.",
+        "B": "Absorbs 600 J. Heat enters the pouch.",
+        "C": "Absorbs 800 J. Heat leaves the pouch.",
+        "D": "Releases 600 J. Heat leaves the pouch."
+      },
+      "answer": "A",
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "marks": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1A-08",
+      "_verify": {
+        "exact": "吸收 800 J；熱流入袋內。",
+        "optionValues": {
+          "A": "吸收 800 J；熱流入袋內。",
+          "B": "吸收 600 J；熱流入袋內。",
+          "C": "吸收 800 J；熱流出袋外。",
+          "D": "放出 600 J；熱流出袋外。"
+        },
+        "correctCount": 1,
+        "note": "B 忽略對照；C 熱流倒轉；D 能量符號及熱流均錯。",
+        "equations": [],
+        "reference": "2023 P1A Q8 (project blueprint)",
+        "skeleton": "由對照量度環境熱 → 校正顯熱差 → 判斷後續熱流",
+        "setting": "雙室即冷袋回暖",
+        "skeleton-differs": "以同時量度的對照分開外來熱與溶解熱。",
+        "difficultyRationale": "須以空白修正實測溫降，並分清反應吸熱與其後回暖。"
+      }
+    },
+    {
+      "questionNumber": 9,
+      "part": "I",
+      "topicCode": "FF",
+      "categoryZh": "化石燃料和碳化合物",
+      "categoryEn": "Fossil Fuels and Carbon Compounds",
+      "questionTextZh": "把 0.800 mol 十二烷送入裂化器，回收 0.300 mol 未反應的十二烷。每個已反應分子只生成一個乙烷分子和若干相同的開鏈單烯分子。在室溫下，收集的烯烴為液體；全部烯烴恰好消耗 1.00 mol 氫氣而完全氫化。該烯烴的分子式是甚麼？",
+      "questionTextEn": "A cracker receives 0.800 mol of dodecane, and 0.300 mol is recovered unchanged. Each molecule cracked gives one ethane molecule and an unknown number of identical open-chain monoalkenes. The collected alkene is liquid at room temperature. Complete hydrogenation of all the alkenes consumes 1.00 mol of hydrogen. What is the molecular formula of the alkene?",
+      "options": {
+        "A": "$\\mathrm{C_{5}H_{8}}$",
+        "B": "$\\mathrm{C_{5}H_{10}}$",
+        "C": "$\\mathrm{C_{5}H_{12}}$",
+        "D": "$\\mathrm{C_{10}H_{20}}$"
+      },
+      "optionsEn": {
+        "A": "$\\mathrm{C_{5}H_{8}}$",
+        "B": "$\\mathrm{C_{5}H_{10}}$",
+        "C": "$\\mathrm{C_{5}H_{12}}$",
+        "D": "$\\mathrm{C_{10}H_{20}}$"
+      },
+      "answer": "B",
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "marks": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1A-09",
+      "_verify": {
+        "exact": "$\\mathrm{C_{5}H_{10}}$",
+        "optionValues": {
+          "A": "$\\mathrm{C_{5}H_{8}}$",
+          "B": "$\\mathrm{C_{5}H_{10}}$",
+          "C": "$\\mathrm{C_{5}H_{12}}$",
+          "D": "$\\mathrm{C_{10}H_{20}}$"
+        },
+        "correctCount": 1,
+        "note": "A 氫少算兩個。C 選了烷烴。D 未平分。",
+        "equations": [
+          "C12H26(g) -> C2H6(g) + 2C5H10(g)",
+          "C5H10(l) + H2(g) -> C5H12(l)"
+        ],
+        "reference": "2023 P1A Q9 (project blueprint)",
+        "skeleton": "扣除未反應原料 → 氫氣吸收量定單烯摩爾數 → 碳收支",
+        "setting": "一條原料鏈生成兩個相同片段",
+        "skeleton-differs": "以實驗氫耗代替已知產物係數，加入回收物流。",
+        "difficultyRationale": "不能由總進料直接作原子平衡，還須以氫化數據決定產物數目。"
+      }
+    },
+    {
+      "questionNumber": 10,
+      "part": "I",
+      "topicCode": "FF",
+      "categoryZh": "化石燃料和碳化合物",
+      "categoryEn": "Fossil Fuels and Carbon Compounds",
+      "questionTextZh": "分餾塔的上部較冷。出口 M 的範圍為 180–240 ${}^{\\circ}\\mathrm C$，N 在 M 上方。餾分 J 及 K 的沸點範圍分別為 90–140 ${}^{\\circ}\\mathrm C$ 及 185–235 ${}^{\\circ}\\mathrm C$。收集後，J 在 10.0 ${}^{\\circ}\\mathrm C$ 通過流杯需 48.0 s，而 K 在 60.0 ${}^{\\circ}\\mathrm C$ 只需 30.0 s。另一次校準顯示，把 K 從 60.0 降至 10.0 攝氏度，流杯時間增至原來的兩倍。同溫下，較黏稠的樣本需時較長。哪項正確指出 J 的出口，及在 10.0 攝氏度時 K 與 J 的流杯時間比和黏度次序？",
+      "questionTextEn": "A fractionating column is cooler at the top. Outlet M operates at 180–240 ${}^{\\circ}\\mathrm C$ and N is above M. J boils over 90–140 ${}^{\\circ}\\mathrm C$ and K over 185–235 ${}^{\\circ}\\mathrm C$. After collection J takes 48.0 s to pass through a flow cup at 10.0 ${}^{\\circ}\\mathrm C$, while K takes 30.0 s at 60.0 ${}^{\\circ}\\mathrm C$. A separate calibration shows that cooling K from 60.0 to 10.0 degrees Celsius doubles its flow time. At the same temperature the more viscous sample takes longer. Which option identifies the outlet for J, the K-to-J time ratio at 10.0 degrees Celsius and the more viscous fraction?",
+      "options": {
+        "A": "M；1.25；K 較黏稠",
+        "B": "N；0.625；J 較黏稠",
+        "C": "M；0.625；J 較黏稠",
+        "D": "N；1.25；K 較黏稠"
+      },
+      "optionsEn": {
+        "A": "M; 1.25; K is more viscous",
+        "B": "N; 0.625; J is more viscous",
+        "C": "M; 0.625; J is more viscous",
+        "D": "N; 1.25; K is more viscous"
+      },
+      "answer": "D",
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "marks": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1A-10",
+      "_verify": {
+        "exact": "N；1.25；K 較黏稠",
+        "optionValues": {
+          "A": "M；1.25；K 較黏稠",
+          "B": "N；0.625；J 較黏稠",
+          "C": "M；0.625；J 較黏稠",
+          "D": "N；1.25；K 較黏稠"
+        },
+        "correctCount": 1,
+        "note": "A 配錯出口；B 未校正 K 的溫度；C 兩項皆錯。",
+        "equations": [],
+        "reference": "2023 P1A Q10 (project blueprint)",
+        "skeleton": "沸點配對出口 → 辨認流杯比較的混雜因素 → 作同溫預測",
+        "setting": "溫度計失靈後復原餾分標籤",
+        "skeleton-differs": "用獨立而未控制溫度的測試檢驗分餾判斷。",
+        "difficultyRationale": "須按獨立校準換算 K 的同溫流杯時間，才能比較看似倒置的黏度次序。"
+      }
+    },
+    {
+      "questionNumber": 11,
+      "part": "I",
+      "topicCode": "RDX",
+      "categoryZh": "氧化還原反應、化學電池和電解",
+      "categoryEn": "Redox Reactions, Chemical Cells and Electrolysis",
+      "questionTextZh": "表中各次連接均使用同一檢流計。校準時電子由鋅流向銅。另有金屬 T。將 T 放入 J 的鹽溶液可見 J 析出；把 T 與 K 以金屬線相連並浸在同一電解質中，只有 K 失去質量。各測試的條件可比較，金屬均無鈍化。四種金屬的活性遞減次序為何？",
+      "questionTextEn": "The connections in the table use the same galvanometer. Electrons flow from zinc to copper in calibration. A fourth metal T deposits J from a solution of a salt of J. When T and K are wired together in the same electrolyte, only K loses mass. Conditions are comparable and none of the metals is passivated. Rank the four metals in decreasing reactivity.",
+      "options": {
+        "A": "K > T > J > M",
+        "B": "T > K > J > M",
+        "C": "K > J > T > M",
+        "D": "M > J > T > K"
+      },
+      "optionsEn": {
+        "A": "K > T > J > M",
+        "B": "T > K > J > M",
+        "C": "K > J > T > M",
+        "D": "M > J > T > K"
+      },
+      "answer": "A",
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "marks": 1,
+      "hasImage": true,
+      "imageUrl": "figures/C2-P1AQ11.png",
+      "figureSpecId": "C2-P1AQ11",
+      "imageDescription": "【構圖】三次接線的檢流計記錄表【與過往分別】以一次校準及兩個相反讀數重建次序【標籤規範】接線位置、讀數中英並列",
+      "designId": "C2-P1A-11",
+      "_verify": {
+        "exact": "K > T > J > M",
+        "optionValues": {
+          "A": "K > T > J > M",
+          "B": "T > K > J > M",
+          "C": "K > J > T > M",
+          "D": "M > J > T > K"
+        },
+        "correctCount": 1,
+        "note": "B 把失重者當成受保護金屬；C 倒置置換關係；D 把校準方向反轉。",
+        "equations": [],
+        "reference": "2023 P1A Q11 (project blueprint)",
+        "skeleton": "校準後排序三金屬 → 合併置換和失重證據以插入第四種",
+        "setting": "先校準檢流計再比較未知金屬",
+        "skeleton-differs": "把置換觀察及接觸後失重與原電流讀數交叉核對。",
+        "difficultyRationale": "在偏轉讀數所得的次序中，要用兩個獨立的界限定位 T。"
+      }
+    },
+    {
+      "questionNumber": 12,
+      "part": "I",
+      "topicCode": "EN",
+      "categoryZh": "化學反應和能量",
+      "categoryEn": "Chemical Reactions and Energy",
+      "questionTextZh": "同溫的兩種溶液在隔熱杯內混合。30.0 $\\text{cm}^3$ 1.00 M 硝酸與 20.0 $\\text{cm}^3$ 1.00 M 氫氧化鉀混合時，溫升為 T。另一實驗用相同兩種溶液，總體積仍為 50.0 $\\text{cm}^3$，但混合後呈鹼性，溫升為 0.750T。第二次所用鹼液的體積是多少？假設體積可相加，密度、比熱容和每摩爾中和焓不變，忽略其他熱效應。",
+      "questionTextEn": "Mix 30.0 $\\text{cm}^3$ of 1.00 M nitric acid with 20.0 $\\text{cm}^3$ of 1.00 M potassium hydroxide in an insulated cup at a common initial temperature. The temperature rises by T. A second run uses the same solutions and the same total volume of 50.0 $\\text{cm}^3$. The final mixture is alkaline and the rise is 0.750T. What volume of alkali was used in run 2? Assume additive volumes, constant density, specific heat capacity and molar enthalpy of neutralisation, and no other heat effects.",
+      "options": {
+        "A": "15.0 $\\text{cm}^3$",
+        "B": "25.0 $\\text{cm}^3$",
+        "C": "35.0 $\\text{cm}^3$",
+        "D": "37.5 $\\text{cm}^3$"
+      },
+      "optionsEn": {
+        "A": "15.0 $\\text{cm}^3$",
+        "B": "25.0 $\\text{cm}^3$",
+        "C": "35.0 $\\text{cm}^3$",
+        "D": "37.5 $\\text{cm}^3$"
+      },
+      "answer": "C",
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 5,
+      "difficultyScore": 5,
+      "marks": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1A-12",
+      "_verify": {
+        "exact": "35.0 $\\text{cm}^3$",
+        "optionValues": {
+          "A": "15.0 $\\text{cm}^3$",
+          "B": "25.0 $\\text{cm}^3$",
+          "C": "35.0 $\\text{cm}^3$",
+          "D": "37.5 $\\text{cm}^3$"
+        },
+        "correctCount": 1,
+        "note": "A 報酸體積。B 誤設恰好中和。D 將溫升比率乘以總體積。",
+        "equations": [
+          "H^+(aq) + OH^-(aq) -> H2O(l)"
+        ],
+        "reference": "2023 P1A Q12 (project blueprint)",
+        "skeleton": "固定熱容量→反推成水量→由終點選限量者→取體積補數",
+        "setting": "由鹼性終點和溫升反推配液",
+        "skeleton-differs": "反求未知配方，須用終點排除另一個同溫升解。",
+        "difficultyRationale": "同一溫升有兩個對稱配方，須按終點性質排除一個。"
+      }
+    },
+    {
+      "questionNumber": 13,
+      "part": "I",
+      "topicCode": "RDX",
+      "categoryZh": "氧化還原反應、化學電池和電解",
+      "categoryEn": "Redox Reactions, Chemical Cells and Electrolysis",
+      "questionTextZh": "以硫酸銅(II)溶液鍍銅，陰極增重 0.635 g。陽極由兩塊並聯的電極片組成，一塊是銅，另一塊是鉑。銅片只溶解，失重 0.254 g。鉑片只放出氧氣。哪一行正確列出溶液中銅(II)離子質量的淨變化，以及流經鉑片的電量佔總電量的百分率？",
+      "questionTextEn": "In copper plating from copper(II) sulphate solution the cathode gains 0.635 g. Two plates connected in parallel serve as the anode. The copper plate only dissolves and loses 0.254 g. The platinum plate only evolves oxygen. Which row gives the net change in mass of copper(II) ions in solution and the percentage of total charge passing through platinum?",
+      "options": {
+        "A": "−0.635 g ｜ 100%",
+        "B": "−0.381 g ｜ 60.0%",
+        "C": "−0.381 g ｜ 40.0%",
+        "D": "+0.381 g ｜ 60.0%"
+      },
+      "optionsEn": {
+        "A": "−0.635 g ｜ 100%",
+        "B": "−0.381 g ｜ 60.0%",
+        "C": "−0.381 g ｜ 40.0%",
+        "D": "+0.381 g ｜ 60.0%"
+      },
+      "answer": "B",
+      "section": "A",
+      "mcType": "combination",
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "marks": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1A-13",
+      "_verify": {
+        "exact": "−0.381 g ｜ 60.0%",
+        "optionValues": {
+          "A": "−0.635 g ｜ 100%",
+          "B": "−0.381 g ｜ 60.0%",
+          "C": "−0.381 g ｜ 40.0%",
+          "D": "+0.381 g ｜ 60.0%"
+        },
+        "correctCount": 1,
+        "note": "A 忽略銅陽極。C 報銅片的電量。D 顛倒收支符號。",
+        "equations": [
+          "Cu^2+(aq) + 2e^- -> Cu(s)",
+          "Cu(s) -> Cu^2+(aq) + 2e^-",
+          "2H2O(l) -> O2(g) + 4H^+(aq) + 4e^-"
+        ],
+        "reference": "2023 P1A Q13 (project blueprint)",
+        "skeleton": "銅收支→以相同電子當量分配電量→取補數",
+        "setting": "並聯陽極分擔電流",
+        "skeleton-differs": "兩種陽極同時運作，從質量收支反推電量分配。",
+        "difficultyRationale": "混合陽極帶來獨立的電量守恆和溶液銅質量守恆。"
+      },
+      "optionTable": {
+        "headersZh": [
+          "溶液中銅(II)離子質量的淨變化",
+          "鉑片的電量百分率"
+        ],
+        "headersEn": [
+          "Net change in mass of copper(II) ions",
+          "Percentage of charge through platinum"
+        ],
+        "rowsZh": {
+          "A": [
+            "−0.635 g",
+            "100%"
+          ],
+          "B": [
+            "−0.381 g",
+            "60.0%"
+          ],
+          "C": [
+            "−0.381 g",
+            "40.0%"
+          ],
+          "D": [
+            "+0.381 g",
+            "60.0%"
+          ]
+        },
+        "rowsEn": {
+          "A": [
+            "−0.635 g",
+            "100%"
+          ],
+          "B": [
+            "−0.381 g",
+            "60.0%"
+          ],
+          "C": [
+            "−0.381 g",
+            "40.0%"
+          ],
+          "D": [
+            "+0.381 g",
+            "60.0%"
+          ]
+        }
+      }
+    },
+    {
+      "questionNumber": 14,
+      "part": "I",
+      "topicCode": "MET",
+      "categoryZh": "金屬",
+      "categoryEn": "Metals",
+      "questionTextZh": "一包 2.50 g 的顆粒只含鋅及 0.550 g 不與酸反應的砂。為配製處理液，把 50.0 $\\mathrm{cm^3}$ 的 1.00 M 氫氯酸與 20.0 $\\mathrm{cm^3}$ 的 0.500 M 氫氧化鈉混合；把整份處理液倒入顆粒。反應完畢後過濾並乾燥所有固體。固體總質量是多少？（鋅的相對原子質量 = 65.4。）",
+      "questionTextEn": "A 2.50 g packet contains zinc and 0.550 g of acid-inert sand only. A treatment solution is prepared by mixing 50.0 $\\mathrm{cm^3}$ of 1.00 M hydrochloric acid with 20.0 $\\mathrm{cm^3}$ of 0.500 M sodium hydroxide. The entire solution is added to the granules. After reaction all solids are filtered and dried. What is their total mass? (Relative atomic mass of Zn = 65.4.)",
+      "options": {
+        "A": "0.550 g",
+        "B": "0.642 g",
+        "C": "1.19 g",
+        "D": "1.31 g"
+      },
+      "optionsEn": {
+        "A": "0.550 g",
+        "B": "0.642 g",
+        "C": "1.19 g",
+        "D": "1.31 g"
+      },
+      "answer": "C",
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "marks": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1A-14",
+      "_verify": {
+        "exact": "1.19 g",
+        "optionValues": {
+          "A": "0.550 g",
+          "B": "0.642 g",
+          "C": "1.19 g",
+          "D": "1.31 g"
+        },
+        "correctCount": 1,
+        "note": "A 假定鋅用完。B 只計未反應鋅。D 報已反應鋅。",
+        "equations": [
+          "Zn(s) + 2HCl(aq) -> ZnCl2(aq) + H2(g)",
+          "HCl(aq) + NaOH(aq) -> NaCl(aq) + H2O(l)"
+        ],
+        "reference": "2023 P1A Q14 (project blueprint)",
+        "skeleton": "中和收支 → 判斷餘酸及鋅誰過量 → 回算乾渣",
+        "setting": "含砂鋅粒的乾濾渣",
+        "skeleton-differs": "引入前段中和，再處理固體總質量。",
+        "difficultyRationale": "鋅接觸的是預先中和過的混合液，且乾渣含兩種成分。"
+      }
+    },
+    {
+      "questionNumber": 15,
+      "part": "I",
+      "topicCode": "MW2",
+      "categoryZh": "微觀世界 II",
+      "categoryEn": "Microscopic World II",
+      "questionTextZh": "一個剛性密閉容器載有氖和氪。冷卻前兩者均為氣體。冷卻後觀察到只有氪凝結，此時總壓強為原來的 0.600 倍，絕對溫度為原來的 0.800 倍。氣相可視為理想氣體，液體體積可忽略。原有氣體原子中有多少百分比凝結？哪項亦能解釋氪較先凝結？",
+      "questionTextEn": "Neon and krypton are gases in a sealed rigid vessel. On cooling, only krypton condenses. The final total pressure and absolute temperature are 0.600 and 0.800 times their initial values, respectively. Treat the gas as ideal and neglect liquid volume. What percentage of the original gas atoms condensed, and why does krypton condense first?",
+      "options": {
+        "A": "25.0%；氪的電子雲較易變形。",
+        "B": "25.0%；氪的電子雲較難變形。",
+        "C": "40.0%；氪的電子雲較易變形。",
+        "D": "40.0%；氪的電子雲較難變形。"
+      },
+      "optionsEn": {
+        "A": "25.0%. Krypton has the more deformable electron cloud.",
+        "B": "25.0%. Krypton has the less deformable electron cloud.",
+        "C": "40.0%. Krypton has the more deformable electron cloud.",
+        "D": "40.0%. Krypton has the less deformable electron cloud."
+      },
+      "answer": "A",
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "marks": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1A-15",
+      "_verify": {
+        "exact": "25.0%；氪的電子雲較易變形。",
+        "optionValues": {
+          "A": "25.0%；氪的電子雲較易變形。",
+          "B": "25.0%；氪的電子雲較難變形。",
+          "C": "40.0%；氪的電子雲較易變形。",
+          "D": "40.0%；氪的電子雲較難變形。"
+        },
+        "correctCount": 1,
+        "note": "B 極化能力倒轉；C 把壓降全歸於凝結；D 兩者皆錯。",
+        "equations": [],
+        "reference": "2023 P1A Q15 (project blueprint)",
+        "skeleton": "以絕對溫度校正壓降 → 求凝結比例 → 聯繫原子間引力",
+        "setting": "冷卻貴氣體混合物",
+        "skeleton-differs": "用剛性容器的壓溫讀數判斷相變，再連結極化能力。",
+        "difficultyRationale": "須從降溫及凝結共同造成的壓降分辨氣相原子數的變化。"
+      }
+    },
+    {
+      "questionNumber": 16,
+      "part": "I",
+      "topicCode": "RDX",
+      "categoryZh": "氧化還原反應、化學電池和電解",
+      "categoryEn": "Redox Reactions, Chemical Cells and Electrolysis",
+      "questionTextZh": "1.50 mol 金屬離子中的金屬原先全為 +4 氧化態。反應後，按金屬原子數計，三分之二呈 +3，其餘呈 +2。另一反應物只由鐵(II)變為鐵(III)。原來的 +4 離子有甚麼作用？反應需要多少摩爾鐵(II)離子？",
+      "questionTextEn": "A 1.50 mol sample of metal ions initially contains the metal entirely in oxidation state +4. After reaction two thirds of the metal atoms are in state +3 and the rest in state +2. The other reactant changes only from iron(II) to iron(III). What role does the original +4 ion play, and how much iron(II) is required?",
+      "options": {
+        "A": "還原劑；1 mol",
+        "B": "氧化劑；1 mol",
+        "C": "還原劑；2 mol",
+        "D": "氧化劑；2 mol"
+      },
+      "optionsEn": {
+        "A": "Reducing agent; 1 mol",
+        "B": "Oxidising agent; 1 mol",
+        "C": "Reducing agent; 2 mol",
+        "D": "Oxidising agent; 2 mol"
+      },
+      "answer": "D",
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "marks": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1A-16",
+      "_verify": {
+        "exact": "氧化劑；2 mol",
+        "optionValues": {
+          "A": "還原劑；1 mol",
+          "B": "氧化劑；1 mol",
+          "C": "還原劑；2 mol",
+          "D": "氧化劑；2 mol"
+        },
+        "correctCount": 1,
+        "note": "A 角色和數量皆錯。B 忽略兩電子改變。C 把受電子者當還原劑。",
+        "equations": [
+          "Fe^2+(aq) -> Fe^3+(aq) + e^-"
+        ],
+        "reference": "2023 P1A Q16 (project blueprint)",
+        "skeleton": "按末態分流 → 加權電子收支 → 指認氧化劑及鐵的量",
+        "setting": "由兩個價態轉變核對電子帳",
+        "skeleton-differs": "以混合末態而非單一半反應決定鐵的化學計量。",
+        "difficultyRationale": "須按兩種末態計電子量，不能假定所有離子有同一氧化數變化。"
+      }
+    },
+    {
+      "questionNumber": 17,
+      "part": "I",
+      "topicCode": "MW2",
+      "categoryZh": "微觀世界 II",
+      "categoryEn": "Microscopic World II",
+      "questionTextZh": "在 0 ${}^\\circ\\text{C}$ 和相同壓強下，一個可移動的活塞壓在冰和水上。部分普通冰熔化，沒有物質逸出。冰和水的密度分別為 0.917 和 1.00 $\\text{g cm}^{-3}$，活塞面積為 10.0 $\\text{cm}^2$。哪些陳述正確？\n(1) 每熔化 9.17 g 冰，活塞下降約 0.830 mm，這與部分開放的分子排列消失相符。\n(2) 活塞的移動證明部分水分子內的 O–H 鍵已斷裂。\n(3) 液態部分仍可有氫鍵，且其中的氫鍵可持續重組。",
+      "questionTextEn": "A freely moving piston rests on ice and water at 0 ${}^\\circ\\text{C}$ and constant pressure. Some ordinary ice melts and no matter escapes. Ice and water have densities of 0.917 and 1.00 $\\text{g cm}^{-3}$ respectively, and the piston area is 10.0 $\\text{cm}^2$. Which statements are correct?\n(1) For each 9.17 g of ice melted, the piston falls about 0.830 mm, consistent with the loss of some open packing.\n(2) Piston motion proves that some O–H bonds within water molecules have broken.\n(3) Hydrogen bonds can persist and continually rearrange in the liquid.",
+      "options": {
+        "A": "只有 (1)",
+        "B": "只有 (2)",
+        "C": "只有 (1) 和 (3)",
+        "D": "(1)、(2) 和 (3)"
+      },
+      "optionsEn": {
+        "A": "(1) only",
+        "B": "(2) only",
+        "C": "(1) and (3) only",
+        "D": "(1), (2) and (3)"
+      },
+      "answer": "C",
+      "section": "A",
+      "mcType": "statements",
+      "difficultyGrade": 5,
+      "difficultyScore": 5,
+      "marks": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1A-17",
+      "_verify": {
+        "exact": "只有 (1) 和 (3)",
+        "optionValues": {
+          "A": "只有 (1)",
+          "B": "只有 (2)",
+          "C": "只有 (1) 和 (3)",
+          "D": "(1)、(2) 和 (3)"
+        },
+        "correctCount": 1,
+        "note": "A 遺漏液態氫鍵。B 混淆分子內外。D 多選 (2)。",
+        "equations": [],
+        "reference": "2023 P1A Q17 (project blueprint)",
+        "skeleton": "約束質量與壓強→預測活塞位移→分辨兩層鍵合",
+        "setting": "活塞記錄冰水相界移動",
+        "skeleton-differs": "以宏觀機械讀數判斷哪些分子層面的推論成立。",
+        "difficultyRationale": "密度及面積決定毫米級位移，還須區分分子內鍵及氫鍵網絡。"
+      }
+    },
+    {
+      "questionNumber": 18,
+      "part": "I",
+      "topicCode": "MW1",
+      "categoryZh": "微觀世界 I",
+      "categoryEn": "Microscopic World I",
+      "questionTextZh": "根據圖中的紀錄，哪些陳述正確？\n(1) 樣本 U 的導電結果符合離子固體的特徵。\n(2) 在 100 ${}^{\\circ}\\mathrm C$ 把乾燥的 U、V 混合，兩電極均只接觸連續的 V 相。若不導電，便可排除 U 是離子固體。\n(3) U 在固態下無法導電，顯示固態 U 不含帶電粒子。",
+      "questionTextEn": "Using the records shown, which statements are correct?\n(1) The conductivity results for U are consistent with an ionic solid.\n(2) Dry U and V are mixed at 100 ${}^{\\circ}\\mathrm C$. Both electrodes contact only the continuous V phase. Failure to conduct would rule out U being an ionic solid.\n(3) The absence of conduction in solid U shows that it contains no charged particles.",
+      "options": {
+        "A": "只有 (1)",
+        "B": "只有 (2)",
+        "C": "只有 (1) 和 (3)",
+        "D": "(1)、(2) 和 (3)"
+      },
+      "optionsEn": {
+        "A": "(1) only",
+        "B": "(2) only",
+        "C": "(1) and (3) only",
+        "D": "(1), (2) and (3)"
+      },
+      "answer": "A",
+      "section": "A",
+      "mcType": "statements",
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "marks": 1,
+      "hasImage": true,
+      "imageUrl": "figures/C2-P1AQ18.png",
+      "figureSpecId": "C2-P1AQ18",
+      "imageDescription": "【構圖】兩樣本的物性表【與過往分別】加入熔融及固態導電結果【標籤規範】單位及物態中英並列",
+      "designId": "C2-P1A-18",
+      "_verify": {
+        "exact": "只有 (1)",
+        "optionValues": {
+          "A": "只有 (1)",
+          "B": "只有 (2)",
+          "C": "只有 (1) 和 (3)",
+          "D": "(1)、(2) 和 (3)"
+        },
+        "correctCount": 1,
+        "note": "B 把 V 的讀數歸於 U；C 把固定離子當作沒有離子；D 兼有兩項錯誤。",
+        "equations": [],
+        "reference": "2023 P1A Q18 (project blueprint)",
+        "skeleton": "由熔點定位兩相 → 追蹤連續導電路徑 → 評估陰性證據",
+        "setting": "物性卡辨別證據的充分性",
+        "skeleton-differs": "用混合樣本和電極接觸位置限定可作的結論。",
+        "difficultyRationale": "須從兩個熔點決定實際被電極測試的是哪一相。"
+      }
+    },
+    {
+      "questionNumber": 19,
+      "part": "I",
+      "topicCode": "FF",
+      "categoryZh": "化石燃料和碳化合物",
+      "categoryEn": "Fossil Fuels and Carbon Compounds",
+      "questionTextZh": "展板列出三種相連的直鏈烯烴，各成員的雙鍵均位於碳鏈末端，第一種是丁-1-烯。哪些文字可用於展板？（相對原子質量：H = 1.0，C = 12.0。）\n(1) 每個分子均有一個碳碳雙鍵。\n(2) 相鄰兩個成員的分子式相差一個 $\\mathrm{CH_{2}}$。\n(3) 在相同條件下，以等質量的第一及第三種烯烴分別完全氫化，第一種消耗的氫氣體積為第三種的 1.50 倍。",
+      "questionTextEn": "A display shows three consecutive straight-chain alk-1-enes starting with but-1-ene. Which captions apply? (Relative atomic masses: H = 1.0, C = 12.0.)\n(1) Each molecule has one carbon–carbon double bond.\n(2) The molecular formulae of adjacent members differ by $\\mathrm{CH_{2}}$.\n(3) On complete hydrogenation of equal masses of the first and third members, the first consumes 1.50 times the hydrogen volume used by the third at the same conditions.",
+      "options": {
+        "A": "只有 (1) 和 (2)",
+        "B": "只有 (1) 和 (3)",
+        "C": "只有 (2) 和 (3)",
+        "D": "(1)、(2) 和 (3)"
+      },
+      "optionsEn": {
+        "A": "(1) and (2) only",
+        "B": "(1) and (3) only",
+        "C": "(2) and (3) only",
+        "D": "(1), (2) and (3)"
+      },
+      "answer": "D",
+      "section": "A",
+      "mcType": "statements",
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "marks": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1A-19",
+      "_verify": {
+        "exact": "(1)、(2) 和 (3)",
+        "optionValues": {
+          "A": "只有 (1) 和 (2)",
+          "B": "只有 (1) 和 (3)",
+          "C": "只有 (2) 和 (3)",
+          "D": "(1)、(2) 和 (3)"
+        },
+        "correctCount": 1,
+        "note": "A 漏算等質量氫耗；B 否定相鄰組成差；C 忽略共同雙鍵。",
+        "equations": [
+          "C4H8(g) + H2(g) -> C4H10(g)",
+          "C6H12(l) + H2(g) -> C6H14(l)"
+        ],
+        "reference": "2023 P1A Q19 (project blueprint)",
+        "skeleton": "由同系關係定首末分子式 → 以等質量基準比較氫耗",
+        "setting": "由丁-1-烯延展展板序列",
+        "skeleton-differs": "用定質量氫化數據檢驗同系物標籤。",
+        "difficultyRationale": "須把每分子一個雙鍵換成每克的氫耗，並辨別比值方向。"
+      }
+    },
+    {
+      "questionNumber": 20,
+      "part": "I",
+      "topicCode": "EN",
+      "categoryZh": "化學反應和能量",
+      "categoryEn": "Chemical Reactions and Energy",
+      "questionTextZh": "某資料卡記錄「2 mol 菱形硫與氧氣完全反應，生成 2 mol 二氧化硫氣體，放熱 q kJ」。反應物和生成物均在 298 K 及標準壓強下。哪些陳述正確？\n(1) 二氧化硫氣體的標準生成焓是 −q kJ 每摩爾。\n(2) 若燃燒時有少量三氧化硫生成，該次量熱所得的總熱量不能直接全部歸於二氧化硫的生成。\n(3) 改以相同摩爾數的單斜硫代替菱形硫，所得的反應焓變必然相同。",
+      "questionTextEn": "A card records that 2 mol of rhombic sulphur react fully with oxygen to form 2 mol of sulphur dioxide gas, releasing q kJ. All reactants and products are at 298 K and standard pressure. Which statements are correct?\n(1) The standard enthalpy of formation of sulphur dioxide gas is −q kJ per mole.\n(2) If a little sulphur trioxide also forms during a calorimetric run, its total heat cannot be directly attributed to sulphur dioxide formation alone.\n(3) Replacing rhombic sulphur with the same amount of monoclinic sulphur must give the same reaction enthalpy.",
+      "options": {
+        "A": "只有 (1)",
+        "B": "只有 (2)",
+        "C": "只有 (1) 和 (3)",
+        "D": "(1)、(2) 和 (3)"
+      },
+      "optionsEn": {
+        "A": "(1) only",
+        "B": "(2) only",
+        "C": "(1) and (3) only",
+        "D": "(1), (2) and (3)"
+      },
+      "answer": "B",
+      "section": "A",
+      "mcType": "statements",
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "marks": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1A-20",
+      "_verify": {
+        "exact": "只有 (2)",
+        "optionValues": {
+          "A": "只有 (1)",
+          "B": "只有 (2)",
+          "C": "只有 (1) 和 (3)",
+          "D": "(1)、(2) 和 (3)"
+        },
+        "correctCount": 1,
+        "note": "A 遺漏每摩爾換算。C 另把同素異形體視為等焓。D 接受錯誤歸一化與標準態。",
+        "equations": [
+          "S(s) + O2(g) -> SO2(g)",
+          "2SO2(g) + O2(g) -> 2SO3(g)"
+        ],
+        "reference": "2023 P1A Q20 (project blueprint)",
+        "skeleton": "按生成量正規化→檢查副反應→檢查元素標準態",
+        "setting": "硫燃燒量熱資料卡",
+        "skeleton-differs": "以一張實驗資料卡判斷能否提取標準生成焓。",
+        "difficultyRationale": "每摩爾基準、副反應與元素標準態均會改變對量熱值的詮釋。"
+      }
+    },
+    {
+      "questionNumber": 21,
+      "part": "I",
+      "topicCode": "MET",
+      "categoryZh": "金屬",
+      "categoryEn": "Metals",
+      "questionTextZh": "圖中兩段地下鋼管 J、K 之間有絕緣接頭。兩段均接觸同一片潮濕泥土。埋在泥土中的鋅塊只以導線連接 J，沒有其他金屬通路。哪些陳述正確？\n(1) 鋅可向 J 供應電子。\n(2) 單靠潮濕泥土，電子便可從 J 經泥土流入 K，使 K 得到同樣保護。\n(3) 把金屬跨接線連接 J 和 K 後，保護兩段鋼管所需的總電流若增至原來的 1.50 倍，相同鋅塊的剩餘使用時間便為原來的三分之二。假設鋅只因供應保護電流而消耗，電流在每種接法下均穩定。",
+      "questionTextEn": "An insulating joint separates buried steel pipe sections J and K in the same moist soil. A buried zinc block is wired only to J. There is no other metallic path. Which statements are correct?\n(1) Zinc can supply electrons to J.\n(2) Moist soil alone carries electrons from J through the soil into K, giving K the same protection.\n(3) After J and K are bonded by a metal wire, suppose the total protective current rises to 1.50 times its former value. The remaining life of the same zinc block is then two thirds of what it would have been. Zinc is consumed only in supplying this current, which is steady in each configuration.",
+      "options": {
+        "A": "只有 (1)",
+        "B": "只有 (2)",
+        "C": "只有 (1) 和 (3)",
+        "D": "(1)、(2) 和 (3)"
+      },
+      "optionsEn": {
+        "A": "(1) only",
+        "B": "(2) only",
+        "C": "(1) and (3) only",
+        "D": "(1), (2) and (3)"
+      },
+      "answer": "C",
+      "section": "A",
+      "mcType": "statements",
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "marks": 1,
+      "hasImage": true,
+      "imageUrl": "figures/C2-P1AQ21.png",
+      "figureSpecId": "C2-P1AQ21",
+      "imageDescription": "【構圖】地下鋼管被絕緣接頭分開的接線圖【與過往分別】比較橋接前後兩段的保護【標籤規範】接頭與泥土中英並列",
+      "designId": "C2-P1A-21",
+      "_verify": {
+        "exact": "只有 (1) 和 (3)",
+        "optionValues": {
+          "A": "只有 (1)",
+          "B": "只有 (2)",
+          "C": "只有 (1) 和 (3)",
+          "D": "(1)、(2) 和 (3)"
+        },
+        "correctCount": 1,
+        "note": "A 忽略電荷容量與壽命關係；B 把泥土當電子通路；D 多選 (2)。",
+        "equations": [
+          "Zn(s) -> Zn^2+(aq) + 2e^-"
+        ],
+        "reference": "2023 P1A Q21 (project blueprint)",
+        "skeleton": "辨認電子與離子通路 → 由固定鋅量換算跨接後壽命",
+        "setting": "地下分段鋼管絕緣接頭",
+        "skeleton-differs": "把跨接造成的供電範圍改變轉為鋅塊壽命問題。",
+        "difficultyRationale": "須把兩段鋼管的總電流與同一鋅塊可供的總電量聯繫起來。",
+        "referenceStatus": "OCR uncertain in supplied blueprint. Original missing details were not reconstructed."
+      }
+    },
+    {
+      "questionNumber": 22,
+      "part": "I",
+      "topicCode": "AB",
+      "categoryZh": "酸和鹽基",
+      "categoryEn": "Acids and Bases",
+      "questionTextZh": "等體積的稀硝酸 N 和稀硫酸 S 完全中和所需的氫氧化鉀摩爾數相同。各加一片相同且過量的碳酸鋇固體。觀察到 S 中固體表面形成緻密的白色層，仍有酸時冒泡已幾乎停止。哪些陳述正確？\n(1) N 的酸分子摩爾數是 S 的兩倍（按配製時的化學式計）。\n(2) 若兩份酸均完全用於與碳酸鹽反應，理論上產生的二氧化碳摩爾數相同。\n(3) 白色層妨礙接觸可解釋 S 在相同時間內收集到較少氣體。",
+      "questionTextEn": "Equal volumes of dilute nitric acid N and dilute sulphuric acid S need equal amounts of potassium hydroxide for complete neutralisation. An identical excess piece of solid barium carbonate is added to each. In S a dense white layer forms on the solid and bubbling nearly stops while acid remains. Which statements are correct?\n(1) N contains twice as many moles of acid as S, based on their formulae as prepared.\n(2) If all acid equivalents react with carbonate, the theoretical amounts of carbon dioxide are equal.\n(3) Restricted contact caused by the white layer can explain a smaller gas collection from S over equal time.",
+      "options": {
+        "A": "只有 (1) 和 (2)",
+        "B": "只有 (2) 和 (3)",
+        "C": "只有 (1) 和 (3)",
+        "D": "(1)、(2) 和 (3)"
+      },
+      "optionsEn": {
+        "A": "(1) and (2) only",
+        "B": "(2) and (3) only",
+        "C": "(1) and (3) only",
+        "D": "(1), (2) and (3)"
+      },
+      "answer": "D",
+      "section": "A",
+      "mcType": "statements",
+      "difficultyGrade": 5,
+      "difficultyScore": 5,
+      "marks": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1A-22",
+      "_verify": {
+        "exact": "(1)、(2) 和 (3)",
+        "optionValues": {
+          "A": "只有 (1) 和 (2)",
+          "B": "只有 (2) 和 (3)",
+          "C": "只有 (1) 和 (3)",
+          "D": "(1)、(2) 和 (3)"
+        },
+        "correctCount": 1,
+        "note": "A 忽略表面覆層。B 忽略二元酸與一元酸的摩爾比例。C 漏選相同理論產量。",
+        "equations": [
+          "BaCO3(s) + H2SO4(aq) -> BaSO4(s) + CO2(g) + H2O(l)",
+          "BaCO3(s) + 2HNO3(aq) -> Ba(NO3)2(aq) + CO2(g) + H2O(l)"
+        ],
+        "reference": "2023 P1A Q22 (project blueprint)",
+        "skeleton": "由滴定重建酸當量→區分理論產量與受阻觀察",
+        "setting": "用滴定等效資料預測碳酸鋇片放氣",
+        "skeleton-differs": "酸配方未知，須由另一項量度推定並區分時間效應。",
+        "difficultyRationale": "滴定數據、二元酸與覆層使理論氣量、實收氣量分屬不同推論。"
+      }
+    },
+    {
+      "questionNumber": 23,
+      "part": "I",
+      "topicCode": "ORG",
+      "categoryZh": "碳化合物的化學",
+      "categoryEn": "Chemistry of Carbon Compounds",
+      "questionTextZh": "乙醇發酵液接觸空氣後，部分乙醇可被醋酸菌轉化為乙酸。實驗室有三張標籤，分別寫有乙酸、乙醇和丙酸。實驗員希望辨認只含其中一種有機溶質的稀水溶液。哪些陳述正確？\n(1) 令藍色石蕊變紅足以唯一辨認乙酸。\n(2) 等質量的純乙酸及純丙酸分別與過量碳酸氫鈉完全反應；在相同條件下，乙酸所得的二氧化碳體積較大。\n(3) 乙酸和乙醇均有兩個碳原子，所以它們使藍色石蕊產生相同變化。",
+      "questionTextEn": "Acetic acid bacteria can turn some ethanol in a fermented liquid into ethanoic acid on exposure to air. Three laboratory labels read ethanoic acid, ethanol and propanoic acid. A technician wants to identify a dilute aqueous sample containing just one of these organic solutes. Which statements are correct?\n(1) Turning blue litmus red uniquely identifies ethanoic acid.\n(2) Equal masses of pure ethanoic and propanoic acids react separately to completion with excess sodium hydrogencarbonate. Ethanoic acid gives the larger volume of carbon dioxide at the same conditions.\n(3) Ethanoic acid and ethanol both have two carbon atoms, so they produce the same change in blue litmus.",
+      "options": {
+        "A": "只有 (1) 和 (2)",
+        "B": "只有 (2)",
+        "C": "只有 (1) 和 (3)",
+        "D": "只有 (2) 和 (3)"
+      },
+      "optionsEn": {
+        "A": "(1) and (2) only",
+        "B": "(2) only",
+        "C": "(1) and (3) only",
+        "D": "(2) and (3) only"
+      },
+      "answer": "B",
+      "section": "A",
+      "mcType": "statements",
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "marks": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1A-23",
+      "_verify": {
+        "exact": "只有 (2)",
+        "optionValues": {
+          "A": "只有 (1) 和 (2)",
+          "B": "只有 (2)",
+          "C": "只有 (1) 和 (3)",
+          "D": "只有 (2) 和 (3)"
+        },
+        "correctCount": 1,
+        "note": "A 把石蕊反應當作乙酸專屬測試。C 錯把碳數看作酸性依據，又忽略丙酸。D 把乙醇當作能使藍色石蕊變紅的酸。",
+        "equations": [
+          "CH3COOH(aq) + NaHCO3(aq) -> CH3COONa(aq) + CO2(g) + H2O(l)",
+          "C2H5COOH(aq) + NaHCO3(aq) -> C2H5COONa(aq) + CO2(g) + H2O(l)"
+        ],
+        "reference": "2023 P1A Q23 (project blueprint)",
+        "skeleton": "區分定性測試的選擇性 → 以單位質量比較同系酸放氣量",
+        "setting": "無標籤有機溶液的辨認能力",
+        "skeleton-differs": "把同系酸的相同定性測試與不同的定質量輸出並列。",
+        "difficultyRationale": "須同時用羧基數目及摩爾質量判斷等質量的產氣次序。"
+      }
+    },
+    {
+      "questionNumber": 24,
+      "part": "I",
+      "topicCode": "FF",
+      "categoryZh": "化石燃料和碳化合物",
+      "categoryEn": "Fossil Fuels and Carbon Compounds",
+      "questionTextZh": "樣本 P 和 Q 各為戊烷或 2,2-二甲基丙烷其中一種。兩者的相對分子質量均為 72.0。把 0.720 g P 和 0.900 g Q 分別完全燃燒；P 的收集器捕集全部二氧化碳，Q 的只捕集 80.0%。\n第一句：兩個收集器所得的二氧化碳量相同，與 P 和 Q 是不同異構體的可能性相容。\n第二句：兩種異構體每個分子均含五個碳，而兩次樣本質量與捕集分率的乘積相等。",
+      "questionTextEn": "Samples P and Q are each either pentane or 2,2-dimethylpropane, both of relative molecular mass 72.0. Burn 0.720 g of P and 0.900 g of Q separately to completion. The trap collects all carbon dioxide from P but only 80.0% from Q.\nFirst statement: Equal amounts of trapped carbon dioxide are consistent with P and Q being different isomers.\nSecond statement: Both isomers contain five carbons per molecule, and sample mass multiplied by collection fraction is the same in each run.",
+      "options": {
+        "A": "兩句均正確，而第二句是第一句的正確解釋。",
+        "B": "兩句均正確，但第二句並非第一句的正確解釋。",
+        "C": "第一句正確，第二句不正確。",
+        "D": "第一句不正確，第二句正確。"
+      },
+      "optionsEn": {
+        "A": "Both statements are true and the second explains the first.",
+        "B": "Both statements are true but the second does not explain the first.",
+        "C": "The first statement is true and the second is false.",
+        "D": "The first statement is false and the second is true."
+      },
+      "answer": "A",
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "marks": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1A-24",
+      "_verify": {
+        "exact": "兩句均正確，而第二句是第一句的正確解釋。",
+        "optionValues": {
+          "A": "兩句均正確，而第二句是第一句的正確解釋。",
+          "B": "兩句均正確，但第二句並非第一句的正確解釋。",
+          "C": "第一句正確，第二句不正確。",
+          "D": "第一句不正確，第二句正確。"
+        },
+        "correctCount": 1,
+        "note": "B 忽略乘積相等的解釋力；C 否定補償關係；D 把相同讀數誤當相同結構。",
+        "equations": [
+          "C5H12(g) + 8O2(g) -> 5CO2(g) + 6H2O(l)"
+        ],
+        "reference": "2023 P1A Q24 (project blueprint)",
+        "skeleton": "按不同捕集率校正 → 比較兩種可能結構的可觀察訊號 → 判因果",
+        "setting": "用燃燒與沸點辨認戊烷異構體",
+        "skeleton-differs": "引入互相抵消的取樣量及收集效率，檢驗能否識別異構體。",
+        "difficultyRationale": "須證明兩個不相等的取樣量在收集後有同一訊號，再判斷因果。"
+      }
+    },
+    {
+      "questionNumber": 25,
+      "part": "II",
+      "topicCode": "RATE",
+      "categoryZh": "反應速率",
+      "categoryEn": "Rate of Reaction",
+      "questionTextZh": "圖示兩次以過量鎂和稀氫氯酸製取氫氣的紀錄；兩次使用的鎂帶暴露面積均未有紀錄，氣體均完全收集。另取一份與 Y 完全相同的酸，從中移去 5.00 $\\mathrm{cm^3}$，餘下部分與過量鎂反應，所得最終氫氣體積比原來 Y 少 18.0 $\\mathrm{cm^3}$。實驗條件下氣體摩爾體積為 24.0 $\\mathrm{dm^3}$。原來 Y 所用的是哪一份酸？",
+      "questionTextEn": "The graph records hydrogen from two runs with excess magnesium and dilute hydrochloric acid. The exposed metal areas were not recorded and all gas is collected. From a duplicate of acid sample Y, 5.00 $\\mathrm{cm^3}$ is removed. On reacting the remainder with excess magnesium, its final hydrogen volume is 18.0 $\\mathrm{cm^3}$ lower than for the full Y sample. The gas molar volume is 24.0 $\\mathrm{dm^3}$ under the experimental conditions. Which acid sample was used for the original Y?",
+      "options": {
+        "A": "15.0 $\\mathrm{cm^3}$，0.800 M",
+        "B": "20.0 $\\mathrm{cm^3}$，0.600 M",
+        "C": "30.0 $\\mathrm{cm^3}$，0.400 M",
+        "D": "40.0 $\\mathrm{cm^3}$，0.300 M"
+      },
+      "optionsEn": {
+        "A": "15.0 $\\mathrm{cm^3}$, 0.800 M",
+        "B": "20.0 $\\mathrm{cm^3}$, 0.600 M",
+        "C": "30.0 $\\mathrm{cm^3}$, 0.400 M",
+        "D": "40.0 $\\mathrm{cm^3}$, 0.300 M"
+      },
+      "answer": "D",
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "marks": 1,
+      "hasImage": true,
+      "imageUrl": "figures/C2-P1AQ25.png",
+      "figureSpecId": "C2-P1AQ25",
+      "imageDescription": "【構圖】兩條氣體體積對時間曲線【與過往分別】反推酸液配方並比較分取樣本【標籤規範】軸名及單位中英並列",
+      "designId": "C2-P1A-25",
+      "_verify": {
+        "exact": "40.0 $\\mathrm{cm^3}$，0.300 M",
+        "optionValues": {
+          "A": "15.0 $\\mathrm{cm^3}$，0.800 M",
+          "B": "20.0 $\\mathrm{cm^3}$，0.600 M",
+          "C": "30.0 $\\mathrm{cm^3}$，0.400 M",
+          "D": "40.0 $\\mathrm{cm^3}$，0.300 M"
+        },
+        "correctCount": 1,
+        "note": "各項均含 0.0120 mol 酸。A、B、C 的 5.00 cm³ 分取液分別對應 48.0、36.0、24.0 cm³ 氫氣；只有 D 給 18.0 cm³。",
+        "equations": [
+          "Mg(s) + 2HCl(aq) -> MgCl2(aq) + H2(g)"
+        ],
+        "reference": "2023 P1A Q25 (project blueprint)",
+        "skeleton": "用兩次終點差量測定分取液濃度 → 用完整平台回推原體積",
+        "setting": "從交叉的放氫曲線還原配液",
+        "skeleton-differs": "完整樣本與扣去已知體積的複本形成差量測量，濃度由額外實驗決定。",
+        "difficultyRationale": "以獨立分取測試的氣量差量度濃度；只比較兩條曲線的斜率不能完成差量驗算。",
+        "referenceStatus": "OCR uncertain in supplied blueprint. Original missing details were not reconstructed."
+      }
+    },
+    {
+      "questionNumber": 26,
+      "part": "II",
+      "topicCode": "MOLE",
+      "categoryZh": "氣體摩爾體積",
+      "categoryEn": "Molar Volume of Gases",
+      "questionTextZh": "一種氣體只含甲烷和一氧化碳。將 60.0 $\\text{cm}^3$ 樣本與 90.0 $\\text{cm}^3$ 氧氣完全燃燒，除去全部水和二氧化碳後剩下 15.0 $\\text{cm}^3$ 氧氣。另取 30.0 $\\text{cm}^3$ 相同混合氣體與 60.0 $\\text{cm}^3$ 氧氣完全燃燒，只除去水後，乾燥氣體的總體積是多少？所有體積均在相同溫度和壓強下量度。",
+      "questionTextEn": "A gas contains only methane and carbon monoxide. Burning 60.0 $\\text{cm}^3$ of it completely in 90.0 $\\text{cm}^3$ oxygen leaves 15.0 $\\text{cm}^3$ oxygen after all water and carbon dioxide are removed. Now burn 30.0 $\\text{cm}^3$ of the same mixture in 60.0 $\\text{cm}^3$ oxygen. What is the total dry gas volume after removing water only? All volumes are measured at the same temperature and pressure.",
+      "options": {
+        "A": "22.5 $\\text{cm}^3$",
+        "B": "30.0 $\\text{cm}^3$",
+        "C": "52.5 $\\text{cm}^3$",
+        "D": "67.5 $\\text{cm}^3$"
+      },
+      "optionsEn": {
+        "A": "22.5 $\\text{cm}^3$",
+        "B": "30.0 $\\text{cm}^3$",
+        "C": "52.5 $\\text{cm}^3$",
+        "D": "67.5 $\\text{cm}^3$"
+      },
+      "answer": "C",
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 5,
+      "difficultyScore": 5,
+      "marks": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1A-26",
+      "_verify": {
+        "exact": "52.5 $\\text{cm}^3$",
+        "optionValues": {
+          "A": "22.5 $\\text{cm}^3$",
+          "B": "30.0 $\\text{cm}^3$",
+          "C": "52.5 $\\text{cm}^3$",
+          "D": "67.5 $\\text{cm}^3$"
+        },
+        "correctCount": 1,
+        "note": "A 漏計二氧化碳。B 漏計餘氧。D 把已耗氧量加上二氧化碳。",
+        "equations": [
+          "CH4(g) + 2O2(g) -> CO2(g) + 2H2O(l)",
+          "2CO(g) + O2(g) -> 2CO2(g)"
+        ],
+        "reference": "2023 P1A Q26 (project blueprint)",
+        "skeleton": "校準混合燃料的耗氧量→按取樣比例轉移→依碳數加回氣態產物",
+        "setting": "先吸收二氧化碳校準，再只除水",
+        "skeleton-differs": "首輪量度提供混合物的實際需氧量，第二輪改變收集條件。",
+        "difficultyRationale": "兩輪收集的氣體種類不同，須轉移耗氧量並追蹤碳。"
+      }
+    },
+    {
+      "questionNumber": 27,
+      "part": "II",
+      "topicCode": "EQ",
+      "categoryZh": "化學平衡",
+      "categoryEn": "Chemical Equilibrium",
+      "questionTextZh": "密閉剛性容器中的 $\\mathrm{NO_{2}(g)}$ 與 $\\mathrm{N_{2}O_{4}(g)}$ 已達致平衡。正向反應定為兩分子二氧化氮結合。在恆溫下瞬間注入二氧化氮。假設速率分別隨其反應物濃度增加而上升。與注入前相比，哪一行正確列出「注入一刻的逆反應速率」及「新平衡時的二氧化氮濃度」？",
+      "questionTextEn": "A rigid vessel contains $\\mathrm{NO_{2}(g)}$ and $\\mathrm{N_{2}O_{4}(g)}$ at equilibrium. The forward reaction is association of two nitrogen dioxide molecules. More nitrogen dioxide is injected instantaneously at constant temperature. Each reaction rate increases with the concentration of its own reactant. Compared with the original equilibrium, which row describes the reverse rate immediately after injection and the nitrogen dioxide concentration at the new equilibrium?",
+      "options": {
+        "A": "減小 ｜ 較低",
+        "B": "不變 ｜ 較高",
+        "C": "增加 ｜ 較高",
+        "D": "不變 ｜ 相同"
+      },
+      "optionsEn": {
+        "A": "Decreases ｜ lower",
+        "B": "Unchanged ｜ higher",
+        "C": "Increases ｜ higher",
+        "D": "Unchanged ｜ unchanged"
+      },
+      "answer": "B",
+      "section": "A",
+      "mcType": "combination",
+      "difficultyGrade": 5,
+      "difficultyScore": 5,
+      "marks": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1A-27",
+      "_verify": {
+        "exact": "不變 ｜ 較高",
+        "optionValues": {
+          "A": "減小 ｜ 較低",
+          "B": "不變 ｜ 較高",
+          "C": "增加 ｜ 較高",
+          "D": "不變 ｜ 相同"
+        },
+        "correctCount": 1,
+        "note": "A 把右移解作逆速率下降。C 把注入後的變化提前至瞬間。D 以為恢復相同常數即恢復原濃度。",
+        "equations": [
+          "2NO2(g) <=> N2O4(g)"
+        ],
+        "reference": "2023 P1A Q27 (project blueprint)",
+        "skeleton": "區分瞬時響應→追蹤二聚體→由固定常數約束單體終值",
+        "setting": "剛性容器定溫脈衝注入單體",
+        "skeleton-differs": "從未直接加料的物種及常數反推被加物種的最終濃度。",
+        "difficultyRationale": "需區分瞬間和最終狀態，並以不變的平衡常數判斷單體終值。"
+      },
+      "optionTable": {
+        "headersZh": [
+          "即時逆反應速率",
+          "最終二氧化氮濃度"
+        ],
+        "headersEn": [
+          "Immediate reverse rate",
+          "Final nitrogen dioxide concentration"
+        ],
+        "rowsZh": {
+          "A": [
+            "減小",
+            "較低"
+          ],
+          "B": [
+            "不變",
+            "較高"
+          ],
+          "C": [
+            "增加",
+            "較高"
+          ],
+          "D": [
+            "不變",
+            "相同"
+          ]
+        },
+        "rowsEn": {
+          "A": [
+            "Decreases",
+            "lower"
+          ],
+          "B": [
+            "Unchanged",
+            "higher"
+          ],
+          "C": [
+            "Increases",
+            "higher"
+          ],
+          "D": [
+            "Unchanged",
+            "unchanged"
+          ]
+        }
+      }
+    },
+    {
+      "questionNumber": 28,
+      "part": "II",
+      "topicCode": "RATE",
+      "categoryZh": "反應速率",
+      "categoryEn": "Rate of Reaction",
+      "questionTextZh": "兩股澄清溶液在透明管的入口混合，分別含鋇離子和硫酸根離子。甲次流速為 2.00 $\\text{cm s}^{-1}$，白色固體最先在距入口 1.00 cm 處可見；乙次流速為 6.00 $\\text{cm s}^{-1}$，固體最先在距入口 2.40 cm 處可見。兩次的混合情況可能不同。\n第一句：乙次由入管至看見固體的時間較短，但仍不足以斷定乙次的離子反應本身較快。\n第二句：液體行經該段距離所需的時間等於距離除以流速，這段時間可包括離子混合及固體累積至肉眼可見所需的時間。",
+      "questionTextEn": "Two clear streams containing barium ions and sulphate ions respectively meet at the inlet of a transparent tube. In run I liquid flows at 2.00 $\\text{cm s}^{-1}$ and white solid is first visible 1.00 cm from the inlet. In run II the values are 6.00 $\\text{cm s}^{-1}$ and 2.40 cm. Mixing may differ between runs.\nFirst statement: The elapsed time to visible solid is shorter in run II, yet the results cannot establish that the ionic reaction itself is faster in run II.\nSecond statement: Transit time is distance divided by speed, and it can include time for ions to mix and for the solid to accumulate to a visible level.",
+      "options": {
+        "A": "兩句均正確，而第二句是第一句的正確解釋。",
+        "B": "兩句均正確，但第二句並非第一句的正確解釋。",
+        "C": "第一句正確，第二句不正確。",
+        "D": "第一句不正確，第二句正確。"
+      },
+      "optionsEn": {
+        "A": "Both statements are true and the second explains the first.",
+        "B": "Both statements are true but the second does not explain the first.",
+        "C": "The first statement is true and the second is false.",
+        "D": "The first statement is false and the second is true."
+      },
+      "answer": "A",
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 5,
+      "difficultyScore": 5,
+      "marks": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1A-28",
+      "_verify": {
+        "exact": "兩句均正確，而第二句是第一句的正確解釋。",
+        "optionValues": {
+          "A": "兩句均正確，而第二句是第一句的正確解釋。",
+          "B": "兩句均正確，但第二句並非第一句的正確解釋。",
+          "C": "第一句正確，第二句不正確。",
+          "D": "第一句不正確，第二句正確。"
+        },
+        "correctCount": 1,
+        "note": "B 遺漏第二句與證據不足的因果關係。C 否定可見時間門檻。D 把空間延遲直接當成離子反應時間。",
+        "equations": [
+          "Ba^2+(aq) + SO4^2-(aq) -> BaSO4(s)"
+        ],
+        "reference": "2023 P1A Q28 (project blueprint)",
+        "skeleton": "把觀測延遲分解為混合、反應和檢出→檢驗速率歸因",
+        "setting": "透明管混合及可見沉澱位置",
+        "skeleton-differs": "從觀測是否足以比較本徵反應快慢切入。",
+        "difficultyRationale": "距離次序與時間次序相反，校正流速後仍有混合及檢出時間干擾。"
+      }
+    },
+    {
+      "questionNumber": 29,
+      "part": "II",
+      "topicCode": "EQ",
+      "categoryZh": "化學平衡",
+      "categoryEn": "Chemical Equilibrium",
+      "questionTextZh": "表中兩個平衡常數在同一溫度量得。另一容器內，三氧化硫與一氧化氮可逆反應，生成二氧化硫及二氧化氮，各物質的化學計量係數均為一。反應達致平衡時，分別以獨立分析儀量度兩種硫氧化物；取樣後已停止反應。二氧化硫經二倍稀釋後讀數為 0.0200 $\\mathrm{mol\\,dm^{-3}}$，三氧化硫經四倍稀釋後讀數為 0.0100 $\\mathrm{mol\\,dm^{-3}}$。原容器內二氧化氮與一氧化氮的濃度比是多少？",
+      "questionTextEn": "The two constants in the table apply at the same temperature. In another vessel sulphur trioxide and nitrogen monoxide react reversibly to give sulphur dioxide and nitrogen dioxide, all with coefficients one. Independent analysers measure the sulphur oxides at equilibrium; reaction is quenched on sampling. Sulphur dioxide reads 0.0200 $\\mathrm{mol\\,dm^{-3}}$ after twofold dilution and sulphur trioxide 0.0100 $\\mathrm{mol\\,dm^{-3}}$ after fourfold dilution. What is the nitrogen dioxide to nitrogen monoxide concentration ratio in the original vessel?",
+      "options": {
+        "A": "0.250",
+        "B": "2.00",
+        "C": "4.00",
+        "D": "16.0"
+      },
+      "optionsEn": {
+        "A": "0.250",
+        "B": "2.00",
+        "C": "4.00",
+        "D": "16.0"
+      },
+      "answer": "C",
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "marks": 1,
+      "hasImage": true,
+      "imageUrl": "figures/C2-P1AQ29.png",
+      "figureSpecId": "C2-P1AQ29",
+      "imageDescription": "【構圖】兩條獨立平衡反應及常數表【與過往分別】消去中間物種後須轉換係數【標籤規範】方程式以化學符號標示",
+      "designId": "C2-P1A-29",
+      "_verify": {
+        "exact": "4.00",
+        "optionValues": {
+          "A": "0.250",
+          "B": "2.00",
+          "C": "4.00",
+          "D": "16.0"
+        },
+        "correctCount": 1,
+        "note": "把不同稀釋倍數混作同一倍數，會得 2.00；倒轉反應比值會得 0.250；未開方會得 16.0。",
+        "equations": [
+          "2SO2(g) + O2(g) <=> 2SO3(g)",
+          "2NO(g) + O2(g) <=> 2NO2(g)",
+          "SO3(g) + NO(g) <=> SO2(g) + NO2(g)"
+        ],
+        "reference": "2023 P1A Q29 (project blueprint)",
+        "skeleton": "組合及縮放平衡 → 還原兩個獨立讀數 → 用平衡商求未測組分比",
+        "setting": "兩個氧轉移平衡組成新反應",
+        "skeleton-differs": "先由兩個常數建構反應，再以經不同稀釋的證據求未量度的比例。",
+        "difficultyRationale": "所問的是原混合物的氮氧化物比；須把平衡式與兩台分析儀的稀釋紀錄配對。",
+        "referenceStatus": "OCR uncertain in supplied blueprint. Original missing details were not reconstructed."
+      }
+    },
+    {
+      "questionNumber": 30,
+      "part": "II",
+      "topicCode": "ORG",
+      "categoryZh": "碳化合物的化學",
+      "categoryEn": "Chemistry of Carbon Compounds",
+      "questionTextZh": "樣本只可能含 P（3-甲基戊-1-烯-3-醇）和 S（3-甲基戊-4-烯-2-醇）。每摩爾樣本可與 1.00 mol 溴在惰性溶劑中作加成反應。另取 1.00 mol 同一樣本，只把碳碳雙鍵完全氫化，再以通常的酸化重鉻酸鉀醇氧化條件使可氧化的醇完全反應。分離得 0.200 mol 酮；已知酮的回收率為 80.0%。\n第一句：溴的用量證明樣本中的醇全是三級醇。\n第二句：原樣本中 P 的摩爾分率是 0.750。",
+      "questionTextEn": "The only possible components of a sample are P (3-methylpent-1-en-3-ol) and S (3-methylpent-4-en-2-ol). Each mole of sample adds 1.00 mol bromine in an inert solvent. In a separate 1.00 mol portion, only the carbon–carbon double bonds are fully hydrogenated. All oxidisable alcohol then reacts under ordinary acidified potassium dichromate alcohol-oxidation conditions. A total of 0.200 mol ketone is isolated with 80.0% recovery of the ketone formed.\nFirst statement: Bromine uptake proves all alcohol in the sample is tertiary.\nSecond statement: The original mole fraction of P is 0.750.",
+      "options": {
+        "A": "兩句均正確，而第二句是第一句的正確解釋。",
+        "B": "兩句均正確，但第二句並非第一句的正確解釋。",
+        "C": "第一句正確，第二句不正確。",
+        "D": "第一句不正確，第二句正確。"
+      },
+      "optionsEn": {
+        "A": "Both statements are true and the second explains the first.",
+        "B": "Both statements are true but the second does not explain the first.",
+        "C": "The first statement is true and the second is false.",
+        "D": "The first statement is false and the second is true."
+      },
+      "answer": "D",
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "marks": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1A-30",
+      "_verify": {
+        "exact": "第一句不正確，第二句正確。",
+        "optionValues": {
+          "A": "兩句均正確，而第二句是第一句的正確解釋。",
+          "B": "兩句均正確，但第二句並非第一句的正確解釋。",
+          "C": "第一句正確，第二句不正確。",
+          "D": "第一句不正確，第二句正確。"
+        },
+        "correctCount": 1,
+        "note": "A、B 把共同的加成反應當成三級醇的鑑別測試；C 同時忽略酮的選擇性與回收率。",
+        "equations": [],
+        "reference": "2023 P1A Q30 (project blueprint)",
+        "skeleton": "分辨兩種醇的共同及選擇性訊號 → 校正回收率 → 回算混合物組成",
+        "setting": "同一烯醇分兩步選擇反應",
+        "skeleton-differs": "用兩次互補分析及不完全回收評價官能基判斷。",
+        "difficultyRationale": "要追蹤兩個位點在氫化後的反應性，再從實際回收的酮量還原原樣本組成。"
+      }
+    },
+    {
+      "questionNumber": 31,
+      "part": "II",
+      "topicCode": "ORG",
+      "categoryZh": "碳化合物的化學",
+      "categoryEn": "Chemistry of Carbon Compounds",
+      "questionTextZh": "圖中 X 和 Y 分別接受相同的還原處理。兩者的主要有機產物均多了一個羥基，但只有 X 的產物在其後與過量氫氧化鈉溶液回流時生成羧酸鹽。哪些陳述符合這些結果？\n(1) 溫和條件下使用溶於乙醇的 $\\mathrm{NaBH_{4}}$，可得到上述結果。\n(2) X 和 Y 均有一個酮基被還原，只有 X 的產物仍有酯基。\n(3) 改用過量 $\\mathrm{LiAlH_{4}}$ 在乾燥醚中處理，然後加水，X 的產物仍會在其後的鹼性水解中生成同一羧酸鹽。",
+      "questionTextEn": "X and Y are reduced separately under the same conditions. Each major organic product has one additional hydroxyl group. Only the product from X gives a carboxylate on subsequent reflux with excess aqueous sodium hydroxide. Which statements fit the results?\n(1) Mild treatment with $\\mathrm{NaBH_{4}}$ in ethanol can give these results.\n(2) One ketone group is reduced in both X and Y, and only the product from X retains an ester.\n(3) With excess $\\mathrm{LiAlH_{4}}$ in dry ether followed by water, the product from X would still yield the same carboxylate on subsequent alkaline hydrolysis.",
+      "options": {
+        "A": "只有 (1)",
+        "B": "只有 (1) 和 (2)",
+        "C": "只有 (2) 和 (3)",
+        "D": "(1)、(2) 和 (3)"
+      },
+      "optionsEn": {
+        "A": "(1) only",
+        "B": "(1) and (2) only",
+        "C": "(2) and (3) only",
+        "D": "(1), (2) and (3)"
+      },
+      "answer": "B",
+      "section": "A",
+      "mcType": "statements",
+      "difficultyGrade": 5,
+      "difficultyScore": 5,
+      "marks": 1,
+      "hasImage": true,
+      "imageUrl": "figures/C2-P1AQ31.png",
+      "figureSpecId": "C2-P1AQ31",
+      "imageDescription": "【構圖】兩個待處理分子的鍵線結構【與過往分別】平行對照酮和額外酯基的反應【標籤規範】只標示 X、Y 和雜原子",
+      "designId": "C2-P1A-31",
+      "_verify": {
+        "exact": "只有 (1) 和 (2)",
+        "optionValues": {
+          "A": "只有 (1)",
+          "B": "只有 (1) 和 (2)",
+          "C": "只有 (2) 和 (3)",
+          "D": "(1)、(2) 和 (3)"
+        },
+        "correctCount": 1,
+        "note": "A 漏選對照分子的結構推論。C 未認出硼氫化鈉的選擇性，並忽略強還原劑會還原酯。D 多選 (3)。",
+        "equations": [],
+        "reference": "2023 P1A Q31 (project blueprint)",
+        "skeleton": "比較兩樣本新增官能基→由後續鹽辨認保留基團→篩選試劑",
+        "setting": "以第二步水解檢查兩支還原樣本",
+        "skeleton-differs": "由後續分解結果回溯還原選擇性，另有不含酯的對照。",
+        "difficultyRationale": "以兩個底物及後續水解交叉判別還原試劑的官能基選擇性。"
+      }
+    },
+    {
+      "questionNumber": 32,
+      "part": "II",
+      "topicCode": "EQ",
+      "categoryZh": "化學平衡",
+      "categoryEn": "Chemical Equilibrium",
+      "questionTextZh": "在某溫度，平衡 $\\mathrm{H_2(g) + I_2(g)} \\rightleftharpoons 2\\mathrm{HI(g)}$ 的濃度平衡常數是 16.0。兩個同體積容器中，初始濃度按氫、碘、碘化氫的次序分別是 P：(0.100, 0.100, 0.200) 和 R：(0.200, 0.200, 0.400)，單位均為 $\\text{mol dm}^{-3}$。哪些陳述正確？\n(1) 兩個容器內均有淨正向反應。\n(2) 在各自平衡時，R 的碘化氫濃度是 P 的兩倍。\n(3) 每個容器達致平衡時，其中的正逆反應速率相等。",
+      "questionTextEn": "At a certain temperature the concentration equilibrium constant for $\\mathrm{H_2(g) + I_2(g)} \\rightleftharpoons 2\\mathrm{HI(g)}$ is 16.0. In equal-volume vessels P and R the initial concentrations of hydrogen, iodine and hydrogen iodide respectively are (0.100, 0.100, 0.200) in P and (0.200, 0.200, 0.400) in R, all in $\\text{mol dm}^{-3}$. Which statements are correct?\n(1) Net reaction is forward in both vessels.\n(2) At their respective equilibria the hydrogen iodide concentration in R is twice that in P.\n(3) At equilibrium the forward and reverse rates are equal within each vessel.",
+      "options": {
+        "A": "只有 (1)",
+        "B": "只有 (1) 和 (2)",
+        "C": "只有 (2) 和 (3)",
+        "D": "(1)、(2) 和 (3)"
+      },
+      "optionsEn": {
+        "A": "(1) only",
+        "B": "(1) and (2) only",
+        "C": "(2) and (3) only",
+        "D": "(1), (2) and (3)"
+      },
+      "answer": "D",
+      "section": "A",
+      "mcType": "statements",
+      "difficultyGrade": 5,
+      "difficultyScore": 5,
+      "marks": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1A-32",
+      "_verify": {
+        "exact": "(1)、(2) 和 (3)",
+        "optionValues": {
+          "A": "只有 (1)",
+          "B": "只有 (1) 和 (2)",
+          "C": "只有 (2) 和 (3)",
+          "D": "(1)、(2) 和 (3)"
+        },
+        "correctCount": 1,
+        "note": "A 遺漏比例性與動態平衡。B 遺漏動態平衡。C 遺漏初始反應方向。",
+        "equations": [
+          "H2(g) + I2(g) <=> 2HI(g)"
+        ],
+        "reference": "2023 P1A Q32 (project blueprint)",
+        "skeleton": "檢查反應商數的尺度不變性→用原子守恆轉移平衡解→分辨容器內速率",
+        "setting": "按比例配製兩個平衡容器",
+        "skeleton-differs": "要求分辨相同常數、成比例的濃度及容器內的速率相等。",
+        "difficultyRationale": "從兩個原子衡算與尺度不變的反應商數推定最終濃度比。"
+      }
+    },
+    {
+      "questionNumber": 33,
+      "part": "II",
+      "topicCode": "PAT",
+      "categoryZh": "化學世界中的規律",
+      "categoryEn": "Patterns in the Chemical World",
+      "questionTextZh": "四個元素在第二周期中連續排列。它們的中性原子的電子數總和為 22。第三個元素的兩種固態樣本 X 和 Y 分別具有層狀結構及四面體網絡。哪些陳述正確？\n(1) 首尾元素的單質在室溫下分別可有金屬結構和簡單分子結構。\n(2) X 和 Y 的每個原子均有四個外層電子，故每個原子在兩種結構中均提供一個可自由移動的電子。\n(3) 由第一個至第四個，熔點必定逐一上升。",
+      "questionTextEn": "Four consecutive elements belong to Period 2. One neutral atom of each contains a total of 22 electrons across the four atoms. X and Y, two solid samples of the third element, have layered and tetrahedral network structures respectively. Which statements are correct?\n(1) At room temperature the first and last elements can have metallic and simple molecular structures respectively.\n(2) Every atom in X and Y has four outer-shell electrons, so each atom contributes one mobile electron in both structures.\n(3) Melting points must rise at every step from the first to the fourth element.",
+      "options": {
+        "A": "只有 (1)",
+        "B": "只有 (1) 和 (2)",
+        "C": "只有 (2) 和 (3)",
+        "D": "(1)、(2) 和 (3)"
+      },
+      "optionsEn": {
+        "A": "(1) only",
+        "B": "(1) and (2) only",
+        "C": "(2) and (3) only",
+        "D": "(1), (2) and (3)"
+      },
+      "answer": "A",
+      "section": "A",
+      "mcType": "statements",
+      "difficultyGrade": 5,
+      "difficultyScore": 5,
+      "marks": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1A-33",
+      "_verify": {
+        "exact": "只有 (1)",
+        "optionValues": {
+          "A": "只有 (1)",
+          "B": "只有 (1) 和 (2)",
+          "C": "只有 (2) 和 (3)",
+          "D": "(1)、(2) 和 (3)"
+        },
+        "correctCount": 1,
+        "note": "B 把結構類別相同當作電導率相同。C 兩個概括均不成立。D 忽略第四個是分子物質。",
+        "equations": [],
+        "reference": "2023 P1A Q33 (project blueprint)",
+        "skeleton": "解碼四個元素→比較同素異形體載流子→找出跨結構趨勢斷點",
+        "setting": "從外層電子復原一段第二周期",
+        "skeleton-differs": "以兩個定位條件重建一段周期，須處理同元素內的反例。",
+        "difficultyRationale": "由電子總數還原四個元素，並在同素異形體和跨周期兩個層次檢查性質概括。"
+      }
+    },
+    {
+      "questionNumber": 34,
+      "part": "II",
+      "topicCode": "ORG",
+      "categoryZh": "碳化合物的化學",
+      "categoryEn": "Chemistry of Carbon Compounds",
+      "questionTextZh": "一份 11.46 g 樣本只含圖中的化合物 U 及由 U 的環外雙鍵完全氫化所得的 V。把整份樣本完全氫化後，消耗 0.0700 mol 氫，所有有機物均變為 V。另取相同樣本，所有羥基均可各與一個一元羧酸分子酯化，每形成一個酯鍵生成一個水分子。哪些陳述正確？（相對原子質量：H = 1.0，C = 12.0，O = 16.0。）\n(1) 原樣本中 U 的摩爾分率是 0.700。\n(2) 相同樣本完全酯化可生成 0.200 mol 水。\n(3) 把相同樣本換成 11.46 g 純 V，完全酯化生成的水量會保持相同。",
+      "questionTextEn": "An 11.46 g sample contains only the compound U shown and V, formed by full hydrogenation of its exocyclic double bond. Complete hydrogenation of the sample consumes 0.0700 mol hydrogen and converts all organic material to V. In a duplicate sample, each hydroxyl can esterify with one monocarboxylic acid molecule, forming one water molecule per ester linkage. Which statements are correct? (Relative atomic masses: H = 1.0, C = 12.0, O = 16.0.)\n(1) The mole fraction of U in the original sample is 0.700.\n(2) Complete esterification of the duplicate can give 0.200 mol water.\n(3) Replacing the duplicate by 11.46 g of pure V would leave the water yield on complete esterification unchanged.",
+      "options": {
+        "A": "只有 (1)",
+        "B": "只有 (1) 和 (2)",
+        "C": "只有 (2) 和 (3)",
+        "D": "(1)、(2) 和 (3)"
+      },
+      "optionsEn": {
+        "A": "(1) only",
+        "B": "(1) and (2) only",
+        "C": "(2) and (3) only",
+        "D": "(1), (2) and (3)"
+      },
+      "answer": "B",
+      "section": "A",
+      "mcType": "statements",
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "marks": 1,
+      "hasImage": true,
+      "imageUrl": "figures/C2-P1AQ34.png",
+      "figureSpecId": "C2-P1AQ34",
+      "imageDescription": "【構圖】碳環二醇鍵線結構【與過往分別】以環外亞甲基和取代基作原子核算【標籤規範】只標示雜原子及其氫",
+      "designId": "C2-P1A-34",
+      "_verify": {
+        "exact": "只有 (1) 和 (2)",
+        "optionValues": {
+          "A": "只有 (1)",
+          "B": "只有 (1) 和 (2)",
+          "C": "只有 (2) 和 (3)",
+          "D": "(1)、(2) 和 (3)"
+        },
+        "correctCount": 1,
+        "note": "A 漏計每分子兩個羥基；C 忽略氫化增重並接受等質量等摩爾數；D 把等質量誤作等摩爾數。",
+        "equations": [
+          "C6H10O2(aq) + H2(g) -> C6H12O2(aq)"
+        ],
+        "reference": "2023 P1A Q34 (project blueprint)",
+        "skeleton": "由圖確定氫化後摩爾質量 → 用增重及選擇性氫耗解混合物 → 以酯化容量檢驗等質量替換",
+        "setting": "環外雙鍵的碳環二醇",
+        "skeleton-differs": "題目要求解混合物及預測另一反應的產量，結構辨認只是輸入資料。",
+        "difficultyRationale": "須把單一產物的總質量、雙鍵數與每分子的兩個羥基放在同一物料收支中。"
+      }
+    },
+    {
+      "questionNumber": 35,
+      "part": "II",
+      "topicCode": "ORG",
+      "categoryZh": "碳化合物的化學",
+      "categoryEn": "Chemistry of Carbon Compounds",
+      "questionTextZh": "一份樣本由相同長度的線型聚酯鏈組成。每條原鏈都在正中間的一條酯鍵水解。所有有機片段均保留，沒有其他反應。哪些陳述正確？\n(1) 所得片段的按片段個數計的平均相對分子質量恰為原鏈的一半。\n(2) 主鏈內部的重複單位種類不變，但每克樣本所含的鏈端數目增加。\n(3) 即使知道平均鏈長已約減半，也不足以推定樣本的熔點（以 K 計）恰好減半。",
+      "questionTextEn": "A sample consists of identical linear polyester chains. One ester link at the midpoint of every original chain is hydrolysed. All organic fragments are retained and there are no other reactions. Which statements are correct?\n(1) The number-average relative molecular mass of the fragments is exactly half that of an original chain.\n(2) The type of internal repeat unit is unchanged, but there are more chain ends per gram of sample.\n(3) Knowing that mean chain length has approximately halved is insufficient to conclude that the melting temperature in K has exactly halved.",
+      "options": {
+        "A": "只有 (1)",
+        "B": "只有 (1) 和 (2)",
+        "C": "只有 (2) 和 (3)",
+        "D": "(1)、(2) 和 (3)"
+      },
+      "optionsEn": {
+        "A": "(1) only",
+        "B": "(1) and (2) only",
+        "C": "(2) and (3) only",
+        "D": "(1), (2) and (3)"
+      },
+      "answer": "C",
+      "section": "A",
+      "mcType": "statements",
+      "difficultyGrade": 5,
+      "difficultyScore": 5,
+      "marks": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1A-35",
+      "_verify": {
+        "exact": "只有 (2) 和 (3)",
+        "optionValues": {
+          "A": "只有 (1)",
+          "B": "只有 (1) 和 (2)",
+          "C": "只有 (2) 和 (3)",
+          "D": "(1)、(2) 和 (3)"
+        },
+        "correctCount": 1,
+        "note": "A 遺漏水且否定另外兩項。B 忽略水且把熔點視為可精確按比例預測。D 多選 (1)。",
+        "equations": [],
+        "reference": "2023 P1A Q35 (project blueprint)",
+        "skeleton": "追蹤水的質量與片段數→換算單位質量鏈端數→檢驗熔點比例",
+        "setting": "逐鏈中央水解而保留全部片段",
+        "skeleton-differs": "用斷鏈物料衡算檢查恰好減半的說法。",
+        "difficultyRationale": "每次斷鏈時分子數及總質量同時增加，熔點亦不可按比例外推。"
+      }
+    },
+    {
+      "questionNumber": 36,
+      "part": "II",
+      "topicCode": "ORG",
+      "categoryZh": "碳化合物的化學",
+      "categoryEn": "Chemistry of Carbon Compounds",
+      "questionTextZh": "一份月桂酸（十二烷酸）及乙酸的混合物恰好以 0.500 mol 氫氧化鉀完全中和。兩種鉀鹽共含 2.50 mol 碳原子。加入 0.0500 mol 氯化鈣，鈣離子全部以月桂酸鈣沉澱；乙酸鈣在此濃度下可溶。定量移走沉澱，用水調校濾液至加氯化鈣前的體積。所有鉀離子保留在濾液。\n第一句：與加氯化鈣前相比，最後鉀離子濃度相同，而溶解的肥皂陰離子濃度為原來的三分之一。\n第二句：鉀離子是旁觀離子，鈣沉澱只移走長鏈羧酸根；恢復體積後，兩種離子的濃度變化分別反映各自的摩爾數變化。",
+      "questionTextEn": "A mixture of lauric (dodecanoic) acid and ethanoic acid requires exactly 0.500 mol potassium hydroxide for neutralisation. The potassium salts contain 2.50 mol carbon atoms in total. Add 0.0500 mol calcium chloride; all calcium ions precipitate as calcium laurate, while calcium ethanoate is soluble under these conditions. Remove the precipitate quantitatively and make the filtrate up to the volume before calcium chloride addition. All potassium ions remain in the filtrate.\nFirst statement: The final potassium ion concentration equals its original value, while the dissolved soap-anion concentration is one third of its original value.\nSecond statement: Potassium ions are spectators and precipitation removes only the long-chain carboxylate; at the restored volume the concentration change for each ion reflects its own mole balance.",
+      "options": {
+        "A": "兩句均正確，而第二句是第一句的正確解釋。",
+        "B": "兩句均正確，但第二句並非第一句的正確解釋。",
+        "C": "第一句正確，第二句不正確。",
+        "D": "第一句不正確，第二句正確。"
+      },
+      "optionsEn": {
+        "A": "Both statements are true and the second explains the first.",
+        "B": "Both statements are true but the second does not explain the first.",
+        "C": "The first statement is true and the second is false.",
+        "D": "The first statement is false and the second is true."
+      },
+      "answer": "A",
+      "section": "A",
+      "mcType": "single",
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "marks": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P1A-36",
+      "_verify": {
+        "exact": "兩句均正確，而第二句是第一句的正確解釋。",
+        "optionValues": {
+          "A": "兩句均正確，而第二句是第一句的正確解釋。",
+          "B": "兩句均正確，但第二句並非第一句的正確解釋。",
+          "C": "第一句正確，第二句不正確。",
+          "D": "第一句不正確，第二句正確。"
+        },
+        "correctCount": 1,
+        "note": "B 忽略選擇性沉澱與濃度變化的因果；C 否定旁觀離子收支；D 漏算每個鈣離子移走兩個月桂酸根。",
+        "equations": [
+          "C11H23COOH(s) + KOH(aq) -> C11H23COOK(aq) + H2O(l)",
+          "CH3COOH(aq) + KOH(aq) -> CH3COOK(aq) + H2O(l)",
+          "Ca^2+(aq) + 2C11H23COO^-(aq) -> Ca(C11H23COO)2(s)"
+        ],
+        "reference": "2023 P1A Q36 (project blueprint)",
+        "skeleton": "由初始碳收支求長鏈陰離子 → 選擇性鈣沉澱 → 比較復容後兩種離子濃度",
+        "setting": "兩種鉀鹽混合物按摩爾數分類",
+        "skeleton-differs": "用選擇性沉澱及復容作終點，陳述 (2) 不提供初始組成計算法。",
+        "difficultyRationale": "須先求起始肥皂量，再區分二價鈣、長鏈陰離子及旁觀鉀離子的三項收支。"
+      }
+    }
+  ],
+  "questionCount": 36
+}

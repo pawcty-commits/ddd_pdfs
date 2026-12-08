@@ -1,0 +1,114 @@
+[
+  {
+    "questionNumber": 1,
+    "section": "D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "近視觀察者的裸眼遠點及近點距眼分別為 0.640 m、0.260 m。圖中矯正薄透鏡距眼 0.0400 m，使觀察者可看清遠處物件。設眼的調節範圍不變。哪些陳述正確？\n(1) 原透鏡焦強約為 $-1.67\\ \\text{D}$。\n(2) 距原透鏡 0.340 m 的物件形成距眼約 0.257 m 的虛像，不能看清。\n(3) 將原透鏡移至距眼 0.0600 m 仍能看清無限遠物件。\n(4) 在新位置改用恰可看清無限遠的透鏡後，距新透鏡 0.310 m 的物件可看清。\nA short-sighted observer has unaided far and near points 0.640 m and 0.260 m from the eye. The corrective thin lens shown is 0.0400 m from the eye and allows clear distant vision. Assume unchanged accommodation range. Which statements are correct?\n(1) Original lens power is about $-1.67\\ \\text{D}$.\n(2) An object 0.340 m from the original lens forms a virtual image about 0.257 m from the eye and cannot be seen clearly.\n(3) Moving the original lens to 0.0600 m from the eye still permits clear vision at infinity.\n(4) With a replacement lens at the new position that just corrects distant vision, an object 0.310 m from the new lens can be seen clearly.",
+    "imageUrl": "q1.png",
+    "options": {
+      "A": "只有 (1)、(2) 及 (4)\n(1), (2) and (4) only",
+      "B": "只有 (1)、(2) 及 (3)\n(1), (2) and (3) only",
+      "C": "只有 (2) 及 (4)\n(2) and (4) only",
+      "D": "只有 (3) 及 (4)\n(3) and (4) only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 2,
+    "section": "D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "某假想內窺鏡的視野半角為 $38^\\circ$。兩目標相對初始光軸的有號角度為 $-23^\\circ,+41^\\circ$，均無阻擋。內窺鏡可在同一平面轉動 $\\alpha$，範圍 $-8^\\circ$ 至 $+20^\\circ$。工具通道可切換至相對光軸 $-18^\\circ$ 或 $+18^\\circ$，直工具相對所選通道方向最多可偏離 $12^\\circ$。操作時兩目標均須保持在視野內。哪些陳述正確？\n(1) 若可轉動鏡身 4°，有兩個合格方位可先後接觸兩目標。\n(2) 在 α=+5° 時可接觸 +41° 目標。\n(3) 可保持鏡身方位不變而先後接觸兩目標。\n(4) 若兩次接觸之間鏡身最多可轉動 3°，便不能完成兩次接觸。\nA hypothetical endoscope has field-of-view half-angle $38^\\circ$. Two unobstructed targets are at signed angles $-23^\\circ,+41^\\circ$ from the initial optical axis. The scope rotates by $\\alpha$ in that plane from $-8^\\circ$ to $+20^\\circ$. The tool channel can switch to either $-18^\\circ$ or $+18^\\circ$ relative to the optical axis; a straight tool can deviate at most $12^\\circ$ from the selected channel direction. Both targets must remain visible during operation. Which statements are correct?\n(1) With 4° scope rotation, two qualifying orientations allow successive contact with both targets.\n(2) At α=+5° the +41° target can be contacted.\n(3) Both targets can be contacted successively without changing scope orientation.\n(4) If scope rotation between contacts is limited to 3°, both contacts cannot be completed.",
+    "imageUrl": "q2.png",
+    "options": {
+      "A": "只有 (1) 及 (2)\n(1) and (2) only",
+      "B": "只有 (2) 及 (4)\n(2) and (4) only",
+      "C": "只有 (1)、(3) 及 (4)\n(1), (3) and (4) only",
+      "D": "只有 (1) 及 (4)\n(1) and (4) only"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 3,
+    "section": "D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "圖中線陣晶體 J、K 各自發射及接收回波。凝膠厚度分別為 $2.50$ 及 $5.00\\ \\text{mm}$；凝膠和組織中的聲速分別為 $1250$ 和 $1580\\ \\text{m s}^{-1}$。初時反射層平坦，兩者在組織中的單程距離相同。其後 J 下的凝膠厚度減少 $1.00\\ \\text{mm}$，J 下反射層在組織中的深度增加，K 的路徑不變。兩者同時發射時，J 的新回波比 K 遲 $1.00\\ \\mu\\text{s}$。兩晶體相同，反射相位改變相同。以下哪些陳述正確？\n(1) 初時 J 的回波比 K 早 $4.00\\ \\mu\\text{s}$。\n(2) J 下反射層深度增加 $3.95\\ \\text{mm}$。\n(3) 若要新回波同時到達各晶體，K 應比 J 遲 $1.00\\ \\mu\\text{s}$ 發射。\n(4) 新狀態同時發射 $0.750\\ \\text{MHz}$ 的同相波列，兩回波所產生的壓電訊號相位差為四分之三週期（以遲到者滯後量計）。\nArray crystals J and K in the figure transmit and receive their own echoes. Gel thicknesses are $2.50$ and $5.00\\ \\text{mm}$; sound speeds in gel and tissue are $1250$ and $1580\\ \\text{m s}^{-1}$ respectively. Initially the reflector is planar and both one-way tissue paths are equal. Later the gel below J becomes $1.00\\ \\text{mm}$ thinner and the reflector depth in tissue below J increases; K’s path is unchanged. With simultaneous transmission, J’s new echo arrives $1.00\\ \\mu\\text{s}$ later than K’s. The crystals are identical and reflection phase changes are equal. Which statements are correct?\n(1) Initially J’s echo arrives $4.00\\ \\mu\\text{s}$ before K’s.\n(2) The reflector depth beneath J increases by $3.95\\ \\text{mm}$.\n(3) To make the new echoes arrive together at their crystals, K should transmit $1.00\\ \\mu\\text{s}$ later than J.\n(4) Simultaneously transmitted in-phase wave trains of $0.750\\ \\text{MHz}$ in the new state produce piezoelectric echo signals differing in phase by three quarters of a cycle (lag of the later signal).",
+    "imageUrl": "q3.png",
+    "options": {
+      "A": "只有 (1) 及 (2)\n(1) and (2) only",
+      "B": "只有 (2)、(3) 及 (4)\n(2), (3) and (4) only",
+      "C": "只有 (1)、(3) 及 (4)\n(1), (3) and (4) only",
+      "D": "只有 (1) 及 (4)\n(1) and (4) only"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 4,
+    "section": "D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "三個假想超聲波測試組 J、K、L 的目標分界面兩側聲阻抗分別為 $(1.20Z,3.60Z)$、$(2.40Z,7.20Z)$、$(6.00Z,9.00Z)$，$Z>0$。聲波垂直入射，各組另有一入口分界面，其聲強透射率依次為 0.74、0.90、0.95（兩方向相同，入口無吸收）。入口至目標的單程聲強保留比例依次為 0.95、0.80、1.00。忽略多重反射。要求入口回波不超過原入射強度的 0.25，目標回波抵達入口外側時至少為原入射強度的 0.12。哪項判斷正確？\nThree hypothetical ultrasound test assemblies J, K and L have target-boundary impedances $(1.20Z,3.60Z)$, $(2.40Z,7.20Z)$ and $(6.00Z,9.00Z)$, respectively, with $Z>0$. Sound is normally incident. Each assembly has an entrance boundary with intensity transmission fractions 0.74, 0.90, 0.95 respectively (same in both directions, no entrance absorption). One-way intensity retention from entrance to target is 0.95, 0.80, 1.00 respectively. Neglect multiple reflections. The entrance echo must not exceed 0.25 of original incident intensity, and the target echo returning outside the entrance must be at least 0.12 of original incident intensity. Which judgement is correct?",
+    "imageUrl": "q4.png",
+    "options": {
+      "A": "J 合格；K 的目標回波不合格。\nJ qualifies; K fails the target-echo limit.",
+      "B": "J、K 合格；L 的目標回波不合格。\nJ and K qualify; L fails the target-echo limit.",
+      "C": "K、L 合格；J 的入口回波不合格。\nK and L qualify; J fails the entrance-echo limit.",
+      "D": "K 合格；J、L 分別超限及不足。\nK qualifies; J exceeds a cap and L falls short."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 5,
+    "section": "D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "假想 X 射線測試器的兩單色分量 J、K 透過同一均勻試片獨立校準，圖中讀數包含固定本底 8.00 單位。混合測試中，無試片的總讀數為 128，厚度 x 的總讀數為 70.4；J 的入射強度比例未知。探測器對兩分量反應相同。現可選厚度 $2.00x$、$2.50x$ 或 $3.00x$，真總透射強度比例須介乎 0.210 與 0.240。哪個 J 入射比例及厚度合格？不計散射及分量間相互作用。\nA hypothetical X-ray tester has two monochromatic components J and K calibrated separately through the same uniform specimen. Readings in the figure include fixed background 8.00 units. In a mixed test the total reading without specimen is 128 and at thickness x is 70.4; the incident fraction of J is unknown. Detector response is identical for both components. Available thicknesses are $2.00x$, $2.50x$ and $3.00x$; true total transmitted fraction must be between 0.210 and 0.240. Which J incident fraction and thickness qualify? Neglect scattering and interaction between components.",
+    "imageUrl": "q5.png",
+    "options": {
+      "A": "$0.40;\\ 2.00x$",
+      "B": "$0.60;\\ 2.50x$",
+      "C": "$0.60;\\ 3.00x$",
+      "D": "$0.40;\\ 2.50x$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 6,
+    "section": "D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "假想電腦斷層造影視野為 $288\\ \\text{mm}\\times192\\ \\text{mm}$，由兩幅大小相同、互相重疊的矩形影像拼接而成。沿長方向拼接時每幅覆蓋 $160\\times192\\ \\text{mm}^2$；沿闊方向則每幅覆蓋 $288\\times104\\ \\text{mm}^2$。像素必須正方形、兩幅的像素網格在重疊區完全對齊，每幅各邊像素數為整數。每像素佔 2 byte，每幅另有 12.0 kB 標頭（1 kB=1000 byte），兩幅合共最多 270 kB，重疊像素仍各自儲存。直徑 1.45 mm 的結構須橫跨至少兩個像素邊長。選擇令像素邊長最小的合格方式；拼接後不重複計算重疊像素的整幅矩陣是甚麼？\nA hypothetical CT field of view of $288\\ \\text{mm}\\times192\\ \\text{mm}$ is assembled from two equal rectangular overlapping images. When joined along the length each covers $160\\times192\\ \\text{mm}^2$; when joined along the width each covers $288\\times104\\ \\text{mm}^2$. Pixels must be square, their grids must align exactly in the overlap, and each image has integer pixel counts along both sides. Each pixel occupies 2 bytes, with a separate 12.0 kB header per image (1 kB=1000 bytes); the two images together may use at most 270 kB, counting overlap pixels in both images. A structure of diameter 1.45 mm must span at least two pixel side lengths. Select the qualifying arrangement with smallest pixel side. What is the complete stitched matrix, counting overlapping pixels only once?",
+    "imageUrl": "q6.png",
+    "options": {
+      "A": "$405\\times270$",
+      "B": "$396\\times264$",
+      "C": "$432\\times288$",
+      "D": "$450\\times270$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 7,
+    "section": "D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "某假想放射性核素成像實驗中，兩區 J、K 在一段時間前後的計數率分別為 J：840→560；K：560→490（單位相同）。純物理衰變使固定示蹤物核數乘 0.700。每個讀數含相同恆定本底 B，可能為 0 或 20。各區偵測效率恆定，K 與 J 效率比介乎 2.70 至 2.75。假設兩區合計示蹤物不會與外界交換，且在衰變校正後只發生區間淨轉移。哪項與所有觀測相容？\nIn a hypothetical radionuclide-imaging experiment the before/after count rates of two regions are J: 840→560; K: 560→490 (same units). Physical decay alone multiplies any fixed tracer population by 0.700. Each reading includes the same constant background B, either 0 or 20. Each region has constant detection efficiency, and the K:J efficiency ratio is between 2.70 and 2.75. Assume the combined regions do not exchange tracer with their surroundings and that after accounting for decay there is net transfer between regions. Which is consistent with all observations?",
+    "imageUrl": "q7.png",
+    "options": {
+      "A": "B=0；J 淨轉移至 K。\nB=0; net transfer from J to K.",
+      "B": "B=20；K 淨轉移至 J。\nB=20; net transfer from K to J.",
+      "C": "B=20；J 淨轉移至 K。\nB=20; net transfer from J to K.",
+      "D": "B=0；K 淨轉移至 J。\nB=0; net transfer from K to J."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 8,
+    "section": "D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "四種假想造影示蹤物的初始放射強度相同。首 3.00 h 的生物半衰期均為 11.0 h，其後改為選項所示數值；物理衰變及生物排出獨立。用伽瑪攝影儀在體外掃描，開始不得早於 1.25 h，掃描全段體內放射強度須為初值的 $52\\%$ 至 $72\\%$；15.0 h 時最多為初值的 $7.5\\%$。每種只放出所示輻射種類。哪種可提供最長的連續合格掃描時距，並符合末段限值？\nFour hypothetical imaging tracers have equal initial activity. Biological half-life is 11.0 h for the first 3.00 h, then changes to the indicated value; physical decay and biological removal are independent. External scanning uses a gamma camera and cannot start before 1.25 h. Throughout the scan, body activity must remain between $52\\%$ and $72\\%$ of its initial value; at 15.0 h it must be at most $7.5\\%$. Each emits only the indicated radiation type. Which offers the longest continuous qualifying scan while meeting the late limit?",
+    "imageUrl": "q8.png",
+    "options": {
+      "A": "$\\gamma$；物理 2.50 h，後段生物 8.00 h\n$\\gamma$; physical 2.50 h, later biological 8.00 h",
+      "B": "$\\gamma$；物理 5.50 h，後段生物 8.00 h\n$\\gamma$; physical 5.50 h, later biological 8.00 h",
+      "C": "$\\gamma$；物理 26.0 h，後段生物 4.25 h\n$\\gamma$; physical 26.0 h, later biological 4.25 h",
+      "D": "$\\beta$；物理 5.50 h，後段生物 8.00 h\n$\\beta$; physical 5.50 h, later biological 8.00 h"
+    },
+    "correctAnswer": "B"
+  }
+]

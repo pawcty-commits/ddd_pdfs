@@ -1,0 +1,88 @@
+{
+  "paperTitleZh": "企會財 全新模擬卷 — 卷一乙",
+  "paperTitle": "BAFS Mock — Paper 1B",
+  "durationMinutes": 60,
+  "totalMarks": 24,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "B",
+      "categoryZh": "營商環境",
+      "categoryEn": "Business Environment",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港小企「隨手扣」按用家手指活動幅度改裝衣扣。它與社區中心合作試用。連鎖店願意大量訂購同一款式，但要求停止接個別改裝訂單。\n指出現有業務為香港社區提供的兩項不同貢獻。 (2 分)",
+          "questionTextEn": "SnapFit, a Hong Kong small business, adapts fastenings to each user’s finger movement. It pilots designs at a community centre. A chain offers a large order for a standard design on condition that individual modifications cease.\nState two distinct contributions the existing business makes to the local community. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "從訂單穩定性及服務用家的角度，各解釋接受連鎖店條件的一項影響，並據此提出建議。 (6 分)",
+          "questionTextEn": "Explain one effect of accepting the condition on order stability and one on service to users. Give a supported recommendation. (6 marks)",
+          "totalMarks": 6
+        }
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "section": "B",
+      "categoryZh": "個人理財",
+      "categoryEn": "Personal Financial Management",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港燈光師韻竹的工作按演出收費，下季有兩個月未有預約。她要按月交租。她持有可即時提取的儲蓄，也考慮把全數儲蓄存入到期前不能提取的定期存款。\n解釋流動資金對韻竹的意義。 (2 分)",
+          "questionTextEn": "Wan Chuk, a Hong Kong lighting technician, is paid per show. She has no bookings for two months next season and pays monthly rent. She has accessible savings and is considering placing them all in a term deposit that cannot be withdrawn early.\nExplain what liquidity means for Wan Chuk. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "建議韻竹如何分配兩類存款。解釋這項安排如何應付兩項不同的財務需要。 (6 分)",
+          "questionTextEn": "Recommend an allocation between the two deposits. Explain how it serves two distinct financial needs. (6 marks)",
+          "totalMarks": 6
+        }
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "section": "B",
+      "categoryZh": "基礎會計",
+      "categoryEn": "Introduction to Accounting",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "香港墨棱工場的東主把私人擁有、雙方同意作價 $6 600 的工具投入業務。下表的設備結餘已包括該批工具，資本尚未更新。\n\n初步結餘\n項目 | $\n銀行存款 | 11 900\n工具設備 | 18 000\n應收貨款 | 14 000\n購貨 | 16 200\n工場費用 | 4 400\n銷貨 | 14 200\n應付貨款 | 5 300\n資本（未計新增出資） | 38 400\n\n除此以外，各帳戶已正確入帳。\n編製資本帳，顯示新增出資及結存。 (1 分)",
+          "questionTextEn": "The owner of Hong Kong’s Ink Ridge Workshop contributed personal tools valued by agreement at $6 600. Equipment in the table already includes the tools.\n\nProvisional balances\nItem | $\nCash at bank | 11 900\nTools and equipment | 18 000\nTrade receivables | 14 000\nPurchases | 16 200\nWorkshop expenses | 4 400\nSales | 14 200\nTrade payables | 5 300\nCapital before additional investment | 38 400\n\nCapital has yet to be updated. All other postings are correct.\nPrepare the capital account showing the addition and closing balance. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "編製 2025 年 11 月 30 日的試算表。 (5 分)",
+          "questionTextEn": "Prepare the trial balance at 30 November 2025. (5 marks)",
+          "totalMarks": 5
+        },
+        {
+          "label": "b",
+          "questionTextZh": "若簿記員把新增出資貸記銷貨，解釋對試算表及本期淨利的影響。 (2 分)",
+          "questionTextEn": "If the bookkeeper credited sales for the additional investment, explain the effects on the trial balance and profit for the period. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    }
+  ],
+  "subjectCode": "bafs",
+  "paperPart": "1B",
+  "part": "B",
+  "answerRuleZh": "全部試題均須作答。",
+  "answerRuleEn": "Answer ALL questions."
+}

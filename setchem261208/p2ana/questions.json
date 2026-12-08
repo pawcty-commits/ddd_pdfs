@@ -1,0 +1,155 @@
+{
+  "subjectCode": "chem",
+  "paperNo": 2,
+  "year": "CHEM-SET-2",
+  "mathDelimiter": "$",
+  "noticeZh": "非官方模擬練習 · 只供溫習之用",
+  "noticeEn": "Unofficial mock paper · for revision only",
+  "durationMinutes": 60,
+  "totalMarks": 20,
+  "instructionsZh": "本卷共三部，選答其中兩部。每部 20 分，兩部共 40 分，限時共 60 分鐘。列出計算步驟。除精確數目外，數值答案以三位有效數字表示。",
+  "instructionsEn": "Answer two of the three sections in 60 minutes. Each section carries 20 marks, giving 40 marks for two sections. Show your working. Give numerical answers to three significant figures except for exact counts.",
+  "part": "ANA",
+  "paperTitleZh": "化學 全新模擬卷 — 卷二 丙部 分析化學",
+  "paperTitle": "Chemistry Mock — Paper 2 Section C Analytical Chemistry",
+  "questions": [
+    {
+      "questionNumber": 1,
+      "part": "elective",
+      "topicCode": "ANA",
+      "marks": 20,
+      "totalMarks": 20,
+      "section": "C",
+      "stemZh": "一所測試室須從清洗液辨識一種有機雜質，並測定另一批試片上氧化鎂塗層的單位面積質量。",
+      "stemEn": "A testing laboratory identifies an organic contaminant in a wash liquid and measures the coating mass per unit area for a separate batch of magnesium oxide test coupons.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 5,
+          "totalMarks": 5,
+          "questionTextZh": "用少量與水不互溶的有機溶劑萃取清洗液。一滴水穿過上層，與下層混合。雜質 X 在兩層之間分配，較易溶於有機溶劑。",
+          "questionTextEn": "A small volume of an organic solvent immiscible with water is used to extract a wash liquid. A drop of water passes through the upper layer and mixes with the lower layer. Contaminant X partitions between the two layers and is more soluble in the organic solvent.",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "totalMarks": 2,
+              "taskType": "short",
+              "questionTextZh": "在分液漏斗中，哪一層是有機層？描述如何把它與另一層分開，收集在潔淨燒瓶中。",
+              "questionTextEn": "Which layer in the separating funnel is organic? Describe how to separate it from the other layer and collect it in a clean flask.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "taskType": "short",
+              "questionTextZh": "有機萃取液加入 2,4-二硝基苯肼試劑後出現橙色沉澱。對同一批新鮮有機溶劑應進行甚麼空白測試？哪一項空白結果支持沉澱來自清洗液中的成分？",
+              "questionTextEn": "An orange precipitate forms with 2,4-dinitrophenylhydrazine reagent in the organic extract. What blank test should be done on fresh solvent from the same batch? Which blank result supports attribution of the precipitate to a component from the wash liquid?",
+              "subParts": []
+            },
+            {
+              "label": "iii",
+              "marks": 1,
+              "totalMarks": 1,
+              "taskType": "short",
+              "questionTextZh": "第一次萃取後，指出一個可從餘下水層回收更多 X 的步驟。",
+              "questionTextEn": "After the first extraction, state one step that recovers additional X from the remaining aqueous layer.",
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 7,
+          "totalMarks": 7,
+          "questionTextZh": "萃取液內兩種揮發性液體在操作壓強下的沸點相差 $8.0$ ${}^\\circ\\mathrm{C}$，不形成共沸物。分餾後，一份經確認為純 X 的餾分用作分析。",
+          "questionTextEn": "The two volatile liquids in the extract have boiling points differing by $8.0$ ${}^\\circ\\mathrm{C}$ at the operating pressure and form no azeotrope. After fractional distillation, a fraction independently confirmed as pure X is analysed.",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 3,
+              "totalMarks": 3,
+              "taskType": "explain",
+              "questionTextZh": "組裝裝置時，技術員把分餾柱留空，並把溫度計的貯液球浸入蒸餾瓶內的液體。說明分別應如何修正這兩處，並解釋修正後如何改善分離和餾分溫度的量度。",
+              "questionTextEn": "The technician leaves the fractionating column empty and immerses the thermometer bulb in the liquid in the boiling flask. Explain how to correct each feature and how the corrections improve separation and measurement of the fraction temperature.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 4,
+              "totalMarks": 4,
+              "taskType": "explain",
+              "questionTextZh": "X 是只含碳、氫及一個氧原子的開鏈化合物。質譜的單電荷分子離子峰在 $m/z=86$。紅外光譜在 $1718$ $\\mathrm{cm^{-1}}$ 有強吸收。用陽性對照確認試劑有效後，X 的銀鏡測試及碘仿測試均呈陰性。推定 X 的結構簡式，並說明各項證據如何排除其他開鏈羰基異構體。（相對原子質量：H = 1.0，C = 12.0，O = 16.0。）",
+              "questionTextEn": "X is an open-chain compound containing only carbon, hydrogen and one oxygen atom. Its singly charged molecular ion is at $m/z=86$. Its IR spectrum has a strong absorption at $1718$ $\\mathrm{cm^{-1}}$. Positive controls confirm that the reagents work, but X gives negative silver-mirror and iodoform tests. Deduce its condensed structure and explain how the evidence excludes the other open-chain carbonyl isomers. (Relative atomic masses: H = 1.0, C = 12.0, O = 16.0.)",
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "marks": 8,
+          "totalMarks": 8,
+          "questionTextZh": "分別把一塊有塗層試片和一塊相配的無塗層空白試片加入相同而過量的氫氯酸。兩塊底材各耗用相同摩爾數的酸。氧化鎂塗層完全溶解。把每份剩餘酸液連同洗液分別調校至 $100.0$ $\\mathrm{cm^3}$。由每份溶液各移取 $25.00$ $\\mathrm{cm^3}$，以 $0.1000$ $\\mathrm{mol\\,dm^{-3}}$ 氫氧化鈉滴定至恰好中和剩餘酸。空白的滴定管初、末讀數分別為 $1.35$ 和 $24.95$ $\\mathrm{cm^3}$。塗層覆蓋的總面積為 $18.0$ $\\mathrm{cm^2}$。",
+          "questionTextEn": "Matched coated and uncoated blank coupons are treated separately with identical excess portions of hydrochloric acid. The two substrates consume equal amounts of acid. The magnesium oxide coating dissolves completely. Each residual acid solution, including rinsings, is made up separately to $100.0$ $\\mathrm{cm^3}$. A $25.00$ $\\mathrm{cm^3}$ aliquot of each is titrated with $0.1000$ $\\mathrm{mol\\,dm^{-3}}$ sodium hydroxide to neutralise just the residual acid. Initial and final burette readings for the blank are $1.35$ and $24.95$ $\\mathrm{cm^3}$. The total coated area is $18.0$ $\\mathrm{cm^2}$.",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "totalMarks": 2,
+              "taskType": "calc",
+              "questionTextZh": "計算空白試片移走後，整份溶液中剩餘氫氯酸的摩爾數。",
+              "questionTextEn": "Calculate the amount of hydrochloric acid remaining in the entire blank solution after removal of the coupon.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "taskType": "explain",
+              "questionTextZh": "若以相同份量但從未接觸底材的酸作空白，所算出的塗層單位面積質量會偏高還是偏低？解釋答案。",
+              "questionTextEn": "If the blank used the same portion of acid but never contacted a substrate, would the calculated coating mass per unit area be high or low? Explain.",
+              "subParts": []
+            },
+            {
+              "label": "iii",
+              "marks": 4,
+              "totalMarks": 4,
+              "taskType": "calc",
+              "questionTextZh": "有塗層試片的分取液需用 $13.60$ $\\mathrm{cm^3}$ 氫氧化鈉溶液。計算塗層的單位面積質量，以 $\\mathrm{mg\\,cm^{-2}}$ 表示，並判斷是否達到最少 $4.80$ $\\mathrm{mg\\,cm^{-2}}$ 的驗收規格。（相對原子質量：Mg = 24.3，O = 16.0。）",
+              "questionTextEn": "The aliquot from the coated coupon requires $13.60$ $\\mathrm{cm^3}$ of sodium hydroxide solution. Calculate the coating mass per unit area in $\\mathrm{mg\\,cm^{-2}}$ and decide whether it meets the minimum acceptance specification of $4.80$ $\\mathrm{mg\\,cm^{-2}}$. (Relative atomic masses: Mg = 24.3, O = 16.0.)",
+              "subParts": []
+            }
+          ]
+        }
+      ],
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": true,
+      "isCrossTopic": false,
+      "crossTopics": [],
+      "usesHence": true,
+      "hasImage": false,
+      "imageUrl": null,
+      "figureSpecId": null,
+      "imageDescription": "",
+      "designId": "C2-P2ANA",
+      "_verify": {
+        "reference": "2021 Chemistry Paper 2, Section C (Analytical Chemistry), supplied blueprint",
+        "referenceSkeleton": "以個別化學測試及光譜辨認物質，再由粗樣返滴定求組成。",
+        "setting": "清洗液的羰基雜質、分餾溫度計錯置、配對底材空白返滴定",
+        "skeleton": "以相層及對照確認訊號 → 修正分餾量度 → 交叉排除羰基異構體 → 用兩份剩餘酸的差值計塗層負載量。",
+        "skeleton-differs": "使用空白與樣本的差值消除底材耗酸及分取效應，並要求證明同分異構體只餘一個。",
+        "difficultyRationale": "分餾計量、分子離子與陰性測試各自只排除部分可能；返滴定另須校正底材及分取體積。",
+        "equations": [
+          "HCl(aq) + NaOH(aq) -> NaCl(aq) + H2O(l)",
+          "MgO(s) + 2HCl(aq) -> MgCl2(aq) + H2O(l)"
+        ]
+      }
+    }
+  ],
+  "questionCount": 1,
+  "topicCode": "ANA"
+}

@@ -1,0 +1,55 @@
+{
+  "paperTitleZh": "物理 全新模擬卷 — 卷二 選修 C 能量和能源的使用（結構題）",
+  "paperTitle": "Physics Mock — Paper 2 Elective C (Structured)",
+  "durationMinutes": 60,
+  "totalMarks": 10,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "C",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F3-P2CSQ",
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "一個假想保溫試驗箱內的物件及空氣可視為一個總熱容量 $C$ 恆定的系統。在指定溫度範圍內，外界以恆定功率 $H$ 向箱內傳熱。箱內有可獨立開關的 $480\\ \\text{W}$ 校準電熱器及一部可逆熱泵。圖 I 列出三次短試驗的平均溫度改變率，熱泵製冷時移走熱量的率恆定。圖 II 為可逆熱泵的流路選擇示意。\n圖 I 的儀器已扣零偏，但真溫度率為表中數值的同一未知倍率。在另一短試驗，校準電熱器及熱泵均關掉；另一外部熱源在 $60.0\\ \\text{s}$ 內傳入 $14.4\\ \\text{kJ}$，獨立溫度計顯示升溫 $1.00\\ \\text{K}$，原有漏熱率 $H$ 不變。有人認為 $C=14.4\\ \\text{kJ K}^{-1}$。判斷其說法並求 $H$、$C$ 及倍率。現從同一初溫執行試驗 II 運作 $2.00\\ \\text{min}$ 及試驗 III 運作 $1.00\\ \\text{min}$，次序可互換，切換不需時間。溫度相對初值須一直在 $-2.20$ 至 $+2.60\\ \\text{K}$ 內。哪個次序可行？（2 分）",
+          "questionTextEn": "The contents and air of a hypothetical insulated test chamber behave as one system of constant total heat capacity $C$. In the specified temperature range, heat enters from outside at constant rate $H$. The chamber has an independently switched $480\\ \\text{W}$ calibration heater and a reversible heat pump. Figure I lists average temperature rates for three short trials. The heat pump extracts heat at a constant rate when cooling. Figure II shows selectable paths of the reversible pump.\nFigure I has been corrected for zero offset, but true temperature rates are a common unknown multiple of the tabulated values. In a separate short trial both the calibration heater and heat pump are off; another external source delivers $14.4\\ \\text{kJ}$ in $60.0\\ \\text{s}$, and an independent thermometer shows a rise of $1.00\\ \\text{K}$. The original heat ingress H is unchanged. Someone claims $C=14.4\\ \\text{kJ K}^{-1}$. Assess the claim and obtain H, C and the multiplier. Starting at the same initial temperature, run trial II for $2.00\\ \\text{min}$ and trial III for $1.00\\ \\text{min}$ in either order, with instantaneous switching. Temperature relative to its initial value must remain between $-2.20$ and $+2.60\\ \\text{K}$ throughout. Which order is feasible? (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "另一短試驗的溫度率儀器讀數為 $-1.30\\ \\text{K min}^{-1}$，讀數減真值的零偏為 $+0.150$ 或 $-0.150\\ \\text{K min}^{-1}$。校準電熱器可能全開或關掉。獨立量測指出熱泵移熱率比試驗 III 至少低 300 W，但仍大於 1170 W。H 不變。辨別電熱器狀態與零偏，並求移熱率差值。（1 分）",
+          "questionTextEn": "In another short trial the temperature-rate instrument reads $-1.30\\ \\text{K min}^{-1}$ with offset (reading minus true) either $+0.150$ or $-0.150\\ \\text{K min}^{-1}$. The calibration heater is either fully on or off. Independent measurements show that pump heat extraction is at least 300 W less than in trial III but still exceeds 1170 W. H is unchanged. Identify the heater state and offset, and obtain the difference in extraction rate. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "另一次用電試驗中，熱泵以原設定連續運作 24.0 min，校準電熱器初時開啟，6.00 min 後才關掉。共同電表累積增量讀數於 6.00 及 24.0 min 分別為 0.111、0.324 kWh；兩讀數均含相同零偏（讀數減真值），為 0 或 0.0120 kWh。開關記錄只確定電熱器於第 8 至第 12 min 之間關掉。哪個零偏相容？求熱泵電功率，並判斷電熱器是否在第 10.0 min 前關掉。（1 分）",
+          "questionTextEn": "In a separate electricity trial the pump runs continuously at its original setting for 24.0 min; the calibration heater is initially on and switches off after minute 6.00. Common-meter cumulative-increase readings at 6.00 and 24.0 min are 0.111 and 0.324 kWh, both with the same offset (reading minus true), either 0 or 0.0120 kWh. A switch log establishes only that the heater switches off between minutes 8 and 12. Which offset is compatible? Obtain pump electrical power and decide whether the heater switched off before minute 10.0. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "求試驗 III 的製冷性能係數。熱泵製暖有原設定（吸熱率及電功率與原製冷相同）及另一設定（吸熱率 $1.45\\ \\text{kW}$、電功率 $0.550\\ \\text{kW}$）。兩個各 $1.00\\ \\text{h}$ 的時段室內需熱率分別為 $2.15$ 及 $2.28\\ \\text{kW}$；每個設定恰須使用一個時段。第一段熱泵剩餘熱量可儲存，第二段開始時保留 $80\\%$ 並在第二段均勻放熱。額外電熱器只補足不足，輸入全轉為室內熱量。兩時段各自總電功率不得超過 $0.735\\ \\text{kW}$。比較兩設定的製暖性能係數，求先用原設定所需的最低貯熱保留比例，並決定可行次序與各時段額外電熱功率。（3 分）",
+          "questionTextEn": "Find the cooling coefficient of performance in trial III. For heating the pump has its original setting (same heat absorption and electrical input as original cooling) and an alternative setting (heat absorption $1.45\\ \\text{kW}$, electrical input $0.550\\ \\text{kW}$). Indoor heat demands in two successive $1.00\\ \\text{h}$ periods are $2.15$ and $2.28\\ \\text{kW}$; each setting must be used for exactly one period. Surplus pump heat from the first period can be stored; $80\\%$ remains at the start of the second period and is released uniformly during it. A supplementary resistive heater supplies only any shortfall, converting all its input into indoor heat. Total electrical power in each period must not exceed $0.735\\ \\text{kW}$. Compare the heating coefficients of performance, find the minimum heat retention fraction needed if the original setting is used first, and determine the feasible order and supplementary heater powers in both periods. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "圖 II 的兩個設定使用相同壓縮機及膨脹閥。一次測試在 J、K 量得製冷劑平均壓強 $920$、$310\\ \\text{kPa}$，兩換熱器平均製冷劑溫度分別為 $32$、$9\\ ^\\circ\\text{C}$。室內、室外空氣溫度分別為 $29$、$12\\ ^\\circ\\text{C}$。設定及量測標籤可能有一項錯誤：原標籤 J、K 正確，或兩者的整組壓強及溫度被互換。已知在此測試室內熱交換方向必須為向室內空氣放熱且製冷劑在兩換熱器的熱傳方向須與正常循環相容。判斷標籤是否互換、閥設定，並指出室外換熱器的熱傳方向。（2 分）",
+          "questionTextEn": "The two settings in Figure II use the same compressor and expansion valve. A test reports average refrigerant pressures at J and K of $920$ and $310\\ \\text{kPa}$ and average refrigerant temperatures of $32$ and $9\\ ^\\circ\\text{C}$ respectively. Indoor and outdoor air temperatures are $29$ and $12\\ ^\\circ\\text{C}$ respectively. Either the J and K labels are correct or their complete pressure and temperature readings have been interchanged. In this test the indoor exchanger must release heat to indoor air and the heat-transfer directions at both exchangers must be consistent with normal operation. Determine whether labels were swapped, identify the valve setting, and state the outdoor heat-transfer direction. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "在另一試驗中採用試驗 III 的製冷迴路，室內外換熱器 J、K 標籤沒有互換。只反轉兩風扇而不改製冷劑迴路；室內移熱率可能變為原來的 0.50 或 0.25，校準電熱器可能開啟或關掉。H 不變，實測室溫每分鐘上升 0.040 至 0.070 K。辨別移熱率比例及電熱器狀態，並判斷升溫是否證明熱泵轉為製暖。（1 分）",
+          "questionTextEn": "In a separate test the cooling circuit of trial III is used, with indoor and outdoor exchanger labels J and K not interchanged. Both fans are reversed without changing the refrigerant circuit; indoor heat extraction becomes either 0.50 or 0.25 of its original value and the calibration heater is either on or off. H is unchanged. The measured chamber temperature rises by 0.040 to 0.070 K per minute. Identify the extraction ratio and heater state, and decide whether warming proves the pump has switched to heating. (1 mark)",
+          "totalMarks": 1
+        }
+      ]
+    }
+  ]
+}
