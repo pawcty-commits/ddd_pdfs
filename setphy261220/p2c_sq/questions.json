@@ -1,0 +1,43 @@
+{
+  "paperTitleZh": "物理 全新模擬卷 — 卷二 選修 C 能量和能源的使用（結構題）",
+  "paperTitle": "Physics Mock — Paper 2 Elective C (Structured)",
+  "durationMinutes": 60,
+  "totalMarks": 10,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "C",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F4-P2CSQ",
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一個純理論的核裂變模型以假想核素 X 為燃料。X 的核子數為 $237$，摩爾質量為 $0.237\\ \\text{kg mol}^{-1}$；X 吸收一個中子後有兩種可能的裂變途徑（見圖）。每核子結合能（以 MeV 表示）：X 為 $7.62$，途徑 P 的產物 U、V 分別為 $8.56$、$8.38$，途徑 Q 的產物 W、Y 分別為 $8.49$、$8.46$。游離中子的結合能為零。假設總質量及能量守恆，且釋出的能量可全部收集為熱能。\n兩種獨立計數模式的每次裂變平均讀數分別為 $2.21$ 及 $1.71$。模式 1 對路徑 P、Q 每粒釋出中子的記錄機會分別為 $0.80$ 及 $0.50$；模式 2 則為 $0.40$ 及 $0.90$。兩個平均讀數均包括每次裂變同一未知的額外本底數值。兩途徑的發生比例恆定。一個假想發電模型以 $18.0\\ \\text{kg}$ 純 X 燃料開始運行；當原有燃料的 $75\\%$ 已裂變時須停止運行。發電效率為 $36\\%$，運行時輸出電功率為 $16.0\\ \\text{MW}$，在每一天中運行時間佔 $65\\%$，其餘時間可忽略裂變。取 $1\\ \\text{MeV}=1.602\\times10^{-13}\\ \\text{J}$、阿佛加德羅常數為 $6.022\\times10^{23}\\ \\text{mol}^{-1}$。\n求沿路徑 P 發生裂變的比例。（2 分）",
+          "questionTextEn": "A purely theoretical fission model uses a hypothetical nuclide X as fuel. X has nucleon number $237$ and molar mass $0.237\\ \\text{kg mol}^{-1}$. Following absorption of one neutron, X can undergo either of two fission routes (see diagram). Binding energies per nucleon in MeV are: X $7.62$; U and V in route P $8.56$ and $8.38$; W and Y in route Q $8.49$ and $8.46$. Free neutrons have zero binding energy. Assume mass-energy conservation and that all energy released can be collected as heat.\nThe proportions of fissions following the two routes are constant. Two independent counting modes record mean counts per fission of $2.21$ and $1.71$. The probability of detecting each emitted neutron in mode 1 is $0.80$ for route P and $0.50$ for route Q; in mode 2 it is $0.40$ for P and $0.90$ for Q. Each mean count includes the same unknown additive background contribution per fission. A hypothetical electricity-generation model begins with $18.0\\ \\text{kg}$ of pure X fuel; it must stop after $75\\%$ of the initial fuel has undergone fission. Electrical conversion efficiency is $36\\%$. Electrical output during operation is $16.0\\ \\text{MW}$ and the operating fraction of each day is $65\\%$; fission is negligible at other times. Take $1\\ \\text{MeV}=1.602\\times10^{-13}\\ \\text{J}$ and the Avogadro constant as $6.022\\times10^{23}\\ \\text{mol}^{-1}$.\nFind the fraction of fissions following route P. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "求每次裂變平均釋出的能量，以 MeV 表示。（3 分）",
+          "questionTextEn": "Find the mean energy released per fission in MeV. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "求發電模型可運行的日曆日數（包括每日不運行的時段）。（3 分）",
+          "questionTextEn": "Find the number of calendar days before the model must stop, including daily idle periods. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "d",
+          "questionTextZh": "若改為所有裂變皆經途徑 Q，且每日運行比例增至 $70\\%$，其餘條件不變，判斷可運行的日曆日數會增加還是減少，並以數值比支持答案。（2 分）",
+          "questionTextEn": "If all fissions instead follow route Q and the operating fraction rises to $70\\%$, with other conditions unchanged, determine whether the number of calendar days increases or decreases and support your answer with a numerical ratio. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    }
+  ]
+}

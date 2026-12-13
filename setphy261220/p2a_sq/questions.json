@@ -1,0 +1,43 @@
+{
+  "paperTitleZh": "物理 全新模擬卷 — 卷二 選修 A 天文學及航天科學（結構題）",
+  "paperTitle": "Physics Mock — Paper 2 Elective A (Structured)",
+  "durationMinutes": 60,
+  "totalMarks": 10,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "A",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F4-P2ASQ",
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一顆假想恆星發生爆發。直接光及被兩片薄塵埃雲散射的光先後抵達地球。兩片雲與恆星的視角間距分別為 $\\theta=1.50\\times10^{-3}\\ \\text{rad}$ 及 $2\\theta$。兩雲相對恆星沿視線方向的偏移相同，其量值為視角間距較小的雲與恆星的橫向間距的 $0.75$ 倍，但偏移的方向未知。兩束散射光相對直接光的到達時差分別為 $3.60$ 及 $5.20$ 年。星距遠大於雲的偏移；計算程差時視各視線為平行。\n恆星爆發前及最亮時的總輻射視星等分別為 $10.2$ 及 $7.7$，星際塵埃在兩個時刻令視星等增加同一未知數值。兩個時刻的輻射均近似黑體，峰值波長分別為 $660\\ \\text{nm}$ 及 $440\\ \\text{nm}$。\n爆發後氣體沿同一薄球殼向外膨脹。某一譜線的實驗室波長為 $615.00\\ \\text{nm}$。在圖中一對對稱位置 U、V 的譜線波長為 $615.20\\ \\text{nm}$ 及 $615.80\\ \\text{nm}$；每個位置的膨脹速度沿視線分量的量值為實際膨脹速率的 $0.600$ 倍。忽略相對論效應。\n判斷兩片塵埃雲在恆星的較遠一側還是較近一側，並估算爆發的直接光傳至地球所需的年數。（2 分）",
+          "questionTextEn": "A hypothetical star undergoes an outburst. Direct light and light scattered by two thin dust clouds arrive at Earth at different times. Their angular separations from the star are $\\theta=1.50\\times10^{-3}\\ \\text{rad}$ and $2\\theta$. The clouds have the same displacement along the line of sight relative to the star: its magnitude is $0.75$ times the transverse separation of the nearer-in-angle cloud from the star, but its sign is unknown. The respective scattered-light delays relative to the direct light are $3.60$ and $5.20$ years. The distance to the star greatly exceeds all cloud offsets; treat the lines of sight as parallel when calculating path differences.\nThe star’s bolometric apparent magnitudes before and at maximum light are $10.2$ and $7.7$. Interstellar dust increases the apparent magnitude by the same unknown amount at both epochs. The radiation is approximately black-body radiation at both epochs, with peak wavelengths $660\\ \\text{nm}$ and $440\\ \\text{nm}$ respectively.\nAfter the outburst, gas expands radially on a thin spherical shell. A spectral line has laboratory wavelength $615.00\\ \\text{nm}$. At two symmetric positions U and V in the figure the wavelengths are $615.20\\ \\text{nm}$ and $615.80\\ \\text{nm}$. The magnitude of the line-of-sight component of the expansion velocity at each is $0.600$ times the actual expansion speed. Neglect relativistic effects.\nDetermine whether the two clouds are on the farther or nearer side of the star, and estimate the travel time of direct outburst light to Earth in years. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "兩個校準光源 P、Q 具有相同總光度。Q 與地球的距離為 P 的一半。P 的光穿過一層與恆星視線上相同的灰色塵埃層，Q 的光穿過三層相同的塵埃層。量得 $m_Q-m_P=-0.105$。求恆星最亮時的絕對總輻射星等。取 $1\\ \\text{pc}=3.262\\ \\text{ly}$。（2 分）",
+          "questionTextEn": "Two calibration sources P and Q have equal bolometric luminosities. Q is half as distant from Earth as P. Light from P passes through one grey dust layer identical to that along the star’s line of sight, while light from Q passes through three identical layers. The measured magnitude difference is $m_Q-m_P=-0.105$. Find the star’s bolometric absolute magnitude at maximum light. Take $1\\ \\text{pc}=3.262\\ \\text{ly}$. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "求最亮時恆星的等效輻射半徑與爆發前之比。（3 分）",
+          "questionTextEn": "Find the ratio of the star’s effective radiating radius at maximum light to that before the outburst. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "d",
+          "questionTextZh": "若氣體保持相同膨脹速率，估算球殼外緣視半徑每年增加多少角秒。取 $1$ 年為 $3.156\\times10^7\\ \\text{s}$、$1\\ \\text{ly}=9.46\\times10^{15}\\ \\text{m}$，$1\\ \\text{rad}=206265$ 角秒。（3 分）",
+          "questionTextEn": "If the gas maintains the same expansion speed, estimate the annual increase of the apparent angular radius of the shell rim in arcsec. Take a year as $3.156\\times10^7\\ \\text{s}$, $1\\ \\text{ly}=9.46\\times10^{15}\\ \\text{m}$ and $1\\ \\text{rad}=206265$ arcsec. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    }
+  ]
+}

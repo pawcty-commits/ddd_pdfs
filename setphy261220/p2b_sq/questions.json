@@ -1,0 +1,43 @@
+{
+  "paperTitleZh": "物理 全新模擬卷 — 卷二 選修 B 原子世界（結構題）",
+  "paperTitle": "Physics Mock — Paper 2 Elective B (Structured)",
+  "durationMinutes": 60,
+  "totalMarks": 10,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F4-P2BSQ",
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "某假想光電管的金屬陰極可用兩種單色光照射，光子能量分別為 $3.80\\ \\text{eV}$ 及 $5.30\\ \\text{eV}$，記作光束 P、Q。電勢差錶的帶符號讀數 $V_m$ 與真正的反向電勢差 $U$ 的關係為 $V_m=aU+b$，其中 $a$、$b$ 均未知。校準時，真正電勢差 $+1.60\\ \\text{V}$ 及 $-1.60\\ \\text{V}$ 的錶讀數分別為 $+2.35\\ \\text{V}$ 及 $-1.65\\ \\text{V}$。正的 $U$ 阻礙電子由陰極向收集極移動。兩束光分別照射時，光電流剛減至零的錶讀數分別為 $1.100\\ \\text{V}$、$2.975\\ \\text{V}$。\n在此簡化模型中，每束光產生的光電子沿收集方向的初始動能均勻分布在零至該束光所能產生的最大動能之間。若真反向電勢差為 $U$，只有初始動能大於 $eU$ 的電子到達收集極。兩束光的每個入射光子產生一個這種電子的機會相同，且各自的入射光功率均為 $2.40\\ \\text{\\mu W}$。假設這些模型條件在下列各次量度維持不變。\n求兩束光所產生光電子的最大初始動能，以電子伏特表示。（2 分）",
+          "questionTextEn": "The metal cathode of a hypothetical photocell can be illuminated by two monochromatic beams P and Q with photon energies $3.80\\ \\text{eV}$ and $5.30\\ \\text{eV}$. The signed voltmeter reading $V_m$ is related to the true retarding potential $U$ by $V_m=aU+b$, where both $a$ and $b$ are unknown. Calibration at true potentials $+1.60\\ \\text{V}$ and $-1.60\\ \\text{V}$ gives readings $+2.35\\ \\text{V}$ and $-1.65\\ \\text{V}$ respectively. Positive $U$ opposes electrons travelling from cathode to collector. When each beam illuminates the cathode separately, the meter reads $1.100\\ \\text{V}$ and $2.975\\ \\text{V}$ respectively just as photocurrent vanishes.\nIn a simplified model, the initial kinetic energies of photoelectrons travelling towards the collector are uniformly distributed from zero to the maximum for each beam. At true retarding potential $U$, electrons reach the collector when their initial kinetic energies exceed $eU$. The probability of producing one such electron per incident photon is the same for both beams. Each beam has incident optical power $2.40\\ \\text{\\mu W}$. Assume these model conditions apply throughout.\nFind the maximum initial kinetic energy of photoelectrons produced by each beam, in electronvolts. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "另一次獨立試驗用同一陰極及一束光子能量未知的單色光 S，S 的光功率等於 Q。真正反向電勢差為零時，S 的光電流是 Q 的 $53/48$ 倍；把真正反向電勢差增加至 $0.800\\ \\text{V}$，S 的光電流減至其原來的一半。根據此獨立試驗求 S 的光子能量、金屬功函數及臨閾波長。取 $hc=1240\\ \\text{eV nm}$。（3 分）",
+          "questionTextEn": "An independent test uses the same cathode and a monochromatic beam S of unknown photon energy, with optical power equal to Q. At zero true retarding potential, S gives $53/48$ times Q’s photocurrent. Increasing the true retarding potential to $0.800\\ \\text{V}$ reduces S’s photocurrent to half its original value. From this independent test determine S’s photon energy, the metal work function and threshold wavelength. Take $hc=1240\\ \\text{eV nm}$. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "兩束光同時照射陰極，錶讀數為 $1.850\\ \\text{V}$，電流為 $0.0900\\ \\text{\\mu A}$。求每個入射光子產生一個上述電子的機會。（3 分）",
+          "questionTextEn": "Both beams illuminate the cathode simultaneously. The meter reads $1.850\\ \\text{V}$ and the current is $0.0900\\ \\text{\\mu A}$. Find the probability of producing one such electron per incident photon. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "d",
+          "questionTextZh": "兩束光各自照射時，調節至真正反向電勢差為 $0.400\\ \\text{V}$。求光電流之比 $I_P/I_Q$。（2 分）",
+          "questionTextEn": "With each beam illuminating separately, set the true retarding potential to $0.400\\ \\text{V}$. Find the photocurrent ratio $I_P/I_Q$. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    }
+  ]
+}

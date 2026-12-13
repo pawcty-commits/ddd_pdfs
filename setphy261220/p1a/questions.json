@@ -1,0 +1,464 @@
+[
+  {
+    "questionNumber": 1,
+    "section": "A",
+    "category": "熱和氣體/Heat and Gases",
+    "questionText": "一款假想密封相變材料由液態開始冷卻，冷卻器從材料抽取熱量的率在 $t=90\\ \\text{s}$ 時由 $24\\ \\text{W}$ 改為 $36\\ \\text{W}$。線圖顯示材料的溫度。材料在平台開始及結束時分別為全液態及全固態。以下哪些正確？\n(1) 在 $t=120\\ \\text{s}$ 時固態質量佔總質量的 $5/8$。\n(2) 在平台期間分子的平均動能不變。\n(3) 平台前後的溫度下降率相同，表示兩態的熱容量相同。\nA hypothetical sealed phase-change material cools from the liquid state. The rate of energy extraction changes from $24\\ \\text{W}$ to $36\\ \\text{W}$ at $t=90\\ \\text{s}$. The graph shows its temperature. The material is fully liquid and fully solid at the start and end of the plateau respectively. Which statements are correct?\n(1) At $t=120\\ \\text{s}$, the solid fraction by mass is $5/8$.\n(2) The mean molecular kinetic energy remains unchanged on the plateau.\n(3) Equal cooling gradients before and after the plateau imply equal heat capacities of the two phases.",
+    "imageUrl": "q1.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (2)\n(2) only",
+      "C": "只有 (1) 及 (2)\n(1) and (2) only",
+      "D": "只有 (2) 及 (3)\n(2) and (3) only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 2,
+    "section": "A",
+    "category": "熱和氣體/Heat and Gases",
+    "questionText": "一個可伸縮的採樣室與外界相通，內含單原子理想氣體。由狀態 I 至 II，外界壓強變為原來的 $5/6$，室內容積變為原來的 $9/8$，絕對溫度變為原來的 $5/4$。各狀態均已達平衡。以下哪些正確？\n(1) 室內分子數目減少四分之一。\n(2) 室內分子的平均間距增至原來的 $\\sqrt[3]{3/2}$ 倍。\n(3) 室內氣體的總內能增加。\nAn expandable sampling chamber communicates with its surroundings and contains a monatomic ideal gas. From state I to II the external pressure becomes $5/6$, chamber volume $9/8$ and absolute temperature $5/4$ of their original values. Both states are in equilibrium. Which statements are correct?\n(1) The number of molecules in the chamber decreases by one quarter.\n(2) Their mean separation becomes $\\sqrt[3]{3/2}$ times its original value.\n(3) The total internal energy of the gas in the chamber increases.",
+    "imageUrl": "q2.png",
+    "options": {
+      "A": "只有 (1) 及 (2)\n(1) and (2) only",
+      "B": "只有 (1) 及 (3)\n(1) and (3) only",
+      "C": "只有 (2)\n(2) only",
+      "D": "只有 (2) 及 (3)\n(2) and (3) only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 3,
+    "section": "A",
+    "category": "熱和氣體/Heat and Gases",
+    "questionText": "三個假想固體樣本 J、K、L 的熱容量分別為 $C_J,C_K,C_L$，在絕熱環境內進行兩次試驗。每次使用相同的三個樣本，熱容量不隨溫度改變。試驗 I：J、K、L 的初溫為 $92,32,47\\ ^\\circ\\text{C}$，平衡溫度為 $57\\ ^\\circ\\text{C}$。試驗 II：初溫為 $42,82,27\\ ^\\circ\\text{C}$，平衡溫度為 $52\\ ^\\circ\\text{C}$。哪個熱容量之比符合兩次試驗？\nThree hypothetical solid specimens J, K and L have heat capacities $C_J,C_K,C_L$. Two trials are performed in thermal insulation, using the same three specimens each time. Their heat capacities are temperature-independent. Trial I: initial temperatures $92,32,47\\ ^\\circ\\text{C}$; equilibrium $57\\ ^\\circ\\text{C}$. Trial II: initial temperatures $42,82,27\\ ^\\circ\\text{C}$; equilibrium $52\\ ^\\circ\\text{C}$. Which heat capacity ratio satisfies both trials?",
+    "imageUrl": "q3.png",
+    "options": {
+      "A": "$1:1:1$",
+      "B": "$2:2:1$",
+      "C": "$37:39:32$",
+      "D": "$55:53:42$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 4,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "一個小型感應器置於光滑斜槽上，水平向右的推力 $H$ 及豎直向上的拉力 $U$ 使其靜止。斜槽向右升高。初時 $U=0$，槽的法向反作用力為 $N_0$。調節兩力後，反作用力為 $0.64N_0$，感應器仍靜止。此時 $H$ 與初值 $H_0$ 之比為何？\nA small sensor rests in a smooth channel rising to the right. A horizontal push $H$ to the right and an upward vertical pull $U$ hold it at rest. Initially $U=0$ and the normal reaction is $N_0$. After adjusting both forces the reaction is $0.64N_0$, with the sensor still at rest. What is the ratio of $H$ to its initial value $H_0$?",
+    "imageUrl": "q4.png",
+    "options": {
+      "A": "$0.36$",
+      "B": "$0.64$",
+      "C": "$1.36$",
+      "D": "$1.56$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 5,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "一粒在空中飛行的測試粒子不受空氣阻力。它在時刻 $t$ 及 $t+0.80\\ \\text{s}$ 的速率分別為 $13.0$ 及 $9.00\\ \\text{m s}^{-1}$。它在 $t-0.45\\ \\text{s}$ 時的速率最接近哪個數值？\nA test particle in flight experiences negligible air resistance. At times $t$ and $t+0.80\\ \\text{s}$ its speeds are $13.0$ and $9.00\\ \\text{m s}^{-1}$ respectively. Which value is closest to its speed at $t-0.45\\ \\text{s}$?",
+    "imageUrl": "q5.png",
+    "options": {
+      "A": "$8.70\\ \\text{m s}^{-1}$",
+      "B": "$12.1\\ \\text{m s}^{-1}$",
+      "C": "$16.5\\ \\text{m s}^{-1}$",
+      "D": "$17.4\\ \\text{m s}^{-1}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 6,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "圖示一支水平測試槓桿，可繞左端支點轉動。向上作用於距支點 $x$ 的試件的力為 $F$；試件對槓桿施向下的力。槓桿重力矩為 $0.84\\ \\text{N m}$，驅動器最多可提供逆時針力矩 $4.44\\ \\text{N m}$，而接頭可承受的試件力最多為 $18\\ \\text{N}$。哪條線圖表示可施於試件的最大 $F$ 隨 $x$ 的變化？\nA horizontal test lever pivots at its left end. It exerts an upward force $F$ on a specimen at distance $x$; the specimen exerts a downward force on the lever. The weight of the lever produces a moment of $0.84\\ \\text{N m}$, the actuator supplies at most $4.44\\ \\text{N m}$ anticlockwise, and the joint tolerates a specimen force of at most $18\\ \\text{N}$. Which graph shows the maximum $F$ against $x$?",
+    "imageUrl": "q6.png",
+    "options": {
+      "A": "線圖 A\nGraph A",
+      "B": "線圖 B\nGraph B",
+      "C": "線圖 C\nGraph C",
+      "D": "線圖 D\nGraph D"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 7,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "一個密封空心擺錘在液體中擺動。把它靜止懸掛於空氣中及完全浸沒於液體中時，張力讀數分別為 $20.0\\ \\text{N}$ 和 $9.00\\ \\text{N}$，忽略空氣的上托力。擺錘完全浸沒，在最低點向右運動；此時繩張緊，向心加速度的量值為 $0.30g$，另受水平液體阻力。以下哪個隔離體圖的豎直力比例及水平力方向正確？\nA sealed hollow pendulum bob swings in a liquid. When suspended at rest in air and fully immersed in the liquid, the tension readings are $20.0\\ \\text{N}$ and $9.00\\ \\text{N}$ respectively. Neglect upthrust in air. At the lowest point the fully immersed bob moves right, the string is taut, and its centripetal acceleration has magnitude $0.30g$. It also experiences horizontal liquid drag. Which free-body diagram has the correct vertical force proportions and horizontal force direction?",
+    "imageUrl": "q7.png",
+    "options": {
+      "A": "圖 A\nDiagram A",
+      "B": "圖 B\nDiagram B",
+      "C": "圖 C\nDiagram C",
+      "D": "圖 D\nDiagram D"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 8,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "六件相同均勻的圓柱形印模，每件重 $W$、高 $h$，初時在水平桌面疊成三柱，高度分別為 $3h,2h,h$。最終排列為兩柱，每柱高 $3h$。機械臂每次搬運一件印模，降低印模時可回收其重力勢能，升降均無其他能量散失。由初態至終態的最少淨輸入功為何？\nSix identical uniform cylindrical printing dies, each of weight $W$ and height $h$, initially form three stacks on a horizontal table of heights $3h,2h,h$. Finally they form two stacks each $3h$ high. A robot moves one die at a time and recovers gravitational potential energy when lowering a die, with no other energy losses. What is the minimum net work input from the initial to final arrangement?",
+    "imageUrl": "q8.png",
+    "options": {
+      "A": "$Wh$",
+      "B": "$2Wh$",
+      "C": "$3Wh$",
+      "D": "$4Wh$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 9,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "在光滑水平面上，一個滑行圓片的初動量為 $p$，向東。它先受到向北、量值為 $2p$ 的衝量，然後在圖示位置 M 受到垂直於當時運動方向、指向東南方的衝量，量值為 $\\sqrt5p$。第二次衝量後，哪條直線路徑正確？\nA gliding disc on a smooth horizontal surface initially has momentum $p$ eastwards. It receives a northward impulse of magnitude $2p$, then at M an impulse perpendicular to its current motion, directed towards the south-east, of magnitude $\\sqrt5p$. Which straight path after the second impulse is correct?",
+    "imageUrl": "q9.png",
+    "options": {
+      "A": "路徑 A\nPath A",
+      "B": "路徑 B\nPath B",
+      "C": "路徑 C\nPath C",
+      "D": "路徑 D\nPath D"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 10,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "兩個滑塊在水平氣墊路軌上沿同一方向移動。後方滑塊質量 $3m$、速率 $7u$；前方滑塊質量 $m$、速率 $3u$。碰撞後兩滑塊分離，總動能的損失不超過 $4mu^2$，亦無動能增加。前方滑塊碰撞後的速率可能為哪些？\n(1) $6u$\n(2) $8u$\n(3) $9u$\nTwo gliders travel in the same direction on a horizontal air track. The rear glider has mass $3m$ and speed $7u$; the front one has mass $m$ and speed $3u$. After collision they separate, with total kinetic energy loss no greater than $4mu^2$ and no gain. Which speeds of the front glider after collision are possible?\n(1) $6u$\n(2) $8u$\n(3) $9u$",
+    "imageUrl": "q10.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (1) 及 (2)\n(1) and (2) only",
+      "C": "只有 (2) 及 (3)\n(2) and (3) only",
+      "D": "只有 (3)\n(3) only"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 11,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "兩個樣本盒由不可伸長的輕繩跨過固定光滑輕滑輪連接。左盒質量為 $m$，右盒質量為 $M$。初時右盒向上以 $1.80\\ \\text{m s}^{-1}$ 運動；它上升 $0.66\\ \\text{m}$ 後瞬時靜止，繩保持張緊。$M/m$ 最接近哪個值？\nTwo sample carriers are linked by a light inextensible string over a smooth fixed light pulley. The left carrier has mass $m$, the right $M$. Initially the right carrier moves upwards at $1.80\\ \\text{m s}^{-1}$. It momentarily stops after rising $0.66\\ \\text{m}$, with the string taut. Which value is closest to $M/m$?",
+    "imageUrl": "q11.png",
+    "options": {
+      "A": "$0.600$",
+      "B": "$1.25$",
+      "C": "$1.67$",
+      "D": "$2.00$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 12,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "兩粒測試粒子 J、K 在同一水平面上方拋出。圖示兩者的豎直速度 $v_y$ 隨時間的變化，兩者在各線段終點著地。J 的水平速率為 $5.4\\ \\text{m s}^{-1}$，K 的為 $7.2\\ \\text{m s}^{-1}$。不計空氣阻力。以下哪些正確？\n(1) J 的拋射點較 K 高。\n(2) J 的飛行時間較 K 長。\n(3) J 著地速率較 K 大。\nTwo test particles J and K are projected above the same horizontal plane. The graph shows vertical velocity $v_y$ against time, with each landing at the end of its line. The horizontal speeds of J and K are $5.4$ and $7.2\\ \\text{m s}^{-1}$ respectively. Neglect air resistance. Which statements are correct?\n(1) J starts higher than K.\n(2) J has the longer flight time.\n(3) J lands at a greater speed than K.",
+    "imageUrl": "q12.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (1) 及 (3)\n(1) and (3) only",
+      "C": "只有 (2) 及 (3)\n(2) and (3) only",
+      "D": "只有 (2)\n(2) only"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 13,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "一件不規則平面展品的四個可能重心位置如圖。第一次由 A 懸掛時展品靜止，鉛垂線經過 B。第二次把一件質量等於展品質量的細小配重固定在 C，並由 D 懸掛組合體。此時鉛垂線經過 E。展品本身的重心在哪個位置？\nFour possible centres of gravity of an irregular flat exhibit are shown. When first suspended at A, its plumb line passes through B. Next a small counterweight of mass equal to that of the exhibit is fixed at C and the combination suspended from D. Its plumb line now passes through E. Where is the centre of gravity of the exhibit alone?",
+    "imageUrl": "q13.png",
+    "options": {
+      "A": "位置 P\nPoint P",
+      "B": "位置 Q\nPoint Q",
+      "C": "位置 R\nPoint R",
+      "D": "位置 S\nPoint S"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 14,
+    "section": "A",
+    "category": "波動/Wave Motion",
+    "questionText": "在一個假想聲學試驗場，兩塊互相垂直的反射板沿坐標軸放置。聲源 J 及接收器 K 的坐標如圖。接收器可接收直達聲及每塊板的一次反射聲。聲速為 $346\\ \\text{m s}^{-1}$。忽略多次反射。最先到達的反射聲與直達聲的時差最接近多少？\nIn a hypothetical acoustic test area, two perpendicular reflecting panels lie along the coordinate axes. The source J and receiver K have the coordinates shown. The receiver detects direct sound and sound reflected once from each panel. Sound speed is $346\\ \\text{m s}^{-1}$. Ignore multiple reflections. What is the time difference between the earliest reflected sound and the direct sound?",
+    "imageUrl": "q14.png",
+    "options": {
+      "A": "$0.0136\\ \\text{s}$",
+      "B": "$0.0259\\ \\text{s}$",
+      "C": "$0.0362\\ \\text{s}$",
+      "D": "$0.0588\\ \\text{s}$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 15,
+    "section": "A",
+    "category": "波動/Wave Motion",
+    "questionText": "一個理想水波槽中兩個點波源 J、K 作反相振動，間距為 $4.35\\ \\text{cm}$。假設在任一觀察位置兩列波的振幅相同。波長為 $1.45\\ \\text{cm}$。計算兩波源連線之外的節線分支數目（每條節線在連線兩側的延伸合計為一條；不計沿連線的延長線）。\nTwo point sources J and K in an ideal ripple tank oscillate in antiphase. Assume equal arriving amplitudes at any observation point. Their separation is $4.35\\ \\text{cm}$ and wavelength $1.45\\ \\text{cm}$. Count nodal lines extending off the source axis (count the two extensions on either side of the axis together as one line; exclude extensions along the source axis).",
+    "imageUrl": "q15.png",
+    "options": {
+      "A": "$3$",
+      "B": "$4$",
+      "C": "$5$",
+      "D": "$7$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 16,
+    "section": "A",
+    "category": "波動/Wave Motion",
+    "questionText": "兩個假想波動試驗使用相同頻率的平面波。試驗 J 的波速為試驗 K 的 $1.6$ 倍，單狹縫的闊度分別為 $a_J,a_K$，且 $a_J/a_K=2.0$。假設衍射程度由波長與縫闊之比決定。以下哪些正確？\n(1) J 的衍射程度較 K 小。\n(2) 若只把 J 的頻率降低 $20\\%$，兩者的波長與縫闊之比相同。\n(3) 若把兩縫同時改為原闊度的一半，J 的衍射程度較 K 大。\nTwo hypothetical wave experiments use plane waves at the same frequency. Wave speed in experiment J is $1.6$ times that in K, and slit widths $a_J,a_K$ satisfy $a_J/a_K=2.0$. Assume diffraction is characterised by the ratio of wavelength to slit width. Which statements are correct?\n(1) J shows less diffraction than K.\n(2) Reducing the frequency of J alone by $20\\%$ makes their wavelength-to-width ratios equal.\n(3) Halving both slit widths makes diffraction greater in J than K.",
+    "imageUrl": "q16.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (1) 及 (2)\n(1) and (2) only",
+      "C": "只有 (2) 及 (3)\n(2) and (3) only",
+      "D": "只有 (2)\n(2) only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 17,
+    "section": "A",
+    "category": "波動/Wave Motion",
+    "questionText": "兩條同物料、圓形截面的均勻弦線 J、K，其長度比為 $7:5$，直徑比為 $3:4$。兩個橫波脈衝同時由各弦線的一端出發，並同時抵達另一端。兩弦線的張力之比 $T_J:T_K$ 為何？\nTwo uniform strings J and K of the same material and circular cross-section have length ratio $7:5$ and diameter ratio $3:4$. Transverse pulses launched simultaneously from one end of each string arrive simultaneously at their far ends. What is the tension ratio $T_J:T_K$?",
+    "imageUrl": "q17.png",
+    "options": {
+      "A": "$63:80$",
+      "B": "$441:400$",
+      "C": "$147:100$",
+      "D": "$784:225$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 18,
+    "section": "A",
+    "category": "波動/Wave Motion",
+    "questionText": "兩款單色光 J、K 分別照射同一衍射光柵或同一雙縫。光柵週期為雙縫間距的 $3/5$。圖示兩個實驗中亮紋級次 $n$ 與 $\\sin\\theta$ 的關係。線 X 及 Y 分別由哪種組合產生，若 J 波長為 K 的 $4/5$？\nTwo monochromatic beams J and K illuminate either the same diffraction grating or the same double slit. The grating period is $3/5$ of the double-slit separation. The graph shows bright-order $n$ against $\\sin\\theta$ for two experiments. Which combinations produce X and Y respectively, if J has $4/5$ of K’s wavelength?",
+    "imageUrl": "q18.png",
+    "options": {
+      "A": "X: J 光柵；Y: K 雙縫\nX: J grating; Y: K double slit",
+      "B": "X: K 光柵；Y: J 雙縫\nX: K grating; Y: J double slit",
+      "C": "X: J 雙縫；Y: K 光柵\nX: J double slit; Y: K grating",
+      "D": "X: K 雙縫；Y: J 光柵\nX: K double slit; Y: J grating"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 19,
+    "section": "A",
+    "category": "波動/Wave Motion",
+    "questionText": "一個成像架上物件及屏幕最初相距 $72\\ \\text{cm}$，其間的凸透鏡焦距為 $16\\ \\text{cm}$，在屏幕上形成放大的清晰像。物件現向屏幕移動 $8\\ \\text{cm}$。屏幕固定，透鏡可更換及沿架移動，但透鏡與物件的距離不得小於 $19\\ \\text{cm}$。以下哪個焦距可產生最大的清晰像？\nAn imaging bench initially has an object and screen $72\\ \\text{cm}$ apart. A convex lens of focal length $16\\ \\text{cm}$ between them forms a sharp enlarged image. The object is then moved $8\\ \\text{cm}$ towards the screen. The screen is fixed; the lens may be replaced and moved along the bench, but its distance from the object must be at least $19\\ \\text{cm}$. Which focal length gives the largest sharp image?",
+    "imageUrl": "q19.png",
+    "options": {
+      "A": "$11\\ \\text{cm}$",
+      "B": "$13\\ \\text{cm}$",
+      "C": "$15\\ \\text{cm}$",
+      "D": "$17\\ \\text{cm}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 20,
+    "section": "A",
+    "category": "波動/Wave Motion",
+    "questionText": "兩個相干聲源 J、K 發出相同振幅的聲波，J 較 K 超前四分之一週期。聲速為 $336\\ \\text{m s}^{-1}$，頻率為 $420\\ \\text{Hz}$。圖示四個接收位置與兩聲源的距離。在哪個位置兩聲波相消？假設到達同一位置時兩波振幅相同。\nTwo coherent sound sources J and K emit waves of equal amplitude; J leads K by a quarter cycle. Sound speed is $336\\ \\text{m s}^{-1}$ and frequency $420\\ \\text{Hz}$. The diagram gives distances from four receiving positions to the sources. At which position do the waves cancel? Assume equal arriving amplitudes at each position.",
+    "imageUrl": "q20.png",
+    "options": {
+      "A": "位置 P\nPoint P",
+      "B": "位置 Q\nPoint Q",
+      "C": "位置 R\nPoint R",
+      "D": "位置 S\nPoint S"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 21,
+    "section": "A",
+    "category": "波動/Wave Motion",
+    "questionText": "一束紅外輻射由真空進入均勻透明物料 J。它在 J 內的波長為真空中的 $5/8$。另一透明物料 K 的折射率為 $1.25$。假設兩物料不吸收該輻射。以下哪些正確？\n(1) 在 J 中的頻率是在真空中的 $5/8$。\n(2) 從 J 入射 K 時，入射角 $55^\\circ$ 可發生全內反射。\n(3) 在 K 中的速率是在 J 中的 $1.28$ 倍。\nInfrared radiation enters uniform transparent material J from a vacuum. Its wavelength in J is $5/8$ of that in vacuum. Another transparent material K has refractive index $1.25$. Assume neither absorbs this radiation. Which statements are correct?\n(1) Its frequency in J is $5/8$ of its vacuum frequency.\n(2) Total internal reflection can occur on incidence from J to K at $55^\\circ$.\n(3) Its speed in K is $1.28$ times its speed in J.",
+    "imageUrl": "q21.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (2) 及 (3)\n(2) and (3) only",
+      "C": "只有 (1) 及 (2)\n(1) and (2) only",
+      "D": "只有 (3)\n(3) only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 22,
+    "section": "A",
+    "category": "波動/Wave Motion",
+    "questionText": "一列正弦縱波沿負 $x$ 方向傳播。圖示某一瞬間質點的位移 $s$ 對平衡位置 $x$ 的線圖，向右位移為正。以下哪些正確？\n(1) 在 $x=6\\ \\text{cm}$ 處是壓縮中心。\n(2) 在 $x=10\\ \\text{cm}$ 處的質點瞬時速度為零。\n(3) 在 $x=14\\ \\text{cm}$ 處的質點正向左移動。\nA sinusoidal longitudinal wave travels in the negative $x$ direction. The graph gives displacement $s$ against equilibrium position $x$ at one instant; positive displacement is to the right. Which statements are correct?\n(1) A compression centre is at $x=6\\ \\text{cm}$.\n(2) The particle at $x=10\\ \\text{cm}$ has zero instantaneous velocity.\n(3) The particle at $x=14\\ \\text{cm}$ is moving leftwards.",
+    "imageUrl": "q22.png",
+    "options": {
+      "A": "只有 (1) 及 (2)\n(1) and (2) only",
+      "B": "只有 (1) 及 (3)\n(1) and (3) only",
+      "C": "只有 (2)\n(2) only",
+      "D": "只有 (2) 及 (3)\n(2) and (3) only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 23,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "在圖示電路中，理想安培計連接兩個分壓支路的中點 J、K。電池電動勢為 $18\\ \\text{V}$，內阻可略去。當安培計接通後，其讀數及電流方向為何？\nIn the circuit shown, an ideal ammeter joins the midpoints J and K of two potential-divider branches. The battery emf is $18\\ \\text{V}$ and internal resistance is negligible. When the ammeter is connected, what is its reading and current direction?",
+    "imageUrl": "q23.png",
+    "options": {
+      "A": "$0.30\\ \\text{A}$，J 至 K\n$0.30\\ \\text{A}$, J to K",
+      "B": "$0.30\\ \\text{A}$，K 至 J\n$0.30\\ \\text{A}$, K to J",
+      "C": "$0.75\\ \\text{A}$，J 至 K\n$0.75\\ \\text{A}$, J to K",
+      "D": "$0.75\\ \\text{A}$，K 至 J\n$0.75\\ \\text{A}$, K to J"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 24,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "圖中 J、K 是兩盞相同燈泡，每盞電阻恆為 $R$。電源理想。亮度由燈泡耗散功率決定。每項改動均由原電路開始。以下哪些正確？\n(1) 電阻器 X 故障短路後，J 較原先光亮。\n(2) 電阻器 Y 故障斷路後，K 較原先光亮。\n(3) 燈泡 J 故障斷路後，K 較原先光亮。\nJ and K are identical lamps of constant resistance $R$ in the circuit shown. The supply is ideal. Brightness is determined by lamp power. Each change starts from the original circuit. Which statements are correct?\n(1) If resistor X fails short-circuit, J becomes brighter.\n(2) If resistor Y fails open-circuit, K becomes brighter.\n(3) If lamp J fails open-circuit, K becomes brighter.",
+    "imageUrl": "q24.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (1) 及 (2)\n(1) and (2) only",
+      "C": "只有 (2) 及 (3)\n(2) and (3) only",
+      "D": "只有 (1) 及 (3)\n(1) and (3) only"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 25,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "三條長直平行導線垂直於紙面，位置及電流方向如圖。每條導線電流的量值相同。導線 J 所受來自 K 的每單位長度磁力為 $F$。J 所受合磁力的每單位長度量值及方向最接近哪項？\nThree long straight parallel wires are perpendicular to the page, with positions and current directions shown. Their current magnitudes are equal. The magnetic force per unit length on J due to K is $F$. Which is closest to the magnitude and direction of the resultant force per unit length on J?",
+    "imageUrl": "q25.png",
+    "options": {
+      "A": "$1.25F$，東偏南 $53^\\circ$\n$1.25F$, $53^\\circ$ south of east",
+      "B": "$1.67F$，東偏南 $37^\\circ$\n$1.67F$, $37^\\circ$ south of east",
+      "C": "$1.25F$，東偏南 $37^\\circ$\n$1.25F$, $37^\\circ$ south of east",
+      "D": "$1.67F$，東偏北 $37^\\circ$\n$1.67F$, $37^\\circ$ north of east"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 26,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "一個假想電動機的電磁鐵與電樞分別由兩個同步電源供電。在某一固定轉子位置，若兩電流均為正，轉矩為順時針。磁場強度與電磁鐵電流成正比，忽略磁滯。圖示兩電流在一週期內的變化。若該週期內轉子位置近似不變，哪個敘述正確？\nA hypothetical motor has its field electromagnet and armature powered by two synchronised supplies. At a fixed rotor position, the torque is clockwise when both currents are positive. Field strength is proportional to field current; neglect hysteresis. The graph shows both currents over a period. If rotor position is nearly unchanged during the period, which statement is correct?",
+    "imageUrl": "q26.png",
+    "options": {
+      "A": "平均轉矩逆時針，轉矩曾反向。\nMean torque anticlockwise, with reversals.",
+      "B": "平均轉矩順時針，轉矩方向不變。\nMean torque clockwise, without reversals.",
+      "C": "平均轉矩為零，轉矩方向不變。\nMean torque zero, without reversals.",
+      "D": "平均轉矩順時針，轉矩曾反向。\nMean torque clockwise, with reversals."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 27,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "一個閉合導電環沿水平光滑導軌移動，環平面垂直導軌。外磁場的磁通量 $\\Phi$ 隨環中心位置 $x$ 的變化如圖。環以相同速率先後向右及向左經過位置 P、Q；環電阻恆定，自感可略。當環向左經過 Q 時，與向右經過 P 時比較，感生電動勢量值及磁力方向如何？\nA closed conducting ring moves on a smooth horizontal guide, with its plane perpendicular to the guide. The graph shows external magnetic flux $\\Phi$ through the ring against its centre position $x$. The ring passes positions P and Q rightwards and leftwards at the same speed. Resistance is constant; self-inductance is negligible. When passing Q leftwards, how do emf magnitude and magnetic force direction compare with those when passing P rightwards?",
+    "imageUrl": "q27.png",
+    "options": {
+      "A": "電動勢較大；磁力向右。\nLarger emf; force to the right.",
+      "B": "電動勢較小；磁力向左。\nSmaller emf; force to the left.",
+      "C": "電動勢較小；磁力向右。\nSmaller emf; force to the right.",
+      "D": "電動勢較大；磁力向左。\nLarger emf; force to the left."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 28,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "一個理想變壓器接 $156\\ \\text{V}$ 方均根交流電源。三盞相同的燈泡各標示 $13\\ \\text{V}$、$7.8\\ \\text{W}$。其中兩盞並聯成一組，再與第三盞串聯，接至副線圈。假設燈絲電阻恆定。當串聯的單獨燈泡恰以額定功率工作時，原線圈與副線圈的匝數比及原線圈電流為何？\nAn ideal transformer is connected to a $156\\ \\text{V}$ r.m.s. a.c. supply. Three identical lamps are each rated $13\\ \\text{V}$, $7.8\\ \\text{W}$. Two are connected in parallel and the pair is in series with the third lamp across the secondary. Assume constant filament resistance. When the single series lamp operates at rated power, what are the primary-to-secondary turns ratio and primary current?",
+    "imageUrl": "q28.png",
+    "options": {
+      "A": "$8:1$；$0.075\\ \\text{A}$\n$8:1$; $0.075\\ \\text{A}$",
+      "B": "$8:1$；$0.150\\ \\text{A}$\n$8:1$; $0.150\\ \\text{A}$",
+      "C": "$12:1$；$0.075\\ \\text{A}$\n$12:1$; $0.075\\ \\text{A}$",
+      "D": "$12:1$；$0.150\\ \\text{A}$\n$12:1$; $0.150\\ \\text{A}$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 29,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "一個純電阻發熱片接週期性交流電源。在每週期中，電壓在 $1/6$ 時間為 $+V$，在 $1/6$ 時間為 $-V$，其餘時間為零。以下每項改動由原狀態開始，哪些會增加平均耗散功率？\n(1) 把正負電壓各自的量值減至 $0.8V$，同時把兩段非零時間各增至週期的 $1/3$。\n(2) 將週期減半，保持各段佔週期的比例。\n(3) 將電阻增至原來的 $1.5$ 倍，並將兩個非零電壓的量值增至 $1.3V$。\nA purely resistive heating film is connected to a periodic a.c. source. In each cycle the voltage is $+V$ for $1/6$ of the time, $-V$ for $1/6$, and zero otherwise. Each change starts from the original state. Which increase the mean dissipated power?\n(1) Reduce both nonzero voltage magnitudes to $0.8V$ and increase each nonzero interval to $1/3$ of the period.\n(2) Halve the period, retaining the fractional durations.\n(3) Increase the resistance to $1.5$ times its initial value and both nonzero voltage magnitudes to $1.3V$.",
+    "imageUrl": "q29.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (1) 及 (2)\n(1) and (2) only",
+      "C": "只有 (1) 及 (3)\n(1) and (3) only",
+      "D": "只有 (2) 及 (3)\n(2) and (3) only"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 30,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "三個點電荷 J、K、L 在直線上，J 固定於左方、L 固定於右方。J 帶 $+q$，L 帶 $+9q$，K 帶正電。初時 K 在兩者之間平衡。現把 L 的電荷減至原來的 $4/9$，同時把 K 向右移動全距的 $1/10$ 後釋放。K 釋放一刻所受淨電力如何？\nThree point charges J, K and L lie on a line, with J fixed on the left and L fixed on the right. J carries $+q$, L carries $+9q$, and K is positive. Initially K is in equilibrium between them. L’s charge is reduced to $4/9$ of its original value and K is moved rightwards by $1/10$ of the full J–L separation before release. What is the net electric force on K just after release?",
+    "imageUrl": "q30.png",
+    "options": {
+      "A": "向左；K 在新平衡位置右方。\nForce left; K lies right of the new equilibrium.",
+      "B": "向右；K 在新平衡位置右方。\nForce right; K lies right of the new equilibrium.",
+      "C": "向左；K 在新平衡位置左方。\nForce left; K lies left of the new equilibrium.",
+      "D": "向右；K 在新平衡位置左方。\nForce right; K lies left of the new equilibrium."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 31,
+    "section": "A",
+    "category": "放射現象和核能/Radioactivity and Nuclear Energy",
+    "questionText": "三種假想放射性核素 J、K、L 的資料見表。每個純樣本的初始未衰變核數目均為 $N$ 的指定倍數。以下哪些正確？\n(1) 初時 J 的放射強度較 K 大。\n(2) 經 $18\\ \\text{h}$ 後，K 的放射強度較 L 大。\n(3) 當 J 和 K 的放射強度相等時，K 的未衰變核數目為 J 的兩倍。\nData for three hypothetical radionuclides J, K and L are given in the table. Initial undecayed nuclei in each pure sample are specified multiples of $N$. Which statements are correct?\n(1) Initially J has greater activity than K.\n(2) After $18\\ \\text{h}$, K has greater activity than L.\n(3) When the activities of J and K are equal, K has twice as many undecayed nuclei as J.",
+    "imageUrl": "q31.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (1) 及 (2)\n(1) and (2) only",
+      "C": "只有 (2) 及 (3)\n(2) and (3) only",
+      "D": "只有 (1) 及 (3)\n(1) and (3) only"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 32,
+    "section": "A",
+    "category": "放射現象和核能/Radioactivity and Nuclear Energy",
+    "questionText": "一粒靜止中子衰變成質子、電子及反中微子。質子及電子的靜質量總和比中子少 $8.40\\times10^{-4}\\ \\text{u}$。某次衰變中，質子動能為 $0.00055\\ \\text{MeV}$；電子在一個假想探測器內沉積 $0.462\\ \\text{MeV}$ 的能量，這是電子動能的 $60\\%$ 至 $80\\%$。取 $1\\ \\text{u}c^2=931.5\\ \\text{MeV}$。根據能量守恆及探測器資料，反中微子的能量可能為哪個值？\nA stationary neutron decays into a proton, electron and antineutrino. The combined rest mass of the proton and electron is $8.40\\times10^{-4}\\ \\text{u}$ less than that of the neutron. In one decay the proton kinetic energy is $0.00055\\ \\text{MeV}$. The electron deposits $0.462\\ \\text{MeV}$ in a hypothetical detector, representing $60\\%$ to $80\\%$ of its kinetic energy. Take $1\\ \\text{u}c^2=931.5\\ \\text{MeV}$. Based on energy conservation and the detector data, which antineutrino energy is possible?",
+    "imageUrl": "q32.png",
+    "options": {
+      "A": "$0.0060\\ \\text{MeV}$",
+      "B": "$0.1200\\ \\text{MeV}$",
+      "C": "$0.2800\\ \\text{MeV}$",
+      "D": "$0.4620\\ \\text{MeV}$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 33,
+    "section": "A",
+    "category": "放射現象和核能/Radioactivity and Nuclear Energy",
+    "questionText": "一個假想放射源發出 $\\alpha$、$\\beta$ 及 $\\gamma$ 輻射。計數器的本底計數率為 $12\\ \\text{min}^{-1}$。兩塊測試片 H、K 對三種輻射的透射比例及計數率見圖。假設在固定幾何配置中，計數率為各種輻射貢獻的總和。哪個是未加測試片時 $\\beta$ 輻射的計數率貢獻？\nA hypothetical source emits $\\alpha$, $\\beta$ and $\\gamma$ radiation. Background count rate is $12\\ \\text{min}^{-1}$. The diagram gives transmission fractions and count rates for two test sheets H and K. Assume count rate is the sum of contributions from the three radiations in a fixed geometry. What is the contribution of $\\beta$ radiation to the count rate without a sheet?",
+    "imageUrl": "q33.png",
+    "options": {
+      "A": "$48\\ \\text{min}^{-1}$",
+      "B": "$72\\ \\text{min}^{-1}$",
+      "C": "$96\\ \\text{min}^{-1}$",
+      "D": "$120\\ \\text{min}^{-1}$"
+    },
+    "correctAnswer": "B"
+  }
+]

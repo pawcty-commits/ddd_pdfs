@@ -1,0 +1,114 @@
+[
+  {
+    "questionNumber": 1,
+    "section": "A",
+    "category": "天文學及航天科學/Astronomy and Space Science",
+    "questionText": "兩顆假想恆星 U、V 的光度比為 $7:2$。V 的光在到達儀器前有 $30\\%$ 被塵埃吸收，U 的光不受影響。兩星的影像重疊。遮片 P 讓 U、V 的光分別有 $50\\%$、$75\\%$ 通過；遮片 Q 則分別讓 $75\\%$、$25\\%$ 通過。兩遮片各自使用時儀器讀數相同。求 $d_V/d_U$。\nTwo hypothetical stars U and V have luminosities in the ratio $7:2$. Dust absorbs $30\\%$ of V’s light before it reaches an instrument; U is unobscured. Their images overlap. Mask P transmits $50\\%$ and $75\\%$ of the arriving light from U and V respectively; mask Q transmits $75\\%$ and $25\\%$ respectively. The instrument gives equal readings with the two masks used separately. Find $d_V/d_U$.",
+    "imageUrl": "q1.png",
+    "options": {
+      "A": "$0.447$",
+      "B": "$0.535$",
+      "C": "$0.632$",
+      "D": "$0.756$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 2,
+    "section": "A",
+    "category": "天文學及航天科學/Astronomy and Space Science",
+    "questionText": "某假想雙星的一顆恆星作圓周運動。實驗室譜線波長為 $480.00\\ \\text{nm}$，觀測波長的極值為 $480.12$ 及 $480.60\\ \\text{nm}$。軌道週期為 $46.0\\ \\text{h}$。沿視線的軌道速度振幅是實際軌道速率的 $0.800$ 倍。忽略相對論效應。求該星的軌道半徑。\nOne star in a hypothetical binary follows a circular orbit. A spectral line has laboratory wavelength $480.00\\ \\text{nm}$ and observed extrema $480.12$ and $480.60\\ \\text{nm}$. The period is $46.0\\ \\text{h}$. The amplitude of its line-of-sight orbital velocity is $0.800$ times its actual orbital speed. Neglect relativistic effects. Find its orbital radius.",
+    "imageUrl": "q2.png",
+    "options": {
+      "A": "$3.95\\times10^9\\ \\text{m}$",
+      "B": "$4.94\\times10^9\\ \\text{m}$",
+      "C": "$7.41\\times10^9\\ \\text{m}$",
+      "D": "$9.88\\times10^9\\ \\text{m}$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 3,
+    "section": "A",
+    "category": "天文學及航天科學/Astronomy and Space Science",
+    "questionText": "圖示一顆假想外行星的黃經 $\\ell$ 及視直徑 $\\delta$ 隨時間的變化。其實際直徑不變。觀測器可在 $-1^\\circ\\leq\\ell\\leq1.5^\\circ$ 時追蹤它。於第 0 日至第 12 日期間，行星同時逆行、可被追蹤及較第 4 日接近地球的總時距是多少？\nThe graphs show longitude $\\ell$ and apparent diameter $\\delta$ of a hypothetical outer planet. Its physical diameter is constant. The instrument can track it when $-1^\\circ\\leq\\ell\\leq1.5^\\circ$. Between day 0 and day 12, for how many days in total is the planet retrograding, trackable and closer to Earth than on day 4?",
+    "imageUrl": "q3.png",
+    "options": {
+      "A": "$3.0\\ \\text{day}$",
+      "B": "$4.0\\ \\text{day}$",
+      "C": "$5.0\\ \\text{day}$",
+      "D": "$8.0\\ \\text{day}$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 4,
+    "section": "A",
+    "category": "天文學及航天科學/Astronomy and Space Science",
+    "questionText": "某恆星沿一條天球坐標軸的視位置 $x$ 包含恆定自行及周年視差。相隔三個月的四次觀測中，地球在該軸的投影坐標依次為 $0,+1,0,-1\\ \\text{AU}$。量得 $x$ 依次為 $0.000,0.050,0.180,0.310$ 角秒。地球的正投影位移令恆星視位置向負方向偏移。哪個距離最接近該星的距離？\nThe apparent position $x$ of a star along one celestial coordinate includes uniform proper motion and annual parallax. At four observations three months apart, Earth’s projected coordinates are $0,+1,0,-1\\ \\text{AU}$. The measured positions are $0.000,0.050,0.180,0.310$ arcsec. Positive displacement of Earth shifts the star’s apparent position negatively. Which distance is closest to the star’s distance?",
+    "imageUrl": "q4.png",
+    "options": {
+      "A": "$8.33\\ \\text{pc}$",
+      "B": "$12.5\\ \\text{pc}$",
+      "C": "$20.0\\ \\text{pc}$",
+      "D": "$25.0\\ \\text{pc}$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 5,
+    "section": "A",
+    "category": "天文學及航天科學/Astronomy and Space Science",
+    "questionText": "圖示兩顆假想黑體恆星 J、K 在地球量得的光譜輻射強度（每單位面積及每單位波長的入射功率）。J 曲線下的面積為 K 的 $3.60$ 倍。J 的光經灰色塵埃層，其透射率介乎 $35\\%$ 至 $50\\%$，K 的光不受影響。另一次量度顯示 $1.40\\leq R_J/R_K\\leq1.60$。以下哪個視差比 $p_J/p_K$ 可能符合所有數據？\nThe graph shows spectral irradiance measured at Earth for two hypothetical black-body stars J and K. The area under J’s curve is $3.60$ times that under K’s. A grey dust layer transmits between $35\\%$ and $50\\%$ of J’s light; K is unobscured. An independent measurement gives $1.40\\leq R_J/R_K\\leq1.60$. Which parallax ratio $p_J/p_K$ could satisfy all the data?",
+    "imageUrl": "q5.png",
+    "options": {
+      "A": "$0.35$",
+      "B": "$0.50$",
+      "C": "$0.65$",
+      "D": "$0.80$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 6,
+    "section": "A",
+    "category": "天文學及航天科學/Astronomy and Space Science",
+    "questionText": "三個假想天體系統 U、V、W 的視直徑分別為 $1.2$、$2.0$、$3.0$ 毫弧度。其視亮度比為 $4:1:9$，V 的光度為 $L$。已知 U 比 V 大，而 W 的實際直徑介乎 U 與 V 之間。以下哪組光度（以 $L$ 為單位）可能屬於 U、W？\nThree hypothetical astronomical systems U, V and W have angular diameters $1.2$, $2.0$ and $3.0$ milliradians respectively. Their apparent brightnesses are in the ratio $4:1:9$; V has luminosity $L$. U is physically larger than V, and W has a physical diameter between those of U and V. Which pair of luminosities (in units of $L$) could belong to U and W?",
+    "imageUrl": "q6.png",
+    "options": {
+      "A": "$16,5$",
+      "B": "$12,5$",
+      "C": "$16,3$",
+      "D": "$16,8$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 7,
+    "section": "A",
+    "category": "天文學及航天科學/Astronomy and Space Science",
+    "questionText": "兩顆衛星 J、K 環繞同一假想行星運行。圖示兩者在同一時刻的位置。J 沿半徑 $7r$ 的圓形軌道運行；K 沿近點距離 $3r$、遠點距離 $9r$ 的橢圓軌道運行。當 K 首次抵達遠點時，以下哪些描述正確？\n(1) J 已走過超過半個圓周。\n(2) J 已走過超過三分之一個圓周。\n(3) K 與 J 的加速度量值之比為 $49:81$。\nTwo satellites J and K orbit the same hypothetical planet. The diagram shows their positions at the same instant. J follows a circular orbit of radius $7r$; K follows an ellipse with periapsis and apoapsis distances $3r$ and $9r$. When K first reaches apoapsis, which statements are correct?\n(1) J has travelled more than half a circumference.\n(2) J has travelled more than one-third of a circumference.\n(3) The ratio of the magnitudes of the accelerations of K and J is $49:81$.",
+    "imageUrl": "q7.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (2)\n(2) only",
+      "C": "只有 (1) 及 (3)\n(1) and (3) only",
+      "D": "只有 (2) 及 (3)\n(2) and (3) only"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 8,
+    "section": "A",
+    "category": "天文學及航天科學/Astronomy and Space Science",
+    "questionText": "兩顆假想球形天體 U、V 的平均密度比為 $3:5$，半徑比為 $4:3$。一艘探測器在 U 表面上方高度等於 U 半徑處，另一艘在 V 表面。兩者均關掉引擎。若兩艘探測器的初速相同，且為 V 表面逃逸速率的 $0.80$ 倍，哪項正確？\nTwo hypothetical spherical bodies U and V have mean densities in the ratio $3:5$ and radii in the ratio $4:3$. One probe is at a height equal to U’s radius above U; another is at V’s surface. Both engines are off. Both initial speeds are equal to $0.80$ times V’s surface escape speed. Which statement is correct?",
+    "imageUrl": "q8.png",
+    "options": {
+      "A": "U 可逃逸，V 可逃逸\nU escapes, V escapes",
+      "B": "U 被束縛，V 可逃逸\nU bound, V escapes",
+      "C": "U 可逃逸，V 被束縛\nU escapes, V bound",
+      "D": "U 被束縛，V 被束縛\nU bound, V bound"
+    },
+    "correctAnswer": "C"
+  }
+]

@@ -1,0 +1,305 @@
+{
+  "paperTitleZh": "物理 全新模擬卷 — 卷一乙部",
+  "paperTitle": "Physics Mock — Paper 1 Section B",
+  "durationMinutes": 150,
+  "totalMarks": 84,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F4-P1BQ1",
+      "totalMarks": 9,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一個假想氣體分裝站使用內截面積為 $8.40\\times10^{-3}\\ \\text{m}^2$ 的圓柱形貯氣筒。聲脈衝由筒的左端沿筒軸發出，分別被距左端 $0.160\\ \\text{m}$ 及 $0.310\\ \\text{m}$ 的兩個薄反射標記和右端反射。三個回波的記錄時間分別為 $1.44\\ \\text{ms}$、$2.34\\ \\text{ms}$ 和 $4.80\\ \\text{ms}$。每個記錄時間均包含同一未知的電子延時；標記所佔體積可略去不計。\n校準後，筒內理想氣體的壓強為 $682\\ \\text{kPa}$，溫度為 $312\\ \\text{K}$。把筒冷卻至 $286\\ \\text{K}$ 後開始分裝。每個標準氣盒的固定容積為 $1.15\\times10^{-3}\\ \\text{m}^3$，分裝前內有壓強 $92.0\\ \\text{kPa}$、溫度 $290\\ \\text{K}$ 的同種氣體。分裝後氣盒被密封，當其溫度達 $319\\ \\text{K}$ 時，壓強須為 $265\\ \\text{kPa}$。分裝時氣盒維持在 $286\\ \\text{K}$，而貯氣筒的溫度保持恆定。貯氣筒在每次分裝完成後的壓強不得低於 $287\\ \\text{kPa}$。忽略喉管內的氣體。\n求貯氣筒的內部容積。（2 分）",
+          "questionTextEn": "A hypothetical gas dispensing station uses a cylindrical reservoir of internal cross-sectional area $8.40\\times10^{-3}\\ \\text{m}^2$. Sound pulses emitted axially from its left end return from two thin reflector marks at distances $0.160\\ \\text{m}$ and $0.310\\ \\text{m}$ from that end and from the right end. The three recorded echo times are $1.44\\ \\text{ms}$, $2.34\\ \\text{ms}$ and $4.80\\ \\text{ms}$ respectively. Each recorded time includes the same unknown electronic delay. The volume occupied by the marks is negligible.\nAfter calibration, the ideal gas in the reservoir is at $682\\ \\text{kPa}$ and $312\\ \\text{K}$. Dispensing starts after the reservoir is cooled to $286\\ \\text{K}$. Each standard cartridge has a fixed volume of $1.15\\times10^{-3}\\ \\text{m}^3$ and initially contains the same gas at $92.0\\ \\text{kPa}$ and $290\\ \\text{K}$. After dispensing the cartridge is sealed; at $319\\ \\text{K}$ its pressure must be $265\\ \\text{kPa}$. During dispensing the cartridge is maintained at $286\\ \\text{K}$ and the reservoir is held at a constant temperature. The reservoir pressure after each completed fill must not fall below $287\\ \\text{kPa}$. Neglect gas in the connecting tubes.\nFind the internal volume of the reservoir. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "求在 $286\\ \\text{K}$ 完成第一個標準氣盒的分裝後，貯氣筒內的壓強。（3 分）",
+          "questionTextEn": "Find the reservoir pressure after the first standard cartridge has been filled at $286\\ \\text{K}$. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "貯氣筒重新回到 (b) 部分裝前的狀態。每套氣盒包含兩個標準氣盒及一個小氣盒。每個小氣盒所需轉移的氣體摩爾數為標準氣盒的 $0.600$ 倍，而小氣盒分裝完成時的壓強低於 $287\\ \\text{kPa}$。求可完成的最多整套氣盒數目；以計算證明再多一套不可行。（2 分）",
+          "questionTextEn": "The reservoir is restored to its state before dispensing in (b). Each kit contains two standard cartridges and one small cartridge. The number of moles transferred to a small cartridge is $0.600$ times that for a standard cartridge, and the pressure in a filled small cartridge at dispensing temperature is below $287\\ \\text{kPa}$. Find the greatest number of complete kits and demonstrate numerically why one more kit is infeasible. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "d",
+          "questionTextZh": "若不冷卻至 $286\\ \\text{K}$，而改為把原先在 $312\\ \\text{K}$、$682\\ \\text{kPa}$ 的貯氣筒調至另一恆定溫度 $T$，而每個氣盒的分裝條件及所需氣體摩爾數維持不變，求可剛好完成五套的最低 $T$。（2 分）",
+          "questionTextEn": "Instead of cooling to $286\\ \\text{K}$, the original reservoir at $312\\ \\text{K}$ and $682\\ \\text{kPa}$ is brought to another constant temperature $T$. The dispensing conditions and required number of moles for each cartridge are unchanged. Find the minimum $T$ at which five complete kits can just be filled. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F4-P1BQ2",
+      "totalMarks": 11,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一個假想測試裝置把質量 $0.0850\\ \\text{kg}$ 的小型感應粒子從離地 $0.310\\ \\text{m}$ 的靜止位置加速，並在 $x=0$、離地 $0.920\\ \\text{m}$ 的位置 O 向右拋出。粒子離開 O 後只受重力。地面為水平面，取 $g=9.81\\ \\text{m s}^{-2}$。\n粒子通過位於 $x=3.60\\ \\text{m}$、離地 $1.46\\ \\text{m}$ 的光閘 P 時，其速率為 $6.34\\ \\text{m s}^{-1}$。光閘不量度速度方向。把所列數據視為模型的精確值。\n由靜止至離開 O 的過程中，忽略耗散，求裝置對粒子所作的功。（2 分）",
+          "questionTextEn": "A hypothetical test device accelerates a sensing pellet of mass $0.0850\\ \\text{kg}$ from rest at a height of $0.310\\ \\text{m}$ above the ground. It projects the pellet to the right from O, at $x=0$ and a height of $0.920\\ \\text{m}$. After leaving O the pellet is subject to gravity alone. The ground is horizontal; take $g=9.81\\ \\text{m s}^{-2}$.\nAs the pellet passes light gate P at $x=3.60\\ \\text{m}$ and a height of $1.46\\ \\text{m}$, its speed is $6.34\\ \\text{m s}^{-1}$. The gate does not measure the direction of velocity. Treat the stated data as exact values of the model.\nNeglecting dissipation, find the work done by the device on the pellet from rest until it leaves O. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "設粒子由 O 到 P 的時間為 $t$。求與光閘讀數相符的兩個可能 $t$ 值。（3 分）",
+          "questionTextEn": "Let $t$ be the time taken from O to P. Find the two possible values of $t$ consistent with the gate reading. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "第二個光閘 Q 位於 $x=4.00\\ \\text{m}$，其開口的離地高度範圍為 $0.550$ 至 $1.350\\ \\text{m}$。粒子成功通過 Q 時，其速度與水平線所成的銳角亦不得大於 $36.5^\\circ$。用 (b) 部兩個可能的運動，判斷哪一個符合兩項限制。（3 分）",
+          "questionTextEn": "A second gate Q is at $x=4.00\\ \\text{m}$ and has an opening spanning heights $0.550$ to $1.350\\ \\text{m}$. For successful passage, the acute angle between the pellet velocity and the horizontal must also not exceed $36.5^\\circ$. Using both possible motions in (b), determine which satisfies both constraints. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "d",
+          "questionTextZh": "接收區的水平範圍為 $5.82\\leq x\\leq5.89\\ \\text{m}$，且容許的最大着地速率為 $8.28\\ \\text{m s}^{-1}$。對 (c) 部合乎限制的運動，求着地位置和速率，並判斷是否符合接收區的要求。（3 分）",
+          "questionTextEn": "The receiving zone extends over $5.82\\leq x\\leq5.89\\ \\text{m}$ and permits a maximum landing speed of $8.28\\ \\text{m s}^{-1}$. For the motion that satisfies (c), determine the landing position and speed, and judge whether the receiving-zone requirements are met. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "中難",
+      "figureSpecId": "F4-P1BQ3",
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "圖示一個水平直路軌上的滑行架。學生利用可推或拉的輕剛桿、串接在桿上的力感應器及運動感應器，探究合力與加速度的關係。路軌對滑行架的動摩擦力量值在每一組試驗內視為恆定。\n取向右為正。力感應器的帶符號讀數 $F_r$ 等於桿施於滑行架的實際水平力加上一個未知的恆定零點偏差 $b$。運動感應器顯示的帶符號加速度 $a_r$ 與實際加速度 $a$ 的關係為 $a_r=ka$，其中 $k>0$ 為未知常數。\n學生獲得三條直線 P、Q、R，數據見圖。P 和 Q 為同一未加負荷的滑行架向相反方向滑行時的結果。R 為在 P 的滑行方向下，增加 $0.248\\ \\text{kg}$ 負荷後的結果。感應器的偏差和倍率在三組試驗中不變。\n描述如何取得 P、Q 這兩組數據。須說明如何改變力、量度相應的加速度，以及確保每組數據中的摩擦力方向相同。（3 分）",
+          "questionTextEn": "A carriage moves along a straight horizontal track. A student investigates the relationship between resultant force and acceleration using a light rigid push–pull rod, an in-line force sensor and a motion sensor. The magnitude of kinetic friction is taken to be constant within each set of trials.\nTake rightwards as positive. The signed force-sensor reading $F_r$ equals the actual horizontal force exerted by the rod on the carriage plus an unknown constant zero offset $b$. The signed acceleration reading $a_r$ of the motion sensor is related to the actual acceleration $a$ by $a_r=ka$, where $k>0$ is unknown.\nThe student obtains three straight lines P, Q and R, with data shown in the figure. P and Q are for the same unloaded carriage travelling in opposite directions. R is obtained in the direction of motion used for P, with an extra load of $0.248\\ \\text{kg}$. Sensor offset and scale factor remain unchanged across the three sets.\nDescribe how to obtain the two sets of data P and Q. Explain how to vary the force, measure the corresponding acceleration and ensure a constant direction of friction within each set. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "已知 P 和 Q 的摩擦力量值相同。判斷哪條直線對應向右滑行，並求摩擦力量值。（2 分）",
+          "questionTextEn": "The magnitudes of friction for P and Q are equal. Identify the line corresponding to rightward motion and find the magnitude of friction. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "求運動感應器的倍率 $k$ 及未加負荷的滑行架質量 $M$。須顯示計算過程。（3 分）",
+          "questionTextEn": "Find the motion-sensor scale factor $k$ and the unloaded mass $M$ of the carriage. Show your working. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F4-P1BQ4",
+      "totalMarks": 9,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一個假想航天維修艙在某球形行星上空沿圓形軌道運行。其速率為 $3.70\\times10^3\\ \\text{m s}^{-1}$，當地引力場強為 $2.70\\ \\text{N kg}^{-1}$。維修艙連同氣體在某一刻的總質量為 $860\\ \\text{kg}$。它有兩個互相垂直的氣體噴口：J 沿半徑向行星中心噴氣，K 沿軌道切線向後噴氣。相對維修艙的噴氣速率分別為 $820\\ \\text{m s}^{-1}$ 及 $1250\\ \\text{m s}^{-1}$。忽略外界氣體的作用及噴口其他作用力；在每次短暫操作的起始一刻使用上述質量和引力場強。 把題中數據視為模型的精確值。\n在一次校準操作中，兩噴口的總質量流率為 $2.64\\ \\text{kg s}^{-1}$，兩噴口所產生的合推力方向與向前的切線成 $27.0^\\circ$，並偏向徑向外方。求 J 及 K 的質量流率。（2 分）",
+          "questionTextEn": "A hypothetical orbital service capsule travels in a circular orbit around a spherical planet. Its speed is $3.70\\times10^3\\ \\text{m s}^{-1}$ and the local gravitational field strength is $2.70\\ \\text{N kg}^{-1}$. At a particular instant the total mass of the capsule including gas is $860\\ \\text{kg}$. It has two mutually perpendicular gas outlets: J ejects gas radially towards the planet's centre and K ejects gas backwards along the orbital tangent. The ejection speeds relative to the capsule are $820\\ \\text{m s}^{-1}$ and $1250\\ \\text{m s}^{-1}$ respectively. Neglect ambient gas and other forces due to the outlets; use the stated mass and field strength at the start of each brief operation. Treat the data as exact values of the model.\nIn a calibration operation the combined mass flow rate is $2.64\\ \\text{kg s}^{-1}$, and the resultant thrust from the two outlets is directed at $27.0^\\circ$ to the forward tangent, towards the radial outward side. Find the mass flow rates at J and K. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "兩噴口的總質量流率保持為 $2.64\\ \\text{kg s}^{-1}$。操作須使維修艙向內的徑向加速度在 $0.850$ 至 $1.35\\ \\text{m s}^{-2}$ 之間，而沿運行方向的切線加速度不小於 $1.50\\ \\text{m s}^{-2}$。J 的可選質量流率為 $0.900$、$1.20$、$1.50$ 或 $1.80\\ \\text{kg s}^{-1}$。求唯一合乎要求的設定，並證明其唯一性。（3 分）",
+          "questionTextEn": "The combined mass flow rate of the two outlets is kept at $2.64\\ \\text{kg s}^{-1}$. The operation must give the capsule an inward radial acceleration between $0.850$ and $1.35\\ \\text{m s}^{-2}$ and a forward tangential acceleration of at least $1.50\\ \\text{m s}^{-2}$. The available flow rates at J are $0.900$, $1.20$, $1.50$ or $1.80\\ \\text{kg s}^{-1}$. Find the unique acceptable setting and demonstrate uniqueness. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "維修艙關掉噴口後，若在同一行星另一個圓形軌道上運行，當地引力場強為 $1.84\\ \\text{N kg}^{-1}$，求這個圓形軌道的週期。（2 分）",
+          "questionTextEn": "With the outlets off, suppose the capsule travels in another circular orbit around the same planet where the gravitational field strength is $1.84\\ \\text{N kg}^{-1}$. Find the period of this circular orbit. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "d",
+          "questionTextZh": "工程設計要求一個不同於 (c) 部的圓形軌道上的速率較原有速率至少低 $300\\ \\text{m s}^{-1}$。若新軌道半徑為原來的 $1.18$ 倍，判斷它是否符合要求。以計算支持答案。（2 分）",
+          "questionTextEn": "The design requires the speed in a circular orbit different from that in (c) to be at least $300\\ \\text{m s}^{-1}$ below the original speed. If its orbital radius is $1.18$ times the original radius, determine whether it satisfies the requirement. Support your answer with a calculation. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F4-P1BQ5",
+      "totalMarks": 14,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一套假想雙色光學檢測儀有兩種工作模式。兩束單色光分別為 V（紫光）及 A（琥珀色光）。在分光模式中，兩束光沿同一路徑由空氣入射一塊透明稜鏡的第一面，入射角為 $48.0^\\circ$。V 及 A 在稜鏡中的折射角分別為 $28.0^\\circ$ 及 $31.0^\\circ$。稜鏡兩個工作面所成的頂角為 $70.0^\\circ$；兩束折射光均到達第二面。空氣折射率取為 $1.000$。\n在成像模式中，稜鏡被移離光路。一件小物體由 V 及 A 同時照明，兩種光分別可視為獨立地通過同一凸透鏡。該透鏡對 V 及 A 的焦距分別為 $18.0\\ \\text{cm}$ 及 $21.0\\ \\text{cm}$。採用薄透鏡近似；物體及透鏡均在空氣中。\n求稜鏡對 V 及 A 的折射率，並求兩者在稜鏡中傳播的速率之比 $v_V/v_A$。（3 分）",
+          "questionTextEn": "A hypothetical two-colour optical inspection instrument has two operating modes. The monochromatic beams are V (violet) and A (amber). In the separation mode both beams follow the same incident path from air onto the first face of a transparent prism, at an angle of incidence of $48.0^\\circ$. The angles of refraction inside the prism are $28.0^\\circ$ for V and $31.0^\\circ$ for A. The apex angle between the two working faces of the prism is $70.0^\\circ$; both refracted beams reach the second face. Take the refractive index of air as $1.000$.\nIn the imaging mode the prism is removed from the optical path. A small object is illuminated by both V and A, which can be treated as passing independently through the same convex lens. Its focal lengths for V and A are $18.0\\ \\text{cm}$ and $21.0\\ \\text{cm}$ respectively. Use the thin-lens approximation; the object and lens are in air.\nFind the refractive indices of the prism for V and A, and the ratio $v_V/v_A$ of their propagation speeds inside it. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "判斷 V 及 A 到達第二面時，各自會否有光折射至空氣中。須考慮兩面的幾何關係。（3 分）",
+          "questionTextEn": "Determine whether V and A, on reaching the second face, each have light refracted into air. Account for the geometry of the two faces. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "在成像模式中，物體距透鏡 $19.4\\ \\text{cm}$。求 V 及 A 所成像的位置，指出各像為實像或虛像及正立或倒立，並求兩個像的軸向間距。（4 分）",
+          "questionTextEn": "In imaging mode the object is $19.4\\ \\text{cm}$ from the lens. Find the positions of the images formed by V and A, state whether each is real or virtual and erect or inverted, and find their axial separation. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "d",
+          "questionTextZh": "現在把屏幕放在透鏡另一側的滑軌上。屏幕可在距透鏡 $48.0$ 至 $83.0\\ \\text{cm}$ 的範圍內移動；兩種光可分別調焦。物架可固定於距透鏡 $28.0$、$28.4$、$28.8$ 或 $29.2\\ \\text{cm}$ 的任一位置。要求兩色均能在滑軌範圍內成清晰實像，而 V 的放大率量值不小於 $1.70$。選出合適物架位置，並證明其唯一性。（4 分）",
+          "questionTextEn": "A screen is now placed on a rail on the far side of the lens. It can move over distances $48.0$ to $83.0\\ \\text{cm}$ from the lens, with separate focusing for the two colours. The object holder can be fixed at any of $28.0$, $28.4$, $28.8$ or $29.2\\ \\text{cm}$ from the lens. Both colours must form sharp real images within the rail range, and the magnitude of magnification for V must be at least $1.70$. Select the acceptable object-holder position and demonstrate uniqueness. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F4-P1BQ6",
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "閱讀以下短文，然後回答問題。\n【差動式振動拾取器】\n一款假想的振動拾取器用於監察機械部件的小幅位移。它有兩個裝在同一滑座上的線圈 P 及 Q，兩線圈平面平行。固定磁鐵使滑座向右移動時，P 的磁通量增加，而 Q 的磁通量減少。附近設備也可能產生一個隨時間改變的均勻磁場，令兩線圈產生非由滑座運動引致的訊號。工程師希望減小這種干擾。\n取向右位移為正，並以同一方向的線圈法線定義正磁通量。當滑座的位置為 $x$ 時，兩個線圈每匝的磁通量分別為\n$\\Phi_P=1.10\\times10^{-3}+0.0240x+A_PB(t)$，\n$\\Phi_Q=1.70\\times10^{-3}-0.0110x+A_QB(t)$。\n式中 $x$ 以 $\\text{m}$ 計，磁通量以 $\\text{Wb}$ 計；$B(t)$ 是均勻干擾磁場沿正法線方向的帶符號磁場強度（以 $\\text{T}$ 計）。每匝面積 $A_P=3.20\\times10^{-3}\\ \\text{m}^2$，$A_Q=4.80\\times10^{-3}\\ \\text{m}^2$。P 有 $180$ 匝。對每個線圈，以 $-N\\Delta\\Phi/\\Delta t$ 為其帶符號感生電動勢；兩線圈的端子按此正方向標定。正負端子標記不代表當時電動勢的實際正負。\n當滑座靜止而 $B(t)$ 隨時間改變時，要求兩線圈串聯後的總感生電動勢為零；當 $B(t)$ 恆定而滑座移動時，要求兩線圈的運動訊號互相加強。求 Q 的匝數，並指出應把兩線圈的哪類端子相接（相同標記或相反標記）。（2 分）",
+          "questionTextEn": "Read the following passage and answer the questions.\n[Differential vibration pickup]\nA hypothetical vibration pickup monitors small displacements of a mechanical component. Two coils P and Q are mounted on the same sliding carriage with their planes parallel. Fixed magnets cause the flux through P to increase and the flux through Q to decrease as the carriage moves to the right. Nearby equipment may also produce a uniform time-varying magnetic field, causing signals in both coils unrelated to carriage motion. The engineer wishes to suppress this interference.\nTake displacement to the right as positive, and define positive flux using the same normal direction for the two coils. At carriage position $x$, the flux per turn in each coil is\n$\\Phi_P=1.10\\times10^{-3}+0.0240x+A_PB(t)$,\n$\\Phi_Q=1.70\\times10^{-3}-0.0110x+A_QB(t)$.\nHere $x$ is in $\\text{m}$ and flux is in $\\text{Wb}$; $B(t)$ is the signed magnetic field strength of the uniform interference field along the positive normal (in $\\text{T}$). The area per turn is $A_P=3.20\\times10^{-3}\\ \\text{m}^2$ for P and $A_Q=4.80\\times10^{-3}\\ \\text{m}^2$ for Q. P has $180$ turns. For each coil, use $-N\\Delta\\Phi/\\Delta t$ as its signed induced e.m.f.; its terminals are designated according to this positive convention. The terminal designations do not imply the actual sign of the e.m.f. at a particular time.\nWhen the carriage is stationary and $B(t)$ varies, the total induced e.m.f. of the coils connected in series is required to vanish; when $B(t)$ is constant and the carriage moves, the motion signals are required to reinforce each other. Find the number of turns of Q and state which kind of terminals (same designation or opposite designation) should be joined. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "採用 (a) 部的 Q 線圈。兩線圈未相接時，在某短時段內量得 P 及 Q 的帶符號平均感生電動勢分別為 $-0.670\\ \\text{V}$ 和 $+0.176\\ \\text{V}$。該時段內滑座速度和干擾磁場的變化率均恆定。求滑座的速度（連方向）及 $\\Delta B/\\Delta t$。（3 分）",
+          "questionTextEn": "Use the coil Q found in (a). With the coils unconnected, the signed mean induced e.m.f.s measured over a short interval are $-0.670\\ \\text{V}$ for P and $+0.176\\ \\text{V}$ for Q. Carriage velocity and rate of change of the interference field are both constant in this interval. Find the carriage velocity, including direction, and $\\Delta B/\\Delta t$. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "現在按 (a) 部所述把兩線圈串聯，並接上 $19.0\\ \\Omega$ 的電阻器。P、Q 線圈的電阻分別為 $7.60\\ \\Omega$ 及 $5.40\\ \\Omega$。忽略線圈自感。在 (b) 部的運動及磁場條件下，求電路電流的量值，以及滑座因感生電流而受到的阻力的量值和方向。忽略其他能量散失。（3 分）",
+          "questionTextEn": "The coils are now connected in series as in (a) and across a $19.0\\ \\Omega$ resistor. Coil resistances for P and Q are $7.60\\ \\Omega$ and $5.40\\ \\Omega$ respectively. Neglect coil self-inductance. Under the motion and field conditions of (b), find the magnitude of the circuit current and the magnitude and direction of the retarding force on the carriage due to the induced current. Neglect other energy losses. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "d",
+          "questionTextZh": "技術員把 Q 換成 $150$ 匝而每匝面積不變的線圈，仍採用 (a) 部的串聯方式。滑座靜止時，若干擾磁場的帶符號變化率可達 $+0.140\\ \\text{T s}^{-1}$，且容許的總感生電動勢量值最多為 $0.0150\\ \\text{V}$，判斷改裝是否符合要求。（2 分）",
+          "questionTextEn": "A technician replaces Q by a $150$-turn coil of unchanged area per turn and retains the series connection in (a). With the carriage stationary, the signed rate of change of the interference field can reach $+0.140\\ \\text{T s}^{-1}$ and the maximum permitted magnitude of the total induced e.m.f. is $0.0150\\ \\text{V}$. Judge whether the modification meets the requirement. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F4-P1BQ7",
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "圖示一個假想電阻測試器。電路有三條並聯支路，接於節點 H 和 L 之間。第一支路含理想電池 $15.6\\ \\text{V}$（正極朝向 H）及 $24.0\\ \\Omega$ 電阻器；第二支路含理想電池 $4.80\\ \\text{V}$（正極朝向 H）、$16.0\\ \\Omega$ 電阻器及理想安培計 A；第三支路含待測電阻器 X、$6.50\\ \\Omega$ 保護電阻器及理想安培計 C，三者串聯。兩部安培計只顯示電流的量值，不顯示方向。電池內阻及導線電阻可略去不計。兩電池的電動勢保持恆定，即使有反向電流流經電池亦如此。\n初始接法如圖，A 顯示 $0.0750\\ \\text{A}$；C 的讀數介乎 $0.300$ 及 $0.390\\ \\text{A}$ 之間。\n求 X 的電阻，並用兩部安培計的資料說明所得結果的唯一性。（3 分）",
+          "questionTextEn": "The figure shows a hypothetical resistance tester with three parallel branches between nodes H and L. The first branch contains an ideal $15.6\\ \\text{V}$ battery (positive terminal towards H) and a $24.0\\ \\Omega$ resistor; the second contains an ideal $4.80\\ \\text{V}$ battery (positive terminal towards H), a $16.0\\ \\Omega$ resistor and ideal ammeter A; the third contains the unknown resistor X, a $6.50\\ \\Omega$ protective resistor and ideal ammeter C in series. Both ammeters display current magnitude without direction. Neglect battery internal resistance and wire resistance. The battery e.m.f.s remain constant even if current flows through a battery in the reverse direction.\nWith the initial connection shown, A displays $0.0750\\ \\text{A}$ and the reading of C lies between $0.300$ and $0.390\\ \\text{A}$.\nFind the resistance of X and use the information from both ammeters to demonstrate uniqueness. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "現在把 $4.80\\ \\text{V}$ 電池反接，其餘接駁不變。求 H 和 L 的帶符號電勢差 $V_H-V_L$、第一支路電流的量值及方向，並指出第二支路電流的方向。（3 分）",
+          "questionTextEn": "Now reverse the $4.80\\ \\text{V}$ battery, leaving the rest of the connections unchanged. Find the signed potential difference $V_H-V_L$, the magnitude and direction of current in the first branch, and the direction of current in the second branch. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "比較反接前及反接後，$4.80\\ \\text{V}$ 電池是吸收還是供應電能，並分別求相應的電功率量值。（2 分）",
+          "questionTextEn": "For the $4.80\\ \\text{V}$ battery before and after reversal, state whether it absorbs or supplies electrical energy, and find the corresponding magnitudes of electrical power. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "d",
+          "questionTextZh": "把電路回復至原有電池接法。若 X 意外短路，第三支路容許的最大電流為 $0.600\\ \\text{A}$。比較保留及移去 $6.50\\ \\Omega$ 電阻器（以理想導線代替）時第三支路的電流的量值，據此解釋該電阻器的作用。（2 分）",
+          "questionTextEn": "Restore the original battery connections. If X is accidentally short-circuited, the maximum permitted current in the third branch is $0.600\\ \\text{A}$. Compare the current magnitudes in that branch with and without the $6.50\\ \\Omega$ resistor (replaced by ideal wire), and hence explain its role. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F4-P1BQ8",
+      "totalMarks": 5,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一個假想天然礦物樣本質量為 $7.60\\ \\text{g}$。為估算其放射性，假設樣本只由元素 J 及元素 K 的原子組成；J 佔樣本原子總數的 $18.0\\%$，其餘為 K。J 及 K 的平均摩爾質量分別為 $114\\ \\text{g mol}^{-1}$ 及 $38.0\\ \\text{g mol}^{-1}$。J 原子中有 $0.0320\\%$ 屬放射性核素 X，其半衰期為 $1.84\\times10^9$ 年。K 及 J 的其餘核素均視為穩定。取阿佛加德羅常數為 $6.022\\times10^{23}\\ \\text{mol}^{-1}$，一年為 $3.156\\times10^7\\ \\text{s}$。\n在核素 X 的衰變途徑中，X 經一次未知衰變成為 Y，Y 隨即經一次 $\\alpha$ 衰變成為 Z。Z 比 X 少四個核子及一個質子。\n指出 X 衰變成 Y 時發出哪種核輻射，並簡述理由。（1 分）",
+          "questionTextEn": "A hypothetical natural mineral specimen has a mass of $7.60\\ \\text{g}$. For estimating its radioactivity, assume it consists of atoms of elements J and K. J accounts for $18.0\\%$ of the total number of atoms, with the remainder being K. The mean molar masses of J and K are $114\\ \\text{g mol}^{-1}$ and $38.0\\ \\text{g mol}^{-1}$ respectively. Of the J atoms, $0.0320\\%$ belong to a radioactive nuclide X with a half-life of $1.84\\times10^9$ years. K and the other nuclides of J are treated as stable. Take the Avogadro constant as $6.022\\times10^{23}\\ \\text{mol}^{-1}$ and one year as $3.156\\times10^7\\ \\text{s}$.\nIn the decay route of nuclide X, X undergoes one unknown decay to Y, and Y then immediately undergoes one $\\alpha$ decay to Z. Z has four fewer nucleons and one fewer proton than X.\nIdentify the nuclear radiation emitted when X decays to Y and briefly justify your answer. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b",
+          "questionTextZh": "估算樣本內 X 的放射強度。（2 分）",
+          "questionTextEn": "Estimate the activity of X in the specimen. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "圖示樣本的計數裝置。校準顯示 X 每次衰變所發出的粒子有 $12.0\\%$ 到達探測器窗口，而到達窗口的粒子有 $24.0\\%$ 被記錄。裝置拒收 Y 的衰變訊號。在 $180\\ \\text{s}$ 的量度時段內，若要在本底之上可靠辨認 X，預期淨計數須不少於 $317$。用未捨入的數據估算預期淨計數，判斷是否達標。（2 分）",
+          "questionTextEn": "The figure shows the counting arrangement. Calibration indicates that $12.0\\%$ of particles emitted by X reach the detector window and $24.0\\%$ of those reaching the window are registered. Signals from the decay of Y are rejected. For reliable identification of X above background in a $180\\ \\text{s}$ measurement, the expected net count must be at least $317$. Estimate the expected net count using unrounded data and judge whether the criterion is met. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F4-P1BQ9",
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一個假想冷凝量熱器的收集室由冷卻裝置抽取熱量，並由電熱器補充能量。收集室維持在 $46.0\\ ^\\circ\\text{C}$ 時，可進行以下兩個穩態試驗。把列出的數據視為模型的精確值。\n試驗 I：不輸入物質，電熱器平均功率為 $48.00\\ \\text{W}$。\n試驗 II：一種假想物質在 $72.0\\ ^\\circ\\text{C}$ 的飽和蒸氣持續流入收集室。蒸氣全部凝結，凝結液在室內冷卻至 $46.0\\ ^\\circ\\text{C}$，然後從出口流走。在 $108.0\\ \\text{s}$ 內收集到 $0.01200\\ \\text{kg}$ 液體，而電熱器平均功率為 $17.00\\ \\text{W}$。\n此液體的比熱容為 $2100\\ \\text{J kg}^{-1}\\text{K}^{-1}$。忽略跟周圍環境的其他熱交換。\n假設冷卻裝置在兩試驗中抽取熱量的率相同，求此物質的汽化比潛熱。（3 分）",
+          "questionTextEn": "A hypothetical condensation calorimeter has a collecting chamber from which a cooling unit extracts energy, while an electric heater supplies energy. Two steady-state tests can be carried out with the chamber at $46.0\\ ^\\circ\\text{C}$. Treat the given data as exact values of the model.\nTest I: No material enters; the mean heater power is $48.00\\ \\text{W}$.\nTest II: Saturated vapour of a hypothetical substance at $72.0\\ ^\\circ\\text{C}$ flows continuously into the chamber. The vapour completely condenses; the condensate cools to $46.0\\ ^\\circ\\text{C}$ in the chamber and leaves through the outlet. In $108.0\\ \\text{s}$, $0.01200\\ \\text{kg}$ of liquid is collected and the mean heater power is $17.00\\ \\text{W}$.\nThe specific heat capacity of the liquid is $2100\\ \\text{J kg}^{-1}\\text{K}^{-1}$. Neglect other heat exchange with the surroundings.\nAssuming that the cooling unit extracts energy at the same rate in the two tests, find the specific latent heat of vaporisation of the substance. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "另作兩次短時試驗，收集室均由同一較高的溫度開始，且沒有物質進出。此時冷卻裝置的抽熱率未知，但在兩次試驗中均為同一恆定值。當電熱器功率為 $83.0\\ \\text{W}$ 時，$7.50\\ \\text{s}$ 內收集室的平均溫度上升 $3.00\\ ^\\circ\\text{C}$；當功率為 $34.0\\ \\text{W}$ 時，$10.0\\ \\text{s}$ 內其平均溫度下降 $1.50\\ ^\\circ\\text{C}$。求收集室及與它處於熱平衡的部件的總熱容量。（2 分）",
+          "questionTextEn": "In two separate short tests the chamber starts at the same higher temperature, with no material entering or leaving. The energy extraction rate of the cooling unit is unknown but has the same constant value in both tests. With heater power $83.0\\ \\text{W}$, the mean chamber temperature rises by $3.00\\ ^\\circ\\text{C}$ in $7.50\\ \\text{s}$; with heater power $34.0\\ \\text{W}$, it falls by $1.50\\ ^\\circ\\text{C}$ in $10.0\\ \\text{s}$. Find the combined heat capacity of the chamber and the components in thermal equilibrium with it. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "重新檢查試驗 II 發現兩項偏差：冷卻裝置實際的抽熱率較試驗 I 低 $1.390\\ \\text{W}$；收集的總質量中，有 $5.500\\%$ 是在 $72.0\\ ^\\circ\\text{C}$ 時已呈液態並流入的物質，其餘才是飽和蒸氣。兩部分物質均在出口時達 $46.0\\ ^\\circ\\text{C}$，其他讀數正確。求修正後的汽化比潛熱，並用未捨入結果判斷 (a) 部所得數值是高估還是低估。（3 分）",
+          "questionTextEn": "A review of test II identifies two discrepancies: the cooling unit actually extracts energy at a rate $1.390\\ \\text{W}$ lower than in test I; $5.500\\%$ of the collected mass entered already in liquid form at $72.0\\ ^\\circ\\text{C}$, with the remainder entering as saturated vapour. Both portions leave at $46.0\\ ^\\circ\\text{C}$ and the other readings are correct. Find the corrected specific latent heat of vaporisation and use unrounded results to determine whether (a) overestimates or underestimates it. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    }
+  ]
+}

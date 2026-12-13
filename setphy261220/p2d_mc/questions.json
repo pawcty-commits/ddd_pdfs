@@ -1,0 +1,114 @@
+[
+  {
+    "questionNumber": 1,
+    "section": "D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "兩塊同種物料的壓電晶體 P、Q 均以基本厚度模式共振，厚度等於晶體內波長的一半。P 的厚度是 Q 的 $5/3$ 倍。P 每個脈衝含 3 個週期，Q 每個脈衝含 6 個週期。兩者發出的超聲波在同一組織內傳播。以下哪些描述正確？\n(1) P 的超聲波在組織內的波長是 Q 的 $5/3$ 倍。\n(2) P 脈衝的空間長度大於 Q。\n(3) 若兩者各自接收反射脈衝，P 所需的最小可分辨雙反射面間距較小（以脈衝不重疊為準）。\nTwo piezoelectric crystals P and Q of the same material resonate in their fundamental thickness modes, with thickness equal to half the wavelength in the crystal. P is $5/3$ as thick as Q. Each pulse from P contains 3 cycles and each from Q contains 6 cycles. Both emit ultrasound into the same tissue. Which statements are correct?\n(1) P’s ultrasound wavelength in the tissue is $5/3$ times Q’s.\n(2) P has a longer spatial pulse length than Q.\n(3) When each receives its reflected pulses, P has the smaller minimum separable spacing between two reflecting surfaces (using non-overlapping pulses as the criterion).",
+    "imageUrl": "q1.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (2)\n(2) only",
+      "C": "只有 (1) 及 (3)\n(1) and (3) only",
+      "D": "只有 (2) 及 (3)\n(2) and (3) only"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 2,
+    "section": "D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "超聲波由聲阻抗 $Z$ 的探頭介質經一層耦合物料進入聲阻抗 $16Z$ 的組織。候選耦合層的聲阻抗分別為 $2Z,4Z,6Z,8Z$。在各界面為法向入射；忽略多次反射，耦合層內因吸收而剩下的強度比例依次為 $0.95,0.82,0.95,0.90$。探頭與耦合層界面的反射強度比例不可超過 $40\\%$。哪種耦合層可使進入組織的強度最大且符合限制？\nUltrasound travels from a probe medium of acoustic impedance $Z$ through a coupling layer into tissue of impedance $16Z$. Candidate layer impedances are $2Z,4Z,6Z,8Z$. Incidence is normal at each interface. Neglect multiple reflections; the intensity fractions surviving absorption within the four layers are $0.95,0.82,0.95,0.90$ respectively. The reflected intensity fraction at the probe–layer boundary must not exceed $40\\%$. Which layer maximises intensity entering the tissue while meeting the limit?",
+    "imageUrl": "q2.png",
+    "options": {
+      "A": "$2Z$",
+      "B": "$4Z$",
+      "C": "$6Z$",
+      "D": "$8Z$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 3,
+    "section": "D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "假想放射性核素成像模型使用半衰期為 24 min 的示蹤物。程序包括 P（校準探測器）、Q（把示蹤物引入模型）、R（量度目標區活度）、S（將 R 的讀數換算成引入時的總活度）、T（以校正數據重建影像）。校準必須在 R 前完成，但可在引入示蹤物之前或之後進行。P 於 09:34 完成，R 於 10:16 開始。引入時示蹤物有 $75\\%$ 立即到達目標區，餘下不再到達；其後目標區只發生物理衰變。S 把 R 的讀數乘以 $16/3$。以 P 代表校準完成的一刻，以 R 代表量度開始的一刻。哪項程序和 Q 時刻與紀錄相符？\nA simulated radionuclide imaging model uses a tracer of half-life 24 min. Operations are P (calibrate detector), Q (introduce tracer into model), R (measure target-region activity), S (convert R to total introduced activity), and T (reconstruct image from corrected data). Calibration must finish before R but can occur before or after tracer introduction. P finishes at 09:34 and R begins at 10:16. On introduction, $75\\%$ of tracer immediately reaches the target and the remainder never reaches it; thereafter the target undergoes physical decay alone. S multiplies R by $16/3$. Treat P as the instant calibration finishes, and R as the instant measurement begins. Which sequence and time of Q fit the record?",
+    "imageUrl": "q3.png",
+    "options": {
+      "A": "P Q R S T；09:40\nP Q R S T; 09:40",
+      "B": "P Q R S T；09:52\nP Q R S T; 09:52",
+      "C": "Q P R S T；09:04\nQ P R S T; 09:04",
+      "D": "Q P R S T；09:28\nQ P R S T; 09:28"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 4,
+    "section": "D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "假想器官成像試驗的四種示蹤物初始活度相同，生物半衰期均為 8 h。掃描在引入後 2 h 開始，4 h 結束。掃描全程每秒發出的伽瑪光子數至少為初始活度的 $0.32$ 倍，而 12 h 後器官內剩餘活度不可超過初始值的 $0.10$ 倍。每次衰變最多發出一粒伽瑪光子。哪個候選符合要求？選項列物理半衰期及發出伽瑪光子的衰變比例。\nFour tracers in a hypothetical organ imaging test have equal initial activities and biological half-lives of 8 h. Scanning starts 2 h after introduction and ends at 4 h. Throughout scanning, gamma photons emitted per second must be at least $0.32$ times initial activity, while at 12 h the activity remaining in the organ must be at most $0.10$ of its initial value. Each decay emits at most one gamma photon. Which candidate qualifies? Options list physical half-life and fraction of decays emitting a gamma photon.",
+    "imageUrl": "q4.png",
+    "options": {
+      "A": "$3.0\\ \\text{h}$；$90\\%$\n$3.0\\ \\text{h}$; $90\\%$",
+      "B": "$5.0\\ \\text{h}$；$80\\%$\n$5.0\\ \\text{h}$; $80\\%$",
+      "C": "$5.0\\ \\text{h}$；$65\\%$\n$5.0\\ \\text{h}$; $65\\%$",
+      "D": "$7.0\\ \\text{h}$；$95\\%$\n$7.0\\ \\text{h}$; $95\\%$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 5,
+    "section": "D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "圖示一個 X 射線成像校準物。各窄束單色 X 射線的入射強度相同。物料 P、Q 的線衰減係數未知。校準束 A 經一格 P、一格 Q 後的透射比例為 $e^{-0.90}$；校準束 B 經兩格 P、一格 Q 後為 $e^{-1.55}$。忽略散射。四束測試光 U、V、W、X 的哪一束在底片上形成最白位置（透射強度越小越白）？\nThe diagram shows an X-ray imaging calibration object. Identical narrow monochromatic beams have equal incident intensities. The linear attenuation coefficients of P and Q are unknown. Calibration beam A transmits a fraction $e^{-0.90}$ through one cell of P and one of Q; calibration beam B transmits $e^{-1.55}$ through two P cells and one Q cell. Neglect scattering. Which test beam U, V, W or X produces the whitest position on the film (lower transmitted intensity is whiter)?",
+    "imageUrl": "q5.png",
+    "options": {
+      "A": "光束 U\nBeam U",
+      "B": "光束 V\nBeam V",
+      "C": "光束 W\nBeam W",
+      "D": "光束 X\nBeam X"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 6,
+    "section": "D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "圖示三個簡化眼球模型。其等效晶體均可在 $54.0$ 至 $58.0\\ \\text{D}$ 之間調節焦強，但晶體至視網膜距離不同。物件沿主軸由 U 移至 V。以下哪些描述正確？\n(1) R 可在整段移動期間保持清晰聚焦。\n(2) S 可在整段移動期間保持清晰聚焦。\n(3) T 可在 V 聚焦，但在 U 時所需焦強低於可調節範圍。\nThe diagram shows three simplified eye models. Each equivalent lens can accommodate between $54.0$ and $58.0\\ \\text{D}$, but the lens–retina distances differ. An object moves along the principal axis from U to V. Which statements are correct?\n(1) R can maintain focus throughout the motion.\n(2) S can maintain focus throughout the motion.\n(3) T can focus at V, but at U the required lens power is below its accommodation range.",
+    "imageUrl": "q6.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (2)\n(2) only",
+      "C": "只有 (1) 及 (3)\n(1) and (3) only",
+      "D": "只有 (2) 及 (3)\n(2) and (3) only"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 7,
+    "section": "D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "圖示一名假想聽者的等響曲線。頻率 $315\\ \\text{Hz}$ 及 $2500\\ \\text{Hz}$ 的純音起初響度級均為 35 phon。現分別把兩者的聲強乘以 $k_1$、$k_2$。兩者均須至少達 45 phon，而兩個純音的聲強總和不可超過原來總和的 $6.40$ 倍。以下哪組倍數可同時符合要求？\nThe graph shows equal-loudness contours for a hypothetical listener. Pure tones of $315\\ \\text{Hz}$ and $2500\\ \\text{Hz}$ both initially have loudness level 35 phon. Their intensities are multiplied separately by $k_1$ and $k_2$. Both must reach at least 45 phon while the sum of their intensities must not exceed $6.40$ times its original value. Which pair of factors meets both requirements?",
+    "imageUrl": "q7.png",
+    "options": {
+      "A": "$6.0,5.0$",
+      "B": "$6.5,3.5$",
+      "C": "$6.5,4.0$",
+      "D": "$7.0,4.0$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 8,
+    "section": "D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "假想組織模型中有直徑介乎 $2.8$ 至 $3.6\\ \\text{mm}$ 的結節。須以至少 5 個像素橫跨直徑才可量度尺寸，以至少 3 個像素橫跨直徑才可判斷示蹤物攝取量。CT 影像為 $0.50\\ \\text{mm}$ 像素，放射性核素影像可選 $0.80\\ \\text{mm}$ 或 $1.00\\ \\text{mm}$ 像素。前者需 5 分鐘，後者需 3 分鐘；CT 需 4 分鐘。總時間上限為 8 分鐘，兩掃描不可同時進行。假設像素大小等於解像度，CT 不提供攝取量資料。以下哪些描述正確？\n(1) 在整個直徑範圍內，CT 與較細像素的核素掃描合用可於時限內達到兩個目標。\n(2) 若直徑恰為 3.6 mm，CT 與較大像素的核素掃描合用可達到兩個目標。\n(3) 若直徑恰為 2.8 mm，兩種目標不可在時限內同時達到。\nA hypothetical tissue model contains a nodule with diameter from $2.8$ to $3.6\\ \\text{mm}$. Size measurement requires at least 5 pixels across the diameter; tracer uptake assessment requires at least 3. CT images use $0.50\\ \\text{mm}$ pixels; radionuclide images can use $0.80\\ \\text{mm}$ or $1.00\\ \\text{mm}$ pixels. The former takes 5 min and the latter 3 min; CT takes 4 min. The total time limit is 8 min and the scans cannot run concurrently. Assume pixel size equals resolution and CT gives no uptake information. Which statements are correct?\n(1) Across the diameter range, CT plus finer-pixel radionuclide imaging meets both goals within the time limit.\n(2) At a diameter of 3.6 mm, CT plus coarser-pixel radionuclide imaging meets both goals.\n(3) At a diameter of 2.8 mm, both goals cannot be met within the time limit.",
+    "imageUrl": "q8.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (2)\n(2) only",
+      "C": "只有 (1) 及 (3)\n(1) and (3) only",
+      "D": "只有 (2) 及 (3)\n(2) and (3) only"
+    },
+    "correctAnswer": "D"
+  }
+]

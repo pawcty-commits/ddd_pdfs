@@ -1,0 +1,37 @@
+{
+  "paperTitleZh": "物理 全新模擬卷 — 卷二 選修 D 醫學物理學（結構題）",
+  "paperTitle": "Physics Mock — Paper 2 Elective D (Structured)",
+  "durationMinutes": 60,
+  "totalMarks": 10,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "D",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F4-P2DSQ",
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一個假想 X 射線成像校準裝置可產生兩束單色 X 射線 P、Q，光子能量分別為 $42.0\\ \\text{keV}$、$68.0\\ \\text{keV}$。裝置中的電子由靜止經電勢差加速並撞擊金屬靶。為比較兩束光，探測器在相同位置記錄穿過校準物後的光子數。校準物由兩層均勻物料 U、V 組成，厚度分別為 $x$、$y$（以 cm 表示），兩者均未知。線衰減係數如下（以 $\\text{cm}^{-1}$ 表示）：對 P，U 為 $0.180$、V 為 $0.740$；對 Q，U 為 $0.120$、V 為 $0.330$。\n設各束光的光子能量恆定，忽略散射；被移除的光子將其全部能量交予校準物。\n為獨立測試光束 Q，須以每秒 $2.00\\times10^{14}$ 粒光子的率產生 Q 的光子。若電勢差足以產生這些光子，每 8 粒撞靶電子平均產生一粒 Q 光子；其餘電子能量及產生光子後餘下的能量均成為靶的熱能。靶可承受的生熱率最高為 $17.0\\ \\text{W}$。可選的加速電勢差為 $64.0$、$72.0$、$80.0\\ \\text{kV}$。判斷哪個設定符合要求並以計算支持。取 $e=1.60\\times10^{-19}\\ \\text{C}$。（2 分）",
+          "questionTextEn": "A hypothetical X-ray imaging calibration apparatus produces two monochromatic beams P and Q with photon energies $42.0\\ \\text{keV}$ and $68.0\\ \\text{keV}$. Electrons in the apparatus are accelerated from rest through a potential difference and strike a metal target. A detector at the same position counts photons transmitted through a calibration object for each beam. The object consists of uniform layers U and V with unknown thicknesses $x$ and $y$ (in cm). Linear attenuation coefficients in $\\text{cm}^{-1}$ are: for P, U $0.180$ and V $0.740$; for Q, U $0.120$ and V $0.330$.\nPhoton energies within each beam are constant. Neglect scattering; removed photons transfer their entire energy to the calibration object.\nIn an independent test of beam Q, Q photons must be produced at a rate of $2.00\\times10^{14}$ per second. Provided the accelerating potential is sufficient to produce these photons, on average one Q photon is produced per eight electrons striking the target; all remaining electron energy becomes heat in the target. The target can tolerate a heat generation rate of at most $17.0\\ \\text{W}$. Available accelerating potentials are $64.0$, $72.0$ and $80.0\\ \\text{kV}$. Determine which setting meets the requirements, supporting your answer by calculation. Take $e=1.60\\times10^{-19}\\ \\text{C}$. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "在校準模式下，記錄光子數包括每次量度同一未知的額外本底數目。當入射光子數為 $N_0$ 時，P、Q 的記錄光子數分別為 $0.2980373N_0$、$0.5215761N_0$。若 P 的入射光子數改為 $2N_0$，記錄數變為 $0.5760746N_0$。求 $x$、$y$ 及 P 經一塊純 U 物料而得到相同真正透射比例時所需的厚度。校準後消除額外本底。（4 分）",
+          "questionTextEn": "In calibration mode each recorded photon count includes the same unknown additive background count. At incident photon number $N_0$, the counts for P and Q are $0.2980373N_0$ and $0.5215761N_0$ respectively. When P’s incident number is changed to $2N_0$, its recorded count becomes $0.5760746N_0$. Find $x$, $y$ and the thickness of pure material U that gives the same true transmission fraction for P. The additive background is removed after calibration. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "c",
+          "questionTextZh": "現調校入射光子數，使兩束光各自產生相同的透射光子數 $N$。求兩次照射中整個校準物的吸收劑量之比 $D_P/D_Q$。若唯一改變是 Q 的探測器每個透射光子的記錄機會只有 P 的 $60\\%$，在相同記錄光子數下重新判斷哪束光的吸收劑量較大。（4 分）",
+          "questionTextEn": "Adjust the incident photon numbers so that the two exposures produce the same transmitted photon number $N$. Find the ratio $D_P/D_Q$ of absorbed doses in the entire calibration object. If the sole change is that the probability of recording each transmitted Q photon is $60\\%$ of that for P, determine again which beam gives the greater absorbed dose for equal recorded photon numbers. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    }
+  ]
+}

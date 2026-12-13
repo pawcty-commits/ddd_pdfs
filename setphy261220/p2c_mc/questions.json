@@ -1,0 +1,114 @@
+[
+  {
+    "questionNumber": 1,
+    "section": "C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "一個假想微波加熱裝置在發射微波時從插座取用 $900\\ \\text{W}$，其中 $60\\%$ 的電能成為微波。停止發射時仍取用 $60\\ \\text{W}$。每個 30 s 週期發射 18 s；樣本吸收微波能量的 $75\\%$，並在整個週期以 $45\\ \\text{W}$ 散熱。把樣本內能的淨增量視為有用能量。以下哪些描述正確？\n(1) 每週期樣本淨得能量為 $5940\\ \\text{J}$。\n(2) 終端能源效率大於 $40\\%$。\n(3) 若關閉發射時不再耗電而其他條件不變，終端能源效率增加。\nA hypothetical microwave heater draws $900\\ \\text{W}$ from the socket during emission, converting $60\\%$ into microwaves. When emission stops it still draws $60\\ \\text{W}$. It emits for 18 s in each 30 s cycle. The sample absorbs $75\\%$ of the microwave energy and loses heat at $45\\ \\text{W}$ throughout the cycle. Treat net increase in sample internal energy as useful energy. Which statements are correct?\n(1) The sample gains a net $5940\\ \\text{J}$ per cycle.\n(2) The end-use efficiency exceeds $40\\%$.\n(3) The end-use efficiency increases if the heater draws no power during non-emission while other conditions remain unchanged.",
+    "imageUrl": "q1.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (1) 及 (3)\n(1) and (3) only",
+      "C": "只有 (2)\n(2) only",
+      "D": "只有 (2) 及 (3)\n(2) and (3) only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 2,
+    "section": "C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "一個假想保溫室的外殼由個別面積未知、總面積為 $10.0\\ \\text{m}^2$ 的板 P 和 Q 組成。P、Q 的 U 值分別為 $0.45$ 及 $1.80\\ \\text{W m}^{-2}\\ \\text{K}^{-1}$。室內比室外高 12 K 時，量得總熱散失率為 86.4 W。方案 X 把 P 的 U 值降低一半；方案 Y 則把 Q 的 U 值降低至原來的四分之一。若分別實施，以下哪些描述正確？\n(1) 方案 Y 較 X 減少更多熱散失。\n(2) 實施 X 後，若溫差增至 16 K，總熱散失率等於原來的數值。\n(3) 實施 Y 後，若溫差增至 20 K，總熱散失率仍低於原來的數值。\nA hypothetical insulated chamber has an envelope comprising panels P and Q of unknown individual areas with total area $10.0\\ \\text{m}^2$. Their U-values are $0.45$ and $1.80\\ \\text{W m}^{-2}\\ \\text{K}^{-1}$ respectively. The measured heat loss is 86.4 W when the inside is 12 K warmer than outside. Plan X halves P’s U-value; plan Y reduces Q’s U-value to one-quarter. If implemented separately, which statements are correct?\n(1) Plan Y reduces heat loss more than X.\n(2) After X, increasing the temperature difference to 16 K restores the original heat-loss rate.\n(3) After Y, increasing the temperature difference to 20 K still gives less heat loss than originally.",
+    "imageUrl": "q2.png",
+    "options": {
+      "A": "只有 (1) 及 (2)\n(1) and (2) only",
+      "B": "只有 (1) 及 (3)\n(1) and (3) only",
+      "C": "只有 (2)\n(2) only",
+      "D": "只有 (3)\n(3) only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 3,
+    "section": "C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "一個假想冷藏室的室外溫度為 $32^\\circ\\text{C}$，室內器材以恆定率放熱 $310\\ \\text{W}$。在室溫 $T$ 時，經外殼流入的熱量率為 $k(32-T)$；冷氣機的製冷能力為 $900-20(24-T)$ W（適用於 $T\\leq24^\\circ\\text{C}$）。原穩定室溫為 $22^\\circ\\text{C}$。加裝隔熱物料使 $k$ 減半，同時器材放熱率增至 $460\\ \\text{W}$。新穩定室溫是多少？\nA hypothetical cold room has outside temperature $32^\\circ\\text{C}$ and equipment releasing heat at a constant rate of $310\\ \\text{W}$. At room temperature $T$, the envelope heat gain is $k(32-T)$; the cooler’s capacity is $900-20(24-T)$ W (valid for $T\\leq24^\\circ\\text{C}$). The original steady room temperature is $22^\\circ\\text{C}$. Insulation halves $k$ while equipment heat output rises to $460\\ \\text{W}$. Find the new steady room temperature.",
+    "imageUrl": "q3.png",
+    "options": {
+      "A": "$16.0\\ ^\\circ\\text{C}$",
+      "B": "$19.4\\ ^\\circ\\text{C}$",
+      "C": "$20.6\\ ^\\circ\\text{C}$",
+      "D": "$22.0\\ ^\\circ\\text{C}$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 4,
+    "section": "C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "圖示一個假想雪櫃的製冷劑迴路。P、Q 為熱交換器。正常運作時，電動機從電源取用 $360\\ \\text{W}$；其中 $80\\%$ 成為傳予製冷劑的機械能，餘下成為熱能，其一半傳入櫃內。P 向環境放熱 $960\\ \\text{W}$。一次故障令電動機效率變為 $60\\%$，而每單位傳予製冷劑的機械能所能從 Q 吸收的熱量為原來的 $75\\%$。若要保持原有櫃內淨吸熱率，哪項給出櫃內熱交換器及所需新電功率？\nThe figure shows a hypothetical refrigerator refrigerant loop. P and Q are heat exchangers. During normal operation the motor draws $360\\ \\text{W}$; $80\\%$ becomes mechanical energy transferred to refrigerant. Half of the remaining energy, converted to heat, enters the cabinet. P rejects $960\\ \\text{W}$ to the surroundings. A fault reduces motor efficiency to $60\\%$, and the heat absorbed at Q per unit mechanical energy transferred to the refrigerant becomes $75\\%$ of its former value. To maintain the original net heat removal rate from the cabinet, which option gives the internal exchanger and required new electrical power?",
+    "imageUrl": "q4.png",
+    "options": {
+      "A": "P；$640\\ \\text{W}$\nP; $640\\ \\text{W}$",
+      "B": "P；$748\\ \\text{W}$\nP; $748\\ \\text{W}$",
+      "C": "Q；$748\\ \\text{W}$\nQ; $748\\ \\text{W}$",
+      "D": "Q；$640\\ \\text{W}$\nQ; $640\\ \\text{W}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 5,
+    "section": "C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "假想離網系統的貯能裝置接收兩種能源：來自海浪的電能 $30\\ \\text{kWh}$，及來自化石燃料的電能 $18\\ \\text{kWh}$。兩者各有獨立貯能單元，貯存效率分別為 $70\\%$ 及 $90\\%$。當日須供應 $30\\ \\text{kWh}$ 有用電能，兩單元各自最多可供應其已貯電能。以下哪些描述正確？\n(1) 不論如何分配輸出，當日供應的電能中可再生部分至少佔 $50\\%$。\n(2) 可再生電能的輸出比例最高為 $70\\%$。\n(3) 若供應量增至 $36\\ \\text{kWh}$，最高可再生比例將降低。\nA hypothetical off-grid energy store receives $30\\ \\text{kWh}$ of electricity from ocean waves and $18\\ \\text{kWh}$ from fossil fuel. The two inputs use separate storage units with efficiencies of $70\\%$ and $90\\%$ respectively. The system must deliver $30\\ \\text{kWh}$ of useful electricity that day; each unit can supply at most its stored energy. Which statements are correct?\n(1) Regardless of output allocation, renewable electricity supplies at least $50\\%$ of the day’s delivered energy.\n(2) The maximum renewable fraction of delivered energy is $70\\%$.\n(3) If delivery rises to $36\\ \\text{kWh}$, the maximum renewable fraction falls.",
+    "imageUrl": "q5.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (2)\n(2) only",
+      "C": "只有 (1) 及 (3)\n(1) and (3) only",
+      "D": "只有 (2) 及 (3)\n(2) and (3) only"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 6,
+    "section": "C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "一個各向均勻發光的細小光源位於 O 點上方 $h$ 處。四個候選位置的平面感應器均如圖所示；各感應器法線與入射光反方向的夾角已標示。感應器可接收光源的直射光，其照明度須至少為 O 處水平感應器照明度的 $0.35$ 倍。應選擇哪個離 O 水平距離最遠且合格的位置？\nA small isotropic source is at height $h$ above O. Four candidate planar sensors are shown, with the angle between each sensor’s normal and the direction towards the source marked. Each receives direct light. Its illuminance must be at least $0.35$ times that of a horizontal sensor at O. Which qualifying position is horizontally farthest from O?",
+    "imageUrl": "q6.png",
+    "options": {
+      "A": "位置 P\nPosition P",
+      "B": "位置 Q\nPosition Q",
+      "C": "位置 R\nPosition R",
+      "D": "位置 S\nPosition S"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 7,
+    "section": "C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "一個假想太陽爐的兩種反射器設定 P、Q 使樣本分別吸收 $620$ 及 $390\\ \\text{W}$。在設定 P 下，樣本因暴露於氣流而散熱 $220\\ \\text{W}$；Q 下散熱 $60\\ \\text{W}$。只可於開始後第 20 s 及第 40 s 改變設定。樣本須在 50 s 內淨得至少 $18000\\ \\text{J}$；同時使用 P 的累計時間不可超過 30 s。最少需使用 P 多少時間？全程均須使用兩種設定之一。\nA hypothetical solar furnace has two reflector settings P and Q, giving absorbed powers of $620$ and $390\\ \\text{W}$ respectively. In P the exposed sample loses $220\\ \\text{W}$; in Q it loses $60\\ \\text{W}$. The setting may change at 20 s intervals (at 20 s and 40 s after the start). The sample must gain at least $18000\\ \\text{J}$ net within 50 s, and cumulative use of P must not exceed 30 s. What is the minimum cumulative time in P? One of the two settings operates throughout the 50 s.",
+    "imageUrl": "q7.png",
+    "options": {
+      "A": "$10\\ \\text{s}$",
+      "B": "$20\\ \\text{s}$",
+      "C": "$30\\ \\text{s}$",
+      "D": "$40\\ \\text{s}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 8,
+    "section": "C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "假想電動車有兩種充電模式。P 的插座功率 $6.0\\ \\text{kW}$，充電效率 $80\\%$；Q 為 $4.0\\ \\text{kW}$、$95\\%$。充電期間車上器材持續從電池取用 $0.80\\ \\text{kW}$。在 3 h 內須使電池淨增至少 $10.4\\ \\text{kWh}$，且插座輸入能量不超過 $15.0\\ \\text{kWh}$。每半小時才可轉換模式；充電須持續 3 h。以下哪個 P 的累計時間可同時符合要求？\nA hypothetical electric vehicle has two charging modes. P draws $6.0\\ \\text{kW}$ at $80\\%$ charging efficiency; Q draws $4.0\\ \\text{kW}$ at $95\\%$. During charging, onboard equipment continuously draws $0.80\\ \\text{kW}$ from the battery. The battery must gain at least $10.4\\ \\text{kWh}$ net in 3 h and socket input must not exceed $15.0\\ \\text{kWh}$. Modes can change at half-hour intervals; charging lasts the full 3 h. Which cumulative duration in P satisfies both requirements?",
+    "imageUrl": "q8.png",
+    "options": {
+      "A": "$1.0\\ \\text{h}$",
+      "B": "$1.5\\ \\text{h}$",
+      "C": "$2.0\\ \\text{h}$",
+      "D": "$2.5\\ \\text{h}$"
+    },
+    "correctAnswer": "B"
+  }
+]
