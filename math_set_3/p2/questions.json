@@ -1,2188 +1,632 @@
-{
- "subjectCode": "math",
- "paperNo": 2,
- "part": "",
- "year": "MATH-SET-3",
- "paperTitleZh": "數學必修部分全新模擬卷 — 卷二",
- "paperTitle": "Mathematics Compulsory Part Mock — Paper 2",
- "durationMinutes": 75,
- "totalMarks": 45,
- "questionCount": 45,
- "sections": [
-  {
-   "id": "A",
-   "titleZh": "甲部",
-   "titleEn": "Section A",
-   "count": 30
+[
+ {
+  "questionNumber": 1,
+  "section": "sectionA",
+  "category": "因式分解/Factorisation",
+  "questionText": "設 $F(x)=x^3+cx^2-6x$。若 $F(-2)=F(3)$，下列哪項是 $F(x)$ 的完全因式分解？\nLet $F(x)=x^3+cx^2-6x$. If $F(-2)=F(3)$, which is its complete factorisation?",
+  "imageUrl": "q1.png",
+  "options": {
+   "A": "$x(x-2)(x+3)$",
+   "B": "$x(x-3)(x+2)$",
+   "C": "$(x-3)(x+2)$",
+   "D": "$x(x-6)(x+1)$"
   },
-  {
-   "id": "B",
-   "titleZh": "乙部",
-   "titleEn": "Section B",
-   "count": 15
-  }
- ],
- "mathDelimiter": "$",
- "noticeZh": "非官方模擬練習 · 只供溫習之用",
- "noticeEn": "Unofficial mock paper · for revision only",
- "instructionsZh": "考生須先細閱答題紙上的指示。考試開始宣布後，考生須先在答題紙的空位填寫所需資料。「考試完畢」宣布後，考生不會獲得額外時間。\n當獲告知可以翻開本試卷時，考生應檢查試題是否齊全。留意最後一題之後的「試卷完」字樣。\n本試卷各題佔分相等。\n全部題目均須作答。考生宜用 HB 鉛筆在答題紙上填畫答案，以便用潔淨的橡皮擦去錯誤的標記。考生必須清楚填畫答案，否則若答案未能被讀取，將會失分。\n每題只可填畫一個答案。若填畫多個答案，則該題不給分。\n答案錯，不另扣分。",
- "instructionsEn": "Read carefully the instructions on the Answer Sheet. After the announcement of the start of the examination, you should first insert the information required in the spaces provided. No extra time will be given after the 'Time is up' announcement.\nWhen told to open this book, you should check that all the questions are there. Look for the words 'END OF PAPER' after the last question.\nAll questions carry equal marks.\nANSWER ALL QUESTIONS. You are advised to use an HB pencil to mark all the answers on the Answer Sheet, so that wrong marks can be completely erased with a clean rubber. You must mark the answers clearly; otherwise you will lose marks if the answers cannot be captured.\nYou should mark only ONE answer for each question. If you mark more than one answer, you will receive NO MARKS for that question.\nNo marks will be deducted for wrong answers.",
- "questions": [
-  {
-   "questionNumber": 1,
-   "topicCode": "ALG",
-   "categoryZh": "因式分解",
-   "categoryEn": "Factorisation",
-   "questionTextZh": "設 $F(x)=x^3+cx^2-6x$。若 $F(-2)=F(3)$，下列哪項是 $F(x)$ 的完全因式分解？",
-   "questionTextEn": "Let $F(x)=x^3+cx^2-6x$. If $F(-2)=F(3)$, which is its complete factorisation?",
-   "options": {
-    "A": "$x(x-2)(x+3)$",
-    "B": "$x(x-3)(x+2)$",
-    "C": "$(x-3)(x+2)$",
-    "D": "$x(x-6)(x+1)$"
-   },
-   "optionsEn": {
-    "A": "$x(x-2)(x+3)$",
-    "B": "$x(x-3)(x+2)$",
-    "C": "$(x-3)(x+2)$",
-    "D": "$x(x-6)(x+1)$"
-   },
-   "answer": "B",
-   "section": "A",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 3,
-   "difficultyScore": 3,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q1",
-   "_verify": {
-    "correctCount": 1,
-    "note": "A reverses the middle coefficient, C loses the factor $x$, D uses a pair with the wrong sum.",
-    "reasoning": "Equality of the two values gives $4+4c=9+9c$, so $c=-1$. Extracting $x$ and factoring the quadratic gives $x(x-3)(x+2)$.",
-    "optionValues": [],
-    "reference": "2022 P1 Q4 — Factorise linked algebraic expressions.",
-    "skeleton": "Compare two evaluations → recover a coefficient → factor the cubic.",
-    "skeleton-differs": "The coefficient is inferred before all factors can be identified.",
-    "slotModel": {
-     "reference": "2022 P2 Q1",
-     "skeleton": "Group a difference of squares with remaining linear terms, then extract a shared binomial.",
-     "skeleton-differs": "Two polynomial evaluations determine a missing coefficient before the cubic can be factored."
-    }
-   }
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 2,
+  "section": "sectionA",
+  "category": "指數定律/Laws of indices",
+  "questionText": "若 $5^{2n}-15(5^n)=100$，求 $n$，準確至二位小數。\nIf $5^{2n}-15(5^n)=100$, find $n$ correct to $2$ decimal places.",
+  "imageUrl": "q2.png",
+  "options": {
+   "A": "$1.70$",
+   "B": "$1.86$",
+   "C": "$2.00$",
+   "D": "$2.15$"
   },
-  {
-   "questionNumber": 2,
-   "topicCode": "IND",
-   "categoryZh": "指數定律",
-   "categoryEn": "Laws of indices",
-   "questionTextZh": "若 $5^{2n}-15(5^n)=100$，求 $n$，準確至二位小數。",
-   "questionTextEn": "If $5^{2n}-15(5^n)=100$, find $n$ correct to $2$ decimal places.",
-   "options": {
-    "A": "$1.70$",
-    "B": "$1.86$",
-    "C": "$2.00$",
-    "D": "$2.15$"
-   },
-   "optionsEn": {
-    "A": "$1.70$",
-    "B": "$1.86$",
-    "C": "$2.00$",
-    "D": "$2.15$"
-   },
-   "answer": "B",
-   "section": "A",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 3.5,
-   "difficultyScore": 3.5,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q2",
-   "_verify": {
-    "correctCount": 1,
-    "note": "Loophole fix: non-integer root, options to 2 d.p.",
-    "reasoning": "Set $u=5^n$: $u^2-15u-100=0$, $u=20$ (positive root), $n=\\log_5 20\\approx1.86$.",
-    "optionValues": [
-     "2",
-     "3",
-     "4",
-     "5"
-    ],
-    "reference": "2022 P1 Q1 — Simplify powers in a quotient.",
-    "skeleton": "Replace a repeated power → factor → screen the impossible base value → recover the exponent.",
-    "skeleton-differs": "A quadratic in the exponential adds a root admissibility check.",
-    "slotModel": {
-     "reference": "2022 P2 Q2",
-     "skeleton": "Express fixed numerical bases as powers of three and simplify a quotient.",
-     "skeleton-differs": "A quadratic in an exponential must be solved and its negative root rejected."
-    }
-   }
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 3,
+  "section": "sectionA",
+  "category": "多項式恆等式/Polynomial identities",
+  "questionText": "設 $p(x)=ax^2+bx+1$。若 $p(x+1)-p(x-1)\\equiv8x-6$，則 $p(2)=$\nLet $p(x)=ax^2+bx+1$. If $p(x+1)-p(x-1)\\equiv8x-6$, then $p(2)=$",
+  "imageUrl": "q3.png",
+  "options": {
+   "A": "$-3$",
+   "B": "$1$",
+   "C": "$3$",
+   "D": "$15$"
   },
-  {
-   "questionNumber": 3,
-   "topicCode": "POLY",
-   "categoryZh": "多項式恆等式",
-   "categoryEn": "Polynomial identities",
-   "questionTextZh": "設 $p(x)=ax^2+bx+1$。若 $p(x+1)-p(x-1)\\equiv8x-6$，則 $p(2)=$",
-   "questionTextEn": "Let $p(x)=ax^2+bx+1$. If $p(x+1)-p(x-1)\\equiv8x-6$, then $p(2)=$",
-   "options": {
-    "A": "$-3$",
-    "B": "$1$",
-    "C": "$3$",
-    "D": "$15$"
-   },
-   "optionsEn": {
-    "A": "$-3$",
-    "B": "$1$",
-    "C": "$3$",
-    "D": "$15$"
-   },
-   "answer": "C",
-   "section": "A",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 3.5,
-   "difficultyScore": 3.5,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q3",
-   "_verify": {
-    "correctCount": 1,
-    "note": "A gives the linear coefficient, B gives the constant term, D reverses the linear coefficient's sign.",
-    "reasoning": "The difference simplifies to $4ax+2b$, giving $a=2,b=-3$. Thus $p(2)=8-6+1=3$.",
-    "optionValues": [
-     "-3",
-     "1",
-     "3",
-     "15"
-    ],
-    "reference": "2022 P1 Q14 — Recover polynomial coefficients from a remainder.",
-    "skeleton": "Expand symmetric shifts → match coefficients → evaluate.",
-    "skeleton-differs": "Translation cancels the quadratic terms.",
-    "slotModel": {
-     "reference": "2022 P2 Q3",
-     "skeleton": "Expand both sides of an identity and use coefficient equalities to recover an unknown.",
-     "skeleton-differs": "A symmetric input shift cancels terms before the polynomial itself can be evaluated."
-    }
-   }
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 4,
+  "section": "sectionA",
+  "category": "含參數的二次方程/Quadratics with a parameter",
+  "questionText": "方程 $x^2-(2h+1)x+(h-2)(h+3)=0$ 恰有一正根及一負根。下列哪項是 $h$ 的所有可能值？\nThe equation $x^2-(2h+1)x+(h-2)(h+3)=0$ has one positive and one negative root. Which gives all possible values of $h$?",
+  "imageUrl": "q4.png",
+  "options": {
+   "A": "$h\\in(-3,2)$",
+   "B": "$h\\in[-3,2]$",
+   "C": "$h\\in(-2,3)$",
+   "D": "$h\\in(-\\infty,-3)\\cup(2,\\infty)$"
   },
-  {
-   "questionNumber": 4,
-   "topicCode": "QUAD",
-   "categoryZh": "含參數的二次方程",
-   "categoryEn": "Quadratics with a parameter",
-   "questionTextZh": "方程 $x^2-(2h+1)x+(h-2)(h+3)=0$ 恰有一正根及一負根。下列哪項是 $h$ 的所有可能值？",
-   "questionTextEn": "The equation $x^2-(2h+1)x+(h-2)(h+3)=0$ has one positive and one negative root. Which gives all possible values of $h$?",
-   "options": {
-    "A": "$h\\in(-3,2)$",
-    "B": "$h\\in[-3,2]$",
-    "C": "$h\\in(-2,3)$",
-    "D": "$h\\in(-\\infty,-3)\\cup(2,\\infty)$"
-   },
-   "optionsEn": {
-    "A": "$h\\in(-3,2)$",
-    "B": "$h\\in[-3,2]$",
-    "C": "$h\\in(-2,3)$",
-    "D": "$h\\in(-\\infty,-3)\\cup(2,\\infty)$"
-   },
-   "answer": "A",
-   "section": "A",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 3.5,
-   "difficultyScore": 3.5,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q4",
-   "_verify": {
-    "correctCount": 1,
-    "note": "B permits zero, C reverses the shifts, D gives the same-sign intervals.",
-    "reasoning": "Factoring gives roots $h-2$ and $h+3$. They have opposite signs exactly on the open interval $(-3,2)$.",
-    "optionValues": [],
-    "reference": "2022 P2 Q10 — Interpret a quadratic using root signs.",
-    "skeleton": "Identify shifted roots → impose opposite signs → exclude endpoints.",
-    "skeleton-differs": "The sign condition determines a parameter interval.",
-    "slotModel": {
-     "reference": "2022 P2 Q4",
-     "skeleton": "Move terms together and factor a shared binomial to identify the two parameterised roots.",
-     "skeleton-differs": "The product of shifted roots is constrained by opposite signs, giving an open interval for the parameter."
-    }
-   }
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 5,
+  "section": "sectionA",
+  "category": "變換主項/Changing the subject",
+  "questionText": "設 $x>a>0$ 及 $r=\\sqrt{(x-a)/(x+a)}$。下列哪項等於 $x$？\nGiven $x>a>0$ and $r=\\sqrt{(x-a)/(x+a)}$, which expression equals $x$?",
+  "imageUrl": "q5.png",
+  "options": {
+   "A": "$\\frac{a(1+r)}{1-r}$",
+   "B": "$\\frac{a(1-r^2)}{1+r^2}$",
+   "C": "$\\frac{a(r^2+1)}{r^2-1}$",
+   "D": "$\\frac{a(1+r^2)}{1-r^2}$"
   },
-  {
-   "questionNumber": 5,
-   "topicCode": "ALG",
-   "categoryZh": "變換主項",
-   "categoryEn": "Changing the subject",
-   "questionTextZh": "設 $x>a>0$ 及 $r=\\sqrt{(x-a)/(x+a)}$。下列哪項等於 $x$？",
-   "questionTextEn": "Given $x>a>0$ and $r=\\sqrt{(x-a)/(x+a)}$, which expression equals $x$?",
-   "options": {
-    "A": "$\\frac{a(1+r)}{1-r}$",
-    "B": "$\\frac{a(1-r^2)}{1+r^2}$",
-    "C": "$\\frac{a(r^2+1)}{r^2-1}$",
-    "D": "$\\frac{a(1+r^2)}{1-r^2}$"
-   },
-   "optionsEn": {
-    "A": "$\\frac{a(1+r)}{1-r}$",
-    "B": "$\\frac{a(1-r^2)}{1+r^2}$",
-    "C": "$\\frac{a(r^2+1)}{r^2-1}$",
-    "D": "$\\frac{a(1+r^2)}{1-r^2}$"
-   },
-   "answer": "D",
-   "section": "A",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 3.5,
-   "difficultyScore": 3.5,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q5",
-   "_verify": {
-    "correctCount": 1,
-    "note": "A omits squaring, B inverts the ratio, C reverses the denominator sign.",
-    "reasoning": "Squaring gives $r^2(x+a)=x-a$. Collecting terms yields $x(1-r^2)=a(1+r^2)$.",
-    "optionValues": [],
-    "reference": "2022 P2 Q5 — Isolate one variable in a linear equation in two reciprocals.",
-    "skeleton": "Square a ratio → collect the subject → divide.",
-    "skeleton-differs": "The subject appears in both parts of the radicand.",
-    "slotModel": {
-     "reference": "2022 P2 Q5",
-     "skeleton": "Separate one reciprocal in an equation involving two reciprocals and invert to recover the subject.",
-     "skeleton-differs": "Squaring a radical quotient places the subject on both sides and requires collecting it."
-    },
-    "relatedReference": "2022 P2 Q13 — Tests derived variation statements for a joint variation involving a square root. This is a thematic comparison; Q5 supplies the subject-changing slot."
-   }
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 6,
+  "section": "sectionA",
+  "category": "量度的界限/Bounds of measurements",
+  "questionText": "兩段繩的長度記錄為 $12.4$ 米及 $8.1$ 米，均準確至最接近的 $0.1$ 米。設長者與短者的實際長度之差為 $d$ 米。求 $d$ 的取值範圍。\nTwo lengths of rope are recorded as $12.4$ m and $8.1$ m, each to the nearest $0.1$ m. Let $d$ metres be the longer actual length minus the shorter. What is the range of $d$?",
+  "imageUrl": "q6.png",
+  "options": {
+   "A": "$d\\in[4.25,4.35)$",
+   "B": "$d\\in[4.2,4.4]$",
+   "C": "$d\\in(4.2,4.4)$",
+   "D": "$d\\in[4.2,4.4)$"
   },
-  {
-   "questionNumber": 6,
-   "topicCode": "APPROX",
-   "categoryZh": "量度的界限",
-   "categoryEn": "Bounds of measurements",
-   "questionTextZh": "兩段繩的長度記錄為 $12.4$ 米及 $8.1$ 米，均準確至最接近的 $0.1$ 米。設長者與短者的實際長度之差為 $d$ 米。求 $d$ 的取值範圍。",
-   "questionTextEn": "Two lengths of rope are recorded as $12.4$ m and $8.1$ m, each to the nearest $0.1$ m. Let $d$ metres be the longer actual length minus the shorter. What is the range of $d$?",
-   "options": {
-    "A": "$d\\in[4.25,4.35)$",
-    "B": "$d\\in[4.2,4.4]$",
-    "C": "$d\\in(4.2,4.4)$",
-    "D": "$d\\in[4.2,4.4)$"
-   },
-   "optionsEn": {
-    "A": "$d\\in[4.25,4.35)$",
-    "B": "$d\\in[4.2,4.4]$",
-    "C": "$d\\in(4.2,4.4)$",
-    "D": "$d\\in[4.2,4.4)$"
-   },
-   "answer": "C",
-   "section": "A",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 3.5,
-   "difficultyScore": 3.5,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q6",
-   "_verify": {
-    "correctCount": 1,
-    "note": "A rounds the difference directly, B includes both extremes, D includes the unattainable minimum.",
-    "reasoning": "The two measurement intervals are $[12.35,12.45)$ and $[8.05,8.15)$. Each extreme difference uses an excluded upper endpoint, giving the open interval $(4.2,4.4)$.",
-    "optionValues": [],
-    "reference": "2022 P2 Q7 — Determine which endpoints are included in the solution of a chained inequality.",
-    "skeleton": "Build two rounding intervals → subtract opposite endpoints → test attainability.",
-    "skeleton-differs": "Independent errors determine two open bounds.",
-    "slotModel": {
-     "reference": "2022 P2 Q6",
-     "skeleton": "Translate rounding down to three significant figures into one half-open interval.",
-     "skeleton-differs": "Two nearest-rounding intervals are subtracted, and neither difference endpoint is attainable."
-    }
-   }
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 7,
+  "section": "sectionA",
+  "category": "複合不等式/Compound inequalities",
+  "questionText": "有多少個整數 $x$ 滿足下列條件中至少一項？\n(i) $2x-1\\le12$ 且 $(x+4)/3>1$。\n(ii) $-2\\le(x-2)/2<1$。\nHow many integers $x$ satisfy at least one of the following conditions?\n(i) $2x-1\\le12$ and $(x+4)/3>1$.\n(ii) $-2\\le(x-2)/2<1$.",
+  "imageUrl": "q7.png",
+  "options": {
+   "A": "$6$",
+   "B": "$7$",
+   "C": "$9$",
+   "D": "$13$"
   },
-  {
-   "questionNumber": 7,
-   "topicCode": "INEQ",
-   "categoryZh": "複合不等式",
-   "categoryEn": "Compound inequalities",
-   "questionTextZh": "有多少個整數 $x$ 滿足下列條件中至少一項？\n(i) $2x-1\\le12$ 且 $(x+4)/3>1$。\n(ii) $-2\\le(x-2)/2<1$。",
-   "questionTextEn": "How many integers $x$ satisfy at least one of the following conditions?\n(i) $2x-1\\le12$ and $(x+4)/3>1$.\n(ii) $-2\\le(x-2)/2<1$.",
-   "options": {
-    "A": "$6$",
-    "B": "$7$",
-    "C": "$9$",
-    "D": "$13$"
-   },
-   "optionsEn": {
-    "A": "$6$",
-    "B": "$7$",
-    "C": "$9$",
-    "D": "$13$"
-   },
-   "answer": "C",
-   "section": "A",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 3.5,
-   "difficultyScore": 3.5,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q7",
-   "_verify": {
-    "correctCount": 1,
-    "note": "A counts the second branch, B counts the first, D double-counts the overlap.",
-    "reasoning": "The first integer block is zero through six and the second is minus two through three. Their overlap has four elements, so the union has $7+6-4=9$.",
-    "optionValues": [
-     "6",
-     "7",
-     "9",
-     "13"
-    ],
-    "reference": "2022 P1 Q6 — Solve a union and identify its greatest integer.",
-    "skeleton": "Solve an intersection and a chained branch → count their overlapping union.",
-    "skeleton-differs": "A second integer block contributes only its non-overlapping elements.",
-    "slotModel": {
-     "reference": "2022 P2 Q7",
-     "skeleton": "Split a chained inequality into two bounds and intersect them.",
-     "skeleton-differs": "A second branch overlaps the first and the size of their integer union is requested."
-    }
-   }
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 8,
+  "section": "sectionA",
+  "category": "函數值/Function values",
+  "questionText": "對所有實數 $x$，$f(2x-1)=x^2+2$。求 $f(f(3))$。\nFor all real $x$, $f(2x-1)=x^2+2$. Find $f(f(3))$.",
+  "imageUrl": "q8.png",
+  "options": {
+   "A": "$6$",
+   "B": "$11$",
+   "C": "$14.25$",
+   "D": "$38$"
   },
-  {
-   "questionNumber": 8,
-   "topicCode": "FUNC",
-   "categoryZh": "函數值",
-   "categoryEn": "Function values",
-   "questionTextZh": "對所有實數 $x$，$f(2x-1)=x^2+2$。求 $f(f(3))$。",
-   "questionTextEn": "For all real $x$, $f(2x-1)=x^2+2$. Find $f(f(3))$.",
-   "options": {
-    "A": "$6$",
-    "B": "$11$",
-    "C": "$14.25$",
-    "D": "$38$"
-   },
-   "optionsEn": {
-    "A": "$6$",
-    "B": "$11$",
-    "C": "$14.25$",
-    "D": "$38$"
-   },
-   "answer": "C",
-   "section": "A",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 3.5,
-   "difficultyScore": 3.5,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q8",
-   "_verify": {
-    "correctCount": 1,
-    "note": "A stops after one evaluation, B substitutes 3 directly, D substitutes 6 directly.",
-    "reasoning": "Matching $2x-1=3$ gives $f(3)=6$. Matching $2x-1=6$ gives $f(6)=57/4$.",
-    "optionValues": [
-     "6",
-     "11",
-     "14.25",
-     "38"
-    ],
-    "reference": "2022 P1 Q10 — Determine a function from variation data.",
-    "skeleton": "Invert an input map twice → evaluate a composition.",
-    "skeleton-differs": "The rule specifies the function at a shifted and scaled input.",
-    "slotModel": {
-     "reference": "2022 P2 Q8",
-     "skeleton": "Identify the reflection symmetry of a quadratic and choose the identity true at every input.",
-     "skeleton-differs": "An affine input must be inverted twice to compute a nested function value."
-    }
-   }
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 9,
+  "section": "sectionA",
+  "category": "餘式定理/Remainder theorem",
+  "questionText": "已知 $p(x)=(x-2)q(x)+7$。當 $p(x)$ 除以 $x+1$ 時，餘數為 $16$。當 $q(x)$ 除以 $x+1$ 時，餘數為何？\nIt is given that $p(x)=(x-2)q(x)+7$. Dividing $p(x)$ by $x+1$ leaves remainder $16$. What is the remainder when $q(x)$ is divided by $x+1$?",
+  "imageUrl": "q9.png",
+  "options": {
+   "A": "$-9$",
+   "B": "$-3$",
+   "C": "$3$",
+   "D": "$9$"
   },
-  {
-   "questionNumber": 9,
-   "topicCode": "POLY",
-   "categoryZh": "餘式定理",
-   "categoryEn": "Remainder theorem",
-   "questionTextZh": "已知 $p(x)=(x-2)q(x)+7$。當 $p(x)$ 除以 $x+1$ 時，餘數為 $16$。當 $q(x)$ 除以 $x+1$ 時，餘數為何？",
-   "questionTextEn": "It is given that $p(x)=(x-2)q(x)+7$. Dividing $p(x)$ by $x+1$ leaves remainder $16$. What is the remainder when $q(x)$ is divided by $x+1$?",
-   "options": {
-    "A": "$-9$",
-    "B": "$-3$",
-    "C": "$3$",
-    "D": "$9$"
-   },
-   "optionsEn": {
-    "A": "$-9$",
-    "B": "$-3$",
-    "C": "$3$",
-    "D": "$9$"
-   },
-   "answer": "B",
-   "section": "A",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 4,
-   "difficultyScore": 4,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q9",
-   "_verify": {
-    "correctCount": 1,
-    "note": "A ignores the magnitude of the divisor factor, C reverses its sign, D reports the difference only.",
-    "reasoning": "The given remainder yields $16=-3q(-1)+7$. The remainder for the quotient polynomial is therefore $q(-1)=-3$.",
-    "optionValues": [
-     "-9",
-     "-3",
-     "3",
-     "9"
-    ],
-    "reference": "2022 P1 Q14 — Use polynomial division information.",
-    "skeleton": "Evaluate a division identity → extract a remainder of the quotient.",
-    "skeleton-differs": "The requested remainder belongs to a second polynomial.",
-    "slotModel": {
-     "reference": "2022 P2 Q9",
-     "skeleton": "Use divisibility at one input to simplify the polynomial remainder at a second input.",
-     "skeleton-differs": "The requested remainder belongs to the quotient polynomial and is recovered through a division identity."
-    }
-   }
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 10,
+  "section": "sectionA",
+  "category": "二次函數的圖像/Quadratic graphs",
+  "questionText": "拋物線 $y=a(x-2)(x-6)$ 通過 $(4,8)$。下列何者正確？\nI. 圖像開口向下。\nII. $y$ 截距為 $-24$。\nIII. 頂點的 $x$ 坐標為 $-4$。\nThe parabola $y=a(x-2)(x-6)$ passes through $(4,8)$. Which statements are true?\nI. It opens downwards.\nII. Its $y$-intercept is $-24$.\nIII. Its vertex has $x$-coordinate $-4$.",
+  "imageUrl": "q10.png",
+  "options": {
+   "A": "只有 I\nI only",
+   "B": "只有 I 及 II\nI and II only",
+   "C": "只有 I 及 III\nI and III only",
+   "D": "只有 II 及 III\nII and III only"
   },
-  {
-   "questionNumber": 10,
-   "topicCode": "FUNC",
-   "categoryZh": "二次函數的圖像",
-   "categoryEn": "Quadratic graphs",
-   "questionTextZh": "拋物線 $y=a(x-2)(x-6)$ 通過 $(4,8)$。下列何者正確？\nI. 圖像開口向下。\nII. $y$ 截距為 $-24$。\nIII. 頂點的 $x$ 坐標為 $-4$。",
-   "questionTextEn": "The parabola $y=a(x-2)(x-6)$ passes through $(4,8)$. Which statements are true?\nI. It opens downwards.\nII. Its $y$-intercept is $-24$.\nIII. Its vertex has $x$-coordinate $-4$.",
-   "options": {
-    "A": "只有 I",
-    "B": "只有 I 及 II",
-    "C": "只有 I 及 III",
-    "D": "只有 II 及 III"
-   },
-   "optionsEn": {
-    "A": "I only",
-    "B": "I and II only",
-    "C": "I and III only",
-    "D": "II and III only"
-   },
-   "answer": "B",
-   "section": "A",
-   "mcType": "combination",
-   "sharedStemId": "",
-   "difficultyGrade": 4,
-   "difficultyScore": 4,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q10",
-   "_verify": {
-    "correctCount": 1,
-    "note": "A misses II, C reverses the vertex sign and misses II, D accepts III and misses the opening.",
-    "reasoning": "Substitution gives $a=-2$, so the graph opens downwards and its vertical intercept is $-24$. The axis is $x=4$, making III false.",
-    "optionValues": [],
-    "reference": "2022 P1 Q16 — Find and transform a quadratic vertex.",
-    "skeleton": "Fit the scale → test opening and vertical intercept → bisect roots.",
-    "skeleton-differs": "The scale and axis come from separate data.",
-    "slotModel": {
-     "reference": "2022 P2 Q10",
-     "skeleton": "Read opening direction, number of real intercepts and sign of the vertical intercept from root signs and leading term.",
-     "skeleton-differs": "A marked point fixes an unknown scale before intercept and axis statements can be tested."
-    }
-   }
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 11,
+  "section": "sectionA",
+  "category": "複利息/Compound interest",
+  "questionText": "戶口起初存有 $12500$ 元。首季按年利率 $4\\%$ 每季複利。首季結息後立即存入 $375$ 元。自第二季起，每季首 $10000$ 元按年利率 $4\\%$，超出部分按年利率 $6\\%$，均每季複利。第二季的利息是多少元？\nAn account starts with $12500$ dollars at an annual rate of $4\\%$, compounded quarterly. Immediately after the first credit, $375$ dollars is deposited. From the second quarter, the first $10000$ dollars earns an annual rate of $4\\%$ and the excess earns $6\\%$, both compounded quarterly. How many dollars of interest are earned in quarter two?",
+  "imageUrl": "q11.png",
+  "options": {
+   "A": "$130$",
+   "B": "$145$",
+   "C": "$150$",
+   "D": "$195$"
   },
-  {
-   "questionNumber": 11,
-   "topicCode": "PCT",
-   "categoryZh": "複利息",
-   "categoryEn": "Compound interest",
-   "questionTextZh": "戶口起初存有 $12500$ 元。首季按年利率 $4\\%$ 每季複利。首季結息後立即存入 $375$ 元。自第二季起，每季首 $10000$ 元按年利率 $4\\%$，超出部分按年利率 $6\\%$，均每季複利。第二季的利息是多少元？",
-   "questionTextEn": "An account starts with $12500$ dollars at an annual rate of $4\\%$, compounded quarterly. Immediately after the first credit, $375$ dollars is deposited. From the second quarter, the first $10000$ dollars earns an annual rate of $4\\%$ and the excess earns $6\\%$, both compounded quarterly. How many dollars of interest are earned in quarter two?",
-   "options": {
-    "A": "$130$",
-    "B": "$145$",
-    "C": "$150$",
-    "D": "$195$"
-   },
-   "optionsEn": {
-    "A": "$130$",
-    "B": "$145$",
-    "C": "$150$",
-    "D": "$195$"
-   },
-   "answer": "B",
-   "section": "A",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 3.5,
-   "difficultyScore": 3.5,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q11",
-   "_verify": {
-    "correctCount": 1,
-    "note": "A uses the lower rate throughout, C applies the premium to an overstated excess and D uses the upper rate throughout.",
-    "reasoning": "The balance after the credit and deposit is $13000$. Apply the quarterly rates to their separate bands: $10000(0.01)+3000(0.015)=145$.",
-    "optionValues": [
-     "130",
-     "145",
-     "150",
-     "195"
-    ],
-    "reference": "2022 P1 Q5 — Reconstruct a price using a percentage.",
-    "skeleton": "Credit interest and deposit → split the updated balance into bands → combine periodic interest.",
-    "skeleton-differs": "A marginal rate applies only to the excess after compounding.",
-    "slotModel": {
-     "reference": "2022 P2 Q11",
-     "skeleton": "Compound one principal monthly at a fixed rate and subtract the principal to find interest.",
-     "skeleton-differs": "A deposit and two marginal rates apply before the second quarter's interest can be found."
-    }
-   }
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 12,
+  "section": "sectionA",
+  "category": "三量的比/Ratios of three quantities",
+  "questionText": "三個容器原有水量分別為 $a,b,c$ 升，其中 $a:b=3:2$。先把第一個容器原有水量的四分之一倒入第三個，再把第三個當時水量的三分之一倒入第二個。最後第二及第三個容器水量相等。求原來的 $a:c$。\nThree vessels initially contain $a,b,c$ litres with $a:b=3:2$. One quarter of the first vessel is poured into the third. One third of the third vessel’s new contents is then poured into the second. The second and third vessels finish with equal amounts. Find the original ratio $a:c$.",
+  "imageUrl": "q12.png",
+  "options": {
+   "A": "$3:2$",
+   "B": "$7:4$",
+   "C": "$1:2$",
+   "D": "$4:7$"
   },
-  {
-   "questionNumber": 12,
-   "topicCode": "RATIO",
-   "categoryZh": "三量的比",
-   "categoryEn": "Ratios of three quantities",
-   "questionTextZh": "三個容器原有水量分別為 $a,b,c$ 升，其中 $a:b=3:2$。先把第一個容器原有水量的四分之一倒入第三個，再把第三個當時水量的三分之一倒入第二個。最後第二及第三個容器水量相等。求原來的 $a:c$。",
-   "questionTextEn": "Three vessels initially contain $a,b,c$ litres with $a:b=3:2$. One quarter of the first vessel is poured into the third. One third of the third vessel’s new contents is then poured into the second. The second and third vessels finish with equal amounts. Find the original ratio $a:c$.",
-   "options": {
-    "A": "$3:2$",
-    "B": "$7:4$",
-    "C": "$1:2$",
-    "D": "$4:7$"
-   },
-   "optionsEn": {
-    "A": "$3:2$",
-    "B": "$7:4$",
-    "C": "$1:2$",
-    "D": "$4:7$"
-   },
-   "answer": "D",
-   "section": "A",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 4,
-   "difficultyScore": 4,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q12",
-   "_verify": {
-    "correctCount": 1,
-    "note": "A reports the initial first-to-second ratio, B reverses the result, C retains the intermediate third amount.",
-    "reasoning": "Let $a=12t,b=8t$ and let $v=c+3t$ be the intermediate amount. Final equality gives $8t+v/3=2v/3$, so $v=24t$, $c=21t$ and $a:c=4:7$.",
-    "optionValues": [],
-    "reference": "2022 P1 Q2 — Translate two numerical relationships into equations.",
-    "skeleton": "Scale initial ratio → express intermediate stock → undo final equality and first transfer.",
-    "skeleton-differs": "The second transfer uses the changed water level.",
-    "slotModel": {
-     "reference": "2022 P2 Q12",
-     "skeleton": "Scale a known ratio and substitute it in a single linear relation to obtain another ratio.",
-     "skeleton-differs": "Two transfers create intermediate contents which must be recovered from final equality."
-    }
-   }
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 13,
+  "section": "sectionA",
+  "category": "聯變/Joint variation",
+  "questionText": "正數 $z$ 隨 $x^2$ 正變，且隨 $\\sqrt y$ 反變，其中 $x,y>0$。下列何者正確？\nI. 若 $x,y$ 分別變為原來的 $2,16$ 倍，則 $z$ 不變。\nII. 若 $y$ 不變而 $x$ 增加 $10\\%$，則 $z$ 增加 $20\\%$。\nIII. 若 $x$ 不變而 $y$ 變為原來的 $4$ 倍，則 $z$ 減半。\nFor $x,y>0$, the positive quantity $z$ varies directly as $x^2$ and inversely as $\\sqrt y$. Which statements are true?\nI. Doubling $x$ and multiplying $y$ by $16$ leaves $z$ unchanged.\nII. At fixed $y$, a $10\\%$ rise in $x$ raises $z$ by $20\\%$.\nIII. At fixed $x$, multiplying $y$ by $4$ halves $z$.",
+  "imageUrl": "q13.png",
+  "options": {
+   "A": "只有 I\nI only",
+   "B": "只有 I 及 II\nI and II only",
+   "C": "只有 I 及 III\nI and III only",
+   "D": "只有 II 及 III\nII and III only"
   },
-  {
-   "questionNumber": 13,
-   "topicCode": "VAR",
-   "categoryZh": "聯變",
-   "categoryEn": "Joint variation",
-   "questionTextZh": "正數 $z$ 隨 $x^2$ 正變，且隨 $\\sqrt y$ 反變，其中 $x,y>0$。下列何者正確？\nI. 若 $x,y$ 分別變為原來的 $2,16$ 倍，則 $z$ 不變。\nII. 若 $y$ 不變而 $x$ 增加 $10\\%$，則 $z$ 增加 $20\\%$。\nIII. 若 $x$ 不變而 $y$ 變為原來的 $4$ 倍，則 $z$ 減半。",
-   "questionTextEn": "For $x,y>0$, the positive quantity $z$ varies directly as $x^2$ and inversely as $\\sqrt y$. Which statements are true?\nI. Doubling $x$ and multiplying $y$ by $16$ leaves $z$ unchanged.\nII. At fixed $y$, a $10\\%$ rise in $x$ raises $z$ by $20\\%$.\nIII. At fixed $x$, multiplying $y$ by $4$ halves $z$.",
-   "options": {
-    "A": "只有 I",
-    "B": "只有 I 及 II",
-    "C": "只有 I 及 III",
-    "D": "只有 II 及 III"
-   },
-   "optionsEn": {
-    "A": "I only",
-    "B": "I and II only",
-    "C": "I and III only",
-    "D": "II and III only"
-   },
-   "answer": "C",
-   "section": "A",
-   "mcType": "combination",
-   "sharedStemId": "",
-   "difficultyGrade": 4,
-   "difficultyScore": 4,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q13",
-   "_verify": {
-    "correctCount": 1,
-    "note": "A misses III, B linearises the percentage change, D overlooks compensation.",
-    "reasoning": "The respective multipliers are $1$, $1.21$ and $1/2$. Only I and III are true.",
-    "optionValues": [],
-    "reference": "2022 P1 Q10 — Use a variation model to find a function.",
-    "skeleton": "Translate changes into multipliers → compare separate and simultaneous changes.",
-    "skeleton-differs": "The statements test finite changes and compensation.",
-    "slotModel": {
-     "reference": "2022 P2 Q13",
-     "skeleton": "Write a joint variation with a square root and inverse factor, then test three derived variation laws.",
-     "skeleton-differs": "The statements concern finite changes in input multipliers, including a percentage change."
-    }
-   }
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 14,
+  "section": "sectionA",
+  "category": "點子圖案/Dot patterns",
+  "questionText": "圖中為首三個圖案。每個圖案均由正方形點陣移去四個角的點子而成。直至第 $4$ 個圖案，每次每邊增加一個位置。其後，若新圖案的序號是奇數，每邊增加一個位置；若是偶數，則增加兩個位置。哪個圖案最先有超過 $400$ 粒點子？\nThe figure shows the first three square arrays with their four corner dots removed. Up to pattern $4$, each new array gains one position per side. After that it gains one per side if the new pattern number is odd, and two if it is even. Which pattern is the first to have more than $400$ dots?",
+  "imageUrl": "q14.png",
+  "options": {
+   "A": "$12$",
+   "B": "$13$",
+   "C": "$14$",
+   "D": "$15$"
   },
-  {
-   "questionNumber": 14,
-   "topicCode": "SEQ",
-   "categoryZh": "點子圖案",
-   "categoryEn": "Dot patterns",
-   "questionTextZh": "圖中為首三個圖案。每個圖案均由正方形點陣移去四個角的點子而成。直至第 $4$ 個圖案，每次每邊增加一個位置。其後，若新圖案的序號是奇數，每邊增加一個位置；若是偶數，則增加兩個位置。哪個圖案最先有超過 $400$ 粒點子？",
-   "questionTextEn": "The figure shows the first three square arrays with their four corner dots removed. Up to pattern $4$, each new array gains one position per side. After that it gains one per side if the new pattern number is odd, and two if it is even. Which pattern is the first to have more than $400$ dots?",
-   "options": {
-    "A": "$12$",
-    "B": "$13$",
-    "C": "$14$",
-    "D": "$15$"
-   },
-   "optionsEn": {
-    "A": "$12$",
-    "B": "$13$",
-    "C": "$14$",
-    "D": "$15$"
-   },
-   "answer": "C",
-   "section": "A",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 4,
-   "difficultyScore": 4,
-   "hasImage": true,
-   "imageUrl": "",
-   "figureSpecId": "MC3-P2Q14",
-   "imageDescription": "Draw three separate square arrays with $3,4,5$ lattice positions per side respectively. Remove exactly the four corner dots in each; keep spacing uniform. Label the panels $1,2,3$ only.",
-   "designId": "MATH-SET-3-Q14",
-   "_verify": {
-    "correctCount": 1,
-    "note": "A stops a pair early, B accepts the preceding odd pattern, D delays the crossing by one.",
-    "reasoning": "Pattern $4$ spans six positions per side. Each later odd-even pair adds three positions. Patterns $13,14$ span $19,21$, giving $357,437$ dots respectively. The counts increase strictly.",
-    "optionValues": [
-     "12",
-     "13",
-     "14",
-     "15"
-    ],
-    "reference": "2022 P1 Q17 — Find a first index meeting a sum threshold.",
-    "skeleton": "Read the first width → group alternating growth in pairs → check the adjacent threshold cases.",
-    "skeleton-differs": "A parity-dependent growth rule begins after the pictured sequence.",
-    "slotModel": {
-     "reference": "2022 P2 Q14",
-     "skeleton": "Accumulate prescribed arithmetic increments up to a specified figure number.",
-     "skeleton-differs": "The side growth changes after a cutoff, alternates by parity and ends at the first threshold crossing."
-    }
-   }
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 15,
+  "section": "sectionA",
+  "category": "半球體及圓柱體的表面面積/Surface areas of a hemisphere and cylinder",
+  "questionText": "實心半球體的半徑為 $3r$，實心直立圓柱體的底半徑為 $r$。兩者體積相同。半球體與圓柱體的總表面面積之比為\nA solid hemisphere of radius $3r$ and a solid right circular cylinder of base radius $r$ have equal volumes. What is the ratio of their total surface areas, hemisphere to cylinder?",
+  "imageUrl": "q15.png",
+  "options": {
+   "A": "$27:38$",
+   "B": "$18:37$",
+   "C": "$9:19$",
+   "D": "$27:36$"
   },
-  {
-   "questionNumber": 15,
-   "topicCode": "MENS",
-   "categoryZh": "半球體及圓柱體的表面面積",
-   "categoryEn": "Surface areas of a hemisphere and cylinder",
-   "questionTextZh": "實心半球體的半徑為 $3r$，實心直立圓柱體的底半徑為 $r$。兩者體積相同。半球體與圓柱體的總表面面積之比為",
-   "questionTextEn": "A solid hemisphere of radius $3r$ and a solid right circular cylinder of base radius $r$ have equal volumes. What is the ratio of their total surface areas, hemisphere to cylinder?",
-   "options": {
-    "A": "$27:38$",
-    "B": "$18:37$",
-    "C": "$9:19$",
-    "D": "$27:36$"
-   },
-   "optionsEn": {
-    "A": "$27:38$",
-    "B": "$18:37$",
-    "C": "$9:19$",
-    "D": "$27:36$"
-   },
-   "answer": "A",
-   "section": "A",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 3.5,
-   "difficultyScore": 3.5,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q15",
-   "_verify": {
-    "correctCount": 1,
-    "note": "B omits both the hemisphere base and one cylinder end, C omits only the hemisphere base, D omits both cylinder ends.",
-    "reasoning": "Equal volumes give $h=18r$. Including the flat faces, the areas are $27\\pi r^2$ and $38\\pi r^2$ respectively.",
-    "optionValues": [],
-    "reference": "2022 P1 Q13 — Use sphere and cone measurements to compare solids.",
-    "skeleton": "Equate volumes → recover height → account for all faces.",
-    "skeleton-differs": "The height is inferred from volumes with different radii.",
-    "slotModel": {
-     "reference": "2022 P2 Q15",
-     "skeleton": "Use a common radius and a height equal to the diameter to compare two total surface areas.",
-     "skeleton-differs": "Equal volumes determine an unknown cylinder height before its area can be compared."
-    }
-   }
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 16,
+  "section": "sectionA",
+  "category": "弓形面積/Areas of circular segments",
+  "questionText": "在半徑為 $6$ 的圓內，兩條平行弦分居圓心兩側，與圓心的距離分別為 $3$ 和 $3\\sqrt3$。求兩弦之間在圓內的面積。\nTwo parallel chords lie on opposite sides of the centre of a circle of radius $6$. Their distances from the centre are $3$ and $3\\sqrt3$. Find the area inside the circle between the chords.",
+  "imageUrl": "q16.png",
+  "options": {
+   "A": "$18\\pi-18\\sqrt3$",
+   "B": "$18\\pi+18\\sqrt3$",
+   "C": "$24\\pi+18\\sqrt3$",
+   "D": "$36\\pi$"
   },
-  {
-   "questionNumber": 16,
-   "topicCode": "MENS",
-   "categoryZh": "弓形面積",
-   "categoryEn": "Areas of circular segments",
-   "questionTextZh": "在半徑為 $6$ 的圓內，兩條平行弦分居圓心兩側，與圓心的距離分別為 $3$ 和 $3\\sqrt3$。求兩弦之間在圓內的面積。",
-   "questionTextEn": "Two parallel chords lie on opposite sides of the centre of a circle of radius $6$. Their distances from the centre are $3$ and $3\\sqrt3$. Find the area inside the circle between the chords.",
-   "options": {
-    "A": "$18\\pi-18\\sqrt3$",
-    "B": "$18\\pi+18\\sqrt3$",
-    "C": "$24\\pi+18\\sqrt3$",
-    "D": "$36\\pi$"
-   },
-   "optionsEn": {
-    "A": "$18\\pi-18\\sqrt3$",
-    "B": "$18\\pi+18\\sqrt3$",
-    "C": "$24\\pi+18\\sqrt3$",
-    "D": "$36\\pi$"
-   },
-   "answer": "B",
-   "section": "A",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 4,
-   "difficultyScore": 4,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q16",
-   "_verify": {
-    "correctCount": 1,
-    "note": "A subtracts the triangles twice in the wrong direction.",
-    "reasoning": "The half-angle cosines are $1/2$ and $\\sqrt3/2$, giving central angles of $120^\\circ$ and $60^\\circ$. Subtract the minor segments $12\\pi-9\\sqrt3$ and $6\\pi-9\\sqrt3$ from $36\\pi$ to obtain $18\\pi+18\\sqrt3$.",
-    "optionValues": [
-     "18\\pi-18\\sqrt3",
-     "18\\pi+18\\sqrt3",
-     "24\\pi+18\\sqrt3",
-     "36\\pi"
-    ],
-    "reference": "2022 P2 Q15 — Compare surface areas of curved solids.",
-    "skeleton": "Recover two different angles from offsets, then remove the exterior segments.",
-    "skeleton-differs": "Two unequal offsets, sector angles and triangular corrections determine an interior strip.",
-    "slotModel": {
-     "reference": "2022 P2 Q16",
-     "skeleton": "Infer the sector angle from one chord and subtract the minor segment from a disk to get the major segment.",
-     "skeleton-differs": "Two independent chord offsets bound an interior strip and produce unequal segments."
-    }
-   }
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 17,
+  "section": "sectionA",
+  "category": "三角形面積比/Triangle area ratios",
+  "questionText": "在圖中的 $\\triangle ABC$ 內，$BD:DC=2:1$，$AE:ED=3:1$。若 $\\triangle EDC$ 的面積為 $6$，則 $\\triangle ABE$ 的面積為何？\nIn $\\triangle ABC$ in the figure, $BD:DC=2:1$ and $AE:ED=3:1$. If $\\triangle EDC$ has area $6$, find the area of $\\triangle ABE$.",
+  "imageUrl": "q17.png",
+  "options": {
+   "A": "$12$",
+   "B": "$18$",
+   "C": "$24$",
+   "D": "$36$"
   },
-  {
-   "questionNumber": 17,
-   "topicCode": "PLANE",
-   "categoryZh": "三角形面積比",
-   "categoryEn": "Triangle area ratios",
-   "questionTextZh": "在圖中的 $\\triangle ABC$ 內，$BD:DC=2:1$，$AE:ED=3:1$。若 $\\triangle EDC$ 的面積為 $6$，則 $\\triangle ABE$ 的面積為何？",
-   "questionTextEn": "In $\\triangle ABC$ in the figure, $BD:DC=2:1$ and $AE:ED=3:1$. If $\\triangle EDC$ has area $6$, find the area of $\\triangle ABE$.",
-   "options": {
-    "A": "$12$",
-    "B": "$18$",
-    "C": "$24$",
-    "D": "$36$"
-   },
-   "optionsEn": {
-    "A": "$12$",
-    "B": "$18$",
-    "C": "$24$",
-    "D": "$36$"
-   },
-   "answer": "D",
-   "section": "A",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 4.5,
-   "difficultyScore": 4.5,
-   "hasImage": true,
-   "imageUrl": "",
-   "figureSpecId": "MC3-P2Q17",
-   "imageDescription": "Draw triangle $ABC$ with $D$ between $B,C$ and $E$ between $A,D$. Draw $AD,BE,CE$, mark the stated division ratios, and put $6$ inside $EDC$. Leave $ABE$ unlabelled apart from its vertices.",
-   "designId": "MATH-SET-3-Q17",
-   "_verify": {
-    "correctCount": 1,
-    "note": "A stops after doubling, B applies only the second ratio, C doubles twice.",
-    "reasoning": "The common altitude from $E$ gives triangle $EBD$ area $12$. With a common altitude from $B$ to $AD$, triangle $ABE$ has three times this area, namely $36$.",
-    "optionValues": [
-     "12",
-     "18",
-     "24",
-     "36"
-    ],
-    "reference": "2022 P1 Q16 — Relate a division point to triangle areas.",
-    "skeleton": "Switch the common altitude between two base lines → multiply area ratios.",
-    "skeleton-differs": "The two comparisons use different vertices as altitude origins.",
-    "slotModel": {
-     "reference": "2022 P2 Q17",
-     "skeleton": "Use two division ratios to express a small triangle as a fraction of a larger one and recover it from the complementary quadrilateral.",
-     "skeleton-differs": "A given small triangle is scaled twice using two different common-altitude comparisons."
-    }
-   }
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 18,
+  "section": "sectionA",
+  "category": "長方形與相似三角形/Rectangles and similar triangles",
+  "questionText": "圖中，長方形 $ABCD$ 的 $BC=6$，且 $AB>BC$。周界比對角線 $AC$ 長度的三倍少 $2$。從 $B$ 向 $AC$ 作垂線，垂足為 $E$。求 $E$ 至直線 $AB$ 的距離。\nIn rectangle $ABCD$ in the figure, $BC=6$ and $AB>BC$. Its perimeter is $2$ less than three times the length of diagonal $AC$. The perpendicular from $B$ meets $AC$ at $E$. Find the distance from $E$ to line $AB$.",
+  "imageUrl": "q18.png",
+  "options": {
+   "A": "$3.6$",
+   "B": "$3.84$",
+   "C": "$4.8$",
+   "D": "$6.4$"
   },
-  {
-   "questionNumber": 18,
-   "topicCode": "PLANE",
-   "categoryZh": "長方形與相似三角形",
-   "categoryEn": "Rectangles and similar triangles",
-   "questionTextZh": "圖中，長方形 $ABCD$ 的 $BC=6$，且 $AB>BC$。周界比對角線 $AC$ 長度的三倍少 $2$。從 $B$ 向 $AC$ 作垂線，垂足為 $E$。求 $E$ 至直線 $AB$ 的距離。",
-   "questionTextEn": "In rectangle $ABCD$ in the figure, $BC=6$ and $AB>BC$. Its perimeter is $2$ less than three times the length of diagonal $AC$. The perpendicular from $B$ meets $AC$ at $E$. Find the distance from $E$ to line $AB$.",
-   "options": {
-    "A": "$3.6$",
-    "B": "$3.84$",
-    "C": "$4.8$",
-    "D": "$6.4$"
-   },
-   "optionsEn": {
-    "A": "$3.6$",
-    "B": "$3.84$",
-    "C": "$4.8$",
-    "D": "$6.4$"
-   },
-   "answer": "B",
-   "section": "A",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 4.5,
-   "difficultyScore": 4.5,
-   "hasImage": true,
-   "imageUrl": "",
-   "figureSpecId": "MC3-P2Q18",
-   "imageDescription": "Draw $A,B,C,D$ bottom left, bottom right, top right, top left. Draw $AC$ and $BE$ with a right-angle mark at $E$ on $AC$. Label $BC=6$. Leave the required distance unmarked.",
-   "designId": "MATH-SET-3-Q18",
-   "_verify": {
-    "correctCount": 1,
-    "note": "C gives BE instead of the vertical distance.",
-    "reasoning": "Put $w=AB$. The perimeter condition gives $2w+14=3\\sqrt{w^2+36}$, hence $(w-8)(5w-16)=0$. Only $w=8$ exceeds $6$, so $AC=10$. Similarity gives $AE/AC=(8/10)^2$. Scaling the height $6$ by this fraction gives $3.84$.",
-    "optionValues": [
-     "3.6",
-     "3.84",
-     "4.8",
-     "6.4"
-    ],
-    "reference": "2022 P2 Q17 — Obtain an area from division ratios.",
-    "skeleton": "Recover a side from a quadratic constraint, reject the short side, then project twice.",
-    "skeleton-differs": "The lengths needed for projection must first be inferred from an implicit perimeter condition.",
-    "slotModel": {
-     "reference": "2022 P2 Q18",
-     "skeleton": "Recover a rectangle side from its perimeter; use right triangles to add two collinear segments.",
-     "skeleton-differs": "The rectangle side comes from a screened quadratic and the target is the height of a diagonal projection."
-    }
-   }
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 19,
+  "section": "sectionA",
+  "category": "等邊三角形與角平分線/Equilateral triangle and angle bisector",
+  "questionText": "圖中 $\\triangle ABC$ 為等邊三角形。$D$ 在 $AC$ 上，$E$ 在 $BC$ 上，且 $AD=CE$。$AF$ 平分 $\\angle BAE$ 並交 $BE$ 於 $F$。已知 $\\angle CBD=28^\\circ$。設 $\\angle AFE$ 的內角平分線與 $AE$ 交於 $H$。求 $\\angle AHF$。\nIn the figure, $\\triangle ABC$ is equilateral. The points $D,E$ lie on $AC,BC$ respectively, with $AD=CE$. The bisector of $\\angle BAE$ meets $BE$ at $F$. Given $\\angle CBD=28^\\circ$, let the internal bisector of $\\angle AFE$ meet $AE$ at $H$. Find $\\angle AHF$.",
+  "imageUrl": "q19.png",
+  "options": {
+   "A": "$92^\\circ$",
+   "B": "$106^\\circ$",
+   "C": "$113^\\circ$",
+   "D": "$129^\\circ$"
   },
-  {
-   "questionNumber": 19,
-   "topicCode": "PLANE",
-   "categoryZh": "等邊三角形與角平分線",
-   "categoryEn": "Equilateral triangle and angle bisector",
-   "questionTextZh": "圖中 $\\triangle ABC$ 為等邊三角形。$D$ 在 $AC$ 上，$E$ 在 $BC$ 上，且 $AD=CE$。$AF$ 平分 $\\angle BAE$ 並交 $BE$ 於 $F$。已知 $\\angle CBD=28^\\circ$。設 $\\angle AFE$ 的內角平分線與 $AE$ 交於 $H$。求 $\\angle AHF$。",
-   "questionTextEn": "In the figure, $\\triangle ABC$ is equilateral. The points $D,E$ lie on $AC,BC$ respectively, with $AD=CE$. The bisector of $\\angle BAE$ meets $BE$ at $F$. Given $\\angle CBD=28^\\circ$, let the internal bisector of $\\angle AFE$ meet $AE$ at $H$. Find $\\angle AHF$.",
-   "options": {
-    "A": "$92^\\circ$",
-    "B": "$106^\\circ$",
-    "C": "$113^\\circ$",
-    "D": "$129^\\circ$"
-   },
-   "optionsEn": {
-    "A": "$92^\\circ$",
-    "B": "$106^\\circ$",
-    "C": "$113^\\circ$",
-    "D": "$129^\\circ$"
-   },
-   "answer": "D",
-   "section": "A",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 4.5,
-   "difficultyScore": 4.5,
-   "hasImage": true,
-   "imageUrl": "",
-   "figureSpecId": "MC3-P2Q19",
-   "imageDescription": "Draw equilateral $ABC$ with $A$ above $BC$, $D$ on $AC$ and $E$ on $BC$. Draw $BD,AE,AF$ with $B,F,E,C$ in that order. Tick $AD=CE$, mark the bisected angles and show $28^\\circ$ at $CBD$.",
-   "designId": "MATH-SET-3-Q19",
-   "_verify": {
-    "correctCount": 1,
-    "note": "B stops at the exterior angle at F.",
-    "reasoning": "SAS gives $\\triangle BAD\\cong\\triangle ACE$ and $\\angle CAE=32^\\circ$. Thus $\\angle FAE=14^\\circ$ and $\\angle AFB=106^\\circ$. Its supplement is $74^\\circ$, so $\\angle AFH=37^\\circ$ and $\\angle AHF=129^\\circ$.",
-    "optionValues": [
-     "92^\\circ",
-     "106^\\circ",
-     "113^\\circ",
-     "129^\\circ"
-    ],
-    "reference": "2022 P1 Q8 — Transfer angles using congruence.",
-    "skeleton": "Use SAS and the first bisector, take a supplement, then use the second bisector.",
-    "skeleton-differs": "Two successive bisectors transfer the angle into a smaller triangle.",
-    "slotModel": {
-     "reference": "2022 P2 Q19",
-     "skeleton": "Transfer angles between congruent triangles inside an equilateral triangle and obtain an angle on its base.",
-     "skeleton-differs": "Two successive bisectors move the target to the intersection on an interior segment."
-    }
-   }
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 20,
+  "section": "sectionA",
+  "category": "平行四邊形的角/Angles in a parallelogram",
+  "questionText": "圖中 $ABCD$ 為平行四邊形，$AC$ 為對角線。$\\alpha=\\angle BAC$，$\\beta=\\angle BCA$，$\\delta=\\angle DAB$，$\\gamma$ 為 $D$ 點由 $DC$ 與 $DA$ 所成的反角。下列何者必為正確？\nI. $\\gamma+\\delta=360^\\circ$\nII. $\\gamma-\\delta=180^\\circ$\nIII. $\\delta=\\alpha+\\beta$\nIn parallelogram $ABCD$, $AC$ is a diagonal. Let $\\alpha=\\angle BAC$, $\\beta=\\angle BCA$, $\\delta=\\angle DAB$, and let $\\gamma$ be the reflex angle between $DC$ and $DA$ at $D$. Which must be true?\nI. $\\gamma+\\delta=360^\\circ$\nII. $\\gamma-\\delta=180^\\circ$\nIII. $\\delta=\\alpha+\\beta$",
+  "imageUrl": "q20.png",
+  "options": {
+   "A": "只有 I\nI only",
+   "B": "只有 II\nII only",
+   "C": "只有 I 及 III\nI and III only",
+   "D": "只有 II 及 III\nII and III only"
   },
-  {
-   "questionNumber": 20,
-   "topicCode": "PLANE",
-   "categoryZh": "平行四邊形的角",
-   "categoryEn": "Angles in a parallelogram",
-   "questionTextZh": "圖中 $ABCD$ 為平行四邊形，$AC$ 為對角線。$\\alpha=\\angle BAC$，$\\beta=\\angle BCA$，$\\delta=\\angle DAB$，$\\gamma$ 為 $D$ 點由 $DC$ 與 $DA$ 所成的反角。下列何者必為正確？\nI. $\\gamma+\\delta=360^\\circ$\nII. $\\gamma-\\delta=180^\\circ$\nIII. $\\delta=\\alpha+\\beta$",
-   "questionTextEn": "In parallelogram $ABCD$, $AC$ is a diagonal. Let $\\alpha=\\angle BAC$, $\\beta=\\angle BCA$, $\\delta=\\angle DAB$, and let $\\gamma$ be the reflex angle between $DC$ and $DA$ at $D$. Which must be true?\nI. $\\gamma+\\delta=360^\\circ$\nII. $\\gamma-\\delta=180^\\circ$\nIII. $\\delta=\\alpha+\\beta$",
-   "options": {
-    "A": "只有 I",
-    "B": "只有 II",
-    "C": "只有 I 及 III",
-    "D": "只有 II 及 III"
-   },
-   "optionsEn": {
-    "A": "I only",
-    "B": "II only",
-    "C": "I and III only",
-    "D": "II and III only"
-   },
-   "answer": "D",
-   "section": "A",
-   "mcType": "combination",
-   "sharedStemId": "",
-   "difficultyGrade": 4,
-   "difficultyScore": 4,
-   "hasImage": true,
-   "imageUrl": "",
-   "figureSpecId": "MC3-P2Q20",
-   "imageDescription": "Draw a non-rectangular parallelogram $ABCD$ and diagonal $AC$. Place arcs for $\\alpha$ at $BAC$, $\\beta$ at $BCA$, $\\delta$ across the whole angle $DAB$, and a reflex arc $\\gamma$ outside vertex $D$.",
-   "designId": "MATH-SET-3-Q20",
-   "_verify": {
-    "correctCount": 1,
-    "note": "A and B retain I and omit III, C retains I and omits II.",
-    "reasoning": "Alternate angles give $\\angle CAD=\\beta$, hence $\\delta=\\alpha+\\beta$. The interior angle at $D$ is $180^\\circ-\\delta$, giving $\\gamma=180^\\circ+\\delta$. I holds only in a rectangle.",
-    "optionValues": [],
-    "reference": "2022 P2 Q19 — Transfer an angle within a geometric figure.",
-    "skeleton": "Split an interior angle → supplement its neighbour → take the reflex angle.",
-    "skeleton-differs": "A diagonal divides one interior angle into two labelled parts.",
-    "slotModel": {
-     "reference": "2022 P2 Q20",
-     "skeleton": "Express reflex angles through interior angles and check three angle sums in a parallelogram.",
-     "skeleton-differs": "A diagonal splits a vertex, and the statements combine that split with a reflex angle at its neighbour."
-    }
-   }
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 21,
+  "section": "sectionA",
+  "category": "圓心與等腰三角形/Centre and isosceles triangles",
+  "questionText": "圖中 $A,B,C$ 依次在圓上，$O$ 為圓心，弦 $AB=BC$。若 $\\angle OAB=34^\\circ$，過 $C$ 作圓的切線。求該切線與直線 $AB$ 所成的銳角。\nIn the figure, $A,B,C$ occur in order on a circle with centre $O$, and chords $AB$ and $BC$ are equal. If $\\angle OAB=34^\\circ$, find the acute angle between line $AB$ and the tangent to the circle at $C$.",
+  "imageUrl": "q21.png",
+  "options": {
+   "A": "$12^\\circ$",
+   "B": "$22^\\circ$",
+   "C": "$34^\\circ$",
+   "D": "$56^\\circ$"
   },
-  {
-   "questionNumber": 21,
-   "topicCode": "CIRC",
-   "categoryZh": "圓心與等腰三角形",
-   "categoryEn": "Centre and isosceles triangles",
-   "questionTextZh": "圖中 $A,B,C$ 依次在圓上，$O$ 為圓心，弦 $AB=BC$。若 $\\angle OAB=34^\\circ$，過 $C$ 作圓的切線。求該切線與直線 $AB$ 所成的銳角。",
-   "questionTextEn": "In the figure, $A,B,C$ occur in order on a circle with centre $O$, and chords $AB$ and $BC$ are equal. If $\\angle OAB=34^\\circ$, find the acute angle between line $AB$ and the tangent to the circle at $C$.",
-   "options": {
-    "A": "$12^\\circ$",
-    "B": "$22^\\circ$",
-    "C": "$34^\\circ$",
-    "D": "$56^\\circ$"
-   },
-   "optionsEn": {
-    "A": "$12^\\circ$",
-    "B": "$22^\\circ$",
-    "C": "$34^\\circ$",
-    "D": "$56^\\circ$"
-   },
-   "answer": "A",
-   "section": "A",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 4.5,
-   "difficultyScore": 4.5,
-   "hasImage": true,
-   "imageUrl": "",
-   "figureSpecId": "MC3-P2Q21",
-   "imageDescription": "Around centre $O$, construct successive minor arcs $AB,BC$ subtending $112^\\circ$ each. Draw three radii and chords $AB,BC,AC$, tick the two equal chords, and label only $34^\\circ$ at $OAB$.",
-   "designId": "MATH-SET-3-Q21",
-   "_verify": {
-    "correctCount": 1,
-    "note": "B is the base angle of triangle AOC.",
-    "reasoning": "Let $M$ be the midpoint of $AB$. Each successive minor arc subtends $112^\\circ$, and $OM$ bisects angle $AOB$. From $OM$ through $OB$ to $OC$ the turn is $56^\\circ+112^\\circ=168^\\circ$. The two given lines are perpendicular to $OM$ and $OC$, so their acute angle is $12^\\circ$.",
-    "optionValues": [
-     "12^\\circ",
-     "22^\\circ",
-     "34^\\circ",
-     "56^\\circ"
-    ],
-    "reference": "2022 P2 Q16 — Extract circle information from chord data.",
-    "skeleton": "Use equal arcs, a chord normal and the tangent normal to recover the acute angle.",
-    "skeleton-differs": "The target involves a tangent and a chord with no common endpoint.",
-    "slotModel": {
-     "reference": "2022 P2 Q21",
-     "skeleton": "Use an isosceles radius triangle and the supplied central angle to recover another base angle.",
-     "skeleton-differs": "Equal chords determine the second central angle, and two perpendiculars give a tangent–line angle."
-    }
-   }
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 22,
+  "section": "sectionA",
+  "category": "圓內接四邊形與相似/Cyclic quadrilaterals and similarity",
+  "questionText": "在 $\\triangle XBA$ 中，$\\angle XBA=90^\\circ$，$XB=20$，$BA=15$。$D$ 在 $XB$ 上，$E$ 在 $XA$ 上，$XD=10$，且 $D,B,A,E$ 共圓，如圖所示。求 $DE$。（圖形不按比例。）\nIn $\\triangle XBA$, $\\angle XBA=90^\\circ$, $XB=20$ and $BA=15$. Points $D,E$ lie on $XB,XA$ respectively, $XD=10$, and $D,B,A,E$ are concyclic, as shown. Find $DE$. (The figure is not drawn to scale.)",
+  "imageUrl": "q22.png",
+  "options": {
+   "A": "$6$",
+   "B": "$7.5$",
+   "C": "$8$",
+   "D": "$12.5$"
   },
-  {
-   "questionNumber": 22,
-   "topicCode": "PLANE",
-   "categoryZh": "圓內接四邊形與相似",
-   "categoryEn": "Cyclic quadrilaterals and similarity",
-   "questionTextZh": "在 $\\triangle XBA$ 中，$\\angle XBA=90^\\circ$，$XB=20$，$BA=15$。$D$ 在 $XB$ 上，$E$ 在 $XA$ 上，$XD=10$，且 $D,B,A,E$ 共圓，如圖所示。求 $DE$。（圖形不按比例。）",
-   "questionTextEn": "In $\\triangle XBA$, $\\angle XBA=90^\\circ$, $XB=20$ and $BA=15$. Points $D,E$ lie on $XB,XA$ respectively, $XD=10$, and $D,B,A,E$ are concyclic, as shown. Find $DE$. (The figure is not drawn to scale.)",
-   "options": {
-    "A": "$6$",
-    "B": "$7.5$",
-    "C": "$8$",
-    "D": "$12.5$"
-   },
-   "optionsEn": {
-    "A": "$6$",
-    "B": "$7.5$",
-    "C": "$8$",
-    "D": "$12.5$"
-   },
-   "answer": "A",
-   "section": "A",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 5,
-   "difficultyScore": 5,
-   "hasImage": true,
-   "imageUrl": "",
-   "figureSpecId": "MC3-P2Q22",
-   "imageDescription": "Not to scale: triangle XBA right-angled at B, D on XB, E on XA, circle through D,B,A,E. Segment DE is NOT drawn (so it cannot be measured). Only given lengths XB=20, BA=15, XD=10 labelled.",
-   "designId": "MATH-SET-3-Q22",
-   "_verify": {
-    "correctCount": 1,
-    "note": "B halves the outer leg, C gives XE, D halves the hypotenuse.",
-    "reasoning": "Pythagoras gives $XA=25$ and the secant product gives $XE=10(20)/25=8$. The triangles $XED$ and $XBA$ are similar by SAS, so $DE=15(8/20)=6$.",
-    "optionValues": [
-     "6",
-     "7.5",
-     "8",
-     "12.5"
-    ],
-    "reference": "2022 P2 Q18 — Use right triangles and similarity to find a length.",
-    "skeleton": "Recover the hypotenuse → apply secant products → scale an internal chord.",
-    "skeleton-differs": "The target connects the inner intersections of two secants.",
-    "slotModel": {
-     "reference": "2022 P2 Q22",
-     "skeleton": "Combine a diameter/right-angle relation with similarity or secant products to recover the missing hypotenuse segment.",
-     "skeleton-differs": "The target is an internal chord after using a secant product with the known outer triangle."
-    }
-   }
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 23,
+  "section": "sectionA",
+  "category": "菱形的對角線/Diagonals of a rhombus",
+  "questionText": "在菱形 $ABCD$ 中，$AB=13$，$\\angle DAB$ 為銳角。$B$ 至直線 $AD$ 的距離為 $120/13$。求 $AC/BD$。\nIn rhombus $ABCD$, $AB=13$ and $\\angle DAB$ is acute. The distance from $B$ to line $AD$ is $120/13$. Find $AC/BD$.",
+  "imageUrl": "q23.png",
+  "options": {
+   "A": "$5/12$",
+   "B": "$12/13$",
+   "C": "$13/12$",
+   "D": "$12/5$"
   },
-  {
-   "questionNumber": 23,
-   "topicCode": "TRIG",
-   "categoryZh": "菱形的對角線",
-   "categoryEn": "Diagonals of a rhombus",
-   "questionTextZh": "在菱形 $ABCD$ 中，$AB=13$，$\\angle DAB$ 為銳角。$B$ 至直線 $AD$ 的距離為 $120/13$。求 $AC/BD$。",
-   "questionTextEn": "In rhombus $ABCD$, $AB=13$ and $\\angle DAB$ is acute. The distance from $B$ to line $AD$ is $120/13$. Find $AC/BD$.",
-   "options": {
-    "A": "$5/12$",
-    "B": "$12/13$",
-    "C": "$13/12$",
-    "D": "$12/5$"
-   },
-   "optionsEn": {
-    "A": "$5/12$",
-    "B": "$12/13$",
-    "C": "$13/12$",
-    "D": "$12/5$"
-   },
-   "answer": "D",
-   "section": "A",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 4,
-   "difficultyScore": 4,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q23",
-   "_verify": {
-    "correctCount": 1,
-    "note": "A inverts the two diagonals.",
-    "reasoning": "Write $\\theta=\\angle DAB$. The altitude gives $\\sin\\theta=120/169$ and the acute angle gives $\\cos\\theta=119/169$. The cosine rule at supplementary vertices gives $(AC/BD)^2=(1+\\cos\\theta)/(1-\\cos\\theta)=144/25$, so $AC/BD=12/5$.",
-    "optionValues": [
-     "5/12",
-     "12/13",
-     "13/12",
-     "12/5"
-    ],
-    "reference": "2022 P2 Q20 — Relate angles of a parallelogram.",
-    "skeleton": "Recover sine and cosine from an altitude, then compare the diagonals.",
-    "skeleton-differs": "An altitude determines the angular data indirectly.",
-    "slotModel": {
-     "reference": "2022 P2 Q23",
-     "skeleton": "Use perpendicular half-diagonals in a rhombus to express a side-to-half-diagonal ratio in a given angle.",
-     "skeleton-differs": "A measured altitude must supply the angular information, and both diagonals enter the result."
-    }
-   }
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 24,
+  "section": "sectionA",
+  "category": "直線截距與係數/Line intercepts and coefficients",
+  "questionText": "圖中直線 $ax+by=12$ 的兩個截距均位於所標示的相鄰刻度之間。下列何者必為正確？\nI. 斜率大於 $1$。\nII. $a+b<0$。\nIII. 把直線向右平移一個單位後，$y$ 截距增加。\nBoth intercepts of the line $ax+by=12$ lie strictly between the adjacent ticks indicated in the figure. Which statements must be true?\nI. Its slope exceeds $1$.\nII. $a+b<0$.\nIII. Translating the line one unit to the right increases its $y$-intercept.",
+  "imageUrl": "q24.png",
+  "options": {
+   "A": "只有 I\nI only",
+   "B": "只有 I 及 II\nI and II only",
+   "C": "只有 I 及 III\nI and III only",
+   "D": "只有 II 及 III\nII and III only"
   },
-  {
-   "questionNumber": 24,
-   "topicCode": "LINE",
-   "categoryZh": "直線截距與係數",
-   "categoryEn": "Line intercepts and coefficients",
-   "questionTextZh": "圖中直線 $ax+by=12$ 的兩個截距均位於所標示的相鄰刻度之間。下列何者必為正確？\nI. 斜率大於 $1$。\nII. $a+b<0$。\nIII. 把直線向右平移一個單位後，$y$ 截距增加。",
-   "questionTextEn": "Both intercepts of the line $ax+by=12$ lie strictly between the adjacent ticks indicated in the figure. Which statements must be true?\nI. Its slope exceeds $1$.\nII. $a+b<0$.\nIII. Translating the line one unit to the right increases its $y$-intercept.",
-   "options": {
-    "A": "只有 I",
-    "B": "只有 I 及 II",
-    "C": "只有 I 及 III",
-    "D": "只有 II 及 III"
-   },
-   "optionsEn": {
-    "A": "I only",
-    "B": "I and II only",
-    "C": "I and III only",
-    "D": "II and III only"
-   },
-   "answer": "A",
-   "section": "A",
-   "mcType": "combination",
-   "sharedStemId": "",
-   "difficultyGrade": 4,
-   "difficultyScore": 4,
-   "hasImage": true,
-   "imageUrl": "",
-   "figureSpecId": "MC3-P2Q24",
-   "imageDescription": "Use equal axis scales, labels $x,y,O$, ticks $2,3$ on the horizontal axis and $-4,-3$ on the vertical axis. Draw the line through intercepts $(2.5,0),(0,-3.5)$ but omit their numerical labels. Show no translated line.",
-   "designId": "MATH-SET-3-Q24",
-   "_verify": {
-    "correctCount": 1,
-    "note": "B accepts the wrong sum sign, C reverses the translation effect, D rejects I and accepts both false statements.",
-    "reasoning": "The intercepts imply $a\\in(4,6)$ and $b\\in(-4,-3)$. Hence $a+b>0$ and $-a/b>1$. The translation lowers the vertical intercept by the slope.",
-    "optionValues": [],
-    "reference": "2022 P1 Q7 — Use a point transformation and a slope.",
-    "skeleton": "Read two open intercept intervals → bound the slope → predict translation.",
-    "skeleton-differs": "The third test concerns a transformed intercept.",
-    "slotModel": {
-     "reference": "2022 P2 Q24",
-     "skeleton": "Read intercept bounds from the graph and convert them to sign and size restrictions on its coefficients.",
-     "skeleton-differs": "The intercept windows constrain the slope and the change in intercept after translation."
-    }
-   }
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 25,
+  "section": "sectionA",
+  "category": "旋轉與極坐標/Rotation and polar coordinates",
+  "questionText": "將點 $P=(-\\sqrt3,1)$ 繞原點 $O$ 逆時針旋轉 $120^\\circ$ 得 $Q$；將原來的 $P$ 關於 $x$ 軸反射得 $R$。求 $QR$ 中點的極坐標。\nRotate $P=(-\\sqrt3,1)$ anticlockwise through $120^\\circ$ about the origin to obtain $Q$. Reflect the original point $P$ in the $x$-axis to obtain $R$. Find the polar coordinates of the midpoint of $QR$.",
+  "imageUrl": "q25.png",
+  "options": {
+   "A": "$(2,240^\\circ)$",
+   "B": "$(\\sqrt3,60^\\circ)$",
+   "C": "$(1,240^\\circ)$",
+   "D": "$(\\sqrt3,240^\\circ)$"
   },
-  {
-   "questionNumber": 25,
-   "topicCode": "COORD",
-   "categoryZh": "旋轉與極坐標",
-   "categoryEn": "Rotation and polar coordinates",
-   "questionTextZh": "將點 $P=(-\\sqrt3,1)$ 繞原點 $O$ 逆時針旋轉 $120^\\circ$ 得 $Q$；將原來的 $P$ 關於 $x$ 軸反射得 $R$。求 $QR$ 中點的極坐標。",
-   "questionTextEn": "Rotate $P=(-\\sqrt3,1)$ anticlockwise through $120^\\circ$ about the origin to obtain $Q$. Reflect the original point $P$ in the $x$-axis to obtain $R$. Find the polar coordinates of the midpoint of $QR$.",
-   "options": {
-    "A": "$(2,240^\\circ)$",
-    "B": "$(\\sqrt3,60^\\circ)$",
-    "C": "$(1,240^\\circ)$",
-    "D": "$(\\sqrt3,240^\\circ)$"
-   },
-   "optionsEn": {
-    "A": "$(2,240^\\circ)$",
-    "B": "$(\\sqrt3,60^\\circ)$",
-    "C": "$(1,240^\\circ)$",
-    "D": "$(\\sqrt3,240^\\circ)$"
-   },
-   "answer": "D",
-   "section": "A",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 3.5,
-   "difficultyScore": 3.5,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q25",
-   "_verify": {
-    "correctCount": 1,
-    "note": "C halves the radius as if the origin were an endpoint.",
-    "reasoning": "Both endpoints have radius $2$. Their arguments are $270^\\circ$ and $210^\\circ$. The chord midpoint has argument $240^\\circ$ and radius $2\\cos30^\\circ=\\sqrt3$.",
-    "optionValues": [],
-    "reference": "2022 P1 Q7 — Transform coordinate points before finding a slope.",
-    "skeleton": "Construct two images, then locate their chord midpoint in polar form.",
-    "skeleton-differs": "The midpoint radius now depends on the angular separation.",
-    "slotModel": {
-     "reference": "2022 P2 Q25",
-     "skeleton": "Identify a radius and quadrant, rotate the argument and report the image in polar form.",
-     "skeleton-differs": "A reflected second endpoint is needed as well, and a chord midpoint reduces the radius."
-    }
-   }
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 26,
+  "section": "sectionA",
+  "category": "垂直平分線軌跡/Perpendicular-bisector loci",
+  "questionText": "$A=(2,-4)$，$B=(6,2)$。動點 $P$ 滿足 $PA=PB$。設 $M=(x,y)$ 為 $AP$ 的中點。$M$ 的軌跡方程為何？\nLet $A=(2,-4)$ and $B=(6,2)$. A moving point $P$ satisfies $PA=PB$. Let $M=(x,y)$ be the midpoint of $AP$. Find the equation of the locus of $M$.",
+  "imageUrl": "q26.png",
+  "options": {
+   "A": "$4x+6y+3=0$",
+   "B": "$4x+6y-10=0$",
+   "C": "$6x-4y-28=0$",
+   "D": "$4x+6y-3=0$"
   },
-  {
-   "questionNumber": 26,
-   "topicCode": "LOCUS",
-   "categoryZh": "垂直平分線軌跡",
-   "categoryEn": "Perpendicular-bisector loci",
-   "questionTextZh": "$A=(2,-4)$，$B=(6,2)$。動點 $P$ 滿足 $PA=PB$。設 $M=(x,y)$ 為 $AP$ 的中點。$M$ 的軌跡方程為何？",
-   "questionTextEn": "Let $A=(2,-4)$ and $B=(6,2)$. A moving point $P$ satisfies $PA=PB$. Let $M=(x,y)$ be the midpoint of $AP$. Find the equation of the locus of $M$.",
-   "options": {
-    "A": "$4x+6y+3=0$",
-    "B": "$4x+6y-10=0$",
-    "C": "$6x-4y-28=0$",
-    "D": "$4x+6y-3=0$"
-   },
-   "optionsEn": {
-    "A": "$4x+6y+3=0$",
-    "B": "$4x+6y-10=0$",
-    "C": "$6x-4y-28=0$",
-    "D": "$4x+6y-3=0$"
-   },
-   "answer": "A",
-   "section": "A",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 4,
-   "difficultyScore": 4,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q26",
-   "_verify": {
-    "correctCount": 1,
-    "note": "B gives the source locus, C uses a wrong normal, D reverses the constant.",
-    "reasoning": "Equidistance gives $4u+6v=10$ for $P=(u,v)$. Substituting $u=2x-2,v=2y+4$ gives $4x+6y+3=0$.",
-    "optionValues": [],
-    "reference": "2022 P2 Q41 — Use an equidistant centre with a line condition.",
-    "skeleton": "Form the perpendicular bisector → invert the midpoint map → transform the locus.",
-    "skeleton-differs": "The moving midpoint traces a different line from its source point.",
-    "slotModel": {
-     "reference": "2022 P2 Q26",
-     "skeleton": "Obtain the axis intercepts of a line and write the locus of points equidistant from them.",
-     "skeleton-differs": "The moving point's midpoint is reported, requiring a second coordinate map after equidistance."
-    }
-   }
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 27,
+  "section": "sectionA",
+  "category": "過三點的圓與內部點/Circle through three points and interior points",
+  "questionText": "圓 $C$ 經過 $(8,1),(-2,1),(3,6)$。有多少個整數點 $(x,y)$ 嚴格位於圓內，且滿足 $y>1$ 和 $y-1\\geq|x-3|$？\nA circle passes through $(8,1),(-2,1),(3,6)$. How many integer points $(x,y)$ lie strictly inside it and satisfy both $y>1$ and $y-1\\geq|x-3|$?",
+  "imageUrl": "q27.png",
+  "options": {
+   "A": "$19$",
+   "B": "$20$",
+   "C": "$22$",
+   "D": "$24$"
   },
-  {
-   "questionNumber": 27,
-   "topicCode": "CIRCEQ",
-   "categoryZh": "過三點的圓與內部點",
-   "categoryEn": "Circle through three points and interior points",
-   "questionTextZh": "圓 $C$ 經過 $(8,1),(-2,1),(3,6)$。有多少個整數點 $(x,y)$ 嚴格位於圓內，且滿足 $y>1$ 和 $y-1\\geq|x-3|$？",
-   "questionTextEn": "A circle passes through $(8,1),(-2,1),(3,6)$. How many integer points $(x,y)$ lie strictly inside it and satisfy both $y>1$ and $y-1\\geq|x-3|$?",
-   "options": {
-    "A": "$19$",
-    "B": "$20$",
-    "C": "$22$",
-    "D": "$24$"
-   },
-   "optionsEn": {
-    "A": "$19$",
-    "B": "$20$",
-    "C": "$22$",
-    "D": "$24$"
-   },
-   "answer": "B",
-   "section": "A",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 4,
-   "difficultyScore": 4,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q27",
-   "_verify": {
-    "correctCount": 1,
-    "note": "C includes the two boundary points in the last row.",
-    "reasoning": "The perpendicular bisectors give centre $(3,1)$ and radius $5$. Write $i=x-3,j=y-1$. Intersect $|i|\\le j$ with $i^2+j^2<25$. For $j=1,2,3,4$ the counts are $3,5,7,5$, totalling $20$.",
-    "optionValues": [
-     "19",
-     "20",
-     "22",
-     "24"
-    ],
-    "reference": "2022 P1 Q12 — Use a circle centre and distances.",
-    "skeleton": "Recover the disk, then intersect each lattice row with a wedge and a strict circular boundary.",
-    "skeleton-differs": "The counting window changes width under two simultaneous constraints.",
-    "slotModel": {
-     "reference": "2022 P2 Q27",
-     "skeleton": "Determine a circle from three points and test geometric statements about it.",
-     "skeleton-differs": "Many lattice points in a wedge must be counted subject to the strict disk inequality."
-    }
-   }
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 28,
+  "section": "sectionA",
+  "category": "數字牌與整除性/Digit cards and divisibility",
+  "questionText": "一疊牌有 $11$ 張，其中十張分別寫上數字 $0$ 至 $9$，另一張寫上 $4$。隨機抽一張，以牌上的數字 $d$ 填入四位數 $4d3d$ 的兩個相同空位。該數可被 $6$ 整除的概率為何？\nA deck contains one card for each digit from $0$ to $9$ and one extra card marked $4$. One card is drawn at random. Its digit $d$ fills both variable places of the four-digit numeral $4d3d$. What is the probability that the numeral is divisible by $6$?",
+  "imageUrl": "q28.png",
+  "options": {
+   "A": "$\\frac1{11}$",
+   "B": "$\\frac1{10}$",
+   "C": "$\\frac2{11}$",
+   "D": "$\\frac5{11}$"
   },
-  {
-   "questionNumber": 28,
-   "topicCode": "PROB",
-   "categoryZh": "數字牌與整除性",
-   "categoryEn": "Digit cards and divisibility",
-   "questionTextZh": "一疊牌有 $11$ 張，其中十張分別寫上數字 $0$ 至 $9$，另一張寫上 $4$。隨機抽一張，以牌上的數字 $d$ 填入四位數 $4d3d$ 的兩個相同空位。該數可被 $6$ 整除的概率為何？",
-   "questionTextEn": "A deck contains one card for each digit from $0$ to $9$ and one extra card marked $4$. One card is drawn at random. Its digit $d$ fills both variable places of the four-digit numeral $4d3d$. What is the probability that the numeral is divisible by $6$?",
-   "options": {
-    "A": "$\\frac1{11}$",
-    "B": "$\\frac1{10}$",
-    "C": "$\\frac2{11}$",
-    "D": "$\\frac5{11}$"
-   },
-   "optionsEn": {
-    "A": "$\\frac1{11}$",
-    "B": "$\\frac1{10}$",
-    "C": "$\\frac2{11}$",
-    "D": "$\\frac5{11}$"
-   },
-   "answer": "C",
-   "section": "A",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 3.5,
-   "difficultyScore": 3.5,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q28",
-   "_verify": {
-    "correctCount": 1,
-    "note": "A omits the extra winning card, B ignores the extra card entirely, D counts distinct even digits only.",
-    "reasoning": "The last digit must be even and $7+2d$ must be divisible by $3$. Only $4$ qualifies, and two of the eleven cards carry it.",
-    "optionValues": [
-     "\\frac1{11}",
-     "\\frac1{10}",
-     "\\frac2{11}",
-     "\\frac5{11}"
-    ],
-    "reference": "2022 P1 Q15 — Count equally likely selections.",
-    "skeleton": "Apply two divisibility tests → weight a repeated qualifying digit.",
-    "skeleton-differs": "A single draw supplies two digit positions with a non-uniform digit distribution.",
-    "slotModel": {
-     "reference": "2022 P2 Q28",
-     "skeleton": "Vary a digit among ten equally likely digits and count the multiples of seven.",
-     "skeleton-differs": "One digit occurs twice in the number and the cards give one qualifying digit extra weight."
-    }
-   }
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 29,
+  "section": "sectionA",
+  "category": "合併平均值/Combined means",
+  "questionText": "甲、乙兩批訂單分別有 $12$ 張及 $18$ 張。原來記錄的每張訂單平均金額為 $24$ 元。其後發現乙批有一張 $24$ 元的訂單誤記為 $54$ 元。甲批平均每張 $20$ 元。更正後乙批平均每張多少元？\nTwo batches contain $12$ and $18$ orders respectively. The recorded mean over both batches is $24$ dollars. One order in the second batch worth $24$ dollars was entered as $54$ dollars. The first batch averages $20$ dollars per order. What is the corrected mean in dollars for the second batch?",
+  "imageUrl": "q29.png",
+  "options": {
+   "A": "$23$",
+   "B": "$24$",
+   "C": "$25$",
+   "D": "$27$"
   },
-  {
-   "questionNumber": 29,
-   "topicCode": "DISP",
-   "categoryZh": "合併平均值",
-   "categoryEn": "Combined means",
-   "questionTextZh": "甲、乙兩批訂單分別有 $12$ 張及 $18$ 張。原來記錄的每張訂單平均金額為 $24$ 元。其後發現乙批有一張 $24$ 元的訂單誤記為 $54$ 元。甲批平均每張 $20$ 元。更正後乙批平均每張多少元？",
-   "questionTextEn": "Two batches contain $12$ and $18$ orders respectively. The recorded mean over both batches is $24$ dollars. One order in the second batch worth $24$ dollars was entered as $54$ dollars. The first batch averages $20$ dollars per order. What is the corrected mean in dollars for the second batch?",
-   "options": {
-    "A": "$23$",
-    "B": "$24$",
-    "C": "$25$",
-    "D": "$27$"
-   },
-   "optionsEn": {
-    "A": "$23$",
-    "B": "$24$",
-    "C": "$25$",
-    "D": "$27$"
-   },
-   "answer": "C",
-   "section": "A",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 3,
-   "difficultyScore": 3,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q29",
-   "_verify": {
-    "correctCount": 1,
-    "note": "A gives the corrected combined mean, B gives the recorded mean, D rounds the uncorrected subgroup mean.",
-    "reasoning": "The corrected total is $30(24)-30=690$. Subtracting the first batch total and dividing by $18$ gives $25$.",
-    "optionValues": [
-     "23",
-     "24",
-     "25",
-     "27"
-    ],
-    "reference": "2022 P1 Q9 — Calculate a mean from distribution data.",
-    "skeleton": "Correct combined total → remove subgroup → recover the other mean.",
-    "skeleton-differs": "A recording error must be corrected before subgroup subtraction.",
-    "slotModel": {
-     "reference": "2022 P2 Q29",
-     "skeleton": "Convert the overall mean to a total and remove the known subgroup total.",
-     "skeleton-differs": "An error in the pooled total must first be reversed before separating the groups."
-    }
-   }
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 30,
+  "section": "sectionA",
+  "category": "平均數、中位數及方差/Mean, median and variance",
+  "questionText": "七個數據為 $1,5,9,x,x,y,y$，其中 $x,y$ 為非負整數且 $x\\le y$。平均數及中位數均為 $5$。下列何者正確？\nI. 最小可取方差為 $4$。\nII. 最大可取分佈域為 $10$。\nIII. 恰有一組 $(x,y)$ 使這組數據只有一個眾數。\nThe seven observations are $1,5,9,x,x,y,y$, where $x,y$ are non-negative integers with $x\\le y$. The mean and the median are both $5$. Which statements are true?\nI. The least possible variance is $4$.\nII. The greatest possible range is $10$.\nIII. Exactly one pair $(x,y)$ gives a unique mode.",
+  "imageUrl": "q30.png",
+  "options": {
+   "A": "只有 I\nI only",
+   "B": "只有 II\nII only",
+   "C": "只有 I 及 III\nI and III only",
+   "D": "只有 II 及 III\nII and III only"
   },
-  {
-   "questionNumber": 30,
-   "topicCode": "DISP",
-   "categoryZh": "平均數、中位數及方差",
-   "categoryEn": "Mean, median and variance",
-   "questionTextZh": "七個數據為 $1,5,9,x,x,y,y$，其中 $x,y$ 為非負整數且 $x\\le y$。平均數及中位數均為 $5$。下列何者正確？\nI. 最小可取方差為 $4$。\nII. 最大可取分佈域為 $10$。\nIII. 恰有一組 $(x,y)$ 使這組數據只有一個眾數。",
-   "questionTextEn": "The seven observations are $1,5,9,x,x,y,y$, where $x,y$ are non-negative integers with $x\\le y$. The mean and the median are both $5$. Which statements are true?\nI. The least possible variance is $4$.\nII. The greatest possible range is $10$.\nIII. Exactly one pair $(x,y)$ gives a unique mode.",
-   "options": {
-    "A": "只有 I",
-    "B": "只有 II",
-    "C": "只有 I 及 III",
-    "D": "只有 II 及 III"
-   },
-   "optionsEn": {
-    "A": "I only",
-    "B": "II only",
-    "C": "I and III only",
-    "D": "II and III only"
-   },
-   "answer": "D",
-   "section": "A",
-   "mcType": "combination",
-   "sharedStemId": "",
-   "difficultyGrade": 5,
-   "difficultyScore": 5,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q30",
-   "_verify": {
-    "correctCount": 1,
-    "note": "A accepts the wrong variance and omits both true claims, B misses III, C misses II.",
-    "reasoning": "The sum gives $x+y=10$, and each of the six pairs has median $5$. Variance $[32+4(5-x)^2]/7$ has minimum $32/7$. The pair $(0,10)$ attains range $10$. Modal frequencies tie for $x<5$, while $(5,5)$ gives a unique mode.",
-    "optionValues": [],
-    "reference": "2022 P1 Q11 — Constrain data using order statistics and compare spread.",
-    "skeleton": "Enumerate symmetric pairs → minimise squared deviations → classify tied modes.",
-    "skeleton-differs": "The number of unique-mode cases and a variance minimum test different features of the same pairs.",
-    "slotModel": {
-     "reference": "2022 P2 Q30",
-     "skeleton": "Use fixed mean and median to enumerate positive integer cases and test mode, minimum range and maximum variance.",
-     "skeleton-differs": "Two pairs of repeated observations lead to different cases and a uniqueness count for the mode."
-    }
-   }
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 31,
+  "section": "sectionB",
+  "category": "指數式的比較/Comparing powers",
+  "questionText": "設 $n\\ge3$ 為整數。下列哪項對每個這樣的 $n$ 均為最小？\nLet $n\\ge3$ be an integer. Which expression is the least for every such $n$?",
+  "imageUrl": "q31.png",
+  "options": {
+   "A": "$(16/2^{-1})^{-n}(1/2)^{n+2}$",
+   "B": "$(1/4)^{-n}(1/2)^{8n}$",
+   "C": "$16^{-n}/64$",
+   "D": "$(-1/2)^{2n+2}$"
   },
-  {
-   "questionNumber": 31,
-   "topicCode": "IND",
-   "categoryZh": "指數式的比較",
-   "categoryEn": "Comparing powers",
-   "questionTextZh": "設 $n\\ge3$ 為整數。下列哪項對每個這樣的 $n$ 均為最小？",
-   "questionTextEn": "Let $n\\ge3$ be an integer. Which expression is the least for every such $n$?",
-   "options": {
-    "A": "$(16/2^{-1})^{-n}(1/2)^{n+2}$",
-    "B": "$(1/4)^{-n}(1/2)^{8n}$",
-    "C": "$16^{-n}/64$",
-    "D": "$(-1/2)^{2n+2}$"
-   },
-   "optionsEn": {
-    "A": "$(16/2^{-1})^{-n}(1/2)^{n+2}$",
-    "B": "$(1/4)^{-n}(1/2)^{8n}$",
-    "C": "$16^{-n}/64$",
-    "D": "$(-1/2)^{2n+2}$"
-   },
-   "answer": "A",
-   "section": "B",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 4,
-   "difficultyScore": 4,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q31",
-   "_verify": {
-    "correctCount": 1,
-    "note": "Audit C corrected: 16^-n/256 ties A at n=3; 16^-n/64 used instead.",
-    "reasoning": "With base $2$, the exponents are $-6n-2,-6n,-4n-6,-2n-2$. For $n\\ge3$, $-6n-2$ is strictly smallest. The first power is least.",
-    "optionValues": [],
-    "reference": "2022 P2 Q2 — Rewrite powers using one common base.",
-    "skeleton": "Resolve nested reciprocals and the even sign, then order exponent functions for all admissible integers.",
-    "skeleton-differs": "The comparison must hold across a parameter range.",
-    "slotModel": {
-     "reference": "2022 P2 Q31",
-     "skeleton": "Compare four fixed signed, reciprocal or fractional powers to find the least.",
-     "skeleton-differs": "Each exponent depends on an integer, so the ordering must be uniform throughout an entire range."
-    }
-   }
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 32,
+  "section": "sectionB",
+  "category": "對數坐標與指數函數/Logarithmic coordinates and exponential functions",
+  "questionText": "設 $a\\in(0,1)$ 且 $y=mn^x$，其中 $m,n>0$。以 $u=2x+1$ 為橫坐標、$v=\\log_a y$ 為縱坐標，所得直線通過 $(0,4)$ 及 $(8,0)$。下列何者正確？\nI. $m<1$\nII. $n<1$\nIII. $m^2n^7=1$\nLet $a\\in(0,1)$ and $y=mn^x$, where $m,n>0$. In coordinates $u=2x+1$, $v=\\log_a y$, the graph is a line through $(0,4)$ and $(8,0)$. Which statements are true?\nI. $m<1$\nII. $n<1$\nIII. $m^2n^7=1$",
+  "imageUrl": "q32.png",
+  "options": {
+   "A": "只有 I\nI only",
+   "B": "只有 I 及 II\nI and II only",
+   "C": "只有 I 及 III\nI and III only",
+   "D": "只有 II 及 III\nII and III only"
   },
-  {
-   "questionNumber": 32,
-   "topicCode": "EXPLOG",
-   "categoryZh": "對數坐標與指數函數",
-   "categoryEn": "Logarithmic coordinates and exponential functions",
-   "questionTextZh": "設 $a\\in(0,1)$ 且 $y=mn^x$，其中 $m,n>0$。以 $u=2x+1$ 為橫坐標、$v=\\log_a y$ 為縱坐標，所得直線通過 $(0,4)$ 及 $(8,0)$。下列何者正確？\nI. $m<1$\nII. $n<1$\nIII. $m^2n^7=1$",
-   "questionTextEn": "Let $a\\in(0,1)$ and $y=mn^x$, where $m,n>0$. In coordinates $u=2x+1$, $v=\\log_a y$, the graph is a line through $(0,4)$ and $(8,0)$. Which statements are true?\nI. $m<1$\nII. $n<1$\nIII. $m^2n^7=1$",
-   "options": {
-    "A": "只有 I",
-    "B": "只有 I 及 II",
-    "C": "只有 I 及 III",
-    "D": "只有 II 及 III"
-   },
-   "optionsEn": {
-    "A": "I only",
-    "B": "I and II only",
-    "C": "I and III only",
-    "D": "II and III only"
-   },
-   "answer": "C",
-   "section": "B",
-   "mcType": "combination",
-   "sharedStemId": "",
-   "difficultyGrade": 4.5,
-   "difficultyScore": 4.5,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q32",
-   "_verify": {
-    "correctCount": 1,
-    "note": "A misses cancellation, B treats a negative log slope as decay for every base, D reverses both parameter inequalities.",
-    "reasoning": "The intercepts give $v=4-u/2=7/2-x$. Thus $m=a^{7/2}<1$ and $n=a^{-1}>1$, with $m^2n^7=1$.",
-    "optionValues": [],
-    "reference": "2022 P2 Q24 — Infer coefficient restrictions from intercepts.",
-    "skeleton": "Fit a line → undo horizontal coding → extract exponential parameters.",
-    "skeleton-differs": "The plotted horizontal variable is affine in the exponent.",
-    "slotModel": {
-     "reference": "2022 P2 Q32",
-     "skeleton": "Use intercepts of a log-linear graph to identify exponential parameters and test their signs and product.",
-     "skeleton-differs": "The horizontal axis is itself recoded, changing the original intercept and the parameter identity."
-    }
-   }
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 33,
+  "section": "sectionB",
+  "category": "對數聯立方程/Simultaneous logarithmic equations",
+  "questionText": "已知 $y>0$，$x+\\log_5 y=4$，且 $(\\log_5 y)^2+\\log_{25}(5^{6x}y^4)=14$。求 $\\log_{25}y$ 的兩個可能值。\nGiven $y>0$, $x+\\log_5 y=4$ and $(\\log_5 y)^2+\\log_{25}(5^{6x}y^4)=14$, what are the two possible values of $\\log_{25}y$?",
+  "imageUrl": "q33.png",
+  "options": {
+   "A": "$-1/2$ 及 $1$\n$-1/2$ and $1$",
+   "B": "$-1$ 及 $2$\n$-1$ and $2$",
+   "C": "$-2$ 及 $4$\n$-2$ and $4$",
+   "D": "$-1$ 及 $1/2$\n$-1$ and $1/2$"
   },
-  {
-   "questionNumber": 33,
-   "topicCode": "EXPLOG",
-   "categoryZh": "對數聯立方程",
-   "categoryEn": "Simultaneous logarithmic equations",
-   "questionTextZh": "已知 $y>0$，$x+\\log_5 y=4$，且 $(\\log_5 y)^2+\\log_{25}(5^{6x}y^4)=14$。求 $\\log_{25}y$ 的兩個可能值。",
-   "questionTextEn": "Given $y>0$, $x+\\log_5 y=4$ and $(\\log_5 y)^2+\\log_{25}(5^{6x}y^4)=14$, what are the two possible values of $\\log_{25}y$?",
-   "options": {
-    "A": "$-1/2$ 及 $1$",
-    "B": "$-1$ 及 $2$",
-    "C": "$-2$ 及 $4$",
-    "D": "$-1$ 及 $1/2$"
-   },
-   "optionsEn": {
-    "A": "$-1/2$ and $1$",
-    "B": "$-1$ and $2$",
-    "C": "$-2$ and $4$",
-    "D": "$-1$ and $1/2$"
-   },
-   "answer": "A",
-   "section": "B",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 4.5,
-   "difficultyScore": 4.5,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q33",
-   "_verify": {
-    "correctCount": 1,
-    "note": "B reports the base-five logarithms.",
-    "reasoning": "Set $t=\\log_5 y$. The product logarithm simplifies to $3x+2t$. With $x=4-t$ the equation becomes $t^2-t-2=0$. Both roots $-1,2$ give positive $y$, and the requested values are $t/2=-1/2,1$.",
-    "optionValues": [],
-    "reference": "2022 P2 Q32 — Recover an exponential relation using a logarithm.",
-    "skeleton": "Expand a mixed-base logarithm, eliminate x and convert both admissible roots.",
-    "skeleton-differs": "The change of base enters both the equation and its reported roots.",
-    "slotModel": {
-     "reference": "2022 P2 Q33",
-     "skeleton": "Eliminate a variable from two equations in one logarithm, solve a quadratic and express its roots in a new base.",
-     "skeleton-differs": "An additional logarithm containing both variables must first be expanded and converted."
-    }
-   }
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 34,
+  "section": "sectionB",
+  "category": "十六進制與四的冪/Hexadecimal place value and powers of four",
+  "questionText": "十六進制數 $(\\mathrm{A10C0002F00007})_{16}$ 等於\nThe hexadecimal number $(\\mathrm{A10C0002F00007})_{16}$ equals",
+  "imageUrl": "q34.png",
+  "options": {
+   "A": "$41227(4^{20})+46(4^{10})+7$",
+   "B": "$41228(4^{20})+46(4^{12})+7$",
+   "C": "$41228(4^{20})+47(4^{10})+7$",
+   "D": "$41227(4^{20})+47(4^{12})+7$"
   },
-  {
-   "questionNumber": 34,
-   "topicCode": "NUMSYS",
-   "categoryZh": "十六進制與四的冪",
-   "categoryEn": "Hexadecimal place value and powers of four",
-   "questionTextZh": "十六進制數 $(\\mathrm{A10C0002F00007})_{16}$ 等於",
-   "questionTextEn": "The hexadecimal number $(\\mathrm{A10C0002F00007})_{16}$ equals",
-   "options": {
-    "A": "$41227(4^{20})+46(4^{10})+7$",
-    "B": "$41228(4^{20})+46(4^{12})+7$",
-    "C": "$41228(4^{20})+47(4^{10})+7$",
-    "D": "$41227(4^{20})+47(4^{12})+7$"
-   },
-   "optionsEn": {
-    "A": "$41227(4^{20})+46(4^{10})+7$",
-    "B": "$41228(4^{20})+46(4^{12})+7$",
-    "C": "$41228(4^{20})+47(4^{10})+7$",
-    "D": "$41227(4^{20})+47(4^{12})+7$"
-   },
-   "answer": "C",
-   "section": "B",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 3.5,
-   "difficultyScore": 3.5,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q34",
-   "_verify": {
-    "correctCount": 1,
-    "note": "A reads C as eleven, B reads F as fourteen, D counts one excess hexadecimal place.",
-    "reasoning": "The non-zero blocks represent $41228$ and $47$, followed by ten and five places respectively. Their multipliers are $16^{10}=4^{20}$ and $16^5=4^{10}$, and the units contribute $7$.",
-    "optionValues": [
-     "41227(4^{20})+47(4^{10})+7",
-     "41228(4^{20})+46(4^{10})+7",
-     "41228(4^{20})+47(4^{10})+7",
-     "41228(4^{20})+47(4^{12})+7"
-    ],
-    "reference": "2022 P2 Q2 — Convert powers of composite bases to one base.",
-    "skeleton": "Decode hexadecimal blocks → count trailing places → convert radix powers.",
-    "skeleton-differs": "Positional offsets supply the exponents.",
-    "slotModel": {
-     "reference": "2022 P2 Q34",
-     "skeleton": "Decode separated hexadecimal blocks and express their positional weights as powers of four.",
-     "skeleton-differs": "The leading block contains an internal zero whose position must be preserved, and both offsets differ."
-    }
-   }
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 35,
+  "section": "sectionB",
+  "category": "虛數單位的冪/Powers of the imaginary unit",
+  "questionText": "設 $z=(k+2)i^{24}+3i^{22}+(k-1)i^{19}+4i^{25}$，其中 $k$ 為實數。已知 $z$ 的實部等於虛部。以 $\\overline z$ 表示 $z$ 的共軛複數。求 $z\\overline z$。\nLet $z=(k+2)i^{24}+3i^{22}+(k-1)i^{19}+4i^{25}$, where $k$ is real. Its real and imaginary parts are equal. Let $\\overline z$ denote its complex conjugate. Find $z\\overline z$.",
+  "imageUrl": "q35.png",
+  "options": {
+   "A": "$2$",
+   "B": "$4$",
+   "C": "$8$",
+   "D": "$16$"
   },
-  {
-   "questionNumber": 35,
-   "topicCode": "CPLX",
-   "categoryZh": "虛數單位的冪",
-   "categoryEn": "Powers of the imaginary unit",
-   "questionTextZh": "設 $z=(k+2)i^{24}+3i^{22}+(k-1)i^{19}+4i^{25}$，其中 $k$ 為實數。已知 $z$ 的實部等於虛部。以 $\\overline z$ 表示 $z$ 的共軛複數。求 $z\\overline z$。",
-   "questionTextEn": "Let $z=(k+2)i^{24}+3i^{22}+(k-1)i^{19}+4i^{25}$, where $k$ is real. Its real and imaginary parts are equal. Let $\\overline z$ denote its complex conjugate. Find $z\\overline z$.",
-   "options": {
-    "A": "$2$",
-    "B": "$4$",
-    "C": "$8$",
-    "D": "$16$"
-   },
-   "optionsEn": {
-    "A": "$2$",
-    "B": "$4$",
-    "C": "$8$",
-    "D": "$16$"
-   },
-   "answer": "C",
-   "section": "B",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 4.5,
-   "difficultyScore": 4.5,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q35",
-   "_verify": {
-    "correctCount": 1,
-    "note": "A gives one component, B squares only one component, D squares their sum.",
-    "reasoning": "Reducing exponents modulo four gives $z=(k-1)+(5-k)i$. Equality gives $k=3$ and $z=2+2i$, whose squared modulus is $8$.",
-    "optionValues": [
-     "2",
-     "4",
-     "8",
-     "16"
-    ],
-    "reference": "2022 P2 Q31 — Compare powers using signs and parity.",
-    "skeleton": "Reduce a four-cycle → equate components → compute a conjugate product.",
-    "skeleton-differs": "The parameter is intermediate to a squared modulus.",
-    "slotModel": {
-     "reference": "2022 P2 Q35",
-     "skeleton": "Reduce powers of the imaginary unit, equate real and imaginary parts and report the common component.",
-     "skeleton-differs": "After recovering the parameter, a conjugate product is required."
-    }
-   }
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 36,
+  "section": "sectionB",
+  "category": "線性規劃/Linear programming",
+  "questionText": "點 $P=(u,v)$ 滿足 $u+2v\\ge8$、$3u+v\\ge9$ 及 $u+v\\le7$。設 $(x,y)$ 為 $P$ 與點 $(-2,1)$ 的中點。求 $2x+3y$ 的最小值。\nA point $P=(u,v)$ satisfies $u+2v\\ge8$, $3u+v\\ge9$ and $u+v\\le7$. The midpoint of $P$ and $(-2,1)$ is $(x,y)$. Find the least value of $2x+3y$.",
+  "imageUrl": "q36.png",
+  "options": {
+   "A": "$5$",
+   "B": "$6$",
+   "C": "$7$",
+   "D": "$13$"
   },
-  {
-   "questionNumber": 36,
-   "topicCode": "INEQ",
-   "categoryZh": "線性規劃",
-   "categoryEn": "Linear programming",
-   "questionTextZh": "點 $P=(u,v)$ 滿足 $u+2v\\ge8$、$3u+v\\ge9$ 及 $u+v\\le7$。設 $(x,y)$ 為 $P$ 與點 $(-2,1)$ 的中點。求 $2x+3y$ 的最小值。",
-   "questionTextEn": "A point $P=(u,v)$ satisfies $u+2v\\ge8$, $3u+v\\ge9$ and $u+v\\le7$. The midpoint of $P$ and $(-2,1)$ is $(x,y)$. Find the least value of $2x+3y$.",
-   "options": {
-    "A": "$5$",
-    "B": "$6$",
-    "C": "$7$",
-    "D": "$13$"
-   },
-   "optionsEn": {
-    "A": "$5$",
-    "B": "$6$",
-    "C": "$7$",
-    "D": "$13$"
-   },
-   "answer": "B",
-   "section": "B",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 4.5,
-   "difficultyScore": 4.5,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q36",
-   "_verify": {
-    "correctCount": 1,
-    "note": "A misapplies the offset, C selects a non-minimising vertex, D gives the untransformed minimum.",
-    "reasoning": "The objective becomes $(2u+3v-1)/2$. At the three vertices $(2,3),(1,6),(6,1)$ it equals $6,19/2,7$ respectively; its least value is $6$.",
-    "optionValues": [
-     "5",
-     "6",
-     "7",
-     "13"
-    ],
-    "reference": "2022 P1 Q16 — Combine transformed coordinates with a division point.",
-    "skeleton": "Transform midpoint objective → intersect constraints → compare vertices.",
-    "skeleton-differs": "The objective is measured at a different point from the constrained point.",
-    "slotModel": {
-     "reference": "2022 P2 Q36",
-     "skeleton": "Intersect three constraint lines and minimise a linear objective over the feasible vertices.",
-     "skeleton-differs": "A midpoint mapping must be undone to express the objective in the feasible coordinates."
-    }
-   }
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 37,
+  "section": "sectionB",
+  "category": "含參數的等比數列/Geometric sequences with a parameter",
+  "questionText": "某等比數列的首三項為 $q-1,q+1,9$，其中 $q>1$。第三項之後的某一項等於第二項的 $27$ 倍。求第四項。\nThe first three terms of a geometric sequence are $q-1,q+1,9$, where $q>1$. Some term strictly after the third equals $27$ times the second term. Find the fourth term.",
+  "imageUrl": "q37.png",
+  "options": {
+   "A": "$9$",
+   "B": "$13.5$",
+   "C": "$18$",
+   "D": "$27$"
   },
-  {
-   "questionNumber": 37,
-   "topicCode": "SEQ",
-   "categoryZh": "含參數的等比數列",
-   "categoryEn": "Geometric sequences with a parameter",
-   "questionTextZh": "某等比數列的首三項為 $q-1,q+1,9$，其中 $q>1$。第三項之後的某一項等於第二項的 $27$ 倍。求第四項。",
-   "questionTextEn": "The first three terms of a geometric sequence are $q-1,q+1,9$, where $q>1$. Some term strictly after the third equals $27$ times the second term. Find the fourth term.",
-   "options": {
-    "A": "$9$",
-    "B": "$13.5$",
-    "C": "$18$",
-    "D": "$27$"
-   },
-   "optionsEn": {
-    "A": "$9$",
-    "B": "$13.5$",
-    "C": "$18$",
-    "D": "$27$"
-   },
-   "answer": "D",
-   "section": "B",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 4.5,
-   "difficultyScore": 4.5,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q37",
-   "_verify": {
-    "correctCount": 1,
-    "note": "B extends the inadmissible sequence.",
-    "reasoning": "The middle-term relation gives $q=2,5$ and ratios $3,3/2$. A later term requires $r^m=27$ for an integer $m\\ge2$. Positive powers of $3/2$ have an uncancelled denominator, whereas $3^3=27$. The fourth term is $27$.",
-    "optionValues": [
-     "9",
-     "13.5",
-     "18",
-     "27"
-    ],
-    "reference": "2022 P1 Q17 — Recover an arithmetic sequence from related terms.",
-    "skeleton": "Generate two geometric progressions and test whether a later term can meet a specified multiple.",
-    "skeleton-differs": "A future-term existence condition selects the common ratio.",
-    "slotModel": {
-     "reference": "2022 P2 Q37",
-     "skeleton": "Use the geometric middle-term relation to determine a parameter and extend the sequence one term.",
-     "skeleton-differs": "Two candidate ratios survive the first relation; a later-term existence condition selects one."
-    }
-   }
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 38,
+  "section": "sectionB",
+  "category": "兩切線及圓內接四邊形/Two tangents and a cyclic quadrilateral",
+  "questionText": "圖中 $A,B,C,D$ 依次在同一圓上。該圓在 $C,D$ 的切線相交於 $T$。若 $\\angle CTD=64^\\circ$、$\\angle BCD=110^\\circ$ 及 $\\angle ABC=100^\\circ$，則 $\\angle ADB=$\nIn the figure, $A,B,C,D$ lie in order on a circle. The tangents at $C,D$ meet at $T$. Given $\\angle CTD=64^\\circ$, $\\angle BCD=110^\\circ$ and $\\angle ABC=100^\\circ$, find $\\angle ADB$.",
+  "imageUrl": "q38.png",
+  "options": {
+   "A": "$68^\\circ$",
+   "B": "$70^\\circ$",
+   "C": "$100^\\circ$",
+   "D": "$110^\\circ$"
   },
-  {
-   "questionNumber": 38,
-   "topicCode": "CIRC",
-   "categoryZh": "兩切線及圓內接四邊形",
-   "categoryEn": "Two tangents and a cyclic quadrilateral",
-   "questionTextZh": "圖中 $A,B,C,D$ 依次在同一圓上。該圓在 $C,D$ 的切線相交於 $T$。若 $\\angle CTD=64^\\circ$、$\\angle BCD=110^\\circ$ 及 $\\angle ABC=100^\\circ$，則 $\\angle ADB=$",
-   "questionTextEn": "In the figure, $A,B,C,D$ lie in order on a circle. The tangents at $C,D$ meet at $T$. Given $\\angle CTD=64^\\circ$, $\\angle BCD=110^\\circ$ and $\\angle ABC=100^\\circ$, find $\\angle ADB$.",
-   "options": {
-    "A": "$68^\\circ$",
-    "B": "$70^\\circ$",
-    "C": "$100^\\circ$",
-    "D": "$110^\\circ$"
-   },
-   "optionsEn": {
-    "A": "$68^\\circ$",
-    "B": "$70^\\circ$",
-    "C": "$100^\\circ$",
-    "D": "$110^\\circ$"
-   },
-   "answer": "A",
-   "section": "B",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 4.5,
-   "difficultyScore": 4.5,
-   "hasImage": true,
-   "imageUrl": "",
-   "figureSpecId": "MC3-P2Q38",
-   "imageDescription": "Place $A,B,C,D$ in order with consecutive arcs $136^\\circ,24^\\circ,116^\\circ,84^\\circ$ for construction only. Draw the four sides, diagonal $DB$, and the tangents at $C,D$ meeting at $T$ outside their minor arc. Label only the three given angles.",
-   "designId": "MATH-SET-3-Q38",
-   "_verify": {
-    "correctCount": 1,
-    "note": "B gives the cyclic supplement, C copies the whole angle at B, D copies the angle at C.",
-    "reasoning": "Equal tangents give $\\angle TCD=58^\\circ$, so the tangent–chord theorem gives $\\angle CBD=58^\\circ$. Thus $\\angle ABD=42^\\circ$. Opposite angles give $\\angle BAD=70^\\circ$, leaving $\\angle ADB=68^\\circ$.",
-    "optionValues": [
-     "68^\\circ",
-     "70^\\circ",
-     "100^\\circ",
-     "110^\\circ"
-    ],
-    "reference": "2022 P1 Q19 — Use tangencies and circle geometry.",
-    "skeleton": "Relate equal tangents → transfer a chord angle → split an interior angle → use cyclic supplements.",
-    "skeleton-differs": "The requested angle needs both a tangent calculation and the diagonal inside the cyclic quadrilateral.",
-    "slotModel": {
-     "reference": "2022 P2 Q38",
-     "skeleton": "Use two tangent–chord angles and cyclic supplements to find an angle of the quadrilateral.",
-     "skeleton-differs": "The angle between the tangents fixes an arc before the target chord angle can be recovered."
-    }
-   }
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 39,
+  "section": "sectionB",
+  "category": "三角方程的根/Roots of a trigonometric equation",
+  "questionText": "在 $0^\\circ\\le x\\le450^\\circ$ 內，方程 $\\dfrac{2\\sin^2 x\\cos x-\\sin^2 x}{1+\\cos x}=0$ 有多少個根？\nHow many roots does $\\dfrac{2\\sin^2 x\\cos x-\\sin^2 x}{1+\\cos x}=0$ have for $0^\\circ\\le x\\le450^\\circ$?",
+  "imageUrl": "q39.png",
+  "options": {
+   "A": "$4$",
+   "B": "$5$",
+   "C": "$6$",
+   "D": "$7$"
   },
-  {
-   "questionNumber": 39,
-   "topicCode": "TRIG",
-   "categoryZh": "三角方程的根",
-   "categoryEn": "Roots of a trigonometric equation",
-   "questionTextZh": "在 $0^\\circ\\le x\\le450^\\circ$ 內，方程 $\\dfrac{2\\sin^2 x\\cos x-\\sin^2 x}{1+\\cos x}=0$ 有多少個根？",
-   "questionTextEn": "How many roots does $\\dfrac{2\\sin^2 x\\cos x-\\sin^2 x}{1+\\cos x}=0$ have for $0^\\circ\\le x\\le450^\\circ$?",
-   "options": {
-    "A": "$4$",
-    "B": "$5$",
-    "C": "$6$",
-    "D": "$7$"
-   },
-   "optionsEn": {
-    "A": "$4$",
-    "B": "$5$",
-    "C": "$6$",
-    "D": "$7$"
-   },
-   "answer": "B",
-   "section": "B",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 4,
-   "difficultyScore": 4,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q39",
-   "_verify": {
-    "correctCount": 1,
-    "note": "A omits zero, C counts the pole and D additionally double-counts an endpoint.",
-    "reasoning": "The numerator is $\\sin^2 x(2\\cos x-1)$. Its zeros are $0^\\circ,60^\\circ,180^\\circ,300^\\circ,360^\\circ,420^\\circ$. Reject $180^\\circ$ since the denominator vanishes, leaving five.",
-    "optionValues": [
-     "4",
-     "5",
-     "6",
-     "7"
-    ],
-    "reference": "2022 P2 Q4 — Solve an equation with a common factor.",
-    "skeleton": "Enumerate two periodic families and remove a singularity.",
-    "skeleton-differs": "Clearing the denominator produces an inadmissible candidate.",
-    "slotModel": {
-     "reference": "2022 P2 Q39",
-     "skeleton": "Reduce a squared sine–cosine relation to a squared tangent and count solutions in one revolution.",
-     "skeleton-differs": "Two zero-factor families extend into a second revolution and one candidate is a pole."
-    }
-   }
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 40,
+  "section": "sectionB",
+  "category": "正投影與二面角/Projection and dihedral angle",
+  "questionText": "四角錐 $VABCD$ 的底為長方形，$AB=8$，$BC=6$，頂點 $V$ 在底面中心 $O$ 的正上方。設 $VA$ 與底面的夾角為 $\\alpha$，$W$ 是 $OA$ 的中點。$VW$ 與底面的夾角和 $\\alpha$ 互餘。求平面 $VAB$ 與底面所成的銳角。\nPyramid $VABCD$ has rectangular base $ABCD$ with $AB=8$, $BC=6$. Its apex $V$ lies vertically above the centre $O$. Let $\\alpha$ be the inclination of $VA$ to the base and let $W$ be the midpoint of $OA$. The inclination of $VW$ to the base is complementary to $\\alpha$. Find the acute angle between plane $VAB$ and the base.",
+  "imageUrl": "q40.png",
+  "options": {
+   "A": "$\\arctan(3/5)$",
+   "B": "$45^\\circ$",
+   "C": "$\\arctan(5/(3\\sqrt2))$",
+   "D": "$\\arctan(5/3)$"
   },
-  {
-   "questionNumber": 40,
-   "topicCode": "TRIG",
-   "categoryZh": "正投影與二面角",
-   "categoryEn": "Projection and dihedral angle",
-   "questionTextZh": "四角錐 $VABCD$ 的底為長方形，$AB=8$，$BC=6$，頂點 $V$ 在底面中心 $O$ 的正上方。設 $VA$ 與底面的夾角為 $\\alpha$，$W$ 是 $OA$ 的中點。$VW$ 與底面的夾角和 $\\alpha$ 互餘。求平面 $VAB$ 與底面所成的銳角。",
-   "questionTextEn": "Pyramid $VABCD$ has rectangular base $ABCD$ with $AB=8$, $BC=6$. Its apex $V$ lies vertically above the centre $O$. Let $\\alpha$ be the inclination of $VA$ to the base and let $W$ be the midpoint of $OA$. The inclination of $VW$ to the base is complementary to $\\alpha$. Find the acute angle between plane $VAB$ and the base.",
-   "options": {
-    "A": "$\\arctan(3/5)$",
-    "B": "$45^\\circ$",
-    "C": "$\\arctan(5/(3\\sqrt2))$",
-    "D": "$\\arctan(5/3)$"
-   },
-   "optionsEn": {
-    "A": "$\\arctan(3/5)$",
-    "B": "$45^\\circ$",
-    "C": "$\\arctan(5/(3\\sqrt2))$",
-    "D": "$\\arctan(5/3)$"
-   },
-   "answer": "C",
-   "section": "B",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 5,
-   "difficultyScore": 5,
-   "hasImage": true,
-   "imageUrl": "",
-   "figureSpecId": "MC3-P2Q40",
-   "imageDescription": "Draw rectangular base $ABCD$ in oblique view, with consecutive edges $AB=8,BC=6$. Mark its centre $O$, apex $V$ above it, dashed altitude $VO$ and dashed projection $AO$. Mark the given inclination between $AV$ and $AO$. Draw all four lateral edges. Leave the perpendicular cross-section and the answer angle unmarked.",
-   "designId": "MATH-SET-3-Q40",
-   "_verify": {
-    "correctCount": 1,
-    "note": "B equates the height with the face run.",
-    "reasoning": "Write $h=VO$. The horizontal projections have lengths $OA=5$ and $OW=5/2$. Complementarity gives $(h/5)(2h/5)=1$, so $h=5/\\sqrt2$. At the midpoint $M$ of $AB$, both $VM$ and $OM$ are perpendicular to $AB$ and $OM=3$. Thus the angle is $\\arctan(5/(3\\sqrt2))$.",
-    "optionValues": [
-     "\\arctan(3/5)",
-     "45^\\circ",
-     "\\arctan(5/(3\\sqrt2))",
-     "\\arctan(5/3)"
-    ],
-    "reference": "2022 P1 Q18 — Resolve lengths in an inclined triangular card.",
-    "skeleton": "Combine two complementary line inclinations to recover the height; construct the normal section.",
-    "skeleton-differs": "A rectangular pyramid and a perpendicular section lead to a plane angle.",
-    "slotModel": {
-     "reference": "2022 P2 Q40",
-     "skeleton": "Compare two angles between specified planes of a cube with a fixed benchmark.",
-     "skeleton-differs": "Complementary line inclinations determine a pyramid height before a normal section gives one exact face angle."
-    }
-   }
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 41,
+  "section": "sectionB",
+  "category": "外心與坐標比/Circumcentre and coordinate ratios",
+  "questionText": "三角形 $PAB$ 的頂點為 $P=(2,-1),A=(2+3a,-1+4a),B=(2+4b,-1-3b)$，其中 $a,b>0$。外心關於 $y$ 軸的反射像在直線 $2x+3y=-7$ 上。求 $a:b$。\nTriangle $PAB$ has vertices $P=(2,-1),A=(2+3a,-1+4a),B=(2+4b,-1-3b)$ with $a,b>0$. The reflection of its circumcentre in the $y$-axis lies on $2x+3y=-7$. Find $a:b$.",
+  "imageUrl": "q41.png",
+  "options": {
+   "A": "$17:6$",
+   "B": "$6:17$",
+   "C": "$17:12$",
+   "D": "$12:17$"
   },
-  {
-   "questionNumber": 41,
-   "topicCode": "COORD",
-   "categoryZh": "外心與坐標比",
-   "categoryEn": "Circumcentre and coordinate ratios",
-   "questionTextZh": "三角形 $PAB$ 的頂點為 $P=(2,-1),A=(2+3a,-1+4a),B=(2+4b,-1-3b)$，其中 $a,b>0$。外心關於 $y$ 軸的反射像在直線 $2x+3y=-7$ 上。求 $a:b$。",
-   "questionTextEn": "Triangle $PAB$ has vertices $P=(2,-1),A=(2+3a,-1+4a),B=(2+4b,-1-3b)$ with $a,b>0$. The reflection of its circumcentre in the $y$-axis lies on $2x+3y=-7$. Find $a:b$.",
-   "options": {
-    "A": "$17:6$",
-    "B": "$6:17$",
-    "C": "$17:12$",
-    "D": "$12:17$"
-   },
-   "optionsEn": {
-    "A": "$17:6$",
-    "B": "$6:17$",
-    "C": "$17:12$",
-    "D": "$12:17$"
-   },
-   "answer": "A",
-   "section": "B",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 4.5,
-   "difficultyScore": 4.5,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q41",
-   "_verify": {
-    "correctCount": 1,
-    "note": "B reverses the ratio.",
-    "reasoning": "The slopes $4/3$ and $-3/4$ give a right angle at $P$. Reflect the midpoint of hypotenuse $AB$ to get $(-2-(3a+4b)/2,-1+(4a-3b)/2)$. The line constraint reduces to $6a=17b$, hence $a:b=17:6$.",
-    "optionValues": [],
-    "reference": "2022 P1 Q7 — Apply transformations before extracting a coordinate relation.",
-    "skeleton": "Recognise orthogonal translated arms; reflect the hypotenuse midpoint and impose the line.",
-    "skeleton-differs": "The right angle must be inferred before the circumcentre construction.",
-    "slotModel": {
-     "reference": "2022 P2 Q41",
-     "skeleton": "Use the midpoint of the hypotenuse of an axis-aligned triangle in a line condition to infer a ratio.",
-     "skeleton-differs": "Perpendicularity is hidden in two slopes, and the line condition applies after reflection."
-    }
-   }
+  "correctAnswer": "A"
+ },
+ {
+  "questionNumber": 42,
+  "section": "sectionB",
+  "category": "分組密碼的排列/Block permutations in codes",
+  "questionText": "一個八位密碼首三位各用字母 $K,L,M$ 一次，尾五位各用數字 $0,2,4,6,8$ 一次。首個數字必須大於最後一個數字。可組成多少個密碼？\nAn eight-character code uses each of $K,L,M$ once in its first three places and each of $0,2,4,6,8$ once in its last five. Its first digit must exceed its last digit. How many codes are possible?",
+  "imageUrl": "q42.png",
+  "options": {
+   "A": "$60$",
+   "B": "$180$",
+   "C": "$360$",
+   "D": "$720$"
   },
-  {
-   "questionNumber": 42,
-   "topicCode": "PERM",
-   "categoryZh": "分組密碼的排列",
-   "categoryEn": "Block permutations in codes",
-   "questionTextZh": "一個八位密碼首三位各用字母 $K,L,M$ 一次，尾五位各用數字 $0,2,4,6,8$ 一次。首個數字必須大於最後一個數字。可組成多少個密碼？",
-   "questionTextEn": "An eight-character code uses each of $K,L,M$ once in its first three places and each of $0,2,4,6,8$ once in its last five. Its first digit must exceed its last digit. How many codes are possible?",
-   "options": {
-    "A": "$60$",
-    "B": "$180$",
-    "C": "$360$",
-    "D": "$720$"
-   },
-   "optionsEn": {
-    "A": "$60$",
-    "B": "$180$",
-    "C": "$360$",
-    "D": "$720$"
-   },
-   "answer": "C",
-   "section": "B",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 3.5,
-   "difficultyScore": 3.5,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q42",
-   "_verify": {
-    "correctCount": 1,
-    "note": "A omits the letter orders, B halves twice, D ignores the ordering condition.",
-    "reasoning": "Swapping the first and last digits pairs the $5!$ digit orders, with exactly one valid order per pair. The independent letter block contributes $3!$, giving $3!5!/2=360$.",
-    "optionValues": [
-     "60",
-     "180",
-     "360",
-     "720"
-    ],
-    "reference": "2022 P1 Q15 — Count selections under a composition constraint.",
-    "skeleton": "Arrange two blocks → pair digit reversals → enforce order restriction.",
-    "skeleton-differs": "An inequality between two positions removes exactly half the digit permutations.",
-    "slotModel": {
-     "reference": "2022 P2 Q42",
-     "skeleton": "Multiply the permutation counts for two independent digit blocks.",
-     "skeleton-differs": "An order constraint inside the second block requires pairing each ordering with its reverse."
-    }
-   }
+  "correctAnswer": "C"
+ },
+ {
+  "questionNumber": 43,
+  "section": "sectionB",
+  "category": "有放回抽取及停止條件/Replacement draws and a stopping condition",
+  "questionText": "袋中有 $3$ 個橙球、$4$ 個藍球和 $1$ 個金球。每次隨機抽一球並放回。首次抽到金球或累計抽到第二個藍球時立即停止。已知剛好在第三次停止，求最後一球是金球的條件概率。\nA bag holds $3$ orange, $4$ blue and $1$ gold ball. Draw one at random with replacement each time. Stop at the first gold or the second blue, whichever occurs first. Given that drawing stops on the third draw, what is the probability that the final ball is gold?",
+  "imageUrl": "q43.png",
+  "options": {
+   "A": "$1/8$",
+   "B": "$11/43$",
+   "C": "$1/3$",
+   "D": "$11/32$"
   },
-  {
-   "questionNumber": 43,
-   "topicCode": "PROB",
-   "categoryZh": "有放回抽取及停止條件",
-   "categoryEn": "Replacement draws and a stopping condition",
-   "questionTextZh": "袋中有 $3$ 個橙球、$4$ 個藍球和 $1$ 個金球。每次隨機抽一球並放回。首次抽到金球或累計抽到第二個藍球時立即停止。已知剛好在第三次停止，求最後一球是金球的條件概率。",
-   "questionTextEn": "A bag holds $3$ orange, $4$ blue and $1$ gold ball. Draw one at random with replacement each time. Stop at the first gold or the second blue, whichever occurs first. Given that drawing stops on the third draw, what is the probability that the final ball is gold?",
-   "options": {
-    "A": "$1/8$",
-    "B": "$11/43$",
-    "C": "$1/3$",
-    "D": "$11/32$"
-   },
-   "optionsEn": {
-    "A": "$1/8$",
-    "B": "$11/43$",
-    "C": "$1/3$",
-    "D": "$11/32$"
-   },
-   "answer": "B",
-   "section": "B",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 4.5,
-   "difficultyScore": 4.5,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q43",
-   "_verify": {
-    "correctCount": 1,
-    "note": "A treats the last draw as unconditional; D uses only blue endings as the denominator.",
-    "reasoning": "Use a common denominator $8^3$, writing O, B and G for the colours. Gold endings OOG, OBG and BOG have weights $9,12,12$. Second-blue endings OBB and BOB have weights $48,48$. Conditional on stopping on draw three the probability is $33/(33+96)=11/43$.",
-    "optionValues": [
-     "1/8",
-     "11/43",
-     "1/3",
-     "11/32"
-    ],
-    "reference": "2022 P1 Q15 — Classify selections before computing a probability.",
-    "skeleton": "Classify third-draw stops by competing stopping events and normalise their weights.",
-    "skeleton-differs": "A single sequence with replacement has two competing stopping conditions.",
-    "slotModel": {
-     "reference": "2022 P2 Q43",
-     "skeleton": "Sum alternating-player success probabilities after successive pairs of unsuccessful replacement draws.",
-     "skeleton-differs": "The third-draw stopping time is given, and two competing events produce a finite conditional denominator."
-    }
-   }
+  "correctAnswer": "B"
+ },
+ {
+  "questionNumber": 44,
+  "section": "sectionB",
+  "category": "中位數及標準分的變換/Transforming medians and standard scores",
+  "questionText": "一組數據的中位數為 $14$，其中一項的標準分為 $1.25$。先將每項 $t$ 轉為 $u=90-2t$，再以同一線性公式將 $u$ 轉為 $v$。當 $u=30,70$ 時，$v$ 分別為 $32,82$。求最終數據的中位數及該項的最終標準分所組成的有序數對。\nA data set has median $14$, and one measurement has standard score $1.25$. Each value $t$ is recoded as $u=90-2t$, then $u$ is converted to $v$ by a linear calibration taking $30$ to $32$ and $70$ to $82$. Find the ordered pair consisting of the final median and the final standard score of the specified measurement.",
+  "imageUrl": "q44.png",
+  "options": {
+   "A": "$(62,-1.25)$",
+   "B": "$(72,1.25)$",
+   "C": "$(72,-3.125)$",
+   "D": "$(72,-1.25)$"
   },
-  {
-   "questionNumber": 44,
-   "topicCode": "DISP",
-   "categoryZh": "中位數及標準分的變換",
-   "categoryEn": "Transforming medians and standard scores",
-   "questionTextZh": "一組數據的中位數為 $14$，其中一項的標準分為 $1.25$。先將每項 $t$ 轉為 $u=90-2t$，再以同一線性公式將 $u$ 轉為 $v$。當 $u=30,70$ 時，$v$ 分別為 $32,82$。求最終數據的中位數及該項的最終標準分所組成的有序數對。",
-   "questionTextEn": "A data set has median $14$, and one measurement has standard score $1.25$. Each value $t$ is recoded as $u=90-2t$, then $u$ is converted to $v$ by a linear calibration taking $30$ to $32$ and $70$ to $82$. Find the ordered pair consisting of the final median and the final standard score of the specified measurement.",
-   "options": {
-    "A": "$(62,-1.25)$",
-    "B": "$(72,1.25)$",
-    "C": "$(72,-3.125)$",
-    "D": "$(72,-1.25)$"
-   },
-   "optionsEn": {
-    "A": "$(62,-1.25)$",
-    "B": "$(72,1.25)$",
-    "C": "$(72,-3.125)$",
-    "D": "$(72,-1.25)$"
-   },
-   "answer": "D",
-   "section": "B",
-   "mcType": "single",
-   "sharedStemId": "",
-   "difficultyGrade": 4,
-   "difficultyScore": 4,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q44",
-   "_verify": {
-    "correctCount": 1,
-    "note": "C multiplies the standard score by the composite slope.",
-    "reasoning": "The calibration has slope $50/40$ and equation $v=1.25u-5.5$. The median maps first to $62$ and then to $72$. As the composite slope is negative, the deviation changes sign while the scale factor cancels in the standard score, giving $-1.25$.",
-    "optionValues": [],
-    "reference": "2022 P1 Q11 — Use ordered data and compare standard deviations.",
-    "skeleton": "Recover an affine calibration, map a median twice and track the sign of a standard score.",
-    "skeleton-differs": "Two calibrations are composed before reporting the statistics of one data set.",
-    "slotModel": {
-     "reference": "2022 P2 Q44",
-     "skeleton": "Apply a positive affine transformation to a median and use invariance of the standard score.",
-     "skeleton-differs": "A negative transformation precedes an unknown positive calibration, reversing the standard score."
-    }
-   }
+  "correctAnswer": "D"
+ },
+ {
+  "questionNumber": 45,
+  "section": "sectionB",
+  "category": "兩組數據的比較/Comparing two data sets",
+  "questionText": "設 $d$ 為實數。兩組數據 $X,Y$ 的數值分別為把 $d$ 加在下列各數上所得。\n$X: -8,-5,-3,-1,1,3,5,8$；$Y: -7,-5,-3,-2,2,3,5,9$。\n下列哪些陳述正確？\nI. $Y$ 的平均值比 $X$ 的大 $1/4$。\nII. $X$ 的標準差比 $Y$ 的大。\nIII. 兩組數據的四分位數間距相等。\nFor real $d$, the data sets $X$ and $Y$ are obtained by adding $d$ to each of the corresponding offsets below.\n$X: -8,-5,-3,-1,1,3,5,8$; $Y: -7,-5,-3,-2,2,3,5,9$.\nWhich statements are true?\nI. The mean of $Y$ exceeds that of $X$ by $1/4$.\nII. The standard deviation of $X$ exceeds that of $Y$.\nIII. The inter-quartile ranges are equal.",
+  "imageUrl": "q45.png",
+  "options": {
+   "A": "只有 I\nI only",
+   "B": "只有 I 及 II\nI and II only",
+   "C": "只有 I 及 III\nI and III only",
+   "D": "只有 II 及 III\nII and III only"
   },
-  {
-   "questionNumber": 45,
-   "topicCode": "DISP",
-   "categoryZh": "兩組數據的比較",
-   "categoryEn": "Comparing two data sets",
-   "questionTextZh": "設 $d$ 為實數。兩組數據 $X,Y$ 的數值分別為把 $d$ 加在下列各數上所得。\n$X: -8,-5,-3,-1,1,3,5,8$；$Y: -7,-5,-3,-2,2,3,5,9$。\n下列哪些陳述正確？\nI. $Y$ 的平均值比 $X$ 的大 $1/4$。\nII. $X$ 的標準差比 $Y$ 的大。\nIII. 兩組數據的四分位數間距相等。",
-   "questionTextEn": "For real $d$, the data sets $X$ and $Y$ are obtained by adding $d$ to each of the corresponding offsets below.\n$X: -8,-5,-3,-1,1,3,5,8$; $Y: -7,-5,-3,-2,2,3,5,9$.\nWhich statements are true?\nI. The mean of $Y$ exceeds that of $X$ by $1/4$.\nII. The standard deviation of $X$ exceeds that of $Y$.\nIII. The inter-quartile ranges are equal.",
-   "options": {
-    "A": "只有 I",
-    "B": "只有 I 及 II",
-    "C": "只有 I 及 III",
-    "D": "只有 II 及 III"
-   },
-   "optionsEn": {
-    "A": "I only",
-    "B": "I and II only",
-    "C": "I and III only",
-    "D": "II and III only"
-   },
-   "answer": "C",
-   "section": "B",
-   "mcType": "combination",
-   "sharedStemId": "",
-   "difficultyGrade": 4.5,
-   "difficultyScore": 4.5,
-   "hasImage": false,
-   "imageUrl": "",
-   "figureSpecId": "",
-   "imageDescription": "",
-   "designId": "MATH-SET-3-Q45",
-   "_verify": {
-    "correctCount": 1,
-    "note": "A overlooks the matching inner quartiles.",
-    "reasoning": "Ignore the common translation. The means of the offsets are $0,1/4$, and the variances are $198/8$ and $206/8-1/16$. The second variance is larger. Both sets have quartiles $-4,4$ before translation. Only I and III hold.",
-    "optionValues": [],
-    "reference": "2022 P2 Q30 — Test statements about the mean, order statistics and dispersion.",
-    "skeleton": "Account for an asymmetric mean before comparing centred variances and quartile spreads.",
-    "skeleton-differs": "One tail changes the mean, so squared offsets alone do not give its variance.",
-    "slotModel": {
-     "reference": "2022 P2 Q45",
-     "skeleton": "Compare shifted data sets via their means, spreads and quartiles; the offset sets are reflections of one another.",
-     "skeleton-differs": "The asymmetric second set changes the mean and variance independently while keeping the same quartiles."
-    }
-   }
-  }
- ]
-}
+  "correctAnswer": "C"
+ }
+]
