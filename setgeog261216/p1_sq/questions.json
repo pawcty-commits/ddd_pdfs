@@ -1,0 +1,2793 @@
+{
+  "subjectCode": "geog",
+  "paperNo": 1,
+  "year": "GEOG-SET-4",
+  "format": "2025",
+  "paperTitleZh": "地理 全新模擬卷 — 卷一",
+  "paperTitle": "Geography Mock — Paper 1",
+  "durationMinutes": 165,
+  "totalMarks": 86,
+  "sectionMarks": {
+    "A": 20,
+    "B": 18,
+    "C": 36,
+    "D": 12
+  },
+  "noticeZh": "非官方模擬練習 · 只供溫習之用",
+  "noticeEn": "Unofficial mock paper · for revision only",
+  "instructionsZh": "細閱各題及附圖的資料。",
+  "instructionsEn": "Read each question and its accompanying material carefully.",
+  "answerRule": "甲部及乙部各題均須作答。丙部選答兩題，丁部選答一題。",
+  "answerRuleEn": "Answer all questions in Sections A and B, any two questions in Section C and any one question in Section D.",
+  "mapSpec": {
+    "nameZh": "礫穗灣",
+    "nameEn": "Grainshingle Bay",
+    "scale": 20000,
+    "contourInterval": 20,
+    "fictional": true,
+    "figureSpecId": "G4-MAP",
+    "grid": {
+      "eastMin": 73,
+      "eastMax": 78,
+      "northMin": 24,
+      "northMax": 28
+    },
+    "points": {
+      "P": {
+        "ref": "735265",
+        "height": 40,
+        "labelZh": "高程點 P",
+        "labelEn": "Spot height P"
+      },
+      "R": {
+        "ref": "745265",
+        "height": 160,
+        "labelZh": "三角網測站 R",
+        "labelEn": "Trigonometrical station R"
+      },
+      "T": {
+        "ref": "757256",
+        "height": 40,
+        "labelZh": "界標 T",
+        "labelEn": "Marker T"
+      },
+      "U": {
+        "ref": "740273",
+        "height": 60,
+        "labelZh": "高程點 U",
+        "labelEn": "Spot height U"
+      },
+      "V": {
+        "ref": "760273",
+        "height": 80,
+        "labelZh": "高程點 V",
+        "labelEn": "Spot height V"
+      },
+      "M": {
+        "ref": "750273",
+        "height": 120,
+        "labelZh": "高程點 M",
+        "labelEn": "Spot height M"
+      }
+    },
+    "routes": {
+      "R1": {
+        "via": [
+          "P",
+          "R"
+        ],
+        "descZh": "由 P 至 R 的直線小徑",
+        "descEn": "Straight footpath P to R"
+      },
+      "R2": {
+        "via": [
+          "U",
+          "M",
+          "V"
+        ],
+        "descZh": "由 U 經 M 至 V 的小徑",
+        "descEn": "Footpath U via M to V"
+      }
+    },
+    "areas": {
+      "A1": {
+        "polygon": [
+          "767240",
+          "774240",
+          "774247",
+          "767247"
+        ],
+        "descZh": "魚塘",
+        "descEn": "Fish ponds"
+      },
+      "A2": {
+        "polygon": [
+          "767247",
+          "774247",
+          "774254",
+          "767254"
+        ],
+        "descZh": "農地",
+        "descEn": "Farmland"
+      },
+      "A3": {
+        "polygon": [
+          "767254",
+          "774254",
+          "774262",
+          "767262"
+        ],
+        "descZh": "康樂用地",
+        "descEn": "Recreational land use"
+      },
+      "A4": {
+        "polygon": [
+          "767262",
+          "774262",
+          "774270",
+          "767270"
+        ],
+        "descZh": "社團用地",
+        "descEn": "Institutional land use"
+      },
+      "A5": {
+        "polygon": [
+          "767270",
+          "774270",
+          "774280",
+          "767280"
+        ],
+        "descZh": "住宅用地",
+        "descEn": "Residential land use"
+      },
+      "A6": {
+        "polygon": [
+          "751251",
+          "759251",
+          "759259",
+          "751259"
+        ],
+        "descZh": "林地",
+        "descEn": "Woodland"
+      },
+      "A7": {
+        "polygon": [
+          "760262",
+          "766262",
+          "766270",
+          "760270"
+        ],
+        "descZh": "商業用地",
+        "descEn": "Commercial land use"
+      },
+      "A8": {
+        "polygon": [
+          "760270",
+          "766270",
+          "766278",
+          "760278"
+        ],
+        "descZh": "住宅用地",
+        "descEn": "Residential land use"
+      }
+    },
+    "coastline": [
+      "778240",
+      "778280"
+    ],
+    "roads": [
+      {
+        "kind": "main",
+        "refs": [
+          "766240",
+          "766280"
+        ]
+      },
+      {
+        "kind": "secondary",
+        "refs": [
+          "760265",
+          "777265"
+        ]
+      },
+      {
+        "kind": "secondary",
+        "refs": [
+          "760275",
+          "777275"
+        ]
+      }
+    ],
+    "buildings": [
+      {
+        "ref": "772265",
+        "symbol": "L",
+        "labelZh": "圖書館",
+        "labelEn": "Library"
+      },
+      {
+        "ref": "769267",
+        "symbol": "F",
+        "labelZh": "消防局",
+        "labelEn": "Fire station"
+      },
+      {
+        "ref": "775268",
+        "symbol": "B",
+        "labelZh": "公共巴士總站",
+        "labelEn": "Public bus terminus"
+      },
+      {
+        "ref": "771272",
+        "symbol": "S",
+        "labelZh": "學校",
+        "labelEn": "School"
+      },
+      {
+        "ref": "763265",
+        "symbol": "C",
+        "labelZh": "診療所",
+        "labelEn": "Clinic"
+      },
+      {
+        "ref": "776275",
+        "symbol": "P",
+        "labelZh": "郵政局",
+        "labelEn": "Post office"
+      }
+    ],
+    "streams": [
+      {
+        "refs": [
+          "750260",
+          "760259",
+          "778258"
+        ]
+      }
+    ],
+    "legend": [
+      {
+        "symbol": "L",
+        "labelZh": "圖書館",
+        "labelEn": "Library"
+      },
+      {
+        "symbol": "F",
+        "labelZh": "消防局",
+        "labelEn": "Fire station"
+      },
+      {
+        "symbol": "B",
+        "labelZh": "公共巴士總站",
+        "labelEn": "Public bus terminus"
+      },
+      {
+        "symbol": "S",
+        "labelZh": "學校",
+        "labelEn": "School"
+      },
+      {
+        "symbol": "C",
+        "labelZh": "診療所",
+        "labelEn": "Clinic"
+      },
+      {
+        "symbol": "P",
+        "labelZh": "郵政局",
+        "labelEn": "Post office"
+      },
+      {
+        "symbol": "dashed line",
+        "labelZh": "小徑",
+        "labelEn": "Footpath"
+      },
+      {
+        "symbol": "black solid line",
+        "labelZh": "道路",
+        "labelEn": "Road"
+      },
+      {
+        "symbol": "blue line",
+        "labelZh": "河流",
+        "labelEn": "Stream"
+      },
+      {
+        "symbol": "dot",
+        "labelZh": "高程點",
+        "labelEn": "Spot height"
+      },
+      {
+        "symbol": "triangle",
+        "labelZh": "三角網測站",
+        "labelEn": "Trigonometrical station"
+      }
+    ],
+    "scaleBar": {
+      "lengthKm": 1,
+      "lengthCm": 5,
+      "gridSquares": 1
+    },
+    "terrain": {
+      "vertices": [
+        {
+          "easting": 73.0,
+          "northing": 24.0,
+          "height": 20
+        },
+        {
+          "easting": 74.0,
+          "northing": 24.0,
+          "height": 20
+        },
+        {
+          "easting": 75.0,
+          "northing": 24.0,
+          "height": 20
+        },
+        {
+          "easting": 76.0,
+          "northing": 24.0,
+          "height": 20
+        },
+        {
+          "easting": 77.0,
+          "northing": 24.0,
+          "height": 20
+        },
+        {
+          "easting": 77.8,
+          "northing": 24.0,
+          "height": 0
+        },
+        {
+          "easting": 73.0,
+          "northing": 25.0,
+          "height": 20
+        },
+        {
+          "easting": 74.0,
+          "northing": 25.0,
+          "height": 40
+        },
+        {
+          "easting": 75.0,
+          "northing": 25.0,
+          "height": 40
+        },
+        {
+          "easting": 76.0,
+          "northing": 25.0,
+          "height": 20
+        },
+        {
+          "easting": 77.0,
+          "northing": 25.0,
+          "height": 20
+        },
+        {
+          "easting": 77.8,
+          "northing": 25.0,
+          "height": 0
+        },
+        {
+          "easting": 73.0,
+          "northing": 26.0,
+          "height": 20
+        },
+        {
+          "easting": 74.0,
+          "northing": 26.0,
+          "height": 80
+        },
+        {
+          "easting": 75.0,
+          "northing": 26.0,
+          "height": 60
+        },
+        {
+          "easting": 76.0,
+          "northing": 26.0,
+          "height": 20
+        },
+        {
+          "easting": 77.0,
+          "northing": 26.0,
+          "height": 20
+        },
+        {
+          "easting": 77.8,
+          "northing": 26.0,
+          "height": 0
+        },
+        {
+          "easting": 73.0,
+          "northing": 27.0,
+          "height": 20
+        },
+        {
+          "easting": 74.0,
+          "northing": 27.0,
+          "height": 80
+        },
+        {
+          "easting": 75.0,
+          "northing": 27.0,
+          "height": 100
+        },
+        {
+          "easting": 76.0,
+          "northing": 27.0,
+          "height": 60
+        },
+        {
+          "easting": 77.0,
+          "northing": 27.0,
+          "height": 20
+        },
+        {
+          "easting": 77.8,
+          "northing": 27.0,
+          "height": 0
+        },
+        {
+          "easting": 73.0,
+          "northing": 28.0,
+          "height": 20
+        },
+        {
+          "easting": 74.0,
+          "northing": 28.0,
+          "height": 40
+        },
+        {
+          "easting": 75.0,
+          "northing": 28.0,
+          "height": 60
+        },
+        {
+          "easting": 76.0,
+          "northing": 28.0,
+          "height": 40
+        },
+        {
+          "easting": 77.0,
+          "northing": 28.0,
+          "height": 20
+        },
+        {
+          "easting": 77.8,
+          "northing": 28.0,
+          "height": 0
+        },
+        {
+          "easting": 73.5,
+          "northing": 26.5,
+          "height": 40
+        },
+        {
+          "easting": 74.5,
+          "northing": 26.5,
+          "height": 160
+        },
+        {
+          "easting": 75.7,
+          "northing": 25.6,
+          "height": 40
+        },
+        {
+          "easting": 74.0,
+          "northing": 27.3,
+          "height": 60
+        },
+        {
+          "easting": 76.0,
+          "northing": 27.3,
+          "height": 80
+        },
+        {
+          "easting": 75.0,
+          "northing": 27.3,
+          "height": 120
+        }
+      ],
+      "triangles": [
+        [
+          8,
+          32,
+          14
+        ],
+        [
+          18,
+          30,
+          19
+        ],
+        [
+          30,
+          18,
+          12
+        ],
+        [
+          13,
+          30,
+          12
+        ],
+        [
+          32,
+          15,
+          14
+        ],
+        [
+          31,
+          13,
+          14
+        ],
+        [
+          31,
+          20,
+          19
+        ],
+        [
+          20,
+          31,
+          14
+        ],
+        [
+          18,
+          33,
+          24
+        ],
+        [
+          33,
+          25,
+          24
+        ],
+        [
+          33,
+          18,
+          19
+        ],
+        [
+          9,
+          32,
+          8
+        ],
+        [
+          9,
+          15,
+          32
+        ],
+        [
+          34,
+          28,
+          27
+        ],
+        [
+          34,
+          22,
+          28
+        ],
+        [
+          22,
+          34,
+          21
+        ],
+        [
+          1,
+          6,
+          0
+        ],
+        [
+          6,
+          1,
+          7
+        ],
+        [
+          8,
+          1,
+          2
+        ],
+        [
+          1,
+          8,
+          7
+        ],
+        [
+          13,
+          6,
+          7
+        ],
+        [
+          6,
+          13,
+          12
+        ],
+        [
+          8,
+          13,
+          7
+        ],
+        [
+          13,
+          8,
+          14
+        ],
+        [
+          15,
+          20,
+          14
+        ],
+        [
+          20,
+          15,
+          21
+        ],
+        [
+          10,
+          11,
+          17
+        ],
+        [
+          10,
+          17,
+          16
+        ],
+        [
+          31,
+          30,
+          13
+        ],
+        [
+          30,
+          31,
+          19
+        ],
+        [
+          22,
+          23,
+          29
+        ],
+        [
+          28,
+          22,
+          29
+        ],
+        [
+          15,
+          22,
+          21
+        ],
+        [
+          22,
+          15,
+          16
+        ],
+        [
+          23,
+          22,
+          17
+        ],
+        [
+          17,
+          22,
+          16
+        ],
+        [
+          25,
+          35,
+          26
+        ],
+        [
+          33,
+          35,
+          25
+        ],
+        [
+          20,
+          35,
+          19
+        ],
+        [
+          35,
+          33,
+          19
+        ],
+        [
+          11,
+          4,
+          5
+        ],
+        [
+          10,
+          4,
+          11
+        ],
+        [
+          9,
+          8,
+          2
+        ],
+        [
+          3,
+          9,
+          2
+        ],
+        [
+          4,
+          9,
+          3
+        ],
+        [
+          9,
+          4,
+          10
+        ],
+        [
+          9,
+          10,
+          16
+        ],
+        [
+          15,
+          9,
+          16
+        ],
+        [
+          34,
+          20,
+          21
+        ],
+        [
+          34,
+          35,
+          20
+        ],
+        [
+          34,
+          27,
+          26
+        ],
+        [
+          35,
+          34,
+          26
+        ]
+      ],
+      "interpolation": "linear per triangle; indices zero-based"
+    },
+    "imageDescription": "【構圖】北向上，東行線 73–78、北行線 24–28，每格 1 km，海在東行 77.8 以東；按 mapSpec 的座標繪製。比例尺 1:20 000，1 km 比例尺條等於一格。【數據】terrain 頂點及 triangles 定義線性地表，按每 20 m 等高線繪圖，100 m 加粗；沿 U–M–V 三點連線有指定高程。所有 points、areas、roads、streams、buildings 依座標繪圖，區域不重疊；海不繪等高線。【標示】中英地名、格網、北箭嘴、高程點、道路、小徑、土地利用區、設施符號及圖例；不標示任何作答結論。 建築物輪廓按 buildingFootprints 座標繪製，勿當作設施符號。",
+    "buildingFootprints": [
+      {
+        "refs": [
+          "761263",
+          "762263",
+          "762264",
+          "761264"
+        ],
+        "kind": "building"
+      },
+      {
+        "refs": [
+          "763263",
+          "764263",
+          "764264",
+          "763264"
+        ],
+        "kind": "building"
+      },
+      {
+        "refs": [
+          "761267",
+          "762267",
+          "762268",
+          "761268"
+        ],
+        "kind": "building"
+      },
+      {
+        "refs": [
+          "764267",
+          "765267",
+          "765268",
+          "764268"
+        ],
+        "kind": "building"
+      },
+      {
+        "refs": [
+          "761271",
+          "762271",
+          "762272",
+          "761272"
+        ],
+        "kind": "building"
+      },
+      {
+        "refs": [
+          "763271",
+          "764271",
+          "764272",
+          "763272"
+        ],
+        "kind": "building"
+      },
+      {
+        "refs": [
+          "765272",
+          "766272",
+          "766273",
+          "765273"
+        ],
+        "kind": "building"
+      },
+      {
+        "refs": [
+          "770274",
+          "771274",
+          "771275",
+          "770275"
+        ],
+        "kind": "building"
+      },
+      {
+        "refs": [
+          "772276",
+          "773276",
+          "773277",
+          "772277"
+        ],
+        "kind": "building"
+      }
+    ]
+  },
+  "figureSpecs": [
+    {
+      "figureSpecId": "G4-P1Q7-mc",
+      "kind": "graph",
+      "titleZh": "圖 7",
+      "titleEn": "Figure 7",
+      "imageDescription": "【構圖】散佈圖，橫軸距海溝的水平距離 (km)，−150 至 150；縱軸震源深度 (km)，0 在上、200 在下。橫縱每 30 km 使用相同物理長度（等比例），便於估角；留足空間。【數據】(−120,167),(−90,122),(−60,77),(−30,32),(0,18),(30,15),(60,18),(90,20)。【標示】西 W、東 E、海溝 Trench (0)、震源深度 Focal depth、水平距離 Horizontal distance；只畫點，不畫連線、傾角、板塊輪廓或移動箭嘴。虛構數據。"
+    },
+    {
+      "figureSpecId": "G4-P1Q9-mc",
+      "kind": "graph",
+      "titleZh": "圖 9",
+      "titleEn": "Figure 9",
+      "imageDescription": "【構圖】兩幅並列流量過程線，共用橫軸 0–12 h、縱軸 0–70 m³/s，橫軸每 1 h、縱軸每 5 m³/s；左工程前，右工程後，上游實線、下游虛線，逐時直線相連。\n【數據】t=0,1,2,3,4,5,6,7,8,9,10,11,12 h。工程前上游：5,5,15,65,25,20,20,15,5,5,5,5,5；工程前下游：5,5,5,10,17,25,45,31,20,13,9,5,5；工程後上游：5,5,5,9,17,33,45,37,25,13,5,5,5；工程後下游：5,5,5,5,9,17,33,41,39,27,13,5,5。單位 m³/s。\n【標示】工程前 Before works、工程後 After works、上游 Upstream、下游 Downstream、時間 Time (h)、流量 Discharge (m³/s)；不標峰值、波寬、時差、比值及答案。虛構數據。"
+    },
+    {
+      "figureSpecId": "G4-P1Q10-mc",
+      "kind": "photo-desc",
+      "titleZh": "圖 10",
+      "titleEn": "Figure 10",
+      "imageDescription": "【構圖】兩組純文字照片描述框，分中英文排版；不繪寫實照片。\n【數據】甲：一列垂直岸線的短牆伸入沿岸搬運帶（東面公眾沙灘上游的西段）。該處每年沿岸漂移帶來 12,000 m³ 沙，短牆所在海岸段保留其中 38%；造價 880 萬元。\n乙：沿岸斜堆大石形成拋石護堤（較接近公眾沙灘的另一岸段）。該處每年沿岸漂移帶來 8,000 m³ 沙，護堤所在海岸段保留其中 18%；造價 710 萬元。\n【標示】依 descZh / descEn 原文；不標答案。虛構數據。",
+      "descZh": "甲：一列垂直岸線的短牆伸入沿岸搬運帶（東面公眾沙灘上游的西段）。該處每年沿岸漂移帶來 12,000 m³ 沙，短牆所在海岸段保留其中 38%；造價 880 萬元。\n乙：沿岸斜堆大石形成拋石護堤（較接近公眾沙灘的另一岸段）。該處每年沿岸漂移帶來 8,000 m³ 沙，護堤所在海岸段保留其中 18%；造價 710 萬元。",
+      "descEn": "A: short walls project perpendicular to the shore into the longshore transport zone (at a western reach updrift of the eastern public beach). Longshore drift brings 12,000 m³ of sand per year to this reach, which retains 38% of it under the scheme; cost $8.8 million.\nB: large rocks are piled in a sloping rock armour revetment along another reach closer to the public beach. Longshore drift brings 8,000 m³ of sand per year to this reach, which retains 18% of it under the scheme; cost $7.1 million."
+    },
+    {
+      "figureSpecId": "G4-P1Q11-mc",
+      "kind": "table",
+      "titleZh": "圖 11",
+      "titleEn": "Figure 11",
+      "imageDescription": "【構圖】雙語三欄資料表：指標 Indicator、2011、2021（兩個年份為假設數據）。【數據】製造業就業 Manufacturing employment: 80,000; 40,000；精密製造業佔就業比例 Precision manufacturing share of employment: 20%; 35%；製造業總產出值 Total manufacturing output: HK$40bn (400 億港元); HK$30bn (300 億港元)；精密製造業佔產出比例 Precision manufacturing share of output: 25%; 45%。【標示】虛構數據，只供練習；fictional data for practice only。",
+      "tableData": {
+        "columnsZh": [
+          "指標",
+          "2011",
+          "2021"
+        ],
+        "columnsEn": [
+          "Indicator",
+          "2011",
+          "2021"
+        ],
+        "rows": [
+          {
+            "cellsZh": [
+              "製造業就業",
+              "80,000",
+              "40,000"
+            ],
+            "cellsEn": [
+              "Manufacturing employment",
+              "80,000",
+              "40,000"
+            ]
+          },
+          {
+            "cellsZh": [
+              "精密製造業佔就業比例",
+              "20%",
+              "35%"
+            ],
+            "cellsEn": [
+              "Precision manufacturing share of employment",
+              "20%",
+              "35%"
+            ]
+          },
+          {
+            "cellsZh": [
+              "製造業總產出值（億港元）",
+              "400",
+              "300"
+            ],
+            "cellsEn": [
+              "Total manufacturing output (HK$ billion)",
+              "40",
+              "30"
+            ]
+          },
+          {
+            "cellsZh": [
+              "精密製造業佔產出比例",
+              "25%",
+              "45%"
+            ],
+            "cellsEn": [
+              "Precision manufacturing share of output",
+              "25%",
+              "45%"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "figureSpecId": "G4-P1Q13-mc",
+      "kind": "photo-desc",
+      "titleZh": "圖 13",
+      "titleEn": "Figure 13",
+      "imageDescription": "【構圖】兩組純文字照片描述框，分中英文排版；不繪寫實照片。\n【數據】甲更新前：工業大廈，原有樓面主要作工場。更新後：原有樓面的承重結構中 60% 獲保留及修妥，40% 拆卸重造；更新後樓面中 60% 改作圖書閱覽室及表演場地，40% 維持工場用途；45% 原有租戶留在大廈。\n乙更新前：老舊住宅大廈。更新後：原有樓面的承重結構中 58% 拆卸重造，42% 獲保留及修妥；更新後樓面中 62% 維持住宅用途，38% 改作商店及服務設施；大部分原住戶回遷。\n【標示】依 descZh / descEn 原文；不標答案。虛構數據。",
+      "descZh": "甲更新前：工業大廈，原有樓面主要作工場。更新後：原有樓面的承重結構中 60% 獲保留及修妥，40% 拆卸重造；更新後樓面中 60% 改作圖書閱覽室及表演場地，40% 維持工場用途；45% 原有租戶留在大廈。\n乙更新前：老舊住宅大廈。更新後：原有樓面的承重結構中 58% 拆卸重造，42% 獲保留及修妥；更新後樓面中 62% 維持住宅用途，38% 改作商店及服務設施；大部分原住戶回遷。",
+      "descEn": "A before: industrial building, with workshops occupying most of the original floor area. A after: load-bearing structures for 60% of the original floor area are retained and repaired, and 40% demolished and rebuilt; 60% of the resulting floor space is converted into library reading rooms and performance venues, while 40% remains workshops; 45% of former tenants remain.\nB before: old residential building. B after: load-bearing structures for 58% of the original floor area are demolished and rebuilt, and 42% retained and repaired; 62% of the resulting floor space remains residential, while 38% is converted to shops and service facilities; most original residents return."
+    },
+    {
+      "figureSpecId": "G4-P1Q14-mc",
+      "kind": "table",
+      "titleZh": "圖 14",
+      "titleEn": "Figure 14",
+      "imageDescription": "【構圖】三欄雙語表：指標 Indicator、2007、2024。【數據】總人口（百萬） Total population (million): 50, —；城市人口佔總人口比例 Urban population as percentage of total: 40%,45%；鄉郊人口（百萬） Rural population (million): —,16.5。【標示】— 代表未提供 Not provided；虛構數據，只供練習。不得補出空格數值。",
+      "tableData": {
+        "columnsZh": [
+          "指標",
+          "2007",
+          "2024"
+        ],
+        "columnsEn": [
+          "Indicator",
+          "2007",
+          "2024"
+        ],
+        "rows": [
+          {
+            "cellsZh": [
+              "總人口（百萬）",
+              "50",
+              "—"
+            ],
+            "cellsEn": [
+              "Total population (million)",
+              "50",
+              "—"
+            ]
+          },
+          {
+            "cellsZh": [
+              "城市人口佔總人口比例",
+              "40%",
+              "45%"
+            ],
+            "cellsEn": [
+              "Urban population as percentage of total",
+              "40%",
+              "45%"
+            ]
+          },
+          {
+            "cellsZh": [
+              "鄉郊人口（百萬）",
+              "—",
+              "16.5"
+            ],
+            "cellsEn": [
+              "Rural population (million)",
+              "—",
+              "16.5"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "figureSpecId": "G4-P1Q15-mc",
+      "kind": "photo-desc",
+      "titleZh": "圖 15",
+      "titleEn": "Figure 15",
+      "imageDescription": "【構圖】兩組純文字照片描述框，分中英文排版；不繪寫實照片。\n【數據】甲：農地 18 公頃，全年共投入 13,680 勞工小時。農戶收成包括供家庭食用的薯類 9 公噸（同類產品市價每公斤 0.8 元）及出售的切花 2.4 公噸（每公斤售價 4.5 元）。\n乙：農地 50 公頃，全年共投入 27,000 勞工小時。\n【標示】依 descZh / descEn 原文；不標答案。虛構數據。",
+      "descZh": "甲：農地 18 公頃，全年共投入 13,680 勞工小時。農戶收成包括供家庭食用的薯類 9 公噸（同類產品市價每公斤 0.8 元）及出售的切花 2.4 公噸（每公斤售價 4.5 元）。\n乙：農地 50 公頃，全年共投入 27,000 勞工小時。",
+      "descEn": "A: 18 ha of farmland and 13,680 labour hours over the year. The household harvests 9 tonnes of tubers for household use (market price of equivalent produce $0.8/kg) and sells 2.4 tonnes of cut flowers ($4.5/kg).\nB: 50 ha of farmland and 27,000 labour hours over the year."
+    },
+    {
+      "figureSpecId": "G4-P1Q17-mc",
+      "kind": "table",
+      "titleZh": "圖 17",
+      "titleEn": "Figure 17",
+      "imageDescription": "【構圖】三欄雙語資料表，依 tableData 排版。\n【數據】輪伐周期（年） / 9 / 30；每周期木材產出（m³/ha） / 81 / 240；首次採伐後即時林冠覆蓋 (%) / 52 / 20；調查時距首次採伐的年數 / 4 / 22；調查時林冠覆蓋 (%) / 76 / 82；未採伐參照林地的林冠覆蓋 (%) / 92 / 92。\n【標示】指標 / 甲（選擇性伐林） / 乙（人工林）；Indicator / A (selective logging) / B (plantation forestry)；虛構數據，不標計算結果。",
+      "tableData": {
+        "columnsZh": [
+          "指標",
+          "甲（選擇性伐林）",
+          "乙（人工林）"
+        ],
+        "columnsEn": [
+          "Indicator",
+          "A (selective logging)",
+          "B (plantation forestry)"
+        ],
+        "rows": [
+          {
+            "cellsZh": [
+              "輪伐周期（年）",
+              "9",
+              "30"
+            ],
+            "cellsEn": [
+              "Harvest rotation (years)",
+              "9",
+              "30"
+            ]
+          },
+          {
+            "cellsZh": [
+              "每周期木材產出（m³/ha）",
+              "81",
+              "240"
+            ],
+            "cellsEn": [
+              "Timber output per rotation (m³/ha)",
+              "81",
+              "240"
+            ]
+          },
+          {
+            "cellsZh": [
+              "首次採伐後即時林冠覆蓋 (%)",
+              "52",
+              "20"
+            ],
+            "cellsEn": [
+              "Canopy cover immediately after first harvest (%)",
+              "52",
+              "20"
+            ]
+          },
+          {
+            "cellsZh": [
+              "調查時距首次採伐的年數",
+              "4",
+              "22"
+            ],
+            "cellsEn": [
+              "Years elapsed since first harvest at survey",
+              "4",
+              "22"
+            ]
+          },
+          {
+            "cellsZh": [
+              "調查時林冠覆蓋 (%)",
+              "76",
+              "82"
+            ],
+            "cellsEn": [
+              "Canopy cover at survey (%)",
+              "76",
+              "82"
+            ]
+          },
+          {
+            "cellsZh": [
+              "未採伐參照林地的林冠覆蓋 (%)",
+              "92",
+              "92"
+            ],
+            "cellsEn": [
+              "Canopy cover of unharvested reference stand (%)",
+              "92",
+              "92"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "figureSpecId": "G4-P1Q20-mc",
+      "kind": "graph",
+      "titleZh": "圖 20",
+      "titleEn": "Figure 20",
+      "imageDescription": "【構圖】上下三幅共用年份軸的折線圖，各幅獨立垂直軸；上：區域氣溫距平 (°C)，中：相對當地地面的平均海平面距平 (mm)，下：地面累積下沉量 (mm，下沉為正)。垂直軸數值向上遞增；不繪固定高度基準海平面曲線。【數據】年份 2009,2013,2017,2021,2025；氣溫 0.2,0.7,0.4,0.9,1.0；相對海平面 8,24,43,57,75；累積下沉 2,12,21,41,46；同一假設基準期 1991–2000。【標示】年份 Year、區域氣溫距平 Regional temperature anomaly、相對海平面距平 Relative sea-level anomaly、累積下沉量 Cumulative land subsidence；虛構數據，只供練習。"
+    }
+  ],
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "B",
+      "topicCode": "FW",
+      "crossTopics": [
+        "CT"
+      ],
+      "marks": 18,
+      "stemZh": "一組同學計劃在香港某虛構城市海濱進行實地考察，探討康樂活動與海灘人造垃圾的空間分佈。考察假設：距離海濱長廊入口越遠，每 10 m² 的人造垃圾件數越少。圖 1a 為考察地點略圖。\n考察日程：某星期日 08:30–10:00。上灘及中灘在整段考察時間均可安全進入；下灘因早段退潮，09:05–10:05 才可安全進入。兩小組可同時工作，每組每個樣方需 8 分鐘（已包括往下一點的時間），更換地帶另需 4 分鐘。擬在一次考察中蒐集 12 個樣方，每個地帶取樣。圖 1b 為小組其後蒐集的數據。（資料來源：虛構數據，只供練習）",
+      "stemEn": "A group of students plans fieldwork on a fictional urban shore in Hong Kong to investigate recreation and the spatial distribution of human-made litter. Hypothesis: the farther from the promenade entrance, the fewer litter items per 10 m². Figure 1a is a sketch map of the sites.\nSchedule: a Sunday, 08:30–10:00. The upper and middle shores are safely accessible throughout the fieldwork; the lower shore becomes safely accessible from 09:05 to 10:05 as the tide recedes. Two teams can work concurrently. Each quadrat requires 8 minutes per team (including travel to the next point); changing shore zones takes an additional 4 minutes. The group aims to collect 12 quadrats in one visit, sampling every shore zone. Figure 1b shows the data subsequently collected. (Source: fictional data for practice only)",
+      "figures": [
+        {
+          "id": "F1a",
+          "kind": "sketchmap",
+          "titleZh": "圖 1a：某城市海濱的考察地點（虛構）",
+          "titleEn": "Figure 1a: Fieldwork sites on an urban shore (fictional)",
+          "figureSpecId": "G4-P1Q1-a",
+          "imageDescription": "【構圖】海濱長廊沿東西向海岸，海在南；西端入口距離 0 m；上灘 U、中灘 M、下灘 L 為三條平行於岸線的 5 m 闊地帶。每帶有 6 個候選位置，沿入口距離分別 20、60、100、140、180、220 m；以 U1–U6、M1–M6、L1–L6 表示；西東兩個距離區間各三個點（1–3；4–6）。各點有 10 m² 樣方，互不重疊。由 U 往 L 有安全通道；下灘漲潮後被水淹沒。【數據】位置及距離如上；圖按比例，距離軸可直接核對，地帶闊度可用局部放大插圖呈現。【標示】入口 Entrance、長廊 Promenade、上灘 Upper shore、中灘 Middle shore、下灘 Lower shore、海 Sea、北箭嘴、比例尺及全部 18 個候選點；不標抽樣答案。"
+        },
+        {
+          "id": "F1b",
+          "kind": "graph",
+          "titleZh": "圖 1b：入口距離與人造垃圾數量的散佈圖",
+          "titleEn": "Figure 1b: Scatter diagram of distance from entrance and litter counts",
+          "figureSpecId": "G4-P1Q1-b",
+          "imageDescription": "【構圖】散佈圖，x 軸距入口沿岸距離 (m)，0–240；y 軸每 10 m² 人造垃圾件數，0–30。每個點按海灘地帶用不同形狀表示，無擬合線。【數據】上灘 U：(20,22),(60,18),(140,11),(220,7)；中灘 M：(20,26),(100,20),(140,16),(180,12)；下灘 L：(60,27),(100,24),(180,19),(220,15)。【標示】上灘 Upper shore 圓形，中灘 Middle shore 三角，下灘 Lower shore 方形；距入口 Distance from entrance (m)；人造垃圾件數 Litter items per 10 m²；虛構數據，只供練習 / fictional data for practice only。"
+        }
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 4,
+          "questionTextZh": "評估上述考察日程在數據蒐集方面的一項優點及一項缺點。 (4 分)",
+          "questionTextEn": "Evaluate one merit and one demerit of the fieldwork schedule for data collection. (4 marks)",
+          "task": "evaluate",
+          "figureRefs": [
+            "G4-P1Q1-a"
+          ],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 4,
+          "questionTextZh": "參考圖 1a。在考察日可安全蒐集的時段內，設計並理據說明一個可行的抽樣方案，以蒐集各地帶共 12 個樣方的數據。 (4 分)",
+          "questionTextEn": "Refer to Figure 1a. Design and justify a feasible sampling plan for 12 quadrats across the shore zones within the safe data collection windows on the fieldwork day. (4 marks)",
+          "task": "justify",
+          "figureRefs": [
+            "G4-P1Q1-a"
+          ],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "c",
+          "marks": 4,
+          "questionTextZh": "參考圖 1b，回答下列問題。 (4 分)",
+          "questionTextEn": "Refer to Figure 1b and answer the following questions. (4 marks)",
+          "task": "describe",
+          "figureRefs": [
+            "G4-P1Q1-b"
+          ],
+          "drawTask": null,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "questionTextZh": "就考察假設作出結論。 (1 分)",
+              "questionTextEn": "Draw a conclusion about the hypothesis. (1 marks)",
+              "task": "conclude",
+              "figureRefs": [
+                "G4-P1Q1-b"
+              ],
+              "drawTask": null,
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 3,
+              "questionTextZh": "如只比較三個地帶距入口 120 m 以內的垃圾數量，計算各地帶的平均值，並說明一種適合展示三個平均值的圖表。 (3 分)",
+              "questionTextEn": "To compare litter counts within 120 m of the entrance, calculate the mean for each shore zone and state a suitable graph for displaying the three means. (3 marks)",
+              "task": "calc",
+              "figureRefs": [
+                "G4-P1Q1-b"
+              ],
+              "drawTask": null,
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "d",
+          "marks": 6,
+          "questionTextZh": "考察小組按圖 1b 的抽樣點蒐集數據。上灘在 08:30–09:00 量度；中灘在 09:00–09:30 量度；下灘在 09:30–10:00 量度。早上 08:45 有清潔工人清理上灘西段。各樣方只點算一次，三位同學對何謂一件垃圾的準則並不完全一致。評估上述考察結果的效度及信度，並提出改善建議。 (6 分)",
+          "questionTextEn": "The group collected data at the sampling points in Figure 1b. The upper shore was measured from 08:30 to 09:00, the middle shore from 09:00 to 09:30 and the lower shore from 09:30 to 10:00. At 08:45 cleaners cleared the western section of the upper shore. Each quadrat was counted once, and the three students used slightly different definitions of a litter item. Evaluate the validity and reliability of the results and suggest improvements. (6 marks)",
+          "task": "evaluate",
+          "figureRefs": [
+            "G4-P1Q1-a",
+            "G4-P1Q1-b"
+          ],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": false,
+      "isFieldwork": true,
+      "usesMap": false,
+      "isLocalContext": true,
+      "difficultyGrade": 3.75,
+      "difficultyScore": 3.75,
+      "_verify": {
+        "reference": "2023 P1 B Q1",
+        "skeleton": "evaluate time window → choose balanced zone-by-distance strata under team capacity → compare within-stratum means → separate cleaning confounding from observer repeatability and match remedies",
+        "skeleton-differs": "2023 woodland light/undergrowth, interior vs edge and noon schedule (blueprint summary) → shore-zone × access-distance sampling with a tide gate, within-distance comparison and observer/cleaning confounding",
+        "motif": "discrete feasibility (zone access windows) + competing constraints (balanced zone-distance coverage within team time)",
+        "setting": "fictional Hong Kong urban shore, 18 candidates, 12 quadrats, 3 zones, 2 distance strata, 2 teams, 8 min/quadrat and 4 min changes",
+        "difficultyRationale": "(a) one contextual merit/demerit, moderate. (b) two-dimensional stratification and feasible allocation under a tide constraint; genuine bottleneck. (ci) visually negative trend, direct. (cii) filter scatter by distance and average within zones; graph selection is direct. (d) differentiate systematic bias and observer variation and pair improvements, supported by explicit flaws.",
+        "predictedPctByLeaf": {
+          "a": {
+            "pct": 57,
+            "rationale": "Merit and demerit need to be linked to access and comparability."
+          },
+          "b": {
+            "pct": 39,
+            "rationale": "Candidates must cover zones and distances and demonstrate team-time feasibility."
+          },
+          "ci": {
+            "pct": 78,
+            "rationale": "Negative within-zone trends are visually consistent."
+          },
+          "cii": {
+            "pct": 59,
+            "rationale": "Read two relevant points per zone, average and choose a categorical display."
+          },
+          "d": {
+            "pct": 48,
+            "rationale": "Cleaning, tide and inconsistent counts affect different quality dimensions; improvements need causal linkage."
+          }
+        }
+      }
+    },
+    {
+      "questionNumber": 2,
+      "section": "C",
+      "topicCode": "CT",
+      "crossTopics": [
+        "MAP"
+      ],
+      "marks": 18,
+      "stemZh": "礫穗灣為虛構城市。現擬更新舊宿舍所在的住宅地段。參考地圖摘錄及圖 2b–2d。（資料來源：虛構數據，只供練習）",
+      "stemEn": "Grainshingle Bay is a fictional urban area. Renewal of the residential site containing the old dormitory is proposed. Refer to the map extract and Figures 2b–2d. (Source: fictional data, for practice only)",
+      "figures": [
+        {
+          "id": "F2a",
+          "kind": "map",
+          "titleZh": "圖 2a：礫穗灣地圖摘錄",
+          "titleEn": "Figure 2a: Grainshingle Bay map extract",
+          "figureSpecId": "G4-MAP",
+          "imageDescription": "【構圖】北向上，東行線 73–78、北行線 24–28，每格 1 km，海在東行 77.8 以東；按 mapSpec 的座標繪製。比例尺 1:20 000，1 km 比例尺條等於一格。【數據】terrain 頂點及 triangles 定義線性地表，按每 20 m 等高線繪圖，100 m 加粗；沿 U–M–V 三點連線有指定高程。所有 points、areas、roads、streams、buildings 依座標繪圖，區域不重疊；海不繪等高線。【標示】中英地名、格網、北箭嘴、高程點、道路、小徑、土地利用區、設施符號及圖例；不標示任何作答結論。 建築物輪廓按 buildingFootprints 座標繪製，勿當作設施符號。"
+        },
+        {
+          "id": "F2b",
+          "kind": "sketchmap",
+          "titleZh": "圖 2b：兩個市區更新方案",
+          "titleEn": "Figure 2b: Two urban renewal proposals",
+          "figureSpecId": "G4-P1Q2-b",
+          "imageDescription": "【構圖】兩幅同尺度平面圖，北向上，範圍 E76.0–77.0、N26.2–27.8；現況道路與 G4-MAP 一致。兩圖標出社團用地、商業用地、住宅用地及主要道路；沿 E76.6 的主路和 N26.5、27.5 的次級道路照舊。方案甲：於 E76.0–76.6、N27.0–27.8 住宅地段重建，保留北端舊工人宿舍外牆；通往診療所的過路處在 (76.6,26.5)。方案乙：於同地段分期復修及加建，保留宿舍原有兩翼；新增過路處 (76.6,27.1)，過路後沿主路東側新增無障礙小徑向南至 N26.9，接社團用地。兩方案均保留其他地段。【數據】不將新過路處畫入原地形圖；不畫判斷。【標示】甲/乙 Plan A/B、舊宿舍 Old dormitory、診療所 Clinic (76.3,26.5)、圖書館 Library (77.2,26.5) 可於延伸小插圖標示、北箭嘴、比例尺。"
+        },
+        {
+          "id": "F2c",
+          "kind": "table",
+          "titleZh": "圖 2c：兩個方案的預計影響",
+          "titleEn": "Figure 2c: Projected effects of the two proposals",
+          "figureSpecId": "G4-P1Q2-c",
+          "imageDescription": "【構圖】原生表格。【數據】[[[\"可供原住戶負擔的單位\", \"126\", \"168\"], [\"Units affordable to existing households\", \"126\", \"168\"]], [[\"原住戶數目\", \"180\", \"180\"], [\"Existing households\", \"180\", \"180\"]], [[\"施工期間須暫遷的住戶\", \"180\", \"60\"], [\"Households requiring temporary relocation\", \"180\", \"60\"]], [[\"舊宿舍保存的原有樓面 (%)\", \"38\", \"76\"], [\"Original dormitory floor space retained (%)\", \"38\", \"76\"]], [[\"新增可供輪椅使用的單位\", \"54\", \"22\"], [\"Additional wheelchair-accessible units\", \"54\", \"22\"]], [[\"主要道路新增過路處\", \"0\", \"1\"], [\"Additional crossings on main road\", \"0\", \"1\"]]]【標示】按中英欄名顯示；（資料來源：虛構數據，只供練習）",
+          "tableData": {
+            "columnsZh": [
+              "項目",
+              "甲",
+              "乙"
+            ],
+            "columnsEn": [
+              "Item",
+              "A",
+              "B"
+            ],
+            "rows": [
+              {
+                "cellsZh": [
+                  "可供原住戶負擔的單位",
+                  "126",
+                  "168"
+                ],
+                "cellsEn": [
+                  "Units affordable to existing households",
+                  "126",
+                  "168"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "原住戶數目",
+                  "180",
+                  "180"
+                ],
+                "cellsEn": [
+                  "Existing households",
+                  "180",
+                  "180"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "施工期間須暫遷的住戶",
+                  "180",
+                  "60"
+                ],
+                "cellsEn": [
+                  "Households requiring temporary relocation",
+                  "180",
+                  "60"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "舊宿舍保存的原有樓面 (%)",
+                  "38",
+                  "76"
+                ],
+                "cellsEn": [
+                  "Original dormitory floor space retained (%)",
+                  "38",
+                  "76"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "新增可供輪椅使用的單位",
+                  "54",
+                  "22"
+                ],
+                "cellsEn": [
+                  "Additional wheelchair-accessible units",
+                  "54",
+                  "22"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "主要道路新增過路處",
+                  "0",
+                  "1"
+                ],
+                "cellsEn": [
+                  "Additional crossings on main road",
+                  "0",
+                  "1"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "F2d",
+          "kind": "photo-desc",
+          "titleZh": "圖 2d：舊宿舍與街道的照片描述",
+          "titleEn": "Figure 2d: Photo description of old dormitory and street",
+          "figureSpecId": "G4-P1Q2-d",
+          "imageDescription": "【構圖】文字描述框，不生成照片。【數據】兩翼宿舍仍有人居住，底層有狹窄梯級通往街道；主路兩側有欄杆，行人沿路走到有過路處的路口。【標示】Both wings of the dormitory remain occupied. Narrow steps lead from the ground floor to the street; railings flank the main road and pedestrians walk along it to a crossing.",
+          "descZh": "兩翼宿舍仍有人居住，底層有狹窄梯級通往街道；主路兩側有欄杆，行人沿路走到有過路處的路口。",
+          "descEn": "Both wings of the dormitory remain occupied. Narrow steps lead from the ground floor to the street; railings flank the main road and pedestrians walk along it to a crossing."
+        }
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 7,
+          "questionTextZh": "參考相關圖表，回答下列問題。 (7 分)",
+          "questionTextEn": "Refer to the relevant figures and answer the following questions. (7 marks)",
+          "task": "describe",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 3,
+              "questionTextZh": "參考地圖摘錄，描述格網方格 7626 及 7627 內商業、住宅用地與道路網絡的空間關係。 (3 分)",
+              "questionTextEn": "Refer to the map extract. Describe the spatial relationship between commercial and residential land uses and the road network in grid squares 7626 and 7627. (3 marks)",
+              "task": "describe",
+              "figureRefs": [
+                "G4-MAP"
+              ],
+              "drawTask": null,
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 4,
+              "questionTextZh": "參考地圖摘錄及圖 2d，解釋這兩個方格的土地利用形態及道路網絡如何影響行動不便居民使用社團設施。 (4 分)",
+              "questionTextEn": "With reference to the map extract and Figure 2d, explain how the land-use pattern and road network in these squares affect access to institutional facilities for residents with limited mobility. (4 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G4-MAP",
+                "G4-P1Q2-d"
+              ],
+              "drawTask": null,
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 7,
+          "questionTextZh": "參考相關圖表，回答下列問題。 (7 分)",
+          "questionTextEn": "Refer to the relevant figures and answer the following questions. (7 marks)",
+          "task": "describe",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 4,
+              "questionTextZh": "參考圖 2b 及 2c，若市區更新計劃規定至少 85% 原住戶可負擔更新後的單位、至少 70% 舊宿舍原有樓面保留，以及至少 30 個新增可供輪椅使用的單位，解釋兩個方案能否符合規定。 (4 分)",
+              "questionTextEn": "With reference to Figures 2b and 2c, explain whether the two proposals meet the requirements of affordable post-renewal units for at least 85% of existing households, retention of at least 70% of original dormitory floor space, and at least 30 additional wheelchair-accessible units. (4 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G4-P1Q2-b",
+                "G4-P1Q2-c"
+              ],
+              "drawTask": null,
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 3,
+              "questionTextZh": "參考圖 2b，解釋方案乙新增過路處對居民前往社團用地的影響，以及一項可能的運輸問題。 (3 分)",
+              "questionTextEn": "Refer to Figure 2b. Explain how the additional crossing in Proposal B may affect residents travelling to institutional land and one possible transport problem. (3 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G4-P1Q2-b"
+              ],
+              "drawTask": null,
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "marks": 4,
+          "questionTextZh": "試討論在礫穗灣舊宿舍地段，如不放寬上述規定，採用經修改的方案乙是否較採用經修改的方案甲更能促進社會的可持續性。 (4 分)",
+          "questionTextEn": "Discuss whether, without relaxing the stated requirements, adopting a modified Proposal B rather than a modified Proposal A would better promote social sustainability at the old dormitory site in Grainshingle Bay. (4 marks)",
+          "task": "discuss",
+          "figureRefs": [
+            "G4-P1Q2-b",
+            "G4-P1Q2-c",
+            "G4-P1Q2-d"
+          ],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": false,
+      "isFieldwork": false,
+      "usesMap": true,
+      "isLocalContext": true,
+      "difficultyGrade": 4.0,
+      "difficultyScore": 4.0,
+      "_verify": {
+        "reference": "2023 P1 B Q4",
+        "skeleton": "locate land-use/road discontinuities → infer mobility burden → test three simultaneous renewal thresholds → assess retrofit-induced cross-constraint losses",
+        "skeleton-differs": "2023 CBD/bypass/harbourfront plan → use existing road crossing discontinuity and simultaneous affordability/heritage/accessibility thresholds, then compare redesigns rather than endorse a given plan",
+        "motif": "competing constraints (access + housing + heritage)",
+        "setting": "Frozen Grainshingle Bay; renewal A/B; 180 households, affordability 126/168, retention 38/76%, accessible 54/22, relocation 180/60",
+        "difficultyRationale": "ai: Map spatial links require reading two squares and road orientation; standard description.; aii: Cross-map evidence and physical accessibility mechanism; no quantitative bottleneck.; bi: Must convert household threshold and distinguish separate feasible dimensions; some marks direct.; bii: Network change and adverse congestion mechanism; familiar but site-specific.; c: Redesign requires conditional feasibility across interdependent constraints, not a majority vote.",
+        "difficultyByLeaf": {
+          "ai": {
+            "marks": 3,
+            "designPoints": 10.5,
+            "rationale": "Map spatial links require reading two squares and road orientation; standard description.",
+            "rating": 3.5,
+            "points": 10.5
+          },
+          "aii": {
+            "marks": 4,
+            "designPoints": 16,
+            "rationale": "Cross-map evidence and physical accessibility mechanism; no quantitative bottleneck.",
+            "rating": 3.75,
+            "points": 15.0
+          },
+          "bi": {
+            "marks": 4,
+            "designPoints": 16,
+            "rationale": "Must convert household threshold and distinguish separate feasible dimensions; some marks direct.",
+            "rating": 4.25,
+            "points": 17.0
+          },
+          "bii": {
+            "marks": 3,
+            "designPoints": 11.5,
+            "rationale": "Network change and adverse congestion mechanism; familiar but site-specific.",
+            "rating": 3.75,
+            "points": 11.25
+          },
+          "c": {
+            "marks": 4,
+            "designPoints": 18,
+            "rationale": "Redesign requires conditional feasibility across interdependent constraints, not a majority vote.",
+            "rating": 4.5,
+            "points": 18.0
+          }
+        },
+        "predictedPctByLeaf": {
+          "ai": {
+            "pct": 67,
+            "rationale": "Three independent visible relations allow partial credit."
+          },
+          "aii": {
+            "pct": 57,
+            "rationale": "Candidates may cite proximity but miss route discontinuity."
+          },
+          "bi": {
+            "pct": 48,
+            "rationale": "One or two thresholds readily identified; full feasibility less likely."
+          },
+          "bii": {
+            "pct": 63,
+            "rationale": "Access benefit more readily explained than adverse traffic effect."
+          },
+          "c": {
+            "pct": 36,
+            "rationale": "Judgement plus both redesign trade-offs likely separates full-credit answers."
+          }
+        }
+      }
+    },
+    {
+      "questionNumber": 3,
+      "section": "C",
+      "topicCode": "FA",
+      "crossTopics": [],
+      "marks": 18,
+      "stemZh": "圖 3a 顯示某虛構島國的糧食短缺風險。各區人口以購買糧食及本地收成作為主要糧食來源。圖 3b–3d 顯示相關資料。（資料來源：虛構數據，只供練習）",
+      "stemEn": "Figure 3a shows food shortage risk in a fictional island country. Residents rely primarily on purchases and local harvests. Figures 3b–3d provide related information. (Source: fictional data, for practice only)",
+      "figures": [
+        {
+          "id": "F3a",
+          "kind": "sketchmap",
+          "titleZh": "圖 3a：某虛構島國的糧食短缺風險",
+          "titleEn": "Figure 3a: Food shortage risk in a fictional island country",
+          "figureSpecId": "G4-P1Q3-a",
+          "imageDescription": "【構圖】北向上，長方形島國分四區：西北 A、東北 B、西南 C、東南 D；中央山脊南北向，A、C 位於西坡，B、D 位於東坡；港口在 D 南岸，主公路由港口向北經 B，再跨山脊通 A，另由 A 南下 C；河流由山脊流向 C 西岸及 D 東岸。【數據】A 中風險、B 低風險、C 高風險、D 低風險。A–C 路線跨 C 河，唯一橋樑標 J。【標示】各區字母、風險圖例、山脊、河流、港口、道路、橋 J、北箭嘴；不標因果。"
+        },
+        {
+          "id": "F3b",
+          "kind": "table",
+          "titleZh": "圖 3b：收割季的降雨、糧食及社經資料",
+          "titleEn": "Figure 3b: Rainfall, food and socio-economic data during the harvest season",
+          "figureSpecId": "G4-P1Q3-b",
+          "imageDescription": "【構圖】原生表格。【數據】[[[\"收割季雨量（mm）\", \"410\", \"290\", \"690\", \"530\"], [\"Harvest-season rainfall (mm)\", \"410\", \"290\", \"690\", \"530\"]], [[\"收割季正常雨量（mm）\", \"400\", \"300\", \"420\", \"520\"], [\"Normal harvest-season rainfall (mm)\", \"400\", \"300\", \"420\", \"520\"]], [[\"被水淹的耕地 (%)\", \"8\", \"3\", \"46\", \"12\"], [\"Cultivated land inundated (%)\", \"8\", \"3\", \"46\", \"12\"]], [[\"人均收割糧食（kg）\", \"86\", \"64\", \"45\", \"57\"], [\"Food harvested per person (kg)\", \"86\", \"64\", \"45\", \"57\"]], [[\"人均可購買的外來糧食（kg）\", \"24\", \"72\", \"8\", \"91\"], [\"Imported food available for purchase per person (kg)\", \"24\", \"72\", \"8\", \"91\"]], [[\"家庭收入用於購買糧食的比例 (%)\", \"46\", \"25\", \"73\", \"29\"], [\"Household income spent on food (%)\", \"46\", \"25\", \"73\", \"29\"]], [[\"陸路與港口中斷日數\", \"5\", \"0\", \"19\", \"0\"], [\"Days of road disconnection from port\", \"5\", \"0\", \"19\", \"0\"]]]【標示】按中英欄名顯示；（資料來源：虛構數據，只供練習）",
+          "tableData": {
+            "columnsZh": [
+              "項目",
+              "A",
+              "B",
+              "C",
+              "D"
+            ],
+            "columnsEn": [
+              "Item",
+              "A",
+              "B",
+              "C",
+              "D"
+            ],
+            "rows": [
+              {
+                "cellsZh": [
+                  "收割季雨量（mm）",
+                  "410",
+                  "290",
+                  "690",
+                  "530"
+                ],
+                "cellsEn": [
+                  "Harvest-season rainfall (mm)",
+                  "410",
+                  "290",
+                  "690",
+                  "530"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "收割季正常雨量（mm）",
+                  "400",
+                  "300",
+                  "420",
+                  "520"
+                ],
+                "cellsEn": [
+                  "Normal harvest-season rainfall (mm)",
+                  "400",
+                  "300",
+                  "420",
+                  "520"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "被水淹的耕地 (%)",
+                  "8",
+                  "3",
+                  "46",
+                  "12"
+                ],
+                "cellsEn": [
+                  "Cultivated land inundated (%)",
+                  "8",
+                  "3",
+                  "46",
+                  "12"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "人均收割糧食（kg）",
+                  "86",
+                  "64",
+                  "45",
+                  "57"
+                ],
+                "cellsEn": [
+                  "Food harvested per person (kg)",
+                  "86",
+                  "64",
+                  "45",
+                  "57"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "人均可購買的外來糧食（kg）",
+                  "24",
+                  "72",
+                  "8",
+                  "91"
+                ],
+                "cellsEn": [
+                  "Imported food available for purchase per person (kg)",
+                  "24",
+                  "72",
+                  "8",
+                  "91"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "家庭收入用於購買糧食的比例 (%)",
+                  "46",
+                  "25",
+                  "73",
+                  "29"
+                ],
+                "cellsEn": [
+                  "Household income spent on food (%)",
+                  "46",
+                  "25",
+                  "73",
+                  "29"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "陸路與港口中斷日數",
+                  "5",
+                  "0",
+                  "19",
+                  "0"
+                ],
+                "cellsEn": [
+                  "Days of road disconnection from port",
+                  "5",
+                  "0",
+                  "19",
+                  "0"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "F3c",
+          "kind": "photo-desc",
+          "titleZh": "圖 3c：C 區收割季後的照片描述",
+          "titleEn": "Figure 3c: Photo description of District C after harvest",
+          "figureSpecId": "G4-P1Q3-c",
+          "imageDescription": "【構圖】文字描述框，不生成照片。【數據】一條河流兩岸有倒伏的穀物，收割機停在泥濘的農地邊；橋 J 的一段橋面被沖走，另一端有等候運糧的貨車。【標示】Flattened cereal crops lie on both banks. A harvester stands beside a muddy field; part of Bridge J has been washed away and food trucks are waiting at the other end.",
+          "descZh": "一條河流兩岸有倒伏的穀物，收割機停在泥濘的農地邊；橋 J 的一段橋面被沖走，另一端有等候運糧的貨車。",
+          "descEn": "Flattened cereal crops lie on both banks. A harvester stands beside a muddy field; part of Bridge J has been washed away and food trucks are waiting at the other end."
+        },
+        {
+          "id": "F3d",
+          "kind": "table",
+          "titleZh": "圖 3d：C 區兩個糧食支援方案（每年）",
+          "titleEn": "Figure 3d: Two food-support proposals for District C (per year)",
+          "figureSpecId": "G4-P1Q3-d",
+          "imageDescription": "【構圖】原生表格。【數據】[[[\"可儲糧量（噸）\", \"900\", \"不適用\"], [\"Grain storage capacity (tonnes)\", \"900\", \"Not applicable\"]], [[\"正常情況每日可經橋運入糧食（噸）\", \"45\", \"45\"], [\"Daily food deliveries via bridge in normal conditions (tonnes)\", \"45\", \"45\"]], [[\"大洪水期間預計橋樑中斷日數\", \"19\", \"4\"], [\"Expected bridge closure during major floods (days)\", \"19\", \"4\"]], [[\"區內每日需外來糧食（噸）\", \"40\", \"40\"], [\"Daily external food requirement (tonnes)\", \"40\", \"40\"]], [[\"年度運作及維修開支（百萬元）\", \"2.1\", \"1.5\"], [\"Annual operation and maintenance cost (million dollars)\", \"2.1\", \"1.5\"]], [[\"可使用的年度經費（百萬元）\", \"2.4\", \"2.4\"], [\"Available annual funding (million dollars)\", \"2.4\", \"2.4\"]]]【標示】按中英欄名顯示；（資料來源：虛構數據，只供練習）",
+          "tableData": {
+            "columnsZh": [
+              "項目",
+              "方案 P：高架貯糧庫",
+              "方案 Q：抬高橋面及加固橋墩"
+            ],
+            "columnsEn": [
+              "Item",
+              "P: elevated grain store",
+              "Q: raised bridge deck and strengthened piers"
+            ],
+            "rows": [
+              {
+                "cellsZh": [
+                  "可儲糧量（噸）",
+                  "900",
+                  "不適用"
+                ],
+                "cellsEn": [
+                  "Grain storage capacity (tonnes)",
+                  "900",
+                  "Not applicable"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "正常情況每日可經橋運入糧食（噸）",
+                  "45",
+                  "45"
+                ],
+                "cellsEn": [
+                  "Daily food deliveries via bridge in normal conditions (tonnes)",
+                  "45",
+                  "45"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "大洪水期間預計橋樑中斷日數",
+                  "19",
+                  "4"
+                ],
+                "cellsEn": [
+                  "Expected bridge closure during major floods (days)",
+                  "19",
+                  "4"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "區內每日需外來糧食（噸）",
+                  "40",
+                  "40"
+                ],
+                "cellsEn": [
+                  "Daily external food requirement (tonnes)",
+                  "40",
+                  "40"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "年度運作及維修開支（百萬元）",
+                  "2.1",
+                  "1.5"
+                ],
+                "cellsEn": [
+                  "Annual operation and maintenance cost (million dollars)",
+                  "2.1",
+                  "1.5"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "可使用的年度經費（百萬元）",
+                  "2.4",
+                  "2.4"
+                ],
+                "cellsEn": [
+                  "Available annual funding (million dollars)",
+                  "2.4",
+                  "2.4"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 8,
+          "questionTextZh": "參考相關圖表，回答下列問題。 (8 分)",
+          "questionTextEn": "Refer to the relevant figures and answer the following questions. (8 marks)",
+          "task": "describe",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 3,
+              "questionTextZh": "參考圖 3a，描述糧食短缺風險的分佈形態。 (3 分)",
+              "questionTextEn": "Refer to Figure 3a. Describe the distribution pattern of food shortage risk. (3 marks)",
+              "task": "describe",
+              "figureRefs": [
+                "G4-P1Q3-a"
+              ],
+              "drawTask": null,
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 5,
+              "questionTextZh": "參考圖 3a–3c，解釋為何 C 區的糧食短缺風險高於 B 區，而 D 區在收割季雨量較多的情況下仍屬低風險。 (5 分)",
+              "questionTextEn": "With reference to Figures 3a–3c, account for the higher food shortage risk in C than in B and the low risk in D despite its higher harvest-season rainfall. (5 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G4-P1Q3-a",
+                "G4-P1Q3-b",
+                "G4-P1Q3-c"
+              ],
+              "drawTask": null,
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 6,
+          "questionTextZh": "參考相關圖表，回答下列問題。 (6 分)",
+          "questionTextEn": "Refer to the relevant figures and answer the following questions. (6 marks)",
+          "task": "describe",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 3,
+              "questionTextZh": "參考圖 3c，解釋在橋 J 尚未修復時，以小型船隻提供糧食援助對 C 區糧食短缺的短期作用及限制。 (3 分)",
+              "questionTextEn": "Refer to Figure 3c. Explain the short-term effect and limitation of food aid delivered by small boats before Bridge J is repaired. (3 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G4-P1Q3-c"
+              ],
+              "drawTask": null,
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 3,
+              "questionTextZh": "解釋在 C 區採用抬高的貯糧庫及在洪水過後迅速補充存糧，如何影響長遠的糧食供應。 (3 分)",
+              "questionTextEn": "Explain how an elevated grain store and rapid replenishment after floods may affect long-term food supply in C. (3 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G4-P1Q3-d"
+              ],
+              "drawTask": null,
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "marks": 4,
+          "questionTextZh": "參考圖 3d，試討論在 C 區的年度經費不變、一次大洪水可能令區外糧食運輸中斷的情況下，方案 Q 是否比方案 P 更能減低糧食短缺風險。 (4 分)",
+          "questionTextEn": "With reference to Figure 3d, discuss whether Proposal Q would reduce food shortage risk more effectively than Proposal P in District C, given unchanged annual funding and possible disruption of external food deliveries during a major flood. (4 marks)",
+          "task": "discuss",
+          "figureRefs": [
+            "G4-P1Q3-d"
+          ],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": false,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": false,
+      "difficultyGrade": 4.0,
+      "difficultyScore": 4.0,
+      "_verify": {
+        "reference": "2023 P1 B Q5",
+        "skeleton": "recover rainfall anomalies and food access from discordant risk/harvest rankings → trace disrupted transport → compare time-buffer and connectivity under repeated disruption",
+        "skeleton-differs": "2023 Sahel climate/one-off food aid/stone lines → anomalous harvest-season flooding plus port-access loss, then compare stock depletion and restoration time instead of soil conservation",
+        "motif": "inverse (recover causes from climate + statistics)",
+        "setting": "Fictional island districts A–D; flood anomaly 270 mm, port disconnect 19 days, store 900 t, demand 40 t/day, bridge 4-day closure",
+        "difficultyRationale": "ai: Four zones, simple map but risk position relative to port adds contextual detail.; aii: Must explain discordant rainfall and risk through anomalies, inundation, access and affordability across three districts.; bi: Aid logistics and limitations are familiar, but bridge-specific linkage required.; bii: Requires intertemporal stock-transfer mechanism and replenishment limitation.; c: Competing time horizons, reserve depletion and refill rate require synthesis rather than simple cost comparison.",
+        "difficultyByLeaf": {
+          "ai": {
+            "marks": 3,
+            "designPoints": 10.5,
+            "rationale": "Four zones, simple map but risk position relative to port adds contextual detail.",
+            "rating": 3.25,
+            "points": 9.75
+          },
+          "aii": {
+            "marks": 5,
+            "designPoints": 21,
+            "rationale": "Must explain discordant rainfall and risk through anomalies, inundation, access and affordability across three districts.",
+            "rating": 4.5,
+            "points": 22.5
+          },
+          "bi": {
+            "marks": 3,
+            "designPoints": 11.5,
+            "rationale": "Aid logistics and limitations are familiar, but bridge-specific linkage required.",
+            "rating": 3.5,
+            "points": 10.5
+          },
+          "bii": {
+            "marks": 3,
+            "designPoints": 11,
+            "rationale": "Requires intertemporal stock-transfer mechanism and replenishment limitation.",
+            "rating": 3.75,
+            "points": 11.25
+          },
+          "c": {
+            "marks": 4,
+            "designPoints": 18,
+            "rationale": "Competing time horizons, reserve depletion and refill rate require synthesis rather than simple cost comparison.",
+            "rating": 4.5,
+            "points": 18.0
+          }
+        },
+        "predictedPctByLeaf": {
+          "ai": {
+            "pct": 72,
+            "rationale": "Risk shading is accessible even with limited content knowledge."
+          },
+          "aii": {
+            "pct": 41,
+            "rationale": "Candidates may explain flooding but miss normal-rainfall contrast or access."
+          },
+          "bi": {
+            "pct": 65,
+            "rationale": "Boat bypass is visible; capacity reasoning less frequent."
+          },
+          "bii": {
+            "pct": 58,
+            "rationale": "Basic flood protection likely; timing and stock rotation less certain."
+          },
+          "c": {
+            "pct": 35,
+            "rationale": "Full marks require a conditional rather than unconditional choice."
+          }
+        }
+      }
+    },
+    {
+      "questionNumber": 4,
+      "section": "C",
+      "topicCode": "OR",
+      "crossTopics": [],
+      "marks": 18,
+      "stemZh": "圖 4a 顯示某虛構島弧地區的板塊及地震分佈。圖 4b 和 4c 顯示火山 W 附近地區的一次爆發。（資料來源：虛構數據，只供練習）",
+      "stemEn": "Figure 4a shows plates and earthquake distribution in a fictional island-arc region. Figures 4b and 4c show an eruption near Volcano W. (Source: fictional data, for practice only)",
+      "figures": [
+        {
+          "id": "F4a",
+          "kind": "sketchmap",
+          "titleZh": "圖 4a：某虛構島弧地區的板塊及地震分佈",
+          "titleEn": "Figure 4a: Plates and earthquake distribution in a fictional island-arc region",
+          "figureSpecId": "G4-P1Q4-a",
+          "imageDescription": "【構圖】北向上；平面座標以 km 表示，東西軸 −100 至 300，南北軸 −100 至 100。板塊 X 位於西面，板塊 Y 位於東面；地貌 K 是沿 x=0 的南北向狹長深海槽，海底深度等值線由兩側 3000 m 向 K 的 7600 m 加深。島弧沿 x=150，火山 W 位於 (150,0)。在 y=0 橫線上地震位置及深度為 x=−40:12 km、20:35 km、80:92 km、140:158 km、200:230 km。X–Y 橫切線沿 y=0，兩端分別標 X、Y；不畫板塊箭嘴或俯衝剖面。【數據】如上。【標示】深度圖例、海槽 K、火山 W、地震深度、橫切線、北箭嘴及 100 km 比例尺；不寫地貌名稱答案。"
+        },
+        {
+          "id": "F4b",
+          "kind": "sketchmap",
+          "titleZh": "圖 4b：火山 W 附近地貌及聚落",
+          "titleEn": "Figure 4b: Landforms and settlements near Volcano W",
+          "figureSpecId": "G4-P1Q4-b",
+          "imageDescription": "【構圖】局部平面圖，以 W 為 (0,0)，km；北向上。河谷由 W 沿東南方向經聚落 S (6,−8) 到 T (12,−16)，再出海；聚落 U (−8,6) 在西北高地，V (8,6) 在東北高地。沿河谷有道路，跨河橋 H (9,−12)；另一高地道路連 U 至 V，避難中心在 (−14,10) 與 (14,10)。以等距圓標半徑 10 km、15 km（非建議範圍）；標北箭嘴、公里尺。爆發時地表風從西南吹向東北，用箭嘴標示；山脊在河谷兩側。 【數據】S/U/V 距 W 均 10 km；T 距 W 20 km；H 15 km。 【標示】火山 W、S/T/U/V、橋 H、避難中心、河谷及風向，無危險區答案。"
+        },
+        {
+          "id": "F4c",
+          "kind": "table",
+          "titleZh": "圖 4c：一次火山爆發的紀錄",
+          "titleEn": "Figure 4c: Record of a volcanic eruption",
+          "figureSpecId": "G4-P1Q4-c",
+          "imageDescription": "【構圖】原生表格。【數據】[[[\"5 月 12 日 06:00\", \"發出警報；S、T 開始疏散\"], [\"12 May 06:00\", \"Warning issued; evacuation starts in S and T\"]], [[\"5 月 12 日 12:00\", \"S 居民 94%、T 居民 89% 已疏散；高地中心仍有空位\"], [\"12 May 12:00\", \"94% of S and 89% of T evacuated; spare capacity remains at upland shelters\"]], [[\"5 月 12 日 14:00\", \"爆發；火山灰向東北擴散\"], [\"12 May 14:00\", \"Eruption; ash spreads north-east\"]], [[\"5 月 12 日 16:00\", \"火山泥流沿河谷到達 T；橋 H 受損\"], [\"12 May 16:00\", \"Volcanic mudflow reaches T along valley; Bridge H damaged\"]], [[\"5 月 13 日\", \"V 農作物被火山灰覆蓋；S、T 供水中斷\"], [\"13 May\", \"Crops in V covered by ash; water supply interrupted in S and T\"]], [[\"災後統計\", \"4 人死亡；S、T 共 180 戶需暫住避難中心\"], [\"Post-event record\", \"4 deaths; 180 households from S and T require temporary shelter\"]]]【標示】按中英欄名顯示；（資料來源：虛構數據，只供練習）",
+          "tableData": {
+            "columnsZh": [
+              "時間／項目",
+              "資料"
+            ],
+            "columnsEn": [
+              "Time / item",
+              "Record"
+            ],
+            "rows": [
+              {
+                "cellsZh": [
+                  "5 月 12 日 06:00",
+                  "發出警報；S、T 開始疏散"
+                ],
+                "cellsEn": [
+                  "12 May 06:00",
+                  "Warning issued; evacuation starts in S and T"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "5 月 12 日 12:00",
+                  "S 居民 94%、T 居民 89% 已疏散；高地中心仍有空位"
+                ],
+                "cellsEn": [
+                  "12 May 12:00",
+                  "94% of S and 89% of T evacuated; spare capacity remains at upland shelters"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "5 月 12 日 14:00",
+                  "爆發；火山灰向東北擴散"
+                ],
+                "cellsEn": [
+                  "12 May 14:00",
+                  "Eruption; ash spreads north-east"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "5 月 12 日 16:00",
+                  "火山泥流沿河谷到達 T；橋 H 受損"
+                ],
+                "cellsEn": [
+                  "12 May 16:00",
+                  "Volcanic mudflow reaches T along valley; Bridge H damaged"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "5 月 13 日",
+                  "V 農作物被火山灰覆蓋；S、T 供水中斷"
+                ],
+                "cellsEn": [
+                  "13 May",
+                  "Crops in V covered by ash; water supply interrupted in S and T"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "災後統計",
+                  "4 人死亡；S、T 共 180 戶需暫住避難中心"
+                ],
+                "cellsEn": [
+                  "Post-event record",
+                  "4 deaths; 180 households from S and T require temporary shelter"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "F4aii-blank",
+          "kind": "cross-section",
+          "titleZh": "圖 4aii：X–Y 橫切面底圖",
+          "titleEn": "Figure 4aii: Blank cross-section along X–Y",
+          "figureSpecId": "G4-P1Q4-aii-blank",
+          "imageDescription": "【構圖】橫軸 −100 至 300 km；深度軸由 0 至 300 km，每 50 km 一格，向下增加；地表海槽 K x=0、島弧火山 W x=150。按圖 4a 將 x=−40/20/80/140/200 的震源深度 12/35/92/158/230 km 以小圓點畫出。其餘全留白；不連點、不畫板塊、岩漿、移動箭嘴或註釋。【數據】同圖 4a。【標示】X 西、Y 東、K、W、兩軸及尺度。"
+        }
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "questionTextZh": "參考相關圖表，回答下列問題。 (6 分)",
+          "questionTextEn": "Refer to the relevant figures and answer the following questions. (6 marks)",
+          "task": "describe",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "questionTextZh": "指出地貌 K 的名稱。 (1 分)",
+              "questionTextEn": "Identify landform K. (1 mark)",
+              "task": "identify",
+              "figureRefs": [
+                "G4-P1Q4-a"
+              ],
+              "drawTask": null,
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 5,
+              "questionTextZh": "參考圖 4a，在圖 4aii 的底圖上繪畫註釋圖，解釋地貌 K 及火山 W 的形成。 (5 分)",
+              "questionTextEn": "With reference to Figure 4a, draw an annotated diagram on the blank cross-section in Figure 4aii to explain the formation of landform K and Volcano W. (5 marks)",
+              "task": "annotate",
+              "figureRefs": [
+                "G4-P1Q4-a",
+                "G4-P1Q4-aii-blank"
+              ],
+              "drawTask": "annotate",
+              "subParts": [],
+              "blankFigureSpecId": "G4-P1Q4-aii-blank"
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 8,
+          "questionTextZh": "參考相關圖表，回答下列問題。 (8 分)",
+          "questionTextEn": "Refer to the relevant figures and answer the following questions. (8 marks)",
+          "task": "describe",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 4,
+              "questionTextZh": "參考圖 4b 及 4c，解釋這次火山爆發對當地不同地點的負面社會及經濟影響。 (4 分)",
+              "questionTextEn": "With reference to Figures 4b and 4c, explain adverse social and economic impacts of this eruption at different locations. (4 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G4-P1Q4-b",
+                "G4-P1Q4-c"
+              ],
+              "drawTask": null,
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 4,
+              "questionTextZh": "參考圖 4b 及 4c，解釋這次火山爆發的死亡人數較少的可能原因。 (4 分)",
+              "questionTextEn": "With reference to Figures 4b and 4c, explain possible reasons for the relatively low death toll in this eruption. (4 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G4-P1Q4-b",
+                "G4-P1Q4-c"
+              ],
+              "drawTask": null,
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "marks": 4,
+          "questionTextZh": "試討論在火山 W 附近下次爆發的風向可能改變、疏散道路有限的情況下，採用以火山為中心半徑 15 km 的劃一禁區是否適當。 (4 分)",
+          "questionTextEn": "Discuss whether a uniform exclusion zone of radius 15 km centred on Volcano W would be appropriate for a future eruption, given possible changes in wind direction and limited evacuation roads. (4 marks)",
+          "task": "discuss",
+          "figureRefs": [
+            "G4-P1Q4-b",
+            "G4-P1Q4-c"
+          ],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": false,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": false,
+      "difficultyGrade": 4.0,
+      "difficultyScore": 4.0,
+      "_verify": {
+        "reference": "2023 P1 B Q2",
+        "skeleton": "infer slab orientation from spatial focal-depth sequence → locate trench and melt source in a cross-section → link evacuation to network timing → compare radial with directional hazard zoning",
+        "skeleton-differs": "2023 Philippines/trench/lake volcano and 20 km zone → derive geometry from focus-depth pattern rather than supplied movement, then test valley and wind exposures outside a 15 km circle",
+        "motif": "sign/phase (subduction direction) + discrete feasibility (zone radius)",
+        "setting": "Fictional island arc; trench x=0, W x=150, five earthquake foci, S/U/V 10 km, T 20 km, H 15 km; warning 8h",
+        "difficultyRationale": "ai: Trench depth pattern familiar and labelled feature; direct recall.; aii: Must reconstruct correct dip direction and locate melt and trench relative to earthquake foci; several partial-credit routes.; bi: Requires matching distinct processes to sites; evidence is accessible.; bii: Combine warning, evacuation progress and bridge timing; familiar hazard mitigation.; c: Radial distance, valley exposure, uncertain wind and scarce route capacity interact.",
+        "difficultyByLeaf": {
+          "ai": {
+            "marks": 1,
+            "designPoints": 3.5,
+            "rationale": "Trench depth pattern familiar and labelled feature; direct recall.",
+            "rating": 3.25,
+            "points": 3.25
+          },
+          "aii": {
+            "marks": 5,
+            "designPoints": 21,
+            "rationale": "Must reconstruct correct dip direction and locate melt and trench relative to earthquake foci; several partial-credit routes.",
+            "rating": 4.25,
+            "points": 21.25
+          },
+          "bi": {
+            "marks": 4,
+            "designPoints": 15.5,
+            "rationale": "Requires matching distinct processes to sites; evidence is accessible.",
+            "rating": 3.75,
+            "points": 15.0
+          },
+          "bii": {
+            "marks": 4,
+            "designPoints": 14,
+            "rationale": "Combine warning, evacuation progress and bridge timing; familiar hazard mitigation.",
+            "rating": 3.75,
+            "points": 15.0
+          },
+          "c": {
+            "marks": 4,
+            "designPoints": 18,
+            "rationale": "Radial distance, valley exposure, uncertain wind and scarce route capacity interact.",
+            "rating": 4.5,
+            "points": 18.0
+          }
+        },
+        "predictedPctByLeaf": {
+          "ai": {
+            "pct": 76,
+            "rationale": "Most identify narrow deep feature."
+          },
+          "aii": {
+            "pct": 43,
+            "rationale": "Wrong dip or drawing placement likely reduces full marks."
+          },
+          "bi": {
+            "pct": 59,
+            "rationale": "One ash or valley chain often correct; two linked chains less certain."
+          },
+          "bii": {
+            "pct": 61,
+            "rationale": "Time sequence gives accessible evidence but needs causal link."
+          },
+          "c": {
+            "pct": 37,
+            "rationale": "Candidates relying on distance alone lose balanced judgement."
+          }
+        }
+      }
+    },
+    {
+      "questionNumber": 5,
+      "section": "C",
+      "topicCode": "IN",
+      "crossTopics": [],
+      "marks": 18,
+      "stemZh": "某虛構地區的光學感應器工業以 P 為舊生產中心。廠房近年採用自動精密切割和電腦檢測，並考慮遷往 Q。參考圖 5a–5c。（資料來源：虛構數據，只供練習）",
+      "stemEn": "Optical sensor manufacturing in a fictional region has P as its old production centre. The plant has recently adopted automated precision cutting and computerised inspection and is considering relocation to Q. Refer to Figures 5a–5c. (Source: fictional data, for practice only)",
+      "figures": [
+        {
+          "id": "F5a",
+          "kind": "sketchmap",
+          "titleZh": "圖 5a：某虛構地區的光學感應器工業區位",
+          "titleEn": "Figure 5a: Optical sensor industry locations in a fictional region",
+          "figureSpecId": "G4-P1Q5-a",
+          "imageDescription": "【構圖】北向上，坐標 km。舊工業中心 P (0,0) 位於河口北岸，貨運港 (−2,0)，玻璃供應廠 (−4,2)，技術學院 (1,3)，精密校準工場 (2,0)，變電站 (0,−1)；內陸中心 Q (30,12) 鄰近新公路交匯處 (29,12) 及住宅區 (31,13)，區域市場在 (44,12)。鐵路連港、P 及 Q，公路由 P 通 Q 和市場；河口南岸及海用淺藍。 【數據】P–Q 直線約32 km；Q 至市場約14 km。【標示】P/Q、貨運港、玻璃供應廠、技術學院、校準工場、變電站、區域市場、住宅區、北箭嘴及10 km比例尺；不標優劣。"
+        },
+        {
+          "id": "F5b",
+          "kind": "table",
+          "titleZh": "圖 5b：P 舊廠房兩種生產方式的每批資料",
+          "titleEn": "Figure 5b: Per-batch data for two production methods at the old plant P",
+          "figureSpecId": "G4-P1Q5-b",
+          "imageDescription": "【構圖】原生表格。【數據】[[[\"投入光學玻璃（kg）\", \"120\", \"84\"], [\"Optical glass input (kg)\", \"120\", \"84\"]], [[\"合格產品（件）\", \"800\", \"960\"], [\"Accepted products (units)\", \"800\", \"960\"]], [[\"用電量（kWh）\", \"360\", \"420\"], [\"Electricity use (kWh)\", \"360\", \"420\"]], [[\"一般操作工時\", \"80\", \"32\"], [\"General operator hours\", \"80\", \"32\"]], [[\"精密校準及軟件技術工時\", \"12\", \"28\"], [\"Precision calibration and software technician hours\", \"12\", \"28\"]], [[\"每批完成時間（小時）\", \"20\", \"12\"], [\"Completion time per batch (hours)\", \"20\", \"12\"]]]【標示】按中英欄名顯示；（資料來源：虛構數據，只供練習）",
+          "tableData": {
+            "columnsZh": [
+              "項目",
+              "舊方式",
+              "新方式"
+            ],
+            "columnsEn": [
+              "Item",
+              "Old method",
+              "New method"
+            ],
+            "rows": [
+              {
+                "cellsZh": [
+                  "投入光學玻璃（kg）",
+                  "120",
+                  "84"
+                ],
+                "cellsEn": [
+                  "Optical glass input (kg)",
+                  "120",
+                  "84"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "合格產品（件）",
+                  "800",
+                  "960"
+                ],
+                "cellsEn": [
+                  "Accepted products (units)",
+                  "800",
+                  "960"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "用電量（kWh）",
+                  "360",
+                  "420"
+                ],
+                "cellsEn": [
+                  "Electricity use (kWh)",
+                  "360",
+                  "420"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "一般操作工時",
+                  "80",
+                  "32"
+                ],
+                "cellsEn": [
+                  "General operator hours",
+                  "80",
+                  "32"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "精密校準及軟件技術工時",
+                  "12",
+                  "28"
+                ],
+                "cellsEn": [
+                  "Precision calibration and software technician hours",
+                  "12",
+                  "28"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "每批完成時間（小時）",
+                  "20",
+                  "12"
+                ],
+                "cellsEn": [
+                  "Completion time per batch (hours)",
+                  "20",
+                  "12"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "F5c",
+          "kind": "table",
+          "titleZh": "圖 5c：兩中心的區位條件（採用新方式時）",
+          "titleEn": "Figure 5c: Location conditions at the two centres (with the new method)",
+          "figureSpecId": "G4-P1Q5-c",
+          "imageDescription": "【構圖】原生表格。【數據】[[[\"每月可用技術工時\", \"2,800\", \"1,800\"], [\"Available technician hours per month\", \"2,800\", \"1,800\"]], [[\"每月訂單（批）\", \"90\", \"90\"], [\"Monthly orders (batches)\", \"90\", \"90\"]], [[\"每月固定營運開支（萬元）\", \"42\", \"29\"], [\"Monthly fixed operating cost (ten thousand dollars)\", \"42\", \"29\"]], [[\"每批運輸開支（元）\", \"1,600\", \"1,100\"], [\"Transport cost per batch (dollars)\", \"1,600\", \"1,100\"]], [[\"電力每 kWh 收費（元）\", \"1.5\", \"1.1\"], [\"Electricity price per kWh (dollars)\", \"1.5\", \"1.1\"]], [[\"每月額外租用合資格校準服務的最高工時\", \"200\", \"500\"], [\"Maximum additional qualified calibration service hours per month\", \"200\", \"500\"]]]【標示】按中英欄名顯示；（資料來源：虛構數據，只供練習）",
+          "tableData": {
+            "columnsZh": [
+              "項目",
+              "P",
+              "Q"
+            ],
+            "columnsEn": [
+              "Item",
+              "P",
+              "Q"
+            ],
+            "rows": [
+              {
+                "cellsZh": [
+                  "每月可用技術工時",
+                  "2,800",
+                  "1,800"
+                ],
+                "cellsEn": [
+                  "Available technician hours per month",
+                  "2,800",
+                  "1,800"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "每月訂單（批）",
+                  "90",
+                  "90"
+                ],
+                "cellsEn": [
+                  "Monthly orders (batches)",
+                  "90",
+                  "90"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "每月固定營運開支（萬元）",
+                  "42",
+                  "29"
+                ],
+                "cellsEn": [
+                  "Monthly fixed operating cost (ten thousand dollars)",
+                  "42",
+                  "29"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "每批運輸開支（元）",
+                  "1,600",
+                  "1,100"
+                ],
+                "cellsEn": [
+                  "Transport cost per batch (dollars)",
+                  "1,600",
+                  "1,100"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "電力每 kWh 收費（元）",
+                  "1.5",
+                  "1.1"
+                ],
+                "cellsEn": [
+                  "Electricity price per kWh (dollars)",
+                  "1.5",
+                  "1.1"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "每月額外租用合資格校準服務的最高工時",
+                  "200",
+                  "500"
+                ],
+                "cellsEn": [
+                  "Maximum additional qualified calibration service hours per month",
+                  "200",
+                  "500"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "questionTextZh": "參考圖 5a，解釋舊工業中心 P 成為光學感應器生產中心的區位因素。 (6 分)",
+          "questionTextEn": "With reference to Figure 5a, account for the location factors that made old industrial centre P a centre for optical sensor production. (6 marks)",
+          "task": "explain",
+          "figureRefs": [
+            "G4-P1Q5-a"
+          ],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 3,
+          "questionTextZh": "解釋即使 Q 的固定營運開支較低，P 仍可能出現工業慣性的原因。 (3 分)",
+          "questionTextEn": "Explain why industrial inertia may occur at P even though fixed operating costs at Q are lower. (3 marks)",
+          "task": "explain",
+          "figureRefs": [
+            "G4-P1Q5-a",
+            "G4-P1Q5-c"
+          ],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "c",
+          "marks": 9,
+          "questionTextZh": "參考相關圖表，回答下列問題。 (9 分)",
+          "questionTextEn": "Refer to the relevant figures and answer the following questions. (9 marks)",
+          "task": "describe",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 5,
+              "questionTextZh": "參考圖 5b，解釋採用自動精密切割和電腦檢測後，工業投入及生產的改變。比較每件合格產品的投入與每批投入所反映的變化。 (5 分)",
+              "questionTextEn": "With reference to Figure 5b, explain changes in industrial inputs and production after adopting automated precision cutting and computerised inspection. Compare the changes indicated by inputs per accepted product and inputs per batch. (5 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G4-P1Q5-b"
+              ],
+              "drawTask": null,
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 4,
+              "questionTextZh": "參考圖 5b 及 5c，試討論若每月必須完成 90 批訂單，採用新方式後，將 P 的全部生產遷往 Q 是否合適。 (4 分)",
+              "questionTextEn": "With reference to Figures 5b and 5c, discuss whether relocating all production from P to Q would be appropriate after adopting the new method, if 90 batches must be completed each month. (4 marks)",
+              "task": "discuss",
+              "figureRefs": [
+                "G4-P1Q5-b",
+                "G4-P1Q5-c"
+              ],
+              "drawTask": null,
+              "subParts": []
+            }
+          ]
+        }
+      ],
+      "hasEssay": false,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": false,
+      "difficultyGrade": 4.0,
+      "difficultyScore": 4.0,
+      "_verify": {
+        "reference": "2023 P1 B Q3",
+        "skeleton": "derive site links → infer inertia from sunk precision networks → distinguish per-batch from per-accepted-unit resource changes → reject cost-minimum location if integer capacity fails",
+        "skeleton-differs": "2023 steel centre chronological upgrades → precision sensors with opposite electricity signs per batch and accepted product, then determine whether skill capacity permits relocation",
+        "motif": "inverse (input change from technology) + competing constraints",
+        "setting": "Optical sensors, P/Q, accepted units 800/960, glass 120/84, power 360/420, technician hours 12/28, capacity 2800/1800+500",
+        "difficultyRationale": "a: Three specific map evidence-mechanism pairs; familiar location concepts but precision-sector linkage matters.; b: Inertia linked to recalibration and customer risk; standard concept.; ci: Opposite per-batch/per-unit signs and shifting skill mix require denominator discipline and production-rate interpretation.; cii: Cost advantages conflict with indivisible batch capacity even after outsourced hours; judgement must reconcile.",
+        "difficultyByLeaf": {
+          "a": {
+            "marks": 6,
+            "designPoints": 22,
+            "rationale": "Three specific map evidence-mechanism pairs; familiar location concepts but precision-sector linkage matters.",
+            "rating": 3.75,
+            "points": 22.5
+          },
+          "b": {
+            "marks": 3,
+            "designPoints": 11,
+            "rationale": "Inertia linked to recalibration and customer risk; standard concept.",
+            "rating": 3.5,
+            "points": 10.5
+          },
+          "ci": {
+            "marks": 5,
+            "designPoints": 21,
+            "rationale": "Opposite per-batch/per-unit signs and shifting skill mix require denominator discipline and production-rate interpretation.",
+            "rating": 4.5,
+            "points": 22.5
+          },
+          "cii": {
+            "marks": 4,
+            "designPoints": 18,
+            "rationale": "Cost advantages conflict with indivisible batch capacity even after outsourced hours; judgement must reconcile.",
+            "rating": 4.5,
+            "points": 18.0
+          }
+        },
+        "predictedPctByLeaf": {
+          "a": {
+            "pct": 60,
+            "rationale": "Map evidence available; explanations may be generic."
+          },
+          "b": {
+            "pct": 64,
+            "rationale": "Candidates often recall sunk costs; fewer explain continuity."
+          },
+          "ci": {
+            "pct": 42,
+            "rationale": "Raw change reading may miss the reversed electricity result."
+          },
+          "cii": {
+            "pct": 37,
+            "rationale": "Cost-based answers likely overlook 220-hour gap."
+          }
+        }
+      }
+    },
+    {
+      "questionNumber": 6,
+      "section": "D",
+      "topicCode": "RC",
+      "crossTopics": [],
+      "marks": 12,
+      "stemZh": "回答下列問題。",
+      "stemEn": "Answer the following questions.",
+      "figures": [],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "questionTextZh": "解釋在近岸低窪河盆，即使暴雨高峰已過，河流仍可能泛濫的自然條件。 (6 分)",
+          "questionTextEn": "Account for the physical conditions that may cause flooding in a low-lying coastal river basin even after the peak of a rainstorm has passed. (6 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 6,
+          "questionTextZh": "香港翠屏河活化工程於 2024 年完成，包括改善河道、設置可調節水位的水閘及增加沿河休憩空間。試討論這類河流管理措施在長遠而言是否能同時達到防洪及環境可持續性的目標。 (6 分)",
+          "questionTextEn": "The revitalisation of Tsui Ping River in Hong Kong was completed in 2024, including channel improvements, a water gate that regulates water levels and additional riverside leisure space. Discuss whether this type of river management can achieve both flood protection and environmental sustainability in the long run. (6 marks)",
+          "task": "discuss",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": true,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": true,
+      "difficultyGrade": 4.0,
+      "difficultyScore": 4.0,
+      "_verify": {
+        "reference": "2023 P1 C Q7",
+        "skeleton": "explain asynchronous rainfall/runoff/tide peaks → assess operational switching between normal water retention and storm conveyance over lifecycle",
+        "skeleton-differs": "2023 lower-course deposition and channelisation → post-rainfall tidal backwater plus phase-dependent water-gate operation and ecological/cost trade-offs",
+        "motif": "competing constraints (flood + ecology + cost)",
+        "setting": "Coastal basin post-rainfall flooding; Tsui Ping River revitalisation completed 2024",
+        "difficultyRationale": "a: Requires linked timing of upper-basin runoff and downstream tide, beyond listing flood factors.; b: Evaluates conflicting normal/storm operation, ecology and maintenance under uncertainty.",
+        "difficultyByLeaf": {
+          "a": {
+            "marks": 6,
+            "designPoints": 23,
+            "rationale": "Requires linked timing of upper-basin runoff and downstream tide, beyond listing flood factors.",
+            "rating": 3.75,
+            "points": 22.5
+          },
+          "b": {
+            "marks": 6,
+            "designPoints": 25,
+            "rationale": "Evaluates conflicting normal/storm operation, ecology and maintenance under uncertainty.",
+            "rating": 4.25,
+            "points": 25.5
+          }
+        },
+        "predictedPctByLeaf": {
+          "a": {
+            "pct": 55,
+            "rationale": "Several physical factors accessible; temporal synthesis less likely."
+          },
+          "b": {
+            "pct": 43,
+            "rationale": "Case facts scaffold entry, but conditional long-run judgement distinguishes upper band."
+          }
+        }
+      }
+    },
+    {
+      "questionNumber": 7,
+      "section": "D",
+      "topicCode": "RF",
+      "crossTopics": [],
+      "marks": 12,
+      "stemZh": "以下情境為虛構。",
+      "stemEn": "The following situation is fictional.",
+      "figures": [],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "questionTextZh": "某熱帶雨林地區的商業性農場把原有林地轉為單一可可種植園，並在收成下降時開墾毗鄰林地。解釋這種農業活動在不同時期如何改變植被的結構及組成。 (6 分)",
+          "questionTextEn": "Commercial farms in a tropical rainforest region convert original woodland into single-crop cocoa plantations and clear neighbouring forest when harvests decline. Explain how these agricultural activities change vegetation structure and composition at different stages. (6 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 6,
+          "questionTextZh": "試討論在該地區，如農產品買家要求農場提高現有種植園的產量，並以不再開墾原有林地作為購買條件，這項措施在長遠而言能在多大程度上促進熱帶雨林的可持續利用。 (6 分)",
+          "questionTextEn": "Discuss to what extent, in the long run, requiring farms to increase yields on existing plantations and making purchases conditional on no further clearance of original woodland would promote sustainable use of tropical rainforest in this region. (6 marks)",
+          "task": "discuss",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": true,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": false,
+      "difficultyGrade": 4.0,
+      "difficultyScore": 4.0,
+      "_verify": {
+        "reference": "2023 P1 C Q8",
+        "skeleton": "trace cover-versus-composition divergence through clearance and crop growth → test whether yield incentives reduce or displace forest clearance",
+        "skeleton-differs": "2023 vegetation characteristics/agroforestry → phase-dependent monoculture cover versus native composition, then buyer conditional procurement and rebound/leakage instead of agroforestry",
+        "motif": "sign/phase (short-term yield vs long-term recovery)",
+        "setting": "Hypothetical cocoa monoculture and buyer no-clearance procurement condition",
+        "difficultyRationale": "a: Temporal structure/composition distinction goes beyond standard vegetation description.; b: Requires conditional land-saving versus profitability rebound and external displacement, not generic conservation.",
+        "difficultyByLeaf": {
+          "a": {
+            "marks": 6,
+            "designPoints": 23,
+            "rationale": "Temporal structure/composition distinction goes beyond standard vegetation description.",
+            "rating": 3.75,
+            "points": 22.5
+          },
+          "b": {
+            "marks": 6,
+            "designPoints": 25,
+            "rationale": "Requires conditional land-saving versus profitability rebound and external displacement, not generic conservation.",
+            "rating": 4.25,
+            "points": 25.5
+          }
+        },
+        "predictedPctByLeaf": {
+          "a": {
+            "pct": 55,
+            "rationale": "Initial clearing familiar; later cover-versus-recovery distinction less secure."
+          },
+          "b": {
+            "pct": 40,
+            "rationale": "Many can name benefits; monitoring and market counter-effects reduce full marks."
+          }
+        }
+      }
+    },
+    {
+      "questionNumber": 8,
+      "section": "D",
+      "topicCode": "CC",
+      "crossTopics": [],
+      "marks": 12,
+      "stemZh": "回答下列問題。",
+      "stemEn": "Answer the following questions.",
+      "figures": [],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "questionTextZh": "解釋持續氣候變化如何影響生物圈內山地物種的分佈及生存機會，尤其是原本只分佈在山頂附近的物種。 (6 分)",
+          "questionTextEn": "Explain how continuing climate change affects the distribution and survival prospects of mountain species in the biosphere, particularly species originally restricted to areas near summits. (6 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 6,
+          "questionTextZh": "某虛構山地的兩座山峰之間有一段低於受威脅植物現時適生海拔的山坳。兩峰較高位置仍有適生地，但相互隔離。試討論在氣候持續變暖的情況下，採用遙距感測、種子庫和輔助遷移等先進科技，是否能在長遠有效舒緩上述生物圈的負面影響。 (6 分)",
+          "questionTextEn": "In a fictional mountain region, a saddle between two peaks lies below the current suitable elevation range of a threatened plant. Suitable habitat remains higher on both peaks, but the habitats are isolated. Discuss whether advanced technologies such as remote sensing, seed banks and assisted migration can effectively alleviate the above adverse impacts on the biosphere in the long run under continuing warming. (6 marks)",
+          "task": "discuss",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": true,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": false,
+      "difficultyGrade": 4.0,
+      "difficultyScore": 4.0,
+      "_verify": {
+        "reference": "2023 P1 C Q6",
+        "skeleton": "trace moving suitable elevation bands to demographic isolation → discriminate information, ex-situ storage and assisted movement from finite habitat feasibility",
+        "skeleton-differs": "2023 hydrosphere/technology → biosphere range-shift and saddle bottleneck, assess feasibility of preserving populations rather than water resources",
+        "motif": "discrete feasibility (technology limits)",
+        "setting": "Mountain biosphere, two peaks with low unsuitable saddle; remote sensing, seed banks, assisted migration",
+        "difficultyRationale": "a: Requires linked upward range shifts, summit constraint and ecological interactions rather than list of warming impacts.; b: Distinguishes monitoring, genetic storage and translocation, with finite elevation as non-substitutable limit.",
+        "difficultyByLeaf": {
+          "a": {
+            "marks": 6,
+            "designPoints": 23,
+            "rationale": "Requires linked upward range shifts, summit constraint and ecological interactions rather than list of warming impacts.",
+            "rating": 3.75,
+            "points": 22.5
+          },
+          "b": {
+            "marks": 6,
+            "designPoints": 25,
+            "rationale": "Distinguishes monitoring, genetic storage and translocation, with finite elevation as non-substitutable limit.",
+            "rating": 4.5,
+            "points": 27.0
+          }
+        },
+        "predictedPctByLeaf": {
+          "a": {
+            "pct": 53,
+            "rationale": "Upslope movement familiar but survival mechanisms vary."
+          },
+          "b": {
+            "pct": 37,
+            "rationale": "Long-run suitability and non-equivalence of conservation functions distinguish full marks."
+          }
+        }
+      }
+    }
+  ]
+}

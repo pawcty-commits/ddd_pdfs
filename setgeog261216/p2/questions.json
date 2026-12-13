@@ -1,0 +1,1414 @@
+{
+  "subjectCode": "geog",
+  "paperNo": 2,
+  "year": "GEOG-SET-4",
+  "format": "2025",
+  "paperTitleZh": "地理 全新模擬卷 — 卷二",
+  "paperTitle": "Geography Mock — Paper 2",
+  "durationMinutes": 75,
+  "totalMarks": 30,
+  "sectionMarks": {
+    "E": 18,
+    "F": 12
+  },
+  "noticeZh": "非官方模擬練習 · 只供溫習之用",
+  "noticeEn": "Unofficial mock paper · for revision only",
+  "instructionsZh": "細閱各題及附圖的資料。",
+  "instructionsEn": "Read each question and its accompanying material carefully.",
+  "answerRule": "戊部及己部各選答一題。所選兩題可來自相同或不同的選修單元。",
+  "answerRuleEn": "Answer ONE question from Section E and ONE question from Section F. The two questions may be from the same or different electives.",
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "E",
+      "topicCode": "DE",
+      "crossTopics": [],
+      "elective": "DE",
+      "marks": 18,
+      "stemZh": "圖 1a–1c 顯示香港一個虛構山區及其考察資料。（資料來源：虛構數據，只供練習）",
+      "stemEn": "Figures 1a–1c show a fictional hillside district in Hong Kong and investigation data. (Source: fictional data, for practice only)",
+      "figures": [
+        {
+          "id": "F1a",
+          "kind": "sketchmap",
+          "titleZh": "圖 1a：某山區的地質及水系",
+          "titleEn": "Figure 1a: Geology and drainage of a hillside district",
+          "figureSpecId": "G4-P2Q1-a",
+          "imageDescription": "【構圖】虛構香港山區，北向上，平面座標 km，範圍 x=0–4,y=0–4；兩條平行斷層 F1 由 (0.5,0.5) 至 (3.5,3.5)，F2 由 (0.5,1.3) 至 (3.2,4.0)，兩者之間為破碎岩帶。岩性界線 x=2，西面凝灰岩、東面花崗岩；斷層橫跨兩岩區。溪流由 (3.5,3.8) 經 (3.0,3.4)、(2.0,2.4)、(1.0,1.4)、(0.5,0.8) 至 (0,0.4)，大部分沿破碎帶向西南；另一短支流由 (3.9,1.0) 經 (3.0,2.0) 至 (2.2,2.6)。標出兩處谷段 P(1.4,1.8) 及 Q(3.0,2.0)，P 兩側谷壁之間寬約 180 m，Q 為同一海拔範圍的完整岩體短支谷，谷寬約 55 m；另在破碎帶的花崗岩谷段 W(2.8,3.2) 標示谷寬約 175 m；W 不另標高程。P、Q 兩段皆由 120 m 降至 80 m，水平長度 500 m。圖中只以標線標示寬度，不加成因。【標示】F1/F2、P/Q/W、岩性、溪流、北箭嘴、比例尺；虛構。"
+        },
+        {
+          "id": "F1b",
+          "kind": "photo-desc",
+          "titleZh": "圖 1b：P、Q 及 W 谷段的考察記錄",
+          "titleEn": "Figure 1b: Survey records at valley segments P, Q and W",
+          "figureSpecId": "G4-P2Q1-b",
+          "imageDescription": "【構圖】文字描述框。【數據】P：每米測線有 12 條裂隙，岩塊完整部分的抗壓強度為 95 MPa；溪底 50 粒樣本中有 38 粒直徑小於 5 cm。Q：相應數值為 3 條、55 MPa 及 9 粒。W：每米有 11 條裂隙，完整岩塊抗壓強度為 60 MPa，50 粒中有 35 粒小於 5 cm。三處樣本於相同流量下蒐集。【標示】P: 12 fractures per metre of survey line; intact rock compressive strength 95 MPa; 38 of 50 bed particles are under 5 cm in diameter. Q: corresponding values 3, 55 MPa and 9. W: 11 fractures per metre, 60 MPa and 35 of 50 particles under 5 cm. Samples were collected at equal discharge.",
+          "descZh": "P：每米測線有 12 條裂隙，岩塊完整部分的抗壓強度為 95 MPa；溪底 50 粒樣本中有 38 粒直徑小於 5 cm。Q：相應數值為 3 條、55 MPa 及 9 粒。W：每米有 11 條裂隙，完整岩塊抗壓強度為 60 MPa，50 粒中有 35 粒小於 5 cm。三處樣本於相同流量下蒐集。",
+          "descEn": "P: 12 fractures per metre of survey line; intact rock compressive strength 95 MPa; 38 of 50 bed particles are under 5 cm in diameter. Q: corresponding values 3, 55 MPa and 9. W: 11 fractures per metre, 60 MPa and 35 of 50 particles under 5 cm. Samples were collected at equal discharge."
+        },
+        {
+          "id": "F1c",
+          "kind": "graph",
+          "titleZh": "圖 1c：兩場暴雨的每小時雨量與 P 的地下水位",
+          "titleEn": "Figure 1c: Hourly rainfall and groundwater level at P in two storms",
+          "figureSpecId": "G4-P2Q1-c",
+          "imageDescription": "【構圖】四幅對齊圖，兩場雨各一柱圖及一折線圖；時間 t=0–7 h；柱圖雨量 mm/h，折線圖地下水位（距地面深度 m，向下為正，0 在上）。【數據】暴雨甲每小時雨量 t=1–7：[8,12,66,10,4,0,0]；暴雨乙：[22,24,25,23,6,0,0]；甲 t=0–7 水位深度：[3.8,3.7,3.5,2.8,2.0,1.6,1.4,1.5]；乙：[1.8,1.6,1.3,0.9,0.5,0.3,0.4,0.6]。同一測點，兩場相隔一個月；各總雨量 100 mm。圖不標判斷。【標示】甲/乙 Storm A/B，時間、雨量、水位深度，資料來源：虛構數據，只供練習。【追加數據】同一谷壁 P 有兩個監測深度的潛在滑動面，距地面分別 0.8 m、2.5 m；地表流量甲最高 18 m³/s，乙最高 9 m³/s。數值放圖下資料框，不標失穩判斷。"
+        }
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "questionTextZh": "回答下列問題。 (6 分)",
+          "questionTextEn": "Answer the following questions. (6 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "questionTextZh": "指出斷層 F1 的走向。 (1 分)",
+              "questionTextEn": "Identify the orientation of fault F1. (1 mark)",
+              "task": "identify",
+              "figureRefs": [
+                "G4-P2Q1-a"
+              ],
+              "drawTask": null,
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 5,
+              "questionTextZh": "參考圖 1a，解釋為何 P 的谷地較 Q 寬。以地圖證據評估「岩性差異已足以解釋兩谷的形態」這個說法。 (5 分)",
+              "questionTextEn": "With reference to Figure 1a, explain why the valley at P is wider than that at Q. Use map evidence to assess the claim that the difference in rock type adequately explains the two valley forms. (5 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G4-P2Q1-a"
+              ],
+              "drawTask": null,
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 8,
+          "questionTextZh": "回答下列問題。 (8 分)",
+          "questionTextEn": "Answer the following questions. (8 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 4,
+              "questionTextZh": "參考圖 1a 及 1b，解釋三個谷段的溪底物料粒徑分佈，並評估以完整岩塊強度預測風化產物的可靠性。 (4 分)",
+              "questionTextEn": "With reference to Figures 1a and 1b, explain the bed-particle size distributions at the three valley segments and assess the reliability of predicting weathering products from intact rock strength. (4 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G4-P2Q1-a",
+                "G4-P2Q1-b"
+              ],
+              "drawTask": null,
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 4,
+              "questionTextZh": "參考圖 1c。比較甲、乙兩場暴雨期間及其後，P 兩個潛在滑動面受地下水影響的時段，並解釋哪一場雨較可能同時造成淺層與深層失穩。 (4 分)",
+              "questionTextEn": "With reference to Figure 1c, compare when the two potential slip surfaces at P are affected by groundwater during and after the storms, and explain which storm is more likely to destabilise both shallow and deep material. (4 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G4-P2Q1-c"
+              ],
+              "drawTask": null,
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "marks": 4,
+          "questionTextZh": "P 谷口擬建小型道路，密封暗渠的清潔通水能力為每秒 22 m³；若入口被碎石堵去三分之一，有效容量按比例下降。填土後坡腳攔截空間由 90 m³ 減至 45 m³；甲、乙型暴雨可能帶來的碎屑量分別為 40、70 m³。試討論該暗渠及填土方案是否能長遠減低道路受自然作用破壞的風險。 (4 分)",
+          "questionTextEn": "A small road is proposed at the mouth of P. A sealed culvert has a clear-flow capacity of 22 m³/s; loss of one-third of the inlet to debris reduces capacity proportionately. Filling reduces toe interception space from 90 to 45 m³; A- and B-type storms may deliver 40 and 70 m³ of debris respectively. Discuss whether this culvert and fill proposal would reduce long-term risk of damage to the road from natural processes. (4 marks)",
+          "task": "discuss",
+          "figureRefs": [
+            "G4-P2Q1-a",
+            "G4-P2Q1-b",
+            "G4-P2Q1-c"
+          ],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": false,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": true,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "_verify": {
+        "reference": "2023 P2 D Q1",
+        "skeleton": "matched lithology and slope control → reject intact-strength proxy with fracture-density/particle data → time two water-table threshold crossings → test two event-specific failure constraints",
+        "skeleton-differs": "Earlier baseline compared qualitative fracture evidence and event maxima; now within-lithology counterexample, depth-specific event phases and interacting road limits replace those readings. 2023 reservoir/badland setting not used.",
+        "motif": "competing constraints (fracture strength, timing and risk transfer)",
+        "setting": "Same fictional HK P/Q/W, revised fracture/strength/particle measurements and two storm thresholds; culvert 22, interception 90→45.",
+        "difficultyRationale": "ai: Simple orientation from line endpoints; no mechanism beyond two-way orientation.; aii: Must reject a confounded lithology-only explanation using matched slope and cross-cutting structure, then construct causal chain.; bi: Cross-lithology matched comparison and opposite intact-strength/fragment ranking require rejecting the naive proxy; transport caveat is inferential.; bii: Two depth thresholds cross at distinct phases; a high-peak storm and an antecedent-wet storm produce different failure domains.; c: Joint non-substitutable flow, storage and subsurface constraints reverse the risk ranking between events.",
+        "difficultyByLeaf": {
+          "ai": {
+            "marks": 1,
+            "designPoints": 3.5,
+            "rationale": "Simple orientation from line endpoints; no mechanism beyond two-way orientation.",
+            "rating": 3.0,
+            "points": 3.0
+          },
+          "aii": {
+            "marks": 5,
+            "designPoints": 21,
+            "rationale": "Must reject a confounded lithology-only explanation using matched slope and cross-cutting structure, then construct causal chain.",
+            "rating": 4.25,
+            "points": 21.25
+          },
+          "bi": {
+            "marks": 4,
+            "designPoints": 19.0,
+            "rationale": "Cross-lithology matched comparison and opposite intact-strength/fragment ranking require rejecting the naive proxy; transport caveat is inferential.",
+            "rating": 4.5,
+            "points": 18.0
+          },
+          "bii": {
+            "marks": 4,
+            "designPoints": 19.0,
+            "rationale": "Two depth thresholds cross at distinct phases; a high-peak storm and an antecedent-wet storm produce different failure domains.",
+            "rating": 4.75,
+            "points": 19.0
+          },
+          "c": {
+            "marks": 4,
+            "designPoints": 19.0,
+            "rationale": "Joint non-substitutable flow, storage and subsurface constraints reverse the risk ranking between events.",
+            "rating": 4.75,
+            "points": 19.0
+          }
+        },
+        "predictedPctByLeaf": {
+          "ai": {
+            "pct": 79,
+            "rationale": "Most candidates can read the north arrow; some confuse direction and orientation."
+          },
+          "aii": {
+            "pct": 43,
+            "rationale": "The width contrast is obvious, but controlling for slope and identifying structural evidence are less familiar."
+          },
+          "bi": {
+            "pct": 34,
+            "rationale": "Most can explain fractures; fewer reconcile within-rock control and the transport confound."
+          },
+          "bii": {
+            "pct": 29,
+            "rationale": "Correct depth sign, crossing times and lag are needed for the full causal comparison."
+          },
+          "c": {
+            "pct": 30,
+            "rationale": "A single successful capacity check is insufficient; the two failure modes and risk transfer must be integrated."
+          }
+        }
+      }
+    },
+    {
+      "questionNumber": 2,
+      "section": "E",
+      "topicCode": "WC",
+      "crossTopics": [],
+      "elective": "WC",
+      "marks": 18,
+      "stemZh": "圖 2a–2c 顯示北半球某虛構東亞式地區的天氣及氣候資料。（資料來源：虛構數據，只供練習）",
+      "stemEn": "Figures 2a–2c show weather and climate data for a fictional East Asian-type region in the Northern Hemisphere. (Source: fictional data, for practice only)",
+      "figures": [
+        {
+          "id": "F2a",
+          "kind": "sketchmap",
+          "titleZh": "圖 2a：某東亞式地區同一月份的海平面平均溫度",
+          "titleEn": "Figure 2a: Mean sea-level temperatures in one month in an East Asian-type region",
+          "figureSpecId": "G4-P2Q2-a",
+          "imageDescription": "【構圖】虛構北半球東亞式大陸，北向上，緯線 24°N、30°N、36°N、42°N；海岸線固定 x=4，大陸在西、海洋在東；經向相對座標 x=0–8。等溫線每 4°C，平滑連接指定交點，數值往北下降。24°C 線 x=1/4/7 分別穿 41/36/33°N；28°C 線穿 35/30/27°N；32°C 線穿 28/24/21°N（21°N 可在圖底延伸至 20°N）；20°C 線穿 47/42/39°N（圖頂延伸至 48°N）。標出 I(x=1,36°N)、J(x=7,30°N)，及 K(x=1,30°N)；三點以實際線性插值位置繪製，不標站溫。不畫風箭嘴。【標示】陸地/海洋、緯度、°C、I/J/K、北箭嘴、虛構數據。"
+        },
+        {
+          "id": "F2b",
+          "kind": "sketchmap",
+          "titleZh": "圖 2b：該月份某日兩地附近的氣壓形態",
+          "titleEn": "Figure 2b: Pressure patterns near two sites on a day in that month",
+          "figureSpecId": "G4-P2Q2-b",
+          "imageDescription": "【構圖】同一虛構區域的兩個局部平面圖，比例相同，北向上，均為近地面天氣。P 位於海岸附近，Q 位於沿岸以南；不畫風向箭嘴。P 圖等壓線南北向，從西向東 1004、1008、1012、1016 hPa，間距 80 km，P 在 1008 和 1012 中間。Q 圖等壓線東西向，由北至南 1004、1008、1012、1016 hPa，間距 240 km，Q 在 1008 和 1012 中間；兩站地面粗糙度相若，圖示各自局部，兩圖非相鄰拼接。P 東南面為海，西北面有山脊；Q 南面為海。【標示】等壓線、hPa、P/Q、北箭嘴、比例尺。虛構數據。"
+        },
+        {
+          "id": "F2c",
+          "kind": "cross-section",
+          "titleZh": "圖 2c：P 附近地形",
+          "titleEn": "Figure 2c: Relief near P",
+          "figureSpecId": "G4-P2Q2-c",
+          "imageDescription": "【構圖】沿東南至西北的剖面，左側為東南海洋、右側為西北內陸；海岸距離 0 km，海拔 0 m，站 L 位於 3 km、海拔 150 m 的東南山坡；山脊 7 km、650 m；站 M 位於 11 km、海拔 150 m 的西北山坡；15 km 內陸海拔 80 m。L/M 均無局部遮蔽物。當日沿岸空氣潮濕，不畫氣流、雲雨或答案。【標示】SE/NW、海、L、M、水平距離及海拔。虛構。"
+        }
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 7,
+          "questionTextZh": "回答下列問題。 (7 分)",
+          "questionTextEn": "Answer the following questions. (7 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "questionTextZh": "指出圖 2a 所示北半球的季節。 (1 分)",
+              "questionTextEn": "Identify the season in the Northern Hemisphere shown in Figure 2a. (1 mark)",
+              "task": "identify",
+              "figureRefs": [
+                "G4-P2Q2-a"
+              ],
+              "drawTask": null,
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 6,
+              "questionTextZh": "描述圖 2a 的溫度分佈形態。某學生認為 I 較 J 偏北，因此 I 較冷。參考圖中三個地點，評估這個推論，並解釋其背後的地理因素。 (6 分)",
+              "questionTextEn": "Describe the temperature distribution in Figure 2a. A student argues that I is colder than J because it is farther north. With reference to the three locations, assess this inference and explain the geographical factors involved. (6 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G4-P2Q2-a"
+              ],
+              "drawTask": null,
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 7,
+          "questionTextZh": "回答下列問題。 (7 分)",
+          "questionTextEn": "Answer the following questions. (7 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 3,
+              "questionTextZh": "比較圖 2b 中 P 及 Q 的近地面風向和風速。 (3 分)",
+              "questionTextEn": "Compare the near-surface wind direction and speed at P and Q in Figure 2b. (3 marks)",
+              "task": "compare",
+              "figureRefs": [
+                "G4-P2Q2-b"
+              ],
+              "drawTask": null,
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 4,
+              "questionTextZh": "同月另一次觀測，沿西東方向的三站 R、S、T 位於同一緯度，海平面平均溫度分別為 31°C、28°C、25°C。S 的近地面風由西北吹來；相距 120 km 的 R、T 的氣壓差絕對值為 6 hPa。若氣壓梯度近於東西向，推斷 R、T 的氣壓高低，解釋該結果與溫度分佈的關係及局限。 (4 分)",
+              "questionTextEn": "In another observation in the same month, three stations R, S and T along a west–east line at the same latitude have mean sea-level temperatures of 31°C, 28°C and 25°C. Surface wind at S is from the north-west; R and T, 120 km apart, differ in pressure by 6 hPa in absolute terms. Assuming an approximately east–west pressure gradient, infer the relative pressures at R and T, explaining how the result relates to the temperature distribution and its limitations. (4 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G4-P2Q2-b"
+              ],
+              "drawTask": null,
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "marks": 4,
+          "questionTextZh": "圖 2c 的山脊兩側有兩次觀測：第一次沿 P 的氣壓形態，海面上風站露點 22°C；第二次 P 的四條等壓線由西向東改為 1016、1012、1008、1004 hPa，內陸上風站露點 18°C。兩次上風站氣溫均為 24°C、海拔 150 m；空氣達飽和前每升高 100 m 氣溫降約 1°C、露點降約 0.2°C。試討論兩次觀測中 L 是否均較 M 多雨。 (4 分)",
+          "questionTextEn": "Two observations are made across the ridge in Figure 2c. In the first, the pressure pattern at P applies and the upwind marine station has a dew point of 22°C. In the second, P’s four isobars become 1016, 1012, 1008, 1004 hPa from west to east and the upwind inland station has a dew point of 18°C. Both upwind stations are at 150 m with air temperature 24°C; before saturation, temperature falls about 1°C and dew point 0.2°C per 100 m ascent. Discuss whether L would be wetter than M in both observations. (4 marks)",
+          "task": "discuss",
+          "figureRefs": [
+            "G4-P2Q2-b",
+            "G4-P2Q2-c"
+          ],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": false,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": false,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "_verify": {
+        "reference": "2023 P2 D Q2",
+        "skeleton": "recover reversed latitude ranking and matched-latitude control → infer pressure sign from wind against thermal proxy → reverse pressure pattern and test saturation altitude",
+        "skeleton-differs": "Baseline gave named land/sea comparison and pressure gradients for explanation; now a false latitude prediction, independently observed wind-to-pressure inverse, and saturation limit defeat simple windward reversal.",
+        "motif": "sign/phase (pressure reversal) + inverse (thermal proxy)",
+        "setting": "Same fictional region, I relocated to 36°N; K at 30°N; independent R/S/T wind case and two dew-point conditions.",
+        "difficultyRationale": "ai: Warm continental pattern is familiar.; aii: Opposed latitude and thermal contrasts and a third control point require a counterfactual spatial comparison rather than repeating supplied dominance.; bi: Wind vectors must be inferred without arrows, with two different orientations.; bii: Wind-to-pressure inverse and competing climatological expectation force the sign to be inferred rather than supplied.; c: Wind direction reverses while condensation feasibility changes independently; a mechanical windward reversal is an insufficient conclusion.",
+        "difficultyByLeaf": {
+          "ai": {
+            "marks": 1,
+            "designPoints": 3.5,
+            "rationale": "Warm continental pattern is familiar.",
+            "rating": 3.0,
+            "points": 3.0
+          },
+          "aii": {
+            "marks": 6,
+            "designPoints": 28.5,
+            "rationale": "Opposed latitude and thermal contrasts and a third control point require a counterfactual spatial comparison rather than repeating supplied dominance.",
+            "rating": 4.5,
+            "points": 27.0
+          },
+          "bi": {
+            "marks": 3,
+            "designPoints": 11.5,
+            "rationale": "Wind vectors must be inferred without arrows, with two different orientations.",
+            "rating": 4.0,
+            "points": 12.0
+          },
+          "bii": {
+            "marks": 4,
+            "designPoints": 19.0,
+            "rationale": "Wind-to-pressure inverse and competing climatological expectation force the sign to be inferred rather than supplied.",
+            "rating": 4.75,
+            "points": 19.0
+          },
+          "c": {
+            "marks": 4,
+            "designPoints": 19.0,
+            "rationale": "Wind direction reverses while condensation feasibility changes independently; a mechanical windward reversal is an insufficient conclusion.",
+            "rating": 4.75,
+            "points": 19.0
+          }
+        },
+        "predictedPctByLeaf": {
+          "ai": {
+            "pct": 82,
+            "rationale": "Most recognise summer from high temperatures and inland warmth."
+          },
+          "aii": {
+            "pct": 34,
+            "rationale": "The near reversal requires careful interpolation and a same-latitude control, not just a summer label."
+          },
+          "bi": {
+            "pct": 49,
+            "rationale": "Some candidates recover deflection but reverse the reported wind direction."
+          },
+          "bii": {
+            "pct": 29,
+            "rationale": "Many will follow the temperature proxy or reverse the named wind vector."
+          },
+          "c": {
+            "pct": 30,
+            "rationale": "Candidates must combine the pressure sign, ridge relief and dew-point depression, including the dry counterexample."
+          }
+        }
+      }
+    },
+    {
+      "questionNumber": 3,
+      "section": "E",
+      "topicCode": "TR",
+      "crossTopics": [],
+      "elective": "TR",
+      "marks": 18,
+      "stemZh": "圖 3a–3c 為香港一個虛構市區的資料。車輛架次為橋 H 北面南行需求，並非已通過 J 的車輛數。（資料來源：虛構數據，只供練習）",
+      "stemEn": "Figures 3a–3c give data for a fictional urban district in Hong Kong. Trips represent southbound demand upstream of H, not the number of vehicles already discharged through J. (Source: fictional data, for practice only)",
+      "figures": [
+        {
+          "id": "F3a",
+          "kind": "table",
+          "titleZh": "圖 3a：兩年繁忙一小時的車輛觀測及人口資料",
+          "titleEn": "Figure 3a: Vehicle observations in the peak hour and population data in two years",
+          "figureSpecId": "G4-P2Q3-a",
+          "imageDescription": "【構圖】原生表格。【數據】[{\"cellsZh\": [\"人口（千人）\", \"24\", \"30\"], \"cellsEn\": [\"Population (thousands)\", \"24\", \"30\"]}, {\"cellsZh\": [\"區內職位（千個）\", \"11\", \"12\"], \"cellsEn\": [\"Jobs in district (thousands)\", \"11\", \"12\"]}, {\"cellsZh\": [\"觀測工作日數\", \"12\", \"15\"], \"cellsEn\": [\"Observation working days\", \"12\", \"15\"]}, {\"cellsZh\": [\"觀測日南行私家車合計架次\", \"5040\", \"8100\"], \"cellsEn\": [\"Total southbound car trips over observation days\", \"5040\", \"8100\"]}, {\"cellsZh\": [\"觀測日南行公共巴士合計架次\", \"864\", \"1350\"], \"cellsEn\": [\"Total southbound bus trips over observation days\", \"864\", \"1350\"]}, {\"cellsZh\": [\"觀測日南行貨車合計架次\", \"1800\", \"2025\"], \"cellsEn\": [\"Total southbound goods-vehicle trips over observation days\", \"1800\", \"2025\"]}, {\"cellsZh\": [\"抽樣巴士架次／乘客人數\", \"—\", \"20／760\"], \"cellsEn\": [\"Sampled bus trips/passengers\", \"—\", \"20 / 760\"]}, {\"cellsZh\": [\"抽樣私家車架次／乘客人數\", \"—\", \"60／90\"], \"cellsEn\": [\"Sampled car trips/passengers\", \"—\", \"60 / 90\"]}]【標示】中英欄名；所有架次均為每天同一繁忙一小時的觀測合計，虛構數據。",
+          "tableData": {
+            "columnsZh": [
+              "項目",
+              "2016 年",
+              "2024 年"
+            ],
+            "columnsEn": [
+              "Item",
+              "2016",
+              "2024"
+            ],
+            "rows": [
+              {
+                "cellsZh": [
+                  "人口（千人）",
+                  "24",
+                  "30"
+                ],
+                "cellsEn": [
+                  "Population (thousands)",
+                  "24",
+                  "30"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "區內職位（千個）",
+                  "11",
+                  "12"
+                ],
+                "cellsEn": [
+                  "Jobs in district (thousands)",
+                  "11",
+                  "12"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "觀測工作日數",
+                  "12",
+                  "15"
+                ],
+                "cellsEn": [
+                  "Observation working days",
+                  "12",
+                  "15"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "觀測日南行私家車合計架次",
+                  "5040",
+                  "8100"
+                ],
+                "cellsEn": [
+                  "Total southbound car trips over observation days",
+                  "5040",
+                  "8100"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "觀測日南行公共巴士合計架次",
+                  "864",
+                  "1350"
+                ],
+                "cellsEn": [
+                  "Total southbound bus trips over observation days",
+                  "864",
+                  "1350"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "觀測日南行貨車合計架次",
+                  "1800",
+                  "2025"
+                ],
+                "cellsEn": [
+                  "Total southbound goods-vehicle trips over observation days",
+                  "1800",
+                  "2025"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "抽樣巴士架次／乘客人數",
+                  "—",
+                  "20／760"
+                ],
+                "cellsEn": [
+                  "Sampled bus trips/passengers",
+                  "—",
+                  "20 / 760"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "抽樣私家車架次／乘客人數",
+                  "—",
+                  "60／90"
+                ],
+                "cellsEn": [
+                  "Sampled car trips/passengers",
+                  "—",
+                  "60 / 90"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "F3b",
+          "kind": "sketchmap",
+          "titleZh": "圖 3b：2024 年土地利用及道路網絡",
+          "titleEn": "Figure 3b: Land use and road network in 2024",
+          "figureSpecId": "G4-P2Q3-b",
+          "imageDescription": "【構圖】虛構香港式市區，北向上，範圍 3 km×3 km。北面 x=0.2–2.8、y=2–3 為住宅區；南面 y=0–0.8 為就業區及貨運站，中間 y=0.8–2 為河道及公共設施。主要道路由住宅區向南越過河道上的橋 H (x=1.5,y=1.4)，南行兩條行車線；橋南 150 m 有路口 J。兩條次級道路在橋北匯入主路；無其他南行跨河道路。沿橋南 J 以東為商業及社團用地（包括診療所），西面為貨運站及工業用地。橋北路段近橋處有巴士站 S（凹入式，不阻路），路口 J 的東側緊接商店上落貨區，貨車停於一條南行線上。【數據】2024 年觀測在橋北點算；橋本身南行通過能力為每小時 1,100 個私家車等值單位；J 無路旁上落貨時為 1,020；有上落貨時為 860；巴士每架相當於 2.5 個私家車等值單位，貨車 2.0。私家車 1.0。不要畫排隊或選址結論。【標示】H、J、S、住宅區、就業區、貨運站、商業/社團用地、主要道路/次級道路、河、北箭嘴、比例尺。資料來源：虛構數據，只供練習。"
+        },
+        {
+          "id": "F3c",
+          "kind": "photo-desc",
+          "titleZh": "圖 3c：路口 J 繁忙時間的照片描述",
+          "titleEn": "Figure 3c: Photo description of junction J during the peak hour",
+          "figureSpecId": "G4-P2Q3-c",
+          "imageDescription": "【構圖】文字描述框，不生成照片。【數據】一輛貨車停在商店外的南行線卸貨，駛至其後的車輛轉入另一行車線。店舖上午開門，附近診療所早上有多名長者出入。【標示】A goods vehicle is unloading in the southbound lane outside the shops; vehicles behind it merge into the other lane. Shops open in the morning and many elderly patients enter and leave a nearby clinic then.",
+          "descZh": "一輛貨車停在商店外的南行線卸貨，駛至其後的車輛轉入另一行車線。店舖上午開門，附近診療所早上有多名長者出入。",
+          "descEn": "A goods vehicle is unloading in the southbound lane outside the shops; vehicles behind it merge into the other lane. Shops open in the morning and many elderly patients enter and leave a nearby clinic then."
+        }
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "questionTextZh": "回答下列問題。 (6 分)",
+          "questionTextEn": "Answer the following questions. (6 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 3,
+              "questionTextZh": "參考圖 3a。比較兩年間三類車輛對道路需求的轉變，並指出若直接比較觀測期的合計架次，會對哪一類車輛得出相反結論。 (3 分)",
+              "questionTextEn": "With reference to Figure 3a, compare changes in road demand from the three vehicle types between the two years, identifying which type would give the opposite conclusion if observation-period totals were compared directly. (3 marks)",
+              "task": "compare",
+              "figureRefs": [
+                "G4-P2Q3-a"
+              ],
+              "drawTask": null,
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 3,
+              "questionTextZh": "參考圖 3a 及 3b。若 2024 年新增 114 名南行乘客，並分別由新增巴士或新增私家車接載，兩種做法對 J 的道路需求有何差異？假設新車平均載客量與各自抽樣相同，車輛架次取整數。解釋其對交通管理的意義。 (3 分)",
+              "questionTextEn": "With reference to Figures 3a and 3b, how would road demand at J differ if 114 additional southbound passengers in 2024 were carried by additional buses or additional cars respectively? Assume sample-average occupancy for each mode and whole vehicle trips. Explain the implication for traffic management. (3 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G4-P2Q3-a",
+                "G4-P2Q3-b"
+              ],
+              "drawTask": null,
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 5,
+          "questionTextZh": "參考圖 3a–3c，解釋為何貨車架次減少仍未必能避免 2024 年早上繁忙時間在橋 H 附近出現交通擠塞。 (5 分)",
+          "questionTextEn": "With reference to Figures 3a–3c, explain why fewer goods-vehicle trips may not prevent morning peak-hour congestion near bridge H in 2024. (5 marks)",
+          "task": "explain",
+          "figureRefs": [
+            "G4-P2Q3-a",
+            "G4-P2Q3-b",
+            "G4-P2Q3-c"
+          ],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "c",
+          "marks": 3,
+          "questionTextZh": "現有方案 X 把 J 的上落貨移出繁忙時間；Y 調整燈號使 J 在有上落貨時的容量增加 95 單位、無上落貨時增加 30 單位；Z 使 90 名原乘私家車乘客轉乘新開的巴士（每架平均載客量為圖 3a 抽樣值，所需架次向上取整）。最多可選兩項。參考圖 3a–3c，建議能紓緩 2024 年繁忙一小時交通擠塞且仍保留至少 20 單位剩餘容量的組合，解釋原因。 (3 分)",
+          "questionTextEn": "Measure X moves loading at J outside the peak hour. Y changes signals, increasing J capacity by 95 units with loading or 30 without. Z shifts 90 former car passengers onto newly added buses (sample-average occupancy in Figure 3a; round required trips up). At most two measures may be chosen. With reference to Figures 3a–3c, recommend a combination that relieves 2024 peak-hour congestion while retaining at least 20 units of spare capacity, explaining why. (3 marks)",
+          "task": "suggest",
+          "figureRefs": [
+            "G4-P2Q3-a",
+            "G4-P2Q3-b",
+            "G4-P2Q3-c"
+          ],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "d",
+          "marks": 4,
+          "questionTextZh": "某建議把 J 的路旁上落貨全部移至繁忙時間以外，並將 48 名原乘私家車的乘客轉乘現有巴士。若每架私家車平均載客量維持圖 3a 抽樣值，現有巴士有 42 個空位，其餘乘客須由新增巴士接載；另有 12 名長者須於繁忙時間抵達診療所，不能延後；此 12 人已包括在 2024 年原有南行需求之內（並非新增需求），其出行方式不另加車輛架次。試討論該組合能否可靠地紓緩早上交通擠塞，而不損害其他使用者的可達度。 (4 分)",
+          "questionTextEn": "A proposal moves all kerbside loading at J outside the peak hour and transfers 48 former car passengers to existing buses. Car occupancy remains at the sample mean in Figure 3a; existing buses have 42 spare seats and the remaining passengers require an additional bus. A further 12 elderly patients must reach the clinic in the peak hour and cannot travel later; these 12 are already included in the 2024 baseline southbound demand (they are not additional demand) and their travel adds no further vehicle trips. Discuss whether the package can reliably relieve morning congestion without impairing other users’ accessibility. (4 marks)",
+          "task": "discuss",
+          "figureRefs": [
+            "G4-P2Q3-a",
+            "G4-P2Q3-b",
+            "G4-P2Q3-c"
+          ],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": false,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": true,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "_verify": {
+        "reference": "2023 P2 D Q3",
+        "skeleton": "recover daily flows from unequal observation windows → compare equal passenger service → retain downstream bottleneck reasoning → test state-dependent policy pairs → distinguish marginal bus and additional-access demand",
+        "skeleton-differs": "Baseline provided per-day rates and occupancies and an open policy list; now reverse-sign denominators, sample recovery, non-additive package choice and a marginal extra bus change the inference.",
+        "motif": "discrete feasibility (state-dependent capacity and whole vehicles)",
+        "setting": "Same fictional H/J district; observation windows 12/15 days, 114 passengers, X/Y/Z package, 42 spare seats and clinic access.",
+        "difficultyRationale": "ai: Unequal time denominators reverse the goods-vehicle trend, although the requested rates remain accessible.; aii: Nested sample occupancy and road equivalents require equal-service comparison and distinguish added demand from modal substitution.; b: Bottleneck lies downstream despite visible queue and declining goods trips; reconstruct demand and reconcile spatial evidence.; c: Non-additive signal gain and discrete additional buses make pairwise feasibility a mechanism rather than a list of traffic measures.; d: Marginal additional bus and uncertain clinic-demand accounting create tight conditional rather than unconditional capacity feasibility.",
+        "difficultyByLeaf": {
+          "ai": {
+            "marks": 3,
+            "designPoints": 14.25,
+            "rationale": "Unequal time denominators reverse the goods-vehicle trend, although the requested rates remain accessible.",
+            "rating": 4.25,
+            "points": 12.75
+          },
+          "aii": {
+            "marks": 3,
+            "designPoints": 14.25,
+            "rationale": "Nested sample occupancy and road equivalents require equal-service comparison and distinguish added demand from modal substitution.",
+            "rating": 4.5,
+            "points": 13.5
+          },
+          "b": {
+            "marks": 5,
+            "designPoints": 20,
+            "rationale": "Bottleneck lies downstream despite visible queue and declining goods trips; reconstruct demand and reconcile spatial evidence.",
+            "rating": 4.5,
+            "points": 22.5
+          },
+          "c": {
+            "marks": 3,
+            "designPoints": 14.25,
+            "rationale": "Non-additive signal gain and discrete additional buses make pairwise feasibility a mechanism rather than a list of traffic measures.",
+            "rating": 4.75,
+            "points": 14.25
+          },
+          "d": {
+            "marks": 4,
+            "designPoints": 19.0,
+            "rationale": "Marginal additional bus and uncertain clinic-demand accounting create tight conditional rather than unconditional capacity feasibility.",
+            "rating": 4.75,
+            "points": 19.0
+          }
+        },
+        "predictedPctByLeaf": {
+          "ai": {
+            "pct": 35,
+            "rationale": "A reverse-sign trap affects full marks; simple normalisation offers partial credit."
+          },
+          "aii": {
+            "pct": 34,
+            "rationale": "Candidates may give the qualitative bus advantage but miss the common passenger denominator or existing deficit."
+          },
+          "b": {
+            "pct": 41,
+            "rationale": "Routine capacity reasoning earns some credit, but locating the actual constraint requires several linked operations."
+          },
+          "c": {
+            "pct": 28,
+            "rationale": "Only one two-measure package meets the reserve; ignoring new bus trips or state-dependent capacity changes the comparison."
+          },
+          "d": {
+            "pct": 30,
+            "rationale": "Full credit requires distinguishing spare seats from added trips and treating access as a capacity constraint."
+          }
+        }
+      }
+    },
+    {
+      "questionNumber": 4,
+      "section": "E",
+      "topicCode": "ZD",
+      "crossTopics": [],
+      "elective": "ZD",
+      "marks": 18,
+      "stemZh": "圖 4a–4d 為珠江三角洲內兩個假設地區的資料，並非實際地區統計。圖 4b 的年產量假設全部售出，用以估算銷售額。（資料來源：虛構數據，只供練習）",
+      "stemEn": "Figures 4a–4d give data for two hypothetical districts in the Zhujiang Delta, not actual regional statistics. Annual output in Figure 4b is assumed sold in full for estimating sales value. (Source: fictional data, for practice only)",
+      "figures": [
+        {
+          "id": "F4a",
+          "kind": "sketchmap",
+          "titleZh": "圖 4a：珠江三角洲某假設地區兩年的土地利用",
+          "titleEn": "Figure 4a: Land use in a hypothetical district of the Zhujiang Delta in two years",
+          "figureSpecId": "G4-P2Q4-a",
+          "imageDescription": "【構圖】兩幅同尺度圖，北向上，4 km×4 km，方格每 0.5 km。以簡化區域代表珠江三角洲某地區 A；北側為通往城市市場道路。2012 年：果園為連續地塊，x=0.5–3.5,y=0.5–2.5（6 km²）；其餘以非果園用地顯示，北端 y=3–4 為村鎮與道路。2024 年：原果園內 x=1.5–2.5,y=0.5–2.5 改建工場及住宅（2 km²）；x=0.5–1.5,y=2.0–2.5 改建冷藏物流站及道路（0.5 km²）；其餘 3.5 km² 仍為果園，形成東西兩片。工場旁 x=2.0–2.5,y=2.5–3.0 有密閉菇房（2012 年為非果園用地）。舊果園其餘部分無菇房。另一小插圖地區 B，鄰近區 A，散佈農戶，農路不連接貨車主路，住宅與農地分開。不要畫轉變箭嘴或分析。 【標示】地區 A/B、果園、工場/住宅、物流站/道路、菇房、其他土地、北箭嘴、比例尺。虛構數據。【追加數據】2012 年果園至北面市場道路有兩條各闊 6 m 的農路；2024 年東西兩片之間穿越工場的通道封閉，西片保留 6 m 農路，東片只餘 2 m 農路。2024 年西片 150 ha、東片 200 ha（圖上地塊須與原面積相符：西片原 200 ha 減 50 ha；東片 200 ha）。"
+        },
+        {
+          "id": "F4b",
+          "kind": "table",
+          "titleZh": "圖 4b：地區 A 的農業資料",
+          "titleEn": "Figure 4b: Agricultural data for District A",
+          "figureSpecId": "G4-P2Q4-b",
+          "imageDescription": "【構圖】原生表格。【數據】[{\"cellsZh\": [\"果園面積（公頃）\", \"600\", \"350\"], \"cellsEn\": [\"Orchard area (ha)\", \"600\", \"350\"]}, {\"cellsZh\": [\"鮮果年產量（公噸）\", \"7200\", \"4900\"], \"cellsEn\": [\"Annual fresh fruit output (tonnes)\", \"7200\", \"4900\"]}, {\"cellsZh\": [\"鮮果平均每公噸售價（元人民幣）\", \"4200\", \"6000\"], \"cellsEn\": [\"Mean fresh fruit price (RMB per tonne)\", \"4200\", \"6000\"]}, {\"cellsZh\": [\"鮮菇年產量（公噸）\", \"0\", \"1800\"], \"cellsEn\": [\"Annual fresh mushroom output (tonnes)\", \"0\", \"1800\"]}, {\"cellsZh\": [\"鮮菇平均每公噸售價（元人民幣）\", \"—\", \"18000\"], \"cellsEn\": [\"Mean fresh mushroom price (RMB per tonne)\", \"—\", \"18000\"]}, {\"cellsZh\": [\"農業勞工（人）\", \"420\", \"240\"], \"cellsEn\": [\"Agricultural labour (persons)\", \"420\", \"240\"]}, {\"cellsZh\": [\"果園西片勞工（人）\", \"—\", \"120\"], \"cellsEn\": [\"Western orchard workers (persons)\", \"—\", \"120\"]}, {\"cellsZh\": [\"果園東片勞工（人）\", \"—\", \"60\"], \"cellsEn\": [\"Eastern orchard workers (persons)\", \"—\", \"60\"]}, {\"cellsZh\": [\"果園每公頃最低採收勞工（人）\", \"0.5\", \"0.5\"], \"cellsEn\": [\"Minimum orchard harvest labour per hectare (persons)\", \"0.5\", \"0.5\"]}, {\"cellsZh\": [\"鮮菇每年用電（千 kWh）\", \"0\", \"540\"], \"cellsEn\": [\"Annual mushroom electricity use (thousand kWh)\", \"0\", \"540\"]}]【標示】中英欄名；虛構數據。",
+          "tableData": {
+            "columnsZh": [
+              "項目",
+              "2012 年",
+              "2024 年"
+            ],
+            "columnsEn": [
+              "Item",
+              "2012",
+              "2024"
+            ],
+            "rows": [
+              {
+                "cellsZh": [
+                  "果園面積（公頃）",
+                  "600",
+                  "350"
+                ],
+                "cellsEn": [
+                  "Orchard area (ha)",
+                  "600",
+                  "350"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "鮮果年產量（公噸）",
+                  "7200",
+                  "4900"
+                ],
+                "cellsEn": [
+                  "Annual fresh fruit output (tonnes)",
+                  "7200",
+                  "4900"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "鮮果平均每公噸售價（元人民幣）",
+                  "4200",
+                  "6000"
+                ],
+                "cellsEn": [
+                  "Mean fresh fruit price (RMB per tonne)",
+                  "4200",
+                  "6000"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "鮮菇年產量（公噸）",
+                  "0",
+                  "1800"
+                ],
+                "cellsEn": [
+                  "Annual fresh mushroom output (tonnes)",
+                  "0",
+                  "1800"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "鮮菇平均每公噸售價（元人民幣）",
+                  "—",
+                  "18000"
+                ],
+                "cellsEn": [
+                  "Mean fresh mushroom price (RMB per tonne)",
+                  "—",
+                  "18000"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "農業勞工（人）",
+                  "420",
+                  "240"
+                ],
+                "cellsEn": [
+                  "Agricultural labour (persons)",
+                  "420",
+                  "240"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "果園西片勞工（人）",
+                  "—",
+                  "120"
+                ],
+                "cellsEn": [
+                  "Western orchard workers (persons)",
+                  "—",
+                  "120"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "果園東片勞工（人）",
+                  "—",
+                  "60"
+                ],
+                "cellsEn": [
+                  "Eastern orchard workers (persons)",
+                  "—",
+                  "60"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "果園每公頃最低採收勞工（人）",
+                  "0.5",
+                  "0.5"
+                ],
+                "cellsEn": [
+                  "Minimum orchard harvest labour per hectare (persons)",
+                  "0.5",
+                  "0.5"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "鮮菇每年用電（千 kWh）",
+                  "0",
+                  "540"
+                ],
+                "cellsEn": [
+                  "Annual mushroom electricity use (thousand kWh)",
+                  "0",
+                  "540"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "F4c",
+          "kind": "photo-desc",
+          "titleZh": "圖 4c：地區 A 一間鮮菇生產場的照片描述",
+          "titleEn": "Figure 4c: Photo description of a fresh mushroom farm in District A",
+          "figureSpecId": "G4-P2Q4-c",
+          "imageDescription": "【構圖】照片描述文字框，不生成照片。【數據】圖中一個 20 m × 10 m 的菇房，栽培架覆蓋地面 120 m²，每架有四層同面積栽培面。普通平面栽培每 1 m² 地面有 0.8 m² 栽培面。每日採收鮮菇 4.0 公噸；未冷藏運送到市場需 3 小時，冷藏運送需 2 小時。買家要求 2.5 小時內送達或全程維持 4°C 以下。某日冷藏車因維修只能載 3.6 公噸，普通車可載 1.0 公噸。【標示】A 20 m × 10 m mushroom room contains racks covering 120 m² of ground, each with four equal-area growing levels. Conventional single-level cultivation provides 0.8 m² of growing surface per m² of ground. Daily harvest is 4.0 tonnes; unrefrigerated delivery to market takes 3 hours and refrigerated delivery 2 hours. Buyers require arrival within 2.5 hours or a temperature below 4°C throughout. On a day of maintenance, refrigerated vehicles can carry 3.6 tonnes and ordinary vehicles 1.0 tonne.",
+          "descZh": "圖中一個 20 m × 10 m 的菇房，栽培架覆蓋地面 120 m²，每架有四層同面積栽培面。普通平面栽培每 1 m² 地面有 0.8 m² 栽培面。每日採收鮮菇 4.0 公噸；未冷藏運送到市場需 3 小時，冷藏運送需 2 小時。買家要求 2.5 小時內送達或全程維持 4°C 以下。某日冷藏車因維修只能載 3.6 公噸，普通車可載 1.0 公噸。",
+          "descEn": "A 20 m × 10 m mushroom room contains racks covering 120 m² of ground, each with four equal-area growing levels. Conventional single-level cultivation provides 0.8 m² of growing surface per m² of ground. Daily harvest is 4.0 tonnes; unrefrigerated delivery to market takes 3 hours and refrigerated delivery 2 hours. Buyers require arrival within 2.5 hours or a temperature below 4°C throughout. On a day of maintenance, refrigerated vehicles can carry 3.6 tonnes and ordinary vehicles 1.0 tonne."
+        },
+        {
+          "id": "F4d",
+          "kind": "table",
+          "titleZh": "圖 4d：地區 B 擬引入地區 A 菇房技術的條件（2024 年）",
+          "titleEn": "Figure 4d: Conditions for introducing District A mushroom-room technology to District B (2024)",
+          "figureSpecId": "G4-P2Q4-d",
+          "imageDescription": "【構圖】原生表格。【數據】[{\"cellsZh\": [\"完整地段（公頃）\", \"0.30\", \"0.36\"], \"cellsEn\": [\"Contiguous site (ha)\", \"0.30\", \"0.36\"]}, {\"cellsZh\": [\"技術人員（每班人數）\", \"3\", \"2\"], \"cellsEn\": [\"Technicians (per shift)\", \"3\", \"2\"]}, {\"cellsZh\": [\"停電時備用電源（小時）\", \"6\", \"4\"], \"cellsEn\": [\"Backup power during outage (hours)\", \"6\", \"4\"]}, {\"cellsZh\": [\"每日鮮菇產量（公噸）\", \"4.0\", \"4.0（預計）\"], \"cellsEn\": [\"Daily fresh mushroom output (tonnes)\", \"4.0\", \"4.0 (projected)\"]}, {\"cellsZh\": [\"每日可冷藏運送及確定買家接收量（公噸）\", \"4.0\", \"3.6\"], \"cellsEn\": [\"Daily refrigerated delivery and confirmed buyer intake (tonnes)\", \"4.0\", \"3.6\"]}]【標示】中英欄名 （資料來源：虛構數據，只供練習）",
+          "tableData": {
+            "columnsZh": [
+              "項目",
+              "需要／規定",
+              "B 可提供"
+            ],
+            "columnsEn": [
+              "Item",
+              "Requirement",
+              "Available in B"
+            ],
+            "rows": [
+              {
+                "cellsZh": [
+                  "完整地段（公頃）",
+                  "0.30",
+                  "0.36"
+                ],
+                "cellsEn": [
+                  "Contiguous site (ha)",
+                  "0.30",
+                  "0.36"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "技術人員（每班人數）",
+                  "3",
+                  "2"
+                ],
+                "cellsEn": [
+                  "Technicians (per shift)",
+                  "3",
+                  "2"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "停電時備用電源（小時）",
+                  "6",
+                  "4"
+                ],
+                "cellsEn": [
+                  "Backup power during outage (hours)",
+                  "6",
+                  "4"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "每日鮮菇產量（公噸）",
+                  "4.0",
+                  "4.0（預計）"
+                ],
+                "cellsEn": [
+                  "Daily fresh mushroom output (tonnes)",
+                  "4.0",
+                  "4.0 (projected)"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "每日可冷藏運送及確定買家接收量（公噸）",
+                  "4.0",
+                  "3.6"
+                ],
+                "cellsEn": [
+                  "Daily refrigerated delivery and confirmed buyer intake (tonnes)",
+                  "4.0",
+                  "3.6"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 4,
+          "questionTextZh": "參考圖 4a 及 4b。比較地區 A 兩片剩餘果園的規模及貨車可達度；解釋為何較大的剩餘果園未必較有利於商品生產，並將此差異與 2012–2024 年土地轉變聯繫。 (4 分)",
+          "questionTextEn": "With reference to Figures 4a and 4b, compare the size and goods-vehicle accessibility of the two remaining orchard patches in District A. Explain why the larger surviving patch need not be more favourable for commercial production, relating the contrast to land-use change from 2012 to 2024. (4 marks)",
+          "task": "explain",
+          "figureRefs": [
+            "G4-P2Q4-a",
+            "G4-P2Q4-b"
+          ],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 4,
+          "questionTextZh": "參考圖 4b。以 2012 年果園每公頃產量不變為假設，推算 2024 年剩餘果園的鮮果產量。比較該推算與實際產量，並評估 2012–2024 年地區 A 鮮果及鮮菇的合計銷售表現。 (4 分)",
+          "questionTextEn": "With reference to Figure 4b, estimate 2024 fresh fruit output if 2012 orchard yield per hectare had remained unchanged. Compare this estimate with observed output and assess the combined sales performance of fruit and mushrooms in District A from 2012 to 2024. (4 marks)",
+          "task": "explain",
+          "figureRefs": [
+            "G4-P2Q4-b"
+          ],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "c",
+          "marks": 6,
+          "questionTextZh": "回答下列問題。 (6 分)",
+          "questionTextEn": "Answer the following questions. (6 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "questionTextZh": "參考圖 4a 及 4b，評估地區 A 的勞工分佈及農路情況，指出東片面對的兩項營運限制。 (2 分)",
+              "questionTextEn": "With reference to Figures 4a and 4b, assess the distribution of labour and farm-road conditions in District A and identify two operational constraints in the eastern orchard. (2 marks)",
+              "task": "identify",
+              "figureRefs": [
+                "G4-P2Q4-a",
+                "G4-P2Q4-b"
+              ],
+              "drawTask": null,
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 4,
+              "questionTextZh": "參考圖 4a–4c。解釋菇房設計對土地利用的作用，並評估在圖 4c 所述維修日（該日冷藏車合共只能運載 3.6 公噸，不能再行第二趟），該場能否以現有車輛滿足全部買家的交貨條件。 (4 分)",
+              "questionTextEn": "With reference to Figures 4a–4c, explain the effect of mushroom-room design on land use and assess whether the farm can meet all buyers’ delivery conditions with the available vehicles on the maintenance day in Figure 4c (refrigerated vehicles can carry 3.6 tonnes in total that day, with no second trip). (4 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G4-P2Q4-a",
+                "G4-P2Q4-b",
+                "G4-P2Q4-c"
+              ],
+              "drawTask": null,
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "d",
+          "marks": 4,
+          "questionTextZh": "試討論在圖 4d 所列條件下，地區 B 若直接引入 A 的菇房生產方式，是否能長遠提高農戶的經濟收益。 (4 分)",
+          "questionTextEn": "Discuss whether directly introducing District A’s mushroom-room production method in District B under the conditions in Figure 4d would raise farmers’ economic returns in the long run. (4 marks)",
+          "task": "discuss",
+          "figureRefs": [
+            "G4-P2Q4-a",
+            "G4-P2Q4-b",
+            "G4-P2Q4-c",
+            "G4-P2Q4-d"
+          ],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": false,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": true,
+      "difficultyGrade": 4.75,
+      "difficultyScore": 4.75,
+      "_verify": {
+        "reference": "2023 P2 D Q4",
+        "skeleton": "reconstruct fragmented area and access ranking → counterfactual unchanged yield and sales mix → recover local labour deficit from aggregate surplus → test rack footprint and time-qualified logistics → retain technology transfer feasibility",
+        "skeleton-differs": "Prior baseline stated the output direction and described equipment explicitly; now counterfactual land effect, spatial mismatch and delivery acceptance threshold replace the direct-read tasks.",
+        "motif": "inverse (output intensity) + competing constraints (local labour and market)",
+        "setting": "Same hypothetical Zhujiang Delta A/B; east/west 200/150 ha, access 2/6 m, labour 60/120, four-tier 480 m², maintenance capacity 3.6 t.",
+        "difficultyRationale": "a: Area reconstruction and severance reverse an area-based location ranking; spatial explanation is needed beyond counting loss.; b: Counterfactual yield isolates land loss from intensity and separates opposite mass/revenue directions without stating either result.; ci: Aggregate surplus coexists with local deficit and spatial transfer constraint; short response limits depth.; cii: Separate vertical-footprint and compliant-delivery constraints; nominal combined cargo capacity masks a binding quality/time condition.; d: Four interacting non-substitutable constraints, transfer of production system not simply output comparison.",
+        "difficultyByLeaf": {
+          "a": {
+            "marks": 4,
+            "designPoints": 19.0,
+            "rationale": "Area reconstruction and severance reverse an area-based location ranking; spatial explanation is needed beyond counting loss.",
+            "rating": 4.5,
+            "points": 18.0
+          },
+          "b": {
+            "marks": 4,
+            "designPoints": 19.0,
+            "rationale": "Counterfactual yield isolates land loss from intensity and separates opposite mass/revenue directions without stating either result.",
+            "rating": 4.75,
+            "points": 19.0
+          },
+          "ci": {
+            "marks": 2,
+            "designPoints": 9.5,
+            "rationale": "Aggregate surplus coexists with local deficit and spatial transfer constraint; short response limits depth.",
+            "rating": 4.5,
+            "points": 9.0
+          },
+          "cii": {
+            "marks": 4,
+            "designPoints": 19.0,
+            "rationale": "Separate vertical-footprint and compliant-delivery constraints; nominal combined cargo capacity masks a binding quality/time condition.",
+            "rating": 4.75,
+            "points": 19.0
+          },
+          "d": {
+            "marks": 4,
+            "designPoints": 19,
+            "rationale": "Four interacting non-substitutable constraints, transfer of production system not simply output comparison.",
+            "rating": 4.75,
+            "points": 19.0
+          }
+        },
+        "predictedPctByLeaf": {
+          "a": {
+            "pct": 34,
+            "rationale": "Some can describe contraction but cannot reconcile the larger patch with poorer accessibility."
+          },
+          "b": {
+            "pct": 30,
+            "rationale": "Full credit requires a reconstructed no-yield-change baseline and revenue mix rather than direct table reading."
+          },
+          "ci": {
+            "pct": 33,
+            "rationale": "A district-wide ratio gives a misleading answer unless disaggregated spatially."
+          },
+          "cii": {
+            "pct": 29,
+            "rationale": "The capacity appears sufficient until time and refrigeration are tested independently."
+          },
+          "d": {
+            "pct": 34,
+            "rationale": "Most can mention a land advantage; the simultaneous bottlenecks and profit caveat discriminate."
+          }
+        }
+      }
+    },
+    {
+      "questionNumber": 5,
+      "section": "F",
+      "topicCode": "DE",
+      "crossTopics": [],
+      "elective": "DE",
+      "marks": 12,
+      "stemZh": "香港 1991–2020 年的氣候平均值顯示降雨集中在暖季。假設香港兩處坡度相若的斜坡甲及乙下方均有道路：甲有薄層鬆散土壤，乙有裂隙發育的較厚風化層及深處低透水岩層界面；乙上方山坡的裂隙與該界面相連。以下數值為假設：兩處斜坡的面積相同。暴雨 X 在兩小時內均勻下雨 120 mm，暴雨 Y 在十小時內均勻下雨 100 mm；兩場雨前的土層含水狀況相同。甲、乙的有效入滲速率上限分別為 15 及 25 mm/h；乙深界面上方需累積淨入滲 80 mm 才可能達到危險水壓，雨期內界面排走的水可忽略。（資料來源：虛構數據，只供練習）",
+      "stemEn": "Hong Kong’s 1991–2020 climatic normals show rainfall concentrated in the warmer season. Assume two Hong Kong slopes A and B of similar steepness have roads below them. A has a thin loose soil layer; B has thicker fractured weathered material and a deep low-permeability rock contact. Fractures upslope of B connect to that contact. Assume equal slope areas. Storm X delivers 120 mm uniformly in two hours, storm Y 100 mm uniformly in ten hours, with identical antecedent moisture. Effective infiltration capacities of A and B are 15 and 25 mm/h respectively. At B, 80 mm of cumulative net infiltration above the deep contact may generate hazardous pore pressure; drainage at the contact during either storm is negligible. (Source: fictional data, for practice only)",
+      "figures": [],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "questionTextZh": "參考上述假設情境，解釋兩場暴雨如何使甲、乙斜坡的失穩風險在時間及深度上出現差異。評估以總雨量判斷兩坡危險程度的做法。 (6 分)",
+          "questionTextEn": "With reference to the hypothetical situation above, explain how the two storms may produce different timing and depths of instability on slopes A and B. Assess the use of total rainfall to rank danger on the two slopes. (6 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 6,
+          "questionTextZh": "若甲、乙各只能選一種主要工程措施：局部坡面防滲可減少本地入滲 70%，但乙有 60% 的深界面補給由坡外裂隙進入；坡腳攔截設施容量為 55 m³，甲、乙預計最大滑動碎屑量分別為 35 及 90 m³。試討論減少雨水滲入的工程是否在長遠均比坡腳攔截工程有效地保障下方道路。 (6 分)",
+          "questionTextEn": "If A and B can each receive only one principal engineering measure, local surface protection reduces local infiltration by 70%, but 60% of B’s deep-contact recharge enters via fractures beyond the treated slope. A toe interception facility holds 55 m³; estimated maximum slide debris volumes are 35 m³ at A and 90 m³ at B. Discuss whether infiltration-reduction works would be more effective in the long run than toe interception in protecting both roads. (6 marks)",
+          "task": "discuss",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": true,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": true,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "_verify": {
+        "reference": "2023 P2 E Q5",
+        "skeleton": "separate equal-antecedent intensity and infiltration regimes → recover deep threshold reversal → compare partial recharge intervention and finite interception",
+        "skeleton-differs": "Baseline qualitative shallow/deep contrast retained but now a lower-total event crosses a deep threshold and engineered capacity is conditioned by external recharge and volume.",
+        "motif": "competing constraints (infiltration versus interception)",
+        "setting": "Hypothetical HK slopes A/B; storms 120/2h and 100/10h, infiltration caps 15/25, deep threshold80; 70% local protection, 60% external recharge, 55 m³ interception.",
+        "difficultyRationale": "a: Controlled rainfall contrast reverses total-rain ranking for deep failure and distinguishes surface versus subsurface hazard.; b: External recharge weakens a nominal treatment, and separate debris volume and event thresholds change the ranking.",
+        "difficultyByLeaf": {
+          "a": {
+            "marks": 6,
+            "designPoints": 28.5,
+            "rationale": "Controlled rainfall contrast reverses total-rain ranking for deep failure and distinguishes surface versus subsurface hazard.",
+            "rating": 4.5,
+            "points": 27.0
+          },
+          "b": {
+            "marks": 6,
+            "designPoints": 28.5,
+            "rationale": "External recharge weakens a nominal treatment, and separate debris volume and event thresholds change the ranking.",
+            "rating": 4.75,
+            "points": 28.5
+          }
+        },
+        "predictedPctByLeaf": {
+          "a": {
+            "pct": 34,
+            "rationale": "Some will derive intensity but omit the infiltration threshold and delayed deep response."
+          },
+          "b": {
+            "pct": 30,
+            "rationale": "A defensible judgement must distinguish local and external recharge and prevention versus interception."
+          }
+        }
+      }
+    },
+    {
+      "questionNumber": 6,
+      "section": "F",
+      "topicCode": "WC",
+      "crossTopics": [],
+      "elective": "WC",
+      "marks": 12,
+      "stemZh": "在一個虛構溫帶地區，源河盆位於高山迎風坡，河流春季主要由融雪補給；相鄰低地河盆位於山脈背風側，農業用水需求於暖季達高峰。兩河盆間已有調水管，但源河盆在部分年份冬季降雪偏少，低地在部分年份暖季降雨延後。（資料來源：虛構數據，只供練習）",
+      "stemEn": "In a fictional temperate region, the source basin lies on a windward mountain slope, with rivers mainly recharged by spring snowmelt. The adjacent lowland basin lies in the rain shadow and agricultural water demand peaks in the warm season. A transfer pipe already links the basins, but in some years winter snowfall in the source basin is low and in some years warm-season rain in the lowland is delayed. (Source: fictional data, for practice only)",
+      "figures": [],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "questionTextZh": "解釋自然因素如何使下述兩個河盆的乾旱在時間上出現錯配，並使下游農地面對的缺水情況持續。 (6 分)",
+          "questionTextEn": "Explain how physical factors can cause the timing of drought to differ between the two basins described below, and prolong water shortages on downstream farmland. (6 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 6,
+          "questionTextZh": "假設源河盆春、夏兩季扣除本地用水前可用水量，在正常年分別為 95、55 百萬 m³，在少雪年為 60、55 百萬 m³；每季須保留生態流量及本地用水合共 45 百萬 m³。低地春、夏兩季在維持本地生態流量後的農業缺水量分別為 8、34 百萬 m³。現有調水管每季最多輸水 18 百萬 m³，擬增至 30；低地現有蓄水設施可將春季多餘調水量的 80% 留至夏季，夏季最多可提取 12 百萬 m³。試討論增加輸水管容量是否是長遠減緩低地農業乾旱最重要的措施。 (6 分)",
+          "questionTextEn": "Assume available source-basin water before local use in spring and summer is 95 and 55 million m³ in a normal year, or 60 and 55 million m³ in a low-snow year; 45 million m³ must remain each season for ecological flows and local use. Lowland spring and summer agricultural deficits after maintaining local ecological flow are 8 and 34 million m³. The pipe carries at most 18 million m³ per season, proposed to rise to 30. Existing lowland storage retains 80% of surplus spring transfers for summer, with at most 12 million m³ released in summer. Discuss whether increasing pipe capacity is the most important long-term measure for reducing lowland agricultural drought. (6 marks)",
+          "task": "discuss",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": true,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": false,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "_verify": {
+        "reference": "2023 P2 E Q6",
+        "skeleton": "retain asynchronous drought causes → recover transferable seasonal surplus → propagate storage loss and release cap across year types → rank interventions conditionally",
+        "skeleton-differs": "Prior baseline conditional ranking retained; quantified two-season state-dependent source/conveyance/storage balance adds a binding transfer-versus-storage limit.",
+        "motif": "discrete feasibility (seasonal water balance)",
+        "setting": "Same fictional snowmelt/rain-shadow basins; seasonal 95/55 vs 60/55, reserve45, deficit8/34, pipe18→30, retention80%, release12.",
+        "difficultyRationale": "a: Temporal lags across different hydrological stores and atmospheric regimes; requires causal sequencing.; b: The source, conveyance, seasonal deficit, retention loss and storage-release ceilings bind in different regimes; the correct priority is not recoverable from a single comparison.",
+        "difficultyByLeaf": {
+          "a": {
+            "marks": 6,
+            "designPoints": 23,
+            "rationale": "Temporal lags across different hydrological stores and atmospheric regimes; requires causal sequencing.",
+            "rating": 4.0,
+            "points": 24.0
+          },
+          "b": {
+            "marks": 6,
+            "designPoints": 28.5,
+            "rationale": "The source, conveyance, seasonal deficit, retention loss and storage-release ceilings bind in different regimes; the correct priority is not recoverable from a single comparison.",
+            "rating": 5.0,
+            "points": 30.0
+          }
+        },
+        "predictedPctByLeaf": {
+          "a": {
+            "pct": 48,
+            "rationale": "Basic drought factors familiar, but explaining asynchronous impacts is less routine."
+          },
+          "b": {
+            "pct": 27,
+            "rationale": "Full credit needs both seasonal water budgets and a conditional priority across year types; generic transfer arguments earn only partial credit."
+          }
+        }
+      }
+    },
+    {
+      "questionNumber": 7,
+      "section": "F",
+      "topicCode": "TR",
+      "crossTopics": [],
+      "elective": "TR",
+      "marks": 12,
+      "stemZh": "香港在 2014 年公布的鐵路發展策略重申以鐵路為公共運輸骨幹。假設同一條向市區行駛的鐵路有兩類發展節點：甲在既有市區，可重用舊用地，鄰近大量職位，但附近往市區的路段在早上接近容量上限；乙位於外圍、較多可發展土地，車站附近路段仍有剩餘容量，前往市區的列車須經甲附近路段。兩處住宅地段 A1、B1 與各自車站的直線距離均為 320 m。A1 經現有街道步行 520 m，需等候兩次過路燈各 1 分鐘；B1 步行 780 m，無過路等候。步行速度假設為每分鐘 60 m。A1、B1 各有 900 名居民，預計每日早上有 45% 居民需要乘車往市區。A1 可開闢一條 360 m 路徑，但每分鐘最多通過 18 人；B1 可改設 480 m 無障礙路徑，每分鐘最多通過 12 人。乘客主要在 20 分鐘內抵達，假設均勻分佈。（資料來源：虛構數據，只供練習）",
+      "stemEn": "Hong Kong’s Railway Development Strategy announced in 2014 reaffirmed rail as the public transport backbone. Assume two development nodes on the same citybound railway. A is in an existing urban area with land available for reuse and many nearby jobs, but its nearby citybound section is near capacity in the morning. B is peripheral, with more developable land and spare capacity near its station; citybound trains must pass through the section near A. Housing sites A1 and B1 are each 320 m in straight-line distance from their respective stations. A1’s existing walk is 520 m with two crossing waits of one minute each; B1’s walk is 780 m without waits. Assume walking speed 60 m/min. Each site has 900 residents; 45% are expected to travel citybound each morning. A1 could gain a 360 m path allowing at most 18 persons per minute; B1 could gain a 480 m accessible path allowing at most 12 persons per minute. Arrivals are concentrated uniformly in a 20-minute period. (Source: fictional data, for practice only)",
+      "figures": [],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "questionTextZh": "參考 A1、B1 地段資料，評估新增行人連接能否使兩地的公共運輸導向發展更有效。由兩地差異推論該發展模式應具備的空間特徵。 (6 分)",
+          "questionTextEn": "With reference to the A1 and B1 site data, assess whether the proposed pedestrian connections would make transit-oriented development more effective at both sites. Infer the spatial characteristics needed for such development from their differences. (6 marks)",
+          "task": "describe",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 6,
+          "questionTextZh": "假設新增住宅可供 1600 名居民入住，60% 在繁忙一小時外出上班。若集中在甲類站，40% 上班居民可在本區步行上班，其餘向市區乘鐵路；若集中在乙類站，現時只有 10% 可本區步行上班，但若增設職位可提升至 45%。乙站附近路段每小時餘量 1000 人，甲附近往市區路段每小時餘量 550 人。試討論將新增住宅集中在乙類而非甲類車站附近，是否在長遠更能促進有效率的城市擴張。 (6 分)",
+          "questionTextEn": "Assume additional housing accommodates 1600 residents, 60% leaving for work in the peak hour. Near Type A stations, 40% of these workers can walk to jobs locally and the rest travel citybound by rail. Near Type B stations, only 10% can presently walk to local jobs, but providing jobs could raise this to 45%. Spare hourly capacity near B is 1000 passengers; the citybound section near A has 550. Discuss whether concentrating the additional housing near Type B rather than Type A stations would better promote efficient urban expansion in the long run. (6 marks)",
+          "task": "discuss",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": true,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": true,
+      "difficultyGrade": 4.75,
+      "difficultyScore": 4.75,
+      "_verify": {
+        "reference": "2023 P2 E Q7",
+        "skeleton": "recover network accessibility under equal radius → test route throughput against arrivals → derive downstream capacity and local-employment threshold → condition spatial development ranking",
+        "skeleton-differs": "Baseline recalled TOD and qualitative route crowding; now both shorter routes overload and both development nodes initially violate a shared downstream capacity, with counterfactual threshold.",
+        "motif": "discrete feasibility (network access and downstream capacity)",
+        "setting": "Same hypothetical HK A/B nodes; 320m radius, routes 520/780→360/480, 18/12 per min, 405 users; 960 peak workers, local shares40/10/45%, rail550/1000.",
+        "difficultyRationale": "a: Network distance saving and throughput point in opposite directions; urban spatial features must be inferred from the constrained access problem.; b: Both nodes initially breach the downstream constraint; a derived local-job threshold reverses feasibility under a counterfactual rather than privileging peripheral supply.",
+        "difficultyByLeaf": {
+          "a": {
+            "marks": 6,
+            "designPoints": 28.5,
+            "rationale": "Network distance saving and throughput point in opposite directions; urban spatial features must be inferred from the constrained access problem.",
+            "rating": 4.75,
+            "points": 28.5
+          },
+          "b": {
+            "marks": 6,
+            "designPoints": 28.5,
+            "rationale": "Both nodes initially breach the downstream constraint; a derived local-job threshold reverses feasibility under a counterfactual rather than privileging peripheral supply.",
+            "rating": 4.75,
+            "points": 28.5
+          }
+        },
+        "predictedPctByLeaf": {
+          "a": {
+            "pct": 30,
+            "rationale": "Candidates who know TOD terminology still need to derive path queues and link mixed land use to demand."
+          },
+          "b": {
+            "pct": 29,
+            "rationale": "Candidates must infer the common bottleneck and compare the scale of employment change, not merely list TOD advantages."
+          }
+        }
+      }
+    },
+    {
+      "questionNumber": 8,
+      "section": "F",
+      "topicCode": "ZD",
+      "crossTopics": [],
+      "elective": "ZD",
+      "marks": 12,
+      "stemZh": "珠江三角洲在 1985–2020 年間的土地利用研究顯示，區域整體耕地減少，不透水用地增加。以下問題關於土地利用轉變的空間方式及其環境影響。假設區內兩個面積各 100 km² 的地帶，1985 年的建成區面積分別為 甲 12、乙 38 km²；2020 年分別為 甲 32、乙 58 km²。新增建成區中，甲有 15 km² 位於原建成區外緣、5 km² 位於區內空隙；乙相應為 7 及 13 km²。甲新增道路 24 km、乙 8 km；兩區同期新增工業樓面分別為 6 及 10 百萬 m²。（資料來源：虛構數據，只供練習）",
+      "stemEn": "Studies of land use in the Zhujiang Delta from 1985 to 2020 show an overall decline in cropland and an increase in impervious land. The following questions concern the spatial forms of land-use change and their environmental impacts. Assume two 100 km² zones in the region. Built-up area in 1985 is 12 km² in A and 38 in B; in 2020 it is 32 and 58 respectively. Of the added built-up area, A has 15 km² at existing settlement edges and 5 in internal gaps; B has 7 and 13 respectively. A adds 24 km of roads and B 8 km; added industrial floor space is 6 and 10 million m² respectively. (Source: fictional data, for practice only)",
+      "figures": [],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "questionTextZh": "參考上述兩個假設地帶，描述及解釋珠江三角洲 1980 年代至 2020 年間的城市工業土地利用轉變，評估以建成區增長率判斷工業發展強度及空間擴張方式的可靠性。 (6 分)",
+          "questionTextEn": "With reference to the two hypothetical zones above, describe and explain changes towards urban-industrial land use in the Zhujiang Delta between the 1980s and 2020, assessing the reliability of built-up growth rate as an indicator of industrial development intensity and the form of spatial expansion. (6 marks)",
+          "task": "describe",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 6,
+          "questionTextZh": "假設某地區在 2000 年前以向外擴展為主，自 2000 年起改以填補建成區空地為主，每年新增不透水面均為 2 km²。一次 50 mm 暴雨，新增不透水面徑流系數為 0.9；外擴原地表為 0.4，填補原地表為 0.2。兩種位置下游排水系統可接收的額外暴雨徑流量分別為 60,000 及 55,000 m³。試討論該轉變是否會減少發展對環境狀況的負面影響。 (6 分)",
+          "questionTextEn": "Assume a district shifts from predominantly outward expansion before 2000 to infilling built-up gaps from 2000 onwards, adding 2 km² of impervious surface annually in either case. In a 50 mm storm the new impervious surface has runoff coefficient 0.9; original surfaces at expansion and infill sites have coefficients 0.4 and 0.2 respectively. Downstream drainage can accommodate additional storm runoff of 60,000 and 55,000 m³ respectively. Discuss whether this shift would reduce the adverse environmental impacts of development. (6 marks)",
+          "task": "discuss",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": true,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": true,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "_verify": {
+        "reference": "2023 P2 E Q8",
+        "skeleton": "recover opposite growth-rate and floor-space intensity rankings under equal land addition → classify edge/infill mix → compare incremental runoff and drainage limit under equal impervious addition → weigh local/regional consequences",
+        "skeleton-differs": "Baseline discussed edge and infill qualitatively and held area equal; now rate-denominator reversal and binding pre-surface-adjusted runoff capacity change the evidence-based evaluation.",
+        "motif": "sign/phase (growth-rate versus intensity and local/regional impact)",
+        "setting": "Hypothetical ZDR A/B 100km², built12/38→32/58, edge15/7, floorspace6/10m m²; equal 2km² impervious, runoff0.4/0.2→0.9, receiving60k/55k m³.",
+        "difficultyRationale": "a: Equal absolute land change produces opposite growth and industrial-intensity rankings; spatial drivers must be reconstructed from the mix.; b: The equal-area control conceals different pre-conversion surfaces and receiving capacities; the local hydrological ranking opposes a plausible regional ecological ranking.",
+        "difficultyByLeaf": {
+          "a": {
+            "marks": 6,
+            "designPoints": 28.5,
+            "rationale": "Equal absolute land change produces opposite growth and industrial-intensity rankings; spatial drivers must be reconstructed from the mix.",
+            "rating": 4.5,
+            "points": 27.0
+          },
+          "b": {
+            "marks": 6,
+            "designPoints": 28.5,
+            "rationale": "The equal-area control conceals different pre-conversion surfaces and receiving capacities; the local hydrological ranking opposes a plausible regional ecological ranking.",
+            "rating": 4.75,
+            "points": 28.5
+          }
+        },
+        "predictedPctByLeaf": {
+          "a": {
+            "pct": 34,
+            "rationale": "Relative growth is easy to misread; full marks also require distinguishing edge versus infill and explaining drivers."
+          },
+          "b": {
+            "pct": 30,
+            "rationale": "Many can discuss sprawl but may not isolate incremental runoff from total runoff and test the receiving system."
+          }
+        }
+      }
+    }
+  ]
+}

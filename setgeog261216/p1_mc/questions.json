@@ -1,0 +1,2080 @@
+{
+  "subjectCode": "geog",
+  "paperNo": 1,
+  "year": "GEOG-SET-4",
+  "format": "2025",
+  "paperTitleZh": "地理 全新模擬卷 — 卷一",
+  "paperTitle": "Geography Mock — Paper 1",
+  "durationMinutes": 165,
+  "totalMarks": 86,
+  "sectionMarks": {
+    "A": 20,
+    "B": 18,
+    "C": 36,
+    "D": 12
+  },
+  "noticeZh": "非官方模擬練習 · 只供溫習之用",
+  "noticeEn": "Unofficial mock paper · for revision only",
+  "instructionsZh": "細閱各題及附圖的資料。",
+  "instructionsEn": "Read each question and its accompanying material carefully.",
+  "answerRule": "甲部及乙部各題均須作答。丙部選答兩題，丁部選答一題。",
+  "answerRuleEn": "Answer all questions in Sections A and B, any two questions in Section C and any one question in Section D.",
+  "mapSpec": {
+    "nameZh": "礫穗灣",
+    "nameEn": "Grainshingle Bay",
+    "scale": 20000,
+    "contourInterval": 20,
+    "fictional": true,
+    "figureSpecId": "G4-MAP",
+    "grid": {
+      "eastMin": 73,
+      "eastMax": 78,
+      "northMin": 24,
+      "northMax": 28
+    },
+    "points": {
+      "P": {
+        "ref": "735265",
+        "height": 40,
+        "labelZh": "高程點 P",
+        "labelEn": "Spot height P"
+      },
+      "R": {
+        "ref": "745265",
+        "height": 160,
+        "labelZh": "三角網測站 R",
+        "labelEn": "Trigonometrical station R"
+      },
+      "T": {
+        "ref": "757256",
+        "height": 40,
+        "labelZh": "界標 T",
+        "labelEn": "Marker T"
+      },
+      "U": {
+        "ref": "740273",
+        "height": 60,
+        "labelZh": "高程點 U",
+        "labelEn": "Spot height U"
+      },
+      "V": {
+        "ref": "760273",
+        "height": 80,
+        "labelZh": "高程點 V",
+        "labelEn": "Spot height V"
+      },
+      "M": {
+        "ref": "750273",
+        "height": 120,
+        "labelZh": "高程點 M",
+        "labelEn": "Spot height M"
+      }
+    },
+    "routes": {
+      "R1": {
+        "via": [
+          "P",
+          "R"
+        ],
+        "descZh": "由 P 至 R 的直線小徑",
+        "descEn": "Straight footpath P to R"
+      },
+      "R2": {
+        "via": [
+          "U",
+          "M",
+          "V"
+        ],
+        "descZh": "由 U 經 M 至 V 的小徑",
+        "descEn": "Footpath U via M to V"
+      }
+    },
+    "areas": {
+      "A1": {
+        "polygon": [
+          "767240",
+          "774240",
+          "774247",
+          "767247"
+        ],
+        "descZh": "魚塘",
+        "descEn": "Fish ponds"
+      },
+      "A2": {
+        "polygon": [
+          "767247",
+          "774247",
+          "774254",
+          "767254"
+        ],
+        "descZh": "農地",
+        "descEn": "Farmland"
+      },
+      "A3": {
+        "polygon": [
+          "767254",
+          "774254",
+          "774262",
+          "767262"
+        ],
+        "descZh": "康樂用地",
+        "descEn": "Recreational land use"
+      },
+      "A4": {
+        "polygon": [
+          "767262",
+          "774262",
+          "774270",
+          "767270"
+        ],
+        "descZh": "社團用地",
+        "descEn": "Institutional land use"
+      },
+      "A5": {
+        "polygon": [
+          "767270",
+          "774270",
+          "774280",
+          "767280"
+        ],
+        "descZh": "住宅用地",
+        "descEn": "Residential land use"
+      },
+      "A6": {
+        "polygon": [
+          "751251",
+          "759251",
+          "759259",
+          "751259"
+        ],
+        "descZh": "林地",
+        "descEn": "Woodland"
+      },
+      "A7": {
+        "polygon": [
+          "760262",
+          "766262",
+          "766270",
+          "760270"
+        ],
+        "descZh": "商業用地",
+        "descEn": "Commercial land use"
+      },
+      "A8": {
+        "polygon": [
+          "760270",
+          "766270",
+          "766278",
+          "760278"
+        ],
+        "descZh": "住宅用地",
+        "descEn": "Residential land use"
+      }
+    },
+    "coastline": [
+      "778240",
+      "778280"
+    ],
+    "roads": [
+      {
+        "kind": "main",
+        "refs": [
+          "766240",
+          "766280"
+        ]
+      },
+      {
+        "kind": "secondary",
+        "refs": [
+          "760265",
+          "777265"
+        ]
+      },
+      {
+        "kind": "secondary",
+        "refs": [
+          "760275",
+          "777275"
+        ]
+      }
+    ],
+    "buildings": [
+      {
+        "ref": "772265",
+        "symbol": "L",
+        "labelZh": "圖書館",
+        "labelEn": "Library"
+      },
+      {
+        "ref": "769267",
+        "symbol": "F",
+        "labelZh": "消防局",
+        "labelEn": "Fire station"
+      },
+      {
+        "ref": "775268",
+        "symbol": "B",
+        "labelZh": "公共巴士總站",
+        "labelEn": "Public bus terminus"
+      },
+      {
+        "ref": "771272",
+        "symbol": "S",
+        "labelZh": "學校",
+        "labelEn": "School"
+      },
+      {
+        "ref": "763265",
+        "symbol": "C",
+        "labelZh": "診療所",
+        "labelEn": "Clinic"
+      },
+      {
+        "ref": "776275",
+        "symbol": "P",
+        "labelZh": "郵政局",
+        "labelEn": "Post office"
+      }
+    ],
+    "streams": [
+      {
+        "refs": [
+          "750260",
+          "760259",
+          "778258"
+        ]
+      }
+    ],
+    "legend": [
+      {
+        "symbol": "L",
+        "labelZh": "圖書館",
+        "labelEn": "Library"
+      },
+      {
+        "symbol": "F",
+        "labelZh": "消防局",
+        "labelEn": "Fire station"
+      },
+      {
+        "symbol": "B",
+        "labelZh": "公共巴士總站",
+        "labelEn": "Public bus terminus"
+      },
+      {
+        "symbol": "S",
+        "labelZh": "學校",
+        "labelEn": "School"
+      },
+      {
+        "symbol": "C",
+        "labelZh": "診療所",
+        "labelEn": "Clinic"
+      },
+      {
+        "symbol": "P",
+        "labelZh": "郵政局",
+        "labelEn": "Post office"
+      },
+      {
+        "symbol": "dashed line",
+        "labelZh": "小徑",
+        "labelEn": "Footpath"
+      },
+      {
+        "symbol": "black solid line",
+        "labelZh": "道路",
+        "labelEn": "Road"
+      },
+      {
+        "symbol": "blue line",
+        "labelZh": "河流",
+        "labelEn": "Stream"
+      },
+      {
+        "symbol": "dot",
+        "labelZh": "高程點",
+        "labelEn": "Spot height"
+      },
+      {
+        "symbol": "triangle",
+        "labelZh": "三角網測站",
+        "labelEn": "Trigonometrical station"
+      }
+    ],
+    "scaleBar": {
+      "lengthKm": 1,
+      "lengthCm": 5,
+      "gridSquares": 1
+    },
+    "terrain": {
+      "vertices": [
+        {
+          "easting": 73.0,
+          "northing": 24.0,
+          "height": 20
+        },
+        {
+          "easting": 74.0,
+          "northing": 24.0,
+          "height": 20
+        },
+        {
+          "easting": 75.0,
+          "northing": 24.0,
+          "height": 20
+        },
+        {
+          "easting": 76.0,
+          "northing": 24.0,
+          "height": 20
+        },
+        {
+          "easting": 77.0,
+          "northing": 24.0,
+          "height": 20
+        },
+        {
+          "easting": 77.8,
+          "northing": 24.0,
+          "height": 0
+        },
+        {
+          "easting": 73.0,
+          "northing": 25.0,
+          "height": 20
+        },
+        {
+          "easting": 74.0,
+          "northing": 25.0,
+          "height": 40
+        },
+        {
+          "easting": 75.0,
+          "northing": 25.0,
+          "height": 40
+        },
+        {
+          "easting": 76.0,
+          "northing": 25.0,
+          "height": 20
+        },
+        {
+          "easting": 77.0,
+          "northing": 25.0,
+          "height": 20
+        },
+        {
+          "easting": 77.8,
+          "northing": 25.0,
+          "height": 0
+        },
+        {
+          "easting": 73.0,
+          "northing": 26.0,
+          "height": 20
+        },
+        {
+          "easting": 74.0,
+          "northing": 26.0,
+          "height": 80
+        },
+        {
+          "easting": 75.0,
+          "northing": 26.0,
+          "height": 60
+        },
+        {
+          "easting": 76.0,
+          "northing": 26.0,
+          "height": 20
+        },
+        {
+          "easting": 77.0,
+          "northing": 26.0,
+          "height": 20
+        },
+        {
+          "easting": 77.8,
+          "northing": 26.0,
+          "height": 0
+        },
+        {
+          "easting": 73.0,
+          "northing": 27.0,
+          "height": 20
+        },
+        {
+          "easting": 74.0,
+          "northing": 27.0,
+          "height": 80
+        },
+        {
+          "easting": 75.0,
+          "northing": 27.0,
+          "height": 100
+        },
+        {
+          "easting": 76.0,
+          "northing": 27.0,
+          "height": 60
+        },
+        {
+          "easting": 77.0,
+          "northing": 27.0,
+          "height": 20
+        },
+        {
+          "easting": 77.8,
+          "northing": 27.0,
+          "height": 0
+        },
+        {
+          "easting": 73.0,
+          "northing": 28.0,
+          "height": 20
+        },
+        {
+          "easting": 74.0,
+          "northing": 28.0,
+          "height": 40
+        },
+        {
+          "easting": 75.0,
+          "northing": 28.0,
+          "height": 60
+        },
+        {
+          "easting": 76.0,
+          "northing": 28.0,
+          "height": 40
+        },
+        {
+          "easting": 77.0,
+          "northing": 28.0,
+          "height": 20
+        },
+        {
+          "easting": 77.8,
+          "northing": 28.0,
+          "height": 0
+        },
+        {
+          "easting": 73.5,
+          "northing": 26.5,
+          "height": 40
+        },
+        {
+          "easting": 74.5,
+          "northing": 26.5,
+          "height": 160
+        },
+        {
+          "easting": 75.7,
+          "northing": 25.6,
+          "height": 40
+        },
+        {
+          "easting": 74.0,
+          "northing": 27.3,
+          "height": 60
+        },
+        {
+          "easting": 76.0,
+          "northing": 27.3,
+          "height": 80
+        },
+        {
+          "easting": 75.0,
+          "northing": 27.3,
+          "height": 120
+        }
+      ],
+      "triangles": [
+        [
+          8,
+          32,
+          14
+        ],
+        [
+          18,
+          30,
+          19
+        ],
+        [
+          30,
+          18,
+          12
+        ],
+        [
+          13,
+          30,
+          12
+        ],
+        [
+          32,
+          15,
+          14
+        ],
+        [
+          31,
+          13,
+          14
+        ],
+        [
+          31,
+          20,
+          19
+        ],
+        [
+          20,
+          31,
+          14
+        ],
+        [
+          18,
+          33,
+          24
+        ],
+        [
+          33,
+          25,
+          24
+        ],
+        [
+          33,
+          18,
+          19
+        ],
+        [
+          9,
+          32,
+          8
+        ],
+        [
+          9,
+          15,
+          32
+        ],
+        [
+          34,
+          28,
+          27
+        ],
+        [
+          34,
+          22,
+          28
+        ],
+        [
+          22,
+          34,
+          21
+        ],
+        [
+          1,
+          6,
+          0
+        ],
+        [
+          6,
+          1,
+          7
+        ],
+        [
+          8,
+          1,
+          2
+        ],
+        [
+          1,
+          8,
+          7
+        ],
+        [
+          13,
+          6,
+          7
+        ],
+        [
+          6,
+          13,
+          12
+        ],
+        [
+          8,
+          13,
+          7
+        ],
+        [
+          13,
+          8,
+          14
+        ],
+        [
+          15,
+          20,
+          14
+        ],
+        [
+          20,
+          15,
+          21
+        ],
+        [
+          10,
+          11,
+          17
+        ],
+        [
+          10,
+          17,
+          16
+        ],
+        [
+          31,
+          30,
+          13
+        ],
+        [
+          30,
+          31,
+          19
+        ],
+        [
+          22,
+          23,
+          29
+        ],
+        [
+          28,
+          22,
+          29
+        ],
+        [
+          15,
+          22,
+          21
+        ],
+        [
+          22,
+          15,
+          16
+        ],
+        [
+          23,
+          22,
+          17
+        ],
+        [
+          17,
+          22,
+          16
+        ],
+        [
+          25,
+          35,
+          26
+        ],
+        [
+          33,
+          35,
+          25
+        ],
+        [
+          20,
+          35,
+          19
+        ],
+        [
+          35,
+          33,
+          19
+        ],
+        [
+          11,
+          4,
+          5
+        ],
+        [
+          10,
+          4,
+          11
+        ],
+        [
+          9,
+          8,
+          2
+        ],
+        [
+          3,
+          9,
+          2
+        ],
+        [
+          4,
+          9,
+          3
+        ],
+        [
+          9,
+          4,
+          10
+        ],
+        [
+          9,
+          10,
+          16
+        ],
+        [
+          15,
+          9,
+          16
+        ],
+        [
+          34,
+          20,
+          21
+        ],
+        [
+          34,
+          35,
+          20
+        ],
+        [
+          34,
+          27,
+          26
+        ],
+        [
+          35,
+          34,
+          26
+        ]
+      ],
+      "interpolation": "linear per triangle; indices zero-based"
+    },
+    "imageDescription": "【構圖】北向上，東行線 73–78、北行線 24–28，每格 1 km，海在東行 77.8 以東；按 mapSpec 的座標繪製。比例尺 1:20 000，1 km 比例尺條等於一格。【數據】terrain 頂點及 triangles 定義線性地表，按每 20 m 等高線繪圖，100 m 加粗；沿 U–M–V 三點連線有指定高程。所有 points、areas、roads、streams、buildings 依座標繪圖，區域不重疊；海不繪等高線。【標示】中英地名、格網、北箭嘴、高程點、道路、小徑、土地利用區、設施符號及圖例；不標示任何作答結論。 建築物輪廓按 buildingFootprints 座標繪製，勿當作設施符號。",
+    "buildingFootprints": [
+      {
+        "refs": [
+          "761263",
+          "762263",
+          "762264",
+          "761264"
+        ],
+        "kind": "building"
+      },
+      {
+        "refs": [
+          "763263",
+          "764263",
+          "764264",
+          "763264"
+        ],
+        "kind": "building"
+      },
+      {
+        "refs": [
+          "761267",
+          "762267",
+          "762268",
+          "761268"
+        ],
+        "kind": "building"
+      },
+      {
+        "refs": [
+          "764267",
+          "765267",
+          "765268",
+          "764268"
+        ],
+        "kind": "building"
+      },
+      {
+        "refs": [
+          "761271",
+          "762271",
+          "762272",
+          "761272"
+        ],
+        "kind": "building"
+      },
+      {
+        "refs": [
+          "763271",
+          "764271",
+          "764272",
+          "763272"
+        ],
+        "kind": "building"
+      },
+      {
+        "refs": [
+          "765272",
+          "766272",
+          "766273",
+          "765273"
+        ],
+        "kind": "building"
+      },
+      {
+        "refs": [
+          "770274",
+          "771274",
+          "771275",
+          "770275"
+        ],
+        "kind": "building"
+      },
+      {
+        "refs": [
+          "772276",
+          "773276",
+          "773277",
+          "772277"
+        ],
+        "kind": "building"
+      }
+    ]
+  },
+  "figureSpecs": [
+    {
+      "figureSpecId": "G4-P1Q7-mc",
+      "kind": "graph",
+      "titleZh": "圖 7",
+      "titleEn": "Figure 7",
+      "imageDescription": "【構圖】散佈圖，橫軸距海溝的水平距離 (km)，−150 至 150；縱軸震源深度 (km)，0 在上、200 在下。橫縱每 30 km 使用相同物理長度（等比例），便於估角；留足空間。【數據】(−120,167),(−90,122),(−60,77),(−30,32),(0,18),(30,15),(60,18),(90,20)。【標示】西 W、東 E、海溝 Trench (0)、震源深度 Focal depth、水平距離 Horizontal distance；只畫點，不畫連線、傾角、板塊輪廓或移動箭嘴。虛構數據。"
+    },
+    {
+      "figureSpecId": "G4-P1Q9-mc",
+      "kind": "graph",
+      "titleZh": "圖 9",
+      "titleEn": "Figure 9",
+      "imageDescription": "【構圖】兩幅並列流量過程線，共用橫軸 0–12 h、縱軸 0–70 m³/s，橫軸每 1 h、縱軸每 5 m³/s；左工程前，右工程後，上游實線、下游虛線，逐時直線相連。\n【數據】t=0,1,2,3,4,5,6,7,8,9,10,11,12 h。工程前上游：5,5,15,65,25,20,20,15,5,5,5,5,5；工程前下游：5,5,5,10,17,25,45,31,20,13,9,5,5；工程後上游：5,5,5,9,17,33,45,37,25,13,5,5,5；工程後下游：5,5,5,5,9,17,33,41,39,27,13,5,5。單位 m³/s。\n【標示】工程前 Before works、工程後 After works、上游 Upstream、下游 Downstream、時間 Time (h)、流量 Discharge (m³/s)；不標峰值、波寬、時差、比值及答案。虛構數據。"
+    },
+    {
+      "figureSpecId": "G4-P1Q10-mc",
+      "kind": "photo-desc",
+      "titleZh": "圖 10",
+      "titleEn": "Figure 10",
+      "imageDescription": "【構圖】兩組純文字照片描述框，分中英文排版；不繪寫實照片。\n【數據】甲：一列垂直岸線的短牆伸入沿岸搬運帶（東面公眾沙灘上游的西段）。該處每年沿岸漂移帶來 12,000 m³ 沙，短牆所在海岸段保留其中 38%；造價 880 萬元。\n乙：沿岸斜堆大石形成拋石護堤（較接近公眾沙灘的另一岸段）。該處每年沿岸漂移帶來 8,000 m³ 沙，護堤所在海岸段保留其中 18%；造價 710 萬元。\n【標示】依 descZh / descEn 原文；不標答案。虛構數據。",
+      "descZh": "甲：一列垂直岸線的短牆伸入沿岸搬運帶（東面公眾沙灘上游的西段）。該處每年沿岸漂移帶來 12,000 m³ 沙，短牆所在海岸段保留其中 38%；造價 880 萬元。\n乙：沿岸斜堆大石形成拋石護堤（較接近公眾沙灘的另一岸段）。該處每年沿岸漂移帶來 8,000 m³ 沙，護堤所在海岸段保留其中 18%；造價 710 萬元。",
+      "descEn": "A: short walls project perpendicular to the shore into the longshore transport zone (at a western reach updrift of the eastern public beach). Longshore drift brings 12,000 m³ of sand per year to this reach, which retains 38% of it under the scheme; cost $8.8 million.\nB: large rocks are piled in a sloping rock armour revetment along another reach closer to the public beach. Longshore drift brings 8,000 m³ of sand per year to this reach, which retains 18% of it under the scheme; cost $7.1 million."
+    },
+    {
+      "figureSpecId": "G4-P1Q11-mc",
+      "kind": "table",
+      "titleZh": "圖 11",
+      "titleEn": "Figure 11",
+      "imageDescription": "【構圖】雙語三欄資料表：指標 Indicator、2011、2021（兩個年份為假設數據）。【數據】製造業就業 Manufacturing employment: 80,000; 40,000；精密製造業佔就業比例 Precision manufacturing share of employment: 20%; 35%；製造業總產出值 Total manufacturing output: HK$40bn (400 億港元); HK$30bn (300 億港元)；精密製造業佔產出比例 Precision manufacturing share of output: 25%; 45%。【標示】虛構數據，只供練習；fictional data for practice only。",
+      "tableData": {
+        "columnsZh": [
+          "指標",
+          "2011",
+          "2021"
+        ],
+        "columnsEn": [
+          "Indicator",
+          "2011",
+          "2021"
+        ],
+        "rows": [
+          {
+            "cellsZh": [
+              "製造業就業",
+              "80,000",
+              "40,000"
+            ],
+            "cellsEn": [
+              "Manufacturing employment",
+              "80,000",
+              "40,000"
+            ]
+          },
+          {
+            "cellsZh": [
+              "精密製造業佔就業比例",
+              "20%",
+              "35%"
+            ],
+            "cellsEn": [
+              "Precision manufacturing share of employment",
+              "20%",
+              "35%"
+            ]
+          },
+          {
+            "cellsZh": [
+              "製造業總產出值（億港元）",
+              "400",
+              "300"
+            ],
+            "cellsEn": [
+              "Total manufacturing output (HK$ billion)",
+              "40",
+              "30"
+            ]
+          },
+          {
+            "cellsZh": [
+              "精密製造業佔產出比例",
+              "25%",
+              "45%"
+            ],
+            "cellsEn": [
+              "Precision manufacturing share of output",
+              "25%",
+              "45%"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "figureSpecId": "G4-P1Q13-mc",
+      "kind": "photo-desc",
+      "titleZh": "圖 13",
+      "titleEn": "Figure 13",
+      "imageDescription": "【構圖】兩組純文字照片描述框，分中英文排版；不繪寫實照片。\n【數據】甲更新前：工業大廈，原有樓面主要作工場。更新後：原有樓面的承重結構中 60% 獲保留及修妥，40% 拆卸重造；更新後樓面中 60% 改作圖書閱覽室及表演場地，40% 維持工場用途；45% 原有租戶留在大廈。\n乙更新前：老舊住宅大廈。更新後：原有樓面的承重結構中 58% 拆卸重造，42% 獲保留及修妥；更新後樓面中 62% 維持住宅用途，38% 改作商店及服務設施；大部分原住戶回遷。\n【標示】依 descZh / descEn 原文；不標答案。虛構數據。",
+      "descZh": "甲更新前：工業大廈，原有樓面主要作工場。更新後：原有樓面的承重結構中 60% 獲保留及修妥，40% 拆卸重造；更新後樓面中 60% 改作圖書閱覽室及表演場地，40% 維持工場用途；45% 原有租戶留在大廈。\n乙更新前：老舊住宅大廈。更新後：原有樓面的承重結構中 58% 拆卸重造，42% 獲保留及修妥；更新後樓面中 62% 維持住宅用途，38% 改作商店及服務設施；大部分原住戶回遷。",
+      "descEn": "A before: industrial building, with workshops occupying most of the original floor area. A after: load-bearing structures for 60% of the original floor area are retained and repaired, and 40% demolished and rebuilt; 60% of the resulting floor space is converted into library reading rooms and performance venues, while 40% remains workshops; 45% of former tenants remain.\nB before: old residential building. B after: load-bearing structures for 58% of the original floor area are demolished and rebuilt, and 42% retained and repaired; 62% of the resulting floor space remains residential, while 38% is converted to shops and service facilities; most original residents return."
+    },
+    {
+      "figureSpecId": "G4-P1Q14-mc",
+      "kind": "table",
+      "titleZh": "圖 14",
+      "titleEn": "Figure 14",
+      "imageDescription": "【構圖】三欄雙語表：指標 Indicator、2007、2024。【數據】總人口（百萬） Total population (million): 50, —；城市人口佔總人口比例 Urban population as percentage of total: 40%,45%；鄉郊人口（百萬） Rural population (million): —,16.5。【標示】— 代表未提供 Not provided；虛構數據，只供練習。不得補出空格數值。",
+      "tableData": {
+        "columnsZh": [
+          "指標",
+          "2007",
+          "2024"
+        ],
+        "columnsEn": [
+          "Indicator",
+          "2007",
+          "2024"
+        ],
+        "rows": [
+          {
+            "cellsZh": [
+              "總人口（百萬）",
+              "50",
+              "—"
+            ],
+            "cellsEn": [
+              "Total population (million)",
+              "50",
+              "—"
+            ]
+          },
+          {
+            "cellsZh": [
+              "城市人口佔總人口比例",
+              "40%",
+              "45%"
+            ],
+            "cellsEn": [
+              "Urban population as percentage of total",
+              "40%",
+              "45%"
+            ]
+          },
+          {
+            "cellsZh": [
+              "鄉郊人口（百萬）",
+              "—",
+              "16.5"
+            ],
+            "cellsEn": [
+              "Rural population (million)",
+              "—",
+              "16.5"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "figureSpecId": "G4-P1Q15-mc",
+      "kind": "photo-desc",
+      "titleZh": "圖 15",
+      "titleEn": "Figure 15",
+      "imageDescription": "【構圖】兩組純文字照片描述框，分中英文排版；不繪寫實照片。\n【數據】甲：農地 18 公頃，全年共投入 13,680 勞工小時。農戶收成包括供家庭食用的薯類 9 公噸（同類產品市價每公斤 0.8 元）及出售的切花 2.4 公噸（每公斤售價 4.5 元）。\n乙：農地 50 公頃，全年共投入 27,000 勞工小時。\n【標示】依 descZh / descEn 原文；不標答案。虛構數據。",
+      "descZh": "甲：農地 18 公頃，全年共投入 13,680 勞工小時。農戶收成包括供家庭食用的薯類 9 公噸（同類產品市價每公斤 0.8 元）及出售的切花 2.4 公噸（每公斤售價 4.5 元）。\n乙：農地 50 公頃，全年共投入 27,000 勞工小時。",
+      "descEn": "A: 18 ha of farmland and 13,680 labour hours over the year. The household harvests 9 tonnes of tubers for household use (market price of equivalent produce $0.8/kg) and sells 2.4 tonnes of cut flowers ($4.5/kg).\nB: 50 ha of farmland and 27,000 labour hours over the year."
+    },
+    {
+      "figureSpecId": "G4-P1Q17-mc",
+      "kind": "table",
+      "titleZh": "圖 17",
+      "titleEn": "Figure 17",
+      "imageDescription": "【構圖】三欄雙語資料表，依 tableData 排版。\n【數據】輪伐周期（年） / 9 / 30；每周期木材產出（m³/ha） / 81 / 240；首次採伐後即時林冠覆蓋 (%) / 52 / 20；調查時距首次採伐的年數 / 4 / 22；調查時林冠覆蓋 (%) / 76 / 82；未採伐參照林地的林冠覆蓋 (%) / 92 / 92。\n【標示】指標 / 甲（選擇性伐林） / 乙（人工林）；Indicator / A (selective logging) / B (plantation forestry)；虛構數據，不標計算結果。",
+      "tableData": {
+        "columnsZh": [
+          "指標",
+          "甲（選擇性伐林）",
+          "乙（人工林）"
+        ],
+        "columnsEn": [
+          "Indicator",
+          "A (selective logging)",
+          "B (plantation forestry)"
+        ],
+        "rows": [
+          {
+            "cellsZh": [
+              "輪伐周期（年）",
+              "9",
+              "30"
+            ],
+            "cellsEn": [
+              "Harvest rotation (years)",
+              "9",
+              "30"
+            ]
+          },
+          {
+            "cellsZh": [
+              "每周期木材產出（m³/ha）",
+              "81",
+              "240"
+            ],
+            "cellsEn": [
+              "Timber output per rotation (m³/ha)",
+              "81",
+              "240"
+            ]
+          },
+          {
+            "cellsZh": [
+              "首次採伐後即時林冠覆蓋 (%)",
+              "52",
+              "20"
+            ],
+            "cellsEn": [
+              "Canopy cover immediately after first harvest (%)",
+              "52",
+              "20"
+            ]
+          },
+          {
+            "cellsZh": [
+              "調查時距首次採伐的年數",
+              "4",
+              "22"
+            ],
+            "cellsEn": [
+              "Years elapsed since first harvest at survey",
+              "4",
+              "22"
+            ]
+          },
+          {
+            "cellsZh": [
+              "調查時林冠覆蓋 (%)",
+              "76",
+              "82"
+            ],
+            "cellsEn": [
+              "Canopy cover at survey (%)",
+              "76",
+              "82"
+            ]
+          },
+          {
+            "cellsZh": [
+              "未採伐參照林地的林冠覆蓋 (%)",
+              "92",
+              "92"
+            ],
+            "cellsEn": [
+              "Canopy cover of unharvested reference stand (%)",
+              "92",
+              "92"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "figureSpecId": "G4-P1Q20-mc",
+      "kind": "graph",
+      "titleZh": "圖 20",
+      "titleEn": "Figure 20",
+      "imageDescription": "【構圖】上下三幅共用年份軸的折線圖，各幅獨立垂直軸；上：區域氣溫距平 (°C)，中：相對當地地面的平均海平面距平 (mm)，下：地面累積下沉量 (mm，下沉為正)。垂直軸數值向上遞增；不繪固定高度基準海平面曲線。【數據】年份 2009,2013,2017,2021,2025；氣溫 0.2,0.7,0.4,0.9,1.0；相對海平面 8,24,43,57,75；累積下沉 2,12,21,41,46；同一假設基準期 1991–2000。【標示】年份 Year、區域氣溫距平 Regional temperature anomaly、相對海平面距平 Relative sea-level anomaly、累積下沉量 Cumulative land subsidence；虛構數據，只供練習。"
+    }
+  ],
+  "mc": [
+    {
+      "questionNumber": 1,
+      "topicCode": "MAP",
+      "categoryZh": "地圖技能",
+      "categoryEn": "Map skills",
+      "questionTextZh": "參考礫穗灣地圖摘錄（虛構地區）。\n現從高程點 M（750273）評估四條直線路段的平均坡度，終點分別為 V（760273）、R（745265）、T（757256）及 P（735265）。若兩端點之間的平均坡度不可陡於 1:24，哪個終點符合要求？",
+      "questionTextEn": "Refer to the map extract of Grainshingle Bay (fictional area).\nFour straight-line routes from spot height M (750273) to V (760273), R (745265), T (757256) and P (735265) are being assessed. If the average gradient between the endpoints must be no steeper than 1:24, which endpoint meets the requirement?",
+      "options": {
+        "A": "高程點 V",
+        "B": "三角網測站 R",
+        "C": "界標 T",
+        "D": "高程點 P"
+      },
+      "optionsEn": {
+        "A": "Spot height V",
+        "B": "Trigonometrical station R",
+        "C": "Marker T",
+        "D": "Spot height P"
+      },
+      "answer": "A",
+      "mcType": "map",
+      "sharedStemId": "G4-MAP-STEM",
+      "figureRefs": [],
+      "usesMap": true,
+      "difficultyGrade": 4.25,
+      "difficultyScore": 4.25,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "A correct; B premature rounding of 23.58; C overestimates diagonal run or substitutes grid-step distance for Euclidean distance; D substitutes endpoint elevation for elevation difference.",
+        "reasoning": "M is at 120 m. To V the horizontal run is 1,000 m and the elevation difference is 40 m, giving 1:25. To R, T and P the runs are about 943.4, 1,838.5 and 1,700 m; the differences are 40, 80 and 80 m, giving 1:23.58, 1:22.98 and 1:21.25. These three are steeper than 1:24.",
+        "reference": "2023 P1 Q3",
+        "skeleton": "test four straight-line endpoint candidates against maximum gradient using unrounded horizontal runs and absolute elevation differences",
+        "skeleton-differs": "2023 single road gradient and Round 1 single P–R gradient both return a ratio; here invert the limit into minimum runs of 960 or 1,920 m and screen four endpoints, rejecting near misses before rounding.",
+        "motif": "discrete feasibility",
+        "difficultyRationale": "The threshold must be applied to four plausible points, with three close failures and two diagonals; premature rounding changes the decision at R. Named point labels keep the options categorical.",
+        "predictedPct": 47,
+        "predictedPctRationale": "Candidates who can calculate a gradient may still round the closest failed candidate into the admissible set or substitute the endpoint elevation.",
+        "mapCalc": {
+          "type": "gradientFeasibility",
+          "from": "M",
+          "candidates": [
+            "V",
+            "R",
+            "T",
+            "P"
+          ],
+          "maximumGradient": "1:24",
+          "answer": "V",
+          "horizontalRunsM": {
+            "V": 1000,
+            "R": 943.398113,
+            "T": 1838.477631,
+            "P": 1700
+          },
+          "heightDifferencesM": {
+            "V": 40,
+            "R": 40,
+            "T": 80,
+            "P": 80
+          }
+        }
+      }
+    },
+    {
+      "questionNumber": 2,
+      "topicCode": "MAP",
+      "categoryZh": "地圖技能",
+      "categoryEn": "Map skills",
+      "questionTextZh": "參考礫穗灣地圖摘錄（虛構地區）。\n以下為三項獨立的設施遷移建議。哪些陳述正確？\n(1) 圖書館遷往 770270 後，位於格網方格 7727、學校的西南面；該方格約 40% 為住宅用地。\n(2) 診療所遷往 760275 後，位於格網方格 7627、學校的西北面；該方格約 48% 為住宅用地。\n(3) 公共巴士總站遷往 774250 後，位於格網方格 7725、原總站的西南面；該方格內康樂用地面積大於農地面積。",
+      "questionTextEn": "Refer to the map extract of Grainshingle Bay (fictional area).\nConsider three independent proposals to relocate facilities. Which statements are correct?\n(1) A library relocated to 770270 would be in grid square 7727, southwest of the school; residential land covers about 40% of that square.\n(2) A clinic relocated to 760275 would be in grid square 7627, northwest of the school; residential land covers about 48% of that square.\n(3) A public bus terminus relocated to 774250 would be in grid square 7725, southwest of the original terminus; recreational land occupies more of that square than farmland.",
+      "options": {
+        "A": "(1)及(2)",
+        "B": "(1)及(3)",
+        "C": "(2)及(3)",
+        "D": "(1)、(2)及(3)"
+      },
+      "optionsEn": {
+        "A": "(1) and (2)",
+        "B": "(1) and (3)",
+        "C": "(2) and (3)",
+        "D": "(1), (2) and (3)"
+      },
+      "answer": "B",
+      "mcType": "statements",
+      "sharedStemId": "G4-MAP-STEM",
+      "figureRefs": [],
+      "usesMap": true,
+      "difficultyGrade": 4.75,
+      "difficultyScore": 4.75,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "A: accepts the partial 48% residential estimate and rejects the southern-edge location/area comparison; B: correct; C: accepts only the western residential polygon and assigns the southwest-corner library to the wrong square; D: accepts all placements but omits the eastern residential strip in 7627.",
+        "reasoning": "(1) True: 770270 is the southwest corner of 7727, southwest of the school at 771272; residential land is 0.4 × 1 = 0.40 km². (2) False: 760275 is in 7627, northwest of the school, but both residential polygons count: 0.6 × 0.8 + 0.3 × 1 = 0.78 km². (3) True: 774250 is in 7725, southwest of the original terminus (775268); recreational and farmland areas are 0.4 × 0.6 = 0.24 km² and 0.4 × 0.4 = 0.16 km² respectively.",
+        "reference": "2023 P1 Q5",
+        "skeleton": "assign three proposed boundary locations → clip and aggregate same-use polygons across an entire square → cross-check facility displacement and relative land shares",
+        "skeleton-differs": "2023 facility presence by symbol (blueprint) and Round 2 relocation with a stated boundary convention are replaced by three independent proposed boundary memberships combined with polygon union and signed relative positions; two residential polygons must be aggregated rather than identified.",
+        "motif": "joint spatial membership and polygon aggregation",
+        "difficultyRationale": "The boundary locations are not sufficient to decide any statement: all three claimed memberships and directions are correct. A candidate must inspect separate polygons, account for the second residential strip and compare sub-square areas; the near-half estimate is visually tempting.",
+        "predictedPct": 37,
+        "predictedPctRationale": "Candidates who read the correct facility directions may still accept the visible 48% residential patch as the entire land-use share, or misassign a boundary site.",
+        "mapCalc": {
+          "type": "jointMapJudgement",
+          "gridSquares": [
+            "7727",
+            "7627",
+            "7725"
+          ],
+          "relocations": {
+            "library": "770270",
+            "clinic": "760275",
+            "publicBusTerminus": "774250"
+          },
+          "areaKm2": {
+            "7727Residential": 0.4,
+            "7627ResidentialA8": 0.48,
+            "7627ResidentialA5": 0.3,
+            "7725Recreational": 0.24,
+            "7725Farmland": 0.16
+          },
+          "answer": "(1) and (3)"
+        }
+      }
+    },
+    {
+      "questionNumber": 3,
+      "topicCode": "MAP",
+      "categoryZh": "地圖技能",
+      "categoryEn": "Map skills",
+      "questionTextZh": "參考礫穗灣地圖摘錄（虛構地區）。\n某觀測點位於 R（745265）的南 53° 東（容許誤差 2°），並與 M（750273）相距 1.30 至 1.65 km。哪個格網座標符合這兩個條件？",
+      "questionTextEn": "Refer to the map extract of Grainshingle Bay (fictional area).\nAn observation point lies on a reduced bearing of S 53° E (tolerance 2°) from R (745265) and is 1.30–1.65 km from M (750273). Which grid reference meets both conditions?",
+      "options": {
+        "A": "753259",
+        "B": "751257",
+        "C": "737271",
+        "D": "761253"
+      },
+      "optionsEn": {
+        "A": "753259",
+        "B": "751257",
+        "C": "737271",
+        "D": "761253"
+      },
+      "answer": "A",
+      "mcType": "map",
+      "sharedStemId": "G4-MAP-STEM",
+      "figureRefs": [],
+      "usesMap": true,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "A: correct; B: complementary angle; C: reciprocal bearing; D: doubles displacement along the correct bearing, failing the independent distance test (scale error).",
+        "reasoning": "753259 is 0.8 km east and 0.6 km south of R, giving S 53.13° E; its distance from M is √(0.3² + 1.4²) = 1.432 km. 751257 and 737271 meet the distance condition but give S 36.87° E and N 53.13° W. 761253 has the right bearing but is 2.283 km from M.",
+        "reference": "2023 P1 Q1",
+        "skeleton": "intersect a narrow bearing sector from R with a distance annulus from M → test four coordinate endpoints",
+        "skeleton-differs": "2023 and Round 2 both use a forward bearing/distance between two known points; this task recovers an unknown endpoint using two different origins and simultaneous sector/annulus constraints.",
+        "motif": "inverse spatial intersection",
+        "difficultyRationale": "Correct bearing alone leaves two candidates; correct distance alone leaves three. Coordinate decoding and a measurement from a different reference point create an authentic inverse constraint, although the options are short and the geometry can be plotted quickly.",
+        "predictedPct": 40,
+        "predictedPctRationale": "A candidate who correctly chooses the southeast ray can still choose the endpoint that is too far from M; complementary-angle and reciprocal bearings also pass the distance test.",
+        "mapCalc": {
+          "type": "inverseBearingDistance",
+          "bearingFrom": "R",
+          "distanceFrom": "M",
+          "bearing": "S 53° E",
+          "toleranceDegrees": 2,
+          "minDistanceKm": 1.3,
+          "maxDistanceKm": 1.65,
+          "candidates": [
+            "753259",
+            "751257",
+            "737271",
+            "761253"
+          ],
+          "answer": "753259"
+        }
+      }
+    },
+    {
+      "questionNumber": 4,
+      "topicCode": "MAP",
+      "categoryZh": "地圖技能",
+      "categoryEn": "Map skills",
+      "questionTextZh": "參考礫穗灣地圖摘錄（虛構地區）。\n以下哪些陳述正確？\n(1) 在格網方格 7626 內，商業用地佔少於一半，但其面積較社團用地及康樂用地的總面積大。\n(2) U 和 M 位於格網方格 7427 的相對兩邊，兩點均屬該方格。\n(3) T 位於 R 的東南方，而 T 的海拔較 U 低。",
+      "questionTextEn": "Refer to the map extract of Grainshingle Bay (fictional area).\nWhich statements are correct?\n(1) In grid square 7626, commercial land occupies less than half the square but exceeds the combined area of institutional and recreational land.\n(2) U and M lie on opposite edges of grid square 7427 and both belong to that square.\n(3) T lies southeast of R and is lower in elevation than U.",
+      "options": {
+        "A": "(1)及(2)",
+        "B": "(1)及(3)",
+        "C": "(2)及(3)",
+        "D": "(1)、(2)及(3)"
+      },
+      "optionsEn": {
+        "A": "(1) and (2)",
+        "B": "(1) and (3)",
+        "C": "(2) and (3)",
+        "D": "(1), (2) and (3)"
+      },
+      "answer": "B",
+      "mcType": "statements",
+      "sharedStemId": "G4-MAP-STEM",
+      "figureRefs": [],
+      "usesMap": true,
+      "difficultyGrade": 4.0,
+      "difficultyScore": 4.0,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "A accepts eastern-edge inclusion and omits true relative position; B correct; C accepts eastern-edge inclusion and rejects near-half area; D includes both eastern-edge points as members.",
+        "reasoning": "In 7626 commercial land covers 0.6 × 0.8 = 0.48 km²; institutional and recreational land cover 0.24 and 0.06 km² respectively, totalling 0.30 km². (1) is true. U is on the western edge at 740273; M is on the eastern edge at 750273 and belongs to 7527, so (2) is false. T (757256, 40 m) lies southeast of R (745265) and below U (60 m), so (3) is true.",
+        "reference": "2023 P1 Q6",
+        "skeleton": "clip three land-use polygons to one square and compare shares → distinguish opposite-edge geometry from membership → combine signed coordinate displacement with independent elevation comparison",
+        "skeleton-differs": "2023 relief/land-use lookup and Round 1 direct T-height plus woodland location checks are replaced by polygon clipping, a boundary allocation test and a three-point comparison.",
+        "motif": "competing constraints",
+        "difficultyRationale": "Area estimates must discriminate 48% from half and compare with a clipped 30%; boundary assignment and a three-point comparison test separate spatial skills. The boundary and position components are still familiar.",
+        "predictedPct": 49,
+        "predictedPctRationale": "Candidates may see two edge points and accept both as members, or visually round 48% to a majority.",
+        "mapCalc": {
+          "type": "jointMapJudgement",
+          "gridSquares": [
+            "7626",
+            "7427"
+          ],
+          "areaKm2": {
+            "commercial": 0.48,
+            "institutional": 0.24,
+            "recreational": 0.06
+          },
+          "edgeMembership": {
+            "U": "7427",
+            "M": "7527"
+          },
+          "relativePosition": {
+            "from": "R",
+            "to": "T",
+            "eastM": 1200,
+            "northM": -900,
+            "heightComparison": [
+              "T",
+              "U"
+            ]
+          },
+          "answer": "(1) and (3)"
+        }
+      }
+    },
+    {
+      "questionNumber": 5,
+      "topicCode": "MAP",
+      "categoryZh": "地圖技能",
+      "categoryEn": "Map skills",
+      "questionTextZh": "參考礫穗灣地圖摘錄（虛構地區）。\n由 T（757256）及 U（740273）各設一個假設觀測位置，分別垂直位於海拔 150 m 及 100 m。沿兩點之間的直線，距 T 1.25 km 及 1.50 km 的地面海拔分別約為 109 m 及 140 m。哪些陳述正確？\n(1) T 至 U 的直線距離比 T 經 R 至 U 的兩段直線距離總和短不足 0.2 km。\n(2) 兩觀測位置的視線在上述兩個地面位置均有至少 10 m 的垂直淨空。\n(3) 由 T 經 R 至 U 的兩段端點海拔變化的絕對值之和，是 T 至 U 的淨海拔增幅的 11 倍。",
+      "questionTextEn": "Refer to the map extract of Grainshingle Bay (fictional area).\nTwo hypothetical observation positions are vertically above T (757256) and U (740273), at elevations of 150 m and 100 m respectively. Along their connecting straight line, ground elevations at 1.25 km and 1.50 km from T are about 109 m and 140 m respectively. Which statements are correct?\n(1) The straight-line distance T–U is less than 0.2 km shorter than the sum of the two straight-line distances T–R and R–U.\n(2) The sightline has at least 10 m vertical clearance at both of the stated ground positions.\n(3) The sum of the absolute changes in endpoint elevation along T–R and R–U is 11 times the net elevation gain from T to U.",
+      "options": {
+        "A": "(1)及(2)",
+        "B": "(1)及(3)",
+        "C": "(2)及(3)",
+        "D": "(1)、(2)及(3)"
+      },
+      "optionsEn": {
+        "A": "(1) and (2)",
+        "B": "(1) and (3)",
+        "C": "(2) and (3)",
+        "D": "(1), (2) and (3)"
+      },
+      "answer": "B",
+      "mcType": "statements",
+      "sharedStemId": "G4-MAP-STEM",
+      "figureRefs": [],
+      "usesMap": true,
+      "difficultyGrade": 4.75,
+      "difficultyScore": 4.75,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "A: accepts clearance at the first sampled point as proof for both and mistakes net gain for cumulative endpoint change; B: correct; C: accepts the first clearance and uses rounded route lengths to misjudge (1); D: tests one clearance point but not the second.",
+        "reasoning": "(1) True: T–U is about 2.404 km; T–R–U is about 1.500 + 0.943 = 2.443 km, a difference of 0.039 km. (2) False: sightline elevations are 150 − 50 × 1.25/2.404 ≈ 124 m and 150 − 50 × 1.50/2.404 ≈ 119 m; clearances are about +15 m and −21 m. The second position blocks the line. (3) True: endpoint changes are +120 m and −100 m, giving 220 m in absolute changes; net gain is 20 m, and 220 ÷ 20 = 11.",
+        "reference": "2023 P1 Q2",
+        "skeleton": "recover diagonal path length → interpolate a descending sightline at two unequal offsets → separately compare direct/detour length and absolute versus net elevation change",
+        "skeleton-differs": "2023 footpath statement pattern and Round 2 midpoint U–M–V obstruction become two non-midpoint terrain samples along a diagonal T–U line with unequal observer heights; direct/detour and net/absolute checks are independent.",
+        "motif": "multi-point sightline interpolation",
+        "difficultyRationale": "The two clearances have opposite signs; endpoint averaging or checking one sample fails. The other two statements require separate Euclidean distance and signed endpoint-height comparisons. Three independent calculations limit shortcut elimination.",
+        "predictedPct": 35,
+        "predictedPctRationale": "Students may correctly identify the diagonal but accept the first positive clearance or cancel the ascent and descent in the elevation statement.",
+        "mapCalc": {
+          "type": "intervisibility",
+          "from": "T",
+          "to": "U",
+          "observerElevationM": [
+            150,
+            100
+          ],
+          "distanceKm": 2.4041630560342617,
+          "sampleDistanceKm": [
+            1.25,
+            1.5
+          ],
+          "terrainHeightM": [
+            108.7766952966375,
+            140.29437251522876
+          ],
+          "sightlineHeightM": [
+            124.0034271622593,
+            118.80411259471116
+          ],
+          "clearanceM": [
+            15.2267318656218,
+            -21.4902603961076
+          ],
+          "minimumClearanceM": 10,
+          "answer": false,
+          "detourVia": "R",
+          "absoluteHeightChangesM": 220,
+          "netGainM": 20
+        }
+      }
+    },
+    {
+      "questionNumber": 6,
+      "topicCode": "MAP",
+      "categoryZh": "地圖技能",
+      "categoryEn": "Map skills",
+      "questionTextZh": "參考礫穗灣地圖摘錄（虛構地區）。\n沿東行線 77 由 770242 向北進行樣條調查，首個蒐集點距起點 0.35 km，其後三個蒐集點與各自前一點的距離依次為 0.60 km、0.15 km 及 1.45 km。以下哪項土地利用記錄不正確？",
+      "questionTextEn": "Refer to the map extract of Grainshingle Bay (fictional area).\nA transect runs north along easting 77 from 770242. The first data collection point is 0.35 km from the start. The next three points are respectively 0.60 km, 0.15 km and 1.45 km from the preceding point. Which land-use record is incorrect?",
+      "options": {
+        "A": "第 1 點：魚塘",
+        "B": "第 2 點：農地",
+        "C": "第 3 點：康樂用地",
+        "D": "第 4 點：社團用地"
+      },
+      "optionsEn": {
+        "A": "Point 1: fish ponds",
+        "B": "Point 2: farmland",
+        "C": "Point 3: recreational land use",
+        "D": "Point 4: institutional land use"
+      },
+      "answer": "C",
+      "mcType": "map",
+      "sharedStemId": "G4-MAP-STEM",
+      "figureRefs": [],
+      "usesMap": true,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "A: misreads the starting northing as 24.4, placing the first point at 24.75 (farmland); B: uses the second interval alone from northing 24, placing the second point at 24.6 (fish ponds); C: correct incorrect record; D: drops earlier intervals, placing the fourth point at 25.65 (recreational land) instead.",
+        "reasoning": "The starting northing is 24.2. Cumulative distances are 0.35, 0.95, 1.10 and 2.55 km, so northings are 24.55, 25.15, 25.30 and 26.75. On easting 77 these lie in A1 fish ponds, A2 farmland, A2 farmland and A4 institutional land. Point 3 is 0.10 km south of the farmland/recreational boundary at 25.4, so C is incorrect.",
+        "reference": "2023 P1 Q4",
+        "skeleton": "reconstruct cumulative chainage from unequal adjacent intervals → translate offset origin → compare four land-use bands including a near-edge record",
+        "skeleton-differs": "2023 and Round 2 provide direct transect offsets; this task withholds cumulative chainages, requiring successive spacing reconstruction before locating the 25.4 edge.",
+        "motif": "sequential chainage reconstruction",
+        "difficultyRationale": "All offsets after point 1 are implicit. A candidate must carry the starting northing and accumulated unequal spacing through the boundary test; the relatively direct one-dimensional map geometry still reduces complexity.",
+        "predictedPct": 41,
+        "predictedPctRationale": "Candidates who know how to read land-use bands may still reset the origin or use each interval in isolation, especially for the third point close to a band edge.",
+        "mapCalc": {
+          "type": "transect",
+          "fromRef": "770242",
+          "easting": 77,
+          "successiveIntervalsKm": [
+            0.35,
+            0.6,
+            0.15,
+            1.45
+          ],
+          "offsetKm": [
+            0.35,
+            0.95,
+            1.1,
+            2.55
+          ],
+          "northings": [
+            24.55,
+            25.15,
+            25.3,
+            26.75
+          ],
+          "areaIds": [
+            "A1",
+            "A2",
+            "A2",
+            "A4"
+          ],
+          "answer": "C"
+        }
+      }
+    },
+    {
+      "questionNumber": 7,
+      "topicCode": "OR",
+      "categoryZh": "機會與風險——居於災害頻生的地方是否明智？",
+      "categoryEn": "Opportunities and risks",
+      "questionTextZh": "圖 7 顯示海溝兩側的震源深度分佈。根據較深震源的分佈，俯衝板塊向哪個方向傾斜？它與水平面的夾角約為多少？\n（資料來源：虛構數據，只供練習）",
+      "questionTextEn": "Figure 7 shows earthquake focal depths on both sides of a trench. From the distribution of deeper foci, in which direction does the subducting slab dip, and approximately what angle does it make with the horizontal?\n(Source: fictional data for practice only)",
+      "options": {
+        "A": "向西；56°",
+        "B": "向西；34°",
+        "C": "向東；56°",
+        "D": "向西；5°"
+      },
+      "optionsEn": {
+        "A": "Westwards; 56°",
+        "B": "Westwards; 34°",
+        "C": "Eastwards; 56°",
+        "D": "Westwards; 5°"
+      },
+      "answer": "A",
+      "mcType": "figure",
+      "sharedStemId": null,
+      "figureRefs": [
+        "G4-P1Q7-mc"
+      ],
+      "usesMap": false,
+      "difficultyGrade": 4.25,
+      "difficultyScore": 4.25,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "A correct; B complementary angle; C reversed dip direction with correct angle; D uses shallow-side gradient (about 5°).",
+        "reasoning": "The deeper foci deepen westwards. Between 30 and 120 km west of the trench, depth increases from 32 to 167 km: 135 km vertically over 90 km horizontally. The angle to the horizontal is about 56° (tan 56° ≈ 1.5).",
+        "reference": "2023 P1 Q8",
+        "skeleton": "recover signed deep-zone gradient from separated foci → distinguish angle to horizontal from angle to vertical → reject shallow-side estimate",
+        "skeleton-differs": "2023 hotspot/ridge form summary and Round 1 direction-only interpretation are replaced by reconstruction of dip angle from horizontal and vertical displacement.",
+        "motif": "inverse (geometric)",
+        "difficultyRationale": "Direction alone leaves three options; the deeper trend must be measured in two dimensions and the reference axis distinguished. Geometry is standard and the deep-zone trend is clear.",
+        "predictedPct": 46,
+        "predictedPctRationale": "Those who correctly identify the westward dip can still select the complementary angle or the shallow-side estimate."
+      }
+    },
+    {
+      "questionNumber": 8,
+      "topicCode": "OR",
+      "categoryZh": "機會與風險——居於災害頻生的地方是否明智？",
+      "categoryEn": "Opportunities and risks",
+      "questionTextZh": "某火山山谷有 840 名居民。熔岩流由首次被偵測至抵達民居需 45 分鐘；警報發出需 5 分鐘。居民由出口步行至安全地點需 12 分鐘；唯一出口每分鐘最多可讓 24 人通過。假設居民可於接獲警報後立即開始通過出口。以下哪些陳述正確？\n(1) 若改善監測使偵測及警報均提早 8 分鐘，而其他條件不變，出口可容許全體居民及時撤離。\n(2) 限制谷地新增住宅，可減少日後撤離需求。\n(3) 按現行安排，由於有足夠時間讓每名居民通過出口，所有居民可在熔岩抵達前到達安全地點。\n（資料來源：虛構數據，只供練習）",
+      "questionTextEn": "A volcanic valley has 840 residents. Lava takes 45 minutes from first detection to reaching homes; issuing a warning takes 5 minutes. From the exit, residents need 12 minutes to walk to safety. The sole exit can pass at most 24 people per minute. Assume residents can start passing through the exit as soon as the warning is received. Which statements are correct?\n(1) If improved monitoring enables both detection and warning 8 minutes earlier, with other conditions unchanged, the exit can allow the entire population to evacuate in time.\n(2) Restricting new housing in the valley can reduce future evacuation demand.\n(3) Under the current arrangement, since there is enough time for everyone to pass through the exit, the whole population can reach safety before the lava arrives.\n(Source: fictional data for practice only)",
+      "options": {
+        "A": "(1)及(3)",
+        "B": "(2)及(3)",
+        "C": "(1)及(2)",
+        "D": "(1)、(2)及(3)"
+      },
+      "optionsEn": {
+        "A": "(1) and (3)",
+        "B": "(2) and (3)",
+        "C": "(1) and (2)",
+        "D": "(1), (2) and (3)"
+      },
+      "answer": "C",
+      "mcType": "statements",
+      "sharedStemId": null,
+      "figureRefs": [],
+      "usesMap": false,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "A: ignores zoning benefit and treats exit passage as complete evacuation; B: overlooks benefit of advancing warning and confuses passage with arrival; C: correct; D: counts exit throughput without reserving final travel time",
+        "reasoning": "There are 40 minutes after the current warning, but the last evacuees need 12 minutes to walk, leaving 28 minutes at the exit, or capacity for 672 people. Passing 840 people takes 35 minutes; the total is 47 minutes including walking. An 8-minute advance gives 48 minutes. Zoning can reduce future demand.",
+        "reference": "2023 P1 Q7",
+        "skeleton": "derive usable exit window from arrival deadline → test throughput and final walking time → evaluate warning advance and demand restraint",
+        "skeleton-differs": "2023 ridge/hotspot factual statements → baseline direct warning/walk comparison → subtract downstream walking time from shared exit capacity window and test counterfactual warning advance",
+        "motif": "competing constraints: bottleneck throughput plus last-person travel time",
+        "difficultyRationale": "The false statement is attractive because 35 minutes is indeed less than 40, but that ignores the final 12-minute walk. The warning counterfactual requires checking joint feasibility, not a single time comparison.",
+        "predictedPct": 35,
+        "predictedPctRationale": "Candidates may stop after comparing 35 with 40, so even those familiar with warnings may endorse statement (3)."
+      }
+    },
+    {
+      "questionNumber": 9,
+      "topicCode": "RC",
+      "categoryZh": "改善河流環境",
+      "categoryEn": "Managing river environments",
+      "questionTextZh": "圖 9 顯示同一河段進行工程前後，兩場暴雨在上游和下游測得的流量過程線。兩測站間的支流及地表徑流補給可忽略。以下哪項最符合工程所造成的河段水文變化？\n（資料來源：虛構數據，只供練習）",
+      "questionTextEn": "Figure 9 shows upstream and downstream storm hydrographs for two storms before and after works on the same river reach. Tributary inflow and overland flow between the gauges are negligible. Which best fits the hydrological change in the reach resulting from the works?\n(Source: fictional data for practice only)",
+      "options": {
+        "A": "擴大蓄洪區｜下游／上游基流以上洪峰比 0.67→0.80｜傳遞較快｜展寬較少",
+        "B": "恢復曲流及增加河床粗糙度｜下游／上游基流以上洪峰比 0.67→0.90｜傳遞較快｜展寬較多",
+        "C": "拉直及平滑河道｜下游／上游基流以上洪峰比 0.67→0.90｜傳遞較慢｜展寬較少",
+        "D": "拉直及平滑河道｜下游／上游基流以上洪峰比 0.67→0.90｜傳遞較快｜展寬較少"
+      },
+      "optionsEn": {
+        "A": "Enlarge flood storage ｜ downstream/upstream excess peak ratio 0.67→0.80 ｜ faster transfer ｜ less widening",
+        "B": "Restore meanders and roughen bed ｜ downstream/upstream excess peak ratio 0.67→0.90 ｜ faster transfer ｜ more widening",
+        "C": "Straighten and smooth channel ｜ downstream/upstream excess peak ratio 0.67→0.90 ｜ slower transfer ｜ less widening",
+        "D": "Straighten and smooth channel ｜ downstream/upstream excess peak ratio 0.67→0.90 ｜ faster transfer ｜ less widening"
+      },
+      "answer": "D",
+      "mcType": "figure",
+      "sharedStemId": null,
+      "figureRefs": [
+        "G4-P1Q9-mc"
+      ],
+      "usesMap": false,
+      "difficultyGrade": 4.75,
+      "difficultyScore": 4.75,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "A: uses total upstream discharge as the denominator for the after-work excess downstream peak (36/45 = 0.80) and attributes faster transfer to added storage; B: identifies the attenuation direction and lag but misreads the widening relative to the changed upstream pulse and attributes the result to roughening; C: correct attenuation, width and work but uses the later absolute downstream peak to infer a slower transfer; D: correct.",
+        "reasoning": "Above baseflow, upstream peaks are 60 and 40 m³/s and downstream peaks are 40 and 36 m³/s. The downstream/upstream peak ratio rises from 0.667 to 0.900, so attenuation weakens. Upstream peaks shift from hour 3 to 6 and downstream peaks from hour 6 to 7, so transfer time shortens from 3 to 1 hours despite the later downstream peak. Comparing width at half of peak excess discharge, downstream widening falls from about 1.20 h to 0.41 h. Straightening and smoothing reduce resistance and flow-path length and best fit these changes.",
+        "reference": "2023 P1 Q10",
+        "skeleton": "compare four hydrographs with different storm volumes and peak shapes → recover upstream-adjusted peak attenuation, transfer delay and relative width → infer routing mechanism",
+        "skeleton-differs": "2023 coastal task (blueprint) and Round 2 changing-input but equal-volume curves with raw downstream peak rising are replaced by unequal storms and a falling absolute downstream peak despite a rising transmission ratio, plus a measured reduction in relative spreading.",
+        "motif": "input-adjusted timing and attenuation",
+        "difficultyRationale": "Both raw downstream timing and peak direction are misleading. Three input-adjusted descriptors require reading four curves and the physical interpretation; the causal contrast between storage, roughness and smoothing is still a conventional concept.",
+        "predictedPct": 34,
+        "predictedPctRationale": "Students who notice the smaller downstream peak or later downstream peak may infer added detention; even those who correct the peak comparison may misread the transfer lag."
+      }
+    },
+    {
+      "questionNumber": 10,
+      "topicCode": "RC",
+      "categoryZh": "改善河流環境",
+      "categoryEn": "Managing river environments",
+      "questionTextZh": "圖 10 為某度假海岸兩個互相獨立的海岸管理方案的照片描述。沿岸漂移由西向東。兩方案皆能達到度假設施的防護要求，造價上限為 900 萬元。東面公眾沙灘每年需接收最少 7,200 m³ 沙；由各方案所處岸段至公眾沙灘之間並無額外沙源或流失。以下哪項比較及選擇正確？\n（資料來源：虛構數據，只供練習）",
+      "questionTextEn": "Figure 10 gives photo descriptions of two alternative coastal management schemes at a resort coast. Longshore drift is west to east. Both meet the resort protection requirement, and the budget limit is $9 million. The eastern public beach needs at least 7,200 m³ of sand per year; there are no further gains or losses between the respective scheme reach and the public beach. Which comparison and choice are correct?\n(Source: fictional data for practice only)",
+      "options": {
+        "A": "乙方案下公眾沙灘每年多接收 880 m³ 沙｜選乙",
+        "B": "甲方案下公眾沙灘每年多接收 880 m³ 沙｜選甲",
+        "C": "甲方案下公眾沙灘每年多接收 880 m³ 沙｜選乙",
+        "D": "乙方案下公眾沙灘每年多接收 880 m³ 沙｜選甲"
+      },
+      "optionsEn": {
+        "A": "Public beach receives 880 m³ more per year under B ｜ choose B",
+        "B": "Public beach receives 880 m³ more per year under A ｜ choose A",
+        "C": "Public beach receives 880 m³ more per year under A ｜ choose B",
+        "D": "Public beach receives 880 m³ more per year under B ｜ choose A"
+      },
+      "answer": "B",
+      "mcType": "compare",
+      "sharedStemId": null,
+      "figureRefs": [
+        "G4-P1Q10-mc"
+      ],
+      "usesMap": false,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "A: follows lower retention fraction and cheaper cost despite different incoming supply; B: correct; C: computes delivery correctly but treats cost as the overriding objective; D: selects the feasible scheme but reverses delivery ranking.",
+        "reasoning": "A delivers 12,000 × (1 − 0.38) = 7,440 m³/year and B delivers 8,000 × (1 − 0.18) = 6,560 m³/year, a difference of 880 m³. A retains a larger fraction but its greater input leaves more sand; A exceeds the minimum by 240 m³, whereas B falls short by 640 m³. Both meet the budget, so choose A; B’s lower price cannot compensate for failing the supply threshold.",
+        "reference": "2023 P1 Q9",
+        "skeleton": "convert unequal sediment inputs and retention fractions to residual downdrift supply → test binding beach threshold → distinguish affordability from feasibility",
+        "skeleton-differs": "2023 coastal structure recognition and Round 2 qualitative trapping/price comparison become a quantitative residual supply reversal at different reaches, with a binding downdrift threshold.",
+        "motif": "competing sediment and budget constraints",
+        "difficultyRationale": "The low-retention, low-cost alternative is attractive but fails after mass-balance normalisation; A passes the supply threshold narrowly. The supplied values make the accounting relatively accessible once the mechanism is recognised.",
+        "predictedPct": 39,
+        "predictedPctRationale": "Recognising rock armour as less disruptive does not identify the feasible site because incoming drift supplies differ; the cheapest scheme is also a trap."
+      }
+    },
+    {
+      "questionNumber": 11,
+      "topicCode": "IN",
+      "categoryZh": "工業區位的轉變",
+      "categoryEn": "Changing industrial location",
+      "questionTextZh": "圖 11 為香港製造業兩個假設年份的就業及產出資料。哪項推論有數據支持？\n（資料來源：虛構數據，只供練習）",
+      "questionTextEn": "Figure 11 shows hypothetical employment and output data for Hong Kong manufacturing in two years. Which inference is supported by the data?\n(Source: fictional data for practice only)",
+      "options": {
+        "A": "精密製造業的就業人數及其產出值均增加。",
+        "B": "精密製造業的就業人數增加，但其產出值下降。",
+        "C": "精密製造業的就業人數及其產出值均下降。",
+        "D": "精密製造業的就業人數下降，但其產出值增加。"
+      },
+      "optionsEn": {
+        "A": "Precision manufacturing employment and its output value both rose.",
+        "B": "Precision manufacturing employment rose, but its output value fell.",
+        "C": "Precision manufacturing employment and its output value both fell.",
+        "D": "Precision manufacturing employment fell, but its output value rose."
+      },
+      "answer": "D",
+      "mcType": "figure",
+      "sharedStemId": null,
+      "figureRefs": [
+        "G4-P1Q11-mc"
+      ],
+      "usesMap": false,
+      "difficultyGrade": 4.25,
+      "difficultyScore": 4.25,
+      "isLocalContext": true,
+      "_verify": {
+        "correctCount": 1,
+        "note": "A: equates rising share with absolute increase; B: reverses absolute changes; C: applies total contraction to both sector measures; D: correct",
+        "reasoning": "Employment: 80,000 × 20% = 16,000; 40,000 × 35% = 14,000. Output: $40bn × 25% = $10bn; $30bn × 45% = $13.5bn.",
+        "reference": "2023 P1 Q12",
+        "skeleton": "recover absolute values from shares and shrinking totals → distinguish directions",
+        "skeleton-differs": "Hong Kong light-industry characteristics (blueprint summary) → recover absolute values from shares and shrinking totals → distinguish directions",
+        "motif": "inverse: absolute sector change from proportions",
+        "difficultyRationale": "Both shares increase but totals shrink; the absolute directions differ, a substantive denominator trap.",
+        "predictedPct": 45,
+        "predictedPctRationale": "The higher shares in both columns may draw candidates to an apparent increase in both absolute values unless they reconstruct the totals."
+      }
+    },
+    {
+      "questionNumber": 12,
+      "topicCode": "IN",
+      "categoryZh": "工業區位的轉變",
+      "categoryEn": "Changing industrial location",
+      "questionTextZh": "某高科技產品先製作原型，定型後才組裝。甲、乙兩地每批原型的製作及運送費用分別為 46,000 + 2,000 元、32,000 + 24,000 元；每批製成品的組裝及運送費用分別為 70,000 + 5,000 元、58,000 + 6,000 元。若原型與組裝分置兩地，整項生產另需支付 28,000 元。假設其他成本相同。以下哪些陳述正確？\n(1) 製作三批原型時，把兩個生產階段均設於乙地的總成本首次低於均設於甲地的總成本，是在組裝三批而非兩批製成品時。\n(2) 製作五批原型及組裝三批製成品時，兩個階段均設於乙地的總成本較均設於甲地低。\n(3) 製作兩批原型及組裝三批製成品時，原型設於甲地、組裝設於乙地的總成本介乎兩階段均設於甲地與均設於乙地的總成本之間。\n（資料來源：虛構數據，只供練習）",
+      "questionTextEn": "A high-tech product is prototyped before final assembly. Manufacturing and transport costs per prototype batch at sites A and B are $46,000 + $2,000 and $32,000 + $24,000 respectively. Assembly and transport costs per finished batch are $70,000 + $5,000 and $58,000 + $6,000 respectively. Splitting the two stages between sites incurs a further $28,000 for the whole production run. Assume other costs are equal. Which statements are correct?\n(1) With three prototype batches, locating both stages at B first becomes cheaper than locating both at A at three rather than two finished batches.\n(2) With five prototype batches and three finished batches, locating both stages at B costs less than locating both at A.\n(3) With two prototype batches and three finished batches, prototyping at A and assembling at B costs an amount between the costs of locating both stages at A and both at B.\n(Source: fictional data for practice only)",
+      "options": {
+        "A": "(1)及(2)",
+        "B": "(2)及(3)",
+        "C": "(1)及(3)",
+        "D": "(1)、(2)及(3)"
+      },
+      "optionsEn": {
+        "A": "(1) and (2)",
+        "B": "(2) and (3)",
+        "C": "(1) and (3)",
+        "D": "(1), (2) and (3)"
+      },
+      "answer": "C",
+      "mcType": "statements",
+      "sharedStemId": null,
+      "figureRefs": [],
+      "usesMap": false,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "A accepts unchanged threshold despite five prototype batches; B rounds down the first break-even; C correct; D generalises the three-batch threshold to five prototype batches.",
+        "reasoning": "In $1,000s, prototype totals are 48 and 56; assembly totals are 75 and 64. (1) B has a 24 prototype premium and saves 11 per finished batch. 24 ÷ 11 ≈ 2.18, so the minimum is three. (2) The premium is 40, but savings are 33; B costs 7 more, false. (3) Both at A: 321; both at B: 304; split: 316, between them, true.",
+        "reference": "2023 P1 Q11",
+        "skeleton": "net stage-specific cost differences → solve noninteger strict break-even for whole batches → independently change prototype count and test a split-site cost",
+        "skeleton-differs": "2023 location statements and Round 1 sign reversal used per-stage comparisons; here aggregate over variable batch counts, find a strict integer minimum, then test a third location arrangement with a nonrecurring transfer fee.",
+        "motif": "discrete feasibility (integer break-even)",
+        "difficultyRationale": "The cost reversal is insufficient: a strict noninteger break-even and two independent production plans require distinguishing per-batch from one-off costs. Computations are routine once the cost model is formed.",
+        "predictedPct": 38,
+        "predictedPctRationale": "Candidates may transfer the threshold to a different prototype run or omit the split surcharge even after getting the sign of stage savings right."
+      }
+    },
+    {
+      "questionNumber": 13,
+      "topicCode": "CT",
+      "categoryZh": "建設一個可持續發展的城市",
+      "categoryEn": "Building a sustainable city",
+      "questionTextZh": "圖 13 描述甲、乙兩幢大廈在市區更新前後的情況。哪項最能辨別兩個項目的主要更新策略？\n（資料來源：虛構數據，只供練習）",
+      "questionTextEn": "Figure 13 describes two buildings, A and B, before and after urban renewal. Which pairing best identifies the main renewal strategy in each project?\n(Source: fictional data for practice only)",
+      "options": {
+        "A": "甲：活化｜乙：重建",
+        "B": "甲：復修｜乙：重建",
+        "C": "甲：活化｜乙：復修",
+        "D": "甲：保育｜乙：重建"
+      },
+      "optionsEn": {
+        "A": "A: Revitalisation ｜ B: Redevelopment",
+        "B": "A: Rehabilitation ｜ B: Redevelopment",
+        "C": "A: Revitalisation ｜ B: Rehabilitation",
+        "D": "A: Preservation ｜ B: Redevelopment"
+      },
+      "answer": "A",
+      "mcType": "compare",
+      "sharedStemId": null,
+      "figureRefs": [
+        "G4-P1Q13-mc"
+      ],
+      "usesMap": false,
+      "difficultyGrade": 4.25,
+      "difficultyScore": 4.25,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "A: correct; B: treats A’s retained and repaired structure as the main change, ignoring changed use; C: treats B’s unchanged housing and returned residents as rehabilitation despite structural replacement; D: equates retention of fabric with preservation despite conversion and rebuilding.",
+        "reasoning": "A has 40% structural replacement and 40% unchanged use, but most original structure is retained and most floor space takes on new functions; revitalisation is the main strategy. B remains predominantly residential, with 42% of structure repaired and most residents returning, but 58% of load-bearing structure is demolished and rebuilt; redevelopment is the main strategy. Minority features and retention of residents do not determine the principal physical and functional change.",
+        "reference": "2023 P1 Q14",
+        "skeleton": "weigh overlapping structural and functional transformations at two sites → distinguish dominant change despite sizeable minority features and tenant continuity",
+        "skeleton-differs": "2023 photo-based labels and Round 2 85% retained / 80% replaced with strongly aligned majority cues become near-majority 60/40 and 58/42 structural mixes plus functional change at each site, with independent tenant evidence.",
+        "motif": "paired dominant-change classification",
+        "difficultyRationale": "The sizeable minority features genuinely support competing strategies, and students must distinguish functional reuse from repair and physical rebuilding. The underlying strategy categories remain standard and the paired options permit some elimination.",
+        "predictedPct": 41,
+        "predictedPctRationale": "Candidates often label any repaired fabric as rehabilitation or classify a return of residents as proof that redevelopment did not occur; either error changes one pairing."
+      }
+    },
+    {
+      "questionNumber": 14,
+      "topicCode": "CT",
+      "categoryZh": "建設一個可持續發展的城市",
+      "categoryEn": "Building a sustainable city",
+      "questionTextZh": "圖 14 顯示某國兩個年份的人口資料。2024 年的城市人口較 2007 年改變了多少？（正數表示增加，負數表示減少。）\n（資料來源：虛構數據，只供練習）",
+      "questionTextEn": "Figure 14 shows population data for a country in two years. By how much did its urban population change from 2007 to 2024? (Positive values indicate an increase; negative values a decrease.)\n(Source: fictional data for practice only)",
+      "options": {
+        "A": "−6.5 百萬",
+        "B": "−3.5 百萬",
+        "C": "+2.5 百萬",
+        "D": "+6.5 百萬"
+      },
+      "optionsEn": {
+        "A": "−6.5 million",
+        "B": "−3.5 million",
+        "C": "+2.5 million",
+        "D": "+6.5 million"
+      },
+      "answer": "A",
+      "mcType": "figure",
+      "sharedStemId": null,
+      "figureRefs": [
+        "G4-P1Q14-mc"
+      ],
+      "usesMap": false,
+      "difficultyGrade": 4.25,
+      "difficultyScore": 4.25,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "A correct; B rural/urban swap (16.5−20); C reuse 2007 total (50×.45−20); D share-direction sign reversal.",
+        "reasoning": "In 2007 urban population is 50 × 40% = 20 million. In 2024 rural residents account for 55%, so total population is 16.5 ÷ 0.55 = 30 million; urban population is 30 × 45% = 13.5 million. The change is 13.5 − 20 = −6.5 million. Urban share rises while urban count falls.",
+        "reference": "2023 P1 Q13",
+        "skeleton": "recover year-2 denominator from a known rural component and complementary share → recover urban component → compare signed count change against share change",
+        "skeleton-differs": "2023 urban process judgement and Round 1 direct complement times given total are replaced by missing year-2 total reconstruction followed by urban count recovery and a share/count sign flip; unlike Q11, the second total is not supplied.",
+        "motif": "inverse share-vs-absolute, sign flip",
+        "difficultyRationale": "The missing denominator and change of sign force inversion before comparison; the options model three independent errors. Standard percentage arithmetic is accessible once the denominator is found.",
+        "predictedPct": 39,
+        "predictedPctRationale": "The rising urban share makes a positive change tempting; even candidates who reject it may use the rural count as urban or retain the earlier denominator."
+      }
+    },
+    {
+      "questionNumber": 15,
+      "topicCode": "FA",
+      "categoryZh": "對抗饑荒",
+      "categoryEn": "Combating famine",
+      "questionTextZh": "圖 15 為兩個農場的照片描述及全年生產記錄。下列哪項最恰當描述甲的勞工投入強度、經濟取向及農業類型？\n（資料來源：虛構數據，只供練習）",
+      "questionTextEn": "Figure 15 gives photo descriptions and annual production records for two farms. Which best characterises the labour intensity, economic orientation and farming type of A?\n(Source: fictional data for practice only)",
+      "options": {
+        "A": "較乙低的勞工投入強度｜商業性農業｜耕作農業",
+        "B": "較乙高的勞工投入強度｜自給性農業｜耕作農業",
+        "C": "較乙高的勞工投入強度｜商業性農業｜耕作農業",
+        "D": "較乙高的勞工投入強度｜商業性農業｜畜牧業"
+      },
+      "optionsEn": {
+        "A": "Lower labour intensity than B ｜ Commercial ｜ Arable",
+        "B": "Higher labour intensity than B ｜ Subsistence ｜ Arable",
+        "C": "Higher labour intensity than B ｜ Commercial ｜ Arable",
+        "D": "Higher labour intensity than B ｜ Commercial ｜ Pastoral"
+      },
+      "answer": "C",
+      "mcType": "compare",
+      "sharedStemId": null,
+      "figureRefs": [
+        "G4-P1Q15-mc"
+      ],
+      "usesMap": false,
+      "difficultyGrade": 4.75,
+      "difficultyScore": 4.75,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "A: compares unnormalised annual labour totals; B: classifies by harvested mass rather than the economic orientation indicated by prices and sales; C: correct; D: confuses crop production with pastoral farming.",
+        "reasoning": "A uses 13,680 ÷ 18 = 760 labour hours per hectare; B uses 27,000 ÷ 50 = 540. A uses fewer total hours but more per unit of land. Tubers consumed at home have an imputed market value of 9,000 × 0.8 = $7,200; flower sales yield 2,400 × 4.5 = $10,800, 60% of gross output value, indicating a stronger commercial orientation despite the smaller sold mass. A produces crops, so it is arable.",
+        "reference": "2023 P1 Q16",
+        "skeleton": "infer labour denominator and reconstruct imputed consumption value versus cash receipts from masses and unit prices → classify economic orientation and independent crop output",
+        "skeleton-differs": "2023 farming-photo recognition and Round 2 expressly directed per-hectare/value comparison with precomputed values are replaced by an unstated normalisation and reconstruction of economic values from mass and unit price.",
+        "motif": "conflicting production normalisations",
+        "difficultyRationale": "Two raw rankings point against the answer, neither denominator nor value basis is specified as a rule, and output values require reconstruction from different units. The separate crop classification is straightforward, and commercial orientation is best-fit rather than a universal value threshold.",
+        "predictedPct": 36,
+        "predictedPctRationale": "The total hours and household-consumed mass both favour plausible wrong answers. Correctly identifying crops does not resolve either normalisation."
+      }
+    },
+    {
+      "questionNumber": 16,
+      "topicCode": "FA",
+      "categoryZh": "對抗饑荒",
+      "categoryEn": "Combating famine",
+      "questionTextZh": "某乾旱盆地的農田以含鹽水灌溉。每天灌溉水量為 80 m³，鹽濃度為 0.60 kg/m³；排水渠淤塞，排水量最多為每天 20 m³，排水的鹽濃度為 2.50 kg/m³。假設水及鹽分沒有其他進出途徑（蒸散作用除外），各情況的灌溉及排水鹽濃度不變。以下哪些陳述正確？\n(1) 按目前灌溉量，排水渠以最高排水量運作時，農田每天可淨排出鹽分 2 kg。\n(2) 把每日灌溉量增至 100 m³，在不改善排水的情況下，仍可使農田每日貯存的鹽分減少。\n(3) 若每天灌溉 90 m³、蒸散量為 65 m³，即使排水渠以最高排水量運作，農田內的貯水量仍會增加。\n（資料來源：虛構數據，只供練習）",
+      "questionTextEn": "Farmland in an arid basin is irrigated with saline water. Daily irrigation is 80 m³ with a salt concentration of 0.60 kg/m³. Silted drains can discharge at most 20 m³ per day, with a salt concentration of 2.50 kg/m³. Assume no other water or salt pathways apart from evapotranspiration; irrigation and drainage salt concentrations remain unchanged in each scenario. Which statements are correct?\n(1) At the current irrigation rate and maximum drainage discharge, the field can achieve a net salt export of 2 kg per day.\n(2) Increasing daily irrigation to 100 m³, without improving drainage, can still reduce daily salt storage in the field.\n(3) With 90 m³ of daily irrigation and evapotranspiration of 65 m³, water storage in the field rises even at maximum drainage discharge.\n(Source: fictional data for practice only)",
+      "options": {
+        "A": "(1)及(2)",
+        "B": "(2)及(3)",
+        "C": "(1)、(2)及(3)",
+        "D": "(1)及(3)"
+      },
+      "optionsEn": {
+        "A": "(1) and (2)",
+        "B": "(2) and (3)",
+        "C": "(1), (2) and (3)",
+        "D": "(1) and (3)"
+      },
+      "answer": "D",
+      "mcType": "statements",
+      "sharedStemId": null,
+      "figureRefs": [],
+      "usesMap": false,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "A accepts unlimited leaching and misses water accumulation; B accepts unlimited leaching and miscalculates the 2 kg net export; C accepts all including false leaching claim; D correct.",
+        "reasoning": "Current daily salt input is 80 × 0.60 = 48 kg; maximum export is 20 × 2.50 = 50 kg, giving net export of 2 kg, so (1) is true. With 100 m³ irrigation, input is 60 kg and export at most 50 kg; at least 10 kg accumulates, so (2) is false. (3) water balance is 90 − 65 − 20 = 5 m³, so storage rises.",
+        "reference": "2023 P1 Q15",
+        "skeleton": "compute near-threshold solute mass budget → independently test increased irrigation under fixed export capacity → test water storage with a separate evapotranspiration scenario",
+        "skeleton-differs": "2023 irrigation constraints and Round 1 qualitative blocked-drain reasoning are replaced by a quantitative salt-mass feasibility threshold and a separate water-volume budget.",
+        "motif": "threshold balance feasibility",
+        "difficultyRationale": "The correct margin is only 4.17% of salt input, so concentration alone is insufficient. Increased irrigation can plausibly leach roots yet worsens field-wide salt balance; an independent water-budget scenario distinguishes the two balances.",
+        "predictedPct": 39,
+        "predictedPctRationale": "Candidates who understand leaching but confuse concentration with total exported mass may accept (2); separate water and salt balances must be maintained."
+      }
+    },
+    {
+      "questionNumber": 17,
+      "topicCode": "RF",
+      "categoryZh": "消失中的綠色林冠",
+      "categoryEn": "Disappearing green canopy",
+      "questionTextZh": "圖 17 顯示兩個面積相同的熱帶森林管理區的資料。比較正常管理下的長期木材產出。另假設調查後不再採伐，而林冠覆蓋按首次採伐後至調查時的平均速度復原。以下哪項對甲相對於乙的木材產出及由調查時起達到參照林地林冠覆蓋所需時間的比較正確？\n（資料來源：虛構數據，只供練習）",
+      "questionTextEn": "Figure 17 gives data for two tropical forest management areas of equal size. Compare their long-term timber output under normal management. For a separate recovery projection, assume no further harvest after the survey and canopy recovery at its mean rate between first harvest and survey. Which comparison of A relative to B is correct for timber output and the time required from the survey to reach the reference stand’s canopy cover?\n(Source: fictional data for practice only)",
+      "options": {
+        "A": "甲：每年木材產出較低｜達標所需時間較長",
+        "B": "甲：每年木材產出較高｜達標所需時間較長",
+        "C": "甲：每年木材產出較低｜達標所需時間較短",
+        "D": "甲：每年木材產出較高｜達標所需時間較短"
+      },
+      "optionsEn": {
+        "A": "A: Less timber per year ｜ more years to target",
+        "B": "A: More timber per year ｜ more years to target",
+        "C": "A: Less timber per year ｜ fewer years to target",
+        "D": "A: More timber per year ｜ fewer years to target"
+      },
+      "answer": "D",
+      "mcType": "compare",
+      "sharedStemId": null,
+      "figureRefs": [
+        "G4-P1Q17-mc"
+      ],
+      "usesMap": false,
+      "difficultyGrade": 5.0,
+      "difficultyScore": 5.0,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "A: raw rotation output plus raw gain/remaining gap; B: annualises output but equates the larger remaining gap with longer time; C: computes recovery time but retains raw rotation-output ranking; D: correct.",
+        "reasoning": "A’s annual timber output is 81 ÷ 9 = 9 m³/ha, versus 240 ÷ 30 = 8 for B. A’s cover recovers at (76 − 52) ÷ 4 = 6 percentage points per year, with 92 − 76 = 16 points remaining: about 2.67 years. B recovers at (82 − 20) ÷ 22 ≈ 2.82 points/year, with 10 points remaining: about 3.55 years. A has lower cumulative output and raw gain, and a larger remaining gap, yet has greater annual output and shorter projected recovery time. This is an estimate under the stipulated linear recovery assumption, not recovery of species diversity.",
+        "reference": "2023 P1 Q18",
+        "skeleton": "annualise rotation output → infer two observed recovery rates → divide remaining reference gaps by those rates → reconcile reversed raw rankings",
+        "skeleton-differs": "2023 nutrient-cycle diagram and Round 2 fixed-eight-year raw harvest/cover-increment comparison become unequal rotation lengths and observation periods; a remaining reference gap divided by an inferred rate reverses the apparent recovery ranking.",
+        "motif": "competing temporal normalisations",
+        "difficultyRationale": "Three different denominators (rotation period, survey elapsed time, and inferred recovery rate) are required; the closer stand is slower to reach the reference, and cumulative timber rank reverses on annualisation. Neither dimension can be judged by the raw numbers.",
+        "predictedPct": 31,
+        "predictedPctRationale": "Candidates can correctly infer faster canopy recovery but forget the remaining gap or compare cumulative harvest instead of annual productivity."
+      }
+    },
+    {
+      "questionNumber": 18,
+      "topicCode": "RF",
+      "categoryZh": "消失中的綠色林冠",
+      "categoryEn": "Disappearing green canopy",
+      "questionTextZh": "兩個相鄰熱帶雨林測點的海拔相同。甲保留林冠，乙已清除林冠；在同一晴朗、背景風弱的日子量度。以下哪些差異最可能出現於乙？\n(1) 正午近地面氣溫較高。\n(2) 日出前近地面氣溫較高。\n(3) 日間近地面風速較高。\n（資料來源：虛構數據，只供練習）",
+      "questionTextEn": "Two adjacent tropical rainforest sites have the same elevation. A retains its canopy; B has been cleared. Measurements are taken on the same clear day with weak background winds. Which differences are most likely at B?\n(1) Higher near-ground temperature at noon.\n(2) Higher near-ground temperature before sunrise.\n(3) Higher daytime near-ground wind speed.\n(Source: fictional data for practice only)",
+      "options": {
+        "A": "(1)及(2)",
+        "B": "(2)及(3)",
+        "C": "(1)、(2)及(3)",
+        "D": "(1)及(3)"
+      },
+      "optionsEn": {
+        "A": "(1) and (2)",
+        "B": "(2) and (3)",
+        "C": "(1), (2) and (3)",
+        "D": "(1) and (3)"
+      },
+      "answer": "D",
+      "mcType": "statements",
+      "sharedStemId": null,
+      "figureRefs": [],
+      "usesMap": false,
+      "difficultyGrade": 4.0,
+      "difficultyScore": 4.0,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "A: assumes warming persists through night; B: reverses night radiation effect; C: treats canopy as a night cooling source; D: correct",
+        "reasoning": "B loses daytime shading and experiences greater radiative cooling at night; reduced tree shelter increases wind speed.",
+        "reference": "2023 P1 Q17",
+        "skeleton": "separate noon solar gain from predawn longwave loss → add shelter effect",
+        "skeleton-differs": "generic deforestation microclimate statements (blueprint summary) → separate noon solar gain from predawn longwave loss → add shelter effect",
+        "motif": "sign/phase: day/night reversal under clear sky",
+        "difficultyRationale": "Time-of-day reversal is discriminating, but standard syllabus knowledge is sufficient.",
+        "predictedPct": 56,
+        "predictedPctRationale": "The daytime heat cue may lead candidates to choose warmer pre-sunrise conditions despite reduced canopy shelter at night."
+      }
+    },
+    {
+      "questionNumber": 19,
+      "topicCode": "CC",
+      "categoryZh": "氣候變化——長期波動還是不可逆轉的趨勢？",
+      "categoryEn": "Climate change",
+      "questionTextZh": "某城市的三個測站分別在兩段五年期間記錄同一月份的平均正午氣溫及平均日最低氣溫。市中心站 U 及郊區站 R2 周邊土地利用不變；郊區站 R1 周邊的灌溉農地在兩段期間之間改作旱耕地。以下數字依次為首段及次段期間（°C）：\nU：正午 31.5、31.7；日最低 22.4、23.0。\nR1：正午 30.2、31.4；日最低 19.0、20.6。\nR2：正午 30.5、30.9；日最低 19.7、20.1。\n哪些陳述正確？\n(1) 無論採用 R1 或 R2 比較，正午熱島效應強度均減弱，但日最低氣溫的城郊差異變化方向相反。\n(2) U 的平均日最低氣溫增幅介乎 R1 和 R2 之間，且較 R2 高 0.2°C。\n(3) 把 R1 及 R2 的平均日最低氣溫增幅取平均，可消除 R1 的土地利用改變對估計區域氣候增溫的影響。\n（資料來源：虛構數據，只供練習）",
+      "questionTextEn": "Three stations in a city record mean noon temperatures and mean daily minimum temperatures for the same month over two five-year periods. Land use around urban station U and rural station R2 is unchanged; irrigated farmland around rural station R1 is converted to dry farming between the periods. Values below give the first and second periods respectively (°C):\nU: noon 31.5, 31.7; daily minimum 22.4, 23.0.\nR1: noon 30.2, 31.4; daily minimum 19.0, 20.6.\nR2: noon 30.5, 30.9; daily minimum 19.7, 20.1.\nWhich statements are correct?\n(1) The noon heat-island intensity weakens with either R1 or R2 as the comparison, but the changes in urban–rural contrasts in daily minima have opposite directions.\n(2) The rise in mean daily minimum temperature at U lies between those at R1 and R2, exceeding that at R2 by 0.2°C.\n(3) Averaging the rises in mean daily minima at R1 and R2 removes the influence of the land-use change at R1 when estimating regional climatic warming.\n(Source: fictional data for practice only)",
+      "options": {
+        "A": "(1)及(3)",
+        "B": "(1)及(2)",
+        "C": "(2)及(3)",
+        "D": "(1)、(2)及(3)"
+      },
+      "optionsEn": {
+        "A": "(1) and (3)",
+        "B": "(1) and (2)",
+        "C": "(2) and (3)",
+        "D": "(1), (2) and (3)"
+      },
+      "answer": "B",
+      "mcType": "statements",
+      "sharedStemId": null,
+      "figureRefs": [],
+      "usesMap": false,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "A: accepts averaging as removal of systematic bias and mistakes the ranking of absolute minimum changes; B: correct; C: accepts biased averaging and overlooks the reference-dependent sign reversal; D: correctly computes temperature changes but accepts the invalid causal inference.",
+        "reasoning": "(1) True: noon U−R1 changes 1.3→0.3°C and U−R2 1.0→0.8°C; minimum contrasts change 3.4→2.4°C (weaker) and 2.7→2.9°C (stronger). (2) True: the rises in minima at U, R1 and R2 are 0.6, 1.6 and 0.4°C respectively; 0.6 − 0.4 = 0.2°C. (3) False: the rural average rise is 1.0°C, but it retains the influence of the land-use change at R1. Averaging cannot remove systematic bias, nor can these records alone establish the causes of regional climatic change.",
+        "reference": "2023 P1 Q20",
+        "skeleton": "calculate paired urban–rural contrasts with two rural controls at noon and minimum → distinguish opposite minimum-intensity signs from absolute minimum changes → test whether averaging removes a changed-control bias",
+        "skeleton-differs": "2023 general urban heat-island statement and Round 2 two-day equal-noon-change comparison become two period/two rural comparator differences with a land-use intervention confounding one control; averaging is a plausible but biased climate estimator.",
+        "motif": "paired-control confounding",
+        "difficultyRationale": "Two reference choices can reverse the sign of the same heat-island change. Candidates must separate absolute trends from paired contrasts and recognise that averaging a changed control does not cancel systematic bias; a standard climate-inference distinction remains.",
+        "predictedPct": 39,
+        "predictedPctRationale": "Students who correctly see local warming may infer a weaker heat island from R1 without considering R2, or mistake the rural mean rise for an unbiased estimate."
+      }
+    },
+    {
+      "questionNumber": 20,
+      "topicCode": "CC",
+      "categoryZh": "氣候變化——長期波動還是不可逆轉的趨勢？",
+      "categoryEn": "Climate change",
+      "questionTextZh": "圖 20 顯示某沿岸地區的區域氣溫距平、相對當地地面的平均海平面距平，以及地面累積下沉量（下沉為正值）。三組數據均相對同一基準期。在哪個相鄰觀測年份之間，氣溫距平及相對海平面距平均上升，而相對固定高度基準的平均海平面卻下降？\n（資料來源：虛構數據，只供練習）",
+      "questionTextEn": "Figure 20 shows regional temperature anomalies, mean sea-level anomalies relative to the local land surface, and cumulative land subsidence (positive downwards) in a coastal region. All three series use the same baseline period. Between which adjacent observation years did temperature anomaly and relative sea-level anomaly both rise, while mean sea level relative to a fixed height datum fell?\n(Source: fictional data for practice only)",
+      "options": {
+        "A": "2009–2013 年",
+        "B": "2013–2017 年",
+        "C": "2017–2021 年",
+        "D": "2021–2025 年"
+      },
+      "optionsEn": {
+        "A": "2009–2013",
+        "B": "2013–2017",
+        "C": "2017–2021",
+        "D": "2021–2025"
+      },
+      "answer": "C",
+      "mcType": "figure",
+      "sharedStemId": null,
+      "figureRefs": [
+        "G4-P1Q20-mc"
+      ],
+      "usesMap": false,
+      "difficultyGrade": 5.0,
+      "difficultyScore": 5.0,
+      "isLocalContext": false,
+      "_verify": {
+        "correctCount": 1,
+        "note": "A: assumes any positive subsidence implies corrected sea-level decline; B: selects the temperature fall rather than the required rise; C: correct; D: treats final subsidence magnitude rather than interval change as decisive",
+        "reasoning": "Fixed-datum sea-level anomaly equals relative sea-level anomaly minus cumulative land subsidence. Changes across the four intervals are +6, +10, −6 and +13 mm; temperature changes are +0.5, −0.3, +0.5 and +0.1°C. In 2017–2021 relative sea level rises 14 mm, subsidence increases 20 mm, so fixed-datum sea level falls 6 mm while temperature rises.",
+        "reference": "2023 P1 Q19",
+        "skeleton": "screen adjacent intervals for simultaneous positive observed trends → recover fixed-datum sea-level change from relative change minus subsidence increment → select sign reversal",
+        "skeleton-differs": "2023 weather-warning duration trends → baseline two-series discordant interval → infer unplotted fixed-datum sea-level trend using a third series during a co-rising interval",
+        "motif": "inverse/sign: separate relative and absolute sea-level changes using land movement",
+        "difficultyRationale": "The answer is not a plotted series: the candidate must interpret the direction of subsidence, distinguish increments from cumulative levels and screen the temperature sign. This is a genuine multi-series inference.",
+        "predictedPct": 32,
+        "predictedPctRationale": "Even candidates who identify both increasing curves may add instead of subtracting subsidence, or use cumulative subsidence rather than its change."
+      }
+    }
+  ]
+}
