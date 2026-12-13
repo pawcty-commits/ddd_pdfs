@@ -1,0 +1,350 @@
+{
+  "paperTitleZh": "數學延伸部分 單元二（代數與微積分）全新模擬卷",
+  "paperTitle": "Mathematics Extended Part Module 2 (Algebra and Calculus) Mock",
+  "durationMinutes": 150,
+  "totalMarks": 100,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "A",
+      "categoryZh": "求導",
+      "categoryEn": "Differentiation",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 4,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "考慮曲線 $y=\\frac{(x-1)^a}{(x+1)^4}$，其中 $x>6$，而 $a$ 為實常數。在 $x=8$ 處，切線的斜率為負數，其絕對值為 $\\frac{10y}{63}$。\n只以 $x$ 表 $\\frac{dy}{dx}$。",
+          "questionTextEn": "Consider the curve $y=\\frac{(x-1)^a}{(x+1)^4}$, where $x>6$ and $a$ is a real constant. At $x=8$, the tangent has negative slope with absolute value $\\frac{10y}{63}$.\nExpress $\\frac{dy}{dx}$ in terms of $x$ only.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "利用 (a) 的結果，求切線斜率為 $-\\frac y6$ 的點的 $x$ 坐標。",
+          "questionTextEn": "Using (a), find the $x$-coordinate of the point where the tangent has slope $-\\frac y6$.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "section": "A",
+      "categoryZh": "二項式定理",
+      "categoryEn": "Binomial theorem",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 5,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $a$ 為一實常數。在 $(1-au)^5$ 的展開式中，$u^2$ 的係數為 $40$，而 $u^3$ 的係數小於 $u$ 的係數。\n按 $u$ 的升冪展開 $(1-au)^5$，並以數值表示各係數。",
+          "questionTextEn": "Let $a$ be a real constant. In the expansion of $(1-au)^5$, the coefficient of $u^2$ is $40$ and the coefficient of $u^3$ is less than the coefficient of $u$.\nExpand $(1-au)^5$ in ascending powers of $u$, with numerical coefficients.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "利用 (a) 的結果，求所有正整數 $m$，使 $(1-ax^m)^5$ 中 $x^{30}$ 的係數為可被 $2m$ 整除的負整數。",
+          "questionTextEn": "Using (a), find all positive integers $m$ for which the coefficient of $x^{30}$ in $(1-ax^m)^5$ is a negative integer divisible by $2m$.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "section": "A",
+      "categoryZh": "三角",
+      "categoryEn": "Trigonometry",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 5,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "證明 $\\sin7x+\\sin x-\\sin6x-\\sin2x=-4\\sin4x\\sin\\frac{5x}{2}\\sin\\frac{x}{2}$。",
+          "questionTextEn": "Prove that $\\sin7x+\\sin x-\\sin6x-\\sin2x=-4\\sin4x\\sin\\frac{5x}{2}\\sin\\frac{x}{2}$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "利用 (a) 的結果，解方程 $\\frac{\\sin7x+\\sin x-\\sin6x-\\sin2x}{\\sin2x}=0$，其中 $0<x<2\\pi$ 及 $\\cos x<0$。",
+          "questionTextEn": "Using (a), solve $\\frac{\\sin7x+\\sin x-\\sin6x-\\sin2x}{\\sin2x}=0$, where $0<x<2\\pi$ and $\\cos x<0$.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "section": "A",
+      "categoryZh": "不定積分",
+      "categoryEn": "Indefinite integration",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $a>0$。計算 $\\int\\frac{\\ln(x/a)}{(x+3)^2}\\,dx$，其中 $x>0$。",
+          "questionTextEn": "Let $a>0$. Evaluate $\\int\\frac{\\ln(x/a)}{(x+3)^2}\\,dx$, where $x>0$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "考慮圖像 $y=\\frac{\\ln(x/2)}{(x+3)^2}$ 及 $y=\\frac{\\ln(18/x)}{(x+3)^2}$，其中 $x>0$。利用 (a) 的結果，計算位於 $x$ 軸上方且在兩個圖像下方的區域的面積。",
+          "questionTextEn": "Consider the graphs $y=\\frac{\\ln(x/2)}{(x+3)^2}$ and $y=\\frac{\\ln(18/x)}{(x+3)^2}$, where $x>0$. Using (a), evaluate the area of the region above the $x$-axis and below both graphs.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "section": "A",
+      "categoryZh": "不定積分",
+      "categoryEn": "Indefinite integration",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "計算 $\\int\\frac{x}{(x+2)(x+8)}\\,dx$，其中 $x>-2$。",
+          "questionTextEn": "Evaluate $\\int\\frac{x}{(x+2)(x+8)}\\,dx$, where $x>-2$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "曲線 $\\Gamma$ 的方程為 $y=f(x)$，其中 $x>-2$ 及 $f\\prime(x)=\\frac{x}{(x+2)(x+8)}$。$\\Gamma$ 上一條斜率為 $\\frac1{20}$ 的切線通過原點。$f$ 在切點處的二階導數為負數。利用 (a) 的結果，求 $\\Gamma$ 的 $y$ 截距。",
+          "questionTextEn": "The equation of a curve $\\Gamma$ is $y=f(x)$, where $x>-2$ and $f\\prime(x)=\\frac{x}{(x+2)(x+8)}$. A tangent to $\\Gamma$ of slope $\\frac1{20}$ passes through the origin. The second derivative of $f$ at the point of contact is negative. Using (a), find the $y$-intercept of $\\Gamma$.",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "section": "A",
+      "categoryZh": "數學歸納法",
+      "categoryEn": "Mathematical induction",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $r>1$。\n利用數學歸納法，證明對所有正整數 $n$，$\\sum_{j=1}^{n}jr^{j-1}=\\frac{1-(n+1)r^n+nr^{n+1}}{(1-r)^2}$。",
+          "questionTextEn": "Let $r>1$.\nProve by mathematical induction that for all positive integers $n$, $\\sum_{j=1}^{n}jr^{j-1}=\\frac{1-(n+1)r^n+nr^{n+1}}{(1-r)^2}$.",
+          "totalMarks": 4
+        },
+        {
+          "label": "b",
+          "questionTextZh": "設 $S$ 為所有形如 $(k+1)2^k$ 的項的總和，其中 $k$ 為滿足 $40<k^2<400$ 的正奇數。利用 (a)，計算 $S$。",
+          "questionTextEn": "Let $S$ be the sum of all terms of the form $(k+1)2^k$, where $k$ is a positive odd integer satisfying $40<k^2<400$. Using (a), evaluate $S$.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "section": "A",
+      "categoryZh": "矩陣",
+      "categoryEn": "Matrices",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $M=\\begin{pmatrix}a&-b\\\\b&a+4\\end{pmatrix}$ 及 $K=\\begin{pmatrix}2a&-b\\\\b&a+4\\end{pmatrix}$，其中 $a$ 及 $b$ 為正實數。已知 $|M|=46$ 及 $|K|=67$。將 $2\\times2$ 單位矩陣記為 $I$。\n求 $a$ 及 $b$。",
+          "questionTextEn": "Let $M=\\begin{pmatrix}a&-b\\\\b&a+4\\end{pmatrix}$ and $K=\\begin{pmatrix}2a&-b\\\\b&a+4\\end{pmatrix}$, where $a$ and $b$ are positive real numbers. It is given that $|M|=46$ and $|K|=67$. Denote the $2\\times2$ identity matrix by $I$.\nFind $a$ and $b$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "利用 (a) 的結果，證明對所有實數 $t$，$M+tI$ 均為非奇異。",
+          "questionTextEn": "Using (a), prove that $M+tI$ is non-singular for every real number $t$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "對一實數 $t$，設 $N=(M+tI)^{-1}$，並設 $p$ 為 $N$ 第一行第一列的元素。已知 $|N|=2p^2$ 及 $p<0$。利用 (b) 的結果，求 $t$。",
+          "questionTextEn": "For a real number $t$, let $N=(M+tI)^{-1}$ and let $p$ be the entry of $N$ in its first row and first column. It is given that $|N|=2p^2$ and $p<0$. Using (b), find $t$.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "section": "A",
+      "categoryZh": "導數應用",
+      "categoryEn": "Applications of differentiation",
+      "difficultyGrade": 4,
+      "figureSpecId": "X2-5-Q8",
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $a>0$。對 $x>0$，定義 $f(x)=\\frac{x^2}{x^4+a}$。將 $y=f(x)$ 的圖像記為 $G$（見圖）。已知 $f(x)$ 的最大值為 $\\frac1{18}$。\n求 $a$。",
+          "questionTextEn": "Let $a>0$. For $x>0$, define $f(x)=\\frac{x^2}{x^4+a}$. Denote the graph of $y=f(x)$ by $G$ (see the figure). It is given that the greatest value of $f(x)$ is $\\frac1{18}$.\nFind $a$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "水平直線 $y=m$（其中 $0<m<\\frac1{18}$）與 $G$ 相交於兩個相異點 $P$ 及 $Q$。某人宣稱：通過 $PQ$ 中點的垂直直線通過 $G$ 上縱坐標最大的點。該宣稱是否正確？解釋你的答案。",
+          "questionTextEn": "A horizontal line $y=m$, where $0<m<\\frac1{18}$, meets $G$ at two distinct points $P$ and $Q$. Someone claims that the vertical line through the midpoint of $PQ$ passes through the point of greatest ordinate on $G$. Is the claim correct? Explain your answer.",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "利用 (b) 中的兩個點，求 $m$，使其中一點的切線斜率的絕對值為另一點的四倍。",
+          "questionTextEn": "Using the two points in (b), find $m$ for which the absolute value of the tangent slope at one point is four times that at the other.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "section": "B",
+      "categoryZh": "導數應用",
+      "categoryEn": "Applications of differentiation",
+      "difficultyGrade": 4,
+      "figureSpecId": "X2-5-Q9",
+      "totalMarks": 13,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $k$ 為一正常數。對 $x\\geq 0$，定義 $f(x)=x-k\\sqrt{x}+16$。將 $y=f(x)$ 的圖像記為 $G$（見圖）。已知 $f(x)$ 的最小值為 $-9$。\n求 $k$ 及 $G$ 上縱坐標最小的點的坐標。",
+          "questionTextEn": "Let $k$ be a positive constant. For $x\\geq 0$, define $f(x)=x-k\\sqrt{x}+16$. Denote the graph of $y=f(x)$ by $G$ (see the figure). It is given that the least value of $f(x)$ is $-9$.\nFind $k$ and the coordinates of the point of least ordinate on $G$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "求 $G$ 與 $x$ 軸的兩個交點，並指出在哪個交點處切線斜率的絕對值較大。",
+          "questionTextEn": "Find the two points of intersection of $G$ and the $x$-axis, and identify the one at which the absolute value of the tangent slope is greater.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "設 $l(x)=\\frac{64-x}{9}$。求所有滿足 $f(x)=l(x)$ 或 $f(x)=-l(x)$ 的 $x$ 值，並指出各值滿足哪個等式。",
+          "questionTextEn": "Let $l(x)=\\frac{64-x}{9}$. Find all values of $x$ satisfying $f(x)=l(x)$ or $f(x)=-l(x)$, identifying the equality satisfied by each value.",
+          "totalMarks": 4
+        },
+        {
+          "label": "d",
+          "questionTextZh": "將 $G$ 與直線 $y=l(x)$ 圍成的區域繞 $x$ 軸旋轉一周。求所得旋轉體的體積。",
+          "questionTextEn": "The region bounded by $G$ and the straight line $y=l(x)$ is revolved about the $x$-axis through one revolution. Evaluate the volume of the solid of revolution so generated.",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "section": "B",
+      "categoryZh": "向量",
+      "categoryEn": "Vectors",
+      "difficultyGrade": 4.5,
+      "figureSpecId": null,
+      "totalMarks": 12,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "在直角坐標系中，設 $A=(1,2,1)$、$B=(4,0,1)$ 及 $C=(1,4,0)$。設 $O$ 為原點，$\\Pi$ 為通過 $A$、$B$ 及 $C$ 的平面，$E$ 為 $O$ 在 $\\Pi$ 上的投影。\n求 $\\overrightarrow{AB}\\times\\overrightarrow{AC}$ 及 $\\overrightarrow{OE}$。",
+          "questionTextEn": "In a rectangular coordinate system, let $A=(1,2,1)$, $B=(4,0,1)$ and $C=(1,4,0)$. Let $O$ be the origin, $\\Pi$ be the plane through $A$, $B$ and $C$, and $E$ be the projection of $O$ on $\\Pi$.\nFind $\\overrightarrow{AB}\\times\\overrightarrow{AC}$ and $\\overrightarrow{OE}$.",
+          "totalMarks": 4
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "以 $m$ 表 $\\overrightarrow{PH}$。",
+          "questionTextEn": "Evaluate $\\overrightarrow{PH}$ in terms of $m$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "某人宣稱：若 $|PH|<7$，則 $H$ 的三個坐標不可能全為整數。該宣稱是否正確？解釋你的答案。",
+          "questionTextEn": "Someone claims that if $|PH|<7$, the three coordinates of $H$ cannot all be integers. Is the claim correct? Explain your answer.",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "設 $H$ 的三個坐標均為整數。求三角形 $ABP$ 面積的最小值。",
+          "questionTextEn": "Suppose that all three coordinates of $H$ are integers. Evaluate the least area of triangle $ABP$.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 11,
+      "section": "B",
+      "categoryZh": "定積分及其性質",
+      "categoryEn": "Definite integrals and their properties",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 13,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $a=\\frac{\\pi}{2}$、$b=a+2$ 及 $f(t)=t+2\\sin t$，其中 $0\\leq t\\leq a$。對 $0\\leq x\\leq b$，將滿足 $f(t)=x$ 的唯一 $t$ 值記為 $g(x)$。\n計算 $\\int_0^1(\\sin^{-1}u)^2\\,du$。",
+          "questionTextEn": "Let $a=\\frac{\\pi}{2}$, $b=a+2$ and $f(t)=t+2\\sin t$, where $0\\leq t\\leq a$. For $0\\leq x\\leq b$, denote by $g(x)$ the unique value of $t$ satisfying $f(t)=x$.\nEvaluate $\\int_0^1(\\sin^{-1}u)^2\\,du$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "證明 $\\int_0^b[g(x)]^2\\,dx=a^2b-2\\int_0^a tf(t)\\,dt$。",
+          "questionTextEn": "Prove that $\\int_0^b[g(x)]^2\\,dx=a^2b-2\\int_0^a tf(t)\\,dt$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "利用 (a) 及 (b)(i) 的結果，計算 $\\int_0^b[g(x)]^2\\,dx$。",
+          "questionTextEn": "Using the results of (a) and (b)(i), evaluate $\\int_0^b[g(x)]^2\\,dx$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "證明 $2\\int_0^b xg(x)\\,dx+\\int_0^a[f(t)]^2\\,dt=ab^2$。",
+          "questionTextEn": "Prove that $2\\int_0^b xg(x)\\,dx+\\int_0^a[f(t)]^2\\,dt=ab^2$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "d",
+          "questionTextZh": "利用 (b) 及 (c) 的結果，計算 $\\int_0^{\\sqrt b}u[2g(u^2)-u^2]^2\\,du$。",
+          "questionTextEn": "Using the results of (b) and (c), evaluate $\\int_0^{\\sqrt b}u[2g(u^2)-u^2]^2\\,du$.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 12,
+      "section": "B",
+      "categoryZh": "矩陣",
+      "categoryEn": "Matrices",
+      "difficultyGrade": 4.5,
+      "figureSpecId": null,
+      "totalMarks": 12,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "對每個正整數 $k$，定義 $A_k=\\begin{pmatrix}0&\\frac{k}{k+2}\\\\\\frac{k+1}{k+3}&0\\end{pmatrix}$。對每個正整數 $j$，定義 $P_j=A_1A_2\\cdots A_j$（各因子按所示次序相乘）。\n利用數學歸納法，證明對所有正整數 $n$，$P_{2n}=\\begin{pmatrix}\\frac{3}{(2n+1)(2n+3)}&0\\\\0&\\frac{1}{(n+1)^2}\\end{pmatrix}$。",
+          "questionTextEn": "For every positive integer $k$, define $A_k=\\begin{pmatrix}0&\\frac{k}{k+2}\\\\\\frac{k+1}{k+3}&0\\end{pmatrix}$. For every positive integer $j$, define $P_j=A_1A_2\\cdots A_j$ (the factors are multiplied in the order shown).\nProve by mathematical induction that, for every positive integer $n$, $P_{2n}=\\begin{pmatrix}\\frac{3}{(2n+1)(2n+3)}&0\\\\0&\\frac{1}{(n+1)^2}\\end{pmatrix}$.",
+          "totalMarks": 4
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "利用 (a) 的結果，以 $n$ 表 $P_{2n+1}$，其中 $n$ 為正整數。",
+          "questionTextEn": "Using (a), evaluate $P_{2n+1}$ in terms of $n$, where $n$ is a positive integer.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "證明對每個整數 $j\\geq2$，$\\frac{4r_j}{3}=1+\\frac{(-1)^j}{(j+2)^2-\\frac{1+(-1)^j}{2}}$。",
+          "questionTextEn": "Prove that for every integer $j\\geq2$, $\\frac{4r_j}{3}=1+\\frac{(-1)^j}{(j+2)^2-\\frac{1+(-1)^j}{2}}$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "某人宣稱：存在整數 $p,q\\geq2$，使 $r_pr_q=\\frac{9}{16}$。該宣稱是否正確？解釋你的答案。",
+          "questionTextEn": "Someone claims that there exist integers $p,q\\geq2$ such that $r_pr_q=\\frac{9}{16}$. Is the claim correct? Explain your answer.",
+          "totalMarks": 3
+        }
+      ]
+    }
+  ]
+}

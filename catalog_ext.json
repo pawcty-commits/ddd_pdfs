@@ -134,6 +134,25 @@
       "timedExam": true,
       "title": "今日試卷",
       "type": "longQuestion"
+    },
+    {
+      "durationMinutes": 150,
+      "examDate": "2026-12-15",
+      "examEndTime": "11:00",
+      "examStartTime": "08:30",
+      "id": "setm2261215_p1",
+      "imageBaseUrl": "setm2261215/p1",
+      "jsonPath": "setm2261215/p1/questions.json",
+      "markingSchemeUrl": "setm2261215/p1/markingscheme_{lang}.pdf",
+      "paperNo": 1,
+      "part": "",
+      "pdfUrl": "setm2261215/p1/paper_{lang}.pdf",
+      "source": "both",
+      "subject": "數學延伸部分 單元二（代數與微積分）/ Mathematics M2",
+      "subjectCode": "m2",
+      "timedExam": true,
+      "title": "今日試卷",
+      "type": "longQuestion"
     }
   ]
 }

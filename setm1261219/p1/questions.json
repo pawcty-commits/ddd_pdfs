@@ -1,0 +1,356 @@
+{
+  "paperTitleZh": "數學延伸部分 單元一（微積分與統計）全新模擬卷",
+  "paperTitle": "Mathematics Extended Part Module 1 (Calculus and Statistics) Mock",
+  "durationMinutes": 150,
+  "totalMarks": 100,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "A",
+      "categoryZh": "離散隨機變量",
+      "categoryEn": "Discrete random variables",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $X$ 為一離散隨機變量，其概率分佈如下表所示，其中 $p$ 及 $q$ 為常數。\n$\\begin{array}{c|ccc}x&-4&1&7\\\\\\hline P(X=x)&p&q&\\frac15\\end{array}$\n已知 $\\operatorname{Var}(X)=\\frac{1461}{100}$。\n求 $p$ 及 $q$。",
+          "questionTextEn": "Let $X$ be a discrete random variable with the probability distribution shown in the table below, where $p$ and $q$ are constants.\n$\\begin{array}{c|ccc}x&-4&1&7\\\\\\hline P(X=x)&p&q&\\frac15\\end{array}$\nIt is given that $\\operatorname{Var}(X)=\\frac{1461}{100}$.\nFind $p$ and $q$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "利用 (a) 的結果，求 $E(7-2X)$。",
+          "questionTextEn": "Using the results of (a), find $E(7-2X)$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "設 $U$ 及 $V$ 為 $X$ 的兩個獨立隨機觀察。已知 $0<U+V<9$，求 $U$ 及 $V$ 中恰有一個為負數的概率。",
+          "questionTextEn": "Let $U$ and $V$ be two independent random observations of $X$. Given that $0<U+V<9$, find the probability that exactly one of $U$ and $V$ is negative.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "section": "A",
+      "categoryZh": "概率",
+      "categoryEn": "Probability",
+      "difficultyGrade": 3,
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $A$ 及 $B$ 為兩事件。已知 $P(A\\mid B)=\\frac5{12}$、$P(A^{\\prime})=\\frac23$ 及 $P(A\\cup B)=\\frac54P(B^{\\prime})$。\n求 $P(A\\cap B)$。",
+          "questionTextEn": "Let $A$ and $B$ be two events. It is given that $P(A\\mid B)=\\frac5{12}$, $P(A^{\\prime})=\\frac23$ and $P(A\\cup B)=\\frac54P(B^{\\prime})$.\nFind $P(A\\cap B)$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "利用 (a) 的結果，求 $P(B\\mid A)$。",
+          "questionTextEn": "Using the result of (a), find $P(B\\mid A)$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "某人宣稱 $A$ 與 $B$ 必定互斥或獨立。你是否同意？解釋你的答案。",
+          "questionTextEn": "Someone claims that $A$ and $B$ must be either mutually exclusive or independent. Do you agree? Explain your answer.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "section": "A",
+      "categoryZh": "正態分佈",
+      "categoryEn": "Normal distribution",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 5,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "某批圓柱形木柄的直徑依循一平均值為 $\\mu$ mm 及標準差為 $\\sigma$ mm 的正態分佈。已知該批木柄中，$19.77\\%$ 的木柄的直徑小於 $32$ mm，而 $6.06\\%$ 的木柄的直徑大於 $44$ mm。\n求 $\\mu$ 及 $\\sigma$ 的估計值。",
+          "questionTextEn": "The diameters of a batch of cylindrical wooden handles follow a normal distribution with mean $\\mu$ mm and standard deviation $\\sigma$ mm. It is given that $19.77\\%$ of the handles in the batch have diameters less than $32$ mm and $6.06\\%$ have diameters greater than $44$ mm.\nFind estimates of $\\mu$ and $\\sigma$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "從該批木柄中獨立地隨機選取 $n$ 個木柄。若該 $n$ 個木柄的平均直徑小於 $34.25$ mm 的概率不小於 $0.05$ 且不大於 $0.15$，求 $n$ 的所有可能整數值。",
+          "questionTextEn": "From the batch, $n$ handles are selected independently at random. If the probability that their mean diameter is less than $34.25$ mm is not less than $0.05$ and not greater than $0.15$, find all possible integer values of $n$.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "section": "A",
+      "categoryZh": "幾何分佈",
+      "categoryEn": "Geometric distribution",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "某遙距量度儀重複發送訊號，直至首次收到確認訊息為止。每次發送訊號後收到確認訊息的概率為 $0.28$。假設各次發送訊號的結果互相獨立。設 $T$ 為首次收到確認訊息時已發送訊號的次數。\n求 $P(T=5)$。",
+          "questionTextEn": "A remote measuring instrument repeatedly sends a signal until it receives an acknowledgement for the first time. The probability of receiving an acknowledgement after each transmission is $0.28$. Assume that the outcomes of the transmissions are independent. Let $T$ be the number of transmissions made when an acknowledgement is received for the first time.\nFind $P(T=5)$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "已知首 $3$ 次發送訊號後均沒有收到確認訊息。求整數 $m$ 的最小值，使首次收到確認訊息是在第 $6$ 次至第 $(3+m)$ 次發送訊號（包括該兩次）之間的概率大於 $0.45$。",
+          "questionTextEn": "Given that no acknowledgement is received after any of the first $3$ transmissions, find the least integer $m$ such that the probability of receiving the first acknowledgement on a transmission from the $6$th to the $(3+m)$th inclusive is greater than $0.45$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "在一項經修改的程序中，該儀器最多發送訊號 $(3+m)$ 次，且在首次收到確認訊息時停止發送訊號。利用 (b) 的結果，求在這項程序中發送訊號次數的期望值。",
+          "questionTextEn": "In a modified procedure, the instrument makes at most $(3+m)$ transmissions and stops transmitting when it receives the first acknowledgement. Using the result of (b), find the expected number of transmissions made in this procedure.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "section": "A",
+      "categoryZh": "二項式展開",
+      "categoryEn": "Binomial expansion",
+      "difficultyGrade": 4.5,
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $f(x)=(1+rx)e^{(r-3)x}$，其中 $r$ 為一實常數，而 $x$ 為實數。\n已知在 $f(x)$ 的展開式中，$x^2$ 的係數為 $36$，而 $x^3$ 的係數為負數。依 $x$ 的升冪次序展開 $f(x)$ 至含 $x^3$ 的項為止。",
+          "questionTextEn": "Let $f(x)=(1+rx)e^{(r-3)x}$, where $r$ is a real constant and $x$ is real.\nIn the expansion of $f(x)$, the coefficient of $x^2$ is $36$ and the coefficient of $x^3$ is negative. Expand $f(x)$ in ascending powers of $x$ up to and including the term in $x^3$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "設 $n$ 為一正整數及 $k$ 為一正常數。在 $(1+kx)^nf(x)$ 的展開式中，$x$ 及 $x^3$ 的係數分別為 $3$ 及 $-36$，而 $x^2$ 的係數小於 $-14$。利用 (a) 的結果，求 $n$ 及 $k$。",
+          "questionTextEn": "Let $n$ be a positive integer and $k$ be a positive constant. In the expansion of $(1+kx)^nf(x)$, the coefficients of $x$ and $x^3$ are $3$ and $-36$ respectively, and the coefficient of $x^2$ is less than $-14$. Using the result of (a), find $n$ and $k$.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "section": "A",
+      "categoryZh": "導數的應用",
+      "categoryEn": "Applications of differentiation",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $f(x)=x+a\\ln x+\\frac{b}{x}$，其中 $x>0$，而 $a$ 及 $b$ 為常數。曲線 $y=f(x)$ 在點 $(2,-3-7\\ln2)$ 有一轉向點。\n求 $a$ 及 $b$。",
+          "questionTextEn": "Let $f(x)=x+a\\ln x+\\frac{b}{x}$, where $x>0$ and $a$ and $b$ are constants. The curve $y=f(x)$ has a turning point at $(2,-3-7\\ln2)$.\nFind $a$ and $b$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "利用 (a) 的結果，求當 $1\\le x\\le8$ 時 $f(x)$ 的最大值及最小值的真確值。",
+          "questionTextEn": "Using the results of (a), find the exact maximum and minimum values of $f(x)$ for $1\\le x\\le8$.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "section": "A",
+      "categoryZh": "求導法則",
+      "categoryEn": "Differentiation",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "考慮曲線 $C$：$y=(x-4)\\sqrt{x}$，其中 $x>0$。設 $R$ 為點 $(20,0)$。\n求 $\\frac{dy}{dx}$。",
+          "questionTextEn": "Consider the curve $C$: $y=(x-4)\\sqrt{x}$, where $x>0$. Let $R$ be the point $(20,0)$.\nFind $\\frac{dy}{dx}$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "設 $P$ 為 $C$ 上的一點，使得直線 $PR$ 垂直於 $C$ 在 $P$ 的切線。求所有符合這條件的切線的方程。",
+          "questionTextEn": "Let $P$ be a point on $C$ such that the line $PR$ is perpendicular to the tangent to $C$ at $P$. Find the equations of all tangents satisfying this condition.",
+          "totalMarks": 5
+        }
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "section": "A",
+      "categoryZh": "定積分及面積",
+      "categoryEn": "Definite integrals and areas",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $f(x)=\\frac{x(x^2-9)(x^2-25)}{(x^2+7)^2}$，其中 $x>0$。\n利用代換 $u=x^2+7$，求 $\\int f(x)\\,dx$。",
+          "questionTextEn": "Let $f(x)=\\frac{x(x^2-9)(x^2-25)}{(x^2+7)^2}$, where $x>0$.\nUsing the substitution $u=x^2+7$, evaluate $\\int f(x)\\,dx$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "求 $C$ 與 $x$ 軸的所有交點的 $x$ 坐標。",
+          "questionTextEn": "Find the $x$-coordinates of all points of intersection of $C$ with the $x$-axis.",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "求 $C$、$x$ 軸、直線 $x=2$ 及直線 $x=7$ 所圍成的各有限區域的總面積。",
+          "questionTextEn": "Find the total area of the finite regions bounded by $C$, the $x$-axis and the lines $x=2$ and $x=7$.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "section": "B",
+      "categoryZh": "置信區間",
+      "categoryEn": "Confidence intervals",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 13,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "某類紙帶的斷裂力 $X$（以 N 為單位）依循一平均值為 $\\mu$ 及標準差為 $6.5$ 的正態分佈。假設各紙帶的斷裂力互相獨立。\n以各組的組中點作計算，求 $\\mu$ 的 $94\\%$ 置信區間。",
+          "questionTextEn": "The breaking force $X$ (in N) of a type of paper strip follows a normal distribution with mean $\\mu$ and standard deviation $6.5$. Assume that the breaking forces of the strips are independent.\nUsing the midpoints of the classes, find a $94\\%$ confidence interval for $\\mu$.",
+          "totalMarks": 4
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "另取一個大小為 $n$ 的隨機樣本，以該樣本構作 $\\mu$ 的 $92\\%$ 及 $96\\%$ 置信區間。若兩區間的寬度須分別不超過 $1.8$ N 及 $2.2$ N，求 $n$ 的最小值。",
+          "questionTextEn": "Another random sample of size $n$ is taken and used to construct $92\\%$ and $96\\%$ confidence intervals for $\\mu$. If their widths must not exceed $1.8$ N and $2.2$ N respectively, find the least value of $n$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "求一條隨機選取的紙帶為異常紙帶的概率。",
+          "questionTextEn": "Find the probability that a randomly selected strip is atypical.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "逐條檢查 $11$ 條隨機選取的紙帶。已知其中異常紙帶的總數為 $3$ 至 $5$（包括 $3$ 及 $5$），求第 $6$ 條被檢查的紙帶為第 $3$ 條異常紙帶的概率。",
+          "questionTextEn": "Eleven randomly selected strips are examined one by one. Given that the total number of atypical strips is from $3$ to $5$ inclusive, find the probability that the sixth strip examined is the third atypical strip.",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "section": "B",
+      "categoryZh": "泊松分佈",
+      "categoryEn": "Poisson distribution",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 12,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "某分類站每 $12$ 分鐘收到的托盤數目依循一平均值為 $2.8$ 的泊松分佈。假設托盤以恆平均速率到達，且互不重疊的時段內的托盤數目互相獨立。每個托盤上的可再用夾子數目 $Y$ 的概率分佈如下。\n$\\begin{array}{c|cccc}y&0&1&2&4\\\\\\hline P(Y=y)&0.19&0.31&0.28&0.22\\end{array}$\n假設各托盤上的夾子數目互相獨立，且與到達的托盤數目無關。以下各小題均考慮某一個 $18$ 分鐘的時段。\n求該時段內收到的托盤數目不多於 $5$ 的概率。",
+          "questionTextEn": "The number of trays received by a sorting station in $12$ minutes follows a Poisson distribution with mean $2.8$. Assume that the trays arrive at a constant mean rate and that the numbers of trays in non-overlapping time intervals are independent. The probability distribution of the number $Y$ of reusable clips on a tray is as follows.\n$\\begin{array}{c|cccc}y&0&1&2&4\\\\\\hline P(Y=y)&0.19&0.31&0.28&0.22\\end{array}$\nAssume that the numbers of clips on different trays are independent of one another and of the number of trays received. Each of the following parts concerns an $18$-minute interval.\nFind the probability that at most $5$ trays are received during the interval.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "求該時段內恰有 $5$ 個托盤到達、托盤上的夾子總數為 $6$，且至少一個托盤上沒有夾子的概率。",
+          "questionTextEn": "Find the probability that exactly $5$ trays arrive during the interval, the total number of clips on them is $6$, and at least one of the trays has no clips.",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "已知該時段內恰有 $4$ 個托盤到達，且至少一個托盤上沒有夾子，求這些托盤上的夾子總數為 $6$ 的概率。",
+          "questionTextEn": "Given that exactly $4$ trays arrive during the interval and at least one of them has no clips, find the probability that the total number of clips on these trays is $6$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "d",
+          "questionTextZh": "已知該時段內到達的托盤數目不多於 $5$，且至少一個托盤上沒有夾子，求這些托盤上的夾子總數為 $6$ 的概率。",
+          "questionTextEn": "Given that at most $5$ trays arrive during the interval and at least one of them has no clips, find the probability that the total number of clips on these trays is $6$.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 11,
+      "section": "B",
+      "categoryZh": "梯形法則",
+      "categoryEn": "Trapezoidal rule",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 13,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "在某掃描燈的數學模型中，沿一直線的照度指數為 $f(x)=(3-x^2)e^{-x^2}$，其中 $0.7\\le x\\le1.1$。設 $I=\\int_{0.7}^{1.1}f(x)\\,dx$。現考慮兩種估計 $I$ 的方法。\n方法甲：利用梯形法則，將區間分成 $4$ 個相等的子區間。\n方法乙：設 $u=1.21-x^2$，以 $e^{-1.21}\\left(1+u+\\frac{u^2}{2}+\\frac{u^3}{6}\\right)$ 代替 $e^{-x^2}$，再計算所得的定積分。\n分別計算方法甲及方法乙所得的估計值。",
+          "questionTextEn": "In a mathematical model of a scanning lamp, the illumination index along a line is $f(x)=(3-x^2)e^{-x^2}$, where $0.7\\le x\\le1.1$. Let $I=\\int_{0.7}^{1.1}f(x)\\,dx$. Two methods of estimating $I$ are considered.\nMethod A: Use the trapezoidal rule with $4$ equal subintervals.\nMethod B: Let $u=1.21-x^2$. Replace $e^{-x^2}$ by $e^{-1.21}\\left(1+u+\\frac{u^2}{2}+\\frac{u^3}{6}\\right)$ and evaluate the resulting definite integral.\nCalculate the estimates obtained by Method A and Method B respectively.",
+          "totalMarks": 5
+        },
+        {
+          "label": "b",
+          "questionTextZh": "判斷每種方法所得的估計值是高估還是低估。解釋你的答案。",
+          "questionTextEn": "Determine whether the estimate obtained by each method is an overestimate or an underestimate. Explain your answers.",
+          "totalMarks": 6
+        },
+        {
+          "label": "c",
+          "questionTextZh": "某人宣稱兩個估計值各自與 $I$ 的差的絕對值均小於 $I$ 的 $0.5\\%$。利用 (a) 及 (b) 的結果，判斷該宣稱是否正確，並解釋你的答案。",
+          "questionTextEn": "Someone claims that the absolute difference between each estimate and $I$ is less than $0.5\\%$ of $I$. Using the results of (a) and (b), determine whether the claim is correct and explain your answer.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 12,
+      "section": "B",
+      "categoryZh": "導數的應用",
+      "categoryEn": "Applications of differentiation",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 12,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "某原型儲能裝置在測試期間的可用能量為 $x$（以能量單位計），其中 $t$ 為自測試開始起計所經過的時數。假設在可用能量尚未耗盡時，\n$x=\\sqrt{9+\\frac{40}{1+k5^{-\\lambda t}}}-1$，\n其中 $t\\ge0$、$\\lambda>0$，而 $k$ 為非零實常數。此模型只適用於由 $t=0$ 起、上述式子有定義且 $x>0$ 的連續時段；若 $x$ 降至零，則測試終止。\n根據上述模型，回答下列各題。 以 $k$、$\\lambda$ 及 $t$ 表示 $(x-2)(x+8)(x+4)(x-6)$。",
+          "questionTextEn": "The available energy in a prototype energy storage device during a test is $x$ (in energy units), where $t$ is the time in hours elapsed since the start of the test. Assume that before the available energy is exhausted,\n$x=\\sqrt{9+\\frac{40}{1+k5^{-\\lambda t}}}-1$,\nwhere $t\\ge0$, $\\lambda>0$, and $k$ is a non-zero real constant. The model applies only to the continuous period starting at $t=0$ for which the expression is defined and $x>0$; the test ends if $x$ falls to zero.\nAnswer the following questions according to the model. Express $(x-2)(x+8)(x+4)(x-6)$ in terms of $k$, $\\lambda$ and $t$.",
+          "totalMarks": 1
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "某人宣稱，若在測試期間某一時刻 $2<x<6$，則在所有 $t\\ge0$ 的時刻均有 $2<x<6$。該宣稱是否正確？利用 (a)(i) 的結果解釋你的答案。",
+          "questionTextEn": "Someone claims that if $2<x<6$ at any instant during the test, then $2<x<6$ at all times $t\\ge0$. Is the claim correct? Explain your answer using the result of (a)(i).",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "已知在模型適用的時段內，$\\frac{dx}{dt}=-\\frac{\\ln5}{200(x+1)}(x-2)(x+8)(x+4)(x-6)$。 證明 $\\lambda=\\frac25$。",
+          "questionTextEn": "It is given that during the period for which the model applies, $\\frac{dx}{dt}=-\\frac{\\ln5}{200(x+1)}(x-2)(x+8)(x+4)(x-6)$. Prove that $\\lambda=\\frac25$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(ii)(1)",
+          "questionTextZh": "考慮下列兩個各自獨立的測試。 當 $t=0$ 時，$x=1$。求 $k$，並判斷可用能量會否耗盡。若會，求由測試開始至耗盡所經過的時間。",
+          "questionTextEn": "Consider the following two separate tests. When $t=0$, $x=1$. Find $k$ and determine whether the available energy will be exhausted. If so, find the time elapsed from the start of the test until it is exhausted.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(ii)(2)",
+          "questionTextZh": "當 $t=0$ 時，$x=8$。求 $k$，並判斷在任何有限的測試時間內 $x$ 能否小於或等於 $6$。若不能，估計測試持續很久後的可用能量。",
+          "questionTextEn": "When $t=0$, $x=8$. Find $k$ and determine whether $x$ can be less than or equal to $6$ at any finite test time. If not, estimate the available energy after a very long time.",
+          "totalMarks": 3
+        }
+      ]
+    }
+  ]
+}
