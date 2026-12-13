@@ -1,0 +1,319 @@
+{
+ "paperTitleZh": "資訊及通訊科技 全新模擬卷 — 卷一",
+ "paperTitle": "",
+ "durationMinutes": 120,
+ "totalMarks": 60,
+ "questions": [
+  {
+   "questionNumber": 1,
+   "section": "B",
+   "categoryZh": "互聯網及其應用",
+   "categoryEn": "Internet and its Applications",
+   "difficultyGrade": 4.5,
+   "figureSpecId": null,
+   "totalMarks": 12,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "一個雀鳥救援隊利用通訊服務傳送放生記錄。訊息可含表情符號。隊員的終端把每筆記錄送至中央伺服器，接收者離線時，伺服器會暫存記錄。隊員可選用端對端加密；伺服器無法解讀已加密的內容。\n隊長想在中央伺服器按關鍵詞自動分流訊息。放生地點及求助類別原存於同一段文字。方案甲採用端對端加密整段文字；方案乙只加密地點，求助類別以明文獨立傳送。若伺服器被未獲授權的人讀取，但各終端沒有被入侵，比較兩方案在保護求助類別及維持自動分流方面的分別。 (2 分)",
+     "questionTextEn": "A bird rescue team uses a messaging service to transmit release records. Messages may contain emojis. Terminals send records to a central server, which stores them temporarily when recipients are offline. Members may choose end-to-end encryption, in which case the server cannot read the encrypted content.\nThe leader wants the central server to route messages automatically by keywords. Release location and assistance category are originally in one text. Plan P end-to-end encrypts the entire text; plan Q encrypts only the location and separately sends the assistance category in plaintext. If an unauthorised person reads the server but terminals are not compromised, compare the plans in protecting assistance categories and maintaining automatic routing. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "某表情符號在兩款終端均顯示為空方格。測試甲把收到的位元樣式按發送方的字符編碼解碼，所得字符碼與原碼相同；安裝新字型後可顯示。測試乙用另一字符編碼解碼，所得字符碼不同；安裝同一新字型仍無法顯示原符號。分別指出兩次測試未能顯示原符號的原因，並說明共用字符編碼可解決哪一次的問題。 (2 分)",
+     "questionTextEn": "An emoji appears as an empty square on two terminals. In test P, decoding received bits using the sender’s character encoding gives the original character code; installing a new font displays the symbol. In test Q, decoding using another character encoding gives a different character code; installing the same font still does not display the original symbol. Identify the cause in each test and explain which problem shared character encoding addresses. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "c",
+     "questionTextZh": "每筆放生記錄有六個半形數字字符 msg 及整數 check（0 至 12）。從左起各字符的數值依次乘以 2、3、4、5、6、7；總和除以 13 的餘數須等於 check。若相鄰兩字符相同，後一字符的乘積不計入總和；其位置的權重仍按原位置決定。編寫子程式 valid(msg, check)，只在 msg 由恰好六個半形數字字符組成及餘數正確時傳回 TRUE，否則傳回 FALSE。可用 Python、C++ 或 Pascal 作答。 (2 分)",
+     "questionTextEn": "Each release record contains a six-character ASCII digit string msg and an integer check (0 to 12). From the left, multiply the digit values by 2, 3, 4, 5, 6 and 7 respectively. The remainder of the sum divided by 13 must equal check. If two adjacent characters are equal, omit the latter character’s product from the total; its weight is still determined by its original position. Write a subprogram valid(msg, check) returning TRUE only if msg consists of exactly six ASCII digits and the remainder is correct; otherwise return FALSE. You may use Python, C++ or Pascal. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "d",
+     "questionTextZh": "隊員需在戶外連續閱讀放生記錄。甲在陰影下仍把小屏幕移近眼睛才看得清；乙在陽光下即使放大文字仍需瞇眼，轉動屏幕避開反光後便能正常閱讀。屏幕亮度不能提高。為乙指出一個可能的健康問題，並建議一項措施，說明為何單靠甲所需的文字放大未能解決乙的問題。 (2 分)",
+     "questionTextEn": "Members read release records continuously outdoors. P needs to bring the small screen closer even in shade; Q still squints in sunlight after enlarging text, but reads normally after turning the screen away from reflections. Brightness cannot be increased. For Q, identify a possible health problem and suggest one measure, explaining why the text enlargement needed by P alone does not address Q’s problem. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "e(i)",
+     "questionTextZh": "中央伺服器及記錄\n同一帳戶有兩部已認證終端 P、Q。伺服器把訊息 M 傳給 P 後，P 的接收確認在網絡中遺失；Q 仍離線。描述伺服器和終端各須保存哪項狀態，使 Q 日後仍收到 M，而 P 即使再次收到 M 亦不顯示為新訊息。 (2 分)",
+     "questionTextEn": "Central server and records\nOne account has authenticated terminals P and Q. The server sends message M to P but P’s acknowledgement is lost; Q remains offline. Describe the state the server and terminals must each retain so that Q receives M later and P does not display a retransmitted M as a new message. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "e(ii)",
+     "questionTextZh": "伺服器的統計記錄不保存訊息內容，只保存發送帳戶、接收帳戶及發送時間。它每週發布匿名統計：每小時每個帳戶的發送次數。外人知道一名隊員在某個很少人活動的時刻發送訊息。說明此統計仍可能造成的一項私隱威脅，並建議一項保留每週總發送量但減低該威脅的措施。 (2 分)",
+     "questionTextEn": "The server’s statistical logs store no message content, only sender account, recipient account and sending time. It publishes anonymous weekly statistics showing hourly sending counts for each account. An outsider knows one member sent a message at a time when very few members were active. Explain one privacy threat that remains and suggest a measure that preserves the weekly total message count while reducing that threat. (2 marks)",
+     "totalMarks": 2
+    }
+   ],
+   "marks": 12,
+   "topicCode": "IN"
+  },
+  {
+   "questionNumber": 2,
+   "section": "B",
+   "categoryZh": "電腦系統基礎",
+   "categoryEn": "Computer System Fundamentals",
+   "difficultyGrade": 4.0,
+   "figureSpecId": null,
+   "totalMarks": 12,
+   "parts": [
+    {
+     "label": "a(i)",
+     "questionTextZh": "一個木偶製作協會提供已錄製的示範節目，並把節目存於內部電腦及網上服務。檔案以容器格式儲存；同一容器格式可包含由不同編碼方式表示的視像。\n\n表 1：T2（版本規格（版本、解像度、位元率））\nVersion | Resolution | Mbps\nL | 854×480 | 2.3\nH | 1600×900 | 3.4\n播放軟件\n同一電腦上有播放程式 P 和 Q。兩個 MKV 檔案 X、Y 均完好；P 只能播放 X，Q 可播放兩者。把 Y 的副檔名改為 P 支援的另一副檔名後，P 仍不能播放。把 Y 的視像編碼轉換為 X 所用的編碼而保留容器格式後，P 可播放。指出 P 的軟件類型，並根據測試判斷應修正哪項支援而非哪項檔案特徵。 (2 分)",
+     "questionTextEn": "A puppet-making association provides recorded demonstrations stored on an internal computer and an online service. Files use a container format; the same container format can contain video represented using different encoding methods.\n\nTable 1: T2 (Version specifications (version, resolution, bit rate))\nVersion | Resolution | Mbps\nL | 854×480 | 2.3\nH | 1600×900 | 3.4\nPlayback software\nOn one computer, players P and Q are installed. Two MKV files X and Y are intact; P plays only X and Q plays both. Changing Y’s extension to another extension supported by P does not enable playback. Converting Y’s video encoding to X’s encoding while retaining the container enables playback in P. State P’s software type and infer which support needs correcting rather than which file characteristic. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "a(ii)",
+     "questionTextZh": "兩個播放程式同時運行。監察結果顯示第一個程序一直佔用 CPU，第二個程序已準備運行卻長時間未獲 CPU 時間；另一次測試中兩者同時發出音效裝置要求，但硬件每次只可處理一個要求。分別描述操作系統應如何處理兩種情況。 (2 分)",
+     "questionTextEn": "Two players run concurrently. Monitoring shows the first process continuously occupies the CPU while the second is ready but receives no CPU time for a long period. In another test, both request the audio device together but the hardware accepts only one request at a time. Describe separately how the operating system should handle the two situations. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "每套節目佔 368 MB，另有 7 MB 索引檔。裝置共有 4.8 GB 可用空間，其中 425 MB 須保留作其他用途。每套及索引須一同儲存，且更新時須同時保留一套額外的完整副本。以 1 GB = 1000 MB 計算最多可供日常使用的不同節目套數，並寫出算式。 (2 分)",
+     "questionTextEn": "Each programme uses 368 MB plus a 7 MB index. The device has 4.8 GB available, of which 425 MB must be reserved for other uses. Each programme and index must be stored together; updating requires room for one additional complete copy at the same time. Using 1 GB = 1000 MB, calculate the maximum number of distinct programmes for everyday use, showing working. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "c(i)",
+     "questionTextZh": "網上節目\n終端尚有 140 MB 儲存空間；整個節目為 368 MB。串流以完整片段播放，播放期間可接收下一段，但未播放完的片段不能刪除。首段為 48 MB，第二段為 62 MB，其餘各段不超過 62 MB。現有緩衝上限為 60 MB。有人建議把上限增至 110 MB，但不增加終端容量。解釋原設定是否可完成整個節目的播放，以及新設定在開始播放和儲存方面如何勝於先下載整檔。 (2 分)",
+     "questionTextEn": "Online programmes\nThe terminal has 140 MB free; the full programme is 368 MB. Streaming plays complete segments and can receive the next during playback, but cannot discard a segment before it finishes playing. The first segment is 48 MB, the second is 62 MB, and all later segments are at most 62 MB. The current buffer limit is 60 MB. Someone proposes increasing it to 110 MB without increasing terminal capacity. Explain whether the original setting can finish playback and how the new setting compares with downloading the entire file first in start of viewing and storage. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "c(ii)",
+     "questionTextZh": "兩個已備妥的串流版本如下表。假設可播放數據可連續傳送，播放開始時兩版本均已預存 9 Mb，接下來首 10 秒的可用傳輸率為 2.7 Mbps，再接下來 10 秒為 4.0 Mbps。此後速率不少於 4.0 Mbps。不得中斷播放，緩衝可保留所有未播放數據。細小接駁位置在 H 較易辨認。選擇可行而清晰度較高的版本，並以最低緩衝量說明。 (2 分)",
+     "questionTextEn": "The two prepared streaming versions are shown in the table. Assume playable data can be delivered continuously. Both start playback with 9 Mb prebuffered. Available throughput is 2.7 Mbps for the first 10 seconds, then 4.0 Mbps for the next 10 seconds, and at least 4.0 Mbps thereafter. Playback must not stop, and the buffer can retain all unplayed data. Small joints are easier to distinguish in H. Select the feasible version with higher clarity and justify using the minimum buffer level. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "d",
+     "questionTextZh": "協會持有外來示範片段 X 的內部播放許可；另有片段 Y 的公開串流許可，但只限本會會員登入後觀看。公開網站需讓非會員觀看，亦會把 X 剪短。按上述許可，分別建議一項可保留 X 的做法及一項不用 X 的做法。第二項不得違反 Y 的許可。 (2 分)",
+     "questionTextEn": "The association has permission to play external segment X internally; it also has permission to stream segment Y, but only to logged-in members. The public website must be viewable by non-members and will shorten X. Under these permissions, suggest one way to retain X and one way without X. The second must not breach Y’s permission. (2 marks)",
+     "totalMarks": 2
+    }
+   ],
+   "marks": 12,
+   "topicCode": "CS"
+  },
+  {
+   "questionNumber": 3,
+   "section": "B",
+   "categoryZh": "電腦系統基礎",
+   "categoryEn": "Computer System Fundamentals",
+   "difficultyGrade": 4.5,
+   "figureSpecId": null,
+   "totalMarks": 12,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "一個鹽田生態徑設有自助導覽終端。步道有六個順序編號的觀察點（1 至 6）。由第 j 點到第 j+1 點的步行時間存於 dur[j]，該段是否關閉存於 shut[j]（TRUE 表示關閉）。兩陣列的索引均由 1 開始，共有五個元素。只可沿編號遞增方向步行。終端要顯示由起點 s 至終點 t 的總步行時間；如有任何一段關閉則顯示不可通行。\n\n表 1：T3（步道樣本數據（路段索引、時間、關閉））\nj | dur[j] | shut[j]\n1 | 11 | FALSE\n2 | 9 | TRUE\n3 | 8 | FALSE\n4 | 13 | FALSE\n5 | 6 | FALSE\n草繪一個互動界面讓遊客選擇起點和終點，並在同一畫面顯示結果；應避免選擇 t 小於 s 的組合。在設計上加上適當注解。 (3 分)",
+     "questionTextEn": "A salt-pan nature trail has a self-service guide terminal. Six observation points are numbered 1 to 6 in order. Walking time from point j to point j+1 is stored in dur[j]; shut[j] indicates whether that segment is closed (TRUE means closed). Both arrays are indexed from 1 and contain five elements. Walking is allowed only in increasing point-number order. The terminal must show the total walking time from start s to destination t, or indicate that the route is unavailable if any segment is closed.\n\nTable 1: T3 (Trail sample data (segment index, time, closed))\nj | dur[j] | shut[j]\n1 | 11 | FALSE\n2 | 9 | TRUE\n3 | 8 | FALSE\n4 | 13 | FALSE\n5 | 6 | FALSE\nSketch an interactive interface allowing visitors to choose start and destination and view the result on the same screen. Prevent choices where t is less than s. Annotate the design appropriately. (3 marks)",
+     "totalMarks": 3
+    },
+    {
+     "label": "b(i)",
+     "questionTextZh": "終端的儲存\n終端把舊表 A 存於快閃記憶體，更新表 B 先完整放入 RAM。驗證通過後才以 B 取代 A；假設取代操作不可分割。第一次斷電發生在 B 驗證通過後、取代前；第二次獨立測試在取代後、畫面顯示完成前斷電。分別指出重啟後讀到哪份表，簡略說明。 (1 分)",
+     "questionTextEn": "Terminal storage\nThe terminal stores old table A in flash memory and initially holds the complete update B in RAM. After validation passes, B replaces A; assume replacement is atomic. In the first test power fails after validation but before replacement; in an independent second test it fails after replacement but before the completion message appears. Identify the table read after restarting in each test and explain briefly. (1 mark)",
+     "totalMarks": 1
+    },
+    {
+     "label": "b(ii)",
+     "questionTextZh": "終端原先以不可改寫 ROM 儲存開機程式，以快閃記憶體儲存步道關閉表。若製造另一部終端時把兩種內容的儲存位置對調，並假設新終端能正常開機，哪一項日常功能會失效？簡略說明。 (1 分)",
+     "questionTextEn": "The original terminal stores its boot program in non-rewritable ROM and its trail closure table in flash memory. If a new terminal is manufactured with the storage locations of the two contents exchanged, and it can boot normally, which everyday function would fail? Explain briefly. (1 mark)",
+     "totalMarks": 1
+    },
+    {
+     "label": "c",
+     "questionTextZh": "按樣本數據，遊人可選任一起點及較大或相等的終點，步行時間上限為 19 分鐘。不可經關閉路段。找出可通過最多路段的一組起點及終點；如有多組，選步行時間最長的一組。列出所選點及時間。 (1 分)",
+     "questionTextEn": "Using the sample data, a visitor may choose any start and a destination at least as large, with a walking-time limit of 19 minutes. Closed segments cannot be crossed. Find a start and destination passing through the most segments; if tied, choose the pair with the longest walking time. Give the points and time. (1 mark)",
+     "totalMarks": 1
+    },
+    {
+     "label": "d",
+     "questionTextZh": "完成以下子程式 route(s,t,limit)。s、t、limit 均為整數，1 ≤ s ≤ t ≤ 6，limit ≥ 0。由 s 往 t 逐段檢查：若下一段已關閉，立即傳回 −1；否則加入該段時間，如累計時間超過 limit，立即傳回 −2。到達 t 則傳回總時間；s=t 時傳回 0。若循環起始值大於終值，循環不執行。\nroute(s,t,limit)\n  total ← 0\n  設 j 由 ______(i)______ 至 ______(ii)______ 執行\n    如果 shut[j] = TRUE 則傳回 −1\n    total ← ______(iii)______\n    如果 ______(iv)______ 則傳回 −2\n  傳回 total (4 分)",
+     "questionTextEn": "Complete the subprogram route(s,t,limit). s, t and limit are integers, 1 ≤ s ≤ t ≤ 6, limit ≥ 0. Check segments from s to t in order: if the next segment is closed, immediately return −1; otherwise add its time and immediately return −2 if the cumulative time exceeds limit. Return the total on reaching t; return 0 if s=t. If the starting loop value exceeds its ending value, the loop does not execute.\nroute(s,t,limit)\n  total ← 0\n  for j from ______(i)______ to ______(ii)______ do\n    if shut[j] = TRUE then return −1\n    total ← ______(iii)______\n    if ______(iv)______ then return −2\n  return total (4 marks)",
+     "totalMarks": 4
+    },
+    {
+     "label": "e",
+     "questionTextZh": "日後步道可有任何正整數 N 個觀察點。現須加入新規則：每經一個開放路段先加 2 分鐘檢查時間，再加步行時間，並在超出上限時停止。方案甲為每個路段編寫獨立語句；方案乙採用 (d) 的循環及變量 t。若 N=1，兩者皆應傳回 0；若 N 增加，解釋方案乙在維持這個邊界結果及修改規則方面各有何優點。 (2 分)",
+     "questionTextEn": "The trail may later have any positive integer N observation points. A new rule adds 2 minutes of inspection before adding walking time for each open segment, stopping if the limit is exceeded. Plan P uses separate statements for each segment; plan Q uses the loop and variable t in (d). Both should return 0 for N=1. If N increases, explain one advantage of Q in preserving this boundary result and one in changing the rule. (2 marks)",
+     "totalMarks": 2
+    }
+   ],
+   "marks": 12,
+   "topicCode": "CS"
+  },
+  {
+   "questionNumber": 4,
+   "section": "B",
+   "categoryZh": "資訊處理",
+   "categoryEn": "Information Processing",
+   "difficultyGrade": 4.5,
+   "figureSpecId": null,
+   "totalMarks": 12,
+   "parts": [
+    {
+     "label": "a(i)",
+     "questionTextZh": "一家貝殼保育中心記錄每件樣本。SAMPLELOG 有下列欄位：Tag 為樣本標籤（每件唯一且不會更改），Site 為採集地區代號，Kind 為類別，Mass 為整數重量（克），Note 為文字備註。樣本的重量必須為 1 至 99 克（包括首尾）；地區代號必須出現在現行名單上。 Tag、Site、Kind 和 Note 均為文字欄位。 Note 可以為 NULL，表示未填寫備註；其他欄位均不可為 NULL。 樣本 R72 及 R76 的 Note 值為 NULL。\n\n表 1：SAMPLELOG（SAMPLELOG 樣本數據）\nTag | Site | Kind | Mass | Note\nR71 | NR | CLAM | 15 | ok\nR72 | SW | CLAM | 18 | \nR73 | NR | WHELK | 11 | ok\nR74 | SW | WHELK | 19 | ok\nR75 | SW | WHELK | 15 | ok\nR76 | NR | LIMPET | 21 | \nR77 | SW | CLAM | 12 | ok\n\n表 2：T4P（樞紐分析表（空格））\nRow | A | B | C | D\n1 | Site | CLAM | LIMPET | WHELK\n2 | NR | (i) | 0 | (ii)\n3 | SW | 0 | 0 | (iii)\n數據庫的鍵碼\n有人建議以 (Site, Kind, Mass) 作主鍵碼。假設新增標本 R78 的 Site 為 SW、Kind 為 WHELK、Mass 為 18，其他規則不變。指出只更正表內哪個標本的 Mass 至 18 便會產生主鍵碼衝突；如有多個，寫出其中一個及衝突對。 (1 分)",
+     "questionTextEn": "A shell conservation centre records specimens. SAMPLELOG has the following fields: Tag is a specimen label (unique for each specimen and never changed), Site is a collection-area code, Kind is a category, Mass is integer mass in grams, and Note is a text note. A specimen must weigh 1 to 99 grams inclusive; the area code must appear in the current authorised list. Tag, Site, Kind and Note are text fields. Note may be NULL, indicating no note has been entered; all other fields are non-NULL. In the sample, Note is NULL for R72 and R76.\n\nTable 1: SAMPLELOG (SAMPLELOG sample data)\nTag | Site | Kind | Mass | Note\nR71 | NR | CLAM | 15 | ok\nR72 | SW | CLAM | 18 | \nR73 | NR | WHELK | 11 | ok\nR74 | SW | WHELK | 19 | ok\nR75 | SW | WHELK | 15 | ok\nR76 | NR | LIMPET | 21 | \nR77 | SW | CLAM | 12 | ok\n\nTable 2: T4P (Pivot table (blanks))\nRow | A | B | C | D\n1 | Site | CLAM | LIMPET | WHELK\n2 | NR | (i) | 0 | (ii)\n3 | SW | 0 | 0 | (iii)\nDatabase keys\nSomeone proposes (Site, Kind, Mass) as the primary key. Assume new specimen R78 has Site SW, Kind WHELK and Mass 18, with other rules unchanged. Identify one existing specimen whose Mass, if corrected to 18, would cause a primary-key collision, and give the conflicting pair. (1 mark)",
+     "totalMarks": 1
+    },
+    {
+     "label": "a(ii)",
+     "questionTextZh": "另一方案以 (Tag, Mass) 作主鍵碼。系統另有借出表，用主鍵碼識別被借出的標本；更正 Mass 時不得修改借出表的識別值。新增標本仍可能與舊標本的 Site、Kind、Mass 及 Note 相同。建議可滿足要求且欄位數目最少的主鍵碼，並說明何以原方案不合適。 (1 分)",
+     "questionTextEn": "Another proposal uses (Tag, Mass) as the primary key. A separate loan table identifies the borrowed specimen by its key; correcting Mass must not change the identifier in the loan table. A new specimen may still match an old one in Site, Kind, Mass and Note. Suggest a suitable minimum-field primary key and explain why the proposal is unsuitable. (1 mark)",
+     "totalMarks": 1
+    },
+    {
+     "label": "b",
+     "questionTextZh": "某次匯入時 Mass 的值為 99，而 Site 為格式正確但不在現行名單的代號；另一筆的 Mass 為 100，而 Site 在名單上。分別建議 Mass 及 Site 的有效性驗證及接納規則，令兩筆均被拒絕，但不拒絕正好 99 克且地區合法的記錄。 (2 分)",
+     "questionTextEn": "One imported record has Mass 99 and a correctly formatted Site absent from the current list; another has Mass 100 and a listed Site. Suggest a validation method and acceptance rule for each field so both records are rejected without rejecting a record of exactly 99 grams with a valid Site. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "c(i)",
+     "questionTextZh": "備註編碼\n基本 ASCII 匯出把不支援的字符一律替換為問號。原備註只含英文字母、問號及希臘字母。已匯出兩份原本不同的備註，結果皆為 A?B?。系統另記錄每份原備註有且只有一個希臘字母，但沒有記錄位置。說明為何這個額外記錄仍不足以還原任一份原備註。 (1 分)",
+     "questionTextEn": "Note encoding\nBasic ASCII export replaces unsupported characters with question marks. Original notes contain only English letters, question marks and Greek letters. Two distinct original notes both export as A?B?. The system additionally records that each original note has exactly one Greek letter, but not its position. Explain why this extra record still cannot recover either original note. (1 mark)",
+     "totalMarks": 1
+    },
+    {
+     "label": "c(ii)",
+     "questionTextZh": "兩個終端都支援大五碼及統一碼。終端甲以大五碼儲存中文備註；終端乙以統一碼儲存同一備註及一個大五碼不能表示的阿拉伯字母。合併時必須保留原字符且只用一個編碼。若先把乙轉為大五碼（不支援的字符會被替換），合併後才轉為統一碼，是否與先把甲轉為統一碼再合併等效？簡略說明。 (1 分)",
+     "questionTextEn": "Both terminals support Big5 and Unicode. P stores a Chinese note in Big5; Q stores the same note and an Arabic letter not representable in Big5, in Unicode. Merging must preserve original characters using one encoding. If Q is first converted to Big5 (unsupported characters are substituted) and the merged result is then converted to Unicode, is this equivalent to converting P to Unicode before merging? Explain briefly. (1 mark)",
+     "totalMarks": 1
+    },
+    {
+     "label": "c(iii)",
+     "questionTextZh": "一段備註只有 26 個字符，全為英文字母或大五碼可表示的中文字。不計額外數據，UTF-8 檔案為 44 位元組；英文字母及這些中文字分別佔 1 及 3 位元組。大五碼分別佔 1 及 2 位元組。計算轉為大五碼後的檔案大小。 (1 分)",
+     "questionTextEn": "A note has only 26 characters, all English letters or Chinese characters representable in Big5. Without overhead, its UTF-8 file has 44 bytes; English letters and those Chinese characters occupy 1 and 3 bytes respectively. Big5 uses 1 and 2 bytes respectively. Calculate the Big5 file size. (1 mark)",
+     "totalMarks": 1
+    },
+    {
+     "label": "d",
+     "questionTextZh": "根據 SAMPLELOG 的樣本數據，寫出下列 SQL 語句的輸出（包括每行的兩個值）。\nSELECT Kind, COUNT(*) FROM SAMPLELOG WHERE Mass >= 15 GROUP BY Kind HAVING COUNT(Note) < COUNT(*) ORDER BY Kind (2 分)",
+     "questionTextEn": "Using SAMPLELOG sample data, give the output of the following SQL statement (both values in every row).\nSELECT Kind, COUNT(*) FROM SAMPLELOG WHERE Mass >= 15 GROUP BY Kind HAVING COUNT(Note) < COUNT(*) ORDER BY Kind (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "e",
+     "questionTextZh": "把樣本數據匯入試算表並建立樞紐分析表。先只保留重量至少 15 克且 Note 不為 NULL 的記錄。按 Site 分列，每個 Kind 為一欄，數值為合資格樣本的總重量（克），沒有合資格記錄的儲存格顯示 0。完成表中三個空格 (i)、(ii)、(iii)。 (3 分)",
+     "questionTextEn": "Import the sample data into a spreadsheet and create a pivot table. First retain only records with mass at least 15 grams and Note not NULL. Use Site as rows and Kind as columns; values are total mass (grams) of qualifying specimens, showing 0 when no record qualifies. Complete blanks (i), (ii) and (iii). (3 marks)",
+     "totalMarks": 3
+    }
+   ],
+   "marks": 12,
+   "topicCode": "IP"
+  },
+  {
+   "questionNumber": 5,
+   "section": "B",
+   "categoryZh": "互聯網及其應用",
+   "categoryEn": "Internet and its Applications",
+   "difficultyGrade": 4.0,
+   "figureSpecId": null,
+   "totalMarks": 12,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "一個虛構的樂器調音合作社設有客戶網上服務。技術員把工作通知以電郵送給一名負責調音的職員、一名只須知悉進度的主管，以及一組互不相識的客戶。客戶登入服務後才可查看自己的調音記錄。\n技術員測試三項故障（互相獨立）。就每項寫出最直接涉及的協定（HTTP、SSL／TLS 或 SMTP）；同一協定可以使用多於一次。\n(i) 登入網頁可正常開啟，寄件端已把通知交給本地郵件伺服器，但伺服器未能把通知送交目的地郵件伺服器。\n(ii) 已成功建立加密通道，要求指定網頁資源時伺服器回覆找不到該資源。\n(iii) 已找到正確的伺服器 IP 位址，瀏覽器在提出網頁資源要求前因證書的名稱不符而停止。 (3 分)",
+     "questionTextEn": "A fictional musical instrument tuning cooperative provides an online customer service. A technician emails a work notice to a tuner responsible for the job, a supervisor who only needs progress information, and a group of customers who do not know one another. Customers log in to view their own tuning records.\nA technician tests three independent failures. For each, name the protocol most directly involved (HTTP, SSL/TLS or SMTP); a protocol may be used more than once.\n(i) The login page opens normally and the sender has handed the notice to the local mail server, but that server cannot relay it to the destination mail server.\n(ii) An encrypted channel has been established, but the server responds that a requested web resource cannot be found.\n(iii) The correct server IP address has been found, but the browser stops before requesting a web resource because the certificate name does not match. (3 marks)",
+     "totalMarks": 3
+    },
+    {
+     "label": "b(i)",
+     "questionTextZh": "工作通知\n調音合作社的通知有兩項工作：調音員須確認能否接單；主管須在收到調音員確認後才審批。第一封電郵只要求調音員回覆，但主管需看見原通知；第二封電郵只要求主管審批，但調音員需知悉。兩人都可看到兩封電郵的 To 和 cc。為兩封電郵分別安排兩人的 To／cc 欄位，並說明安排所傳達的責任分別。 (2 分)",
+     "questionTextEn": "Work notices\nThe cooperative’s notice involves two tasks: the tuner must confirm availability; the supervisor approves only after receiving that confirmation. The first email requests a response only from the tuner, while the supervisor needs to see the original notice. The second requests approval only from the supervisor, while the tuner needs to be informed. Both can see the To and cc fields of both emails. Assign their addresses to To/cc in each email and explain the responsibility conveyed. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "b(ii)",
+     "questionTextZh": "另一封電郵須向所有客戶寄出相同通知，調音員及主管須互相看見對方的位址，但客戶的位址不得在其他收件者收到的電郵標頭中出現。有人把所有客戶放入 cc，並把調音員及主管放入 bcc。只改動收件者欄位，建議可符合要求的安排。 (1 分)",
+     "questionTextEn": "Another email must send the same notice to all customers. Tuner and supervisor must see each other’s addresses, but customer addresses must not appear in headers delivered to other recipients. Someone puts all customers in cc and the tuner and supervisor in bcc. Changing only recipient fields, suggest an arrangement meeting the requirements. (1 mark)",
+     "totalMarks": 1
+    },
+    {
+     "label": "b(iii)",
+     "questionTextZh": "通知連結使用域名，該域名原指向伺服器 P，遷移後改指向 Q。某客戶的域名解析仍傳回 P 的舊位址，直接以 Q 的公開 IP 位址可取得未加密測試頁；Q 的證書只涵蓋該域名。舉出直接使用 Q 的 IP 位址作測試的一個優點，以及把該位址改作客戶加密連結的一個缺點。 (2 分)",
+     "questionTextEn": "The notice uses a domain formerly pointing to server P and now migrated to Q. One customer’s name resolution still returns P’s old address; directly using Q’s public IP retrieves an unencrypted test page. Q’s certificate covers only the domain. Give one advantage of testing Q directly by IP and one disadvantage of using that IP as the customer’s encrypted link. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "c(i)",
+     "questionTextZh": "登入保安\n兩個客戶都已採用長密碼。甲在每個網站使用相同的隨機密碼；乙為每個網站使用不同密碼，但均由網站名稱及同一固定字串按公開規則組成。若另一網站外洩甲及乙的密碼，分別為甲、乙建議一項改善方法，並針對外洩後的不同風險簡略說明。 (2 分)",
+     "questionTextEn": "Login security\nTwo customers already use long passwords. P uses the same random password on every site; Q uses a different password for each site, but each combines the site name and a fixed string by a publicly known rule. If another website leaks both customers’ passwords, recommend one improvement for each and briefly relate it to the different post-leak risk. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "c(ii)",
+     "questionTextZh": "保安權標產生的一次性數碼只在指定時段有效，且每個帳戶在該時段只能成功使用該數碼一次。甲取得客戶密碼和已成功使用的當前數碼；乙取得客戶密碼和仍有效、尚未使用的當前數碼。假設兩人均在有效時段嘗試登入，沒有其他保安措施。分別判斷兩人能否以所得資料成功登入，並說明原因。 (2 分)",
+     "questionTextEn": "A security token generates a one-time code valid only for a specified interval, and each account can use its code successfully only once in that interval. P obtains a customer’s password and the current code already used successfully; Q obtains the password and a still-valid unused current code. Both attempt login during validity, with no other security measures. Determine separately whether each can log in with the obtained data and explain. (2 marks)",
+     "totalMarks": 2
+    }
+   ],
+   "marks": 12,
+   "topicCode": "IN"
+  }
+ ],
+ "subjectCode": "ict",
+ "paperNo": 1,
+ "part": "B",
+ "sectionMarks": {
+  "B": 60
+ },
+ "chooseRule": {
+  "B": "all"
+ },
+ "answerRuleZh": "全部試題均須作答。",
+ "answerRuleEn": "Answer ALL questions.",
+ "referenceList": [
+  {
+   "titleZh": "SQL 指令",
+   "titleEn": "SQL commands",
+   "items": [
+    "SELECT",
+    "FROM",
+    "WHERE",
+    "ORDER BY",
+    "GROUP BY",
+    "HAVING",
+    "DISTINCT",
+    "COUNT",
+    "SUM",
+    "AVG",
+    "MAX",
+    "MIN",
+    "INSERT INTO",
+    "UPDATE",
+    "DELETE"
+   ]
+  },
+  {
+   "titleZh": "試算表函數",
+   "titleEn": "Spreadsheet functions",
+   "items": [
+    "SUM",
+    "AVERAGE",
+    "MIN",
+    "MAX",
+    "COUNT",
+    "COUNTA",
+    "COUNTIF",
+    "SUMIF",
+    "IF",
+    "VLOOKUP",
+    "ROUND",
+    "AND",
+    "OR",
+    "NOT"
+   ]
+  }
+ ]
+}

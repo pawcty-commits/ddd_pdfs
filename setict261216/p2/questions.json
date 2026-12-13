@@ -1,0 +1,466 @@
+{
+ "paperTitleZh": "資訊及通訊科技 全新模擬卷 — 卷二",
+ "paperTitle": "",
+ "durationMinutes": 90,
+ "totalMarks": 60,
+ "questions": [
+  {
+   "questionNumber": 1,
+   "section": "A",
+   "categoryZh": "數據庫",
+   "categoryEn": "Databases",
+   "difficultyGrade": 4.5,
+   "figureSpecId": null,
+   "totalMarks": 15,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "某校準服務中心為探測器進行校準。CALNOTE 每筆記錄代表一項工作；JobTag 和 ReceiptTag 各自唯一且必須有值。ProbeTag 識別探測器，LabTag 識別進行該項工作的實驗室，LabTel 為該實驗室目前的電話號碼（不同實驗室可共用號碼），Units 為正整數工作單位數。PROBE 每個 ProbeTag 唯一，UnitFee 是每單位收費，所有收費以港元計。每項工作必須使用已登記的探測器；同一探測器可有多項工作，亦可在不同實驗室校準。工作收費以目前 UnitFee 計算，不需保留歷史收費。各欄位只有上述相關性。下表是目前的全部記錄。 JobTag 在工作存續期間不變，但收據損壞時可重新編配 ReceiptTag；舊收據代號會作廢。\n\n表 1：CALNOTE（校準記錄）\nJobTag | ReceiptTag | ProbeTag | LabTag | LabTel | Units\nJ47 | V81 | P46 | LQ | 28641237 | 7\nJ53 | V86 | P52 | LQ | 28641237 | 4\nJ62 | V94 | P46 | LX | 27185364 | 8\nJ79 | V97 | P52 | LX | 27185364 | 3\nJ83 | V99 | P68 | LZ | 26947813 | 5\n\n表 2：PROBE（探測器）\nProbeTag | UnitFee\nP46 | 19\nP52 | 23\nP68 | 17\n中心有其他表須長期參照同一工作，即使收據重新編配亦不須修改參照。選擇 CALNOTE 的主鍵碼，寫出其另一候選鍵，並寫出 PROBE 的主鍵碼及 CALNOTE 參照 PROBE 的外鍵碼。 (3 分)",
+     "questionTextEn": "A calibration service calibrates probes. Each CALNOTE record represents one job; JobTag and ReceiptTag are each unique and mandatory. ProbeTag identifies a probe, LabTag identifies the laboratory performing the job, LabTel is its current telephone number (different laboratories may share a number), and Units is a positive integer count of work units. In PROBE each ProbeTag is unique and UnitFee is the charge per unit, in HK dollars. Every job uses a registered probe; a probe may have several jobs at different laboratories. Charges use the current UnitFee; historical charges need not be retained. Only the stated dependencies apply. The tables contain all current records. JobTag is immutable during a job’s lifetime, but ReceiptTag may be reissued if a receipt is damaged; the old receipt identifier becomes invalid.\n\nTable 1: CALNOTE (Calibration records)\nJobTag | ReceiptTag | ProbeTag | LabTag | LabTel | Units\nJ47 | V81 | P46 | LQ | 28641237 | 7\nJ53 | V86 | P52 | LQ | 28641237 | 4\nJ62 | V94 | P46 | LX | 27185364 | 8\nJ79 | V97 | P52 | LX | 27185364 | 3\nJ83 | V99 | P68 | LZ | 26947813 | 5\n\nTable 2: PROBE (Probes)\nProbeTag | UnitFee\nP46 | 19\nP52 | 23\nP68 | 17\nOther tables must refer to the same job long-term without updating references when receipts are reissued. Choose a primary key for CALNOTE, state its other candidate key, and state both the primary key of PROBE and the foreign key in CALNOTE referencing PROBE. (3 marks)",
+     "totalMarks": 3
+    },
+    {
+     "label": "b",
+     "questionTextZh": "只就本小題考慮以下新收費政策，不影響其他小題。中心於某日把 P46 的 UnitFee 由 19 改為 21，P52 由 23 改為 18。變更當刻，J47 及 J79 已確認，J53 及 J62 未確認；J83 的費率不變。已確認的工作保留原收費，未確認的工作採用新費率。職員建議不儲存任何工作收費，所有工作一律以目前 UnitFee 即時計算。相對於新政策下的正確總收費，這建議會使全部工作的總收費多收或少收多少？列式，並建議在不儲存每項工作總收費的情況下可保留甚麼數據以正確計算。 (2 分)",
+     "questionTextEn": "For this part only, consider the following new charging policy; it does not affect other parts. On a certain day the centre changes UnitFee for P46 from 19 to 21 and for P52 from 23 to 18. At the change, J47 and J79 are confirmed, while J53 and J62 are unconfirmed; the rate for J83 is unchanged. Confirmed jobs retain their original charges; unconfirmed jobs use the new rates. A clerk proposes storing no job charges and calculating every job using the current UnitFee. Compared with the correct total charge under the new policy, by how much would this proposal overcharge or undercharge for all jobs? Show the calculation and suggest what data can be retained to calculate correctly without storing each total job charge. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "c(i)",
+     "questionTextZh": "考慮 CALNOTE 的設計。\nLQ 改用 LX 目前的電話號碼，但職員只修改 LQ 之中 Units 最小的工作記錄。報告甲先按每個 LabTag 選出 ReceiptTag 最大的一筆記錄（按字符升序的最後一筆）；報告乙則先按每個 LabTag 選出 Units 最大的一筆記錄。兩份報告各自以選出的 LabTel 作為該實驗室目前的電話號碼，然後列出使用 27185364 的所有 LabTag。其他記錄不變。寫出兩份報告列出的 LabTag 集合，並解釋為何兩份報告對 LQ 的判斷不一致。 (2 分)",
+     "questionTextEn": "Consider the design of CALNOTE.\nLQ changes to the current telephone number of LX, but the clerk updates only the LQ job record with the smallest Units. Report P first selects the record with the greatest ReceiptTag for each LabTag (the last in ascending character order); report Q instead first selects the record with the greatest Units for each LabTag. Each report uses the selected LabTel as that laboratory’s current telephone number, and then lists all LabTag values using 27185364. Other records are unchanged. Give the set of LabTag values listed by each report and explain why the reports disagree about LQ. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "c(ii)",
+     "questionTextZh": "把現有兩表更改至第三範式。寫出所有結果數據庫表的名稱、欄名、主鍵碼及外鍵碼（如適用）。ReceiptTag 仍須唯一。即使某實驗室沒有工作記錄，亦須保留其電話號碼。 (3 分)",
+     "questionTextEn": "Redesign the two existing tables in third normal form. Give all resulting table names, field names, primary keys and foreign keys where applicable. ReceiptTag must remain unique. A laboratory telephone number must be retained even when it has no job records. (3 marks)",
+     "totalMarks": 3
+    },
+    {
+     "label": "d(i)",
+     "questionTextZh": "中心要改善取消工作和查詢的操作。\n使用 (c)(ii) 的設計，草繪供職員取消工作的界面，並加上注解。取消須以 ReceiptTag 定位工作，職員必須核對所選工作的 ProbeTag；取消後須保留探測器及實驗室的記錄，且不得取消其他工作。若查找不到收據則不得取消任何工作。 (3 分)",
+     "questionTextEn": "The centre wishes to improve job cancellation and querying.\nUsing the design in (c)(ii), sketch an interface for cancelling a job and annotate it. A cancellation locates a job by ReceiptTag; the clerk must check its ProbeTag. Probe and laboratory records must be retained and other jobs must not be cancelled. If the receipt is not found, no job may be cancelled. (3 marks)",
+     "totalMarks": 3
+    },
+    {
+     "label": "d(ii)",
+     "questionTextZh": "以題首未修改的 CALNOTE 和 PROBE 表寫出一 SQL 語句，列出總收費不少於 225 港元的 LabTag 及其總收費（所有工作均計入）。 (2 分)",
+     "questionTextEn": "Using the original, unmodified CALNOTE and PROBE tables, write an SQL statement listing LabTag and total charge for laboratories whose total charge is at least HK$225 (include all jobs). (2 marks)",
+     "totalMarks": 2
+    }
+   ],
+   "marks": 15,
+   "topicCode": "DB"
+  },
+  {
+   "questionNumber": 2,
+   "section": "A",
+   "categoryZh": "數據庫",
+   "categoryEn": "Databases",
+   "difficultyGrade": 4.5,
+   "figureSpecId": null,
+   "totalMarks": 15,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "一個材料測試室記錄合金試片在不同試液槽內的腐蝕試驗。ALLOY 的 AlloyRef、BATH 的 BathRef、EXPOSURE 的 TrialRef 分別為各表的主鍵碼。EXPOSURE 的 AlloyRef 和 BathRef 分別參照 ALLOY 和 BATH。Loss 為試片減少的質量（毫克，正整數），各試驗的 Loss 可相同。同一合金可在同一槽進行多次試驗；合金名稱可重複。以下為全部記錄，沒有空值。\n\n表 1：ALLOY（合金）\nAlloyRef | AlloyName\nAX | Mica\nAY | Mica\nAZ | Slate\nAW | Flint\n\n表 2：BATH（試液槽）\nBathRef | BathName\nBQ | Brine\nBR | Acid\nBS | Mist\nBT | Fresh\n\n表 3：EXPOSURE（腐蝕試驗）\nTrialRef | AlloyRef | BathRef | Loss\nE41 | AX | BQ | 9\nE43 | AX | BR | 3\nE47 | AY | BQ | 5\nE49 | AY | BQ | 13\nE54 | AZ | BR | 7\nE58 | AZ | BS | 11\nE63 | AX | BS | 5\n寫出一 SQL 語句，列出沒有任何 Loss 不少於 10 的試驗的試液槽代號。從未進行試驗的槽亦須列出。 (2 分)",
+     "questionTextEn": "A materials laboratory records corrosion trials of alloy coupons in different test baths. AlloyRef in ALLOY, BathRef in BATH and TrialRef in EXPOSURE are the respective primary keys. AlloyRef and BathRef in EXPOSURE reference ALLOY and BATH respectively. Loss is the mass lost in milligrams (a positive integer); trials can have equal Loss values. An alloy may undergo repeated trials in a bath; alloy names can repeat. These are all records, with no nulls.\n\nTable 1: ALLOY (Alloys)\nAlloyRef | AlloyName\nAX | Mica\nAY | Mica\nAZ | Slate\nAW | Flint\n\nTable 2: BATH (Test baths)\nBathRef | BathName\nBQ | Brine\nBR | Acid\nBS | Mist\nBT | Fresh\n\nTable 3: EXPOSURE (Corrosion trials)\nTrialRef | AlloyRef | BathRef | Loss\nE41 | AX | BQ | 9\nE43 | AX | BR | 3\nE47 | AY | BQ | 5\nE49 | AY | BQ | 13\nE54 | AZ | BR | 7\nE58 | AZ | BS | 11\nE63 | AX | BS | 5\nWrite an SQL statement listing the identifiers of baths having no trial with Loss of at least 10. Include baths with no trials at all. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "寫出一 SQL 語句，列出曾有至少兩種不同合金進行試驗的試液槽代號及合金數目。 (2 分)",
+     "questionTextEn": "Write an SQL statement listing bath identifiers and counts of alloys for baths in which at least two distinct alloys have been tested. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "c",
+     "questionTextZh": "寫出一 SQL 語句，從 Loss 不多於 7 的試驗中，對每個合金名稱只列出 Loss 最大的試驗；若有多項試驗並列最大，須全部列出。不同 AlloyRef 可有相同 AlloyName，這些試驗須一併比較。輸出試驗代號、合金名稱、試液槽名稱及 Loss。按 Loss 降序排列；相同 Loss 則按 AlloyRef 升序，再按 TrialRef 升序。語句須適用於任何符合題設的記錄。 (4 分)",
+     "questionTextEn": "Write an SQL statement that, among trials with Loss at most 7, lists only the trials with the greatest Loss for each alloy name. Include every trial tied for the greatest eligible Loss. Trials of different AlloyRef values sharing an AlloyName must be compared together. Output trial identifier, alloy name, bath name and Loss. Sort by Loss descending, then AlloyRef ascending for ties, then TrialRef ascending. The statement must work for any records satisfying the stated rules. (4 marks)",
+     "totalMarks": 4
+    },
+    {
+     "label": "d",
+     "questionTextZh": "寫出一 SQL 語句，列出至少進行兩次試驗、而其平均 Loss 嚴格大於全部試驗（不是各合金平均值）的平均 Loss 的合金代號和平均 Loss。不得把目前的平均值寫成常數。 (4 分)",
+     "questionTextEn": "Write an SQL statement listing alloy identifiers and mean Loss for alloys with at least two trials and a mean Loss strictly greater than the mean Loss of all trials (not the mean of alloy means). Do not hard-code the current mean. (4 marks)",
+     "totalMarks": 4
+    },
+    {
+     "label": "e",
+     "questionTextZh": "考慮以下 SQL 語句：\n寫出輸出（按次序）及簡略說明查詢目的。若某合金只有一次試驗，子查詢的 AVG 傳回 NULL，而與 NULL 的大小比較不會符合 WHERE。 (3 分)\n\nSELECT x.TrialRef FROM EXPOSURE x WHERE x.Loss>(SELECT AVG(y.Loss) FROM EXPOSURE y WHERE y.AlloyRef=x.AlloyRef AND y.TrialRef<>x.TrialRef) ORDER BY x.TrialRef",
+     "questionTextEn": "Consider the following SQL statement:\nGive the output in order and explain briefly the purpose. For an alloy with only one trial, the subquery AVG returns NULL and a magnitude comparison with NULL does not satisfy WHERE. (3 marks)\n\nSELECT x.TrialRef FROM EXPOSURE x WHERE x.Loss>(SELECT AVG(y.Loss) FROM EXPOSURE y WHERE y.AlloyRef=x.AlloyRef AND y.TrialRef<>x.TrialRef) ORDER BY x.TrialRef",
+     "totalMarks": 3
+    }
+   ],
+   "marks": 15,
+   "topicCode": "DB",
+   "codeLang": "sql"
+  },
+  {
+   "questionNumber": 3,
+   "section": "B",
+   "categoryZh": "網絡應用程式開發",
+   "categoryEn": "Web Application Development",
+   "difficultyGrade": 4.5,
+   "figureSpecId": null,
+   "totalMarks": 15,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "一家帆具索纜檢驗室以手提電腦把檢驗數據上載至外部服務。電腦只可選用 WiFi 或有線連接至同一部家居級路由器，兩條路徑其後均經同一互聯網上載連接。表列每段的容量及其他裝置持續佔用的流量；其餘容量全供該電腦使用。各段可同時傳送同一檔案的不同數據包，忽略協定額外開支及延遲。1 MB = 8 Mb。切換至有線連接需額外 9 秒，在此期間不傳送數據。\n\n表 1：LINKS（有效傳輸前的容量及其他流量）\nLink | Capacity_Mbps | Other_Mbps\nWiFi | 74 | 38\nEthernet | 96 | 12\nInternet upload | 64 | 16\n現須上載 216 MB 檔案，由現在起計須在 46 秒內完成（包括切換時間）。計算兩種連接的完成時間，並寫出符合時限的方法。 (4 分)",
+     "questionTextEn": "A sail-rigging inspection room uploads inspection data from a laptop to an external service. The laptop can use either WiFi or a wired connection to the same home-grade router; both paths then share the same Internet upload link. The table gives each link capacity and the sustained traffic used by other devices; all remaining capacity is available to the laptop. Different packets of a file may traverse the links simultaneously. Ignore protocol overhead and latency. 1 MB = 8 Mb. Switching to Ethernet takes an additional 9 seconds during which no data is transferred.\n\nTable 1: LINKS (Link capacity before subtracting other traffic)\nLink | Capacity_Mbps | Other_Mbps\nWiFi | 74 | 38\nEthernet | 96 | 12\nInternet upload | 64 | 16\nA 216 MB file must be uploaded within 46 seconds from now (including any switching time). Calculate the completion time for each connection and state which method meets the deadline. (4 marks)",
+     "totalMarks": 4
+    },
+    {
+     "label": "b",
+     "questionTextZh": "另一次受控測試沒有其他網絡流量。以同一手提電腦向接在路由器有線埠的本地檢驗電腦傳送檔案，遠處 WiFi、近處 WiFi 及有線的速率分別為 14、61 及 91 Mbps。路由器本身分別向兩個外部服務 X、Y 上載測試檔案，速率為 43 及 68 Mbps，測試不經手提電腦。手提電腦在遠處向 X、Y 上載的速率均為 14 Mbps；移近路由器後，向 X、Y 的速率分別為 43 及 61 Mbps。兩個服務均經同一互聯網上載連接。假設每條路徑的速率由沿途最慢的一段決定，所有測試期間各段容量不變，且儲存速度足夠。職員認為 X 的 43 Mbps 必是共同互聯網上載連接的容量。根據測試駁斥此說法；再指出遠處向 X 上載的樽頸，以及一項不更換互聯網服務、可使遠處向 X 上載達 43 Mbps 的本地改善及其理據。 (3 分)",
+     "questionTextEn": "In another controlled test there is no other network traffic. The same laptop transfers a file to the local inspection computer wired to the router, achieving 14, 61 and 91 Mbps over distant WiFi, nearby WiFi and Ethernet respectively. The router itself uploads test files to external services X and Y at 43 and 68 Mbps respectively, without using the laptop. From the distant position the laptop uploads to both X and Y at 14 Mbps; from the nearby position it achieves 43 Mbps to X and 61 Mbps to Y. Both services use the same Internet upload link. Assume each path is limited by its slowest segment, segment capacities remain constant throughout the tests, and storage speeds are adequate. A clerk claims that X’s 43 Mbps must be the capacity of the shared Internet upload link. Refute this claim using the tests; identify the bottleneck for distant uploads to X, and suggest and justify one local improvement that enables the distant laptop to upload to X at 43 Mbps without changing Internet service. (3 marks)",
+     "totalMarks": 3
+    },
+    {
+     "label": "c",
+     "questionTextZh": "兩部檢驗電腦的私有 IP 位址分別是 10.64.18.31 和 10.64.18.32。路由器以 198.51.100.42 代表公開 IP 位址（模擬設定），並已啟用 NAT。所有連線均使用 TCP，接達同一外部服務的同一埠。以下為路由器的連線記錄；時間以測試開始後的秒數表示。\n連線｜內部 IP 位址｜內部來源埠｜轉換後來源埠｜有效時間\nH｜10.64.18.31｜49261｜57134｜0 至不足 17 秒\nK｜10.64.18.32｜49261｜57135｜0 至不足 31 秒\nJ｜10.64.18.32｜49262｜57134｜17 至不足 31 秒\n路由器只按接收時仍有效的對應記錄轉送回覆。假設沒有延誤至連線結束後才抵達的數據包。兩個回覆數據包的目標 IP 位址均為 198.51.100.42，目標埠均為 57134，分別在測試開始後 16 秒及 17 秒抵達。\n寫出兩個回覆分別對應的連線代號、內部 IP 位址及目標埠。外部服務原只記錄回覆的目標 IP 位址；即使另記錄目標埠，是否足以區分這兩次回覆所屬的連線？寫出仍須記錄的資料並簡略說明。為何服務不可直接使用上述私有 IP 位址作互聯網回覆的目標？ (3 分)",
+     "questionTextEn": "Two inspection computers have private IP addresses 10.64.18.31 and 10.64.18.32. The router uses 198.51.100.42 to represent a public IP address (simulated setup) and NAT is enabled. All connections use TCP and access the same port of the same external service. The following are the router's connection records; time is measured in seconds from the start of the test.\nConnection | Internal IP address | Internal source port | Translated source port | Active period\nH | 10.64.18.31 | 49261 | 57134 | 0 to less than 17 seconds\nK | 10.64.18.32 | 49261 | 57135 | 0 to less than 31 seconds\nJ | 10.64.18.32 | 49262 | 57134 | 17 to less than 31 seconds\nThe router forwards replies using only mappings active at the time of receipt. Assume no packet is delayed until after its connection ends. Two reply packets, both with destination IP address 198.51.100.42 and destination port 57134, arrive at 16 and 17 seconds respectively.\nState the connection identifier, internal IP address and destination port for each reply. The external service originally logs only the destination IP address of replies. Would additionally recording the destination port suffice to distinguish the connections of these two replies? State what further information must be logged and explain briefly. Why can the service not directly use the above private IP addresses as Internet reply destinations? (3 marks)",
+     "totalMarks": 3
+    },
+    {
+     "label": "d",
+     "questionTextZh": "檢驗室將保留一部使用固定 IP 位址 10.64.18.45 的本地檢驗電腦及兩部流動電腦。路由器的內部 IP 位址是 10.64.18.1，所有裝置均用同一局部網絡，已設定相同的子網絡遮罩。可供 DHCP 編派的候選位址為 10.64.18.40 至 10.64.18.49（包括首尾），路由器支援排除指定 IP 位址。流動電腦須經 WiFi 接達互聯網及本地檢驗電腦；外部主機不得主動建立連線至檢驗電腦。繪出網絡圖，並在圖旁註明可行的 DHCP、NAT、防火牆及 WiFi 保安設定。 (5 分)",
+     "questionTextEn": "The room will retain a local inspection computer with static IP address 10.64.18.45 and two mobile computers. The router internal IP address is 10.64.18.1; all devices use the same LAN with the same subnet mask already configured. Candidate DHCP addresses are 10.64.18.40 to 10.64.18.49 inclusive, and the router supports exclusions. Mobile computers must access both the Internet and the local inspection computer via WiFi; external hosts must not initiate connections to the inspection computer. Draw the network and annotate suitable DHCP, NAT, firewall and WiFi security settings. (5 marks)",
+     "totalMarks": 5
+    }
+   ],
+   "marks": 15,
+   "topicCode": "WA"
+  },
+  {
+   "questionNumber": 4,
+   "section": "B",
+   "categoryZh": "網絡應用程式開發",
+   "categoryEn": "Web Application Development",
+   "difficultyGrade": 4.5,
+   "figureSpecId": null,
+   "totalMarks": 15,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "一個凸字標牌義製小組設立網上申請表。申請人選擇標牌類型 S（小）或 L（大），並輸入製作數量 copies。數量必須是一個不含前置零的半形十進制正整數；S 可申請 1 至 8 件，L 可申請 1 至 3 件，包括首尾。每次成功提交只在 SIGNREQ 加入一筆記錄，Panel 為字符，Copies 為整數。重複申請准許。下面為部分記錄。表單送往 receive.php；伺服器的 $pdo 為已連接數據庫的 PDO 物件，已啟用例外處理。\n\n表 1：SIGNREQ（凸字標牌申請）\nPanel | Copies\nS | 4\nL | 2\n瀏覽器須重新顯示一次失敗的申請，讓申請人修正。原來的 panel 只可能是 S 或 L，copies 的原字符只可能是 04 或 4。職員在不提交表單的情況下進行兩次獨立測試，每次均從原來的輸入開始，並執行 (b) 的 valid 函數：\n甲：只把 copies 設為字符 4，傳回 false。\n乙：只把 panel 設為 S，傳回 false。\n根據這兩項結果，還原原來的 panel 及 copies，並編寫重新顯示表單的 HTML 片段。須保留原字符及原選項，讓用戶修改任一輸入而不改變另一輸入。控件的 name 必須為 panel 和 copies。使用 POST 提交至 receive.php，提交時呼叫 valid(this)，只在其傳回 true 時提交。 (2 分)",
+     "questionTextEn": "A volunteer group making raised-letter signs provides an online request form. Applicants select type S (small) or L (large) and enter copies. The quantity must be a positive integer written with ASCII decimal digits and no leading zero. S permits 1 to 8 copies and L permits 1 to 3 copies, inclusive. Each successful submission adds exactly one record to SIGNREQ, where Panel is a character field and Copies is an integer. Repeat requests are allowed. Some records are shown below. The form submits to receive.php; $pdo is a connected PDO database object with exceptions enabled.\n\nTable 1: SIGNREQ (Raised-letter sign requests)\nPanel | Copies\nS | 4\nL | 2\nThe browser must redisplay a failed request so the applicant can correct it. The original panel is either S or L, and the original characters of copies are either 04 or 4. Without submitting the form, a clerk performs two independent tests, each starting from the original inputs and executing valid in (b):\nP: Set only copies to the character 4; the result is false.\nQ: Set only panel to S; the result is false.\nUse these results to recover the original panel and copies, and write an HTML fragment to redisplay the form. Preserve the original characters and selection, allowing either input to be edited without changing the other. The control names must be panel and copies. Submit by POST to receive.php, calling valid(this) on submission and submitting only when it returns true. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "完成下列 JavaScript 函數的四個空位。傳入的 f 是 (a) 的表單。可使用正則表達式或其他等效的 JavaScript 字串檢查。 (4 分)\n\nfunction valid(f) {\n  const p = f.elements[\"panel\"].value;\n  const s = f.elements[\"copies\"].value;\n  if (______(i)______) return false;\n  if (______(ii)______) return false;\n  const n = Number(s);\n  const limit = ______(iii)______;\n  if (______(iv)______) return false;\n  return true;\n}",
+     "questionTextEn": "Complete the four blanks in the following JavaScript function. f is the form in (a). Regular expressions or equivalent JavaScript string checks may be used. (4 marks)\n\nfunction valid(f) {\n  const p = f.elements[\"panel\"].value;\n  const s = f.elements[\"copies\"].value;\n  if (______(i)______) return false;\n  if (______(ii)______) return false;\n  const n = Number(s);\n  const limit = ______(iii)______;\n  if (______(iv)______) return false;\n  return true;\n}",
+     "totalMarks": 4
+    },
+    {
+     "label": "c",
+     "questionTextZh": "完成 receive.php 的三個空位。PDO 的 prepare 接受含 ? 參數位置的 SQL 語句；execute 接受按位置排列的參數陣列。若收到無效數據，程式須停止而不寫入記錄。\n有人建議在讀取 $s 後、執行第一個 if 前加入 $s = (string)(int)$s;，其餘程式不變。以下三個獨立 POST 請求均繞過 (b)，所有輸入值均為字串：\n甲：panel=L，copies=03\n乙：panel=S，copies=09\n丙：panel=X，copies=02\n除完成空位外，比較三個請求在原程式及建議程式的結果：對被拒絕的請求指出首個使其停止的檢查（類型選項、字符格式或上限），對被接受的請求寫出實際新增的記錄。 (3 分)\n\n<?php\n$p = $_POST['panel'] ?? '';\n$s = $_POST['copies'] ?? '';\nif (!is_string($p) || !is_string($s) || !in_array($p, ['S','L'], true) || !preg_match('/^[1-9][0-9]*$/D', $s)) {\n    exit('Invalid');\n}\n$limit = ($p === 'S') ? 8 : 3;\nif (______(i)______) exit('Invalid');\n$stmt = $pdo->prepare('______(ii)______');\n$stmt->execute(______(iii)______);\necho 'Accepted';\n?>",
+     "questionTextEn": "Complete the three blanks in receive.php. PDO prepare accepts SQL containing ? parameter placeholders; execute accepts an array of parameters in positional order. Invalid data must terminate the program without inserting a record.\nSomeone proposes inserting $s = (string)(int)$s; after reading $s but before the first if, leaving the rest of the program unchanged. The following three independent POST requests all bypass (b), and all input values are strings:\nP: panel=L, copies=03\nQ: panel=S, copies=09\nR: panel=X, copies=02\nBesides completing the blanks, compare the outcomes for the three requests in the original and proposed programs. For a rejected request identify the first check that stops it (type option, character format or upper limit); for an accepted request state the actual record inserted. (3 marks)\n\n<?php\n$p = $_POST['panel'] ?? '';\n$s = $_POST['copies'] ?? '';\nif (!is_string($p) || !is_string($s) || !in_array($p, ['S','L'], true) || !preg_match('/^[1-9][0-9]*$/D', $s)) {\n    exit('Invalid');\n}\n$limit = ($p === 'S') ? 8 : 3;\nif (______(i)______) exit('Invalid');\n$stmt = $pdo->prepare('______(ii)______');\n$stmt->execute(______(iii)______);\necho 'Accepted';\n?>",
+     "totalMarks": 3
+    },
+    {
+     "label": "d",
+     "questionTextZh": "在三次獨立測試中，甲在正常瀏覽器表單選 L 並輸入 4；乙不用表單，直接向 receive.php 送出 panel=L、copies=4 的 POST 請求；丙亦直接送出 POST 請求，但內容為 panel=S、copies=04（兩個字符）。若開發員移除 (c) 的數量上限檢查但保留其他程式，分別判斷三次測試會否新增記錄，指出阻止提交或拒絕寫入的檢查（如有），並說明必要的數量上限檢查須保留在哪一端。 (3 分)",
+     "questionTextEn": "In three independent tests, P selects L and enters 4 in a normal browser form; Q bypasses the form and sends a POST request directly to receive.php with panel=L and copies=4; R also sends a direct POST request, but with panel=S and copies=04 (two characters). If the developer removes the quantity upper-limit check in (c) but retains all other code, determine whether each test inserts a record, identifying the check that blocks submission or rejects insertion, if any, and explain where the mandatory upper-limit check must be retained. (3 marks)",
+     "totalMarks": 3
+    },
+    {
+     "label": "e",
+     "questionTextZh": "使用一幅草圖設計直向流動電話版面。用戶已選 L 並輸入 4，提交失敗。屏幕較短，軟件鍵盤開啟時可用高度再減少；錯誤訊息不得遮蓋任何控件，且用戶須可在同一版面捲動至提交按鈕。保留用戶已輸入的字符及選擇。用戶其後可依次改選 S，再改回 L，而不更改數量。草圖須顯示初次失敗的狀態；在同一幅草圖上加注解，說明這兩次切換時數量、上限、錯誤訊息及可提交狀態如何改變。切換本身不得新增記錄。 (3 分)",
+     "questionTextEn": "Use one sketch to design a portrait mobile-phone layout. A user has selected L and entered 4, and submission fails. The screen is short and the usable height shrinks further when the on-screen keyboard opens; error messages must not cover any controls, and the user must be able to scroll to the submit button on the same page. Retain the entered characters and selection. The user can subsequently switch to S and then back to L without changing the quantity. Show the initial failed state in the sketch; annotate the same sketch to explain how the quantity, upper limit, error message and ability to submit change on both switches. Switching alone must not insert a record. (3 marks)",
+     "totalMarks": 3
+    }
+   ],
+   "marks": 15,
+   "topicCode": "WA"
+  },
+  {
+   "questionNumber": 5,
+   "section": "C",
+   "categoryZh": "算法與程式編寫",
+   "categoryEn": "Algorithm and Programming",
+   "difficultyGrade": 4.5,
+   "figureSpecId": null,
+   "totalMarks": 15,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "一部電子顯微鏡的控制程式讓操作員以正整數設定焦距級別 cur，並可執行 SET(v)、UNDO 及 REDO。兩個堆疊 U 和 R 分別儲存可撤銷及可重做的焦距級別。每個堆疊最多儲存 3 個元素，以陣列下標 0 至 2 儲存；從底端至頂端依次排列。nU、nR 分別是現有元素數目。當堆疊已滿而加入元素時，先移除最底端元素，其餘元素保持次序。從空堆疊移除元素的操作不改變任何狀態。SET(v) 若 v 與 cur 不同，先把 cur 放入 U，再把 cur 改為 v，並清空 R；若相同，所有狀態保持不變。UNDO 把 cur 放入 R，並以 U 的頂端元素取代 cur，同時移除該頂端元素；若 U 為空則不執行。REDO 以相反方向操作；若 R 為空則不執行。\n初始 cur=18、U=[7,12]、R=[]（由底端至頂端）。依次執行下列操作，寫出第 3、6 和 9 項操作後的 cur、U 及 R 的全部有效內容（每一時點 1 分）。\n1. UNDO   2. UNDO   3. UNDO\n4. REDO   5. SET(18)   6. REDO\n7. SET(26)   8. SET(31)   9. SET(37) (3 分)",
+     "questionTextEn": "An electron microscope controller allows the operator to set its focus level cur to a positive integer and perform SET(v), UNDO and REDO. Stacks U and R store focus levels available for undo and redo respectively. Each holds at most 3 elements in an array indexed 0 to 2; elements are ordered from bottom to top. nU and nR are their current counts. When adding to a full stack, discard the bottom element first, preserving the order of the others. Removing from an empty stack changes no state. For SET(v), if v differs from cur, push cur onto U, set cur to v, and clear R; otherwise all state is unchanged. UNDO pushes cur onto R, replaces cur with the top of U and removes that top element; if U is empty, do nothing. REDO operates in the reverse direction; if R is empty, do nothing.\nInitially cur=18, U=[7,12], R=[] (bottom to top). Perform the operations below in order. Give cur and the complete active contents of U and R after operations 3, 6 and 9 (1 mark for each checkpoint).\n1. UNDO   2. UNDO   3. UNDO\n4. REDO   5. SET(18)   6. REDO\n7. SET(26)   8. SET(31)   9. SET(37) (3 marks)",
+     "totalMarks": 3
+    },
+    {
+     "label": "b",
+     "questionTextZh": "以下兩個 Python 子程式以 st 表示長度為 3 的陣列，n 表示有效元素數目。push 傳回新的元素數目；pop 傳回被移除的元素及新的元素數目，空堆疊傳回 (0,0)。非有效位置的值無須清除。完成四個空位。 (4 分)\n\ndef push(st,n,v):\n    if n==3:\n        for j in range(2):\n            st[j]=______(i)______\n        n=______(ii)______\n    st[n]=v\n    return n+1\n\ndef pop(st,n):\n    if n==0:\n        return 0,0\n    n=______(iii)______\n    return ______(iv)______,n",
+     "questionTextEn": "The two Python subprograms below use st for a length-3 array and n for the active element count. push returns the new count; pop returns the removed element and the new count, or (0,0) for an empty stack. Inactive positions need not be cleared. Complete the four blanks. (4 marks)\n\ndef push(st,n,v):\n    if n==3:\n        for j in range(2):\n            st[j]=______(i)______\n        n=______(ii)______\n    st[n]=v\n    return n+1\n\ndef pop(st,n):\n    if n==0:\n        return 0,0\n    n=______(iii)______\n    return ______(iv)______,n",
+     "totalMarks": 4
+    },
+    {
+     "label": "c",
+     "questionTextZh": "利用 (b) 的 push 及 pop，編寫完整子程式 apply(cur,U,nU,R,nR,op,v)，執行一項操作。op 為 \"SET\"、\"UNDO\" 或 \"REDO\"；v 是正整數，只在 SET 時使用，其他操作可忽略 v。U 和 R 的陣列內容直接修改；子程式傳回更新後的 cur、nU 及 nR。可用 Python、C++ 或 Pascal 作答；如使用其他語言，可用參照參數或等效方式交回三個值。 (5 分)",
+     "questionTextEn": "Using push and pop from (b), write the complete subprogram apply(cur,U,nU,R,nR,op,v) to perform one operation. op is \"SET\", \"UNDO\" or \"REDO\"; v is a positive integer used only for SET and ignored otherwise. Modify the arrays U and R in place; return the updated cur, nU and nR. You may answer in Python, C++ or Pascal; reference parameters or equivalent ways of returning the three values are acceptable. (5 marks)",
+     "totalMarks": 5
+    },
+    {
+     "label": "d",
+     "questionTextZh": "另一設計把 U 的有效元素儲存在普通先進先出隊列（只准在尾端加入及在首端移除），或設有首尾指標的雙向鏈表。仍須在加入滿的 U 時移除最舊元素，在 UNDO 時移除最新元素。比較兩種數據結構如何符合這兩種移除要求，並指出哪種較適合及原因。 (3 分)",
+     "questionTextEn": "An alternative stores the active elements of U in an ordinary FIFO queue (insertion at rear and removal at front only), or in a doubly linked list with head and tail pointers. It must still discard the oldest element when adding to a full U and remove the newest element on UNDO. Compare how the two structures meet both removal requirements, and identify the more suitable one with a reason. (3 marks)",
+     "totalMarks": 3
+    }
+   ],
+   "marks": 15,
+   "topicCode": "AP",
+   "codeLang": "python"
+  },
+  {
+   "questionNumber": 6,
+   "section": "C",
+   "categoryZh": "算法與程式編寫",
+   "categoryEn": "Algorithm and Programming",
+   "difficultyGrade": 4,
+   "figureSpecId": null,
+   "totalMarks": 15,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "一台模組裝配測試機以 0、1 或 2 表示每個測試位置的狀態。二維陣列 grid 有 h 行及 w 欄，下標由 0 開始。找出所有與指定 L 形模板相同的視窗。以 (r,c) 為視窗左上角，按以下固定次序比較四個位置：(r,c)、(r,c+1)、(r,c+2)、(r+1,c)。視窗須完全位於陣列內，即 r+1<h 及 c+2<w。模板 pat 是四個數值的陣列，下標由 0 開始，依上述次序排列。下表是一個 h=3、w=5 的 grid；首行為 r=0。現用模板 pat=[2,0,1,1]。\n\n表 1：GRID（測試位置數值）\nc0 | c1 | c2 | c3 | c4\n2 | 0 | 1 | 2 | 0\n1 | 2 | 0 | 1 | 2\n0 | 1 | 2 | 0 | 1\n直接搜尋法如下。每執行一次視窗數值與 pat[j] 的比較，便計作一次比較；不計循環條件。使用題首 grid 及 pat，寫出所有輸出座標（按輸出次序），第一行視窗 r=0 的比較次數，及所有視窗的比較總次數。 (3 分)\n\n設 r 由 0 至 h-2 執行\n  設 c 由 0 至 w-3 執行\n    good ← TRUE\n    j ← 0\n    當 j < 4 AND good 執行\n      比較視窗的第 j 個數值與 pat[j]（由 0 開始）\n      如果兩者不同則 good ← FALSE\n      j ← j+1\n    如果 good 則輸出 (r,c)",
+     "questionTextEn": "A modular assembly tester represents each test position state by 0, 1 or 2. The two-dimensional array grid has h rows and w columns, indexed from 0. Find all windows matching a specified L-shaped template. For top-left window coordinate (r,c), compare four positions in this fixed order: (r,c), (r,c+1), (r,c+2), (r+1,c). The window must lie entirely in the array, i.e. r+1<h and c+2<w. Template pat is a four-value array indexed from 0 in the specified order. The table is a grid with h=3 and w=5; its first row is r=0. Use pat=[2,0,1,1].\n\nTable 1: GRID (Test position values)\nc0 | c1 | c2 | c3 | c4\n2 | 0 | 1 | 2 | 0\n1 | 2 | 0 | 1 | 2\n0 | 1 | 2 | 0 | 1\nThe direct search is shown below. Count one comparison each time a window value is compared with pat[j]; do not count loop conditions. Using the given grid and pat, give all output coordinates in order, the number of comparisons for windows in row r=0, and the total comparisons for all windows. (3 marks)\n\nfor r from 0 to h-2 do\n  for c from 0 to w-3 do\n    good ← TRUE\n    j ← 0\n    while j < 4 AND good do\n      compare the j-th window value with pat[j]\n      if they differ then good ← FALSE\n      j ← j+1\n    if good then output (r,c)",
+     "totalMarks": 3
+    },
+    {
+     "label": "b",
+     "questionTextZh": "現把每個模板及視窗的四個數值編碼為 0 至 80 的整數。編碼必須可唯一還原四個數值，包括前端為 0 的情況。第二個位置的權重固定為 1，第四個位置的權重固定為 3，第一個位置的權重小於第三個位置的權重。寫出一個使用四個正整數位置權重的編碼公式，計算 pat 的編碼值，說明為何不同模板不會有相同編碼，並以整數除法或餘數寫出從任意編碼值 x 還原第二個數值（下標 1）的算式。 (4 分)",
+     "questionTextEn": "Encode the four values of each template and window as an integer from 0 to 80. The encoding must uniquely recover all four values, including leading zeros. The second position has weight 1, the fourth has weight 3, and the first has a smaller weight than the third. Give an encoding formula using four positive integer positional weights, calculate the code for pat, explain why distinct templates cannot share a code, and give an expression using integer division or remainder to recover the second value (index 1) from any code x. (4 marks)",
+     "totalMarks": 4
+    },
+    {
+     "label": "c",
+     "questionTextZh": "現提供 enc(a,b,c,d)=27*a+9*b+3*c+d。此子程式使用與 (b) 不同的權重配置。prepare(grid) 只執行一次，建立每個可用視窗的 (r,c,編碼值)；find 其後可為不同 pat 重用 keys，按原次序傳回所有配對座標。完成四個空位。當 grid 太小或空時，keys 應為空列表。 (4 分)\n\ndef prepare(grid):\n    h=len(grid)\n    w=len(grid[0]) if h else 0\n    keys=[]\n    for r in range(______(i)______):\n        for c in range(______(ii)______):\n            keys.append((r,c,enc(grid[r][c],grid[r][c+1],grid[r][c+2],______(iii)______)))\n    return keys\n\ndef find(keys,pat):\n    target=enc(pat[0],pat[1],pat[2],pat[3])\n    hits=[]\n    for r,c,value in keys:\n        if ______(iv)______:\n            hits.append((r,c))\n    return hits",
+     "questionTextEn": "Now use the supplied enc(a,b,c,d)=27*a+9*b+3*c+d, which uses a different weight arrangement from (b). prepare(grid) runs once, building (r,c,code) for each eligible window; find can subsequently reuse keys for different pat values and return all matching coordinates in original order. Complete the four blanks. If grid is too small or empty, keys must be an empty list. (4 marks)\n\ndef prepare(grid):\n    h=len(grid)\n    w=len(grid[0]) if h else 0\n    keys=[]\n    for r in range(______(i)______):\n        for c in range(______(ii)______):\n            keys.append((r,c,enc(grid[r][c],grid[r][c+1],grid[r][c+2],______(iii)______)))\n    return keys\n\ndef find(keys,pat):\n    target=enc(pat[0],pat[1],pat[2],pat[3])\n    hits=[]\n    for r,c,value in keys:\n        if ______(iv)______:\n            hits.append((r,c))\n    return hits",
+     "totalMarks": 4
+    },
+    {
+     "label": "d",
+     "questionTextZh": "對同一個 h=4、w=5 的 grid 進行 k 次不同或相同模板查詢（k 為正整數）。只計算以下工作單位：直接搜尋每次視窗數值與模板數值的比較為 1 單位；編碼法每個視窗的預先編碼為 4 單位，每次查詢的模板編碼為 4 單位，每次視窗編碼與模板編碼的比較為 1 單位。其他工作不計。考慮另一個全部元素為 2 的同尺寸 grid，全部查詢均採用 pat=[2,2,2,1]。寫出直接搜尋法的配對數目及每次查詢工作量、編碼法 k 次查詢的總工作量，並求編碼法嚴格較少工作量的最小 k。最後，若改為全部查詢 pat=[1,2,2,2]，哪個方法在任何正整數 k 下工作量較少？ (4 分)",
+     "questionTextEn": "Perform k queries (possibly repeated templates) on the same h=4, w=5 grid, where k is a positive integer. Count only the following work units: direct search costs 1 per window-value/template-value comparison; encoded search costs 4 per precomputed window, 4 to encode each query template, and 1 per window-code/template-code comparison. Ignore other work. Consider another grid of the same dimensions with every element 2; all queries use pat=[2,2,2,1]. Give the number of matches and direct-search work per query, the total encoded-search work for k queries, and the smallest k for which encoded search uses strictly less work. Finally, if all queries instead use pat=[1,2,2,2], which method uses less work for every positive integer k? (4 marks)",
+     "totalMarks": 4
+    }
+   ],
+   "marks": 15,
+   "topicCode": "AP"
+  }
+ ],
+ "subjectCode": "ict",
+ "paperNo": 2,
+ "sectionMarks": {
+  "A": 30,
+  "B": 30,
+  "C": 30
+ },
+ "chooseRule": {
+  "sections": 2
+ },
+ "answerRuleZh": "選答 A、B、C 其中兩部分，並須回答所選部分的全部試題。",
+ "answerRuleEn": "Attempt ALL questions in any TWO sections.",
+ "sectionNames": {
+  "A": [
+   "數據庫",
+   "Databases"
+  ],
+  "B": [
+   "網絡應用程式開發",
+   "Web Application Development"
+  ],
+  "C": [
+   "算法與程式編寫",
+   "Algorithm and Programming"
+  ]
+ },
+ "referenceList": [
+  {
+   "titleZh": "SQL 指令",
+   "titleEn": "SQL commands",
+   "items": [
+    {
+     "zh": "SELECT",
+     "en": "SELECT"
+    },
+    {
+     "zh": "FROM",
+     "en": "FROM"
+    },
+    {
+     "zh": "WHERE",
+     "en": "WHERE"
+    },
+    {
+     "zh": "ORDER BY",
+     "en": "ORDER BY"
+    },
+    {
+     "zh": "GROUP BY",
+     "en": "GROUP BY"
+    },
+    {
+     "zh": "HAVING",
+     "en": "HAVING"
+    },
+    {
+     "zh": "DISTINCT",
+     "en": "DISTINCT"
+    },
+    {
+     "zh": "COUNT",
+     "en": "COUNT"
+    },
+    {
+     "zh": "SUM",
+     "en": "SUM"
+    },
+    {
+     "zh": "AVG",
+     "en": "AVG"
+    },
+    {
+     "zh": "MAX",
+     "en": "MAX"
+    },
+    {
+     "zh": "MIN",
+     "en": "MIN"
+    },
+    {
+     "zh": "INSERT INTO",
+     "en": "INSERT INTO"
+    },
+    {
+     "zh": "UPDATE",
+     "en": "UPDATE"
+    },
+    {
+     "zh": "DELETE",
+     "en": "DELETE"
+    },
+    {
+     "zh": "JOIN",
+     "en": "JOIN"
+    },
+    {
+     "zh": "LEFT OUTER JOIN",
+     "en": "LEFT OUTER JOIN"
+    },
+    {
+     "zh": "ON",
+     "en": "ON"
+    },
+    {
+     "zh": "LIKE",
+     "en": "LIKE"
+    },
+    {
+     "zh": "IS NULL",
+     "en": "IS NULL"
+    },
+    {
+     "zh": "EXISTS",
+     "en": "EXISTS"
+    },
+    {
+     "zh": "AS",
+     "en": "AS"
+    }
+   ]
+  },
+  {
+   "titleZh": "試算表函數",
+   "titleEn": "Spreadsheet functions",
+   "items": [
+    {
+     "zh": "SUM",
+     "en": "SUM"
+    },
+    {
+     "zh": "AVERAGE",
+     "en": "AVERAGE"
+    },
+    {
+     "zh": "MIN",
+     "en": "MIN"
+    },
+    {
+     "zh": "MAX",
+     "en": "MAX"
+    },
+    {
+     "zh": "COUNT",
+     "en": "COUNT"
+    },
+    {
+     "zh": "COUNTA",
+     "en": "COUNTA"
+    },
+    {
+     "zh": "COUNTIF",
+     "en": "COUNTIF"
+    },
+    {
+     "zh": "SUMIF",
+     "en": "SUMIF"
+    },
+    {
+     "zh": "IF",
+     "en": "IF"
+    },
+    {
+     "zh": "VLOOKUP",
+     "en": "VLOOKUP"
+    },
+    {
+     "zh": "ROUND",
+     "en": "ROUND"
+    },
+    {
+     "zh": "AND",
+     "en": "AND"
+    },
+    {
+     "zh": "OR",
+     "en": "OR"
+    },
+    {
+     "zh": "NOT",
+     "en": "NOT"
+    }
+   ]
+  },
+  {
+   "titleZh": "實體關係圖符號",
+   "titleEn": "Entity-relationship diagram symbols",
+   "items": [
+    {
+     "zh": "Rectangle: entity",
+     "en": "Rectangle: entity"
+    },
+    {
+     "zh": "1: one",
+     "en": "1: one"
+    },
+    {
+     "zh": "N: many",
+     "en": "N: many"
+    },
+    {
+     "zh": "○: optional participation",
+     "en": "○: optional participation"
+    },
+    {
+     "zh": "Underlined attribute: primary key",
+     "en": "Underlined attribute: primary key"
+    }
+   ]
+  }
+ ]
+}

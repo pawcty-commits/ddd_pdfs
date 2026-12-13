@@ -1,0 +1,642 @@
+[
+ {
+  "questionNumber": 1,
+  "section": "A",
+  "category": "資訊處理\nInformation Processing",
+  "questionText": "一個礦石標籤的純文字檔以 UTF-8 儲存，沒有額外數據。每個英文字母或數字佔 1 位元組，每個所用的中文字佔 3 位元組。原檔只由一段連續的英文字母及一段連續的中文字組成，共有 43 個字符，大小為 87 位元組。現以一個中文字取代兩個相鄰的英文字母（可重複操作，但每次使用不同的英文字母）。檔案上限為 93 位元組。下列哪個操作次數可行，且剛好超出上限 1 位元組？\nA mineral label is stored as a UTF-8 plain text file without extra data. Each English letter or digit occupies 1 byte and each Chinese character used occupies 3 bytes. The original file consists only of a continuous block of English letters and a continuous block of Chinese characters, with 43 characters in total, and occupies 87 bytes. One Chinese character replaces two adjacent English letters per operation (operations may repeat using different English letters each time). The limit is 93 bytes. Which number of operations is feasible and exceeds the limit by exactly one byte?",
+  "imageUrl": "q1.png",
+  "options": {
+   "A": "5",
+   "B": "6",
+   "C": "7",
+   "D": "11"
+  },
+  "correctAnswer": "C",
+  "mcType": "calc",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 2,
+  "section": "A",
+  "category": "資訊處理\nInformation Processing",
+  "questionText": "船隻保養記錄只接受 2028 年 2 月 27 日至 3 月 2 日（包括首尾兩日）。舊日曆的 2 月只顯示 1 日至 28 日；文字方塊使用正確公曆及 YYYY-MM-DD 格式。兩者皆限制上述日期範圍。匯入時，系統把日曆所選日期加一天才儲存，而文字方塊的日期原樣儲存。儲存時不再驗證。\n(1) 兩種輸入方式都能產生儲存日期 2028-02-29，但不能都產生 2028-02-27。\n(2) 兩種方式能產生的儲存日期集合完全相同。\n(3) 修正日曆以顯示閏日後，所有儲存日期均在指定範圍內。\n下列哪項或哪些陳述是正確的？\nA ship maintenance log accepts dates from 27 February to 2 March 2028 inclusive. For February, the old calendar displays only days 1 to 28; the text box uses the correct Gregorian calendar and YYYY-MM-DD format. Both restrict dates to the stated interval. On import, one day is added to a calendar selection before storage, whereas text-box dates are stored unchanged. No further validation takes place.\n(1) Both methods can produce the stored date 2028-02-29, but not both can produce 2028-02-27.\n(2) The sets of stored dates are identical for both methods.\n(3) After correcting the calendar to display leap day, all stored dates fall within the specified interval.\nWhich of the following statements is/are correct?",
+  "imageUrl": "q2.png",
+  "options": {
+   "A": "只有 (2) 及 (3)\n(2) and (3) only",
+   "B": "只有 (1)\n(1) only",
+   "C": "只有 (2)\n(2) only",
+   "D": "只有 (1) 及 (3)\n(1) and (3) only"
+  },
+  "correctAnswer": "B",
+  "mcType": "statements",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 3,
+  "section": "A",
+  "category": "計算思維與程式編寫\nComputational Thinking and Programming",
+  "questionText": "洗衣房的子程式 adjust(L,k) 把 L[0] 加 k，再把 k 加 L[0] 的新值，最後傳回 k。L 按參照傳遞，k 按值傳遞，陣列索引由 0 開始。主程式 x=[8,6]、y=4，依次執行 y←adjust(x,y) 及 adjust(x,y)（忽略第二次傳回值）。\n(1) 第二次呼叫後 y 為 44。\n(2) 第二次呼叫後 x[0] 為 28。\n(3) 若每次傳入 L 的獨立副本，兩次呼叫的傳回值均不變。\n下列哪些陳述正確？\nA laundry subprogram adjust(L,k) adds k to L[0], then adds the new L[0] to k and returns k. L is passed by reference, k by value, and indexing starts at 0. The main program has x=[8,6], y=4 and executes y←adjust(x,y), then adjust(x,y) (ignoring the second return value).\n(1) After the second call, y is 44.\n(2) After the second call, x[0] is 28.\n(3) If an independent copy of L is passed each time, both return values are unchanged.\nWhich of the following statements is/are correct?",
+  "imageUrl": "q3.png",
+  "options": {
+   "A": "只有 (3)\n(3) only",
+   "B": "只有 (1) 及 (2)\n(1) and (2) only",
+   "C": "只有 (1) 及 (3)\n(1) and (3) only",
+   "D": "只有 (2)\n(2) only"
+  },
+  "correctAnswer": "D",
+  "mcType": "statements",
+  "topicCode": "CT"
+ },
+ {
+  "questionNumber": 4,
+  "section": "A",
+  "category": "資訊及通訊科技對社會的影響\nSocial Implications of ICT",
+  "questionText": "消防訓練器有 P、Q 兩個模組。P 的眼鏡讓學員直接看見房間；若停用位置感應器，火焰仍顯示但轉身時不再對準牆角。Q 在相同輸入下，安裝以過往訓練結果調整所得的新模型後，風險評分改變。隔絕外部網絡後兩者均正常。若要修正 P 的問題而不改變 Q 的評分，以及把 Q 移至沒有眼鏡的終端，應保留哪兩種核心技術？\nA firefighting trainer has modules P and Q. P’s glasses allow direct sight of the room; disabling position sensors leaves flames visible but no longer aligned with wall corners as the trainee turns. For identical inputs, Q changes risk scores after installing a new model fitted to past training outcomes. Both work without external networking. To repair P without changing Q’s scoring, and move Q to a terminal without glasses, which core technologies should be retained?",
+  "imageUrl": "q4.png",
+  "options": {
+   "A": "P：擴增實境；Q：人工智能\nP: augmented reality; Q: artificial intelligence",
+   "B": "P：虛擬實境；Q：人工智能\nP: virtual reality; Q: artificial intelligence",
+   "C": "P：擴增實境；Q：物聯網\nP: augmented reality; Q: Internet of Things",
+   "D": "P：物聯網；Q：虛擬實境\nP: Internet of Things; Q: virtual reality"
+  },
+  "correctAnswer": "A",
+  "mcType": "single",
+  "topicCode": "SI"
+ },
+ {
+  "questionNumber": 5,
+  "section": "A",
+  "category": "計算思維與程式編寫\nComputational Thinking and Programming",
+  "questionText": "下列程序為蠟燭模具分配原料。整數 n 的初值為 19。程序結束時輸出甚麼？\n\nc ← 0\nneed ← 4\n當 n ≥ need 執行\n  n ← n − need\n  c ← c + 1\n  如果 c 除以 2 的餘數 = 1 則\n    need ← 4 + (c + 1) / 2\n  否則 need ← 4\n輸出 c, n\nThe following procedure allocates material to candle moulds. Integer n is initially 19. What is output when it ends?\n\nc ← 0\nneed ← 4\nwhile n ≥ need do\n  n ← n − need\n  c ← c + 1\n  if remainder of c divided by 2 = 1 then\n    need ← 4 + (c + 1) / 2\n  else need ← 4\noutput c, n",
+  "imageUrl": "q5.png",
+  "options": {
+   "A": "3, 1",
+   "B": "3, 5",
+   "C": "4, 1",
+   "D": "4, 0"
+  },
+  "correctAnswer": "D",
+  "mcType": "trace",
+  "topicCode": "CT"
+ },
+ {
+  "questionNumber": 6,
+  "section": "A",
+  "category": "資訊處理\nInformation Processing",
+  "questionText": "寶石化驗所把紙本證書掃描為 PDF。甲、乙證書屬同一批，條碼相同；證書編號分別為 G17、G18。依次嘗試存檔甲的第 2 版、乙的第 2 版及甲的第 3 版。檔案名稱相同便取代舊檔。批次條碼可能在更正時更換，但證書編號不變。\n(1) 若以批次條碼及版本命名，即使更正時更換甲的條碼，兩份第 2 版仍能保留。\n(2) 若以證書編號命名，存入甲的第 3 版後可從 PDF 格式本身取回第 2 版。\n(3) 以證書編號及版本命名可保留三份檔案；條碼變更不妨礙按證書編號尋找其版本。\n下列哪項或哪些陳述是正確的？\nA gem laboratory scans paper certificates into PDF. Certificates P and Q are in the same batch with the same barcode; their certificate numbers are G17 and G18. Archiving is attempted in order: version 2 of P, version 2 of Q, then version 3 of P. Identical filenames replace old files. A batch barcode may change on correction, but the certificate number does not.\n(1) With batch barcode and version as filenames, both version-2 files survive even if P’s barcode changes on correction.\n(2) With certificate number as filename, PDF format itself allows recovery of version 2 after archiving version 3 of P.\n(3) Naming by certificate number and version retains all three files; a barcode change does not prevent finding versions by certificate number.\nWhich of the following statements is/are correct?",
+  "imageUrl": "q6.png",
+  "options": {
+   "A": "只有 (1)\n(1) only",
+   "B": "只有 (1) 及 (2)\n(1) and (2) only",
+   "C": "只有 (3)\n(3) only",
+   "D": "只有 (2) 及 (3)\n(2) and (3) only"
+  },
+  "correctAnswer": "C",
+  "mcType": "statements",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 7,
+  "section": "A",
+  "category": "資訊處理\nInformation Processing",
+  "questionText": "社員系統更改密碼時，規則要求 8 至 12 個字符（包括首尾），並含至少一個數字；第二次輸入應與第一次相同。測試記錄如下：P 兩次都是 abcdefg8；Q 首次 abcdefg8、第二次 abcdefg9；R 兩次都是 abcdefgh；S 兩次都是 abcdef7。系統接納 P 及 Q，拒絕 R 及 S。假定系統只可能漏做上述檢查，已執行的檢查均正確且適用於兩次輸入。哪項最能解釋記錄？\nA membership system requires a new password of 8 to 12 characters inclusive and at least one digit; the second entry should match the first. Test records: P both abcdefg8; Q first abcdefg8, second abcdefg9; R both abcdefgh; S both abcdef7. The system accepts P and Q but rejects R and S. Assume the system can only omit checks from those listed; checks it performs are correct and apply to both entries. Which best explains the records?",
+  "imageUrl": "q7.png",
+  "options": {
+   "A": "有長度及數字驗證，欠缺雙重輸入核實。\nLength and digit validation work; matching verification is ineffective.",
+   "B": "有長度及兩次輸入核實，欠缺數字驗證。\nLength and matching verification work; digit validation is ineffective.",
+   "C": "有數字及兩次輸入核實，欠缺長度驗證。\nDigit and matching verification work; length validation is ineffective.",
+   "D": "有兩次輸入核實，欠缺長度及數字驗證。\nMatching verification works; length and digit validation are ineffective."
+  },
+  "correctAnswer": "A",
+  "mcType": "single",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 8,
+  "section": "A",
+  "category": "資訊處理\nInformation Processing",
+  "questionText": "水缸控制器把電壓轉為數碼值。P 在時刻 0、2、4 秒讀取並記錄最接近的整數；Q 在 0、1、2、3、4 秒讀取並記錄最接近的 0.5 的倍數；遇正中值皆向上取。兩次可能的電壓序列如下，數值按秒排列：甲 [2.2, 2.7, 2.75, 3.1, 3.24]；乙 [2.24, 2.7, 3.24, 3.1, 3.25]。\n(1) P 可僅憑所記錄的序列分辨甲、乙。\n(2) Q 可分辨甲、乙，但若只保留其在 0、2 秒的數碼值，便不能憑兩值分辨甲、乙。\n(3) 若只增加 P 的讀取時刻至每秒一次而不改變量化，必能分辨甲、乙。\n下列哪項或哪些陳述是正確的？\nA water-tank controller converts voltage to digital values. P reads at 0, 2 and 4 seconds and records the nearest integer; Q reads at 0, 1, 2, 3 and 4 seconds and records the nearest multiple of 0.5. Ties round upwards. Two possible voltage sequences, in second order, are X [2.2, 2.7, 2.75, 3.1, 3.24] and Y [2.24, 2.7, 3.24, 3.1, 3.25].\n(1) P can distinguish X from Y using only its recorded sequence.\n(2) Q can distinguish X from Y, but cannot distinguish them if only its digital values at 0 and 2 seconds are retained.\n(3) Increasing P’s reading instants to once per second without changing quantisation necessarily distinguishes X from Y.\nWhich of the following statements is/are correct?",
+  "imageUrl": "q8.png",
+  "options": {
+   "A": "只有 (2) 及 (3)\n(2) and (3) only",
+   "B": "只有 (1)\n(1) only",
+   "C": "只有 (2)\n(2) only",
+   "D": "只有 (1) 及 (3)\n(1) and (3) only"
+  },
+  "correctAnswer": "C",
+  "mcType": "statements",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 9,
+  "section": "A",
+  "category": "資訊處理\nInformation Processing",
+  "questionText": "一塊 5 行 7 欄的黑白點陣標誌必須左右對稱（每行第 j 欄與第 8−j 欄同色）。首行最左及最右像素固定為黑色；第 3 行中央像素固定為白色。其餘像素可自由設定。共有多少款不同標誌？\nA 5-row by 7-column black-and-white sign must be horizontally symmetric (column j and column 8−j in each row have the same colour). The first row’s leftmost and rightmost pixels are fixed black; the central pixel in row 3 is fixed white. All other pixels may be set freely. How many different signs are possible?",
+  "imageUrl": "q9.png",
+  "options": {
+   "A": "2^16",
+   "B": "2^17",
+   "C": "2^18",
+   "D": "2^32"
+  },
+  "correctAnswer": "C",
+  "mcType": "calc",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 10,
+  "section": "A",
+  "category": "資訊處理\nInformation Processing",
+  "questionText": "香料測試數據庫每個樣本有唯一編號及一項結論，每次測試另有一筆記錄。待覆核樣本可修改結論；完成樣本只供閱覽。沒有測試的樣本亦須顯示。新測試加入後，重開界面應顯示正確測試次數而不用人手更新。哪項設計最合適？\nA spice-testing database has a unique number and one conclusion per specimen, with a separate record for each test. Pending specimens permit conclusion changes; completed ones are read-only. Specimens with no tests must also appear. After adding a test, reopening the interface should show the correct test count without manual updating. Which design is most appropriate?",
+  "imageUrl": "q10.png",
+  "options": {
+   "A": "每次測試一個表格記錄，待覆核才可編輯結論；統計測試欄位。\nOne form record per test, edit pending conclusions; count test fields.",
+   "B": "每個樣本一個表格記錄，按狀態編輯結論；計算相關測試次數。\nOne form record per specimen, edit by status; count related tests.",
+   "C": "每個樣本一個報告記錄，按狀態編輯結論；保存上次測試次數。\nOne report record per specimen, edit by status; retain the previous count.",
+   "D": "每個有測試的樣本一個表格記錄，按狀態編輯結論；計算測試次數。\nOne form record per tested specimen, edit by status; count tests."
+  },
+  "correctAnswer": "B",
+  "mcType": "single",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 11,
+  "section": "A",
+  "category": "資訊處理\nInformation Processing",
+  "questionText": "木材測試室有已完成批次的長度表，另以公式 L=raw×(1−r) 估算新木材乾燥後長度。r 為預計收縮率。主管保留已完成批次原始記錄。\n(1) 在樞紐分析表把已完成批次按種類重新分組，屬假設分析。\n(2) 把已量得的乾燥長度直接改為預計長度，再計算歷史平均值，便是以原有模型進行目標搜尋。\n(3) 固定 raw 及指定 L，求 r；再以另一個 r 重算 L，兩項均屬假設分析。\n下列哪些陳述正確？\nA timber laboratory has a table of completed batch lengths and a separate formula L=raw×(1−r) predicting dried length for new timber. r is the assumed shrinkage rate. The supervisor preserves original records for completed batches.\n(1) Regrouping completed batches by type in a pivot table is what-if analysis.\n(2) Overwriting measured dried lengths with predicted lengths before recalculating historical means performs Goal Seek on the original model.\n(3) Fixing raw and specifying L to find r, then recalculating L with another r, are both what-if analyses.\nWhich of the following statements is/are correct?",
+  "imageUrl": "q11.png",
+  "options": {
+   "A": "只有 (1) 及 (3)\n(1) and (3) only",
+   "B": "只有 (2)\n(2) only",
+   "C": "只有 (3)\n(3) only",
+   "D": "只有 (1) 及 (2)\n(1) and (2) only"
+  },
+  "correctAnswer": "C",
+  "mcType": "statements",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 12,
+  "section": "A",
+  "category": "資訊處理\nInformation Processing",
+  "questionText": "三個 8 位元二進制補碼加法器分別儲存 01011010、10101001、11001011。三者同時各自加上同一個 8 位元二進制補碼數 k。哪個 k 會使剛好一個加法器出現上溢錯誤，而且出錯的是原值最小的加法器？\nThree 8-bit two’s complement adders contain 01011010, 10101001 and 11001011 respectively. Each independently adds the same 8-bit two’s complement number k. Which k produces an overflow in exactly one adder, specifically the one holding the smallest original value?",
+  "imageUrl": "q12.png",
+  "options": {
+   "A": "10101110",
+   "B": "11010110",
+   "C": "11010111",
+   "D": "00101100"
+  },
+  "correctAnswer": "B",
+  "mcType": "calc",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 13,
+  "section": "A",
+  "category": "資訊處理\nInformation Processing",
+  "questionText": "一間傘具工場記錄各組測試的件數及平均抗風時間。主管要比較甲、乙兩款全部受測傘具的平均抗風時間，圖表每款只可有一個數值。哪個設計適合？\n\n表 1：T13（測試結果（款式、組別、件數、平均秒數））\n | A | B | C | D\n1 | Type | Group | Count | Mean (s)\n2 | A | K | 9 | 12\n3 | A | L | 3 | 24\n4 | B | M | 6 | 16\n5 | B | N | 6 | 24\nAn umbrella workshop records the number tested and mean wind-resistance duration for each group. The manager wants to compare the mean duration across all tested umbrellas of each of types A and B, using one value per type. Which design is suitable?\n\nTable 1: T13 (Test results (type, group, count, mean seconds))\n | A | B | C | D\n1 | Type | Group | Count | Mean (s)\n2 | A | K | 9 | 12\n3 | A | L | 3 | 24\n4 | B | M | 6 | 16\n5 | B | N | 6 | 24",
+  "imageUrl": "q13.png",
+  "options": {
+   "A": "圓形圖：甲 18 秒、乙 20 秒。\nPie chart: A 18 s, B 20 s.",
+   "B": "棒形圖：甲 18 秒、乙 20 秒。\nBar chart: A 18 s, B 20 s.",
+   "C": "折線圖：甲 15 秒、乙 20 秒。\nLine graph: A 15 s, B 20 s.",
+   "D": "棒形圖：甲 15 秒、乙 20 秒。\nBar chart: A 15 s, B 20 s."
+  },
+  "correctAnswer": "D",
+  "mcType": "single",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 14,
+  "section": "A",
+  "category": "資訊處理\nInformation Processing",
+  "questionText": "金屬零件標記器用兩個十六進制數位表示無符號整數。由 3D 至 B6（包括首尾）保留作校準；由 A4 至 D1（包括首尾）保留作維修。兩類保留代號均不可用於零件。其餘代號中，最右數位為 0 的亦不可使用。可供零件使用的代號共有多少個？\nA metal component marker uses two hexadecimal digits to represent an unsigned integer. Codes 3D to B6 inclusive are reserved for calibration, and A4 to D1 inclusive are reserved for maintenance. Neither set may be used for components. Among the remaining codes, those ending in digit 0 are also unavailable. How many codes can be used for components?",
+  "imageUrl": "q14.png",
+  "options": {
+   "A": "88",
+   "B": "91",
+   "C": "100",
+   "D": "101"
+  },
+  "correctAnswer": "D",
+  "mcType": "single",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 15,
+  "section": "A",
+  "category": "電腦系統基礎\nComputer Systems Fundamentals",
+  "questionText": "香水工房的電腦有 P、Q、R 三個程式。P 把配方轉為打印內容；Q 把新版本 P 的源碼轉為可執行檔；R 提供儲存裝置的檔案結構修復。原本有 P 的舊可執行檔。測試甲移除 Q，仍可用舊 P；測試乙移除 R，仍可轉換及執行新 P，但無法修復損壞的檔案結構；測試丙只更換打印機，舊 P 可產生相同輸出檔，但不能打印。\n(1) 甲證明 Q 屬應用軟件，因為舊 P 不需要它便可執行。\n(2) 乙的結果與 Q 為編譯程式、R 為公用程式的分類相符；丙不足以證明 P 是驅動程式。\n(3) 若重新安裝 R 而不安裝 Q，甲必能把修改後的 P 源碼轉為可執行檔。\n下列哪項或哪些陳述是正確的？\nA perfumery computer has programs P, Q and R. P converts recipes into print content; Q converts new P source into executable files; R repairs storage file structures. An old executable of P exists. Test X removes Q and can still use old P. Test Y removes R and can still translate and execute new P but cannot repair damaged file structures. Test Z changes only the printer; old P produces the same output file but cannot print.\n(1) X establishes that Q is application software because old P runs without it.\n(2) Y is consistent with Q being a compiler and R a utility; Z does not establish that P is a driver.\n(3) Reinstalling R without Q in X necessarily enables translation of modified P source.\nWhich of the following statements is/are correct?",
+  "imageUrl": "q15.png",
+  "options": {
+   "A": "只有 (2)\n(2) only",
+   "B": "只有 (3)\n(3) only",
+   "C": "只有 (1) 及 (2)\n(1) and (2) only",
+   "D": "只有 (1) 及 (3)\n(1) and (3) only"
+  },
+  "correctAnswer": "A",
+  "mcType": "statements",
+  "topicCode": "CS"
+ },
+ {
+  "questionNumber": 16,
+  "section": "A",
+  "category": "電腦系統基礎\nComputer Systems Fundamentals",
+  "questionText": "處理器的普通指令依次在提取、解碼及執行階段完成。中斷在當前指令完成後才獲處理；若當前指令為跳轉，應在中斷處理完畢後從跳轉目的地繼續。指令位址 46 的跳轉指令目的地為 73，下一個順序位址為 47。中斷在此指令解碼時到達。哪項記錄與正確運作相符？\nA processor completes ordinary instructions through fetch, decode and execute. Interrupts are handled after the current instruction finishes; if it is a jump, execution must resume at the jump destination after the handler. The jump at address 46 targets 73 and its sequential successor is 47. An interrupt arrives during decoding. Which log is consistent with correct operation?",
+  "imageUrl": "q16.png",
+  "options": {
+   "A": "保存 47 → 執行跳轉 → 執行中斷 → 提取 47\nSave 47 → execute jump → handle interrupt → fetch 47",
+   "B": "保存 73 → 執行中斷 → 執行跳轉 → 提取 73\nSave 73 → handle interrupt → execute jump → fetch 73",
+   "C": "執行跳轉 → 保存 73 → 執行中斷 → 提取 73\nExecute jump → save 73 → handle interrupt → fetch 73",
+   "D": "執行跳轉 → 保存 47 → 執行中斷 → 提取 47\nExecute jump → save 47 → handle interrupt → fetch 47"
+  },
+  "correctAnswer": "C",
+  "mcType": "single",
+  "topicCode": "CS"
+ },
+ {
+  "questionNumber": 17,
+  "section": "A",
+  "category": "電腦系統基礎\nComputer Systems Fundamentals",
+  "questionText": "錢幣鑑證電腦順序讀取並處理兩個檔案；檔案之間可重疊，即讀取第二個檔案可與處理第一個檔案同時進行。每個檔案讀取需 18 秒，處理需 12 秒。兩個讀取不能重疊，兩個處理亦不能重疊。P 把讀取時間減半，Q 把處理時間減至原本三分之一。RAM 足夠；其他時間忽略。\n(1) 只用 P 時完成兩檔所需時間比只用 Q 少 7 秒。\n(2) 同時使用 P 及 Q 時完成兩檔只需 17 秒。\n(3) 只用 Q 時第二個檔案的處理可在第一個檔案的讀取完成時開始。\n下列哪項或哪些陳述是正確的？\nA coin authentication computer reads and processes two files in order. Reading the second file can overlap processing the first. Each file takes 18 seconds to read and 12 seconds to process. Two reads cannot overlap, nor can two processing jobs. P halves read time; Q reduces processing time to one third. RAM is sufficient; ignore other times.\n(1) Using P alone completes both files 7 seconds sooner than using Q alone.\n(2) Using P and Q together completes both files in only 17 seconds.\n(3) With Q alone, processing the second file can start when the first read finishes.\nWhich of the following statements is/are correct?",
+  "imageUrl": "q17.png",
+  "options": {
+   "A": "只有 (1)\n(1) only",
+   "B": "只有 (2) 及 (3)\n(2) and (3) only",
+   "C": "只有 (3)\n(3) only",
+   "D": "只有 (1) 及 (2)\n(1) and (2) only"
+  },
+  "correctAnswer": "A",
+  "mcType": "statements",
+  "topicCode": "CS"
+ },
+ {
+  "questionNumber": 18,
+  "section": "A",
+  "category": "電腦系統基礎\nComputer Systems Fundamentals",
+  "questionText": "一個教學 CPU 在位址 61 的指令把 R2 及 R3 相加，結果寫入 R2，下一條指令在位址 62。技術員記錄三個 CPU 內的儲存位置 X、Y、Z（順序未必相同）：提取完成時 X=62、Y=ADD、Z=14；執行完成時 X=62、Y=ADD、Z=23。下一條指令提取完成時 X=63、Y=SUB、Z=23。主記憶體及快取內容一直不變。哪個配對符合三次記錄？\nAn instructional CPU executes an instruction at address 61 that adds R2 and R3 and writes the result to R2; the next instruction is at address 62. A technician records three internal CPU storage locations X, Y and Z, in unknown order. After fetch: X=62, Y=ADD, Z=14; after execution: X=62, Y=ADD, Z=23; after the next fetch: X=63, Y=SUB, Z=23. Main memory and cache remain unchanged. Which mapping fits all three observations?",
+  "imageUrl": "q18.png",
+  "options": {
+   "A": "X：指令寄存器；Y：程式計數器；Z：通用寄存器\nX: instruction register; Y: program counter; Z: general-purpose register",
+   "B": "X：通用寄存器；Y：指令寄存器；Z：程式計數器\nX: general-purpose register; Y: instruction register; Z: program counter",
+   "C": "X：程式計數器；Y：通用寄存器；Z：指令寄存器\nX: program counter; Y: general-purpose register; Z: instruction register",
+   "D": "X：程式計數器；Y：指令寄存器；Z：通用寄存器\nX: program counter; Y: instruction register; Z: general-purpose register"
+  },
+  "correctAnswer": "D",
+  "mcType": "single",
+  "topicCode": "CS"
+ },
+ {
+  "questionNumber": 19,
+  "section": "A",
+  "category": "電腦系統基礎\nComputer Systems Fundamentals",
+  "questionText": "郵票鑑證中心用操作系統監察程序 P、Q。兩次測試的觀察期均為 20 秒，程序及輸入相同。下表數值為期間的平均 CPU 使用率及磁碟讀取量。甲：P 20%、80 MB；Q 70%、0 MB。乙（只更換較快磁碟）：P 40%、80 MB；Q 70%、0 MB。兩次均未記錄完成時間或程序等候原因。\n(1) 乙的 P 使用率是甲的兩倍，故完成整項工作所需時間必為一半。\n(2) 兩次 Q 的磁碟讀取量均為零，可據此確定 Q 沒有讀取 RAM。\n(3) P 在乙的累計 CPU 使用時間高於甲，但不能由此確定其整項工作何時完成。\n下列哪項或哪些陳述是正確的？\nA stamp authentication centre monitors processes P and Q using its operating system. Both observations last 20 seconds, with identical programs and inputs. The values are mean CPU utilisation and disk bytes read during each observation. X: P 20%, 80 MB; Q 70%, 0 MB. Y (only the disk is replaced by a faster one): P 40%, 80 MB; Q 70%, 0 MB. Neither records completion times or reasons for waiting.\n(1) P’s utilisation doubles in Y, so its whole job necessarily takes half as long.\n(2) Q has zero disk reads in both tests, establishing that Q reads no RAM.\n(3) P has greater accumulated CPU usage in Y than X, but its whole-job completion time cannot be established from this.\nWhich of the following statements is/are correct?",
+  "imageUrl": "q19.png",
+  "options": {
+   "A": "只有 (1) 及 (2)\n(1) and (2) only",
+   "B": "只有 (1) 及 (3)\n(1) and (3) only",
+   "C": "只有 (3)\n(3) only",
+   "D": "只有 (2)\n(2) only"
+  },
+  "correctAnswer": "C",
+  "mcType": "statements",
+  "topicCode": "CS"
+ },
+ {
+  "questionNumber": 20,
+  "section": "A",
+  "category": "互聯網及其應用\nInternet and its Applications",
+  "questionText": "某市排水部門授權承辦商透過網站 P 接收市民個案，部門仍決定是否批准。網站 Q 原由部門運作，只公布防洪通告，現由承辦商代為寄存但內容仍由部門發布。網站 R 由承辦商自行出售分析，沒有獲授權接收個案。P 的傳送功能故障，市民可在 P 儲存草稿，但部門收不到；Q、R 正常。\n(1) P 有草稿儲存功能，故在故障期間仍完成電子提交。\n(2) Q 仍提供部門的電子資訊服務，寄存者的改變不會使 R 成為部門的電子申請服務。\n(3) P 恢復後，因由承辦商運作，所以不屬部門的電子服務。\n下列哪項或哪些陳述是正確的？\nA city drainage department authorises a contractor to receive public cases through website P; the department still decides approval. Q was operated by the department and only publishes flood notices; the contractor now hosts it but the department still issues the content. R sells the contractor’s own analyses and is not authorised to receive cases. P’s transmission fails: residents can save drafts on P but the department receives nothing. Q and R work normally.\n(1) P saves drafts, so electronic submission is completed during the failure.\n(2) Q still provides the department’s electronic information service; the hosting change does not make R the department’s electronic application service.\n(3) After P recovers, it is not a departmental electronic service because a contractor operates it.\nWhich of the following statements is/are correct?",
+  "imageUrl": "q20.png",
+  "options": {
+   "A": "只有 (2) 及 (3)\n(2) and (3) only",
+   "B": "只有 (2)\n(2) only",
+   "C": "只有 (1)\n(1) only",
+   "D": "只有 (1) 及 (3)\n(1) and (3) only"
+  },
+  "correctAnswer": "B",
+  "mcType": "statements",
+  "topicCode": "IN"
+ },
+ {
+  "questionNumber": 21,
+  "section": "A",
+  "category": "電腦系統基礎\nComputer Systems Fundamentals",
+  "questionText": "拍賣記錄處測試三個鍵盤 P、Q、R。P 有電池及插在電腦的接收器；Q 只有一條連接電腦的電纜；R 有電池。甲：在鍵盤與電腦間加不透光但不阻隔無線射頻的板，只有 R 失效。乙：移除板並拔去 P 的接收器，只有 P 失效。丙：重新插入接收器及移除 P 的電池，接收器燈仍亮，但 P 失效。\n(1) 甲、乙證明 P 不需接收器即可傳送按鍵。\n(2) 丙證明 P 的鍵盤可透過接收器取得運作所需電力。\n(3) 若以不透光板隔開並保留電腦兩個連接埠，P 仍須裝電池，Q 須有電纜通道；R 較可能依靠光學傳送。\n下列哪項或哪些陳述是正確的？\nAn auction recording desk tests keyboards P, Q and R. P has a battery and a receiver plugged into the computer; Q has only a cable to the computer; R has a battery. X: placing an opaque panel that does not block radio between keyboards and computer stops only R. Y: removing the panel and unplugging P’s receiver stops only P. Z: reconnecting the receiver and removing P’s battery leaves the receiver lit but stops P.\n(1) X and Y establish that P sends keystrokes without a receiver.\n(2) Z establishes that P’s keyboard can obtain operating power through its receiver.\n(3) With an opaque panel and two computer ports retained, P still needs its battery, Q needs a cable path, and R is more likely to use optical transmission.\nWhich of the following statements is/are correct?",
+  "imageUrl": "q21.png",
+  "options": {
+   "A": "只有 (3)\n(3) only",
+   "B": "只有 (2)\n(2) only",
+   "C": "只有 (1) 及 (2)\n(1) and (2) only",
+   "D": "只有 (1) 及 (3)\n(1) and (3) only"
+  },
+  "correctAnswer": "A",
+  "mcType": "statements",
+  "topicCode": "CS"
+ },
+ {
+  "questionNumber": 22,
+  "section": "A",
+  "category": "電腦系統基礎\nComputer Systems Fundamentals",
+  "questionText": "冷凍貨櫃系統有 P：警報須在超標後 0.4 秒內發出；Q：檢查員每次輸入編號後等候畫面回應；R：每累積 30 筆讀數才一次過計算平均值。一次測試中 P 在 0.5 秒發警報、Q 在 0.2 秒回應、R 在收到第 30 筆後立即完成。\n(1) P 的實時要求在此測試未達到，但不因此改為成批工作處理。\n(2) R 的啟動時刻取決於筆數而非固定鐘點，仍屬成批工作處理。\n(3) 由 Q 的一次回應時間較短，可推斷 Q 能保證每次符合 P 的時限。\n下列哪些陳述正確？\nA refrigerated-container system has P: alarm required within 0.4 seconds of excess temperature; Q: an inspector waits for a screen response after each identifier entry; R: an average is computed together only after 30 readings accumulate. In one test P alarms after 0.5 seconds, Q responds in 0.2 seconds, and R completes immediately after the 30th reading.\n(1) P misses its real-time requirement in this test but does not thereby become batch processing.\n(2) R starts by record count rather than clock time but is still batch processing.\n(3) Q’s shorter response on one occasion establishes that Q can guarantee P’s deadline every time.\nWhich of the following statements is/are correct?",
+  "imageUrl": "q22.png",
+  "options": {
+   "A": "只有 (3)\n(3) only",
+   "B": "只有 (2) 及 (3)\n(2) and (3) only",
+   "C": "只有 (1) 及 (2)\n(1) and (2) only",
+   "D": "只有 (1)\n(1) only"
+  },
+  "correctAnswer": "C",
+  "mcType": "statements",
+  "topicCode": "CS"
+ },
+ {
+  "questionNumber": 23,
+  "section": "A",
+  "category": "互聯網及其應用\nInternet and its Applications",
+  "questionText": "珠寶工作室的交換器有四個埠。最初記錄 J→1、K→2、L→3；埠 4 沒有已知位址。其後 K 改接埠 4，埠 2 仍連接另一部裝置。交換器收到來自埠 4、來源位址 K、目的地 L 的訊框，然後收到來自埠 1、來源 J、目的地 K 的訊框。假設交換器按每個收到的來源位址更新記錄。兩個訊框分別轉送至哪些埠？\nA jewellery workshop switch has four ports. Initially it records J→1, K→2, L→3; port 4 has no known address. K is then moved to port 4 while port 2 remains connected to another device. The switch receives a frame on port 4 from K to L, then a frame on port 1 from J to K. Assume it updates its records using each received source address. To which ports are the two frames forwarded respectively?",
+  "imageUrl": "q23.png",
+  "options": {
+   "A": "3；2\n3; 2",
+   "B": "3；4\n3; 4",
+   "C": "4；2\n4; 2",
+   "D": "2；4\n2; 4"
+  },
+  "correctAnswer": "B",
+  "mcType": "single",
+  "topicCode": "IN"
+ },
+ {
+  "questionNumber": 24,
+  "section": "A",
+  "category": "互聯網及其應用\nInternet and its Applications",
+  "questionText": "鐘樓巡查室需在兩房間上載一個 36 MB 檔案。可先在房間甲使用有線連接，或使用無線連接在移動期間持續傳送。兩種連接均已認證及加密；切換至無線不需額外時間，傳送可暫停及續傳，1 MB=8 Mb。有線速率 48 Mbps，接駁需 3 秒；無線速率在甲為 24 Mbps、走廊為 8 Mbps、乙為 32 Mbps。巡查員須在 5 秒後離開甲，走廊需 3 秒，不可帶電纜。哪項策略最早完成上載？\nA clock-tower inspection desk must upload a 36 MB file across two rooms. A wired connection may be used in room A, or wireless may transmit while moving. Both are authenticated and encrypted; switching to wireless takes no additional time, transfers can pause and resume, and 1 MB=8 Mb. Wired speed is 48 Mbps with 3 seconds of setup; wireless speed is 24 Mbps in A, 8 Mbps in the corridor and 32 Mbps in B. The inspector must leave A after 5 seconds, takes 3 seconds in the corridor, and cannot carry a cable. Which strategy finishes uploading earliest?",
+  "imageUrl": "q24.png",
+  "options": {
+   "A": "甲先有線，離開時暫停，抵乙才以無線續傳。\nUse wired in A, pause on leaving, resume wirelessly in B.",
+   "B": "甲先有線，離開時改用無線並持續傳送。\nUse wired in A, switch to wireless on leaving and continue.",
+   "C": "甲先以無線傳送，走廊暫停，抵乙續傳。\nUse wireless in A, pause in the corridor, resume in B.",
+   "D": "從甲起一直以無線傳送至完成。\nUse wireless continuously from A until completion."
+  },
+  "correctAnswer": "D",
+  "mcType": "single",
+  "topicCode": "IN"
+ },
+ {
+  "questionNumber": 25,
+  "section": "A",
+  "category": "電腦系統基礎\nComputer Systems Fundamentals",
+  "questionText": "皮革工場打印一批 144 張耐日曬標籤，限時 9 分鐘。甲打印機預備 1 分鐘，每分鐘打印 18 張；乙預備 3 分鐘，每分鐘打印 24 張。上述速度均為符合細字清晰要求的模式。測試證實甲的墨料符合耐光要求；乙的耐光測試尚未完成。\n(1) 甲剛好符合時間上限，且已證實符合耐光要求。\n(2) 乙打印速度較高，因此已證實可滿足全部要求。\n(3) 乙亦剛好符合時間上限，但現有數據不足以確定可選用乙。\n下列哪些陳述正確？\nA leather workshop must print 144 sunlight-resistant labels within 9 minutes. Printer P takes 1 minute to prepare and prints 18 labels per minute; Q takes 3 minutes to prepare and prints 24 per minute. Both rates are in modes meeting the small-text clarity requirement. Tests confirm P’s ink meets the light-resistance requirement; Q’s light-resistance test is incomplete.\n(1) P exactly meets the time limit and is confirmed to meet light resistance.\n(2) Q’s higher printing rate proves it meets all requirements.\n(3) Q also exactly meets the time limit, but the available data are insufficient to approve it.\nWhich of the following statements is/are correct?",
+  "imageUrl": "q25.png",
+  "options": {
+   "A": "只有 (1) 及 (3)\n(1) and (3) only",
+   "B": "只有 (3)\n(3) only",
+   "C": "只有 (1) 及 (2)\n(1) and (2) only",
+   "D": "只有 (2)\n(2) only"
+  },
+  "correctAnswer": "A",
+  "mcType": "statements",
+  "topicCode": "CS"
+ },
+ {
+  "questionNumber": 26,
+  "section": "A",
+  "category": "互聯網及其應用\nInternet and its Applications",
+  "questionText": "一個虛構域名登記服務容許在 .com 及 .org 下登記緊接尾碼的一個名稱；在 .net.hk 下則登記緊接 .net.hk 的一個名稱。更深層名稱可由該登記者自行建立。下列網址全由同一機構管理：\nhttps://inkvale.com/a\nhttps://lab.inkvale.com/b\nhttps://inkvale.org/c\nhttps://lab.inkvale.net.hk/d\nhttps://east.lab.inkvale.net.hk/e\nhttps://east.inkvale.net.hk/f\nhttps://lab.crestbay.com/g\nhttps://crestbay.com/h\n最少需登記多少個域名？\nA fictional registration service allows one name immediately before .com or .org to be registered, and one name immediately before .net.hk. Registrants can create deeper names themselves. All these URLs are managed by one organisation:\nhttps://inkvale.com/a\nhttps://lab.inkvale.com/b\nhttps://inkvale.org/c\nhttps://lab.inkvale.net.hk/d\nhttps://east.lab.inkvale.net.hk/e\nhttps://east.inkvale.net.hk/f\nhttps://lab.crestbay.com/g\nhttps://crestbay.com/h\nWhat is the minimum number of domain registrations required?",
+  "imageUrl": "q26.png",
+  "options": {
+   "A": "3",
+   "B": "4",
+   "C": "5",
+   "D": "8"
+  },
+  "correctAnswer": "B",
+  "mcType": "calc",
+  "topicCode": "IN"
+ },
+ {
+  "questionNumber": 27,
+  "section": "A",
+  "category": "互聯網及其應用\nInternet and its Applications",
+  "questionText": "航海設備租借界面有設備 P、Q、R，其可用歸還時段分別為 K/L、L/M、M。測試界面記錄：初選 P 和 L，改為 Q 後仍顯示 L；改為 R 後顯示 M，但提交時出現錯誤，須重新選 M 才能提交。另一測試由 P/K 改為 Q，再改回 P，畫面顯示 K，但系統仍要求選時段。界面不應把未經用戶確認的新時段當作已選。\n(1) 由 P/L 改為 Q 時，保留已確認的 L 並清楚顯示其狀態，符合要求。\n(2) 由 Q/L 改為 R 後，畫面顯示 M 已足以表示 M 已確認。\n(3) 第二個測試表明只顯示 K 不足以告知用戶確認狀態；應區分可用時段與已選時段。\n下列哪項或哪些陳述是正確的？\nA nautical equipment rental interface offers P, Q and R with return slots K/L, L/M and M respectively. Test log: select P and L, change to Q and L remains displayed; change to R and M is displayed, but submission fails until M is selected again. Another test changes P/K to Q and back to P; K is displayed, but submission still requires a slot selection. The interface should not treat a new unconfirmed slot as selected.\n(1) When changing P/L to Q, retaining confirmed L and clearly displaying its status meets the requirement.\n(2) After Q/L changes to R, displaying M is sufficient to indicate that M is confirmed.\n(3) The second test shows that displaying K alone does not communicate confirmation status; available and selected slots should be distinguished.\nWhich of the following statements is/are correct?",
+  "imageUrl": "q27.png",
+  "options": {
+   "A": "只有 (2)\n(2) only",
+   "B": "只有 (3)\n(3) only",
+   "C": "只有 (1) 及 (3)\n(1) and (3) only",
+   "D": "只有 (1) 及 (2)\n(1) and (2) only"
+  },
+  "correctAnswer": "C",
+  "mcType": "statements",
+  "topicCode": "IN"
+ },
+ {
+  "questionNumber": 28,
+  "section": "A",
+  "category": "互聯網及其應用\nInternet and its Applications",
+  "questionText": "某虛構網站的瀏覽器記錄如下：U=https://guide.ashmere.org/manual/part?edition=old；V=https://guide.ashmere.org/manual/part?edition=new；W=https://help.ashmere.org/manual/part?edition=new。直接開啟 U 時，瀏覽器最終位址變為 V；直接開啟 W 時，最終位址仍是 W，但顯示內容與 V 相同。現在只更改 U 的重新導向目標至 W。\n(1) 改動後，U 的原本 URL 的主機名稱亦變為 help.ashmere.org。\n(2) 改動前後 U 的原本路徑相同，但最終主機名稱不同。\n(3) 改動後 U 與 W 的最終 URL 相同，而 V 與 W 原本 URL 的查詢字串相同。\n下列哪項或哪些陳述是正確的？\nA fictional website’s browser log lists U=https://guide.ashmere.org/manual/part?edition=old; V=https://guide.ashmere.org/manual/part?edition=new; W=https://help.ashmere.org/manual/part?edition=new. Opening U directly changes the final browser location to V; opening W directly leaves W as the final location but displays the same content as V. Only U’s redirection target is now changed to W.\n(1) After the change, the host name in U’s original URL also becomes help.ashmere.org.\n(2) U’s original path is the same before and after the change, but its final host name differs.\n(3) After the change U and W have the same final URL, while V and W have the same query string in their original URLs.\nWhich of the following statements is/are correct?",
+  "imageUrl": "q28.png",
+  "options": {
+   "A": "只有 (2)\n(2) only",
+   "B": "只有 (1) 及 (3)\n(1) and (3) only",
+   "C": "只有 (1)\n(1) only",
+   "D": "只有 (2) 及 (3)\n(2) and (3) only"
+  },
+  "correctAnswer": "D",
+  "mcType": "statements",
+  "topicCode": "IN"
+ },
+ {
+  "questionNumber": 29,
+  "section": "A",
+  "category": "計算思維與程式編寫\nComputational Thinking and Programming",
+  "questionText": "一個金屬回收檢測站使用所示判斷樹（流程圖片段）。p 及 q 均為布爾值。若把兩個 q 判斷框的 T、F 出線標籤互換（其餘不變），哪項描述修改後輸出 N 的條件？\nA metal recycling inspection station uses the decision tree (flowchart fragment) shown. Both p and q are Boolean values. If the T and F outgoing labels at both q decision nodes are exchanged (everything else unchanged), which condition produces N after the change?",
+  "imageUrl": "q29.png",
+  "options": {
+   "A": "p 和 q 的值相同。\np and q have the same value.",
+   "B": "p 和 q 的值不同。\np and q have unequal values.",
+   "C": "p 為真而 q 為假。\np is true and q is false.",
+   "D": "p 為假而 q 為真。\np is false and q is true."
+  },
+  "correctAnswer": "B",
+  "mcType": "single",
+  "topicCode": "CT"
+ },
+ {
+  "questionNumber": 30,
+  "section": "A",
+  "category": "計算思維與程式編寫\nComputational Thinking and Programming",
+  "questionText": "電器檢查員要找出相鄰讀數中第一對超出容許差值的讀數。現有舊算法在差值等於上限時錯誤報告違規。下列四項工作各執行一次：P：預備可分辨修正後停止條件與舊條件的測試數據，並記下預期輸出；Q：決定剛好等於上限及沒有違規時應輸出甚麼；R：以測試數據比較新算法的實際及預期輸出；S：修訂比較及停止條件。假設 P 必須針對實際修訂的條件，哪項次序可完成工作？\nAn electrical inspector seeks the first adjacent readings whose difference exceeds a permitted limit. The old algorithm incorrectly reports a violation at equality. Four tasks occur once each: P: prepare data distinguishing the revised stopping condition from the old one and record expected outputs; Q: decide the output at exact equality and when no violation occurs; R: compare actual and expected outputs from the new algorithm; S: revise comparison and stopping conditions. If P must target the actual revised conditions, which order completes the work?",
+  "imageUrl": "q30.png",
+  "options": {
+   "A": "Q → S → P → R",
+   "B": "Q → P → S → R",
+   "C": "S → Q → P → R",
+   "D": "Q → S → R → P"
+  },
+  "correctAnswer": "A",
+  "mcType": "single",
+  "topicCode": "CT"
+ },
+ {
+  "questionNumber": 31,
+  "section": "A",
+  "category": "計算思維與程式編寫\nComputational Thinking and Programming",
+  "questionText": "對非負整數 N，以下程序的輸出恰為 18 的 N 值共有多少個？當起始值大於終值時，For 循環不執行。\n\ns ← 0\n設 i 由 1 至 N 執行\n  如果 (i 除以 3 的餘數 ≠ 0) AND (i ≠ 7) 則\n    如果 i < 3 則 s ← s + i + 2\n    否則 s ← s + i + 1\n輸出 s\nFor non-negative integers N, how many values of N give an output of exactly 18 in the following procedure? The For loop does not execute when the starting value exceeds the ending value.\n\ns ← 0\nfor i from 1 to N do\n  if (remainder of i divided by 3 ≠ 0) AND (i ≠ 7) then\n    if i < 3 then s ← s + i + 2\n    else s ← s + i + 1\noutput s",
+  "imageUrl": "q31.png",
+  "options": {
+   "A": "1",
+   "B": "2",
+   "C": "3",
+   "D": "4"
+  },
+  "correctAnswer": "C",
+  "mcType": "trace",
+  "topicCode": "CT"
+ },
+ {
+  "questionNumber": 32,
+  "section": "A",
+  "category": "計算思維與程式編寫\nComputational Thinking and Programming",
+  "questionText": "P、Q、R、S 均為可獨立取真或假的布爾變量。以下兩個算式的值須同時為真。共有多少組輸入符合要求？\nE1 = (P OR Q) AND NOT(P AND Q)\nE2 = (R OR S) AND (NOT Q OR NOT R)\nP, Q, R and S are Boolean variables that can independently be true or false. Both expressions below must be true. How many input combinations satisfy the requirement?\nE1 = (P OR Q) AND NOT(P AND Q)\nE2 = (R OR S) AND (NOT Q OR NOT R)",
+  "imageUrl": "q32.png",
+  "options": {
+   "A": "3",
+   "B": "4",
+   "C": "5",
+   "D": "6"
+  },
+  "correctAnswer": "B",
+  "mcType": "trace",
+  "topicCode": "CT"
+ },
+ {
+  "questionNumber": 33,
+  "section": "A",
+  "category": "計算思維與程式編寫\nComputational Thinking and Programming",
+  "questionText": "一個種苗架的標記陣列 L初始為 [H, K, H, M, H, T, K]。索引由 0 開始，n 表示有效元素數目，初值為 7。以下程序移除所有 H，但可能保留或改變其他元素的相對次序。輸出有效部分的內容是甚麼？\n\ni ← 0\n當 i < n 執行\n  如果 L[i] = \"H\" 則\n    L[i] ← L[n − 1]\n    n ← n − 1\n  否則 i ← i + 1\n輸出 L[0] 至 L[n − 1]\nA seedling rack label array L initially contains [H, K, H, M, H, T, K]. Indices start at 0; n is the number of valid elements, initially 7. The following procedure removes every H but may preserve or change the relative order of other elements. What is the output for the valid portion?\n\ni ← 0\nwhile i < n do\n  if L[i] = \"H\" then\n    L[i] ← L[n − 1]\n    n ← n − 1\n  else i ← i + 1\noutput L[0] to L[n − 1]",
+  "imageUrl": "q33.png",
+  "options": {
+   "A": "K, M, T, K",
+   "B": "K, K, T, M",
+   "C": "K, K, M, T",
+   "D": "K, T, K, M"
+  },
+  "correctAnswer": "B",
+  "mcType": "trace",
+  "topicCode": "CT"
+ },
+ {
+  "questionNumber": 34,
+  "section": "A",
+  "category": "互聯網及其應用\nInternet and its Applications",
+  "questionText": "某虛構銀行的登入須密碼。已登記電話可發出確認資料。下列獨立測試均在有效時段內進行，帳戶及餘額足夠。甲：登入後，未發出確認資料，向 X 轉帳失敗。乙：確認畫面為 X、$80；向 X 轉帳 $80成功，立即以同一確認資料再轉帳相同金額予 X 失敗。丙：新的確認畫面為 X、$80，未使用；終端改為向 Y 轉帳 $80，失敗。假設系統只可能按登入狀態、確認資料是否已用及確認的收款人和金額檢查，所有測試均沒有其他錯誤。\n(1) 甲說明有效登入不足以完成新轉帳。\n(2) 乙的第二次轉帳失敗可由只核對收款人及金額、不檢查確認資料是否已用的系統解釋。\n(3) 丙的結果排除只核對確認資料是否未用及金額、不核對收款人的方案。\n下列哪項或哪些陳述是正確的？\nA fictional bank requires a password for login. A registered phone can issue approval data. The following independent tests take place within the validity interval, with sufficient account balance. Test A: after login, transferring to X without approval fails. Test B: the approval displays X and $80; a transfer of $80 to X succeeds, but immediately repeating it using the same approval fails. Test C: a fresh unused approval displays X and $80; the terminal changes the transfer to $80 to Y, and it fails. Assume the system may check only login state, whether approval has been used, and approved recipient and amount; no other errors occur.\n(1) Test A shows that a valid login is insufficient for a new transfer.\n(2) The second failure in Test B is explained by checking only recipient and amount without checking whether approval has been used.\n(3) Test C rules out a design that checks unused approval and amount but not recipient.\nWhich of the following statements is/are correct?",
+  "imageUrl": "q34.png",
+  "options": {
+   "A": "只有 (1) 及 (3)\n(1) and (3) only",
+   "B": "只有 (2)\n(2) only",
+   "C": "只有 (2) 及 (3)\n(2) and (3) only",
+   "D": "只有 (1)\n(1) only"
+  },
+  "correctAnswer": "A",
+  "mcType": "statements",
+  "topicCode": "IN"
+ },
+ {
+  "questionNumber": 35,
+  "section": "A",
+  "category": "互聯網及其應用\nInternet and its Applications",
+  "questionText": "皮影戲道具小組的共享雲端檔案有兩種連結：P 只限已登入且獲授權的個別帳戶閱讀；Q 讓任何持有者唯讀。系統只記錄已登入帳戶的操作。外人取得 Q；一名成員另把自己的帳戶密碼交給外人。\n(1) 撤銷 Q 後，只要該成員帳戶仍獲授權，外人仍可能經 P 閱讀。\n(2) 若外人以該成員帳戶修改另一個獲准修改的檔案，記錄未必能辨認實際操作者。\n(3) 把 Q 設為唯讀可防止外人經 Q 取得檔案內容。\n下列哪些陳述正確？\nA shadow-puppet prop group has two cloud file links: P permits reading only by individually authorised logged-in accounts; Q is read-only for any holder. The system records actions only for logged-in accounts. An outsider obtains Q; a member also gives the outsider their account password.\n(1) After Q is revoked, the outsider may still read through P if that member’s account remains authorised.\n(2) If the outsider edits another file that the member may edit, the log need not identify the actual operator.\n(3) Making Q read-only prevents the outsider from obtaining file contents through Q.\nWhich of the following statements is/are correct?",
+  "imageUrl": "q35.png",
+  "options": {
+   "A": "只有 (1) 及 (2)\n(1) and (2) only",
+   "B": "只有 (1) 及 (3)\n(1) and (3) only",
+   "C": "只有 (2)\n(2) only",
+   "D": "只有 (3)\n(3) only"
+  },
+  "correctAnswer": "A",
+  "mcType": "statements",
+  "topicCode": "IN"
+ },
+ {
+  "questionNumber": 36,
+  "section": "A",
+  "category": "資訊及通訊科技對社會的影響\nSocial Implications of ICT",
+  "questionText": "地毯設計者授權工作室在店內展示原圖案，並可在網站提供不超過原圖寬度四分之一的未改動縮圖。另一位攝影者擁有一張地毯照片的版權，只授權店內展示。兩份授權均不容許出售改編作品；沒有其他許可或適用豁免。\n(1) 在店內展示兩位創作者各自的原作品。\n(2) 把含該照片的未改動縮圖放在網站，即使寬度只有原圖四分之一。\n(3) 在網站展示只含原圖案的未改動縮圖，寬度剛好是原圖四分之一。\n(4) 改動原圖案顏色後出售，即使不使用該照片。\n下列哪些行為侵犯知識產權？\nA carpet designer licenses a studio to display the original pattern in-store and publish unaltered thumbnails no wider than one quarter of the original online. Another photographer owns copyright in a carpet photograph and licenses in-store display only. Neither licence allows sale of adapted works; no other permission or exception applies.\n(1) Display both creators’ original works in-store.\n(2) Publish an unaltered thumbnail containing the photograph online, even at one quarter of original width.\n(3) Publish an unaltered thumbnail containing only the original pattern at exactly one quarter of its original width.\n(4) Sell a recoloured version of the original pattern even without using the photograph.\nWhich of the following actions infringe intellectual property rights?",
+  "imageUrl": "q36.png",
+  "options": {
+   "A": "只有 (1) 及 (2)\n(1) and (2) only",
+   "B": "只有 (1) 及 (4)\n(1) and (4) only",
+   "C": "只有 (2) 及 (3)\n(2) and (3) only",
+   "D": "只有 (2) 及 (4)\n(2) and (4) only"
+  },
+  "correctAnswer": "D",
+  "mcType": "statements",
+  "topicCode": "SI"
+ },
+ {
+  "questionNumber": 37,
+  "section": "A",
+  "category": "資訊及通訊科技對社會的影響\nSocial Implications of ICT",
+  "questionText": "社區食品配給站改用網上公告，並保留電話查詢。改動後共有 200 戶合資格家庭，其中 150 戶曾使用網上公告，90 戶曾使用電話查詢，180 戶至少使用其中一種途徑。另知 120 戶成功領取物資，但沒有逐戶的領取及查詢對照記錄。下列哪個結論必定正確？\nA community food distribution station introduces online notices while retaining telephone enquiries. Afterwards, of 200 eligible households, 150 used online notices, 90 used telephone enquiries and 180 used at least one channel. Also, 120 collected supplies successfully, but there are no household-level records linking collection and enquiry methods. Which conclusion must be true?",
+  "imageUrl": "q37.png",
+  "options": {
+   "A": "只有 30 戶同時使用兩種途徑，不能知道其領取結果。\nOnly 30 households used both channels, with their collection outcomes unknown.",
+   "B": "有 60 戶用兩種途徑，最少 100 戶領取者曾查詢。\n60 used both channels; at least 100 collectors used a channel.",
+   "C": "有 60 戶使用兩種途徑，全部成功領取者曾使用網上公告。\n60 used both channels; all successful collectors used the online notice.",
+   "D": "有 90 戶只使用網上公告，全部均成功領取物資。\n90 used online notices alone; all of them collected supplies successfully."
+  },
+  "correctAnswer": "B",
+  "mcType": "single",
+  "topicCode": "SI"
+ },
+ {
+  "questionNumber": 38,
+  "section": "A",
+  "category": "互聯網及其應用\nInternet and its Applications",
+  "questionText": "製茶室每晚保存版本。甲副本一直可由工作帳戶修改；乙在複製完成後中斷連接，保留三日版本。星期二早上原檔開始被秘密改動；星期三晚才發現勒索軟件，工作帳戶可修改的檔案已被加密。星期一晚版本確認完好。\n(1) 乙的最新版本必定完好，因為每晚複製後中斷連接。\n(2) 甲可能因工作帳戶的寫入權限而同時受影響。\n(3) 清除惡意程式後，可採用乙的星期一版本還原，但須處理其後合法修改的遺失。\n下列哪些陳述正確？\nA tea-making room keeps nightly versions. Copy P remains writable by the work account; Q disconnects after copying and retains three days of versions. Original files start being secretly altered on Tuesday morning; ransomware is discovered on Wednesday evening and files writable by the work account have been encrypted. Monday night’s version is confirmed intact.\n(1) Q’s latest version must be intact because it disconnects after each nightly copy.\n(2) P may also be affected because of the work account’s write access.\n(3) After removing malware, Monday’s Q version can restore files, but subsequent legitimate changes may be lost.\nWhich of the following statements is/are correct?",
+  "imageUrl": "q38.png",
+  "options": {
+   "A": "只有 (1) 及 (3)\n(1) and (3) only",
+   "B": "只有 (1)\n(1) only",
+   "C": "只有 (2) 及 (3)\n(2) and (3) only",
+   "D": "只有 (2)\n(2) only"
+  },
+  "correctAnswer": "C",
+  "mcType": "statements",
+  "topicCode": "IN"
+ },
+ {
+  "questionNumber": 39,
+  "section": "A",
+  "category": "資訊及通訊科技對社會的影響\nSocial Implications of ICT",
+  "questionText": "檢查員須同時閱讀兩份文件。為減少頭頸移動，兩份文件中心的高度均須介乎 124 至 136 cm（包括兩端），水平距離最多 28 cm，字體放大比例至少 125%。直排布局在 100% 時兩中心垂直相距 8 cm；並排布局在 100% 時兩中心水平相距 22 cm。相距數值隨放大比例成正比；兩中心對稱分布於屏幕中心兩側。支架設定高度為 130 或 138 cm，傾斜後實際中心高度減少 4 cm。哪個設定符合全部要求？\nAn inspector must read two documents simultaneously. To reduce head and neck movement, both document centres must be 124 to 136 cm high inclusive, horizontal separation must be at most 28 cm, and text magnification must be at least 125%. At 100%, vertical layout separates centres vertically by 8 cm; side-by-side layout separates centres horizontally by 22 cm. Separation scales in proportion to magnification; centres are symmetric about the screen centre. The mount is set at 130 or 138 cm; tilting lowers the actual centre by 4 cm. Which setting meets every requirement?",
+  "imageUrl": "q39.png",
+  "options": {
+   "A": "直排，150%，138 cm，傾斜。\nVertical, 150%, 138 cm, tilted.",
+   "B": "並排，150%，130 cm，不傾斜。\nSide-by-side, 150%, 130 cm, not tilted.",
+   "C": "直排，100%，130 cm，不傾斜。\nVertical, 100%, 130 cm, not tilted.",
+   "D": "並排，125%，138 cm，傾斜。\nSide-by-side, 125%, 138 cm, tilted."
+  },
+  "correctAnswer": "D",
+  "mcType": "single",
+  "topicCode": "SI"
+ },
+ {
+  "questionNumber": 40,
+  "section": "A",
+  "category": "資訊及通訊科技對社會的影響\nSocial Implications of ICT",
+  "questionText": "紡織樣本系統的結果可在不移動焦點下由合格變為不合格，或相反。原有兩種聲響及彩色圓點須保留。甲不能聽聲響，乙不能分辨原有兩種顏色，丙不能看屏幕或聽系統聲響，但用讀屏軟件配合點字顯示器。丙只會自動獲得焦點內的可讀文字及系統主動發送的更新訊息，不會自動重新讀取其他位置的文字。哪個設計可讓三人無須重新操作即辨認每次結果變動？\nA textile specimen system can change from pass to fail, or vice versa, without moving focus. Its two existing sounds and coloured dots must remain. P cannot hear the sounds, Q cannot distinguish the original colours, and R cannot see the display or hear system sounds but uses a screen reader with a Braille display. R automatically receives only readable text within focus and updates actively announced by the system; other text is not automatically reread. Which design lets all three distinguish every result change without further action?",
+  "imageUrl": "q40.png",
+  "options": {
+   "A": "顯示不同結果文字，並主動發送該更新文字。\nShow distinct readable result text and actively announce that updated text.",
+   "B": "顯示不同的可讀結果文字，但只在用戶重新選取時讀出。\nShow distinct readable result text but read it only after user reselection.",
+   "C": "顯示不同形狀的圓點，並主動發送同一固定更新文字。\nShow distinct dot shapes and actively announce the same fixed update text.",
+   "D": "顯示同一固定的可讀文字，並主動發送不同音調。\nShow identical readable text and actively announce distinct audio tones."
+  },
+  "correctAnswer": "A",
+  "mcType": "single",
+  "topicCode": "SI"
+ }
+]
