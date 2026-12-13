@@ -1,0 +1,1937 @@
+{
+ "subjectCode": "math",
+ "year": "MATH-SET-4",
+ "noticeZh": "非官方模擬練習 · 只供溫習之用",
+ "noticeEn": "Unofficial mock paper · for revision only",
+ "paperNo": 2,
+ "part": "",
+ "paperTitleZh": "數學必修部分全新模擬卷 — 卷二",
+ "paperTitle": "Mathematics Compulsory Part Mock — Paper 2",
+ "durationMinutes": 75,
+ "totalMarks": 45,
+ "questionCount": 45,
+ "sections": [
+  {
+   "id": "A",
+   "titleZh": "甲部",
+   "titleEn": "Section A",
+   "count": 30
+  },
+  {
+   "id": "B",
+   "titleZh": "乙部",
+   "titleEn": "Section B",
+   "count": 15
+  }
+ ],
+ "mathDelimiter": "$",
+ "instructionsZh": "考生須先細閱答題紙上的指示。考試開始宣布後，考生須先在答題紙的空位填寫所需資料。「考試完畢」宣布後，考生不會獲得額外時間。\n當獲告知可以翻開本試卷時，考生應檢查試題是否齊全。留意最後一題之後的「試卷完」字樣。\n本試卷各題佔分相等。\n全部題目均須作答。考生宜用 HB 鉛筆在答題紙上填畫答案，以便用潔淨的橡皮擦去錯誤的標記。考生必須清楚填畫答案，否則若答案未能被讀取，將會失分。\n每題只可填畫一個答案。若填畫多個答案，則該題不給分。\n答案錯，不另扣分。",
+ "instructionsEn": "Read carefully the instructions on the Answer Sheet. After the announcement of the start of the examination, you should first insert the information required in the spaces provided. No extra time will be given after the 'Time is up' announcement.\nWhen told to open this book, you should check that all the questions are there. Look for the words 'END OF PAPER' after the last question.\nAll questions carry equal marks.\nANSWER ALL QUESTIONS. You are advised to use an HB pencil to mark all the answers on the Answer Sheet, so that wrong marks can be completely erased with a clean rubber. You must mark the answers clearly; otherwise you will lose marks if the answers cannot be captured.\nYou should mark only ONE answer for each question. If you mark more than one answer, you will receive NO MARKS for that question.\nNo marks will be deducted for wrong answers.",
+ "questions": [
+  {
+   "questionNumber": 1,
+   "topicCode": "IND",
+   "categoryZh": "指數定律",
+   "categoryEn": "Laws of indices",
+   "questionTextZh": "化簡 $\\left[(4p^{-2}q)^{-1}(2pq^{-2})^3\\right]^2$，其中 $p,q\\ne0$。",
+   "questionTextEn": "Simplify $\\left[(4p^{-2}q)^{-1}(2pq^{-2})^3\\right]^2$, where $p,q\\ne0$.",
+   "options": {
+    "A": "$\\frac{2p^5}{q^7}$",
+    "B": "$\\frac{4p^{10}}{q^{14}}$",
+    "C": "$\\frac{4p^2}{q^{10}}$",
+    "D": "$\\frac{16p^{10}}{q^{14}}$"
+   },
+   "optionsEn": {
+    "A": "$\\frac{2p^5}{q^7}$",
+    "B": "$\\frac{4p^{10}}{q^{14}}$",
+    "C": "$\\frac{4p^2}{q^{10}}$",
+    "D": "$\\frac{16p^{10}}{q^{14}}$"
+   },
+   "answer": "B",
+   "section": "A",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 3,
+   "difficultyScore": 3,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q1",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A omits outer square; C fails to reverse inner indices; D mishandles coefficient.",
+    "reasoning": "The expression inside the brackets is $2p^5q^{-7}$. Squaring gives $\\frac{4p^{10}}{q^{14}}$.",
+    "optionValues": [],
+    "reference": "2024 P2 Q2 — quotient with negative index",
+    "skeleton": "inverse of monomial → multiply powers → square coefficient and indices",
+    "skeleton-differs": "Nested product before outer square, rather than a quotient of two powers."
+   }
+  },
+  {
+   "questionNumber": 2,
+   "topicCode": "ALG",
+   "categoryZh": "變換主項",
+   "categoryEn": "Change of subject",
+   "questionTextZh": "令 $u$ 成為公式 $\\frac{u+2v}{u-v}=\\frac{w+1}{w-1}$ 的主項，其中 $v\\ne0$ 及 $w\\ne1$。",
+   "questionTextEn": "Make $u$ the subject of the formula $\\frac{u+2v}{u-v}=\\frac{w+1}{w-1}$, where $v\\ne0$ and $w\\ne1$.",
+   "options": {
+    "A": "$\\frac{(3w+1)v}{2}$",
+    "B": "$\\frac{(w-3)v}{2}$",
+    "C": "$\\frac{(1-3w)v}{2}$",
+    "D": "$\\frac{(3w-1)v}{2}$"
+   },
+   "optionsEn": {
+    "A": "$\\frac{(3w+1)v}{2}$",
+    "B": "$\\frac{(w-3)v}{2}$",
+    "C": "$\\frac{(1-3w)v}{2}$",
+    "D": "$\\frac{(3w-1)v}{2}$"
+   },
+   "answer": "D",
+   "section": "A",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 3.5,
+   "difficultyScore": 3.5,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q2",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A sign error collecting constants; B interchanges coefficient of w and constant; C reverses final sign.",
+    "reasoning": "$(w-1)(u+2v)=(w+1)(u-v)$. Expanding and collecting terms gives $-2u+(3w-1)v=0$, hence $u=\\frac{(3w-1)v}{2}$.",
+    "optionValues": [],
+    "reference": "2025 P2 Q4 — variable occurs on both sides in products",
+    "skeleton": "cross-multiply two rational expressions → cancel parameter-dependent u terms → solve",
+    "skeleton-differs": "Two rational expressions require denominator clearing and cancellation of the parameter coefficient, rather than direct expansion of given products."
+   }
+  },
+  {
+   "questionNumber": 3,
+   "topicCode": "ALG",
+   "categoryZh": "展開",
+   "categoryEn": "Expansion",
+   "questionTextZh": "展開及化簡 $(a+2b)^2-(a-b)(a+5b)$。",
+   "questionTextEn": "Expand and simplify $(a+2b)^2-(a-b)(a+5b)$.",
+   "options": {
+    "A": "$9b^2$",
+    "B": "$-b^2$",
+    "C": "$8ab+9b^2$",
+    "D": "$2a^2+9b^2$"
+   },
+   "optionsEn": {
+    "A": "$9b^2$",
+    "B": "$-b^2$",
+    "C": "$8ab+9b^2$",
+    "D": "$2a^2+9b^2$"
+   },
+   "answer": "A",
+   "section": "A",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 3,
+   "difficultyScore": 3,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q3",
+   "_verify": {
+    "correctCount": 1,
+    "note": "B neglects sign of last term; C adds mixed terms; D adds square terms.",
+    "reasoning": "$a^2+4ab+4b^2-(a^2+4ab-5b^2)=9b^2$.",
+    "optionValues": [],
+    "reference": "2015 P2 Q1 — expansion of binomial times trinomial",
+    "skeleton": "expand unequal products → subtract → cancel two terms",
+    "skeleton-differs": "Two expansions whose quadratic and mixed terms cancel instead of a single product."
+   }
+  },
+  {
+   "questionNumber": 4,
+   "topicCode": "ALG",
+   "categoryZh": "代數分式",
+   "categoryEn": "Algebraic fractions",
+   "questionTextZh": "化簡 $\\frac{x+1}{x^2-25}-\\frac{2}{5-x}$。",
+   "questionTextEn": "Simplify $\\frac{x+1}{x^2-25}-\\frac{2}{5-x}$.",
+   "options": {
+    "A": "$\\frac{-3x-11}{x^2-25}$",
+    "B": "$\\frac{3x-9}{x^2-25}$",
+    "C": "$\\frac{x+3}{x^2-25}$",
+    "D": "$\\frac{3x+11}{x^2-25}$"
+   },
+   "optionsEn": {
+    "A": "$\\frac{-3x-11}{x^2-25}$",
+    "B": "$\\frac{3x-9}{x^2-25}$",
+    "C": "$\\frac{x+3}{x^2-25}$",
+    "D": "$\\frac{3x+11}{x^2-25}$"
+   },
+   "answer": "D",
+   "section": "A",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 3.5,
+   "difficultyScore": 3.5,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q4",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A reverses the entire numerator; B uses x−5 as missing factor; C adds numerators without scaling.",
+    "reasoning": "$5-x=-(x-5)$, so the expression is $\\frac{x+1+2(x+5)}{x^2-25}=\\frac{3x+11}{x^2-25}$.",
+    "optionValues": [],
+    "reference": "2024 P1 Q1 — difference of linear-denominator fractions",
+    "skeleton": "factor quadratic denominator → reverse sign → multiply missing factor → combine",
+    "skeleton-differs": "One denominator already contains both factors; the reversed linear factor changes subtraction to addition."
+   }
+  },
+  {
+   "questionNumber": 5,
+   "topicCode": "APPROX",
+   "categoryZh": "近似值",
+   "categoryEn": "Approximation",
+   "questionTextZh": "將同一正數 $x$ 分別捨入至最接近的十位及百位，所得數值為 $2450$ 及 $2400$。求 $x$ 的取值範圍。",
+   "questionTextEn": "The same positive number $x$, rounded to the nearest ten and to the nearest hundred, gives $2450$ and $2400$ respectively. Find the range of values of $x$.",
+   "options": {
+    "A": "$2445\\le x<2450$",
+    "B": "$2445\\le x<2455$",
+    "C": "$2350\\le x<2450$",
+    "D": "$2445< x\\le2450$"
+   },
+   "optionsEn": {
+    "A": "$2445\\le x<2450$",
+    "B": "$2445\\le x<2455$",
+    "C": "$2350\\le x<2450$",
+    "D": "$2445< x\\le2450$"
+   },
+   "answer": "A",
+   "section": "A",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 3,
+   "difficultyScore": 3,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q5",
+   "_verify": {
+    "correctCount": 1,
+    "note": "B uses tens only; C uses hundreds only; D reverses both boundary inclusions.",
+    "reasoning": "The tens interval is $2445\\le x<2455$ and the hundreds interval is $2350\\le x<2450$. Their intersection is $2445\\le x<2450$.",
+    "optionValues": [],
+    "reference": "2025 P2 Q6 — bounds from a single rounded value",
+    "skeleton": "construct two rounding intervals → intersect → inspect half-open endpoint",
+    "skeleton-differs": "Two incompatible-looking rounded records constrain a single measurement."
+   }
+  },
+  {
+   "questionNumber": 6,
+   "topicCode": "POLY",
+   "categoryZh": "多項式恆等式",
+   "categoryEn": "Polynomial identities",
+   "questionTextZh": "已知 $a(x-2)^2+b(x+2)^2\\equiv3x^2+cx+12$ 及 $c=2a$。求 $a:b$。",
+   "questionTextEn": "It is given that $a(x-2)^2+b(x+2)^2\\equiv3x^2+cx+12$ and $c=2a$. Find $a:b$.",
+   "options": {
+    "A": "$1:2$",
+    "B": "$2:3$",
+    "C": "$3:2$",
+    "D": "$2:1$"
+   },
+   "optionsEn": {
+    "A": "$1:2$",
+    "B": "$2:3$",
+    "C": "$3:2$",
+    "D": "$2:1$"
+   },
+   "answer": "B",
+   "section": "A",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 3.5,
+   "difficultyScore": 3.5,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q6",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A drops the factor four on one term; C reverses ratio; D treats c=2a as b=2a.",
+    "reasoning": "Comparing coefficients of $x$ gives $4(b-a)=c=2a$. Hence $4b=6a$ and $a:b=2:3$.",
+    "optionValues": [],
+    "reference": "2025 P2 Q3 — compare coefficients in quadratic identity",
+    "skeleton": "expand squared pair → combine coefficient equality with external relation → reduce ratio",
+    "skeleton-differs": "An additional relation between coefficients determines the ratio, instead of direct coefficient read-off."
+   }
+  },
+  {
+   "questionNumber": 7,
+   "topicCode": "FUNC",
+   "categoryZh": "二次函數",
+   "categoryEn": "Quadratic functions",
+   "questionTextZh": "設 $f(x)=x^2+px+q$，其中 $p<0$。已知 $f(p)=f(12)$，而 $y=f(x)$ 的圖像的頂點位於直線 $y=2x+7$ 上。求 $q$。",
+   "questionTextEn": "Let $f(x)=x^2+px+q$, where $p<0$. It is given that $f(p)=f(12)$ and the vertex of the graph of $y=f(x)$ lies on the straight line $y=2x+7$. Find $q$.",
+   "options": {
+    "A": "$4$",
+    "B": "$13$",
+    "C": "$22$",
+    "D": "$31$"
+   },
+   "optionsEn": {
+    "A": "$4$",
+    "B": "$13$",
+    "C": "$22$",
+    "D": "$31$"
+   },
+   "answer": "C",
+   "section": "A",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 4,
+   "difficultyScore": 4,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q7",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A subtracts squared vertex abscissa; B gives vertex ordinate; D uses rejected p=12.",
+    "reasoning": "$f(p)=f(12)$ gives $2p^2=144+12p$, or $(p-12)(p+6)=0$. Since $p<0$, take $p=-6$. The axis of symmetry is $x=3$ and the vertex is $(3,13)$. Thus $f(x)=(x-3)^2+13$, giving $q=22$.",
+    "optionValues": [
+     "4",
+     "13",
+     "22",
+     "31"
+    ],
+    "reference": "2024 P2 Q8 — equal function values in factored quadratic",
+    "skeleton": "parameter in both argument and coefficient → reject trivial equal-input root → infer vertex from line → recover constant",
+    "skeleton-differs": "The symmetry inputs themselves depend on a parameter, so the equal-input branch must be eliminated before applying a geometric line condition."
+   }
+  },
+  {
+   "questionNumber": 8,
+   "topicCode": "POLY",
+   "categoryZh": "餘式定理",
+   "categoryEn": "Remainder theorem",
+   "questionTextZh": "當多項式 $p(x)$ 除以 $x^2+x-12$ 時，餘式為 $2x-5$。求 $(x+7)p(x)$ 除以同一多項式時的餘式。",
+   "questionTextEn": "When the polynomial $p(x)$ is divided by $x^2+x-12$, the remainder is $2x-5$. Find the remainder when $(x+7)p(x)$ is divided by the same polynomial.",
+   "options": {
+    "A": "$7x-11$",
+    "B": "$9x-35$",
+    "C": "$7x-59$",
+    "D": "$2x-5$"
+   },
+   "optionsEn": {
+    "A": "$7x-11$",
+    "B": "$9x-35$",
+    "C": "$7x-59$",
+    "D": "$2x-5$"
+   },
+   "answer": "A",
+   "section": "A",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 4,
+   "difficultyScore": 4,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q8",
+   "_verify": {
+    "correctCount": 1,
+    "note": "B retains unreduced linear terms; C subtracts the constant twice in the wrong direction; D ignores multiplier.",
+    "reasoning": "$(x+7)(2x-5)=2x^2+9x-35=2(x^2+x-12)+7x-11$. The remainder is $7x-11$.",
+    "optionValues": [],
+    "reference": "2024 P2 Q9 — use divisibility then evaluate a remainder",
+    "skeleton": "multiply known remainder → reduce degree modulo divisor",
+    "skeleton-differs": "Remainder of a product requires a second polynomial division, not just substitution at one root."
+   }
+  },
+  {
+   "questionNumber": 9,
+   "topicCode": "PCT",
+   "categoryZh": "百分率",
+   "categoryEn": "Percentages",
+   "questionTextZh": "某展覽售出的入場券分為成人券及小童券。成人券的 $20\\%$ 及小童券的 $35\\%$ 其後獲退款。所有已售入場券中有 $26\\%$ 獲退款。未獲退款的入場券中，成人券佔百分之幾？",
+   "questionTextEn": "Tickets sold for an exhibition are either adult or child tickets. Subsequently, $20\\%$ of adult tickets and $35\\%$ of child tickets are refunded. Of all tickets sold, $26\\%$ are refunded. What percentage of the unrefunded tickets are adult tickets?",
+   "options": {
+    "A": "$48\\%$",
+    "B": "$60\\%$",
+    "C": "$64.9\\%$",
+    "D": "$77.4\\%$"
+   },
+   "optionsEn": {
+    "A": "$48\\%$",
+    "B": "$60\\%$",
+    "C": "$64.9\\%$",
+    "D": "$77.4\\%$"
+   },
+   "answer": "C",
+   "section": "A",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 4,
+   "difficultyScore": 4,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q9",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A uses the original denominator; B gives original adult percentage; D uses refunded rather than unrefunded child tickets.",
+    "reasoning": "Let $a$ be the original adult fraction. $0.2a+0.35(1-a)=0.26$ gives $a=0.6$. The percentage is $\\frac{0.6\\times0.8}{0.74}\\times100\\%\\approx64.9\\%$.",
+    "optionValues": [
+     "48",
+     "60",
+     "64.9",
+     "77.4"
+    ],
+    "reference": "2024 P2 Q11 — weighted percentages of pupils",
+    "skeleton": "infer original composition → remove unequal fractions → renormalise remaining group",
+    "skeleton-differs": "The final denominator is the unrefunded population, not the original group."
+   }
+  },
+  {
+   "questionNumber": 10,
+   "topicCode": "INEQ",
+   "categoryZh": "複合不等式",
+   "categoryEn": "Compound inequalities",
+   "questionTextZh": "不等式 $2x+a\\le3x$ 或 $7-3x>b$ 的解為 $x\\ge5$ 或 $x<-4$。求 $a-b$。",
+   "questionTextEn": "The solution of $2x+a\\le3x$ or $7-3x>b$ is $x\\ge5$ or $x<-4$. Find $a-b$.",
+   "options": {
+    "A": "$-24$",
+    "B": "$-14$",
+    "C": "$14$",
+    "D": "$24$"
+   },
+   "optionsEn": {
+    "A": "$-24$",
+    "B": "$-14$",
+    "C": "$14$",
+    "D": "$24$"
+   },
+   "answer": "B",
+   "section": "A",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 3,
+   "difficultyScore": 3,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q10",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A negates sum; C reverses difference; D uses sum.",
+    "reasoning": "The inequalities give $x\\ge a$ and $x<(7-b)/3$ respectively. Thus $a=5$, $b=19$ and $a-b=-14$.",
+    "optionValues": [
+     "-24",
+     "-14",
+     "14",
+     "24"
+    ],
+    "reference": "2025 P2 Q7 — solve chained linear inequalities",
+    "skeleton": "derive two symbolic rays → match strict and closed endpoints → subtract parameters",
+    "skeleton-differs": "The solution set is supplied; recover two constants rather than solve a given pair."
+   }
+  },
+  {
+   "questionNumber": 11,
+   "topicCode": "RATIO",
+   "categoryZh": "比",
+   "categoryEn": "Ratio",
+   "questionTextZh": "兩個正數 $p$ 及 $q$ 滿足 $(p+q):(p-q)=7:3$。將 $p$ 減少 $9$ 及將 $q$ 增加 $3$ 後，所得兩數均為正數，且較大者與較小者之比為 $2:1$。下列何者列出 $p+q$ 的所有可能值？",
+   "questionTextEn": "Two positive numbers $p$ and $q$ satisfy $(p+q):(p-q)=7:3$. After decreasing $p$ by $9$ and increasing $q$ by $3$, both resulting numbers are positive and the ratio of the larger to the smaller is $2:1$. Which of the following lists all possible values of $p+q$?",
+   "options": {
+    "A": "$105$ 或 $\\frac{63}{4}$",
+    "B": "$\\frac{147}{8}$ 或 $\\frac{63}{4}$",
+    "C": "$\\frac{147}{8}$ 或 $105$",
+    "D": "$\\frac{105}{8}$ 或 $147$"
+   },
+   "optionsEn": {
+    "A": "$105$ or $\\frac{63}{4}$",
+    "B": "$\\frac{147}{8}$ or $\\frac{63}{4}$",
+    "C": "$\\frac{147}{8}$ or $105$",
+    "D": "$\\frac{105}{8}$ or $147$"
+   },
+   "answer": "C",
+   "section": "A",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 4,
+   "difficultyScore": 4,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q11",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A assumes p remains larger; B assumes q becomes larger; D interchanges the scale numerators.",
+    "reasoning": "$3(p+q)=7(p-q)$, so $p:q=5:2$. Let $p=5k,q=2k$. If $5k-9=2(2k+3)$, then $k=15$. If $2k+3=2(5k-9)$, then $k=21/8$. The resulting values are positive in both cases. Thus $p+q=105$ or $147/8$.",
+    "optionValues": [],
+    "reference": "2021 P1 Q5 — ratio after transfer",
+    "skeleton": "recover original ratio → branch on order after unequal changes → solve both scales → test positivity",
+    "skeleton-differs": "The order after a change is unspecified, so two possible ratios must be examined rather than a single transfer equation."
+   }
+  },
+  {
+   "questionNumber": 12,
+   "topicCode": "VAR",
+   "categoryZh": "變分",
+   "categoryEn": "Variation",
+   "questionTextZh": "正數 $u$ 隨正數 $v$ 正變且隨正數 $w$ 的平方反變。兩組數值中，$u_1:u_2=9:10$ 及 $v_1:v_2=8:5$。求 $w_1:w_2$。",
+   "questionTextEn": "The positive number $u$ varies directly as the positive number $v$ and inversely as the square of the positive number $w$. For two sets of values, $u_1:u_2=9:10$ and $v_1:v_2=8:5$. Find $w_1:w_2$.",
+   "options": {
+    "A": "$9:16$",
+    "B": "$3:4$",
+    "C": "$4:3$",
+    "D": "$16:9$"
+   },
+   "optionsEn": {
+    "A": "$9:16$",
+    "B": "$3:4$",
+    "C": "$4:3$",
+    "D": "$16:9$"
+   },
+   "answer": "C",
+   "section": "A",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 3.5,
+   "difficultyScore": 3.5,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q12",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A reverses ratio and omits square root; B reverses ratio; D omits square root.",
+    "reasoning": "$\\frac{9}{10}=\\frac85\\left(\\frac{w_2}{w_1}\\right)^2$, so $\\left(\\frac{w_1}{w_2}\\right)^2=\\frac{16}{9}$. The positive ratio is $4:3$.",
+    "optionValues": [],
+    "reference": "2024 P2 Q13 — percentage change under direct and inverse variation",
+    "skeleton": "take ratio of variation equations → isolate squared ratio → positive square root",
+    "skeleton-differs": "Uses two relative measurements without a known variation constant."
+   }
+  },
+  {
+   "questionNumber": 13,
+   "topicCode": "SEQ",
+   "categoryZh": "點子圖案",
+   "categoryEn": "Dot patterns",
+   "questionTextZh": "圖中顯示首三個圖案。第 $n$ 個圖案有兩組各由 $1$ 粒至 $n$ 粒點子的橫行組成的三角形點陣，另有一橫行 $2n+3$ 粒點子。各組點子互不重疊。已知第 $(n+4)$ 個圖案比第 $n$ 個圖案多 $76$ 粒點子。第 $(n+1)$ 個圖案有多少粒點子？",
+   "questionTextEn": "The first three patterns are shown. Pattern $n$ has two triangular arrays each consisting of rows of $1$ to $n$ dots, and a separate row of $2n+3$ dots. The groups do not overlap. It is given that Pattern $(n+4)$ has $76$ more dots than Pattern $n$. How many dots are there in Pattern $(n+1)$?",
+   "options": {
+    "A": "$57$",
+    "B": "$68$",
+    "C": "$72$",
+    "D": "$73$"
+   },
+   "optionsEn": {
+    "A": "$57$",
+    "B": "$68$",
+    "C": "$72$",
+    "D": "$73$"
+   },
+   "answer": "D",
+   "section": "A",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 4,
+   "difficultyScore": 4,
+   "hasImage": true,
+   "imageUrl": "",
+   "figureSpecId": "MC4-P2Q13",
+   "imageDescription": "Three separated panels labelled 1, 2, 3. Each has two identical upright triangular arrays of black dots side by side (rows 1 through n, centred), with a visibly separated horizontal bottom row of 5, 7, 9 dots respectively. No dots shared, no total counts or formula; equal dot spacing within each group.",
+   "designId": "MATH-SET-4-Q13",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A gives D(n); B omits part of the separate-row count; C undercounts separate row by one.",
+    "reasoning": "Let $D(n)$ denote the number of dots in Pattern $n$. The two triangular arrays contain $n(n+1)$ dots in total (pairing rows), so $D(n)=n(n+1)+2n+3$. From $D(n+4)-D(n)=8n+28=76$, $n=6$. Hence $D(7)=73$.",
+    "optionValues": [
+     "57",
+     "68",
+     "72",
+     "73"
+    ],
+    "reference": "2024 P2 Q36 — sequence from formula for partial sums",
+    "skeleton": "derive count from disjoint spatial components → invert four-pattern difference → evaluate next pattern",
+    "skeleton-differs": "Instead of forward evaluation or a supplied partial sum, recover an unknown index from a nonconsecutive pattern-count difference."
+   }
+  },
+  {
+   "questionNumber": 14,
+   "topicCode": "FUNC",
+   "categoryZh": "二次函數圖像",
+   "categoryEn": "Graphs of quadratic functions",
+   "questionTextZh": "設 $f(x)=(x-4)^2-k$。已知 $f(1)>0$ 及 $f(5)<0$。下列何者必為正確？\nI. 其中一個 $x$ 截距大於 $1$ 且小於 $3$。\nII. $y$ 截距大於 $7$。\nIII. 圖像通過 $(7,0)$。",
+   "questionTextEn": "Let $f(x)=(x-4)^2-k$. It is given that $f(1)>0$ and $f(5)<0$. Which of the following must be true?\nI. One $x$-intercept is greater than $1$ and less than $3$.\nII. The $y$-intercept is greater than $7$.\nIII. The graph passes through $(7,0)$.",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 II",
+    "C": "只有 I",
+    "D": "只有 II 及 III"
+   },
+   "optionsEn": {
+    "A": "I and II only",
+    "B": "II only",
+    "C": "I only",
+    "D": "II and III only"
+   },
+   "answer": "A",
+   "section": "A",
+   "mcType": "statements",
+   "sharedStemId": "",
+   "difficultyGrade": 3.5,
+   "difficultyScore": 3.5,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q14",
+   "_verify": {
+    "correctCount": 1,
+    "note": "C overlooks y-bound; B overlooks left root; D includes excluded boundary k=9.",
+    "reasoning": "$1< k<9$. The left intercept $4-\\sqrt{k}$ lies between $1$ and $3$; $f(0)=16-k>7$; and $f(7)=9-k>0$. Only I and II are true.",
+    "optionValues": [],
+    "reference": "2015 P2 Q8 — determine parameter signs from graph",
+    "skeleton": "infer strict parameter interval → bound two intercepts → test boundary point",
+    "skeleton-differs": "Parameter interval from two function signs replaces visual sign reading."
+   }
+  },
+  {
+   "questionNumber": 15,
+   "topicCode": "MENS",
+   "categoryZh": "正六角柱",
+   "categoryEn": "Regular hexagonal prisms",
+   "questionTextZh": "某直立正六角柱的總表面面積為 $324\\sqrt3\\ \\mathrm{cm}^2$，其側面面積之和為其中一個底的面積的四倍。求該柱體的體積（以 $\\mathrm{cm}^3$ 為單位）。",
+   "questionTextEn": "The total surface area of a right regular hexagonal prism is $324\\sqrt3\\ \\mathrm{cm}^2$. The sum of the lateral face areas is four times the area of one base. Find the volume of the prism (in $\\mathrm{cm}^3$).",
+   "options": {
+    "A": "$486$",
+    "B": "$972$",
+    "C": "$1458$",
+    "D": "$1944$"
+   },
+   "optionsEn": {
+    "A": "$486$",
+    "B": "$972$",
+    "C": "$1458$",
+    "D": "$1944$"
+   },
+   "answer": "B",
+   "section": "A",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 4,
+   "difficultyScore": 4,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q15",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A halves lateral area; C uses total surface as lateral area; D doubles height.",
+    "reasoning": "Let $A$ be the base area. Then $6A=324\\sqrt3$, so $A=54\\sqrt3$. From $\\frac{3\\sqrt3}{2}s^2=A$, the base side is $s=6$ cm. The height is $4A/(6s)=6\\sqrt3$ cm and the volume is $972$ cm$^3$.",
+    "optionValues": [
+     "486",
+     "972",
+     "1458",
+     "1944"
+    ],
+    "reference": "2024 P2 Q16 — cylinder/cone dimension ratio",
+    "skeleton": "partition total surface → infer hexagon side → infer prism height → volume",
+    "skeleton-differs": "Surface constraints, not volume, determine both linear dimensions."
+   }
+  },
+  {
+   "questionNumber": 16,
+   "topicCode": "MENS",
+   "categoryZh": "半球體",
+   "categoryEn": "Hemispheres",
+   "questionTextZh": "兩個實心半球體的體積之比為 $27:8$，總表面面積之差為 $135\\pi\\ \\mathrm{cm}^2$。將兩者的平面底貼合，使兩圓形底的圓心重合，而兩個半球體分居該平面的兩側。求所得立體的總表面面積（以 $\\mathrm{cm}^2$ 為單位）。",
+   "questionTextEn": "The volumes of two solid hemispheres are in the ratio $27:8$, and the difference of their total surface areas is $135\\pi\\ \\mathrm{cm}^2$. Their flat bases are joined concentrically, with the two hemispheres on opposite sides of the common plane. Find the total surface area of the resulting solid (in $\\mathrm{cm}^2$).",
+   "options": {
+    "A": "$234\\pi$",
+    "B": "$270\\pi$",
+    "C": "$279\\pi$",
+    "D": "$351\\pi$"
+   },
+   "optionsEn": {
+    "A": "$234\\pi$",
+    "B": "$270\\pi$",
+    "C": "$279\\pi$",
+    "D": "$351\\pi$"
+   },
+   "answer": "C",
+   "section": "A",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 4,
+   "difficultyScore": 4,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q16",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A ignores annulus; B adds small flat face instead of annulus; D counts both joined flat faces.",
+    "reasoning": "The radii are in the ratio $3:2$. Let them be $3r,2r$ cm. From $3\\pi(9r^2-4r^2)=135\\pi$, $r=3$, so the radii are $9$ cm and $6$ cm. The exposed surface comprises both curved surfaces and the annulus of the larger base. Its area is $2\\pi(81+36)+\\pi(81-36)=279\\pi$.",
+    "optionValues": [
+     "234*pi",
+     "270*pi",
+     "279*pi",
+     "351*pi"
+    ],
+    "reference": "2024 P1 Q13 — solid similarity and dimensions",
+    "skeleton": "infer radii from inverse volume ratio and area difference → identify hidden interface twice → add exposed annulus",
+    "skeleton-differs": "The assembled solid has unequal concentric bases; determining its exposed boundary adds a geometric step after the inverse dimensions."
+   }
+  },
+  {
+   "questionNumber": 17,
+   "topicCode": "MENS",
+   "categoryZh": "扇形",
+   "categoryEn": "Sectors",
+   "questionTextZh": "扇形 $OJK$ 的半徑為 $r$ cm，周界為 $(2r+\\frac{\\pi r}{3})$ cm，面積為 $24\\pi\\ \\mathrm{cm}^2$。下列何者正確？\nI. $JK=12$ cm。\nII. $\\triangle OJK$ 的面積為 $36\\sqrt3\\ \\mathrm{cm}^2$。\nIII. 該圓其餘部分的面積為 $96\\pi\\ \\mathrm{cm}^2$。",
+   "questionTextEn": "Sector $OJK$ has radius $r$ cm, perimeter $(2r+\\frac{\\pi r}{3})$ cm and area $24\\pi\\ \\mathrm{cm}^2$. Which of the following are true?\nI. $JK=12$ cm.\nII. The area of $\\triangle OJK$ is $36\\sqrt3\\ \\mathrm{cm}^2$.\nIII. The area of the rest of the circle is $96\\pi\\ \\mathrm{cm}^2$.",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I",
+    "C": "只有 II 及 III",
+    "D": "只有 I 及 III"
+   },
+   "optionsEn": {
+    "A": "I and II only",
+    "B": "I only",
+    "C": "II and III only",
+    "D": "I and III only"
+   },
+   "answer": "A",
+   "section": "A",
+   "mcType": "statements",
+   "sharedStemId": "",
+   "difficultyGrade": 4,
+   "difficultyScore": 4,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q17",
+   "_verify": {
+    "correctCount": 1,
+    "note": "B omits triangle area; C omits chord and miscounts remaining sectors; D miscounts sectors and omits triangle.",
+    "reasoning": "The arc is $\\pi r/3$, one sixth of the circumference, so the angle of the sector is $60^\\circ$. From $\\pi r^2/6=24\\pi$, $r=12$. Triangle $OJK$ is equilateral with area $36\\sqrt3$; the remaining area is $120\\pi$. Only I and II are true.",
+    "optionValues": [],
+    "reference": "2024 P2 Q15 — sector angle from arc length and area",
+    "skeleton": "infer angle from perimeter relation → radius from area → equilateral geometry → remaining area",
+    "skeleton-differs": "Tests chord, triangle and complementary sector rather than angle alone."
+   }
+  },
+  {
+   "questionNumber": 18,
+   "topicCode": "PLANE",
+   "categoryZh": "平面幾何角度",
+   "categoryEn": "Angles in plane figures",
+   "questionTextZh": "圖中，$PQ=PR$，$S$ 位於 $QR$ 上，$T$ 位於 $PQ$ 上，且 $ST\\parallel PR$。將 $TS$ 延長至 $U$。若 $\\angle QPS:\\angle PSR=2:5$ 及 $\\angle PSU=132^\\circ$，求 $\\angle PSR$。（圖形不按比例。）",
+   "questionTextEn": "In the figure, $PQ=PR$, $S$ lies on $QR$, $T$ lies on $PQ$ and $ST\\parallel PR$. Produce $TS$ to $U$. If $\\angle QPS:\\angle PSR=2:5$ and $\\angle PSU=132^\\circ$, find $\\angle PSR$. (The figure is not drawn to scale.)",
+   "options": {
+    "A": "$66^\\circ$",
+    "B": "$82.5^\\circ$",
+    "C": "$94.5^\\circ$",
+    "D": "$132^\\circ$"
+   },
+   "optionsEn": {
+    "A": "$66^\\circ$",
+    "B": "$82.5^\\circ$",
+    "C": "$94.5^\\circ$",
+    "D": "$132^\\circ$"
+   },
+   "answer": "B",
+   "section": "A",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 4,
+   "difficultyScore": 4,
+   "hasImage": true,
+   "imageUrl": "",
+   "figureSpecId": "MC4-P2Q18",
+   "imageDescription": "Isosceles triangle PQR, P above horizontal QR, Q left and R right. S strictly between Q and R, segment PS. Through S draw line parallel to PR meeting PQ at T; extend TS beyond S down-right to U. Mark equal-side ticks PQ/PR, parallel arrows ST/PR and given 132° at PSU. Do not label QPS or PSR numerically; their ratio is specified in the stem. Redrawn deliberately NOT to scale: drawn angles differ from 132 degrees and from the 2:5 ratio.",
+   "designId": "MATH-SET-4-Q18",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A assumes q=0; C uses a wrong base-angle complement; D reports supplied exterior angle.",
+    "reasoning": "$\\angle PST=48^\\circ=\\angle SPR$ (parallel lines). Let $\\angle QPS=q^\\circ$. The base angle of isosceles triangle $PQR$ is $(132-q)^\\circ/2$, so $\\angle PSR=(66+q/2)^\\circ$. From $q:(66+q/2)=2:5$, $q=33$. Hence $\\angle PSR=82.5^\\circ$.",
+    "optionValues": [
+     "66",
+     "82.5",
+     "94.5",
+     "132"
+    ],
+    "reference": "2025 P2 Q20 — trapezium angle and side relations",
+    "skeleton": "exterior-to-interior angle → transfer by parallels → express base angle in unknown → impose angle ratio",
+    "skeleton-differs": "The target angle is part of the supplied ratio; the triangle and parallel conditions give a competing equation rather than a direct chase."
+   }
+  },
+  {
+   "questionNumber": 19,
+   "topicCode": "PLANE",
+   "categoryZh": "長方形及相似三角形",
+   "categoryEn": "Rectangles and similar triangles",
+   "questionTextZh": "圖中，$JKLM$ 為長方形，$JK>KL$。$N$ 及 $P$ 分別為由 $K$ 及 $M$ 向對角線 $JL$ 作垂線的垂足。下列何者必為正確？\nI. $JP\\cdot JN=KN^2$。\nII. $\\triangle JKN\\sim\\triangle KLN$。\nIII. $\\triangle JKN\\cong\\triangle KLN$。",
+   "questionTextEn": "In the figure, $JKLM$ is a rectangle with $JK>KL$. $N$ and $P$ are the feet of the perpendiculars from $K$ and $M$ respectively to the diagonal $JL$. Which of the following must be true?\nI. $JP\\cdot JN=KN^2$.\nII. $\\triangle JKN\\sim\\triangle KLN$.\nIII. $\\triangle JKN\\cong\\triangle KLN$.",
+   "options": {
+    "A": "只有 I",
+    "B": "只有 II",
+    "C": "只有 I 及 III",
+    "D": "只有 I 及 II"
+   },
+   "optionsEn": {
+    "A": "I only",
+    "B": "II only",
+    "C": "I and III only",
+    "D": "I and II only"
+   },
+   "answer": "D",
+   "section": "A",
+   "mcType": "statements",
+   "sharedStemId": "",
+   "difficultyGrade": 4,
+   "difficultyScore": 4,
+   "hasImage": true,
+   "imageUrl": "",
+   "figureSpecId": "MC4-P2Q19",
+   "imageDescription": "Wide rectangle J bottom-left, K bottom-right, L top-right, M top-left. Diagonal JL. Feet P and N on JL in order J,P,N,L; segments MP and KN perpendicular to JL, right-angle squares at P,N. All vertices labelled, no equal lengths or answer markings.",
+   "designId": "MATH-SET-4-Q19",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A misses AA; B misses the projection product identity; C treats similarity as congruence.",
+    "reasoning": "A half-turn about the rectangle centre gives $JP=LN$. By equal acute angles and right angles, $\\triangle JKN\\sim\\triangle KLN$, so $JN/KN=KN/LN$ and $JP\\cdot JN=KN^2$. I and II are true. Since their hypotenuses satisfy $JK>KL$, III is false.",
+    "optionValues": [],
+    "reference": "2024 P2 Q21 — rhombus and attached rectangle statements",
+    "skeleton": "opposite projections under half-turn → AA correspondence → geometric mean identity → reject congruence",
+    "skeleton-differs": "The geometric-mean identity combines two projections; the rectangle is not extended to form a second figure."
+   }
+  },
+  {
+   "questionNumber": 20,
+   "topicCode": "PLANE",
+   "categoryZh": "正方形面積比",
+   "categoryEn": "Area ratios in squares",
+   "questionTextZh": "圖中，$WXYZ$ 為正方形。$E$ 及 $F$ 分別位於 $WX$ 及 $YZ$ 上，使 $WE:EX=1:2$ 及 $YF:FZ=3:1$。$EF$ 與 $WY$ 相交於 $H$。若 $\\triangle WEH$ 的面積為 $16\\ \\mathrm{cm}^2$，求梯形 $EXYF$ 的面積（以 $\\mathrm{cm}^2$ 為單位）。",
+   "questionTextEn": "In the figure, $WXYZ$ is a square. $E$ and $F$ lie on $WX$ and $YZ$ respectively such that $WE:EX=1:2$ and $YF:FZ=3:1$. $EF$ intersects $WY$ at $H$. If the area of $\\triangle WEH$ is $16\\ \\mathrm{cm}^2$, find the area of trapezium $EXYF$ (in $\\mathrm{cm}^2$).",
+   "options": {
+    "A": "$104$",
+    "B": "$208$",
+    "C": "$221$",
+    "D": "$234$"
+   },
+   "optionsEn": {
+    "A": "$104$",
+    "B": "$208$",
+    "C": "$221$",
+    "D": "$234$"
+   },
+   "answer": "C",
+   "section": "A",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 4.5,
+   "difficultyScore": 4.5,
+   "hasImage": true,
+   "imageUrl": "",
+   "figureSpecId": "MC4-P2Q20",
+   "imageDescription": "Square W bottom-left, X bottom-right, Y top-right, Z top-left. E one third along WX from W, F three quarters along YZ from Y. Draw diagonal WY and segment EF, label their intersection H. Do not mark ratio labels in the figure (WE:EX=1:2 and YF:FZ=3:1 are stated in the stem); no area shading or answer values.",
+   "designId": "MATH-SET-4-Q20",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A counts only half the lower base times the height; B treats the two bases as both EX; D treats both bases as YF.",
+    "reasoning": "Let the side length be $s$. With $W$ as origin and $WX$ horizontal, use the side length as unit. Then $E=(1/3,0)$, $F=(1/4,1)$, $EF$ has equation $x=1/3-y/12$, and $WY$ has equation $x=y$. Thus $H=(4/13,4/13)$. The area of $WEH$ is $2s^2/39=16$, so $s^2=312$. The area of $EXYF$ is $\\frac12(2/3+3/4)s^2=221$.",
+    "optionValues": [
+     "104",
+     "208",
+     "221",
+     "234"
+    ],
+    "reference": "2025 P2 Q17 — area of quadrilateral in parallelogram with several divided sides",
+    "skeleton": "normalise square side → diagonal–transversal intersection → invert triangle area scale → trapezium",
+    "skeleton-differs": "Intersection of one diagonal with a transversal between opposite sides supplies the scale; no multiple internal triangle area relations."
+   }
+  },
+  {
+   "questionNumber": 21,
+   "topicCode": "PLANE",
+   "categoryZh": "正多邊形",
+   "categoryEn": "Regular polygons",
+   "questionTextZh": "某正多邊形的頂點依次由 $A,B,C,D,E$ 開始命名。由 $A$ 引出的對角線中，恰有 $9$ 條比 $AE$ 長。下列何者正確？\nI. 由 $A$ 引出的對角線中，恰有 $8$ 對互相垂直的對角線。\nII. 恰有 $7$ 條對角線平行於 $AB$。\nIII. 恰有 $8$ 條對角線垂直於 $AB$。",
+   "questionTextEn": "The vertices of a regular polygon are named consecutively starting with $A,B,C,D,E$. Of the diagonals from $A$, exactly $9$ are longer than $AE$. Which of the following are true?\nI. There are exactly $8$ pairs of mutually perpendicular diagonals from $A$.\nII. Exactly $7$ diagonals are parallel to $AB$.\nIII. Exactly $8$ diagonals are perpendicular to $AB$.",
+   "options": {
+    "A": "只有 I 及 III",
+    "B": "只有 II 及 III",
+    "C": "只有 I 及 II",
+    "D": "I、II 及 III 均正確"
+   },
+   "optionsEn": {
+    "A": "I and III only",
+    "B": "II and III only",
+    "C": "I and II only",
+    "D": "I, II and III are true"
+   },
+   "answer": "B",
+   "section": "A",
+   "mcType": "statements",
+   "sharedStemId": "",
+   "difficultyGrade": 4.5,
+   "difficultyScore": 4.5,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q21",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A counts the perpendicular chords but forgets to remove adjacent-vertex sides in I and undercounts the parallel class by excluding valid opposite chords in II; C includes the two adjacent-vertex pairs in I and treats self-pairings as reducing the perpendicular count further in III; D counts segments rather than diagonals in I.",
+    "reasoning": "Let the polygon have $n$ vertices, indexed $0,1,\\ldots,n-1$ with $A$ indexed $0$. The other endpoints of diagonals from $A$ longer than $AE$ have indices $5$ to $n-5$, so $n-9=9$ and $n=18$. By the angle-in-a-semicircle property, two segments from $A$ are perpendicular exactly when their other endpoints are the ends of a diameter. Excluding the diameter through $A$ and the two diameters containing its adjacent vertices leaves $6$ pairs of diagonals, so I is false. A chord is perpendicular to the radius bisecting its central angle: chord directions are parallel when endpoint index sums have the same remainder modulo $18$, and perpendicular when the remainders differ by $9$. The sum remainder for chords parallel to $AB$ is $1$: there are $9$ chords, of which $2$ are sides, so II is true. The remainder for perpendicular chords is $10$: excluding the two self-pairings leaves $8$ chords, all diagonals, so III is true. Only II and III are true.",
+    "optionValues": [],
+    "reference": "2024 P2 Q20 — regular polygon inferred from interior-angle sum",
+    "skeleton": "recover polygon order from strict chord-length cutoff → exclude side endpoints in diameter pair count → classify chord directions by endpoint sums → remove sides and self-pairings",
+    "skeleton-differs": "Instead of determining order from an interior-angle sum or the baseline's inscribed angle, invert a strict chord count and distinguish admissible diagonals from sides and degenerate chords in two direction classes."
+   }
+  },
+  {
+   "questionNumber": 22,
+   "topicCode": "CIRC",
+   "categoryZh": "圓幾何",
+   "categoryEn": "Circle geometry",
+   "questionTextZh": "圖中，$J,K,L,M$ 依次位於同一圓上，$JL$ 與 $KM$ 相交於 $T$。已知 $JL=LM$、$\\angle JTK=82^\\circ$ 及 $\\angle JML=57^\\circ$。求 $\\angle KLM$。",
+   "questionTextEn": "In the figure, $J,K,L,M$ lie in order on a circle, and $JL$ and $KM$ intersect at $T$. It is given that $JL=LM$, $\\angle JTK=82^\\circ$ and $\\angle JML=57^\\circ$. Find $\\angle KLM$.",
+   "options": {
+    "A": "$66^\\circ$",
+    "B": "$89^\\circ$",
+    "C": "$91^\\circ$",
+    "D": "$98^\\circ$"
+   },
+   "optionsEn": {
+    "A": "$66^\\circ$",
+    "B": "$89^\\circ$",
+    "C": "$91^\\circ$",
+    "D": "$98^\\circ$"
+   },
+   "answer": "C",
+   "section": "A",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 4.5,
+   "difficultyScore": 4.5,
+   "hasImage": true,
+   "imageUrl": "",
+   "figureSpecId": "MC4-P2Q22",
+   "imageDescription": "Circle with J,K,L,M clockwise in that order. Draw sides JK, KL, LM, MJ and chords JL, KM intersecting at T. J and K relatively close, K and L next, LM and MJ longer. Mark equal ticks on JL and LM; label only the given angles JTK 82° and JML 57°. No central arc measures or target angle labels. Schematic, not necessarily to scale.",
+   "designId": "MATH-SET-4-Q22",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A reports half MJ; B uses supplementary arc; D misuses intersecting angle.",
+    "reasoning": "Arc $JKL$ measures $114^\\circ$. Since $JL=LM$, arc $LM$ measures $114^\\circ$ or $246^\\circ$; the latter leaves no positive arc for $MJ$. By $\\angle JTK=82^\\circ$, arcs $JK$ and $LM$ total $164^\\circ$. Thus arcs $JK$ and $KL$ measure $50^\\circ$ and $64^\\circ$. The required angle is $(360^\\circ-64^\\circ-114^\\circ)/2=91^\\circ$.",
+    "optionValues": [
+     "66",
+     "89",
+     "91",
+     "98"
+    ],
+    "reference": "2015 P2 Q20 — diameter and equal chords",
+    "skeleton": "equal chord gives arc alternatives → intersecting-chord angle eliminates major alternative → cyclic angle",
+    "skeleton-differs": "An interior intersection angle constrains equal-chord arc choices; no diameter is given."
+   }
+  },
+  {
+   "questionNumber": 23,
+   "topicCode": "COORD",
+   "categoryZh": "反射及旋轉",
+   "categoryEn": "Reflection and rotation",
+   "questionTextZh": "點 $P=(-6,11)$ 對 $x$ 軸作反射至 $R$，再將 $R$ 繞點 $C$ 逆時針旋轉 $90^\\circ$ 至 $Q=(9,-2)$。求 $C$ 的坐標。",
+   "questionTextEn": "The point $P=(-6,11)$ is reflected in the $x$-axis to $R$. Then $R$ is rotated anticlockwise about $C$ through $90^\\circ$ to $Q=(9,-2)$. Find the coordinates of $C$.",
+   "options": {
+    "A": "$(3,-1)$",
+    "B": "$(-3,1)$",
+    "C": "$(1,-3)$",
+    "D": "$(-1,3)$"
+   },
+   "optionsEn": {
+    "A": "$(3,-1)$",
+    "B": "$(-3,1)$",
+    "C": "$(1,-3)$",
+    "D": "$(-1,3)$"
+   },
+   "answer": "B",
+   "section": "A",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 3.5,
+   "difficultyScore": 3.5,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q23",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A reverses centre signs; C swaps coordinates; D swaps and reverses signs.",
+    "reasoning": "$R=(-6,-11)$. Let $C=(h,j)$. The rotated coordinates are $(h+j+11,j-h-6)$, giving $h+j=-2$, $j-h=4$ and $C=(-3,1)$.",
+    "optionValues": [],
+    "reference": "2024 P2 Q24 — origin rotation followed by reflection in vertical line",
+    "skeleton": "reflect → parameterise rotation about unknown centre → solve two equations",
+    "skeleton-differs": "The rotation centre is unknown and not necessarily the origin; both coordinates are recovered."
+   }
+  },
+  {
+   "questionNumber": 24,
+   "topicCode": "TRIG",
+   "categoryZh": "三角比",
+   "categoryEn": "Trigonometric ratios",
+   "questionTextZh": "圖中，$\\angle JKL=\\angle KLM=90^\\circ$，且 $J$ 與 $M$ 分居直線 $KL$ 兩側。設 $\\angle KJL=\\alpha=24^\\circ$ 及 $\\angle KML=\\beta=57^\\circ$。求 $\\dfrac{JK+LM}{JL+KM}$，準確至三位有效數字。（圖形不按比例。）",
+   "questionTextEn": "In the figure, $\\angle JKL=\\angle KLM=90^\\circ$, and $J$ and $M$ lie on opposite sides of $KL$. Let $\\angle KJL=\\alpha=24^\\circ$ and $\\angle KML=\\beta=57^\\circ$. Find $\\dfrac{JK+LM}{JL+KM}$ correct to $3$ significant figures. (The figure is not drawn to scale.)",
+   "options": {
+    "A": "$0.793$",
+    "B": "$0.673$",
+    "C": "$0.864$",
+    "D": "$0.721$"
+   },
+   "optionsEn": {
+    "A": "$0.793$",
+    "B": "$0.673$",
+    "C": "$0.864$",
+    "D": "$0.721$"
+   },
+   "answer": "A",
+   "section": "A",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 4,
+   "difficultyScore": 4,
+   "hasImage": true,
+   "imageUrl": "",
+   "figureSpecId": "MC4-P2Q24",
+   "imageDescription": "K at lower end of vertical KL, L at upper end. J to left of K on horizontal through K; M to right of L on horizontal through L. Draw JK, JL, KL, LM, KM. Mark right angles at K and L and α at J, β at M. No numerical lengths or ratio labels.",
+   "designId": "MATH-SET-4-Q24",
+   "_verify": {
+    "correctCount": 1,
+    "note": "Loophole fix: numeric alpha/beta, 3 s.f. Verified from original formula: value 0.79306...",
+    "reasoning": "$\\frac{JK+LM}{JL+KM}=\\frac{\\cos\\alpha\\sin\\beta+\\sin\\alpha\\cos\\beta}{\\sin\\beta+\\sin\\alpha}$; with $\\alpha=24^\\circ,\\beta=57^\\circ$ this is $0.793$ (3 s.f.).",
+    "optionValues": [],
+    "reference": "2024 P2 Q23 — side ratio in right triangles",
+    "skeleton": "normalize both sums by common hypotenuse → bridge shared leg for numerator and denominator → combine ratios",
+    "skeleton-differs": "A quotient of sums requires four separate side ratios, rather than one product of two trig ratios."
+   }
+  },
+  {
+   "questionNumber": 25,
+   "topicCode": "LOCUS",
+   "categoryZh": "軌跡",
+   "categoryEn": "Loci",
+   "questionTextZh": "點 $A=(-4,3)$ 及 $B=(8,3)$。設 $P=(x,y)$ 為動點，使 $PA^2+PB^2=170$。求 $P$ 的軌跡方程。",
+   "questionTextEn": "The points $A=(-4,3)$ and $B=(8,3)$ are fixed. Let $P=(x,y)$ be a moving point such that $PA^2+PB^2=170$. Find the equation of the locus of $P$.",
+   "options": {
+    "A": "$(x-2)^2+(y-3)^2=49$",
+    "B": "$(x-2)^2+(y-3)^2=85$",
+    "C": "$(x+2)^2+(y+3)^2=49$",
+    "D": "$(x-2)^2+(y-3)^2=98$"
+   },
+   "optionsEn": {
+    "A": "$(x-2)^2+(y-3)^2=49$",
+    "B": "$(x-2)^2+(y-3)^2=85$",
+    "C": "$(x+2)^2+(y+3)^2=49$",
+    "D": "$(x-2)^2+(y-3)^2=98$"
+   },
+   "answer": "A",
+   "section": "A",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 4,
+   "difficultyScore": 4,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q25",
+   "_verify": {
+    "correctCount": 1,
+    "note": "B neglects fixed separation term; C reverses centre; D misses dividing by two.",
+    "reasoning": "$(x+4)^2+(y-3)^2+(x-8)^2+(y-3)^2=170$. Simplifying gives $2(x-2)^2+2(y-3)^2+72=170$, hence $(x-2)^2+(y-3)^2=49$.",
+    "optionValues": [],
+    "reference": "2015 P2 Q24 — locus equidistant from two points",
+    "skeleton": "sum two squared distances → complete square jointly → identify radius",
+    "skeleton-differs": "A sum of squared distances to two foci generates a circle; neither individual distance is constant."
+   }
+  },
+  {
+   "questionNumber": 26,
+   "topicCode": "LINE",
+   "categoryZh": "中線及直線方程",
+   "categoryEn": "Medians and equations of straight lines",
+   "questionTextZh": "在 $\\triangle JKL$ 中，$J=(-3,8)$、$K=(7,-6)$，而 $L$ 位於 $x$ 軸上。由 $J$ 作出的中線的斜率為 $-2$。求由 $K$ 作出的中線的方程。",
+   "questionTextEn": "In $\\triangle JKL$, $J=(-3,8)$, $K=(7,-6)$ and $L$ lies on the $x$-axis. The median from $J$ has slope $-2$. Find the equation of the median from $K$.",
+   "options": {
+    "A": "$19x+20y=13$",
+    "B": "$20x-19y=254$",
+    "C": "$20x+19y=52$",
+    "D": "$20x+19y=26$"
+   },
+   "optionsEn": {
+    "A": "$19x+20y=13$",
+    "B": "$20x-19y=254$",
+    "C": "$20x+19y=52$",
+    "D": "$20x+19y=26$"
+   },
+   "answer": "D",
+   "section": "A",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 3.5,
+   "difficultyScore": 3.5,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q26",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A interchanges slope numerator and denominator; B reverses slope; C doubles intercept.",
+    "reasoning": "Let $L=(l,0)$. The mid-point of $KL$ is $((7+l)/2,-3)$. The slope gives $-11=-2((7+l)/2+3)$, hence $l=-2$. The mid-point of $JL$ is $(-5/2,4)$, so the line joining it to $K$ is $20x+19y=26$.",
+    "optionValues": [],
+    "reference": "2024 P2 Q25 — line and perpendicular-bisector intersection",
+    "skeleton": "inverse midpoint slope → recover unknown vertex → midpoint of another side → equation",
+    "skeleton-differs": "One median determines the unknown vertex before a different median is formed."
+   }
+  },
+  {
+   "questionNumber": 27,
+   "topicCode": "CIRCEQ",
+   "categoryZh": "圓與弦",
+   "categoryEn": "Circles and chords",
+   "questionTextZh": "圓 $C$ 的方程為 $x^2+y^2+4x-10y-140=0$。$C$ 的一條長為 $24$ 的弦的中點位於直線 $y=1$ 上。若該弦的斜率為正數，求該斜率。",
+   "questionTextEn": "The equation of circle $C$ is $x^2+y^2+4x-10y-140=0$. The mid-point of a chord of $C$ of length $24$ lies on the straight line $y=1$. If the slope of the chord is positive, find that slope.",
+   "options": {
+    "A": "$\\frac35$",
+    "B": "$\\frac34$",
+    "C": "$\\frac45$",
+    "D": "$\\frac43$"
+   },
+   "optionsEn": {
+    "A": "$\\frac35$",
+    "B": "$\\frac34$",
+    "C": "$\\frac45$",
+    "D": "$\\frac43$"
+   },
+   "answer": "B",
+   "section": "A",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 4.5,
+   "difficultyScore": 4.5,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q27",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A divides horizontal offset by radial offset; C divides vertical offset by radial offset; D takes slope magnitude of centre-to-mid-point segment.",
+    "reasoning": "The centre is $(-2,5)$ and the radius is $13$. The distance from the centre to the chord mid-point is $\\sqrt{169-144}=5$. If the mid-point is $(m,1)$, then $(m+2)^2+16=25$, so $m=-5$ or $1$. The chord is perpendicular to the line from the centre to its mid-point, giving slopes $-3/4$ or $3/4$. Choose $3/4$.",
+    "optionValues": [
+     "3/5",
+     "3/4",
+     "4/5",
+     "4/3"
+    ],
+    "reference": "2021 P1 Q13 — circle equation and locus",
+    "skeleton": "complete square → chord offset from half-length → two possible midpoints → sign selects perpendicular slope",
+    "skeleton-differs": "The chord length and midpoint line are known, so the slope is recovered with branch selection."
+   }
+  },
+  {
+   "questionNumber": 28,
+   "topicCode": "DISP",
+   "categoryZh": "幹葉圖及概率",
+   "categoryEn": "Stem-and-leaf diagrams and probability",
+   "questionTextZh": "圖中的幹葉圖顯示某工場製作 $18$ 個木框各所需的分鐘數。現加入一個木框的製作時間，其數值等於原分佈的中位數。從新分佈隨機選取一個數據。求該數據等於新分佈的中位數或下四分位數的概率。",
+   "questionTextEn": "The stem-and-leaf diagram shows the numbers of minutes taken to make each of $18$ wooden frames in a workshop. A new production time equal to the median of the original distribution is added. A data value is randomly selected from the new distribution. Find the probability that it equals the new median or lower quartile.",
+   "options": {
+    "A": "$\\frac1{19}$",
+    "B": "$\\frac2{19}$",
+    "C": "$\\frac3{19}$",
+    "D": "$\\frac4{19}$"
+   },
+   "optionsEn": {
+    "A": "$\\frac1{19}$",
+    "B": "$\\frac2{19}$",
+    "C": "$\\frac3{19}$",
+    "D": "$\\frac4{19}$"
+   },
+   "answer": "D",
+   "section": "A",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 4,
+   "difficultyScore": 4,
+   "hasImage": true,
+   "imageUrl": "",
+   "figureSpecId": "MC4-P2Q28",
+   "imageDescription": "Stem-and-leaf diagram, ruled vertical separator and underlined headings: 幹（十位） / Stem (tens); 葉（個位） / Leaf (units). Rows: 1 | 2 6 8; 2 | 0 2 2 2 6 9; 3 | 1 3 3 5 6 8; 4 | 0 2 5. Key: 圖例 / Key: 1 | 2 = 12 min. No highlighting or quartile marks.",
+   "designId": "MATH-SET-4-Q28",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A counts only median; B counts the two target values once each; C counts only lower-quartile occurrences.",
+    "reasoning": "The original median is $(29+31)/2=30$. After adding $30$, the new median is the 10th value, $30$, and the lower quartile is the 5th value, $22$. There is one $30$ and three $22$s, giving probability $4/19$.",
+    "optionValues": [
+     "1/19",
+     "2/19",
+     "3/19",
+     "4/19"
+    ],
+    "reference": "2021 P1 Q9 — frequency distribution from probability",
+    "skeleton": "infer original median → insert it into ordered distribution → recompute quartile → count tied values",
+    "skeleton-differs": "A new record changes sample parity and the event is the union of two exact order-statistic values."
+   }
+  },
+  {
+   "questionNumber": 29,
+   "topicCode": "DISP",
+   "categoryZh": "框線圖",
+   "categoryEn": "Box-and-whisker diagrams",
+   "questionTextZh": "圖中框線圖顯示分佈 $A$。分佈 $B$ 由 $A$ 的每個數據乘以同一正數再加上同一常數而得。若 $B$ 的分佈域為 $42$，求 $B$ 的四分位數間距。",
+   "questionTextEn": "The box-and-whisker diagram shows distribution $A$. Distribution $B$ is obtained by multiplying every value of $A$ by the same positive number and then adding the same constant. If the range of $B$ is $42$, find the inter-quartile range of $B$.",
+   "options": {
+    "A": "$12$",
+    "B": "$18$",
+    "C": "$21$",
+    "D": "$24$"
+   },
+   "optionsEn": {
+    "A": "$12$",
+    "B": "$18$",
+    "C": "$21$",
+    "D": "$24$"
+   },
+   "answer": "C",
+   "section": "A",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 3,
+   "difficultyScore": 3,
+   "hasImage": true,
+   "imageUrl": "",
+   "figureSpecId": "MC4-P2Q29",
+   "imageDescription": "Horizontal box-and-whisker diagram of A on a linear axis labelled with ticks at every integer from 12 to 40, numeric labels at even integers only (do not print 19, 23 or 31 as numeric labels; quartile/median positions are read from the axis). Whiskers at 14 and 38; box from 19 to 31; median line at 23. Label A beside plot. No printed quartile labels or computed spreads.",
+   "designId": "MATH-SET-4-Q29",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A ignores scale; B adds range difference; D uses original range.",
+    "reasoning": "The range of $A$ is $38-14=24$ and its inter-quartile range is $31-19=12$. Both spreads are multiplied by $42/24$, so the required value is $12\\times42/24=21$.",
+    "optionValues": [
+     "12",
+     "18",
+     "21",
+     "24"
+    ],
+    "reference": "2025 P1 Q12 — compare stem-and-leaf and box-and-whisker distributions",
+    "skeleton": "read two original spreads → infer positive scale from new range → scale IQR",
+    "skeleton-differs": "Uses a transformed distribution rather than an unknown quartile on one box plot."
+   }
+  },
+  {
+   "questionNumber": 30,
+   "topicCode": "DISP",
+   "categoryZh": "平均值",
+   "categoryEn": "Mean",
+   "questionTextZh": "兩個小組分別有 $18$ 及 $26$ 名參加者，其中 $6$ 人同屬兩組。兩組參加者的平均年齡分別為 $36$ 及 $39$ 歲。全部不同參加者的平均年齡為 $39$ 歲。求同屬兩組者的平均年齡（以歲為單位）。",
+   "questionTextEn": "Two groups have $18$ and $26$ participants respectively, of whom $6$ belong to both groups. The mean ages of the two groups are $36$ and $39$ years respectively. The mean age of all distinct participants is $39$ years. Find the mean age of those belonging to both groups (in years).",
+   "options": {
+    "A": "$27$",
+    "B": "$30$",
+    "C": "$36$",
+    "D": "$39$"
+   },
+   "optionsEn": {
+    "A": "$27$",
+    "B": "$30$",
+    "C": "$36$",
+    "D": "$39$"
+   },
+   "answer": "B",
+   "section": "A",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 3.5,
+   "difficultyScore": 3.5,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q30",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A miscounts overlap total; C uses first group mean; D uses union mean.",
+    "reasoning": "There are $18+26-6=38$ distinct participants. The total age of the overlap is $18\\times36+26\\times39-38\\times39=180$. Its mean age is $30$ years.",
+    "optionValues": [
+     "27",
+     "30",
+     "36",
+     "39"
+    ],
+    "reference": "2021 P1 Q11 — frequency table mean and changing sample",
+    "skeleton": "add group totals with duplicate members → subtract distinct total → divide overlap",
+    "skeleton-differs": "Overlapping sets require inclusion–exclusion on sums, unlike disjoint weighted means."
+   }
+  },
+  {
+   "questionNumber": 31,
+   "topicCode": "ALG",
+   "categoryZh": "H.C.F. 及 L.C.M.",
+   "categoryEn": "H.C.F. and L.C.M.",
+   "questionTextZh": "兩個首項係數均為 $1$ 的多項式 $F(x)$ 及 $G(x)$ 的 H.C.F. 為 $x^2-x-12$，L.C.M. 為 $(x-4)^2(x+3)^2(x+1)$。若 $F(x)=(x-4)^2(x+3)$，求 $G(x)$。",
+   "questionTextEn": "Two polynomials with leading coefficient $1$, $F(x)$ and $G(x)$ have H.C.F. $x^2-x-12$ and L.C.M. $(x-4)^2(x+3)^2(x+1)$. If $F(x)=(x-4)^2(x+3)$, find $G(x)$.",
+   "options": {
+    "A": "$(x-4)(x+3)(x+1)$",
+    "B": "$(x-4)^2(x+3)(x+1)$",
+    "C": "$(x+3)^2(x+1)$",
+    "D": "$(x-4)(x+3)^2(x+1)$"
+   },
+   "optionsEn": {
+    "A": "$(x-4)(x+3)(x+1)$",
+    "B": "$(x-4)^2(x+3)(x+1)$",
+    "C": "$(x+3)^2(x+1)$",
+    "D": "$(x-4)(x+3)^2(x+1)$"
+   },
+   "answer": "D",
+   "section": "B",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 4,
+   "difficultyScore": 4,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q31",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A misses max power of x+3; B swaps powers; C drops shared factor x−4.",
+    "reasoning": "The H.C.F. is $(x-4)(x+3)$. As $F$ has two factors $x-4$, $G$ has exactly one; as $F$ has one factor $x+3$, $G$ must have two. It must also have $x+1$. Thus $G(x)=(x-4)(x+3)^2(x+1)$.",
+    "optionValues": [],
+    "reference": "2025 P2 Q32 — L.C.M. of three factorizable polynomials",
+    "skeleton": "factor H.C.F. → enforce min and max powers for two polynomials → recover missing factor",
+    "skeleton-differs": "Given both aggregate factorizations, invert them to recover an entire monic polynomial."
+   }
+  },
+  {
+   "questionNumber": 32,
+   "topicCode": "NUMSYS",
+   "categoryZh": "十六進制",
+   "categoryEn": "Hexadecimal numbers",
+   "questionTextZh": "在十六進制下，$\\mathrm{(5B}a\\mathrm{C)}_{16}+\\mathrm{(}b\\mathrm{E9)}_{16}=(\\mathrm{62A5})_{16}$，其中 $a$ 及 $b$ 各代表一個十六進制數字。求兩個數字的十進制值之積。",
+   "questionTextEn": "In hexadecimal, $\\mathrm{(5B}a\\mathrm{C)}_{16}+\\mathrm{(}b\\mathrm{E9)}_{16}=(\\mathrm{62A5})_{16}$, where $a$ and $b$ each represent a hexadecimal digit. Find the product of their decimal values.",
+   "options": {
+    "A": "$60$",
+    "B": "$66$",
+    "C": "$72$",
+    "D": "$77$"
+   },
+   "optionsEn": {
+    "A": "$60$",
+    "B": "$66$",
+    "C": "$72$",
+    "D": "$77$"
+   },
+   "answer": "B",
+   "section": "B",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 4,
+   "difficultyScore": 4,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q32",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A uses a=10 rather than 11; C uses a=12; D uses b=7 rather than 6.",
+    "reasoning": "The units give $12+9=21$, carrying $1$. The sixteens column gives $a+14+1=26$, so $a=11$, carrying $1$. The 256s column gives $11+b+1=18$, so $b=6$. The product is $66$.",
+    "optionValues": [
+     "60",
+     "66",
+     "72",
+     "77"
+    ],
+    "reference": "2025 P2 Q31 — hexadecimal representation as powers",
+    "skeleton": "recover low carry → reverse two higher digit additions → decimal product",
+    "skeleton-differs": "Instead of conversion of a fixed numeral, reverse a hexadecimal addition with two unknown digits."
+   }
+  },
+  {
+   "questionNumber": 33,
+   "topicCode": "EXPLOG",
+   "categoryZh": "對數圖像截距",
+   "categoryEn": "Intercepts of logarithmic graphs",
+   "questionTextZh": "圖像 $y=\\log_4 x-h$ 及 $y=\\log_2 x+h$ 相交於一點，其 $x$ 坐標為 $1/64$。兩圖像分別交 $x$ 軸於 $S$ 及 $T$，而 $O$ 為原點。求 $OS:OT$。",
+   "questionTextEn": "The graphs of $y=\\log_4 x-h$ and $y=\\log_2 x+h$ intersect at a point with $x$-coordinate $1/64$. They meet the $x$-axis at $S$ and $T$ respectively, and $O$ is the origin. Find $OS:OT$.",
+   "options": {
+    "A": "$8\\sqrt2:1$",
+    "B": "$16:1$",
+    "C": "$16\\sqrt2:1$",
+    "D": "$32\\sqrt2:1$"
+   },
+   "optionsEn": {
+    "A": "$8\\sqrt2:1$",
+    "B": "$16:1$",
+    "C": "$16\\sqrt2:1$",
+    "D": "$32\\sqrt2:1$"
+   },
+   "answer": "C",
+   "section": "B",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 4.5,
+   "difficultyScore": 4.5,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q33",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A loses a factor of two; B drops the radical factor; D doubles the ratio.",
+    "reasoning": "$-3-h=-6+h$, so $h=3/2$. Then $OS=4^{3/2}=8$ and $OT=2^{-3/2}$. The ratio is $16\\sqrt2:1$.",
+    "optionValues": [],
+    "reference": "2025 P2 Q34 — logarithmic/exponential graph intersection statements",
+    "skeleton": "use common intersection to determine vertical shifts → solve both zero equations → divide intercept distances",
+    "skeleton-differs": "The parameter is not given and depends on the common intersection of two logarithmic curves."
+   }
+  },
+  {
+   "questionNumber": 34,
+   "topicCode": "EXPLOG",
+   "categoryZh": "對數線性關係",
+   "categoryEn": "Linear relations in logarithms",
+   "questionTextZh": "圖中，$\\log_3 y$ 為 $\\log_3 x$ 的線性函數，其中 $x,y>0$。若 $y=9x$，求 $x$。",
+   "questionTextEn": "In the figure, $\\log_3 y$ is a linear function of $\\log_3 x$, where $x,y>0$. If $y=9x$, find $x$.",
+   "options": {
+    "A": "$3^{-1/5}$",
+    "B": "$3^{1/5}$",
+    "C": "$3^{1/2}$",
+    "D": "$3^2$"
+   },
+   "optionsEn": {
+    "A": "$3^{-1/5}$",
+    "B": "$3^{1/5}$",
+    "C": "$3^{1/2}$",
+    "D": "$3^2$"
+   },
+   "answer": "B",
+   "section": "B",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 4.5,
+   "difficultyScore": 4.5,
+   "hasImage": true,
+   "imageUrl": "",
+   "figureSpecId": "MC4-P2Q34",
+   "imageDescription": "Rectangular coordinate axes labelled log₃ x horizontally and log₃ y vertically; origin O. Straight descending line through marked points (-1,4) and (3,-2), both coordinates printed beside points. Equal unit tick spacing, axes extend from x=-2 to 4 and y=-3 to 5. Do not show y=9x line or intersection.",
+   "designId": "MATH-SET-4-Q34",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A sign error in rearranging; C omits u on right; D uses multiplier 9 as x.",
+    "reasoning": "Let $u=\\log_3 x$ and $v=\\log_3 y$. The line shown is $v=5/2-3u/2$. Since $y=9x$, $v=2+u$. Solving gives $u=1/5$, so $x=3^{1/5}$.",
+    "optionValues": [
+     "3**(-1/5)",
+     "3**(1/5)",
+     "sqrt(3)",
+     "9"
+    ],
+    "reference": "2025 P2 Q33 — log-linear graph determines power exponent",
+    "skeleton": "recover line from two points → express second nonlinear condition in log coordinates → intersect → exponentiate",
+    "skeleton-differs": "A second relation is imposed on the original variables; the requested value is an intersection, not an exponent read from the slope."
+   }
+  },
+  {
+   "questionNumber": 35,
+   "topicCode": "CPLX",
+   "categoryZh": "複數",
+   "categoryEn": "Complex numbers",
+   "questionTextZh": "設 $z=a+bi$，其中 $a$ 及 $b$ 為實數。已知 $(z-2i)^2$ 的實部及虛部分別為 $21$ 及 $-20$。下列何者必為正確？\nI. $z^2$ 的實部為 $25$。\nII. $\\frac{z}{2-i}$ 的虛部為正數。\nIII. $\\frac{z}{1+i}$ 的實部為正數。",
+   "questionTextEn": "Let $z=a+bi$, where $a$ and $b$ are real. The real and imaginary parts of $(z-2i)^2$ are $21$ and $-20$ respectively. Which of the following must be true?\nI. The real part of $z^2$ is $25$.\nII. The imaginary part of $\\frac{z}{2-i}$ is positive.\nIII. The real part of $\\frac{z}{1+i}$ is positive.",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 II",
+    "C": "只有 II 及 III",
+    "D": "只有 I 及 III"
+   },
+   "optionsEn": {
+    "A": "I and II only",
+    "B": "II only",
+    "C": "II and III only",
+    "D": "I and III only"
+   },
+   "answer": "B",
+   "section": "B",
+   "mcType": "statements",
+   "sharedStemId": "",
+   "difficultyGrade": 4.5,
+   "difficultyScore": 4.5,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q35",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A retains only the positive-real branch for I but checks both branches for III; C replaces the signed real part in III by its magnitude; D retains only z=5 for I and III and conjugates the wrong factor in II.",
+    "reasoning": "Put $c=b-2$. Comparing real and imaginary parts gives $a^2-c^2=21$ and $ac=-10$. Hence $a^2(a^2-21)=100$, or $(a^2-25)(a^2+4)=0$. Since $a$ is real, $a^2=25$; thus $(a,c)=(5,-2)$ or $(-5,2)$, giving $z=5$ or $z=-5+4i$. The real parts of $z^2$ are $25$ and $9$, so I is not necessary. The imaginary part of $\\frac{z}{2-i}$ is $\\frac{a+2b}{5}$, giving $1$ and $\\frac35$, both positive; II is true. The real part of $\\frac{z}{1+i}$ is $\\frac{a+b}{2}$, giving $\\frac52$ and $-\\frac12$, so III is not necessary. Only II must be true.",
+    "optionValues": [],
+    "reference": "2024 P2 Q7 — parameter-dependent quadratic roots",
+    "skeleton": "split shifted complex square into real equations → eliminate variable through product → reject negative square → retain both correlated branches → rationalise two quotients and test sign invariants",
+    "skeleton-differs": "The reference uses a parameter in a real quadratic; here two coupled real equations from a complex square require both signed branches and two independent quotient tests. Unlike the baseline, no zero-real-part quotient condition or reciprocal of z is given."
+   }
+  },
+  {
+   "questionNumber": 36,
+   "topicCode": "SEQ",
+   "categoryZh": "等比數列",
+   "categoryEn": "Geometric sequences",
+   "questionTextZh": "某實數等比數列的第 $n$ 項為 $T_n$。已知 $T_1+T_2=18$ 及 $T_3+T_4=72$。下列何者必為正確？\nI. $T_1+T_3>0$。\nII. $T_4>100$。\nIII. 該數列首六項之和為 $378$。",
+   "questionTextEn": "The $n$th term of a real geometric sequence is $T_n$. It is given that $T_1+T_2=18$ and $T_3+T_4=72$. Which of the following must be true?\nI. $T_1+T_3>0$.\nII. $T_4>100$.\nIII. The sum of the first six terms of the sequence is $378$.",
+   "options": {
+    "A": "只有 I 及 III",
+    "B": "只有 II 及 III",
+    "C": "只有 III",
+    "D": "只有 I 及 II"
+   },
+   "optionsEn": {
+    "A": "I and III only",
+    "B": "II and III only",
+    "C": "III only",
+    "D": "I and II only"
+   },
+   "answer": "C",
+   "section": "B",
+   "mcType": "statements",
+   "sharedStemId": "",
+   "difficultyGrade": 3.5,
+   "difficultyScore": 3.5,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q36",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A uses only the positive-ratio branch for I; B uses only the negative-ratio branch for II; D mixes the two branches for I and II and incorrectly sums the ungrouped terms using ratio 4.",
+    "reasoning": "Let the common ratio be $r$. Since $T_3+T_4=r^2(T_1+T_2)$, $r^2=4$, so $r=2$ or $r=-2$. From $T_1(1+r)=18$, the corresponding first terms are $6$ and $-18$; the values of $T_1+T_3$ are $30$ and $-90$, so I is not necessary. The fourth terms are $48$ and $144$, so II is not necessary. In both cases $T_5+T_6=4(T_3+T_4)=288$, and the sum of the first six terms is $18+72+288=378$; III is true. Only III must be true.",
+    "optionValues": [],
+    "reference": "2025 P2 Q37 — arithmetic sequence transformed into geometric sequence",
+    "skeleton": "group adjacent terms as paired sums → infer even-power ratio → recover different first terms via signed factor → compare branch-specific quantities → sum invariant grouped sequence",
+    "skeleton-differs": "The reference transforms an arithmetic sequence into geometric sequences. Here the given observations are sums, so the first term depends on a signed factor, and the invariant is a six-term sum rather than the baseline's odd-index identity."
+   }
+  },
+  {
+   "questionNumber": 37,
+   "topicCode": "INEQ",
+   "categoryZh": "二次不等式",
+   "categoryEn": "Quadratic inequalities",
+   "questionTextZh": "求實常數 $k$ 的取值範圍，使得不等式 $(k-2)x^2-8x+k+4\\ge0$ 對所有實數 $x$ 成立。",
+   "questionTextEn": "Find the range of values of the real constant $k$ such that $(k-2)x^2-8x+k+4\\ge0$ for all real $x$.",
+   "options": {
+    "A": "$k\\le-6\\text{ 或 }k\\ge4$",
+    "B": "$k>2$",
+    "C": "$k>4$",
+    "D": "$k\\ge4$"
+   },
+   "optionsEn": {
+    "A": "$k\\le-6\\text{ or }k\\ge4$",
+    "B": "$k>2$",
+    "C": "$k>4$",
+    "D": "$k\\ge4$"
+   },
+   "answer": "D",
+   "section": "B",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 4,
+   "difficultyScore": 4,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q37",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A ignores leading coefficient; B omits discriminant; C excludes double-root case.",
+    "reasoning": "If $k<2$, the graph opens downwards; if $k=2$, the linear expression cannot be non-negative for all $x$. Thus $k>2$. The discriminant $64-4(k-2)(k+4)=-4(k-4)(k+6)\\le0$, giving $k\\ge4$, including equality.",
+    "optionValues": [],
+    "reference": "2025 P2 Q5 — quadratic equation with parameter in right side",
+    "skeleton": "separate degenerate leading coefficient → require upward opening → discriminant bound → intersect",
+    "skeleton-differs": "The leading coefficient itself is variable; a discriminant-only condition includes invalid cases."
+   }
+  },
+  {
+   "questionNumber": 38,
+   "topicCode": "COORD",
+   "categoryZh": "坐標幾何及交點",
+   "categoryEn": "Coordinate geometry and intersections",
+   "questionTextZh": "圖中，$JKLM$ 為長方形，$JK=20$ cm、$KL=12$ cm。$Q$ 位於 $KL$ 上，且 $KQ=10$ cm。點 $P$ 位於 $JK$ 上，使 $MP$ 與 $JQ$ 的交點 $H$ 滿足 $HK=HM$。求 $PH$ 的長度（以 cm 為單位，準確至三位有效數字）。",
+   "questionTextEn": "In the figure, $JKLM$ is a rectangle with $JK=20$ cm and $KL=12$ cm. $Q$ lies on $KL$ such that $KQ=10$ cm. Point $P$ lies on $JK$ such that the intersection $H$ of $MP$ and $JQ$ satisfies $HK=HM$. Find the length of $PH$ (in cm, correct to 3 significant figures).",
+   "options": {
+    "A": "$4.57$",
+    "B": "$5.63$",
+    "C": "$7.25$",
+    "D": "$10.2$"
+   },
+   "optionsEn": {
+    "A": "$4.57$",
+    "B": "$5.63$",
+    "C": "$7.25$",
+    "D": "$10.2$"
+   },
+   "answer": "C",
+   "section": "B",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 5,
+   "difficultyScore": 5,
+   "hasImage": true,
+   "imageUrl": "",
+   "figureSpecId": "MC4-P2Q38",
+   "imageDescription": "Rectangle J bottom-left, K bottom-right, L top-right, M top-left; horizontal JK 20 cm, vertical KL 12 cm. Q on KL 10 cm above K. P strictly inside JK; schematic, not to scale (P's position along JK is not a given and must not be read from the figure). Draw MP and JQ, label crossing H. Do not draw segments HK or HM, and do not add equal tick marks (HK=HM is stated in the stem). Do not draw coordinates, bisector, or numeric PH.",
+   "designId": "MATH-SET-4-Q38",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A reports y-coordinate; B reports horizontal separation; D reports JH.",
+    "reasoning": "Take $J=(0,0)$, $K=(20,0)$, $M=(0,12)$ and $Q=(20,10)$. Let $H=(x,y)$; then $y=x/2$. From $HK=HM$, $(x-20)^2+y^2=x^2+(y-12)^2$, so $40x-24y=256$. Solving gives $H=(64/7,32/7)$. As $M,H,P$ are collinear, $P=(192/13,0)$. Thus $PH=\\sqrt{(192/13-64/7)^2+(32/7)^2}\\approx7.25$ cm.",
+    "optionValues": [
+     "4.57",
+     "5.63",
+     "7.25",
+     "10.2"
+    ],
+    "reference": "2024 P1 Q12 — coordinate square with unknown vertex",
+    "skeleton": "construct bisector via distance equality → intersect known diagonal-like segment → infer unknown endpoint by collinearity → distance",
+    "skeleton-differs": "An equal-distance condition determines the intersection before the unknown side point can be located."
+   }
+  },
+  {
+   "questionNumber": 39,
+   "topicCode": "CIRC",
+   "categoryZh": "圓切線角度",
+   "categoryEn": "Angles involving circle tangents",
+   "questionTextZh": "圖中，$J,K,L,M$ 依次位於同一圓上。該圓在 $J$ 的切線與 $LK$ 的延長線相交於 $T$。若 $\\angle JMK=19^\\circ$ 及 $\\angle JML=62^\\circ$，求 $\\angle JTK$。",
+   "questionTextEn": "In the figure, $J,K,L,M$ lie in order on a circle. The tangent at $J$ intersects $LK$ produced at $T$. If $\\angle JMK=19^\\circ$ and $\\angle JML=62^\\circ$, find $\\angle JTK$.",
+   "options": {
+    "A": "$43^\\circ$",
+    "B": "$81^\\circ$",
+    "C": "$99^\\circ$",
+    "D": "$118^\\circ$"
+   },
+   "optionsEn": {
+    "A": "$43^\\circ$",
+    "B": "$81^\\circ$",
+    "C": "$99^\\circ$",
+    "D": "$118^\\circ$"
+   },
+   "answer": "C",
+   "section": "B",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 4,
+   "difficultyScore": 4,
+   "hasImage": true,
+   "imageUrl": "",
+   "figureSpecId": "MC4-P2Q39",
+   "imageDescription": "Circle with J at right, K upper-right, L upper-left, M lower-left, named consecutively anticlockwise. Draw the tangent at J and line LK produced beyond K; label their external intersection T. Draw JK, KL, LM, MJ and MK. Do not draw chord JL. Label the given angles JMK 19° and JML 62° with distinguishable nested arcs. Do not mark the target angle or derived arcs. Schematic, not necessarily to scale.",
+   "designId": "MATH-SET-4-Q39",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A subtracts supplied angles; B takes supplementary target; D reports interior angle at K.",
+    "reasoning": "$\\angle JLK=\\angle JMK=19^\\circ$ (angles in the same segment). By the tangent-chord theorem, $\\angle TJK=19^\\circ$. The cyclic quadrilateral gives $\\angle JKL=118^\\circ$, so $\\angle JKT=62^\\circ$. Thus $\\angle JTK=99^\\circ$.",
+    "optionValues": [
+     "43",
+     "81",
+     "99",
+     "118"
+    ],
+    "reference": "2025 P2 Q38 — tangent-chord angle with diameter and intersecting chords",
+    "skeleton": "same-segment angle → tangent-chord angle → cyclic opposite angle and exterior → triangle angle sum",
+    "skeleton-differs": "A tangent intersects an extended secant outside the circle, without diameter or internal chord intersection."
+   }
+  },
+  {
+   "questionNumber": 40,
+   "topicCode": "CIRCEQ",
+   "categoryZh": "圓方程及公共弦",
+   "categoryEn": "Circle equations and common chords",
+   "questionTextZh": "圓 $(x-1)^2+(y+2)^2=65$ 與圓 $(x-7)^2+(y-6)^2=85$ 相交於 $U$ 及 $V$。求以 $UV$ 為直徑的圓的方程。",
+   "questionTextEn": "The circles $(x-1)^2+(y+2)^2=65$ and $(x-7)^2+(y-6)^2=85$ intersect at $U$ and $V$. Find the equation of the circle with diameter $UV$.",
+   "options": {
+    "A": "$(x-\\frac{17}{5})^2+(y-\\frac65)^2=49$",
+    "B": "$(x-\\frac{17}{5})^2+(y+\\frac65)^2=49$",
+    "C": "$(x-4)^2+(y-\\frac65)^2=65$",
+    "D": "$(x-\\frac{17}{5})^2+(y-\\frac65)^2=65$"
+   },
+   "optionsEn": {
+    "A": "$(x-\\frac{17}{5})^2+(y-\\frac65)^2=49$",
+    "B": "$(x-\\frac{17}{5})^2+(y+\\frac65)^2=49$",
+    "C": "$(x-4)^2+(y-\\frac65)^2=65$",
+    "D": "$(x-\\frac{17}{5})^2+(y-\\frac65)^2=65$"
+   },
+   "answer": "A",
+   "section": "B",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 4.5,
+   "difficultyScore": 4.5,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q40",
+   "_verify": {
+    "correctCount": 1,
+    "note": "C takes midpoint of centres; B retains original radius; D reverses y coordinate.",
+    "reasoning": "Subtracting the equations gives $3x+4y=15$. The perpendicular distance from the first centre $(1,-2)$ to this line is $4$. The foot is $(17/5,6/5)$ (intersect the chord line with the line through the centre of slope $4/3$). Half the chord is $\\sqrt{65-16}=7$. The required equation is $(x-17/5)^2+(y-6/5)^2=49$.",
+    "optionValues": [],
+    "reference": "2015 P2 Q41 — circle tangent to given line",
+    "skeleton": "subtract two circle equations → obtain radical chord line → perpendicular projection → chord half-length",
+    "skeleton-differs": "The chord line is unknown and must be derived from two circles instead of given directly."
+   }
+  },
+  {
+   "questionNumber": 41,
+   "topicCode": "COORD",
+   "categoryZh": "垂心",
+   "categoryEn": "Orthocentres",
+   "questionTextZh": "三角形 $JKL$ 的頂點為 $J=(-3,1)$、$K=(5,5)$ 及 $L=(1,t)$，其中 $t>5$。若該三角形的垂心的 $x$ 坐標為 $-1$，求 $t$。",
+   "questionTextEn": "Triangle $JKL$ has vertices $J=(-3,1)$, $K=(5,5)$ and $L=(1,t)$, where $t>5$. If the $x$-coordinate of the orthocentre of the triangle is $-1$, find $t$.",
+   "options": {
+    "A": "$1+2\\sqrt5$",
+    "B": "$1+2\\sqrt6$",
+    "C": "$1+2\\sqrt7$",
+    "D": "$2+2\\sqrt6$"
+   },
+   "optionsEn": {
+    "A": "$1+2\\sqrt5$",
+    "B": "$1+2\\sqrt6$",
+    "C": "$1+2\\sqrt7$",
+    "D": "$2+2\\sqrt6$"
+   },
+   "answer": "B",
+   "section": "B",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 4.5,
+   "difficultyScore": 4.5,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q41",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A understates discriminant; C overstates discriminant; D uses the wrong midpoint of roots.",
+    "reasoning": "The slope of $JK$ is $1/2$, so the altitude from $L$ has slope $-2$. The orthocentre is $(-1,t+4)$. The altitude from $J$ is perpendicular to $KL$, so $\\frac{t+3}{2}\\cdot\\frac{t-5}{-4}=-1$, giving $t^2-2t-23=0$. The roots are $1\\pm2\\sqrt6$; $t>5$ selects $1+2\\sqrt6$.",
+    "optionValues": [
+     "1 + 2*sqrt(5)",
+     "1 + 2*sqrt(6)",
+     "1 + 2*sqrt(7)",
+     "2 + 2*sqrt(6)"
+    ],
+    "reference": "2015 P2 Q42 — orthocentre coordinate from three fixed vertices",
+    "skeleton": "derive one altitude with unknown vertex → infer orthocentre ordinate → second altitude yields quadratic → select admissible root",
+    "skeleton-differs": "The orthocentre is only partially known, and the missing vertex is found from a nonlinear equation."
+   }
+  },
+  {
+   "questionNumber": 42,
+   "topicCode": "PERM",
+   "categoryZh": "組合",
+   "categoryEn": "Combinations",
+   "questionTextZh": "有 $5$ 件不同的紡織品、$6$ 件不同的陶瓷品及 $4$ 件不同的版畫。現選出 $7$ 件物品作展覽，每類至少選一件，且恰有兩類所選的件數相同。共有多少種選法？",
+   "questionTextEn": "There are $5$ distinct textiles, $6$ distinct ceramic items and $4$ distinct prints. A total of $7$ items are chosen for an exhibition, with at least one from each category and exactly two categories having equal numbers chosen. How many selections are possible?",
+   "options": {
+    "A": "$4260$",
+    "B": "$4284$",
+    "C": "$4684$",
+    "D": "$5484$"
+   },
+   "optionsEn": {
+    "A": "$4260$",
+    "B": "$4284$",
+    "C": "$4684$",
+    "D": "$5484$"
+   },
+   "answer": "B",
+   "section": "B",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 4.5,
+   "difficultyScore": 4.5,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q42",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A omits (5, 1, 1); C counts (1, 3, 3) twice; D counts (2, 3, 2) twice.",
+    "reasoning": "The count patterns are permutations of $(5,1,1)$, $(3,2,2)$ or $(3,3,1)$. There are only four prints, so $(1,1,5)$ is excluded. Summing the eight feasible allocations gives $\\binom{5}{1}\\binom{6}{3}\\binom{4}{3}+\\binom{5}{1}\\binom{6}{5}\\binom{4}{1}+\\binom{5}{2}\\binom{6}{2}\\binom{4}{3}+\\binom{5}{2}\\binom{6}{3}\\binom{4}{2}+\\binom{5}{3}\\binom{6}{1}\\binom{4}{3}+\\binom{5}{3}\\binom{6}{2}\\binom{4}{2}+\\binom{5}{3}\\binom{6}{3}\\binom{4}{1}+\\binom{5}{5}\\binom{6}{1}\\binom{4}{1}=4284$.",
+    "optionValues": [
+     "4260",
+     "4284",
+     "4684",
+     "5484"
+    ],
+    "reference": "2025 P1 Q15 — coloured discs drawn simultaneously",
+    "skeleton": "partition total by equal-count patterns → discard capacity-violating allocation → sum combinations",
+    "skeleton-differs": "Equality of two counts and a material-capacity limit jointly restrict the allocations; neither adjacency nor a minimum from one group suffices."
+   }
+  },
+  {
+   "questionNumber": 43,
+   "topicCode": "PROB",
+   "categoryZh": "逐次抽取概率",
+   "categoryEn": "Sequential probability",
+   "questionTextZh": "八張咭分別寫上整數 $1$ 至 $8$。將咭隨機排成一列，從首端逐張揭開，累加所見數字，直至其和首次不小於 $10$ 時停止。求恰在揭開第三張咭時停止，且第三張咭的數字為偶數的概率。",
+   "questionTextEn": "Eight cards are numbered $1$ to $8$. They are arranged randomly in a row and revealed one at a time from the beginning. The numbers revealed are added until the sum is first not less than $10$, when the process stops. Find the probability that it stops exactly at the third card and that the third card is even.",
+   "options": {
+    "A": "$\\frac{13}{84}$",
+    "B": "$\\frac{29}{168}$",
+    "C": "$\\frac{41}{168}$",
+    "D": "$\\frac{25}{56}$"
+   },
+   "optionsEn": {
+    "A": "$\\frac{13}{84}$",
+    "B": "$\\frac{29}{168}$",
+    "C": "$\\frac{41}{168}$",
+    "D": "$\\frac{25}{56}$"
+   },
+   "answer": "C",
+   "section": "B",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 4.5,
+   "difficultyScore": 4.5,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q43",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A omits final digit 8 (30 ordered triples); B omits final digit 6 (24); D ignores the possibility of stopping after the second card.",
+    "reasoning": "The first two numbers must sum to less than $10$. If the third number is $j$, their sum must be at least $10-j$, with distinct numbers excluding $j$. For $j=2,4,6,8$, the numbers of eligible ordered pairs are respectively $10,18,24,30$. Thus the probability is $\\frac{82}{8\\times7\\times6}=\\frac{41}{168}$.",
+    "optionValues": [
+     "13/84",
+     "29/168",
+     "41/168",
+     "25/56"
+    ],
+    "reference": "2024 P2 Q28 — product of two drawn numbers exceeds threshold",
+    "skeleton": "condition on third value → enumerate eligible unordered initial pairs → double for order → divide by ordered triples",
+    "skeleton-differs": "Stopping depends on cumulative sum, with additional parity restriction; complement of independent events does not suffice."
+   }
+  },
+  {
+   "questionNumber": 44,
+   "topicCode": "DISP",
+   "categoryZh": "標準分",
+   "categoryEn": "Standard scores",
+   "questionTextZh": "某分佈中數據 $18$ 及 $42$ 的標準分相差 $3$，而這兩個標準分的平均值為 $-0.5$。若某數據的標準分為 $1.75$，求該數據。",
+   "questionTextEn": "In a distribution, the standard scores of the values $18$ and $42$ differ by $3$, and the mean of these two standard scores is $-0.5$. If a data value has standard score $1.75$, find that value.",
+   "options": {
+    "A": "$38$",
+    "B": "$42$",
+    "C": "$44$",
+    "D": "$48$"
+   },
+   "optionsEn": {
+    "A": "$38$",
+    "B": "$42$",
+    "C": "$44$",
+    "D": "$48$"
+   },
+   "answer": "D",
+   "section": "B",
+   "mcType": "single",
+   "sharedStemId": "",
+   "difficultyGrade": 3.5,
+   "difficultyScore": 3.5,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q44",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A is $30+8$ (midpoint of 18 and 42 plus one standard deviation, instead of recovering the mean 34 and applying 1.75 standard deviations); B gives an existing observation; C uses midpoint 30 instead of mean 34.",
+    "reasoning": "Let the mean and standard deviation be $\\mu$ and $\\sigma$. From $24/\\sigma=3$, $\\sigma=8$. From $(30-\\mu)/8=-0.5$, $\\mu=34$. The required value is $34+1.75(8)=48$.",
+    "optionValues": [
+     "38",
+     "42",
+     "44",
+     "48"
+    ],
+    "reference": "2024 P2 Q45 — standard deviation after affine transformation",
+    "skeleton": "difference of z-scores fixes SD → mean of two z-scores fixes mean → reconstruct observation",
+    "skeleton-differs": "Neither distribution parameter is given; both are recovered from two relations between standard scores."
+   }
+  },
+  {
+   "questionNumber": 45,
+   "topicCode": "SEQ",
+   "categoryZh": "等差數列及離散度",
+   "categoryEn": "Arithmetic sequences and dispersion",
+   "questionTextZh": "某等差數列的公差為 $d$，其中 $d\\ne0$，第 $n$ 項為 $T_n$。數據組 $X$ 由該數列首十項組成。從 $X$ 中將 $T_1$ 及 $T_2$ 各改為 $T_7$，得數據組 $Y$；另從原來的 $X$ 刪去 $T_9$ 及 $T_{10}$，並加入一項 $T_3$，得數據組 $Z$。重複數值均保留。下列何者必為正確？\nI. $Y$ 的中位數大於 $Z$ 的中位數。\nII. $Z$ 的四分位數間距比 $Y$ 的大 $|d|$。\nIII. $Z$ 的標準差小於 $Y$ 的標準差。",
+   "questionTextEn": "An arithmetic sequence has common difference $d$, where $d\\ne0$, and $n$th term $T_n$. Data set $X$ consists of the first ten terms. Data set $Y$ is obtained from $X$ by replacing each of $T_1$ and $T_2$ by $T_7$. Separately, data set $Z$ is obtained from the original $X$ by deleting $T_9$ and $T_{10}$ and adding one term $T_3$. Repeated values are retained. Which of the following must be true?\nI. The median of $Y$ is greater than the median of $Z$.\nII. The inter-quartile range of $Z$ exceeds that of $Y$ by $|d|$.\nIII. The standard deviation of $Z$ is less than that of $Y$.",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 II 及 III",
+    "C": "只有 II",
+    "D": "只有 I 及 III"
+   },
+   "optionsEn": {
+    "A": "I and II only",
+    "B": "II and III only",
+    "C": "II only",
+    "D": "I and III only"
+   },
+   "answer": "C",
+   "section": "B",
+   "mcType": "statements",
+   "sharedStemId": "",
+   "difficultyGrade": 4.5,
+   "difficultyScore": 4.5,
+   "hasImage": false,
+   "imageUrl": "",
+   "figureSpecId": "",
+   "imageDescription": "",
+   "designId": "MATH-SET-4-Q45",
+   "_verify": {
+    "correctCount": 1,
+    "note": "A silently assumes positive common difference for I; B assumes removing large-index values must reduce standard deviation in III; D combines both errors and treats quartile gaps as unchanged by the edits.",
+    "reasoning": "Write $T_n=T_1+(n-1)d$ and calculate using term indices. The indices in $Y$ are $3,4,5,6,7,7,7,8,9,10$; those in $Z$ are $1,2,3,3,4,5,6,7,8$. The medians are $T_7$ and $T_4$ respectively; their order reverses when $d$ is negative, so I is not necessary. Using indices, the lower and upper quartiles of $Y$ are $5$ and $8$, and those of $Z$ are $\\frac52$ and $\\frac{13}{2}$. A negative common difference reverses order but scales the spread by $|d|$. Thus the inter-quartile ranges are $3|d|$ and $4|d|$, so II is true. The index means are $\\frac{33}{5}$ and $\\frac{13}{3}$; the variances are $\\frac{106}{25}$ and $\\frac{44}{9}$. The actual variances are $\\frac{106}{25}d^2$ and $\\frac{44}{9}d^2$; since $\\frac{44}{9}>\\frac{106}{25}$, III is false. Only II must be true.",
+    "optionValues": [],
+    "reference": "2015 P2 Q30 — mean, median and mode with unknown integer",
+    "skeleton": "construct two modified multisets from consecutive terms → track unequal sample sizes and repeated ranks → reverse median order for negative common difference → compute quartile gaps and separately compare normalized variances",
+    "skeleton-differs": "The reference compares statistics of one set with an unknown entry. This question applies two distinct editing operations to a common consecutive-term sample, changing multiplicities and parity, rather than the baseline's fixed irregular index selections and merged median."
+   }
+  }
+ ]
+}

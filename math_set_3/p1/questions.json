@@ -1,0 +1,841 @@
+{
+  "subjectCode": "math",
+  "paperNo": 1,
+  "part": "",
+  "year": "MATH-SET-3",
+  "paperTitleZh": "數學必修部分全新模擬卷",
+  "paperTitle": "Mathematics Compulsory Part Mock",
+  "durationMinutes": 135,
+  "totalMarks": 105,
+  "questionCount": 19,
+  "sections": [
+    {
+      "id": "sectionA1",
+      "titleZh": "甲部 (1)（35 分）",
+      "titleEn": "Section A(1) (35 marks)"
+    },
+    {
+      "id": "sectionA2",
+      "titleZh": "甲部 (2)（35 分）",
+      "titleEn": "Section A(2) (35 marks)"
+    },
+    {
+      "id": "sectionB",
+      "titleZh": "乙部（35 分）",
+      "titleEn": "Section B (35 marks)"
+    }
+  ],
+  "mathDelimiter": "$",
+  "noticeZh": "非官方模擬練習 · 只供溫習之用",
+  "noticeEn": "Unofficial mock paper · for revision only",
+  "instructionsZh": "考試開始宣布後，考生須先在第 1 頁的空位填寫考生編號。\n本試卷分三部分：甲部 (1)、甲部 (2) 及乙部。\n全部題目均須作答。考生須在試題答題簿提供的空位填寫答案。切勿在邊界寫上答案。在邊界寫上的答案將不予評閱。\n如有需要，可向監考員索取方格紙及補充答題紙。考生須在每張紙上填寫考生編號，註明題號，並用繩繫於本試題答題簿內。\n除特別指明外，須詳細列出所有算式。\n除特別指明外，數值答案須用真確值，或準確至三位有效數字的近似值表示。\n本試卷的附圖不一定依比例繪成。\n「考試完畢」宣布後，考生不會獲得額外時間填寫題號方格。",
+  "instructionsEn": "After the announcement of the start of the examination, you should first write your Candidate Number in the space provided on Page 1.\nThis paper consists of THREE sections, A(1), A(2) and B.\nAttempt ALL questions in this paper. Write your answers in the spaces provided in this Question-Answer Book. Do not write in the margins. Answers written in the margins will not be marked.\nGraph paper and supplementary answer sheets will be supplied on request. Write your Candidate Number and mark the question number box on each sheet, and fasten them with string INSIDE this book.\nUnless otherwise specified, all working must be clearly shown.\nUnless otherwise specified, numerical answers should be either exact or correct to 3 significant figures.\nThe diagrams in this paper are not necessarily drawn to scale.\nNo extra time will be given to candidates for filling in the question number boxes after the 'Time is up' announcement.",
+  "questions": [
+    {
+      "questionNumber": 1,
+      "topicCode": "IND",
+      "crossTopics": [],
+      "categoryZh": "指數定律",
+      "categoryEn": "Laws of indices",
+      "marks": 3,
+      "totalMarks": 3,
+      "section": "sectionA1",
+      "stemZh": "",
+      "stemEn": "",
+      "parts": [
+        {
+          "label": "",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "已知 $r$ 及 $s$ 均不為零。化簡 $\\frac{(r^{-1}s^2)^3+3r^{-3}s^6}{(r^{-2}s)^2}$，並以正指數表示答案。（3 分）",
+          "questionTextEn": "Given that $r$ and $s$ are non-zero, simplify $\\frac{(r^{-1}s^2)^3+3r^{-3}s^6}{(r^{-2}s)^2}$. Give your answer with positive indices. (3 marks)"
+        }
+      ],
+      "difficultyGrade": 3,
+      "difficultyScore": 3,
+      "isClaimQuestion": false,
+      "usesHence": false,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-3-Q1",
+      "_verify": "reference: 2022 P2 Q2 — Simplify a quotient by expressing both numerical bases as powers of one base.\nskeleton: Expand powers → collect like terms in the numerator → divide monomials.\nskeleton-differs: The numerator is a sum. Its terms must be collected before cancellation.\n$(r^{-1}s^2)^3=r^{-3}s^6$. Thus $\\frac{4r^{-3}s^6}{r^{-4}s^2}=4r^{1}s^{4}=4rs^4$.\nslot-model reference: 2022 P1 Q1\nslot-model skeleton: Expand a power of a monomial and subtract denominator exponents.\nslot-model skeleton-differs: Two terms must first be collected across addition in the numerator."
+    },
+    {
+      "questionNumber": 2,
+      "topicCode": "ALG",
+      "crossTopics": [],
+      "categoryZh": "聯立一次方程",
+      "categoryEn": "Simultaneous linear equations",
+      "marks": 3,
+      "totalMarks": 3,
+      "section": "sectionA1",
+      "stemZh": "",
+      "stemEn": "",
+      "parts": [
+        {
+          "label": "",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "兩個相同金屬罐及三個相同布袋連托盤共重 $370$ 克。空托盤的質量是每個罐與每個袋的質量之差的一半，罐比袋重。從盤上取走一個罐並放上三個袋，讀數減少 $4$ 克。一個罐比一個袋重多少克？（3 分）",
+          "questionTextEn": "Two identical tins and three identical bags on a tray weigh $370$ g altogether. The empty tray weighs half the difference between the masses of one tin and one bag, the tin being heavier. Replacing one tin on the tray with three bags lowers the reading by $4$ g. How many grams heavier is a tin than a bag? (3 marks)"
+        }
+      ],
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "isClaimQuestion": false,
+      "usesHence": false,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-3-Q2",
+      "_verify": "reference: 2022 P2 Q3 — Determine an unknown coefficient from a polynomial identity.\nskeleton: Model a variable tare → interpret a change in reading → eliminate and compare.\nskeleton-differs: Gross and differential readings encode different constraints.\n$112-3(36)=4$ and $224+108+38=370$; difference $=76$.\nslot-model reference: 2022 P1 Q2\nslot-model skeleton: Use a multiple to substitute in a fixed sum and isolate one number.\nslot-model skeleton-differs: The tray depends on both unknowns and the second equation describes a change in the weighing."
+    },
+    {
+      "questionNumber": 3,
+      "topicCode": "ALG",
+      "crossTopics": [],
+      "categoryZh": "代數分式",
+      "categoryEn": "Algebraic fractions",
+      "marks": 3,
+      "totalMarks": 3,
+      "section": "sectionA1",
+      "stemZh": "",
+      "stemEn": "",
+      "parts": [
+        {
+          "label": "",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "化簡 $\\left(1-\\frac{16}{(z+4)^2}\\right)\\div\\frac{z^2-z}{z^2+3z-4}$，並寫出原式不適用的所有實數 $z$。（3 分）",
+          "questionTextEn": "Simplify $\\left(1-\\frac{16}{(z+4)^2}\\right)\\div\\frac{z^2-z}{z^2+3z-4}$ and state all real values of $z$ for which the original expression is undefined. (3 marks)"
+        }
+      ],
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "isClaimQuestion": false,
+      "usesHence": false,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-3-Q3",
+      "_verify": "reference: 2022 P2 Q5 — Rearrange a relation involving two reciprocals to isolate a variable.\nskeleton: Factor both expressions → cancel → recover all original domain exclusions.\nskeleton-differs: A removable hole and division by zero impose separate restrictions.\n$z^2+3z-4=(z+4)(z-1)$; the reduced quotient is $(z+8)/(z+4)$ on $\\mathbb R\\setminus\\{-4,0,1\\}$.\nslot-model reference: 2022 P1 Q3\nslot-model skeleton: Combine two rational terms over a common denominator and simplify the numerator.\nslot-model skeleton-differs: Division by a reducible rational expression creates exclusions that disappear on cancellation."
+    },
+    {
+      "questionNumber": 4,
+      "topicCode": "ALG",
+      "crossTopics": [],
+      "categoryZh": "因式分解",
+      "categoryEn": "Factorisation",
+      "marks": 4,
+      "totalMarks": 4,
+      "section": "sectionA1",
+      "stemZh": "",
+      "stemEn": "",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "因式分解 $3u^2-10u-8$。（1 分）",
+          "questionTextEn": "Factorise $3u^2-10u-8$. (1 mark)"
+        },
+        {
+          "label": "b",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "利用 (a) 的結果，將 $3s^4-10s^2t^2-8t^4$ 完全因式分解。（3 分）",
+          "questionTextEn": "Hence, factorise $3s^4-10s^2t^2-8t^4$ completely. (3 marks)"
+        }
+      ],
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-3-Q4",
+      "_verify": "reference: 2022 P2 Q1 — Factor a polynomial in two variables by grouping.\nskeleton: Factor a non-monic quadratic → homogenise in two squared variables → split the difference of squares.\nskeleton-differs: The substitution is implicit in a bivariate quartic.\nExpansion gives $3s^4+(2-12)s^2t^2-8t^4$ for all real $s,t$, including $t=0$.\nslot-model reference: 2022 P1 Q4\nslot-model skeleton: Recognise a perfect-square trinomial and subtract that square from another square.\nslot-model skeleton-differs: The quartic is homogeneous in two squared variables and inherits a non-monic factorisation."
+    },
+    {
+      "questionNumber": 5,
+      "topicCode": "PCT",
+      "crossTopics": [],
+      "categoryZh": "折扣與利潤",
+      "categoryEn": "Discount and profit",
+      "marks": 4,
+      "totalMarks": 4,
+      "section": "sectionA1",
+      "stemZh": "",
+      "stemEn": "",
+      "parts": [
+        {
+          "label": "",
+          "marks": 4,
+          "totalMarks": 4,
+          "questionTextZh": "一間店舖以相同成本購入一批水瓶，每個標價為 $160$ 元。店舖以標價售出四個，另以七五折售出六個。售出這十個水瓶共獲利 $160$ 元。若下一個水瓶的利潤須至少為其成本的 $10\\%$，減價金額最多可佔標價的百分之幾？（4 分）",
+          "questionTextEn": "A shop buys a batch of water bottles at the same cost per bottle and marks each at $160$ dollars. It sells four at the marked price and six at a discount of $25\\%$. The total profit on these ten bottles is $160$ dollars. What is the greatest percentage discount on the next bottle that will give a profit of at least $10\\%$ of its cost? (4 marks)"
+        }
+      ],
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "isClaimQuestion": false,
+      "usesHence": false,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-3-Q5",
+      "_verify": "reference: 2022 P2 Q11 — Calculate interest from a quoted annual rate with monthly compounding.\nskeleton: Combine revenues at two prices → infer unit cost → impose a profit floor → maximise the discount.\nskeleton-differs: The discount threshold is recovered from realised sales and a profit constraint.\nRevenue $=4(160)+6(120)=1360$. Unit cost $=(1360-160)/10=120$. Minimum price $=120(1.1)=132$. Maximum discount $=\\frac{160-132}{160}\\times100\\%=17.5\\%$. A lower price gives profit below $12$ dollars.\nslot-model reference: 2022 P1 Q5\nslot-model skeleton: Derive cost from a known profit and profit rate, then reverse a discount to obtain the marked price.\nslot-model skeleton-differs: Two groups of sales jointly determine cost before a new discount threshold can be imposed."
+    },
+    {
+      "questionNumber": 6,
+      "topicCode": "INEQ",
+      "crossTopics": [],
+      "categoryZh": "複合不等式",
+      "categoryEn": "Compound inequality",
+      "marks": 4,
+      "totalMarks": 4,
+      "section": "sectionA1",
+      "stemZh": "考慮複合不等式 $(*)$：$\\frac{3x+1}{2}\\le x-2$ 或 $1\\le\\frac{11-2x}{4}<2$。",
+      "stemEn": "Consider the compound inequality $(*)$: $\\frac{3x+1}{2}\\le x-2$ or $1\\le\\frac{11-2x}{4}<2$.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "解 $(*)$。（3 分）",
+          "questionTextEn": "Solve $(*)$. (3 marks)"
+        },
+        {
+          "label": "b",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "利用 (a) 的結果，求使 $n-1$ 及 $n+2$ 均滿足 $(*)$ 的最大整數 $n$。（1 分）",
+          "questionTextEn": "Hence, find the greatest integer $n$ for which both $n-1$ and $n+2$ satisfy $(*)$. (1 mark)"
+        }
+      ],
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-3-Q6",
+      "_verify": "reference: 2022 P2 Q7 — Solve a chained linear inequality by intersecting its bounds.\nskeleton: Solve two branches → compare the shifted copies on integers → test the upper isolated candidates.\nskeleton-differs: The maximum concerns two related inputs to the union.\nThe solution is $(-\\infty,-5]\\cup(3/2,7/2]$. The upper candidates for $n+2$ both fail. At $n=-7$ the inputs are $-8,-5$.\nslot-model reference: 2022 P1 Q6\nslot-model skeleton: Solve two linear branches, take their union and read off its greatest integer.\nslot-model skeleton-differs: Two shifted inputs must both belong to a disconnected union before the maximum is attainable."
+    },
+    {
+      "questionNumber": 7,
+      "topicCode": "COORD",
+      "crossTopics": [],
+      "categoryZh": "旋轉、反射及斜率",
+      "categoryEn": "Rotation, reflection and slope",
+      "marks": 4,
+      "totalMarks": 4,
+      "section": "sectionA1",
+      "stemZh": "在直角坐標平面上，$C=(2,3)$，$P=(-2,6)$。一條鉛直直線 $L$ 把 $P$ 反射至其右方相距 $10$ 個單位的點。",
+      "stemEn": "In the rectangular coordinate plane, $C=(2,3)$ and $P=(-2,6)$. Reflection in a vertical line $L$ sends $P$ to a point $10$ units to its right.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "寫出點 $C$ 對直線 $L$ 的反射像的坐標。（1 分）",
+          "questionTextEn": "Write down the coordinates of the reflection of $C$ in the line $L$. (1 mark)"
+        },
+        {
+          "label": "b",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "點 $P$ 繞 $C$ 順時針方向旋轉 $90^\\circ$ 至 $U$。點 $V$ 是 $P$ 對直線 $L$ 的反射像。求 $UV$ 的斜率。（3 分）",
+          "questionTextEn": "Rotate $P$ clockwise about $C$ through $90^\\circ$ to obtain $U$. Let $V$ be the reflection of $P$ in the line $L$. Find the slope of $UV$. (3 marks)"
+        }
+      ],
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "isClaimQuestion": false,
+      "usesHence": false,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-3-Q7",
+      "_verify": "reference: 2022 P2 Q25 — Rotate a point about the origin and express its image in polar coordinates.\nskeleton: Infer the mirror from displacement → reflect the centre → rotate and join the images.\nskeleton-differs: The reflection axis must be reconstructed before the two transformations can be combined.\nMidpoint of $(-2,6),(8,6)$ is $(3,6)$. Relative to $C$, $(-4,3)$ turns to $(3,4)$, so $U=(5,7)$ and the slope to $(8,6)$ is $-1/3$.\nslot-model reference: 2022 P1 Q7\nslot-model skeleton: Rotate one point about the origin, reflect another in an axis and join the images to find their slope.\nslot-model skeleton-differs: The same original point has two images; the mirror is hidden and the centre of rotation is displaced."
+    },
+    {
+      "questionNumber": 8,
+      "topicCode": "PLANE",
+      "crossTopics": [],
+      "categoryZh": "全等三角形與角",
+      "categoryEn": "Congruent triangles and angles",
+      "marks": 5,
+      "totalMarks": 5,
+      "section": "sectionA1",
+      "stemZh": "圖中，$PQ=PR$。點 $D$ 及點 $E$ 分別位於邊 $PQ$ 及 $PR$ 上，且 $QD=RE$。線段 $RD$ 與 $QE$ 相交於 $X$。 連結 $PX$。",
+      "stemEn": "In the figure, $PQ=PR$. Points $D$ and $E$ lie on the sides $PQ$ and $PR$ respectively, with $QD=RE$. The segments $RD$ and $QE$ meet at $X$. Join $P$ to $X$.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "證明 $\\triangle PDX\\cong\\triangle PEX$。（3 分）",
+          "questionTextEn": "Prove that $\\triangle PDX\\cong\\triangle PEX$. (3 marks)"
+        },
+        {
+          "label": "b",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "若 $\\angle QPR=48^\\circ$ 及 $\\angle PQE=22^\\circ$，利用 (a) 的結果求 $\\angle PXR$。（2 分）",
+          "questionTextEn": "If $\\angle QPR=48^\\circ$ and $\\angle PQE=22^\\circ$, use (a) to find $\\angle PXR$. (2 marks)"
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": true,
+      "imageUrl": "",
+      "figureSpecId": "MC3-Q8",
+      "imageDescription": "Draw an isosceles triangle with $P$ at the top, $Q$ at the bottom left and $R$ at the bottom right. Put $D$ strictly between $P$ and $Q$, and $E$ strictly between $P$ and $R$. Draw $RD$ and $QE$ and label their crossing $X$. Mark $PQ=PR$ with paired double ticks near $P$ and $QD=RE$ with paired single ticks near the base. Label $48^\\circ$ at $QPR$ and $22^\\circ$ between $QP$ and $QE$. Leave all angles at $X$ unmarked.",
+      "designId": "MATH-SET-3-Q8",
+      "_verify": "reference: 2022 P2 Q19 — Use equal sides in an equilateral-triangle configuration to determine an angle.\nskeleton: Transfer symmetry to the crossing → prove the small triangles congruent → bisect the vertical angle and take its supplement.\nskeleton-differs: The given ticks belong to larger triangles; equality at the crossing must be established.\n$\\angle QXR=180^\\circ-2(66^\\circ-22^\\circ)=92^\\circ$. Thus $\\angle PXR=180^\\circ-92^\\circ/2=134^\\circ$.\nslot-model reference: 2022 P1 Q8\nslot-model skeleton: Use parallel lines and equal angles to prove congruence, then transfer angles to find an angle in the figure.\nslot-model skeleton-differs: Two intersecting cevians create a second pair of triangles whose congruence gives a bisector."
+    },
+    {
+      "questionNumber": 9,
+      "topicCode": "DISP",
+      "crossTopics": [
+        "PROB"
+      ],
+      "categoryZh": "頻數、累積頻數、平均值及概率",
+      "categoryEn": "Frequency, cumulative frequency, mean and probability",
+      "marks": 5,
+      "totalMarks": 5,
+      "section": "sectionA1",
+      "stemZh": "某工場記錄了每張訂單所需的玻璃板數目。下表列出全部訂單的資料。\n玻璃板數目: $2$ / $3$ / $4$ / $5$\n頻數: $4$ / $h$ / $7$ / $5$\n\n玻璃板數目至少為: $2$ / $3$ / $4$ / $5$\n累積頻數: $24$ / $20$ / $12$ / $5$",
+      "stemEn": "A workshop records the number of glass panels required for each order. The tables cover all the orders.\nNumber of panels: $2$ / $3$ / $4$ / $5$\nFrequency: $4$ / $h$ / $7$ / $5$\n\nAt least this many panels: $2$ / $3$ / $4$ / $5$\nCumulative frequency: $24$ / $20$ / $12$ / $5$",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "寫出 $h$ 的值。（1 分）",
+          "questionTextEn": "Write down the value of $h$. (1 mark)"
+        },
+        {
+          "label": "b",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "利用 (a) 的結果，求每張訂單所需玻璃板數目的平均值。（2 分）",
+          "questionTextEn": "Hence, find the mean number of panels required per order. (2 marks)"
+        },
+        {
+          "label": "c",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "一張需要 $5$ 塊玻璃板的訂單已完成。從餘下訂單中隨機選出兩張。利用 (a) 的結果，求它們合共需要 $8$ 塊玻璃板的概率。（2 分）",
+          "questionTextEn": "One order requiring $5$ panels has been completed. Two of the remaining orders are selected at random. Using (a), find the probability that together they require $8$ panels. (2 marks)"
+        }
+      ],
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-3-Q9",
+      "_verify": "reference: 2022 P2 Q29 — Recover a subgroup mean from the overall mean and group sizes.\nskeleton: Difference cumulative counts → calculate a weighted mean → update a frequency → combine two types of pair without replacement.\nskeleton-differs: The event is a total across two orders, with distinct and repeated values.\n$h=8$, mean $=85/24$. Remaining frequencies are $4,8,7,4$. Favourable unordered pairs $=8(4)+7(6)/2=53$ out of $23(22)/2=253$.\nslot-model reference: 2022 P1 Q9\nslot-model skeleton: Reconstruct a grouped frequency table from cumulative counts, estimate the mean and read a one-runner probability.\nslot-model skeleton-differs: Exact discrete counts supply a two-order event after one particular order has been removed."
+    },
+    {
+      "questionNumber": 10,
+      "topicCode": "VAR",
+      "crossTopics": [],
+      "categoryZh": "部分變分及判別式",
+      "categoryEn": "Partial variation and discriminant",
+      "marks": 6,
+      "totalMarks": 6,
+      "section": "sectionA2",
+      "stemZh": "對於 $x\\ge0$，$f(x)$ 的一部分為常數，另一部分隨 $\\sqrt{x}$ 正變。已知 $f(1)=3$ 及 $f(0)+f(16)=2$。",
+      "stemEn": "For $x\\ge0$, one part of $f(x)$ is constant and the other varies directly as $\\sqrt{x}$. It is given that $f(1)=3$ and $f(0)+f(16)=2$.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "求 $f(x)$。（3 分）",
+          "questionTextEn": "Find $f(x)$. (3 marks)"
+        },
+        {
+          "label": "b",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "寫出 $y=f(x+4)$ 的圖像的 $y$ 截距。（1 分）",
+          "questionTextEn": "Write down the $y$-intercept of the graph of $y=f(x+4)$. (1 mark)"
+        },
+        {
+          "label": "c",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "利用 (a) 的結果，求實數 $k$ 的取值範圍，使方程 $f(x)=kx+4$ 有兩個相異實根。（2 分）",
+          "questionTextEn": "Hence, find the range of real values of $k$ for which $f(x)=kx+4$ has two distinct real roots. (2 marks)"
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-3-Q10",
+      "_verify": "reference: 2022 P2 Q13 — Test relationships involving direct variation with a square root and inverse variation with another variable.\nskeleton: Fit a constant and a square-root term → read a shifted intercept → transform to a quadratic whose two roots must be positive.\nskeleton-differs: A sum of readings determines the model and positivity supplies a second restriction beyond the discriminant.\n$A+B=3$ and $A+2B=1$ give $B=-2$, $A=5$. Check: $f(0)+f(16)=5-3=2$ and $f(4)=1$. At $x=0$, $5\\ne4$. For $x>0$, division by $x$ gives $t^2-2t-k=0$, with discriminant $4(1+k)$. The substitution $x=1/t^2$ is one-to-one for $t>0$. At $k=-1$ the roots coincide and at $k=0$ one root is zero. The exact interval is $(-1,0)$.\nslot-model reference: 2022 P1 Q10\nslot-model skeleton: Fit quadratic and linear variation terms, then use intercepts and an extremum or discriminant to classify horizontal levels.\nslot-model skeleton-differs: A square-root model gives a transformed quadratic whose two roots must satisfy a sign constraint."
+    },
+    {
+      "questionNumber": 11,
+      "topicCode": "DISP",
+      "crossTopics": [],
+      "categoryZh": "幹葉圖、眾數及標準差",
+      "categoryEn": "Stem-and-leaf diagram, mode and standard deviation",
+      "marks": 7,
+      "totalMarks": 7,
+      "section": "sectionA2",
+      "stemZh": "下列幹葉圖顯示一間戲院在 $11$ 場放映中，每場的入場人數。各行的葉已由小至大列出。\n幹 | 葉\n$1$ | $2$ $a$ $a$ $a$ $9$\n$2$ | $b$ $b$ $6$\n$3$ | $1$ $4$\n$4$ | $0$\n圖例：幹 $1$ 配葉 $2$ 表示 $12$ 人。",
+      "stemEn": "The stem-and-leaf diagram shows the attendances at $11$ screenings in a cinema. The leaves in each row are in non-decreasing order.\nStem | Leaf\n$1$ | $2$ $a$ $a$ $a$ $9$\n$2$ | $b$ $b$ $6$\n$3$ | $1$ $4$\n$4$ | $0$\nKey: stem $1$ with leaf $2$ represents $12$ people.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "入場人數最少的五場放映平均每場有 $16.4$ 人。整組數據只有一個眾數，而中位數比眾數大 $7$。求 $a$ 及 $b$。（3 分）",
+          "questionTextEn": "The five least-attended screenings have a mean attendance of $16.4$. The full data set has a unique mode, and its median exceeds its mode by $7$. Find $a$ and $b$. (3 marks)"
+        },
+        {
+          "label": "b",
+          "marks": 4,
+          "totalMarks": 4,
+          "questionTextZh": "現刪去其中一場放映的紀錄。餘下十場的入場人數的中位數與原來的相同。",
+          "questionTextEn": "The record of one screening is removed. The median attendance of the remaining ten screenings is the same as before.",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "某人宣稱餘下的數據必定仍只有一個眾數。該宣稱是否正確？試解釋你的答案。（2 分）",
+              "questionTextEn": "Someone claims that the remaining data must still have a unique mode. Is the claim correct? Explain your answer. (2 marks)"
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "求餘下十場的入場人數的最大可取標準差。（2 分）",
+              "questionTextEn": "Find the greatest possible standard deviation of the attendances at the remaining ten screenings. (2 marks)"
+            }
+          ]
+        }
+      ],
+      "difficultyGrade": 5,
+      "difficultyScore": 5,
+      "isClaimQuestion": true,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-3-Q11",
+      "_verify": "reference: 2022 P2 Q30 — Fixed mean and median constrain missing integers; statements II and III test attainable range and variance extrema.\nskeleton: Recover leaves from a subgroup mean and a mode–median difference → identify median-preserving deletions → test uniqueness and maximise the remaining standard deviation.\nskeleton-differs: The admissible data sets arise by deleting an observation subject to an unchanged median.\n$(12+3(17)+19)/5=16.4$. The data are $12,17,17,17,19,24,24,26,31,34,40$. Their sum is $261$ and sum of squares is $6917$. Deleting any value at least $24$ leaves middle values $19,24$, so the new median is $21.5$. Otherwise both middle values are $24$. For a deleted value $d$, the variance is $(6917-d^2)/10-((261-d)/10)^2$. For $d=12,17,19$ this gives $5729/100,1686/25,1749/25$. The largest standard deviation is $\\sqrt{1749}/5\\approx8.36$.\nslot-model reference: 2022 P1 Q11\nslot-model skeleton: Use the median and interquartile range to fix leaves; examine a deletion and maximise spread under a reduced range.\nslot-model skeleton-differs: A subgroup mean and a mode–median gap fix leaves, and admissible deletions preserve the median."
+    },
+    {
+      "questionNumber": 12,
+      "topicCode": "CIRCEQ",
+      "crossTopics": [],
+      "categoryZh": "圓方程與三角形的最大面積",
+      "categoryEn": "Equation of a circle and maximum area of a triangle",
+      "marks": 7,
+      "totalMarks": 7,
+      "section": "sectionA2",
+      "stemZh": "圖中，圓 $C$ 的方程為 $x^2+y^2+6x-8y-600=0$，圓心為 $G$。$A=(22,4)$ 及 $B=(-10,28)$ 為圓上的兩點，$M$ 為弦 $AB$ 的中點。",
+      "stemEn": "In the figure, the circle $C$ has equation $x^2+y^2+6x-8y-600=0$ and centre $G$. The points $A=(22,4)$ and $B=(-10,28)$ lie on $C$, and $M$ is the midpoint of the chord $AB$.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "求 $GM$。（3 分）",
+          "questionTextEn": "Find $GM$. (3 marks)"
+        },
+        {
+          "label": "b",
+          "marks": 4,
+          "totalMarks": 4,
+          "questionTextZh": "點 $P$ 在 $C$ 上移動。考慮 $\\triangle ABP$ 的面積最大時的情況。",
+          "questionTextEn": "A point $P$ moves on $C$. Consider the position at which the area of $\\triangle ABP$ is greatest.",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "描述 $P$ 相對於 $G$ 及 $M$ 的位置，並說明哪一段距離決定三角形以 $AB$ 為底的高。（2 分）",
+              "questionTextEn": "Describe the position of $P$ relative to $G$ and $M$, and identify the segment that gives the height of the triangle on base $AB$. (2 marks)"
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "利用 (a) 的結果，求 $\\triangle ABP$ 的周界，以根式表示答案。（2 分）",
+              "questionTextEn": "Using (a), find the perimeter of $\\triangle ABP$ in surd form. (2 marks)"
+            }
+          ]
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": true,
+      "imageUrl": "",
+      "figureSpecId": "MC3-Q12",
+      "imageDescription": "Draw the $x$- and $y$-axes, label the origin $O$, and use equal axis scales. Draw $C$ centred at $G=(-3,4)$ with radius $25$. Mark $A=(22,4)$ and $B=(-10,28)$ on the circle. Draw chord $AB$, label its midpoint $M$, and use matching ticks on $AM$ and $MB$. For a generic position use $P=(4,-20)$ and draw $AP$ and $BP$. Display only the given coordinates at $A$ and $B$. Label the other points by letter only. Omit the maximising position, its diameter and the altitude.",
+      "designId": "MATH-SET-3-Q12",
+      "_verify": "reference: 2022 P2 Q27 — Test coordinate properties of a circle through three given points.\nskeleton: Recover the centre and chord midpoint → choose the farther end of the perpendicular diameter → use the full chord and two equal sloping sides.\nskeleton-differs: The base is an off-centre chord, so the two ends of its perpendicular diameter give different heights.\n$GA^2=25^2$ and $GB^2=(-7)^2+24^2=625$. The half-chord vector is $(16,-12)$, perpendicular to $GM$ with vector $(9,12)$. The extreme distances from the chord line on the two sides are $25-15=10$ and $25+15=40$. The farther point is $P=(-18,-16)$ and gives sides $40,20\\sqrt5,20\\sqrt5$, hence perimeter $40+40\\sqrt5$.\nslot-model reference: 2022 P1 Q12\nslot-model skeleton: Locate a centre, fix a segment from that centre and maximise a triangle area using a perpendicular radius; find the perimeter.\nslot-model skeleton-differs: The fixed base is a chord, and its displacement selects the farther end of a perpendicular diameter."
+    },
+    {
+      "questionNumber": 13,
+      "topicCode": "MENS",
+      "crossTopics": [],
+      "categoryZh": "球體、圓錐體及相似",
+      "categoryEn": "Spheres, cones and similarity",
+      "marks": 7,
+      "totalMarks": 7,
+      "section": "sectionA2",
+      "stemZh": "一個表面面積為 $100\\pi\\ \\mathrm{cm}^2$ 的實心金屬球體被熔鑄成一個較小的實心球體及一個實心直立圓錐體 $K$，過程中金屬體積不變。較小球體的表面面積是原來球體的 $\\frac{9}{25}$。",
+      "stemEn": "A solid metal sphere of surface area $100\\pi\\ \\mathrm{cm}^2$ is melted and recast into a smaller solid sphere and a solid right circular cone $K$. The volume of metal is conserved. The surface area of the smaller sphere is $\\frac{9}{25}$ of that of the original sphere.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "以 $\\pi$ 表示 $K$ 的體積。（3 分）",
+          "questionTextEn": "Express the volume of $K$ in terms of $\\pi$. (3 marks)"
+        },
+        {
+          "label": "b",
+          "marks": 4,
+          "totalMarks": 4,
+          "questionTextZh": "$K$ 的底半徑為 $7\\ \\mathrm{cm}$。把較小球體及 $K$ 的全部表面（包括錐底）塗上相同厚度的薄漆，每單位面積耗漆量相同。某人宣稱所需油漆至少比塗原來球體所需的多 $60\\%$。利用 (a) 的結果，判斷該宣稱是否正確，並解釋你的答案。（4 分）",
+          "questionTextEn": "The base radius of $K$ is $7\\ \\mathrm{cm}$. The smaller sphere and the whole surface of $K$, including its base, are to be painted at the same coverage per unit area as the original sphere. Someone claims that at least $60\\%$ more paint is required than for the original sphere. Using (a), determine whether the claim is correct. Explain your answer. (4 marks)"
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isClaimQuestion": true,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-3-Q13",
+      "_verify": "reference: 2022 P2 Q15 — Compare surface areas of a hemisphere and a cylinder whose dimensions are linked.\nskeleton: Convert area ratio to radii → conserve volume → derive slant height → compare total coated area to a percentage threshold.\nskeleton-differs: The final verdict depends on three exposed areas, including the cone base, and an exact surd inequality.\n$R=5,r=3$, so $V_K=392\\pi/3$. The new painted area is $(85+7\\sqrt{113})\\pi$ square centimetres, less than $160\\pi$.\nslot-model reference: 2022 P1 Q13\nslot-model skeleton: Recover a sphere radius from areas, conserve metal and compare two recast cones for similarity.\nslot-model skeleton-differs: The coating claim requires the slant height and three exposed surface areas of a sphere and one cone."
+    },
+    {
+      "questionNumber": 14,
+      "topicCode": "POLY",
+      "crossTopics": [],
+      "categoryZh": "餘式、因式及無理根",
+      "categoryEn": "Remainders, factors and irrational roots",
+      "marks": 8,
+      "totalMarks": 8,
+      "section": "sectionA2",
+      "stemZh": "設 $p(x)=2x^3+ax^2+bx-2$，其中 $a$ 及 $b$ 為實常數。當 $p(x)$ 除以 $x^2+2x-3$ 時，所得的餘式為 $14x-23$。",
+      "stemEn": "Let $p(x)=2x^3+ax^2+bx-2$, where $a$ and $b$ are real constants. The remainder when $p(x)$ is divided by $x^2+2x-3$ is $14x-23$.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "求 $a$ 及 $b$。（3 分）",
+          "questionTextEn": "Find $a$ and $b$. (3 marks)"
+        },
+        {
+          "label": "b",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "$p(x)$ 與 $4x^2+4x+1$ 是否有非常數的公因式？試解釋你的答案。（2 分）",
+          "questionTextEn": "Do $p(x)$ and $4x^2+4x+1$ have a non-constant common factor? Explain your answer. (2 marks)"
+        },
+        {
+          "label": "c",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "某人宣稱方程 $p(x^2)=0$ 恰有兩個相異的無理根。你是否同意？試解釋你的答案。（3 分）",
+          "questionTextEn": "Someone claims that the equation $p(x^2)=0$ has exactly two distinct irrational roots. Do you agree? Explain your answer. (3 marks)"
+        }
+      ],
+      "difficultyGrade": 5,
+      "difficultyScore": 5,
+      "isClaimQuestion": true,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-3-Q14",
+      "_verify": "reference: 2022 P2 Q9 — Use a known linear factor to determine a remainder at another input.\nskeleton: Evaluate the remainder at both divisor roots → identify a common linear factor → factor the cubic → retain non-negative square values and count irrational preimages.\nskeleton-differs: A quadratic divisor supplies two conditions and the root count concerns a composition with squaring.\n$p(x)=(2x-7)(x^2+2x-3)+14x-23=(2x+1)(x^2-2x-2)$. The quadratic discriminant is $12$, positive and not a perfect square. Of $-1/2,1-\\sqrt3,1+\\sqrt3$, only the last is positive. It gives two distinct real square roots, neither rational. The other two values give no real square roots.\nslot-model reference: 2022 P1 Q14\nslot-model skeleton: Match a quadratic-division remainder to determine coefficients, test a linear factor and classify the roots of the cubic.\nslot-model skeleton-differs: The final irrational-root count applies to a composition with a square, so positive roots have two preimages."
+    },
+    {
+      "questionNumber": 15,
+      "topicCode": "PROB",
+      "crossTopics": [],
+      "categoryZh": "組合與概率",
+      "categoryEn": "Combinations and probability",
+      "marks": 4,
+      "totalMarks": 4,
+      "section": "sectionB",
+      "stemZh": "錄音室有 $4$ 名弦樂手、$3$ 名銅管樂手及 $2$ 名敲擊樂手，每人只屬一個組別。其中一名指定弦樂手與一名指定銅管樂手不能同場。從所有符合此限制的四人組合中隨機選一組，每組獲選機會相同。",
+      "stemEn": "A studio has $4$ string players, $3$ brass players and $2$ percussionists, each in one section only. One particular string player and one particular brass player cannot appear together. A group of four is chosen uniformly from all groups satisfying this restriction.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "求三個組別均有人獲選且恰有兩名弦樂手獲選的概率。（2 分）",
+          "questionTextEn": "Find the probability that all three sections are represented and exactly two string players are selected. (2 marks)"
+        },
+        {
+          "label": "b",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "已知三個組別均有人獲選。求獲選人數最多的組別為弦樂組的概率。（2 分）",
+          "questionTextEn": "Given that all three sections are represented, find the probability that the string section has the most players selected. (2 marks)"
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-3-Q15",
+      "_verify": "reference: 2022 P2 Q28 — Count digit choices satisfying divisibility to obtain a probability.\nskeleton: Exclude incompatible pairs from all groups → correct each composition separately → renormalise given representation.\nskeleton-differs: The sampling frame itself excludes groups, and the rejection count depends on the repeated section.\nTotal legal groups $=126-21=105$. Of the $36,24,12$ fully represented groups in the three cases, $6,4,1$ are forbidden. Thus the answers are $2/7$ and $30/61$.\nslot-model reference: 2022 P1 Q15\nslot-model skeleton: Count a balanced selection in two categories and take its complement for unequal representation.\nslot-model skeleton-differs: An incompatible pair affects the sampling frame and each of three conditional compositions differently."
+    },
+    {
+      "questionNumber": 16,
+      "topicCode": "FUNC",
+      "crossTopics": [
+        "COORD"
+      ],
+      "categoryZh": "二次函數的變換及分點",
+      "categoryEn": "Quadratic transformations and division of a line",
+      "marks": 5,
+      "totalMarks": 5,
+      "section": "sectionB",
+      "stemZh": "設 $h>1$ 及 $f(x)=2x^2-4hx+3h^2+2$。$A$ 為 $y=f(x)$ 的圖像的頂點，$O$ 為原點。",
+      "stemEn": "Let $h>1$ and $f(x)=2x^2-4hx+3h^2+2$. Let $A$ be the vertex of the graph of $y=f(x)$ and $O$ be the origin.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "利用配方法，以 $h$ 表示 $A$ 的坐標。（2 分）",
+          "questionTextEn": "Using the method of completing the square, express the coordinates of $A$ in terms of $h$. (2 marks)"
+        },
+        {
+          "label": "b",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "設 $B$ 為 $y=-f(x-h)+2h^2+7$ 的圖像的頂點。點 $M$ 在直線 $AB$ 上，而 $\\triangle OAM$ 的面積是 $\\triangle OBM$ 的面積的兩倍。利用 (a) 的結果，以 $h$ 表示 $M$ 的所有可能坐標。（3 分）",
+          "questionTextEn": "Let $B$ be the vertex of the graph of $y=-f(x-h)+2h^2+7$. A point $M$ lies on the line $AB$ such that the area of $\\triangle OAM$ is twice that of $\\triangle OBM$. Hence, express all possible coordinates of $M$ in terms of $h$. (3 marks)"
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-3-Q16",
+      "_verify": "reference: 2022 P2 Q10 — Use the factored form of a quadratic to assess properties of its graph.\nskeleton: Complete the square → transform the vertex → convert unsigned area ratio to internal and external division.\nskeleton-differs: Both divisions on the full line satisfy the unsigned constraint.\n$-f(x-h)+2h^2+7=-2(x-2h)^2+h^2+5$. The determinant of $A,B$ is $h(1-h^2)\\ne0$ since $h>1$. Thus the common altitude is positive. From $t^2=4(1-t)^2$ obtain $(3t-2)(t-2)=0$. Adding $t(h,3)$ to $A$ gives both answers.\nslot-model reference: 2022 P1 Q16\nslot-model skeleton: Complete a square, transform the vertex and divide the segment internally using an area ratio.\nslot-model skeleton-differs: The point may be anywhere on the line and both internal and external division must be considered."
+    },
+    {
+      "questionNumber": 17,
+      "topicCode": "QUAD",
+      "crossTopics": [
+        "SEQ"
+      ],
+      "categoryZh": "根與係數及等差數列",
+      "categoryEn": "Roots and coefficients and arithmetic sequences",
+      "marks": 7,
+      "totalMarks": 7,
+      "section": "sectionB",
+      "stemZh": "設 $\\alpha$ 及 $\\beta$ 為方程 $x^2-cx-2=0$ 的兩根，其中 $c$ 為實常數。",
+      "stemEn": "Let $\\alpha$ and $\\beta$ be the roots of $x^2-cx-2=0$, where $c$ is a real constant.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "以 $c$ 表示 $(\\alpha-\\beta)^2$。（3 分）",
+          "questionTextEn": "Express $(\\alpha-\\beta)^2$ in terms of $c$. (3 marks)"
+        },
+        {
+          "label": "b",
+          "marks": 4,
+          "totalMarks": 4,
+          "questionTextZh": "某嚴格遞增的等差數列的第一項、第二項及第五項分別為 $10$、$10+c$ 及 $(\\alpha-\\beta)^2-3$。利用 (a) 的結果，求最小正整數 $n$，使第 $n$ 項是大於 $400$ 的完全平方數。（4 分）",
+          "questionTextEn": "The first, second and fifth terms of a strictly increasing arithmetic sequence are $10$, $10+c$ and $(\\alpha-\\beta)^2-3$ respectively. Hence, find the least positive integer $n$ for which the $n$th term is a perfect square greater than $400$. (4 marks)"
+        }
+      ],
+      "difficultyGrade": 5,
+      "difficultyScore": 5,
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-3-Q17",
+      "_verify": "reference: 2022 P1 Q17 — Use the sum and product of two roots to determine an arithmetic sequence and the first partial sum above a threshold.\nskeleton: Obtain a squared root difference → fit a common difference → reject the decreasing sequence → find the first admissible square term.\nskeleton-differs: A divisibility condition on an individual term determines the minimum index.\nThe original discriminant $c^2+8$ is positive. At $c=5$, the first, second and fifth terms are $10,15,30$, and $c^2+8-3=30$. At $c=-1$ the sequence decreases. The consecutive admissible squares bracketing the threshold are $20^2=400$ and $25^2=625$. With $u_{124}=625$, minimality follows from strict increase.\nrelated reference: 2022 P2 Q37 — Recover a geometric progression from its first three terms; here an arithmetic progression is tested for a later square term.\nslot-model reference: 2022 P1 Q17\nslot-model skeleton: Express the sum of squared roots using their sum and product, fit an arithmetic sequence and find its first partial sum beyond a threshold.\nslot-model skeleton-differs: The squared difference fixes candidate progressions; increasing order and a square-term divisibility condition select a single index."
+    },
+    {
+      "questionNumber": 18,
+      "topicCode": "TRIG",
+      "crossTopics": [
+        "PLANE"
+      ],
+      "categoryZh": "三角紙卡與水平投影",
+      "categoryEn": "Triangular card and horizontal projection",
+      "marks": 7,
+      "totalMarks": 7,
+      "section": "sectionB",
+      "stemZh": "如圖，不等邊三角形硬紙卡 $ABC$ 的邊 $AB$ 放在水平地面上，$C$ 位於地面之上。已知 $AB=21\\ \\mathrm{cm}$、$AC=17\\ \\mathrm{cm}$ 及 $\\angle BAC=64^\\circ$。",
+      "stemEn": "A rigid scalene triangular card $ABC$ rests with its edge $AB$ on horizontal ground and $C$ above the ground, as shown. It is given that $AB=21\\ \\mathrm{cm}$, $AC=17\\ \\mathrm{cm}$ and $\\angle BAC=64^\\circ$.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 4,
+          "totalMarks": 4,
+          "questionTextZh": "就紙卡本身的邊長及內角，回答下列問題。",
+          "questionTextEn": "Answer the following questions about the sides and interior angles of the card.",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "求 $BC$ 的長度。（2 分）",
+              "questionTextEn": "Find the length of $BC$. (2 marks)"
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "利用正弦公式，求 $\\angle ABC$。（2 分）",
+              "questionTextEn": "Using the sine formula, find $\\angle ABC$. (2 marks)"
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "設 $H$ 為 $C$ 在地面上的垂直投影。$BC$ 與地面的交角為 $32^\\circ$。某人宣稱 $H$ 位於地面上與直線 $AB$ 的距離不超過 $11\\ \\mathrm{cm}$ 的區域內。利用 (a) 的結果，判斷該宣稱是否正確，並解釋你的答案。（3 分）",
+          "questionTextEn": "Let $H$ be the vertical projection of $C$ onto the ground. The angle between $BC$ and the ground is $32^\\circ$. Someone claims that $H$ lies in the region of the ground within $11\\ \\mathrm{cm}$ of the line $AB$. Using (a), determine whether the claim is correct. Explain your answer. (3 marks)"
+        }
+      ],
+      "difficultyGrade": 5,
+      "difficultyScore": 5,
+      "isClaimQuestion": true,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": true,
+      "imageUrl": "",
+      "figureSpecId": "MC3-Q18",
+      "imageDescription": "Show an oblique view of the horizontal ground labelled 水平地面 / horizontal ground. Draw the inclined scalene card $ABC$ with $AB$ on the ground, $C$ raised, and $H$ vertically below $C$ on the ground and off $AB$. Draw $CH$ and $BH$ dashed. Mark the right angle between $CH$ and $BH$ at $H$ and the $32^\\circ$ angle between $BC$ and $BH$ at $B$. Mark $21$ on $AB$, $17$ on $AC$, and $64^\\circ$ between $AB$ and $AC$. Keep the foot on $AB$, the distance being tested and the boundary of the region unmarked.",
+      "designId": "MATH-SET-3-Q18",
+      "_verify": "reference: 2022 P2 Q40 — Compare angles between planes in a cube.\nskeleton: Obtain the sloping edge → resolve the sine-rule angle → separate the card altitude into vertical and horizontal components → test strip membership.\nskeleton-differs: An asymmetric card requires a perpendicular ground distance to a line.\nUsing the unrounded cosine-rule length gives $BC\\approx20.420651$ and $\\angle ABC\\approx48.437942^\\circ$. In cm, $CD\\approx15.279499$, $CH\\approx10.821297$ and $HD\\approx10.787151<11$. As $AB$ is horizontal, the horizontal projection of $CD$ is also perpendicular to $AB$.\nslot-model reference: 2022 P1 Q18\nslot-model skeleton: Use the cosine and sine rules in a tilted card, then compare a median's inclination to a threshold.\nslot-model skeleton-differs: The target is membership in a strip on the ground, which requires a horizontal perpendicular distance."
+    },
+    {
+      "questionNumber": 19,
+      "topicCode": "CIRCEQ",
+      "crossTopics": [
+        "COORD"
+      ],
+      "categoryZh": "切線三角形的內切圓及外接圓",
+      "categoryEn": "Incircle and circumcircle of a triangle formed by tangents",
+      "marks": 12,
+      "totalMarks": 12,
+      "section": "sectionB",
+      "stemZh": "在直角坐標平面上，圓 $C$ 的圓心為 $G=(-2,1)$，半徑為 $9$。$A=(10,10)$。線段 $GA$ 與 $C$ 相交於 $T$。過 $A$ 作 $C$ 的兩條切線，分別與 $C$ 在 $T$ 的切線相交於 $U$ 及 $V$，其中 $U$ 的 $y$ 坐標較大。",
+      "stemEn": "In the rectangular coordinate plane, the circle $C$ has centre $G=(-2,1)$ and radius $9$. Let $A=(10,10)$. The segment $GA$ meets $C$ at $T$. The two tangents from $A$ to $C$ meet the tangent to $C$ at $T$ at the points $U$ and $V$ respectively, with $U$ having the greater $y$-coordinate.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "求直線 $AG$ 的方程。（2 分）",
+          "questionTextEn": "Find the equation of the line $AG$. (2 marks)"
+        },
+        {
+          "label": "b",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "利用 (a) 的結果，求 $U$ 及 $V$ 的坐標。（3 分）",
+          "questionTextEn": "Hence, find the coordinates of $U$ and $V$. (3 marks)"
+        },
+        {
+          "label": "c",
+          "marks": 4,
+          "totalMarks": 4,
+          "questionTextZh": "求 $\\triangle AUV$ 的內切圓的方程。（4 分）",
+          "questionTextEn": "Find the equation of the incircle of $\\triangle AUV$. (4 marks)"
+        },
+        {
+          "label": "d",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "某人宣稱 $\\triangle AUV$ 的外心位於其內切圓之內。你是否同意？試解釋你的答案。（3 分）",
+          "questionTextEn": "Someone claims that the circumcentre of $\\triangle AUV$ lies inside its incircle. Do you agree? Explain your answer. (3 marks)"
+        }
+      ],
+      "difficultyGrade": 5,
+      "difficultyScore": 5,
+      "isClaimQuestion": true,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": true,
+      "imageUrl": "",
+      "figureSpecId": "MC3-Q19",
+      "imageDescription": "Use equal scales on axes $x,y$ with origin $O$. Plot $G=(-2,1)$ and its circle $C$ of radius $9$, and $A=(10,10)$. Draw segment $GA$, marking $T$ where it crosses the circle. Draw the tangent at $T$ and the two tangent segments from $A$ extended to their contacts with $C$. Label their intersections with the tangent at $T$ as $U$ (upper) and $V$ (lower). Show $AUV$ clearly, with $T$ between $U$ and $V$. Label coordinates only at $A$ and $G$. Omit the incircle, circumcircle and their centres.",
+      "designId": "MATH-SET-3-Q19",
+      "_verify": "reference: 2022 P2 Q41 — Use a condition on the circumcentre of a coordinate triangle to determine a ratio.\nskeleton: Construct an axis and a third tangent → reflect one tangent intersection → locate the in-centre → locate the circumcentre on the same axis and test containment.\nskeleton-differs: The triangle uses three tangent lines. Containment depends on the displacement of its two centres.\n$T=G+9(4/5,3/5)$. The vectors $U-T$ and $V-T$ are opposites of length $9/2$. The area is $9(6)/2=27$. With $I=(7,31/4)$, the distances to $y=10$ and to $4x+3y=40$ are both $9/4$, and symmetry gives the third tangency. $J=A-(75/16)(4/5,3/5)=(25/4,115/16)$. Then $JA=JU=JV=75/16$ and $IJ=15/16$.\nslot-model reference: 2022 P1 Q19\nslot-model skeleton: Use the external-point axis and contact chord, find an incircle and compare its area with the circumcircle's area.\nslot-model skeleton-differs: A third tangent supplies actual triangle vertices and the final containment test uses displacement between centres."
+    }
+  ]
+}
