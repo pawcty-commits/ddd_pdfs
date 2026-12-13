@@ -1,0 +1,1264 @@
+{
+  "setId": "ENG1-004",
+  "answers": {
+    "1": {
+      "items": {
+        "i": {
+          "answer": "A",
+          "rate": 78
+        },
+        "ii": {
+          "answer": "C",
+          "rate": 76
+        }
+      }
+    },
+    "2": {
+      "answer": "Downwards. Some of the people counted left the line to buy buttons and went away without using the press.",
+      "rate": 40,
+      "accept": [
+        "Reduce the estimate because the people who left with packets had joined to make purchases."
+      ],
+      "reject": [
+        "Downwards because the line became shorter, without identifying the difference in purpose."
+      ]
+    },
+    "3": {
+      "answer": "Every number called could be heard from the bedroom with the window shut.",
+      "rate": 65,
+      "accept": [
+        "They could make out all the numbers through the closed bedroom window."
+      ],
+      "notes": "Require the called numbers being audible and the closed window. Accept equivalent phrasing."
+    },
+    "4": {
+      "answer": "a reserve list for visitors who miss their turn",
+      "rate": 65,
+      "accept": [
+        "the waiting list for people whose number has already been called and who missed it"
+      ],
+      "notes": "Require both a waiting or reserve list and the group eligible to join it."
+    },
+    "5": {
+      "items": {
+        "i": {
+          "answer": "T",
+          "rate": 66
+        },
+        "ii": {
+          "answer": "F",
+          "rate": 54
+        },
+        "iii": {
+          "answer": "NG",
+          "rate": 77
+        }
+      }
+    },
+    "6": {
+      "answer": "D",
+      "rate": 70
+    },
+    "7": {
+      "answer": "imprint",
+      "rate": 26
+    },
+    "8": {
+      "answer": "the supposed promotion that people inferred from the matching aprons",
+      "rate": 40,
+      "accept": [
+        "the story that the identical aprons are a sign of a special offer"
+      ],
+      "notes": "Credit the belief and its basis. Naming the crowd, the corner or an unspecified tale is insufficient."
+    },
+    "9": {
+      "answer": "No. A price on somebody else’s screen makes the offer look confirmed, but the extra pocket reproduces an error in the boy’s sketch. What looks like another source can be traced back to his own guess.",
+      "rate": 19,
+      "accept": [
+        "The price gives his idea the appearance of independent support. The accidental pocket identifies the picture as a copy of his original speculation, so he has no independent confirmation."
+      ],
+      "reject": [
+        "Prices on phones can be wrong, without relating the image to the boy’s sketch.",
+        "The pockets match, without explaining what this means for the apparent confirmation.",
+        "A copied sentence without an explanation of the evidence."
+      ],
+      "notes": "Require the apparent corroboration and the inference of common origin from the drawing error. Accept qualified answers: the offer might exist, but the screen is insufficient evidence of it."
+    },
+    "10": {
+      "items": {
+        "i": {
+          "answer": "economical",
+          "rate": 71,
+          "vocab": {
+            "word": "economical",
+            "difficulty": "collocation",
+            "clue": "The retailer can use the waiting crowd with a modest budget."
+          }
+        },
+        "ii": {
+          "answer": "makes",
+          "rate": 19,
+          "vocab": {
+            "word": "makes",
+            "difficulty": "polysemy",
+            "clue": "The waiting line itself attracts attention. In “a queue makes an economical advertisement”, the complement names the role the queue fulfils."
+          }
+        }
+      }
+    },
+    "11": {
+      "items": {
+        "i": {
+          "answer": "✓",
+          "rate": 20,
+          "accept": [
+            "✓"
+          ],
+          "notes": "Ready-for-collection coats still inflated the estimate, even if they involved no further fitting."
+        },
+        "ii": {
+          "answer": "four → three",
+          "rate": 18,
+          "accept": [
+            "four → three"
+          ],
+          "notes": "Three arrivals and a net fall of one imply four removals. The cancellation accounts for one removal without a fitting, leaving three starts. Correct the clerk’s entry using the stated observations."
+        },
+        "iii": {
+          "answer": "after → before",
+          "rate": 10,
+          "accept": [
+            "after → before"
+          ],
+          "notes": "The post-removal total is the present one. Reinstating the removed entry reverses the event on paper and reconstructs the earlier total."
+        },
+        "iv": {
+          "answer": "✓",
+          "rate": 48,
+          "accept": [
+            "✓"
+          ],
+          "notes": "The departing customer’s pin has already been removed; the new request generates a pin."
+        },
+        "v": {
+          "answer": "low → high",
+          "rate": 30,
+          "accept": [
+            "low → high"
+          ],
+          "notes": "Two coats add two under the old method. Only one of these two people is waiting for a fitting. The old count overstates their joint contribution by one."
+        }
+      }
+    },
+    "12": {
+      "items": {
+        "i": {
+          "answer": "bell",
+          "rate": 65
+        },
+        "ii": {
+          "answer": "colour",
+          "rate": 72
+        },
+        "iii": {
+          "answer": "position",
+          "rate": 54
+        },
+        "iv": {
+          "answer": "adjacent",
+          "rate": 5,
+          "notes": "Alder’s note qualifies the use of the sum as the entire ten-minute span. Two four-minute readings account for eight minutes. The other two minutes fall between the readings, since their outside endpoints coincide with the outside signatures. At least one unanswered call was omitted from the copy. The readings would have to be adjacent for the clerk’s label to hold."
+        }
+      }
+    },
+    "13": {
+      "items": {
+        "i": {
+          "answer": "B",
+          "rate": 48
+        },
+        "ii": {
+          "answer": "D",
+          "rate": 20
+        },
+        "iii": {
+          "answer": "A",
+          "rate": 55
+        }
+      }
+    },
+    "14": {
+      "answer": "the loose sleeve and the other sleeve Alder had been adjusting",
+      "rate": 48,
+      "accept": [
+        "the two sleeves of the customer’s garment, one hanging loose and the other being adjusted"
+      ],
+      "notes": "Identify both sleeves by the details given. “Two people” or “a pair of garments” is incorrect."
+    },
+    "15": {
+      "answer": "No. The customer did make two entrances, but Alder had already begun work on the same fitting before she went out. Her return completes that one job.",
+      "rate": 42,
+      "accept": [
+        "The door records two entries, whereas Alder regards the interrupted work on one garment as one turn."
+      ],
+      "reject": [
+        "Alder wanted to help, without identifying the already-started job.",
+        "A whole sentence copied without explanation."
+      ],
+      "notes": "Credit a contrast between two admissions and one continuing job."
+    },
+    "16": {
+      "answer": "a chair beside the fitting room",
+      "rate": 52,
+      "accept": [
+        "Both refer to the seat reserved next to the fitting room."
+      ],
+      "notes": "Require the common referent and location. Accept one identification explicitly applied to both uses."
+    },
+    "17": {
+      "answer": "No. An empty room suggests availability, and a seated person alone could simply be waiting for a first turn. Together, in this layout, the visible seated customer shows the existing fitting is paused and will resume.",
+      "rate": 13,
+      "accept": [
+        "Neither observation proves a new turn may start. The reserved seat identifies the absent customer as the person who is still using the apparently empty room."
+      ],
+      "reject": [
+        "Someone is sitting there, without explaining the link with the existing fitting.",
+        "A whole sentence copied without explanation."
+      ],
+      "notes": "Require the false inference from vacancy and the connection with the continuing fitting."
+    },
+    "18": {
+      "items": {
+        "i": {
+          "answer": "F",
+          "rate": 51
+        },
+        "ii": {
+          "answer": "NG",
+          "rate": 55
+        },
+        "iii": {
+          "answer": "T",
+          "rate": 46
+        }
+      }
+    },
+    "19": {
+      "answer": "the time of the people behind him who would have to wait longer",
+      "rate": 52,
+      "accept": [
+        "other waiting customers’ time",
+        "the turn or priority of those who would be held up"
+      ],
+      "notes": "Require time or place in the order and the other customers who bear the cost."
+    },
+    "20": {
+      "answer": "Yes. The customer lifted up a broken hearing aid for others to see, making a hearing difficulty or the failure of a personal device public.",
+      "rate": 73,
+      "accept": [
+        "Yes. Showing the faulty aid disclosed a difficulty with hearing to the strangers watching."
+      ],
+      "reject": [
+        "Yes, Brant pulled her chair closer.",
+        "The person raised a hand, with no indication of what was revealed.",
+        "A whole sentence copied without explaining its relevance."
+      ],
+      "notes": "Accept a qualified answer distinguishing what observers could see from what they could only infer about hearing."
+    },
+    "21": {
+      "answer": "an unofficial priority lane, as seen from the last chair",
+      "rate": 64,
+      "accept": [
+        "a lane for jumping the queue when viewed from the last seat"
+      ],
+      "notes": "Require both the apparent shortcut to priority and the last chair."
+    },
+    "22": {
+      "answer": "It settles the practical layout for now, but not the objection. Brant replaces the public notice while retaining Pell’s question mark, suggesting she can act on her own judgement without erasing his reservations.",
+      "rate": 30,
+      "accept": [
+        "Only partly. She rejects his public-facing sign but keeps a visible record of his doubt; that suggests qualified openness.",
+        "She gives dissent limited space: his proposed sign goes, and only his mark survives in the margin."
+      ],
+      "reject": [
+        "Only one change is mentioned.",
+        "A whole sentence copied without explanation."
+      ],
+      "notes": "Accept a supported positive, qualified or negative reading. Require the contrasting treatment of the notice and the annotation and what it suggests."
+    },
+    "23": {
+      "items": {
+        "i": {
+          "answer": "C",
+          "rate": 70
+        },
+        "ii": {
+          "answer": "F",
+          "rate": 71
+        },
+        "iii": {
+          "answer": "A",
+          "rate": 50
+        },
+        "iv": {
+          "answer": "B",
+          "rate": 72
+        },
+        "v": {
+          "answer": "E",
+          "rate": 50
+        }
+      }
+    },
+    "24": {
+      "answer": "commercial",
+      "rate": 65
+    },
+    "25": {
+      "answer": "B",
+      "rate": 87
+    },
+    "26": {
+      "items": {
+        "i": {
+          "answer": "NG",
+          "rate": 50
+        },
+        "ii": {
+          "answer": "T",
+          "rate": 75
+        },
+        "iii": {
+          "answer": "F",
+          "rate": 44
+        },
+        "iv": {
+          "answer": "T",
+          "rate": 65
+        }
+      }
+    },
+    "27": {
+      "items": {
+        "i": {
+          "answer": "inventory",
+          "rate": 47
+        },
+        "ii": {
+          "answer": "cover",
+          "rate": 60
+        },
+        "iii": {
+          "answer": "reservation",
+          "rate": 63
+        },
+        "iv": {
+          "answer": "corner",
+          "rate": 47
+        },
+        "v": {
+          "answer": "borrower",
+          "rate": 35
+        }
+      }
+    },
+    "28": {
+      "items": {
+        "i": {
+          "answer": "shortage",
+          "rate": 30
+        },
+        "ii": {
+          "answer": "repair ticket",
+          "rate": 32
+        },
+        "iii": {
+          "answer": "packaging",
+          "rate": 79
+        },
+        "iv": {
+          "answer": "detachable label",
+          "rate": 41
+        }
+      }
+    },
+    "29": {
+      "answer": "secure",
+      "rate": 29,
+      "vocab": {
+        "word": "secure",
+        "difficulty": "polysemy",
+        "clue": "A loose wheel does not necessarily rule out a loan: if the volunteer can secure it during your visit, the loan may proceed."
+      },
+      "accept": [
+        "secure"
+      ]
+    },
+    "30": {
+      "answer": "a repair ticket",
+      "rate": 40
+    },
+    "31": {
+      "answer": "a clean substitute (bag)",
+      "rate": 65,
+      "accept": [
+        "a clean substitute",
+        "the replacement bag"
+      ]
+    },
+    "32": {
+      "answer": "D",
+      "rate": 41
+    },
+    "33": {
+      "answer": "one reservation from holding up the extension of the other loan",
+      "rate": 39,
+      "accept": [
+        "the renewal of one toy being delayed by a reservation for the other",
+        "a reservation for one toy delaying renewal of the other",
+        "a delay to the renewal",
+        "delaying the renewal"
+      ]
+    },
+    "34": {
+      "answer": "a paper slip showing the time of deposit",
+      "rate": 28
+    },
+    "35": {
+      "answer": "The returned toy may still be on the account because staff have not closed its loan, so the exchange cannot proceed.",
+      "rate": 20
+    },
+    "36": {
+      "answer": "C",
+      "rate": 37
+    },
+    "37": {
+      "items": {
+        "i": {
+          "answer": "fault",
+          "rate": 20
+        },
+        "ii": {
+          "answer": "complaint",
+          "rate": 12
+        },
+        "iii": {
+          "answer": "diagnosis",
+          "rate": 23
+        },
+        "iv": {
+          "answer": "treatment",
+          "rate": 38
+        }
+      }
+    },
+    "38": {
+      "items": {
+        "i": {
+          "answer": "C",
+          "rate": 39
+        },
+        "ii": {
+          "answer": "A",
+          "rate": 59
+        },
+        "iii": {
+          "answer": "D",
+          "rate": 76
+        },
+        "iv": {
+          "answer": "B",
+          "rate": 48
+        }
+      }
+    },
+    "39": {
+      "answer": "the containers",
+      "rate": 65
+    },
+    "40": {
+      "items": {
+        "i": {
+          "answer": "F",
+          "rate": 47
+        },
+        "ii": {
+          "answer": "NG",
+          "rate": 58
+        },
+        "iii": {
+          "answer": "T",
+          "rate": 55
+        }
+      }
+    },
+    "41": {
+      "points": [
+        {
+          "answer": "She leaves an inspection opening to reveal the supported joint.",
+          "rate": 30
+        },
+        {
+          "answer": "She includes a photograph in the repair report.",
+          "rate": 24
+        }
+      ],
+      "anyOrder": true,
+      "reject": [
+        "Duplicate point"
+      ],
+      "notes": "If more than TWO points are given, mark the first TWO only."
+    },
+    "42": {
+      "answer": "the toy Darnell has put back together",
+      "rate": 36,
+      "accept": [
+        "the toy",
+        "the repaired toy",
+        "the toy Darnell has put back together"
+      ]
+    },
+    "43": {
+      "answer": "Her knowledge of what she intended may make her overlook a fault that an independent person would notice.",
+      "rate": 15,
+      "accept": [
+        "She may see what she intended rather than what is actually there."
+      ]
+    },
+    "44": {
+      "answer": "it has not yet passed the second inspection",
+      "rate": 33,
+      "accept": [
+        "a second volunteer has not inspected it",
+        "it is awaiting another inspection"
+      ]
+    },
+    "45": {
+      "answer": "entertain",
+      "rate": 5,
+      "vocab": {
+        "word": "entertain",
+        "difficulty": "polysemy",
+        "clue": "Darnell says the volunteers have to think about its destination, and they will seldom entertain an offer from a collector, even if the money would cover several repairs."
+      },
+      "accept": [
+        "entertain"
+      ]
+    },
+    "46": {
+      "answer": "A",
+      "rate": 35
+    },
+    "47": {
+      "items": {
+        "i": {
+          "answer": "F",
+          "rate": 43
+        },
+        "ii": {
+          "answer": "T",
+          "rate": 72
+        },
+        "iii": {
+          "answer": "NG",
+          "rate": 67
+        },
+        "iv": {
+          "answer": "T",
+          "rate": 47
+        }
+      }
+    },
+    "48": {
+      "items": {
+        "i": {
+          "answer": "being with another person",
+          "rate": 81
+        },
+        "ii": {
+          "answer": "reading",
+          "rate": 78
+        },
+        "iii": {
+          "answer": "deliberately selecting their thoughts",
+          "rate": 73
+        }
+      }
+    },
+    "49": {
+      "answer": "B",
+      "rate": 76
+    },
+    "50": {
+      "items": {
+        "i": {
+          "answer": "reconstructing each day’s activities",
+          "rate": 22
+        },
+        "ii": {
+          "answer": "People may become less stressed first and consequently decide to stay alone.",
+          "rate": 4
+        },
+        "iii": {
+          "answer": "a universally optimal duration of solitude",
+          "rate": 43
+        },
+        "iv": {
+          "answer": "People with greater average solitude were not more lonely across the observation period.",
+          "rate": 51
+        }
+      }
+    },
+    "51": {
+      "items": {
+        "i": {
+          "answer": "social performance",
+          "rate": 55,
+          "accept": [
+            "social performance",
+            "maintaining enthusiastic appearance"
+          ]
+        },
+        "ii": {
+          "answer": "declined invitations",
+          "rate": 55,
+          "accept": [
+            "invitations declined",
+            "declined invitations"
+          ]
+        },
+        "iii": {
+          "answer": "obliged to respond",
+          "rate": 56
+        },
+        "iv": {
+          "answer": "a dependable relationship",
+          "rate": 48,
+          "accept": [
+            "dependable relationship",
+            "reliable relationship",
+            "a reliable relationship"
+          ]
+        },
+        "v": {
+          "answer": "welcome interruptions",
+          "rate": 7,
+          "accept": [
+            "enjoy interruptions",
+            "welcome messages",
+            "are not disturbed",
+            "were not disturbed"
+          ]
+        },
+        "vi": {
+          "answer": "solely by obligation",
+          "rate": 54
+        }
+      }
+    },
+    "52": {
+      "answer": "the mental pressure of expecting to reply",
+      "rate": 34,
+      "vocab": {
+        "word": "burden",
+        "difficulty": "figurative",
+        "clue": "Her concern is the burden of anticipating a reply, rather than the duration of the exchange."
+      },
+      "accept": [
+        "mental pressure",
+        "a psychological demand",
+        "the weight of expecting to respond"
+      ]
+    },
+    "53": {
+      "items": {
+        "i": {
+          "answer": "withdraw from interaction with other people",
+          "rate": 45
+        },
+        "ii": {
+          "answer": "personal concerns become more noticeable even though their intensity has not increased",
+          "rate": 28
+        },
+        "iii": {
+          "answer": "resume social interaction to mask unpleasant concerns",
+          "rate": 33
+        }
+      }
+    },
+    "54": {
+      "items": {
+        "i": {
+          "answer": "starting time",
+          "rate": 46
+        },
+        "ii": {
+          "answer": "reliable contacts",
+          "rate": 47,
+          "accept": [
+            "reliable contacts"
+          ]
+        },
+        "iii": {
+          "answer": "scheduled progress reports",
+          "rate": 30
+        },
+        "iv": {
+          "answer": "requests for company",
+          "rate": 25
+        },
+        "v": {
+          "answer": "freedom from expectations",
+          "rate": 29,
+          "accept": [
+            "freedom from expectations"
+          ]
+        },
+        "vi": {
+          "answer": "usual relationships",
+          "rate": 60
+        }
+      }
+    },
+    "55": {
+      "items": {
+        "i": {
+          "answer": "the continuing opportunity to leave the arrangement",
+          "rate": 44,
+          "skill": "FIG",
+          "notes": "Accept equivalent wording.",
+          "reject": [],
+          "type": "FIG"
+        },
+        "ii": {
+          "answer": "The person could freely enter yet later be unable to leave; a functioning arrangement needs the continuing possibility of leaving as well as a voluntary entry.",
+          "rate": 11,
+          "skill": "INF",
+          "notes": "Accept equivalent wording.",
+          "reject": [
+            "Copying the full sentence without explanation"
+          ],
+          "type": "OPEN"
+        },
+        "iii": {
+          "answer": "the resident’s afternoon in the private room",
+          "rate": 16,
+          "skill": "REF",
+          "notes": "Accept equivalent wording.",
+          "reject": [],
+          "type": "REF"
+        }
+      }
+    },
+    "56": {
+      "answer": "No. The schedule and lack of reporting demands are unchanged, but access to the friend has changed; the connection approach therefore offers an explanation without evidence of an increase in perceived obligation.",
+      "rate": 9,
+      "reject": [
+        "Copying a whole sentence without explanation",
+        "Merely naming Ashwick without identifying the changed and unchanged conditions."
+      ],
+      "notes": "Credit equivalent explanations with the required judgement and textual basis."
+    },
+    "57": {
+      "answer": "No. The account reports a change in the resident’s description, not what the resident actually did during the afternoon.",
+      "rate": 52,
+      "reject": [
+        "Copying a whole sentence without explanation",
+        "Naming an activity without textual evidence."
+      ],
+      "notes": "Credit equivalent explanations with the required judgement and textual basis."
+    },
+    "58": {
+      "answer": "No. The first box records the original choice, whereas the present-tense question tests whether the participant still regards the experience as a current choice.",
+      "rate": 16,
+      "reject": [
+        "Copying a whole sentence without explanation",
+        "Saying only that the wording changed."
+      ],
+      "notes": "Credit equivalent explanations with the required judgement and textual basis."
+    },
+    "59": {
+      "answer": "D",
+      "rate": 53
+    },
+    "60": {
+      "items": {
+        "i": {
+          "answer": "C",
+          "rate": 52
+        },
+        "ii": {
+          "answer": "A",
+          "rate": 60
+        }
+      }
+    },
+    "61": {
+      "items": {
+        "II": {
+          "answer": "D",
+          "rate": 75
+        },
+        "III": {
+          "answer": "B",
+          "rate": 39
+        },
+        "IV": {
+          "answer": "F",
+          "rate": 62
+        },
+        "V": {
+          "answer": "A",
+          "rate": 57
+        },
+        "VI": {
+          "answer": "C",
+          "rate": 84
+        }
+      }
+    }
+  },
+  "_verify": {
+    "1": {
+      "reference": "2024 A Q1 MC4",
+      "referenceSkeleton": "Recover a quantity and an event.",
+      "skeleton": "Separate the announced change from the continuing condition and assign the two labels.",
+      "skeletonDiff": "Both gaps classify a policy by its status over time.",
+      "difficultyRationale": "The change is signalled directly, whereas the continuing condition is conveyed by a small time word."
+    },
+    "2": {
+      "reference": "2024 A Q2 SA",
+      "referenceSkeleton": "Explain why a decision attracted disagreement.",
+      "skeleton": "Identify the people who depart with purchases, infer their purpose and decide the sign of the resulting counting error.",
+      "skeletonDiff": "The estimate has no bias label; the direction has to be recovered from an observed departure.",
+      "difficultyRationale": "The paid packets and the departure have to be read together before the candidate can distinguish a purchase from a place at the press."
+    },
+    "3": {
+      "reference": "2024 A Q3 SA",
+      "referenceSkeleton": "Extract a causal account of physical damage.",
+      "skeleton": "Report an observation together with the test condition under which it held.",
+      "skeletonDiff": "Credit depends on linking the observation to the condition.",
+      "difficultyRationale": "A reference to general noise misses what the staff could distinguish."
+    },
+    "4": {
+      "reference": "2024 A Q4 REF",
+      "referenceSkeleton": "Locate a plural noun.",
+      "skeleton": "Select the object that can be consulted, then distinguish its users from the people with valid tokens.",
+      "skeletonDiff": "An eligibility condition identifies the referent.",
+      "difficultyRationale": "The tray intervenes between the pronoun and the record, and the two groups have different rights."
+    },
+    "5": {
+      "reference": "2024 A Q5 TFNG",
+      "referenceSkeleton": "Classify agreement, chronology and an unstated outcome.",
+      "skeleton": "Separate legibility from the supply limit, distinguish absence from numbered priority and check the evidence for the tokens’ origin.",
+      "skeletonDiff": "The three tests concern applicability, a comparison between two absences and unreported provenance.",
+      "difficultyRationale": "The middle statement offers a plausible rule for two simultaneous returns that conflicts with the right retained under the numbered system."
+    },
+    "6": {
+      "reference": "2024 A Q6 MC4",
+      "referenceSkeleton": "Recognise the genre.",
+      "skeleton": "Identify what the visitors did and what the resident demonstrated, then distinguish reasons for a policy from requests to introduce it.",
+      "skeletonDiff": "Both leading options report changes involving the same two groups; only one requires evidence that both groups advocated particular measures.",
+      "difficultyRationale": "Knowing that a change was announced does not establish who asked for it or whether the article attributes proposals to the people it describes."
+    },
+    "7": {
+      "reference": "2024 A Q7 GAP_TEXT",
+      "referenceSkeleton": "Supply a later state in a chronology.",
+      "skeleton": "Reconstruct the area once under the button, imagine a smaller replacement and use a verb from a different sentence as the noun for the remaining trace.",
+      "skeletonDiff": "An unlabelled physical trace and a change of word class replace a near-verbatim completion.",
+      "difficultyRationale": "The thread holes would be covered while a flattened border would survive; the source supplies the answer only as a verb describing work on metal."
+    },
+    "8": {
+      "reference": "2024 A Q8 REF",
+      "referenceSkeleton": "Resolve a descriptive label to a physical object.",
+      "skeleton": "Trace the travelling object back through a noun of reporting, then recover the content and visual basis of the report.",
+      "skeletonDiff": "The antecedent must be expanded into a specific proposition rather than copied as a generic noun.",
+      "difficultyRationale": "The tale and the advertisement are adjacent abstract nouns, but only the tale has content supplied by the matching aprons."
+    },
+    "9": {
+      "reference": "2024 A Q9 SA converted to OPEN",
+      "referenceSkeleton": "Infer the implication of a prediction.",
+      "skeleton": "Read the uncertainty in the boy’s caption, trace a copied drawing through its accidental feature and reassess the evidential value of a newly attached price.",
+      "skeletonDiff": "The inference depends on the provenance of a visual detail across two scenes; there is no reported exchange between the boy and the person at the corner.",
+      "difficultyRationale": "The picture can be traced to the boy but the price looks new, so recognising a copied image alone does not explain why reaching for money is premature."
+    },
+    "10": {
+      "reference": "2024 A Q10 VOCAB_FIND",
+      "referenceSkeleton": "Retrieve synonyms for two descriptive expressions.",
+      "skeleton": "Find the cost-related adjective and then identify the verb that assigns a function to its subject.",
+      "skeletonDiff": "The second item tests the linking use of an everyday verb. The reader must recognise that the queue and the advertisement describe the same thing.",
+      "difficultyRationale": "The familiar production sense suggests a separate product. Here the noun after the verb instead names the function the subject performs. The nearby remark about aprons concerns what they signify."
+    },
+    "11": {
+      "reference": "2024 A Q11 PROOF",
+      "referenceSkeleton": "Repair errors in a descriptive account.",
+      "skeleton": "Reconstruct gross removals from arrivals and the net change, exclude the cancellation from service starts, then audit the remaining rows under the old and new counting rules.",
+      "skeletonDiff": "The erroneous entry counts a genuine outflow but assigns one removal to the wrong event category.",
+      "difficultyRationale": "The figure four balances the dish exactly, which makes it a plausible entry until a cancellation is separated from a fitting begun."
+    },
+    "12": {
+      "reference": "2024 A Q12 GAP_TEXT",
+      "referenceSkeleton": "Complete successive stages of a physical process.",
+      "skeleton": "Decode the timer and display codes, reconstruct the unrepresented interval at the join, then complete an elliptical marginal qualification to a labelled sum.",
+      "skeletonDiff": "The clerk’s notation leaves the relevant property unstated. The required adjective is used spatially elsewhere in the paragraph, not as a label in the timing procedure.",
+      "difficultyRationale": "The sum is valid for the two durations taken separately; its heading silently assumes that no interval recorded only on the master falls between them."
+    },
+    "13": {
+      "reference": "2024 A Q13 MC4",
+      "referenceSkeleton": "Reconstruct an image, a proposal and the reaction.",
+      "skeleton": "Recover the standing allocation and its exception rule from the diary, use the unused margin to decide whether a substitute was arranged, and track the two separate bookings.",
+      "skeletonDiff": "Every decision can explain a fitting or cover outcome; the unchanged lunch item is resolved by the surviving slip and telephone call.",
+      "difficultyRationale": "All four assumptions can put Sze at the school gate on time, and only the convention for recording swaps distinguishes an original duty from a changed plan."
+    },
+    "14": {
+      "reference": "2024 A Q14 REF",
+      "referenceSkeleton": "Recover one antecedent for a pronoun.",
+      "skeleton": "Reunite two separately described parts of one garment under a collective expression.",
+      "skeletonDiff": "Neither of the two singular descriptions is sufficient on its own.",
+      "difficultyRationale": "A person and a companion make a competing pair, and the two relevant descriptions occur in different sentences."
+    },
+    "15": {
+      "reference": "2024 A Q15 SA converted to OPEN",
+      "referenceSkeleton": "Classify an expressed attitude and justify it.",
+      "skeleton": "Count physical admissions and compare them with Alder’s unit of service, using the work before the interruption as evidence.",
+      "skeletonDiff": "The answer reconciles two defensible counts of one episode.",
+      "difficultyRationale": "A reason based only on the loose sleeve fails to establish why the second entrance uses no extra turn."
+    },
+    "16": {
+      "reference": "2024 A Q16 REF",
+      "referenceSkeleton": "Identify the action evaluated by a quoted label.",
+      "skeleton": "Resolve the object of a naming verb and the object of a preposition, compare the two and locate their common referent.",
+      "skeletonDiff": "Two references in different grammatical positions must be resolved to one physical arrangement.",
+      "difficultyRationale": "The room intervenes between the two pronouns, so a nearest-noun reading produces two different referents."
+    },
+    "17": {
+      "reference": "2024 A Q17 SA converted to OPEN",
+      "referenceSkeleton": "Retrieve the motive for a public gesture.",
+      "skeleton": "Interpret each partial sightline before reconstructing what the pair of cues says about the apparently vacant room.",
+      "skeletonDiff": "The reader tests two incomplete observations instead of one explicit motive.",
+      "difficultyRationale": "A correct response distinguishes a person waiting to begin from one waiting to resume and relates that distinction to vacancy."
+    },
+    "18": {
+      "reference": "2024 A Q18 TFNG",
+      "referenceSkeleton": "Judge separate factual claims and an unstated trend.",
+      "skeleton": "Recode position as retained or lost, separate group size from entry location, and distinguish a measured contrast from an untested policy.",
+      "skeletonDiff": "The comparison must first be reconstructed under new group labels; the last claim restricts what that comparison predicts.",
+      "difficultyRationale": "Frequency of objection and strength of response describe separate comparisons with different limits."
+    },
+    "19": {
+      "reference": "2024 A Q19 SA",
+      "referenceSkeleton": "Infer why an apparent disadvantage protects something.",
+      "skeleton": "Replace a financial metaphor with the cost of an action and assign that cost to the affected people.",
+      "skeletonDiff": "The response must name both the non-monetary resource and its owners.",
+      "difficultyRationale": "The coins are a literal distraction from the waiting time Pell feels unable to give away."
+    },
+    "20": {
+      "reference": "2024 A Q20 SA converted to OPEN",
+      "referenceSkeleton": "Choose behaviour illustrating a symbolic association.",
+      "skeleton": "Treat an observed gesture as evidence and identify the private information it exposed.",
+      "skeletonDiff": "The required inference is about disclosure to bystanders.",
+      "difficultyRationale": "The object and the public demand appear together, leaving a short step from the gesture to its personal significance."
+    },
+    "21": {
+      "reference": "2024 A Q21 SA",
+      "referenceSkeleton": "Give one example of protective action.",
+      "skeleton": "Read the plan from a specified viewpoint and report the apparent purpose from that seat.",
+      "skeletonDiff": "The answer pairs a spatial viewpoint with a mistaken interpretation.",
+      "difficultyRationale": "The designer’s intention and the view from the final chair are both reported but only the latter is asked for."
+    },
+    "22": {
+      "reference": "2024 A Q22 SA converted to OPEN",
+      "referenceSkeleton": "Infer a quality endorsed by a closing judgement.",
+      "skeleton": "Compare the fate of a proposed solution with the fate of the objection underlying it, then infer an attitude to dissent.",
+      "skeletonDiff": "Credit depends on interpreting two editing decisions together.",
+      "difficultyRationale": "Putting the plan into use resolves a practical issue without necessarily resolving disagreement."
+    },
+    "23": {
+      "reference": "2024 A Q23 MATCH",
+      "referenceSkeleton": "Associate speakers with comments in the original setting.",
+      "skeleton": "Transfer five speakers’ priorities to a new counter, distinguishing reversible trial, access by design, published rules and private instructions.",
+      "skeletonDiff": "Two of the recommendations must be recognised from their rationale without the original object or action being named.",
+      "difficultyRationale": "The Sze option describes the value of a substitute, while the Fenn option distinguishes a route that removes the need to ask from a notice about permission."
+    },
+    "24": {
+      "reference": "2018 B1 Q23 GAP_TEXT",
+      "referenceSkeleton": "Recover the missing feature of a sting",
+      "skeleton": "Classify the collection by origin after excluding items made in-house",
+      "skeletonDiff": "The original operation is replaced by Classify the collection by origin after excluding items made in-house.",
+      "difficultyRationale": "Competing detail and negation: the other source of items must be excluded."
+    },
+    "25": {
+      "reference": "2018 B1 Q24 MC4",
+      "referenceSkeleton": "Locate a fact about a sting",
+      "skeleton": "Distinguish taking an object away from visiting or registering",
+      "skeletonDiff": "The original operation is replaced by Distinguish taking an object away from visiting or registering.",
+      "difficultyRationale": "Competing detail and wrong-scope distractors: access and borrowing differ."
+    },
+    "26": {
+      "reference": "2018 B1 Q25 TFNG",
+      "referenceSkeleton": "Judge claims about stings",
+      "skeleton": "Separate eligibility, registration agent, cost provenance and subsequent representation",
+      "skeletonDiff": "The original operation is replaced by Separate eligibility, registration agent, cost provenance and subsequent representation.",
+      "difficultyRationale": "Not-given trap and competing detail: a charge may be confused with an age condition."
+    },
+    "27": {
+      "reference": "2018 B1 Q26 TABLE",
+      "referenceSkeleton": "Compare symptoms of two types of insect injury",
+      "skeleton": "Map exceptions and supply responsibility to catalogue categories",
+      "skeletonDiff": "The original operation is replaced by Map exceptions and supply responsibility to catalogue categories.",
+      "difficultyRationale": "Competing detail and negation plus exception: distinguish lid from list and equipment from tunnel."
+    },
+    "28": {
+      "reference": "2018 B1 Q27 TABLE",
+      "referenceSkeleton": "Sequence first-aid actions",
+      "skeleton": "Work backwards from the signature, deferred loan, later disposal and closed-bag identification",
+      "skeletonDiff": "The original operation is replaced by Work backwards from the signature, deferred loan, later disposal and closed-bag identification. The final wording applies a conditional case or contrasts two explicit evidence channels rather than requesting a free list.",
+      "difficultyRationale": "Inverse flow and competing detail: records and physical labels serve different purposes."
+    },
+    "29": {
+      "reference": "2018 B1 Q28 VOCAB_FIND",
+      "referenceSkeleton": "Find a synonym in the treatment passage",
+      "skeleton": "Select the fastening sense of a verb rather than its obtaining sense",
+      "skeletonDiff": "The original operation is replaced by Select the fastening sense of a verb rather than its obtaining sense.",
+      "difficultyRationale": "Polysemy and competing detail: fixing a component differs from arranging a loan."
+    },
+    "30": {
+      "reference": "2018 B1 Q29 paragraph location",
+      "referenceSkeleton": "Locate the paragraph containing a fact",
+      "skeleton": "Track the object remaining with a toy rather than the stationary record",
+      "skeletonDiff": "The original operation is replaced by Track the object remaining with a toy rather than the stationary record.",
+      "difficultyRationale": "Reference chain and competing detail: two documents have different destinations."
+    },
+    "31": {
+      "reference": "2018 B1 Q30 REF",
+      "referenceSkeleton": "Find the antecedent of a reference",
+      "skeleton": "Identify the replacement object through a conditional change of container",
+      "skeletonDiff": "The original operation is replaced by Identify the replacement object through a conditional change of container.",
+      "difficultyRationale": "Reference chain and negation: the original container is no longer usable."
+    },
+    "32": {
+      "reference": "2018 B1 Q31 MC4",
+      "referenceSkeleton": "Select a fact from the guide",
+      "skeleton": "Combine a visiting restriction with the distinction between closing times",
+      "skeletonDiff": "The original operation is replaced by Combine a visiting restriction with the distinction between closing times.",
+      "difficultyRationale": "Cross-paragraph synthesis and wrong-scope distractors: expiry and opening conditions differ."
+    },
+    "33": {
+      "reference": "2018 B1 Q32 SA",
+      "referenceSkeleton": "Explain the reason for a procedure",
+      "skeleton": "Infer the purpose of separating identifiers from a selective renewal rule",
+      "skeletonDiff": "The original operation is replaced by Infer the purpose of separating identifiers from a selective renewal rule.",
+      "difficultyRationale": "Competing detail and negation: a blocked item does not block the other item."
+    },
+    "34": {
+      "reference": "2018 B1 Q33 SA",
+      "referenceSkeleton": "Infer a consequence of a symptom",
+      "skeleton": "Separate proof of delivery from confirmation of closure",
+      "skeletonDiff": "The original operation is replaced by Separate proof of delivery from confirmation of closure.",
+      "difficultyRationale": "Cross-paragraph synthesis and competing detail: receipt and deposit evidence differ."
+    },
+    "35": {
+      "reference": "2018 B1 Q34 SA",
+      "referenceSkeleton": "Infer a consequence from two paragraphs",
+      "skeleton": "Infer a temporary suspension by linking the account condition to a delayed closure after physical deposit",
+      "skeletonDiff": "The original operation is replaced by Contrast asymmetric authorisation for opposite directions of movement.",
+      "difficultyRationale": "Cross-paragraph synthesis and negation plus exception: the card is necessary but insufficient during the interval between handover and closure."
+    },
+    "36": {
+      "reference": "2018 B1 Q35 MC4",
+      "referenceSkeleton": "Infer the subject’s motivation",
+      "skeleton": "Interpret a changed use of storage as evidence of workshop activity",
+      "skeletonDiff": "The original operation is replaced by Interpret a changed use of storage as evidence of workshop activity.",
+      "difficultyRationale": "Tone inference and competing detail: the cabinet’s original role is misleading."
+    },
+    "37": {
+      "reference": "2018 B1 Q36 GAP_TEXT",
+      "referenceSkeleton": "Summarise a beekeeper’s background",
+      "skeleton": "Reconstruct four record fields by ownership and stage of evidence",
+      "skeletonDiff": "The original operation is replaced by Reconstruct four record fields by ownership and stage of evidence. The final wording applies a conditional case or contrasts two explicit evidence channels rather than requesting a free list.",
+      "difficultyRationale": "Competing detail and inverse flow: the same object has differently timed descriptions."
+    },
+    "38": {
+      "reference": "2018 B1 Q37 MATCH",
+      "referenceSkeleton": "Match events to years",
+      "skeleton": "Distinguish relative chronology from absent dating and separate display installation from later instruction",
+      "skeletonDiff": "The original operation is replaced by Distinguish relative chronology from absent dating and separate display installation from later instruction.",
+      "difficultyRationale": "Competing detail and not-given trap: chronology does not specify every event’s year."
+    },
+    "39": {
+      "reference": "2018 B1 Q38 REF",
+      "referenceSkeleton": "Resolve a pronoun to an antecedent",
+      "skeleton": "Track returned packaging rather than the delivered objects",
+      "skeletonDiff": "The original operation is replaced by Track returned packaging rather than the delivered objects.",
+      "difficultyRationale": "Reference chain and competing detail: objects and containers move differently."
+    },
+    "40": {
+      "reference": "2018 B1 Q39 TFNG",
+      "referenceSkeleton": "Judge three facts about the beekeeper",
+      "skeleton": "Separate selection rights, unstated admission cost and recording scope",
+      "skeletonDiff": "The original operation is replaced by Separate selection rights, unstated admission cost and recording scope.",
+      "difficultyRationale": "Not-given trap and wrong-scope detail: attendance differs from repair work."
+    },
+    "41": {
+      "reference": "2018 B1 Q40 SA",
+      "referenceSkeleton": "Give two factual differences between techniques",
+      "skeleton": "Find two distinct later-use provisions amid aesthetic decisions",
+      "skeletonDiff": "The original operation is replaced by Find two distinct later-use provisions amid aesthetic decisions. The final wording applies a conditional case or contrasts two explicit evidence channels rather than requesting a free list.",
+      "difficultyRationale": "Cross-paragraph synthesis and competing detail: colour matching is a separate purpose."
+    },
+    "42": {
+      "reference": "2018 B1 Q41 REF",
+      "referenceSkeleton": "Identify a pronoun antecedent",
+      "skeleton": "Resolve the object from the speaker’s earlier completed action",
+      "skeletonDiff": "The original operation is replaced by Resolve the object from the speaker’s earlier completed action.",
+      "difficultyRationale": "Reference chain and competing detail: shelf and toy are distinct."
+    },
+    "43": {
+      "reference": "2018 B1 Q42 SA",
+      "referenceSkeleton": "Infer why a person follows a practice",
+      "skeleton": "Infer confirmation bias from contrast between intention and fresh observation",
+      "skeletonDiff": "The original operation is replaced by Infer confirmation bias from contrast between intention and fresh observation.",
+      "difficultyRationale": "Stated-dominance removal and competing detail: intention is not actual condition."
+    },
+    "44": {
+      "reference": "2018 B1 Q43 SA",
+      "referenceSkeleton": "Explain why a practice occurs",
+      "skeleton": "Apply the new availability criterion to a completed repair",
+      "skeletonDiff": "The original operation is replaced by Apply the new availability criterion to a completed repair.",
+      "difficultyRationale": "Negation plus exception and competing detail: completion is not release."
+    },
+    "45": {
+      "reference": "2018 B1 Q44 VOCAB_FIND",
+      "referenceSkeleton": "Find an uncommon sense of an everyday word",
+      "skeleton": "Read an offer as the object of a verb commonly associated with amusement and infer the consideration sense from the disposal policy",
+      "skeletonDiff": "The original operation is replaced by Recover the demanding-choice sense of an ordinary adjective from rejected offers.",
+      "difficultyRationale": "Polysemy and stated-dominance removal: the potential financial benefit is a concession, not the sense of the verb."
+    },
+    "46": {
+      "reference": "2018 B1 Q45 MC4",
+      "referenceSkeleton": "Select the best title for a feature",
+      "skeleton": "Integrate changing records, practical repairs and release standards",
+      "skeletonDiff": "The original operation is replaced by Integrate changing records, practical repairs and release standards.",
+      "difficultyRationale": "Cross-paragraph synthesis and true-but-wrong-scope distractors: each narrower title fits one episode."
+    },
+    "47": {
+      "reference": "2017 B2 Q45 TFNG",
+      "referenceSkeleton": "Judge claims about a generation",
+      "skeleton": "Apply a review-specific definition to physical presence, activity, unreported diary procedure and satisfaction",
+      "skeletonDiff": "The original operation is replaced by Apply a review-specific definition to physical presence, activity, unreported diary procedure and satisfaction.",
+      "difficultyRationale": "Negation plus exception and not-given trap: the review-specific definition separates social presence from interaction, and differing classifications can arise from identical events."
+    },
+    "48": {
+      "reference": "2017 B2 Q46 SA",
+      "referenceSkeleton": "List stated features of a generation",
+      "skeleton": "Identify three experimental conditions by their distinct relationships to the observed change",
+      "skeletonDiff": "The original operation is replaced by Identify three experimental conditions by their distinct relationships to the observed change.",
+      "difficultyRationale": "Competing detail and wrong-scope detail: comparison, neutral activity and thought selection have distinct functions."
+    },
+    "49": {
+      "reference": "2017 B2 Q47 MC4",
+      "referenceSkeleton": "Infer a consequence of a description",
+      "skeleton": "Infer that internal experience can alter an outcome even when social circumstances remain constant",
+      "skeletonDiff": "The original operation is replaced by Infer that internal experience can alter an outcome even when social circumstances remain constant.",
+      "difficultyRationale": "Competing detail and negation plus exception: the hypothetical contrast requires identifying the qualifying mental process rather than the more familiar reading activity."
+    },
+    "50": {
+      "reference": "2017 B2 Q48 SA",
+      "referenceSkeleton": "Retrieve four pieces of information about a generation",
+      "skeleton": "Differentiate reconstruction from typical recall, reverse the causal arrow, locate the missing optimum and separate daily from aggregate association",
+      "skeletonDiff": "The original operation is replaced by Differentiate reconstruction from typical recall, reverse the causal arrow, locate the missing optimum and separate daily from aggregate association.",
+      "difficultyRationale": "Competing detail and stated-dominance removal: the qualification requires reversing cause and effect and distinguishing timescales."
+    },
+    "51": {
+      "reference": "2017 B2 Q49 TABLE",
+      "referenceSkeleton": "Compare two schools on special status and self-belief",
+      "skeleton": "Attribute evidence priorities by contrasting what each approach measures, retains and excludes",
+      "skeletonDiff": "The original operation is replaced by Attribute evidence priorities by contrasting what each approach measures, retains and excludes.",
+      "difficultyRationale": "Competing detail and inverse flow: each row specifies an apparently contradictory case, requiring the reader to retrieve the condition that resolves it under the appropriate interpretation."
+    },
+    "52": {
+      "reference": "2017 B2 Q50 VOCAB_MEAN",
+      "referenceSkeleton": "Interpret a word in context",
+      "skeleton": "Distinguish psychological cost of anticipation from actual time spent replying",
+      "skeletonDiff": "The original operation is replaced by Distinguish psychological cost of anticipation from actual time spent replying.",
+      "difficultyRationale": "Figurative sense and competing detail: pressure can exist without a completed interaction."
+    },
+    "53": {
+      "reference": "2017 B2 Q51 FIG",
+      "referenceSkeleton": "Complete a diagram of a change",
+      "skeleton": "Translate three changes in relative sound levels into behaviour, perception and avoidance",
+      "skeletonDiff": "The original operation is replaced by Translate three changes in relative sound levels into behaviour, perception and avoidance.",
+      "difficultyRationale": "Figurative inference and inverse flow: increased notice does not require increased intensity."
+    },
+    "54": {
+      "reference": "2017 B2 Q52 TABLE",
+      "referenceSkeleton": "Compare two schools on a further claim",
+      "skeleton": "Recover rival intervention designs at allocation, participation and evaluation stages",
+      "skeletonDiff": "The original operation is replaced by Recover rival intervention designs at allocation, participation and evaluation stages.",
+      "difficultyRationale": "Inverse flow and competing detail: the cases require identifying allocation, requirements, permitted initiatives and outcome criteria rather than simply listing the two designs."
+    },
+    "55": {
+      "reference": "2017 B2 Q53 SA mixed",
+      "referenceSkeleton": "Interpret figure, explain change, resolve reference",
+      "skeleton": "Map a bridge exit to ongoing permission, detect stale classification and resolve the object of accountability",
+      "skeletonDiff": "The original operation is replaced by Map a bridge exit to ongoing permission, detect stale classification and resolve the object of accountability. The final wording applies a conditional case or contrasts two explicit evidence channels rather than requesting a free list.",
+      "difficultyRationale": "Figurative inference, reference chain and stated-dominance removal: a valid initial description may become invalid.",
+      "subItems": {
+        "i": {
+          "skill": "FIG",
+          "skeleton": "Map a physical exit to continuing freedom"
+        },
+        "ii": {
+          "skill": "INF",
+          "skeleton": "Compare original classification with later loss of freedom"
+        },
+        "iii": {
+          "skill": "REF",
+          "skeleton": "Identify the episode referred to by a time expression"
+        }
+      }
+    },
+    "56": {
+      "reference": "2017 B2 Q54 SA",
+      "referenceSkeleton": "Infer an implication from competing viewpoints",
+      "skeleton": "Test whether a change isolates one explanatory variable while the rival variable changes",
+      "skeletonDiff": "The original operation is replaced by Test whether a change isolates one explanatory variable while the rival variable changes.",
+      "difficultyRationale": "Competing detail and negation: a change in report cannot identify the causal mechanism when availability changes."
+    },
+    "57": {
+      "reference": "2017 B2 Q55 SA",
+      "referenceSkeleton": "Explain the significance of a statement",
+      "skeleton": "Separate a report of experience from unobserved activity",
+      "skeletonDiff": "The original operation is replaced by Separate a report of experience from unobserved activity.",
+      "difficultyRationale": "Not-given trap and wrong-scope detail: the two forms of evidence differ."
+    },
+    "58": {
+      "reference": "2017 B2 Q56 SA",
+      "referenceSkeleton": "Infer a concluding implication",
+      "skeleton": "Infer a measurement correction from an editorial change in tense",
+      "skeletonDiff": "The original operation is replaced by Infer a measurement correction from an editorial change in tense.",
+      "difficultyRationale": "Stated-dominance removal and temporal contrast: the small grammatical change measures a different state."
+    },
+    "59": {
+      "reference": "2017 B2 Q57 PURPOSE",
+      "referenceSkeleton": "Identify the purpose of a literature review",
+      "skeleton": "Relate experimental findings, opposing interpretations and measurement implications",
+      "skeletonDiff": "The original operation is replaced by Relate experimental findings, opposing interpretations and measurement implications.",
+      "difficultyRationale": "Cross-paragraph synthesis and true-but-wrong-scope distractors: each option covers multiple sections, but the purpose must account for the evidence and the competing interpretation throughout."
+    },
+    "60": {
+      "reference": "2017 B2 Q59 MATCH",
+      "referenceSkeleton": "Match researchers to their positions",
+      "skeleton": "Apply the two commentators’ untested criteria about rejection and decisions motivated by pressure to new statements.",
+      "skeletonDiff": "The original operation is replaced by Transfer distinct criteria to a hypothetical group with equal observed contact.",
+      "difficultyRationale": "Cross-paragraph synthesis and competing detail: obligation and reliable contact are independent."
+    },
+    "61": {
+      "reference": "2017 B2 Q60 MATCH",
+      "referenceSkeleton": "Match headings to sections",
+      "skeleton": "Distinguish evidence designs from explanatory positions and intervention designs across the review",
+      "skeletonDiff": "The original operation is replaced by Distinguish evidence designs from explanatory positions and intervention designs across the review.",
+      "difficultyRationale": "Cross-paragraph synthesis and true-but-wrong-scope distractors: closely related research functions must be distinguished."
+    }
+  }
+}

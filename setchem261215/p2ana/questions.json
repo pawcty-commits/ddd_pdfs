@@ -1,0 +1,272 @@
+{
+  "subjectCode": "chem",
+  "paperNo": 2,
+  "part": "ANA",
+  "topicCode": "ANA",
+  "year": "CHEM-SET-3",
+  "mathDelimiter": "$",
+  "noticeZh": "非官方模擬練習 · 只供溫習之用",
+  "noticeEn": "Unofficial mock paper · for revision only",
+  "paperTitleZh": "化學 全新模擬卷 — 卷二 丙部 分析化學",
+  "paperTitle": "Chemistry Mock — Paper 2 Section C Analytical Chemistry",
+  "durationMinutes": 60,
+  "totalMarks": 20,
+  "instructionsZh": "卷二三部分中選答兩部分。若選答本部分，各小題均須作答。除另有註明，數值答案須準確至三位有效數字。",
+  "instructionsEn": "Answer two of the three sections of Paper 2. If attempting this section, answer every part. Unless otherwise stated, give numerical answers to three significant figures.",
+  "questionCount": 1,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "part": "elective",
+      "topicCode": "ANA",
+      "marks": 20,
+      "totalMarks": 20,
+      "section": "C",
+      "stemZh": "分析化學：回答以下各小題。",
+      "stemEn": "Analytical Chemistry: Answer the following parts.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 5,
+          "totalMarks": 5,
+          "questionTextZh": "某假設的分離實驗中，水溶液含待回收的有機物 F 及雜質 G。萃取劑 S 與水不互溶，且密度較水高。溫度不變。兩種方案如下，各次萃取均使用新鮮 S；表中百分率指每次萃取時進入 S 層的該物質相對於該次開始時水層中該物質的量。\n方案 | 操作 | F 每次轉移百分率 | G 每次轉移百分率\nJ | 用 20.0 $\\text{cm}^3$ 的 S 萃取一次 | 75.0% | 26.1%\nK | 每次用 10.0 $\\text{cm}^3$ 的 S，萃取兩次 | 60.0% | 15.0%\n各次 S 層合併作回收物。須回收至少 80.0% 的原有 F，而進入合併 S 層的 G 不得超過原有 G 的 28.0%。假設相層體積及每次轉移百分率不受溶質量影響。",
+          "questionTextEn": "In a hypothetical separation experiment, an aqueous solution contains an organic substance F to be recovered and an impurity G. Extracting solvent S is immiscible with water and is denser than water. The temperature is unchanged. Two schemes are shown; fresh S is used in each extraction. The percentages refer to the amount of the substance transferred into the S layer relative to its amount in the aqueous layer at the start of that extraction.\nScheme | Operation | F transferred per extraction | G transferred per extraction\nJ | Extract once with 20.0 $\\text{cm}^3$ of S | 75.0% | 26.1%\nK | Extract twice, with 10.0 $\\text{cm}^3$ of S each time | 60.0% | 15.0%\nThe S layers are combined as the recovered material. At least 80.0% of the initial F must be recovered, with no more than 28.0% of the initial G in the combined S layers. Assume layer volumes and transfer percentages per extraction are independent of solute amount.",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "選擇符合兩項規格的方案，並指出進行該方案時須保留分液漏斗的上層還是下層以作下一次萃取（如需要）。顯示數值依據。",
+              "questionTextEn": "Choose the scheme that meets both specifications and identify the layer of the separating funnel to retain for a subsequent extraction (if needed). Show numerical evidence.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "一薄層色層分析的兩個色層板使用相同固定相及流動相。從各板底邊量得以下距離（以 cm 為單位）：\n色層板 | 起始線 | 溶劑前沿 | 斑點中心\n回收物 | 1.0 | 7.0 | 4.0、5.2\n純 F | 0.5 | 8.5 | 4.5\n計算回收物兩個斑點的 $R_f$ 值，並解釋為何不能單憑較接近純 F 的斑點確定回收物的成分。",
+              "questionTextEn": "Two thin-layer chromatograms use the same stationary phase and mobile phase. The following distances are measured from the lower edge of each plate (in cm):\nPlate | Baseline | Solvent front | Spot centres\nRecovered material | 1.0 | 7.0 | 4.0, 5.2\nPure F | 0.5 | 8.5 | 4.5\nCalculate the two $R_f$ values for the recovered material and explain why the spot closer in $R_f$ to pure F does not by itself establish the composition of the recovered material.",
+              "subParts": []
+            },
+            {
+              "label": "iii",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "已知有相同色層分析結果的兩種候選純物質分別含酮基及酯基。從回收物中分離到單一純物質後，可用哪個化學測試辨別兩者？寫出陽性結果的預期觀察及對應的候選物。",
+              "questionTextEn": "Two candidate pure substances giving the same chromatography result contain a ketone group and an ester group respectively. After isolating one pure substance from the recovered material, which chemical test could distinguish these candidates? State the positive observation and corresponding candidate.",
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 7,
+          "totalMarks": 7,
+          "questionTextZh": "另一假設的分析實驗中，兩種互溶、不形成共沸混合物的液體 L 和 H 須分離。其正常沸點分別為 84 °C 和 91 °C（模型數值）。圖中 J、K 兩裝置的分餾柱、冷凝管及接收瓶均相同，但接駁方法不同。所有接收瓶均與大氣相通。",
+          "questionTextEn": "In another hypothetical analytical experiment, two miscible liquids L and H, which do not form an azeotrope, are to be separated. Their normal boiling points are 84 °C and 91 °C respectively (model values). Apparatus J and K in the diagram have identical fractionating columns, condensers and receivers, but different connections. All receivers are open to the atmosphere.",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 3,
+              "totalMarks": 3,
+              "questionTextZh": "選出較適合收集富含 L 的首段餾出液的裝置，根據蒸氣路徑及分餾原理解釋。若其後改用另一接收瓶收集富含 H 的餾出液，為何不可把轉換期間的所有液體一併加入首個接收瓶？",
+              "questionTextEn": "Choose the apparatus more suitable for collecting an initial distillate rich in L, explaining using the vapour path and the principle of fractional distillation. If a new receiver is subsequently used to collect distillate rich in H, why should all liquid collected during the transition not be added to the first receiver?",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 4,
+              "totalMarks": 4,
+              "questionTextZh": "從另一來源取得一種純有機物 W。以下為其模擬分析數據，而非資料庫光譜。W 只含 C、H、O，分子式為 $\\mathrm{C_4H_8O_2}$。假設 W 的結構為無環的中性分子，所有碳均有四個共價鍵（雙鍵作兩個計）。\n紅外光譜：在約 3400 $\\text{cm}^{-1}$ 有闊吸收帶，在約 1715 $\\text{cm}^{-1}$ 有強吸收帶。\n化學測試：加入 2,4-二硝基苯肼試劑，得橙色沉澱物。\n質譜：分子離子峰 m/z = 88。另有兩個單正電荷碎片離子峰 m/z = 57 和 59；獨立分析證實，這兩個離子均含原有的羰基，分別由羰基碳與其相鄰的兩個碳原子之間的一條單鍵斷裂而得（每次只斷一條，沒有原子重排）。\n（相對原子質量：C = 12.0，H = 1.0，O = 16.0）\n推定 W 的唯一結構簡式，並說明各類證據如何限制其結構。",
+              "questionTextEn": "A pure organic substance W is obtained from another source. The following are simulated analytical data, not a database spectrum. W contains C, H and O only, with molecular formula $\\mathrm{C_4H_8O_2}$. Assume W is an acyclic neutral molecule in which each carbon has four covalent bonds (a double bond counts as two).\nInfrared spectrum: broad absorption at about 3400 $\\text{cm}^{-1}$ and strong absorption at about 1715 $\\text{cm}^{-1}$.\nChemical test: adding 2,4-dinitrophenylhydrazine reagent gives an orange precipitate.\nMass spectrum: molecular ion peak at m/z = 88. Two other singly charged fragment-ion peaks occur at m/z = 57 and 59. Independent analysis confirms that both ions retain the original carbonyl group and arise by cleavage of the single bonds between the carbonyl carbon and its two neighbouring carbon atoms respectively (one bond cleaved at a time, with no rearrangement of atoms).\n(Relative atomic masses: C = 12.0, H = 1.0, O = 16.0)\nDeduce the unique condensed structural formula of W and explain how each type of evidence constrains the structure.",
+              "subParts": []
+            }
+          ],
+          "hasImage": true,
+          "imageUrl": "",
+          "figureSpecId": "C3-P2ANA-b",
+          "imageDescription": "【構圖】左 J、右 K，兩個圓底燒瓶、填充式直立分餾柱、溫度計、斜向水冷冷凝管及開口接收瓶相同。J 的蒸餾頭側臂在分餾柱下方（燒瓶頸的 T 接頭），柱頂裝溫度計並封好；K 的蒸餾頭側臂及溫度計在柱頂，蒸氣經柱後才可進入冷凝管。冷凝水入口在冷凝管低端，出口在高端。燒瓶下均畫控溫電熱套，不畫明火；接收端不密封，不畫蒸氣路徑箭嘴、不標優劣。 【與過往分別】比較柱前/柱後蒸氣分流與時間段收集，非溫度計錯置。 【標籤規範】J、K；分餾柱 Fractionating column；冷凝管 Condenser；接收瓶 Receiver；水 Water；溫度計 Thermometer。"
+        },
+        {
+          "label": "c",
+          "marks": 8,
+          "totalMarks": 8,
+          "questionTextZh": "某假設的金屬回收研習中，一粉末樣本只含鋅、氧化鋅及不與所用酸反應的惰性固體。以過量稀氫氯酸處理樣本，鋅及氧化鋅完全反應；量度氫氣體積，再用標準氫氧化鉀溶液滴定餘酸。\n儀器有一條經鹼性溶液處理的輸送管。在每次試驗中，酸流經輸送管時有固定摩爾數的酸被中和。假設已驗證此酸損失對所用酸體積及樣本均不變，且餘酸滴定在鋅離子不形成沉澱物的酸性終點完成；已校正指示劑誤差，使滴定劑的摩爾數等於所剩酸的摩爾數。進行兩次不含粉末的空白試驗，使用同一瓶濃度未知的氫氯酸及 0.100 M 氫氧化鉀溶液。\n空白 | 氫氯酸體積 / $\\text{cm}^3$ | 氫氧化鉀溶液用量 / $\\text{cm}^3$\n1 | 20.0 | 23.40\n2 | 35.0 | 41.40\n在樣本試驗中，0.185 g 粉末使用 40.0 $\\text{cm}^3$ 上述氫氯酸，收集 19.2 $\\text{cm}^3$ 乾燥氫氣（室內條件），餘酸需 12.60 $\\text{cm}^3$ 的 0.100 M 氫氧化鉀溶液中和。假設除 (ii) 所述情況外，氫氣經校正後全數收集，並無其他氣體來源。\n（相對原子質量：Zn = 65.4，O = 16.0；在室內條件下，氣體的摩爾體積 = 24.0 $\\text{dm}^3$）",
+          "questionTextEn": "In a hypothetical metal-recovery investigation, a powdered sample contains only zinc, zinc oxide and an inert solid which does not react with the acid used. The sample is treated with excess dilute hydrochloric acid, with complete reaction of zinc and zinc oxide. The hydrogen volume is measured and the remaining acid is titrated with standard potassium hydroxide solution.\nThe apparatus contains a transfer tube conditioned with an alkaline solution. In each trial a fixed number of moles of acid is neutralised during passage through the tube. Assume that this acid loss has been verified to be independent of acid volume and sample, and that the residual-acid titration is completed at an acidic end-point at which zinc ions do not precipitate; indicator error has been corrected so that moles of titrant equal moles of acid remaining. Two blank trials without powder use the same stock hydrochloric acid of unknown concentration and 0.100 M potassium hydroxide solution.\nBlank | Hydrochloric acid volume / $\\text{cm}^3$ | Potassium hydroxide solution used / $\\text{cm}^3$\n1 | 20.0 | 23.40\n2 | 35.0 | 41.40\nIn the sample trial, 0.185 g of powder is treated with 40.0 $\\text{cm}^3$ of the same hydrochloric acid, giving 19.2 $\\text{cm}^3$ of dry hydrogen (room conditions). The remaining acid requires 12.60 $\\text{cm}^3$ of 0.100 M potassium hydroxide solution for neutralisation. Assume that except in the situation in (ii), all hydrogen is collected after correction, with no other gas source.\n(Relative atomic masses: Zn = 65.4, O = 16.0; molar volume of a gas at room conditions = 24.0 $\\text{dm}^3$)",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "計算原有氫氯酸的濃度及每次流經輸送管時被中和的酸的摩爾數。",
+              "questionTextEn": "Calculate the original concentration of the hydrochloric acid and the number of moles of acid neutralised per passage through the transfer tube.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "如氫氣收集裝置漏氣，但滴定數據不變，解釋由氫氣體積及滴定數據計得的樣本中氧化鋅質量會較真實值高了抑或低了。",
+              "questionTextEn": "If hydrogen leaks from the gas collection apparatus but titration results are unchanged, explain whether the calculated mass of zinc oxide in the sample, using the gas volume and titration data, would be higher or lower than its true value.",
+              "subParts": []
+            },
+            {
+              "label": "iii",
+              "marks": 4,
+              "totalMarks": 4,
+              "questionTextZh": "利用 (i) 的結果計算粉末樣本中氧化鋅的質量百分率。顯示所涉及的化學方程式及計算。",
+              "questionTextEn": "Hence calculate the percentage by mass of zinc oxide in the powdered sample. Show the chemical equations involved and your calculations.",
+              "subParts": []
+            }
+          ]
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": true,
+      "isCrossTopic": true,
+      "crossTopics": [
+        "ORG",
+        "AB",
+        "MET"
+      ],
+      "usesHence": true,
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "CHEM-SET-3-P2ANA",
+      "_verify": {
+        "reference": "2021 P2 Section C (ANA) part (a); 2021 P2 Section C (ANA) part (b); 2021 P2 Section C (ANA) part (c)",
+        "referenceByPart": {
+          "a": {
+            "reference": "2021 P2 Section C (ANA) part (a)",
+            "referenceSkeleton": "form: ion tests/organic tests and separation; exact part chain unavailable",
+            "skeleton": "intersect recovery and impurity caps → route phases → compare normalised chromatograms → select orthogonal class test",
+            "skeleton-differs": "Reference family: form: ion tests/organic tests and separation; exact part chain unavailable. New path: intersect recovery and impurity caps → route phases → compare normalised chromatograms → select orthogonal class test. Original reference text/part boundaries not fully supplied; comparison against avoidance summary, not independent certification.",
+            "motif": "competing constraint + true-but-wrong-scope"
+          },
+          "b": {
+            "reference": "2021 P2 Section C (ANA) part (b)",
+            "referenceSkeleton": "form: fractional distillation and IR/MS ester example in supplied summary",
+            "skeleton": "trace vapour bypass → isolate transition fraction → combine IR and class test with complementary carbonyl-retaining fragments",
+            "skeleton-differs": "Reference family: form: fractional distillation and IR/MS ester example in supplied summary. New path: trace vapour bypass → isolate transition fraction → combine IR and class test with complementary carbonyl-retaining fragments. Original reference text/part boundaries not fully supplied; comparison against avoidance summary, not independent certification.",
+            "motif": "sign/phase + discrete feasibility"
+          },
+          "c": {
+            "reference": "2021 P2 Section C (ANA) part (c)",
+            "referenceSkeleton": "form: back titration of 2.75 g crude sample",
+            "skeleton": "infer offset and acid concentration from unequal blank inputs → propagate opposite gas error → disaggregate two acid-consuming solids",
+            "skeleton-differs": "Reference family: form: back titration of 2.75 g crude sample. New path: infer offset and acid concentration from unequal blank inputs → propagate opposite gas error → disaggregate two acid-consuming solids. Original reference text/part boundaries not fully supplied; comparison against avoidance summary, not independent certification.",
+            "motif": "inverse + competing constraint"
+          }
+        },
+        "skeleton": "intersect recovery and impurity caps → route phases → compare normalised chromatograms → select orthogonal class test | trace vapour bypass → isolate transition fraction → combine IR and class test with complementary carbonyl-retaining fragments | infer offset and acid concentration from unequal blank inputs → propagate opposite gas error → disaggregate two acid-consuming solids",
+        "skeleton-differs": "Reference family: form: ion tests/organic tests and separation; exact part chain unavailable. New path: intersect recovery and impurity caps → route phases → compare normalised chromatograms → select orthogonal class test. Original reference text/part boundaries not fully supplied; comparison against avoidance summary, not independent certification. | Reference family: form: fractional distillation and IR/MS ester example in supplied summary. New path: trace vapour bypass → isolate transition fraction → combine IR and class test with complementary carbonyl-retaining fragments. Original reference text/part boundaries not fully supplied; comparison against avoidance summary, not independent certification. | Reference family: form: back titration of 2.75 g crude sample. New path: infer offset and acid concentration from unequal blank inputs → propagate opposite gas error → disaggregate two acid-consuming solids. Original reference text/part boundaries not fully supplied; comparison against avoidance summary, not independent certification.",
+        "motif": "competing constraint + true-but-wrong-scope | sign/phase + discrete feasibility | inverse + competing constraint",
+        "setting": "Hypothetical two-extraction impurity cap and shifted TLC baselines, vapour path bypass and simulated hydroxyketone fragment proof, two-volume blank intercept and gas/acid disaggregation",
+        "difficultyRationale": "a(i): Multiplicative remaining fractions and phase routing jointly determine whether recovery meets two bounds. | a(ii): Requires correcting two different baselines and assessing non-unique positive evidence. | a(iii): Requires selecting a carbonyl-subclass test after chromatographic ambiguity but familiar reaction. | b(i): Same hardware but bypassed vapour path, then separate temporal fraction rather than infer purity from condenser alone. | b(ii): Uses joint IR, carbonyl-specific test and complementary fragment-group masses; stipulated cleavage eliminates rearrangement ambiguity, but narrows search. | c(i): Two blank volumes distinguish proportional concentration from a fixed acid loss; one blank cannot determine both. | c(ii): Error propagates in opposite direction through residual allocation, not gas loss alone. | c(iii): Recover true reagent inventory then disaggregate two acid-consuming species with an orthogonal gas measurement.",
+        "predictedPctByLeaf": {
+          "a(i)": {
+            "pct": 37,
+            "rationale": "Adding transfer percentages or re-extracting the organic layer instead of the aqueous layer."
+          },
+          "a(ii)": {
+            "pct": 39,
+            "rationale": "Dividing raw distances from the edge or assuming equal Rf proves identity."
+          },
+          "a(iii)": {
+            "pct": 56,
+            "rationale": "Assuming every carbonyl compound gives the DNPH precipitate."
+          },
+          "b(i)": {
+            "pct": 38,
+            "rationale": "Assuming presence of a fractionating column guarantees that vapour traverses it."
+          },
+          "b(ii)": {
+            "pct": 35,
+            "rationale": "Assigning m/z 57 to an alkyl ion despite the verified carbonyl-retaining fragments."
+          },
+          "c(i)": {
+            "pct": 37,
+            "rationale": "Using the first blank directly as a standardisation without an intercept."
+          },
+          "c(ii)": {
+            "pct": 35,
+            "rationale": "Concluding both zinc and zinc oxide estimates decrease because gas volume decreases."
+          },
+          "c(iii)": {
+            "pct": 36,
+            "rationale": "Subtracting the wrong blank loss or assigning all acid consumption to ZnO."
+          }
+        },
+        "equations": [
+          "Zn(s) + 2H^+(aq) -> Zn^2+(aq) + H2(g)",
+          "ZnO(s) + 2H^+(aq) -> Zn^2+(aq) + H2O(l)",
+          "H^+(aq) + OH^-(aq) -> H2O(l)"
+        ],
+        "leafRatings": {
+          "a(i)": {
+            "marks": 2,
+            "rating": 4.5,
+            "rationale": "Multiplicative remaining fractions and phase routing jointly determine whether recovery meets two bounds.",
+            "mechanisms": "competing constraint + sign/phase",
+            "designFloor": 4.5
+          },
+          "a(ii)": {
+            "marks": 2,
+            "rating": 4.5,
+            "rationale": "Requires correcting two different baselines and assessing non-unique positive evidence.",
+            "mechanisms": "inverse + true-but-wrong-scope",
+            "designFloor": 4.5
+          },
+          "a(iii)": {
+            "marks": 1,
+            "rating": 3.5,
+            "rationale": "Requires selecting a carbonyl-subclass test after chromatographic ambiguity but familiar reaction.",
+            "mechanisms": "sign/phase + true-but-wrong-scope",
+            "designFloor": 4.0
+          },
+          "b(i)": {
+            "marks": 3,
+            "rating": 4.5,
+            "rationale": "Same hardware but bypassed vapour path, then separate temporal fraction rather than infer purity from condenser alone.",
+            "mechanisms": "competing constraint + sign/phase",
+            "designFloor": 4.5
+          },
+          "b(ii)": {
+            "marks": 4,
+            "rating": 4.5,
+            "rationale": "Uses joint IR, carbonyl-specific test and complementary fragment-group masses; stipulated cleavage eliminates rearrangement ambiguity, but narrows search.",
+            "mechanisms": "competing constraint + discrete feasibility",
+            "designFloor": 5.0
+          },
+          "c(i)": {
+            "marks": 2,
+            "rating": 4.5,
+            "rationale": "Two blank volumes distinguish proportional concentration from a fixed acid loss; one blank cannot determine both.",
+            "mechanisms": "inverse + competing constraint",
+            "designFloor": 4.5
+          },
+          "c(ii)": {
+            "marks": 2,
+            "rating": 4.5,
+            "rationale": "Error propagates in opposite direction through residual allocation, not gas loss alone.",
+            "mechanisms": "sign/phase + competing constraint",
+            "designFloor": 5.0
+          },
+          "c(iii)": {
+            "marks": 4,
+            "rating": 4.5,
+            "rationale": "Recover true reagent inventory then disaggregate two acid-consuming species with an orthogonal gas measurement.",
+            "mechanisms": "inverse + competing constraint",
+            "designFloor": 4.5
+          }
+        },
+        "numericWorking": "a(i): J fails the F recovery limit; K recovers $100(1-0.4^2)=84.0\\%$ of F and $100(1-0.85^2)=27.8\\%$ of G (27.75% before rounding), so K meets both specifications. / Retain the upper aqueous layer for the second extraction; denser S is the lower layer, which is collected each time rather than being the feed aqueous layer for the next extraction. | a(ii): Measured from the baseline, the $R_f$ values of the recovered material are $(4.0-1.0)/(7.0-1.0)=0.500$ and $(5.2-1.0)/(7.0-1.0)=0.700$; pure F has $R_f=0.500$ (chromatography). / A matching $R_f$ supports the presence of F, but different compounds may have the same $R_f$ under these chromatography conditions, and the second spot represents at least one further detectable component; identities and purity cannot be established from this alone. | a(iii): Use 2,4-dinitrophenylhydrazine reagent; the ketone gives a yellow, orange or red precipitate, whereas the ester gives a negative test. | b(i): Select K; vapour travels from the flask through the fractionating column before reaching the condenser, whereas the vapour in J can bypass the column through the side arm. / The liquids have close boiling points; repeated vaporisation and condensation in the column enrich vapour at the top in the lower-boiling substance L. / Transition distillate may contain a higher proportion of H; adding it to the first receiver would reduce the purity of L in that fraction, so collect it separately. | b(ii): The broad infrared absorption supports a hydroxyl group and the strong absorption supports a carbonyl group; the formula permits one degree of unsaturation and W is acyclic, so the double bond is the carbonyl group. / The positive 2,4-dinitrophenylhydrazine result supports an aldehyde or ketone rather than an ester; two carbon neighbours of the carbonyl carbon establish a ketone. / Subtract the CO mass of 28 from each carbonyl-containing fragment ion to obtain group masses 29 and 31; the formula and hydroxyl condition require $\\mathrm{C_2H_5}$ and $\\mathrm{CH_2OH}$ respectively (fragment ions). / $\\mathrm{HOCH_2COCH_2CH_3}$ (1-hydroxybutan-2-one); the two carbonyl-containing fragment masses are 59 and 57, consistent with molecular ion peak 88 and all observations. | c(i): The difference of the two blanks eliminates the fixed acid loss; the original hydrochloric acid concentration is $0.100(41.40-23.40)/(35.0-20.0)=0.120$ M. / The fixed acid loss (neutralisation) is $0.120(0.0200)-0.100(0.02340)=6.00\\times10^{-5}$ mol. | c(ii): Zinc produces hydrogen whereas zinc oxide reacting with acid does not; leakage causes the amount of zinc calculated from the gas volume to be too low. / Both consume two moles of hydrogen ions per mole; the total acid consumption from titration is unchanged, but the acid consumption assigned to zinc is too low, so that assigned to zinc oxide and its mass are too high. | c(iii): Acid consumption involves $\\mathrm{Zn(s)+2H^+(aq)}\\rightarrow\\mathrm{Zn^{2+}(aq)+H_2(g)}$ and $\\mathrm{ZnO(s)+2H^+(aq)}\\rightarrow\\mathrm{Zn^{2+}(aq)+H_2O(l)}$. (Hydrogen ions; both equations correct.) / Moles of hydrogen ions consumed by the sample = $0.120(0.0400)-6.00\\times10^{-5}-0.100(0.01260)=0.00348$ mol. / Moles of hydrogen = $0.0192/24.0=0.000800$ mol, equal to moles of zinc; moles of zinc oxide = $0.00348/2-0.000800=0.000940$ mol. / Percentage by mass of zinc oxide = $100(0.000940)(81.4)/0.185=41.4\\%$."
+      }
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "paperTitleZh": "生物 全新模擬卷 — 卷一乙部",
+  "paperTitle": "Biology Mock — Paper 1 Section B",
+  "durationMinutes": 150,
+  "totalMarks": 84,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "B",
+      "categoryZh": "光合作用",
+      "categoryEn": "Photosynthesis",
+      "difficultyGrade": "中難",
+      "figureSpecId": null,
+      "totalMarks": 5,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港一所中學的學生以兩個密封的透明小室 P 和 Q 探究綠藻的光合作用。兩室含等量同種綠藻，分別受不同光強度照射。氣體可在小室內的溶液與上方空氣之間交換，但不能進出小室。表列照光期間的氧量；另以獨立測試量得同一時段綠藻呼吸作用消耗的氧量。所有量均以整個小室計算，除了光合作用和呼吸作用，室內並無其他產生或消耗氧的過程。\n\n| 小室 | 溶液中的氧：初／末 (µmol) | 空氣中的氧：初／末 (µmol) | 呼吸作用耗氧 (µmol) |\n| P | $3.2/4.0$ | $9.0/8.5$ | $0.50$ |\n| Q | $3.7/3.1$ | $8.2/8.5$ | $1.30$ |\n兩室的照光時間相同。\n\n另一次短暫照光試驗使用同一批綠藻。當溶液和空氣之間的氧交換加快時，溶液氧量減少 $0.70$ µmol，而空氣氧量增加 $1.10$ µmol；同期獨立量得耗氧 $0.20$ µmol。交換加快前，在等長時段內，溶液氧量增加 $0.30$ µmol，空氣氧量增加 $0.10$ µmol，同期耗氧 $0.45$ µmol。\n在另一項試驗中，水所含的氧原子帶有可辨認的標記，二氧化碳中的氧原子不帶標記。短時間照光後，新釋出的氧帶標記；即使加入一種只阻止碳固定的物質，開始時仍釋出帶標記的氧。\n在加快氧交換的試驗中，有人以兩時段全室氧量的變化相同為理據，聲稱光合作用速率不變。解釋為什麼這說法不成立。（2 分）",
+          "questionTextEn": "Students at a secondary school in Hong Kong investigate photosynthesis in green algae using two sealed transparent chambers, P and Q. They contain equal amounts of the same algae and are exposed to different light intensities. Gas can exchange between the solution and the air above it, but cannot enter or leave either chamber. The table shows the amounts of oxygen during illumination; independent measurements give the amounts consumed in respiration in the same period. All amounts refer to a whole chamber. Photosynthesis and respiration are the sole processes producing or consuming oxygen in the chambers.\n\n| Chamber | Oxygen in solution: initial/final (µmol) | Oxygen in air: initial/final (µmol) | Oxygen consumed in respiration (µmol) |\n| P | $3.2/4.0$ | $9.0/8.5$ | $0.50$ |\n| Q | $3.7/3.1$ | $8.2/8.5$ | $1.30$ |\nThe illumination periods are equal.\n\nIn a separate short illumination trial with the same batch of algae, when exchange of oxygen between solution and air is accelerated, oxygen in solution decreases by $0.70$ µmol and oxygen in air increases by $1.10$ µmol; independently measured oxygen consumption is $0.20$ µmol. Before accelerating exchange, over an equal interval, oxygen in solution increases by $0.30$ µmol and oxygen in air increases by $0.10$ µmol, with consumption of $0.45$ µmol.\nIn another trial, oxygen atoms in water bear a distinguishable label, whereas oxygen atoms in carbon dioxide are unlabelled. After brief illumination, newly released oxygen is labelled; even when a substance that blocks carbon fixation alone is added, labelled oxygen continues to be released initially.\nIn the accelerated-exchange trial, someone claims that photosynthetic rate is unchanged because the change in whole-chamber oxygen is the same in both intervals. Explain why this claim is not supported. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "根據帶標記原子的試驗，寫出新釋出氧的直接來源及產生氧的過程。（1 分）",
+          "questionTextEn": "From the labelled-atom trial, state the immediate source of newly released oxygen and the process producing it. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "推斷哪室的綠藻總光合作用速率較高，以數據支持你的答案。（2 分）",
+          "questionTextEn": "Deduce which chamber has the higher gross photosynthetic rate. Support your answer with the data. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "section": "B",
+      "categoryZh": "健康與疾病",
+      "categoryEn": "Health and Diseases",
+      "difficultyGrade": "中難",
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一項虛構的營養研究比較兩種膳食 P、Q。參加者起初沒有貧血，按是否經常失血分層後，在各層內隨機分配膳食。表列各組期末貧血人數及參加者人數。\n\n| 失血情況 | P 貧血人數／人數 | Q 貧血人數／人數 |\n| 較少 | $3/60$ | $1/20$ |\n| 較多 | $10/20$ | $24/60$ |\n\n另以相若參加者在較多失血的一層進行短期交替試驗。P 每日攝入鐵 $14.0$ mg，吸收率 $18\\%$；Q 每日攝入鐵 $20.0$ mg，吸收率 $14\\%$。兩種膳食期間每日鐵質流失均為 $2.65$ mg。另有一種與鐵質無關的因素會影響血紅蛋白濃度；兩膳食含該因素的量不同。\n描述為何合併兩層的貧血百分率會令人對較多失血者的膳食選擇得出相反的排序，以數據支持。（2 分）",
+          "questionTextEn": "A fictional nutrition study compares diets P and Q. Participants initially have no anaemia and are stratified by whether blood loss is frequent, then randomly allocated diets within each stratum. The table gives cases of anaemia at the end and group sizes.\n\n| Blood loss | P cases / participants | Q cases / participants |\n| Lower | $3/60$ | $1/20$ |\n| Higher | $10/20$ | $24/60$ |\n\nA separate short crossover trial uses comparable participants in the higher-loss stratum. Daily iron intake is $14.0$ mg with $18\\%$ absorption on P and $20.0$ mg with $14\\%$ absorption on Q. Daily iron loss is $2.65$ mg on either diet. Another factor unrelated to iron affects haemoglobin concentration; the diets contain different amounts of this factor.\nDescribe why pooling the strata produces the opposite ranking of diets to that for participants with higher blood loss. Support with data. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "解釋短期試驗的鐵質數據如何支持較多失血層的貧血結果，而不以攝入量或吸收率單獨作解釋。（2 分）",
+          "questionTextEn": "Explain how iron data from the short trial support the anaemia results in the higher-loss stratum, without relying on intake or absorption percentage alone. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "只比較期末血紅蛋白濃度仍不能分辨兩種膳食的作用途徑。提出一項修改膳食的對照試驗及一項能分辨途徑的額外量度。（2 分）",
+          "questionTextEn": "Comparing final haemoglobin alone cannot distinguish the routes of action of the diets. Suggest one controlled dietary modification and one additional measurement that distinguishes the routes. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "section": "B",
+      "categoryZh": "植物",
+      "categoryEn": "Plants",
+      "difficultyGrade": "中難",
+      "figureSpecId": null,
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "研究員以相若的草本植株進行短時間的水耕探究。根部浸在有蓋容器的礦物質溶液內，蓋子防止容器內的水分直接蒸發。兩種溶液 X、Y 的試驗各歷時 $20$ min；植株大小、光強度和空氣濕度相同。表列每次試驗的平均結果。假設溶液中硝酸鹽的減少量等於根部的淨吸收量，體積減少量等於根部的吸水量。\n\n| 溶液 | 初／末體積 (mL) | 初／末硝酸鹽濃度 (mg mL⁻¹) |\n| X | $150/142$ | $0.120/0.123$ |\n| Y | $150/146$ | $0.180/0.166$ |\n研究員擬在 $60$ min 的新試驗中使用三個完整的 $20$ min 時段，每段換上新鮮的 X 或 Y；假設各段的吸收量與上表相同，次序不影響吸收量。目標為吸水量至少 $19.0$ mL 及硝酸鹽淨吸收量至少 $3.75$ mg。\n\n另一次探究（不適用於 (b)(i) 的假設）比較等長的兩個先後時段。用 X 後轉 Y，末段根部淨吸收硝酸鹽為 $1.86$ mg；用 Y 後轉 X，末段為 $0.82$ mg。用 X 後再換新 X 的末段為 $0.53$ mg；用 Y 後再換新 Y 的末段為 $1.86$ mg。\n另外，在原新試驗的 $60$ min 內，某植株初時可再流失 $2.0$ mL 水而不萎蔫；首 $20$ min 內葉部流失 $10.8$ mL 水，其後兩段各流失 $4.2$ mL。\n解釋為什麼若要選取一種溶液以提高根部硝酸鹽吸收而不增加吸水量，單以末濃度相對初濃度的百分率變化選取並不足夠。以兩種溶液的數據支持。（2 分）",
+          "questionTextEn": "Researchers carry out a short hydroponic investigation using comparable herbaceous plants. The roots are immersed in mineral solutions in covered containers; the covers prevent direct evaporation from the containers. Each trial with solution X or Y lasts $20$ min; plant size, light intensity and air humidity are the same. Mean results are shown. Assume that the decrease in nitrate in the solution equals net uptake by the roots, and the decrease in volume equals water uptake by the roots.\n\n| Solution | Initial/final volume (mL) | Initial/final nitrate concentration (mg mL⁻¹) |\n| X | $150/142$ | $0.120/0.123$ |\n| Y | $150/146$ | $0.180/0.166$ |\nIn a new $60$ min trial, the researchers plan three complete $20$ min periods, replacing the solution with fresh X or Y at the start of each period. Assume uptake in each period is as in the table and order does not affect uptake. The targets are at least $19.0$ mL water uptake and at least $3.75$ mg net nitrate uptake.\n\nA separate investigation (not subject to the assumptions of (b)(i)) compares two successive equal intervals. When X precedes Y, net nitrate uptake in the final interval is $1.86$ mg; when Y precedes X it is $0.82$ mg. When X is followed by fresh X, final-interval uptake is $0.53$ mg; when Y is followed by fresh Y it is $1.86$ mg.\nIn addition, during the original new $60$ min trial, a plant can initially lose a further $2.0$ mL of water without wilting; its leaves lose $10.8$ mL during the first $20$ min and $4.2$ mL in each subsequent interval.\nExplain why percentage change in nitrate concentration alone is insufficient to select a solution that increases root nitrate uptake without increasing water uptake. Support with data for both solutions. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "計算新試驗應各使用 X 和 Y 多少個完整時段，才能同時達到兩個目標。列出你的計算。（2 分）",
+          "questionTextEn": "Calculate how many complete periods of X and Y should be used in the new trial to satisfy both targets. Show your working. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "就另一次先後時段探究，寫出哪種溶液的末段硝酸鹽吸收量有證據受前段溶液種類影響，並指出支持的配對比較。（1 分）",
+          "questionTextEn": "For the separate successive-interval investigation, state which solution shows evidence that final-interval nitrate uptake depends on the preceding solution, identifying the supporting matched comparison. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "c",
+          "questionTextZh": "利用 (b)(i) 的答案及葉部失水紀錄，評價這說法：「只要達到兩個總吸收目標，選擇任何使用次序均可避免植株萎蔫。」假設各時段內吸水及失水均以恆定速率進行。（2 分）",
+          "questionTextEn": "With reference to (b)(i) and leaf water loss, evaluate the claim that meeting both total uptake targets prevents wilting regardless of order. Assume constant water uptake and loss rates within each interval. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "section": "B",
+      "categoryZh": "氣體交換",
+      "categoryEn": "Gas Exchange",
+      "difficultyGrade": "難",
+      "figureSpecId": "B5-P1BQ4",
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一個換氣教學模型模擬空氣經呼吸道到達氣囊。每次吸氣有 $0.15$ L 新鮮空氣留在呼吸道內，該部分不計作送達氣囊的新鮮空氣。其餘吸入的新鮮空氣均送達氣囊。假設這個體積在不同換氣模式下保持不變。圖為模型的示意圖。\n\n| 模式 | 每分鐘吸氣次數 (min⁻¹) | 每次吸氣體積 (L) |\n| P | $10$ | $0.60$ |\n| Q | $15$ | $0.40$ |\n模型另設一個可調模式：每次吸氣體積必須為 $0.38$ L 或 $0.62$ L，並在一分鐘內完成恰好 $12$ 次吸氣。\n\n另有一個換氣模型，其呼吸道容量未知，並非圖中的模型。兩個吸氣模式 R、S 的空氣均含相同濃度的示蹤氣體。氣體不會被模型吸收；在每次呼氣開始時先收集一部分呼出氣體，測出其中示蹤氣體量，再收集餘下部分。以吸入空氣的濃度換算成相應的空氣體積，結果如下。每次吸氣前模型內不含示蹤氣體。\n\n| 模式 | 每分鐘吸氣次數 (min⁻¹) | 每次吸氣量 (L) | 首部分含示蹤氣體相應體積 (L) | 餘下部分相應體積 (L) |\n| R | $9$ | $0.68$ | $0.18$ | $0.50$ |\n| S | $14$ | $0.46$ | $0.18$ | $0.28$ |\n\n在另一項校準中，研究員於吸氣末段隔離模型的呼吸道與氣囊，發現呼吸道內的示蹤氣體量與首部分的讀數相同，而氣囊中的讀數與餘下部分相同。若每分鐘送達氣囊的新鮮空氣少於 $4.20$ L，模型不能維持指定的氣體交換量。\n就第二個模型，比較 R、S 的每分鐘總吸氣量和送達氣囊的新鮮空氣量。若每分鐘總吸氣量不可超過 $6.30$ L，而氣體交換量須達指定水平，比較兩者是否可行。（3 分）",
+          "questionTextEn": "A teaching model simulates ventilation through the respiratory tract to the alveoli. For each inspiration $0.15$ L of fresh air remains in the conducting airways and does not count as fresh air delivered to the alveoli. The rest of the inspired fresh air reaches the alveoli. Assume this volume is constant across breathing patterns. The diagram is a schematic of the model.\n\n| Pattern | Inspirations per minute (min⁻¹) | Volume per inspiration (L) |\n| P | $10$ | $0.60$ |\n| Q | $15$ | $0.40$ |\nThe model also has an adjustable mode: each inspiration must have a volume of either $0.38$ L or $0.62$ L, and exactly $12$ inspirations must be completed in one minute.\n\nA second ventilation model, distinct from the illustrated model, has an unknown conducting-airway capacity. In patterns R and S, inspired air contains the same concentration of tracer gas. The model does not absorb tracer. At each exhalation the first portion of expired gas is collected and its tracer content measured, followed by the remainder. The values are expressed as equivalent volumes of inspired air using its tracer concentration. Before each inspiration, the model contains no tracer.\n\n| Pattern | Inspirations per minute (min⁻¹) | Volume per inspiration (L) | First portion tracer-equivalent volume (L) | Remaining portion equivalent volume (L) |\n| R | $9$ | $0.68$ | $0.18$ | $0.50$ |\n| S | $14$ | $0.46$ | $0.18$ | $0.28$ |\n\nIn a separate calibration, the conducting airways and alveoli are isolated from each other at the end of inspiration: tracer content in the airways matches the first-portion reading and that in the alveoli matches the remainder. The model cannot sustain the specified gas exchange when fresh air reaching the alveoli is below $4.20$ L per minute.\nFor the second model, compare R and S in total inspired air per minute and fresh air reaching the alveoli per minute. Compare their feasibility if total inspired air cannot exceed $6.30$ L per minute and the specified gas exchange must be sustained. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "有人認為可調模式能在一分鐘內把總吸氣量限制在 $6.15$ L 或以下，同時把至少 $4.30$ L 新鮮空氣送達氣囊。解釋為什麼這項說法不能成立。（3 分）",
+          "questionTextEn": "Someone claims the adjustable mode can limit total inspired volume to $6.15$ L or less while delivering at least $4.30$ L of fresh air to the alveoli in one minute. Explain why this claim cannot hold. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "section": "B",
+      "categoryZh": "生殖、生長和發育",
+      "categoryEn": "Reproduction, Growth and Development",
+      "difficultyGrade": "難",
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "某種野生草本植物的種子有堅硬的種皮。研究員隨機把同一批相若的種子分組，部分種子的種皮被輕輕磨薄，但胚沒有受損。四組種子在相同溫度、光照及水分供應下放置；兩種氣體環境的氧濃度不同。表列平均水分增幅、萌發前的耗氧量及其後的萌發百分率。萌發以胚根伸出種皮為準。\n\n| 種皮 | 氧濃度 (%) | 首 $12$ h 水分增幅（相對初始水分，%） | 第 $12$ 至 $18$ h 耗氧量 (µmol/seed) | 第 $5$ 日萌發 (%) |\n| 完整 | $21$ | $12.4$ | $0.19$ | $12$ |\n| 磨薄 | $21$ | $34.8$ | $0.84$ | $73$ |\n| 完整 | $35$ | $13.1$ | $0.24$ | $19$ |\n| 磨薄 | $35$ | $35.6$ | $1.12$ | $86$ |\n首 $18$ h 內未見胚根伸出。\n\n研究員另發現，分離出的濕種皮本身會釋出少量溶解氧，釋出量與種皮設定有關。氧感應器量度的是所在液體的氧量，不能直接辨別氧的來源。 在短時間量度中，若接收側起始氧濃度及種皮含水量相同，種皮在該側的釋氧速率不受供應側氧濃度影響。\n以數據描述提高氧濃度對兩類種子萌發率的影響。分別按百分點及相對於原萌發率的百分率增幅比較，指出兩種比較所得的排序。（2 分）",
+          "questionTextEn": "Seeds of a wild herbaceous plant have hard seed coats. Researchers randomly allocate comparable seeds from one batch to groups. The seed coats of some seeds are gently thinned by abrasion without damaging the embryos. The four groups receive the same temperature, illumination and water supply; the two gas environments have different oxygen concentrations. The table shows mean increases in water content, oxygen consumption before germination and subsequent germination percentages. Emergence of the radicle through the coat defines germination.\n\n| Seed coat | Oxygen concentration (%) | Increase in water content, first $12$ h (% of initial) | Oxygen consumption, $12$–$18$ h (µmol/seed) | Germination on day $5$ (%) |\n| Intact | $21$ | $12.4$ | $0.19$ | $12$ |\n| Thinned | $21$ | $34.8$ | $0.84$ | $73$ |\n| Intact | $35$ | $13.1$ | $0.24$ | $19$ |\n| Thinned | $35$ | $35.6$ | $1.12$ | $86$ |\nNo radicle emerges in the first $18$ h.\n\nResearchers also find that isolated wet coats themselves release small amounts of dissolved oxygen, with amounts depending on coat treatment. The oxygen sensor measures oxygen in the surrounding liquid and does not directly distinguish its source. During brief measurements, at the same initial receiving-side oxygen concentration and coat hydration, oxygen release into that side is unaffected by donor-side oxygen concentration.\nDescribe the effects of increased oxygen concentration on germination for both seed types. Compare the increases in percentage points and as percentages relative to original germination, stating the rankings. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "研究員聲稱：「在 $21\\%$ 氧下，磨薄種皮組的耗氧量較高，證明完整種皮阻礙氧進入種子。」解釋為什麼數據不足以證明這個因果解釋。（3 分）",
+          "questionTextEn": "A researcher claims: “At $21\\%$ oxygen, the higher oxygen consumption of seeds with thinned coats proves that intact coats obstruct oxygen entry into the seeds.” Explain why the data are insufficient to establish this causal explanation. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "利用 (b) 的答案，提出使用分離種皮及氧感應器的探究，令種皮本身釋出的氧不會被誤算為透過種皮的氧。（3 分）",
+          "questionTextEn": "With reference to (b), suggest an investigation using isolated seed coats and oxygen sensors in which oxygen released by the coat itself is not mistaken for oxygen passing through it. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "section": "B",
+      "categoryZh": "健康與疾病",
+      "categoryEn": "Health and Diseases",
+      "difficultyGrade": "中難",
+      "figureSpecId": null,
+      "totalMarks": 9,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港一所中學以無害的模擬粒子研究共用物件的間接接觸傳播。粒子有兩個可獨立量度的訊號：甲訊號標示粒子本身，乙訊號模擬仍具感染能力的粒子。失去乙訊號的粒子仍保留甲訊號，不會恢復乙訊號。粒子不能增殖。\n每塊試驗片初有 $960$ 個粒子，均具乙訊號。每次試驗進行兩個操作各一次：R 把片上部分粒子移到一塊布上，不改變任何訊號；I 令片上部分仍具乙訊號的粒子失去乙訊號，不移動粒子，亦不影響布上的粒子。R 和 I 的作用比例在兩次試驗中相同，R 移走粒子的比例不受乙訊號狀態影響。兩個操作完畢後才量度。\n\n| 試驗 | 片上粒子總數 | 片上具乙訊號粒子數 | 布上粒子總數 | 布上具乙訊號粒子數 |\n| X | $360$ | $90$ | $600$ | $600$ |\n| Y | $360$ | $90$ | $600$ | $150$ |\n\n另有一項試驗：完成操作後，X 的試驗片及布分別與新的接收片接觸，Y 亦然。接收片原先無粒子。接觸後各接收片上的總粒子數與具乙訊號粒子數如下；兩種來源的接收片不互相接觸。\n\n| 來源 | X 接收片總數／具乙訊號數 | Y 接收片總數／具乙訊號數 |\n| 試驗片 | $72/18$ | $72/18$ |\n| 布 | $30/30$ | $240/60$ |\n假設另一次只進行 R，布與試驗片各自把其所載粒子的 $10\\%$ 轉移至不同的清潔物件。解釋為什麼只檢查試驗片所引致的模擬暴露會低估 R 後的整體風險，並與不進行 R、只有試驗片接觸並轉移其粒子 $10\\%$ 的情況比較。（3 分）",
+          "questionTextEn": "A secondary school in Hong Kong uses harmless model particles to investigate indirect contact transmission via shared objects. Each particle has two independently measurable signals: signal A identifies the particle itself, and signal B represents particles that remain infectious. Particles that lose signal B retain signal A and cannot regain B. The particles cannot multiply.\nEach test tile initially bears $960$ particles, all with signal B. In each trial, two operations are performed once each: R transfers some particles from the tile to a cloth without changing either signal; I removes signal B from some of the remaining signal-B particles on the tile without moving them or affecting particles on the cloth. The proportions affected by R and I are the same in both trials; the proportion removed by R does not depend on signal-B status. Measurements are made after both operations.\n\n| Trial | Total particles on tile | Signal-B particles on tile | Total particles on cloth | Signal-B particles on cloth |\n| X | $360$ | $90$ | $600$ | $600$ |\n| Y | $360$ | $90$ | $600$ | $150$ |\n\nIn another trial, after the operations, the tile and cloth in X each contact a new receiving tile, as do those in Y. Receiving tiles initially have no particles. Total and signal-B particle counts on each receiving tile are shown; receivers from the two sources do not contact one another.\n\n| Source | X receiver total / signal-B count | Y receiver total / signal-B count |\n| Tile | $72/18$ | $72/18$ |\n| Cloth | $30/30$ | $240/60$ |\nSuppose another trial uses R alone, after which the cloth and tile each transfer $10\\%$ of their particles to different clean objects. Explain why checking simulated exposure from the tile alone underestimates overall risk after R, and compare with no R, when only the tile makes contact and transfers $10\\%$ of its particles. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "推斷 X 和 Y 各自的操作次序。以數據支持你的推論。（2 分）",
+          "questionTextEn": "Deduce the order of operations in X and Y, supporting your deductions with the data. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "有人認為 Y 完成兩個操作後，布上具乙訊號的粒子較少，故接收片上的模擬暴露亦較低。參考新試驗，討論這說法。（2 分）",
+          "questionTextEn": "Someone argues that because Y has fewer signal-B particles on the cloth after the operations, simulated exposure on the receivers is also lower. Discuss using the new trial. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "若要分辨布的總轉移比例不同是由操作次序本身改變布的表面性質，還是由原先布上粒子的乙訊號狀態所致，只重複新試驗並不足夠。提出一項能分辨兩者的探究。（2 分）",
+          "questionTextEn": "Repeating the new trial alone cannot distinguish whether the different overall transfer fractions arise from operation order changing the cloth surface or from the original signal-B status of its particles. Suggest an investigation that distinguishes these explanations. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "section": "B",
+      "categoryZh": "基礎遺傳學",
+      "categoryEn": "Basic Genetics",
+      "difficultyGrade": "難",
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "某種虛構的淡水昆蟲有具稜紋或平滑的外殼，這特徵由位於體染色體的一對等位基因控制，並呈完全顯性。研究員把兩個分別為具稜紋及平滑的純育品系雜交，第一子代的雌雄後代均具稜紋。再讓第一子代互相交配，得到第二子代。\n研究員以獨立的遺傳檢測分辨第二子代的基因型，結果如下。用 J 和 j 表示兩個等位基因。第二子代幼蟲在有捕食者的環境中生長，存活至成年的個體才參與繁殖。\n\n| 基因型 | 起初雄幼蟲數 | 存活雄蟲數 | 起初雌幼蟲數 | 存活雌蟲數 |\n| JJ | $30$ | $23$ | $30$ | $16$ |\n| Jj | $60$ | $22$ | $60$ | $44$ |\n| jj | $30$ | $17$ | $30$ | $13$ |\n假設每隻存活雄蟲提供相同數目的精子，每隻存活雌蟲提供相同數目的卵；精子及卵各自在相應配子庫中隨機結合。各雜合子產生兩類等位基因配子的機會相同。\n有人以存活雄蟲中具稜紋者較多，推論具稜紋的基因型在捕食環境中均較平滑者有利。根據第二子代數據解釋為什麼這項推論不成立。（2 分）",
+          "questionTextEn": "A hypothetical freshwater insect has either a ridged or a smooth outer covering. This characteristic is controlled by one pair of autosomal alleles with complete dominance. Researchers cross two true-breeding lines, one ridged and one smooth. Both male and female offspring of the first filial generation are ridged. Intercrossing the first filial generation produces the second filial generation.\nIndependent genetic tests distinguish genotypes in the second generation, as shown. J and j represent the two alleles. Larvae develop in an environment with predators; the individuals that survive to adulthood are the breeding individuals.\n\n| Genotype | Initial male larvae | Surviving males | Initial female larvae | Surviving females |\n| JJ | $30$ | $23$ | $30$ | $16$ |\n| Jj | $60$ | $22$ | $60$ | $44$ |\n| jj | $30$ | $17$ | $30$ | $13$ |\nAssume that each surviving male contributes the same number of sperm and each surviving female contributes the same number of ova. Fertilisation involves random union of sperm and ova from their respective pools. Each heterozygote produces the two allele types of gametes with equal probability.\nSomeone infers from the greater number of ridged surviving males that each ridged genotype has an advantage over smooth individuals in the predation environment. Explain why the second-generation data do not support this inference. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "計算由第二子代存活個體形成的下一代合子，日後表現平滑外殼的概率（假設有關基因型的表現型不受生長環境影響）。（3 分）",
+          "questionTextEn": "Calculate the probability that a zygote formed by the surviving second-generation individuals will later express a smooth covering (assume phenotype for each genotype is unaffected by the growth environment). (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "若從存活雄蟲及雌蟲中各隨機選取一隻具稜紋個體，並讓兩者交配，有人認為平滑後代的概率少於 $5\\%$。利用數據及遺傳圖解，證明或否定這說法。假設選出的親代產生配子的機會與上文相同。（3 分）",
+          "questionTextEn": "If one ridged surviving male and one ridged surviving female are selected independently at random and crossed, someone claims the probability of a smooth offspring is below $5\\%$. Use the data and a genetic diagram to justify or refute this claim. Assume gamete production by selected parents follows the assumptions above. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "section": "B",
+      "categoryZh": "協調和反應",
+      "categoryEn": "Coordination and Response",
+      "difficultyGrade": "中難",
+      "figureSpecId": "B5-P1BQ8",
+      "totalMarks": 9,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一個簡化的腕部關節模型有兩組拮抗肌 P 和 Q。兩組肌肉經腱拉動同一骨段，作用方向相反，並以相同的有效距離作用於關節。圖示模型；外力如有施加，均沿 Q 的拉動方向。忽略摩擦及其他力。在模型的起始位置，骨段的起始移動方向由兩個方向的總拉力大小決定；兩方向拉力相等時不移動。\n研究員以相同裝置記錄健康模型及另一個功能異常的模型。在每次測試中，記錄運動神經上同一位置的訊號強度及肌肉拉力；測試 IV 以直接刺激肌肉 P 取代其運動神經的訊號。已知直接刺激只作用於 P。\n\n| 測試 | 模型 | P 神經訊號 (隨意單位) | Q 神經訊號 (隨意單位) | P 拉力 (N) | Q 拉力 (N) | 外力 (N) | 起始移動 |\n| I | 健康 | $8$ | $3$ | $27.8$ | $11.6$ | $4.0$ | 朝 P |\n| II | 健康 | $6$ | $6$ | $20.5$ | $20.5$ | $0$ | 不移動 |\n| III | 異常 | $8$ | $3$ | ? | $11.6$ | $4.0$ | 不移動 |\n| IV | 異常 | 直接刺激 P | $3$ | $27.8$ | $11.6$ | $4.0$ | 朝 P |\n\n另一個腕部模型的肌肉仍作用於相反方向，但兩條腱的連接位置不等距。以同一骨段起始位置進行校準，沒有外力：P 拉力 $18$ N、Q 拉力 $12$ N 時不移動；P 拉力 $21$ N、Q 拉力 $12$ N 時朝 P 移動。兩肌肉對關節的作用大小在本模型的測試範圍內各自與其拉力成正比。現要在無外力下使用這個新模型，P 拉力可選 $15$ N、$18$ N 或 $21$ N，而 Q 維持 $13$ N。\n解釋為什麼在另一個腕部模型，P 拉力大於 Q 不足以保證骨段朝 P 移動，並推論哪一個可選的 P 拉力能使骨段朝 P 移動。（3 分）",
+          "questionTextEn": "A simplified wrist-joint model has two antagonistic muscle groups, P and Q. Both pull the same bone segment via tendons in opposite directions, acting at equal effective distances from the joint. The diagram shows the model. Any external force acts in Q's pulling direction. Ignore friction and other forces. At the initial position, the direction of initial movement is determined by the total pulling forces in the two directions; when the forces are equal the segment does not move.\nResearchers use the same apparatus to record a healthy model and another with impaired function. In each trial they record signal strength at the same location along each motor nerve and the muscle tension. In trial IV, direct stimulation of muscle P replaces its motor-nerve signal. Direct stimulation acts on P alone.\n\n| Trial | Model | P nerve signal (arbitrary units) | Q nerve signal (arbitrary units) | P tension (N) | Q tension (N) | External force (N) | Initial movement |\n| I | Healthy | $8$ | $3$ | $27.8$ | $11.6$ | $4.0$ | Towards P |\n| II | Healthy | $6$ | $6$ | $20.5$ | $20.5$ | $0$ | No movement |\n| III | Impaired | $8$ | $3$ | ? | $11.6$ | $4.0$ | No movement |\n| IV | Impaired | Direct stimulation of P | $3$ | $27.8$ | $11.6$ | $4.0$ | Towards P |\n\nA second wrist model still has muscles acting in opposite directions, but the tendons attach at unequal distances. It is calibrated at the same initial bone position without external force: P tension $18$ N and Q tension $12$ N give no movement; P $21$ N and Q $12$ N give movement towards P. Within the tested range, each muscle’s turning effect on the joint is proportional to its own tension. In this new model without external force, P tension can be set to $15$, $18$ or $21$ N while Q remains at $13$ N.\nExplain why P tension exceeding Q tension does not guarantee movement towards P in the second wrist model, and deduce which available P tension causes movement towards P. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "推斷測試 III 中 P 的拉力，並利用 I、III 和 IV 的資料指出哪一段功能聯繫出現異常。（2 分）",
+          "questionTextEn": "Deduce P tension in trial III and use trials I, III and IV to identify which functional link is impaired. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "利用 (b)(i) 的答案，解釋為什麼若在原有模型的測試 III 中同時把 Q 的拉力減少 $2.0$ N 及把外力增加 $3.0$ N，骨段的移動方向不能用 Q 的拉力減少來單獨預測。P 拉力維持不變。（2 分）",
+          "questionTextEn": "With reference to (b)(i), explain why reducing Q tension by $2.0$ N while increasing the external force by $3.0$ N in test III of the original model does not allow movement direction to be predicted from the reduction in Q tension alone. P tension remains unchanged. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "評價這個結論：「IV 的結果證明異常位置是 P 的運動神經末端與肌肉之間的接點。」（2 分）",
+          "questionTextEn": "Evaluate this conclusion: “Trial IV proves the defect is at the junction between the motor nerve ending and the muscle.” (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "section": "B",
+      "categoryZh": "分子遺傳學",
+      "categoryEn": "Molecular Genetics",
+      "difficultyGrade": "難",
+      "figureSpecId": null,
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港一個教學研究室探究某種訊號 S 對培養中動物細胞的基因表達的影響。研究員使用一種假設的量度方法，分別量度指定基因的 mRNA 及其指定蛋白質的總量，以及各時段內新合成的量。細胞數目固定，該蛋白質不會離開細胞。mRNA 及蛋白質均可在細胞內分解；除了合成及分解，沒有其他過程改變所量度的總量。\n在第 $10$ min 加入 S，第 $20$ min 移除 S。表中所有量均按相同細胞數以各自的隨意單位表示。\n\n| 時刻 (min) | mRNA 總量（隨意單位） | 蛋白質總量（隨意單位） |\n| $0$ | $160$ | $500$ |\n| $10$ | $160$ | $500$ |\n| $20$ | $124$ | $548$ |\n| $30$ | $180$ | $510$ |\n\n| 時段 (min) | 新合成 mRNA 量（隨意單位） | 新合成蛋白質量（隨意單位） |\n| $0$–$10$ | $80$ | $200$ |\n| $10$–$20$ | $96$ | $180$ |\n| $20$–$30$ | $72$ | $220$ |\n\n研究員另發現，加入或移除任何溶液時均需更換部分培養液，而更換培養液本身也可能短暫影響細胞的新陳代謝。S 溶於一種載液中。\n以數據描述加入 S 期間，相對於加入前的時段，mRNA 和蛋白質的每分鐘淨變化、每分鐘新合成量及每分鐘分解量的改變。（2 分）",
+          "questionTextEn": "A teaching laboratory in Hong Kong investigates the effect of a signal S on gene expression in cultured animal cells. Researchers use a hypothetical measurement method to determine the total amount of mRNA from a specified gene and its encoded protein, and the amounts newly synthesised in each period. Cell number remains constant and the protein does not leave the cells. Both mRNA and protein can be broken down within cells; synthesis and breakdown are the sole processes changing the measured totals.\nS is added at $10$ min and removed at $20$ min. All amounts in the tables refer to the same number of cells, in their respective arbitrary units.\n\n| Time (min) | Total mRNA (arbitrary units) | Total protein (arbitrary units) |\n| $0$ | $160$ | $500$ |\n| $10$ | $160$ | $500$ |\n| $20$ | $124$ | $548$ |\n| $30$ | $180$ | $510$ |\n\n| Period (min) | Newly synthesised mRNA (arbitrary units) | Newly synthesised protein (arbitrary units) |\n| $0$–$10$ | $80$ | $200$ |\n| $10$–$20$ | $96$ | $180$ |\n| $20$–$30$ | $72$ | $220$ |\n\nResearchers also find that adding or removing any solution involves replacing some culture medium, which may itself transiently affect cellular metabolism. S is dissolved in a carrier solution.\nUsing the data, describe the changes in net change, synthesis and breakdown per minute for mRNA and protein during S exposure, relative to the preceding interval. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "學生聲稱：「加入 S 抑制轉錄，並加快轉譯，因為 mRNA 總量下降而蛋白質總量上升。」參考兩表，討論此解釋是否有數據支持。（3 分）",
+          "questionTextEn": "A student claims: “Adding S inhibits transcription and accelerates translation because total mRNA falls and total protein rises.” With reference to both tables, discuss whether the data support this explanation. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "若研究員只在不加入 S 的細胞量度期末 mRNA 和蛋白質總量，仍不足以檢驗 S 是否改變合成和分解。提出一項合適的對照安排及量度方法。（2 分）",
+          "questionTextEn": "Measuring final mRNA and protein totals in cells without S is insufficient to test whether S changes synthesis and breakdown. Suggest a suitable control arrangement and measurement approach. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "section": "B",
+      "categoryZh": "生態系",
+      "categoryEn": "Ecosystems",
+      "difficultyGrade": "中難",
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "學生調查一幅舊石牆上的兩種小型綠色植物 A 和 B。石牆分成有遮蔭及無遮蔭的部分，面積分別為 $72.0$ m² 和 $28.0$ m²。學生在各部分分別隨機選取 $20$ 個大小相同的樣方，從正面觀察。兩種植物有時重疊生長，故同一小塊牆面可同時被 A 和 B 覆蓋。表中覆蓋百分率以各樣方總面積為分母；另記錄只有指定植物覆蓋、未被另一種覆蓋的部分。\n\n| 部分 | A 平均覆蓋 (%) | B 平均覆蓋 (%) | 指定植物的獨有平均覆蓋 (%) |\n| 有遮蔭 | $48.0$ | $37.0$ | A：$27.0$ |\n| 無遮蔭 | $20.0$ | $26.0$ | B：$22.0$ |\n一年前以相同方法估算整幅牆上被 A 或 B 覆蓋的面積為 $52.2$ m²。牆的兩部分面積並無改變。\n\n學生另在有遮蔭及無遮蔭的牆面各放置相同大小的 A 植株，並在每種光照下隨機把部分植株周圍的 B 移走，其餘接受相同操作但保留 B。各設定初始 A 覆蓋均為 $10\\%$。兩星期後 A 的平均覆蓋如下。\n\n| 部分 | 保留 B (%) | 移走 B (%) |\n| 有遮蔭 | $17.4$ | $18.2$ |\n| 無遮蔭 | $11.8$ | $19.0$ |\n\n另測得在無遮蔭部分 A 的每單位葉面積光合作用速率較高，但午後水分流失亦較大。\n解釋為什麼保留 B 時 A 在遮蔭部分的覆蓋增幅較大，卻不能單以 A 的光合作用速率或水分流失解釋這種排序。參考移走 B 的結果。（3 分）",
+          "questionTextEn": "Students survey two small green plants A and B on an old stone wall. The wall has shaded and unshaded sections of $72.0$ m² and $28.0$ m² respectively. In each section students randomly select $20$ quadrats of equal size and view them from the front. The two plants sometimes overlap, so a small area of wall may be covered by both A and B. Each percentage uses the entire quadrat area as its denominator; the final column records cover by the specified plant without the other species.\n\n| Section | Mean cover of A (%) | Mean cover of B (%) | Mean exclusive cover of specified plant (%) |\n| Shaded | $48.0$ | $37.0$ | A: $27.0$ |\n| Unshaded | $20.0$ | $26.0$ | B: $22.0$ |\nA year earlier, the same method estimated the area of the whole wall covered by A or B at $52.2$ m². The areas of the two sections have not changed.\n\nStudents also place equal-sized plants A on shaded and unshaded wall sections and randomly remove surrounding B from some plants under each light condition; the others undergo the same handling but retain B. Initial A cover is $10\\%$ in every treatment. Mean A cover after two weeks is shown.\n\n| Section | B retained (%) | B removed (%) |\n| Shaded | $17.4$ | $18.2$ |\n| Unshaded | $11.8$ | $19.0$ |\n\nA separate measurement shows a higher photosynthetic rate per unit leaf area for A on the unshaded wall, but greater afternoon water loss there.\nExplain why the increase in A cover is greater in shade when B is retained, yet the ranking cannot be explained by A’s photosynthetic rate or water loss alone. Refer to the B-removal results. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "計算現時整幅牆面被 A 或 B 覆蓋的面積的估算值。列出兩個部分的計算，避免重複計算任何一塊牆面。（2 分）",
+          "questionTextEn": "Calculate the estimated area of the whole wall covered by A or B at present. Show the calculations for both sections without counting any area twice. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "利用 (b)(i) 的答案，評價以下說法：「這一年間，這兩種植物在整幅牆上的覆蓋增加，所以兩者合共的光合作用速率必定較一年前高。」（3 分）",
+          "questionTextEn": "With reference to (b)(i), evaluate this statement: “Over the year the combined cover of these plants has increased, so their total photosynthetic rate must be higher than it was a year ago.” (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 11,
+      "section": "B",
+      "categoryZh": "生物多樣性和進化",
+      "categoryEn": "Biodiversity and Evolution",
+      "difficultyGrade": "中難",
+      "figureSpecId": null,
+      "totalMarks": 11,
+      "parts": [
+        {
+          "label": "",
+          "questionTextZh": "考生須以短文形式回答以下題目。評分準則包括內容切題，鋪排合乎邏輯，以及表達清晰。\n三種虛構的岩岸軟體動物 P、Q、R 在退潮時以足附着岩石。P 和 Q 的足較闊，R 的足較窄。P、Q 現居強浪生境，R 現居避浪生境。在有強浪的生境，幼體足較闊者較常留在岩石上；在避浪生境，足較窄者在相同食物供應下平均產生較多後代。在各物種內，足寬有可遺傳的變異。研究員從三類證據得出以下紀錄：\n\n| 證據 | 紀錄 |\n| 與足發育相關的基因的 DNA 序列 | P 與 Q 的差異最少 |\n| 多個不涉及足發育的基因的 DNA 序列及若干內部構造 | P 與 R 最相似 |\n| 化石 | 一種早於三個現生物種出現的闊足化石，具有三者共有的內部構造；其是否為三者的祖先尚未確定 |\n\n學生甲認為 P 與 Q 親緣較近，因為兩者均有闊足及相近的足發育基因。學生乙認為 P 與 R 親緣較近，而 P 與 Q 的闊足一定是各自形成的。\n討論兩種生境的自然選擇如何影響足寬，權衡兩位學生的說法，並說明哪些進一步的證據可分辨闊足的不同進化歷史。（11 分）",
+          "questionTextEn": "You are required to present your answer to the following question in essay form. Criteria for marking will include relevant content, logical presentation and clarity of expression.\nThree hypothetical rocky-shore molluscs P, Q and R attach to rocks with their feet at low tide. P and Q have broader feet, R narrower feet. P and Q currently inhabit wave-exposed habitats, whereas R occupies sheltered habitats. In wave-exposed habitats, juveniles with broader feet are more likely to remain attached; in sheltered habitats, narrower-footed individuals produce more offspring on average at equal food supply. Heritable variation in foot width occurs within each species. Researchers obtain the following records from three kinds of evidence:\n\n| Evidence | Record |\n| DNA sequences of genes associated with foot development | P and Q differ least |\n| DNA sequences of several genes unrelated to foot development and some internal structures | P and R are most similar |\n| Fossils | A broad-footed fossil predating the three living species shares internal structures with all three; whether it is ancestral to them is uncertain |\n\nStudent I argues that P and Q are more closely related because both have broad feet and similar foot-development genes. Student II argues that P and R are more closely related and that the broad feet of P and Q must have evolved independently.\nDiscuss how natural selection in the two habitats affects foot width, weigh both students’ claims, and explain what further evidence could distinguish alternative evolutionary histories of broad feet. (11 marks)",
+          "totalMarks": 11
+        }
+      ]
+    }
+  ]
+}

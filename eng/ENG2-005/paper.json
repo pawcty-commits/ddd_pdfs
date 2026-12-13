@@ -1,0 +1,115 @@
+{
+ "setId": "ENG2-005",
+ "paper": "ENG-P2",
+ "title": "English Language Paper 2 Writing – Mock Paper 5",
+ "durationMin": 120,
+ "notice": "Unofficial mock paper · for revision only",
+ "instructions": [
+  "This paper consists of two parts, Part A and Part B. Answer Question 1 in Part A and ONE question from Part B.",
+  "Part A: write about 200 words. Part B: write about 400 words.",
+  "Do not use your real name. If you need a name, use 'Chris Wong'.",
+  "You may use the information given in a question, but do not simply copy it."
+ ],
+ "partA": {
+  "q": "1",
+  "wordsGuide": 200,
+  "genre": "leaflet",
+  "register": "semi-formal",
+  "topicTag": "COMMUNITY",
+  "hkLocal": true,
+  "role": "a member of the Design and Technology Club",
+  "audience": "fellow students and local residents",
+  "purpose": [
+   "inform",
+   "encourage participation"
+  ],
+  "prompt": "Your school's Design and Technology Club in Hong Kong has started a Repair Café where volunteers help people mend belongings rather than throw them away. The club has prepared the cover of a leaflet for students and local residents. You belong to the club. Write the text for page 2, expanding the cover details under these three headings: What we can fix / When and where / How to take part.",
+  "contentPoints": [
+   "What we can fix",
+   "When and where",
+   "How to take part"
+  ],
+  "input": {
+   "type": "leaflet",
+   "description": "Page 1 of the leaflet: a black-and-white photograph of the Repair Café workshop, with the event name and practical details beneath it.",
+   "items": [
+    "Stitch, Click and Roll Repair Café — run by the school's Design and Technology Club",
+    "First session: Saturday, 23 January 2027",
+    "Opening hours: 10.15 am to 12.45 pm",
+    "Venue: the school's ground-floor Design and Technology workshop",
+    "Bring small battery-powered electrical items, clothes, toys or bicycles",
+    "No mobile phones accepted",
+    "Open to students and local residents",
+    "Reserve a slot by email (stitchclickroll@example.hk), or come without a booking if space is available"
+   ],
+   "id": "P2-A-1",
+   "caption": "Stitch, Click and Roll Repair Café — run by the school's Design and Technology Club • First session: Saturday, 23 January 2027 • Opening hours: 10.15 am to 12.45 pm • Venue: the school's ground-floor Design and Technology workshop • Bring small battery-powered electrical items, clothes, toys or bicycles • No mobile phones accepted • Open to students and local residents • Reserve a slot by email (stitchclickroll@example.hk), or come without a booking if space is available"
+  }
+ },
+ "partB": [
+  {
+   "q": "2",
+   "wordsGuide": 400,
+   "genre": "letter to the editor",
+   "register": "formal",
+   "topicTag": "SOCIAL_ISSUE",
+   "hkLocal": true,
+   "role": "a Hong Kong resident",
+   "audience": "the editor and readers of The Tramline Ledger",
+   "purpose": [
+    "argue",
+    "respond"
+   ],
+   "stance": "one-sided",
+   "prompt": "A Hong Kong transport company spokesperson argues that free public transport for secondary school students would be too costly and encourage unnecessary journeys. Write a letter addressed to the editor of The Tramline Ledger saying whether you agree or disagree with the spokesperson, and why, addressing both of the spokesperson's arguments."
+  },
+  {
+   "q": "3",
+   "wordsGuide": 400,
+   "genre": "report",
+   "register": "formal",
+   "topicTag": "TECH",
+   "hkLocal": true,
+   "role": "a student who conducted a survey",
+   "audience": "the teacher",
+   "purpose": [
+    "report findings",
+    "recommend"
+   ],
+   "stance": "n/a",
+   "prompt": "At your secondary school in Hong Kong, you have conducted a survey for a teacher about students' use of AI chatbots for schoolwork. Write a report for the teacher, outlining the main uses and difficulties reported by students and recommending suitable action."
+  },
+  {
+   "q": "4",
+   "wordsGuide": 400,
+   "genre": "blog post",
+   "register": "informal",
+   "topicTag": "COMMUNITY",
+   "hkLocal": true,
+   "role": "a student volunteer",
+   "audience": "readers of the student’s personal blog",
+   "purpose": [
+    "share an experience",
+    "reflect"
+   ],
+   "stance": "n/a",
+   "prompt": "You volunteered for a day at a community kitchen in your Hong Kong neighbourhood, preparing food and serving meals to people in need. Write a blog post sharing memorable moments from the day and how the experience changed your thinking."
+  },
+  {
+   "q": "5",
+   "wordsGuide": 400,
+   "genre": "proposal",
+   "register": "formal",
+   "topicTag": "CONSUMER",
+   "hkLocal": true,
+   "role": "a student",
+   "audience": "the school principal",
+   "purpose": [
+    "propose arrangements",
+    "justify"
+   ],
+   "stance": "n/a",
+   "prompt": "Your Hong Kong secondary school could set up a student-run exchange for used uniforms and textbooks. Pupils would bring items they no longer need and exchange them for useful ones, without any payment. Write a proposal to your principal, outlining one or two practical arrangements and explaining their benefits."
+  }
+ ]
+}

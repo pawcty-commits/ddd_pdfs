@@ -1,0 +1,115 @@
+{
+ "setId": "ENG2-004",
+ "paper": "ENG-P2",
+ "title": "English Language Paper 2 Writing – Mock Paper 4",
+ "durationMin": 120,
+ "instructions": [
+  "Do not use your real name. If you need a name, use 'Chris Wong'.",
+  "Answer Question 1 in Part A and ONE question from Part B (Questions 2–5).",
+  "Write about 200 words for Part A and about 400 words for Part B.",
+  "You have two hours to complete both parts."
+ ],
+ "partA": {
+  "q": "1",
+  "wordsGuide": 200,
+  "genre": "email",
+  "register": "semi-formal",
+  "topicTag": "TRAVEL",
+  "hkLocal": true,
+  "role": "a Hong Kong student whose family is hosting an exchange student",
+  "audience": "Mia Lindqvist, a 16-year-old exchange student from Sweden",
+  "purpose": [
+   "inform",
+   "reassure",
+   "suggest"
+  ],
+  "prompt": "You are Chris Wong, a Secondary 5 student at Northgate College. Your family will host Mia Lindqvist, a 16-year-old exchange student from Sweden, for two weeks in January. Mia has sent you a message with three questions. Read her message and the programme information below. Write an email to Mia replying to her message. In your email, you should:",
+  "contentPoints": [
+   "answer all three of Mia's questions",
+   "explain what a normal school day will be like for her",
+   "suggest one thing you could do together on Saturday 16 January"
+  ],
+  "input": {
+   "type": "message and programme information",
+   "description": "Left: Mia's chat-style message to Chris. Right: a boxed notice headed 'Pinecrest Global Exchange – Hong Kong Programme' with the programme rules.",
+   "items": [
+    "Mia's message: Hi Chris! I'm so excited to meet you and your family. I land at Hong Kong International Airport at 6.40 pm on Saturday 9 January. I have three questions:",
+    "Question 1: How do I get from the airport to your home? Is it OK to take a taxi on my own?",
+    "Question 2: What clothes should I bring? Someone told me it is summer all year in Hong Kong!",
+    "Question 3: I'm vegetarian (I eat eggs, but no meat or fish). Will that be difficult for your family?",
+    "Programme information: Pinecrest Global Exchange – Hong Kong Programme, 9–23 January",
+    "Host families must meet their student at the airport on arrival. Students must not travel from the airport alone.",
+    "Students attend lessons with their host at Northgate College, Monday to Friday, 8.15 am – 3.30 pm. Each student will be lent a school uniform.",
+    "Saturday 16 January: free day with host family."
+   ]
+  }
+ },
+ "partB": [
+  {
+   "q": "2",
+   "wordsGuide": 400,
+   "genre": "essay",
+   "register": "formal",
+   "topicTag": "ENV",
+   "hkLocal": true,
+   "role": "a secondary student",
+   "audience": "readers of the school Green Club newsletter (students and teachers)",
+   "purpose": [
+    "argue",
+    "suggest"
+   ],
+   "stance": "one-sided",
+   "prompt": "Many secondary schools in Hong Kong sell drinks in plastic bottles in their tuck shops or vending machines. Your school's Green Club is collecting essays for its newsletter. Write an essay arguing that secondary schools should stop selling drinks in plastic bottles, and suggesting other ways they could provide drinks for students."
+  },
+  {
+   "q": "3",
+   "wordsGuide": 400,
+   "genre": "speech",
+   "register": "semi-formal",
+   "topicTag": "CULT",
+   "hkLocal": true,
+   "role": "one of four student organisers of the exhibition",
+   "audience": "guests at the opening ceremony (e.g. principal, teachers, parents, students and local residents)",
+   "purpose": [
+    "welcome",
+    "inform",
+    "describe"
+   ],
+   "stance": "n/a",
+   "prompt": "For your school's Arts Week, you and three classmates have organised an exhibition of students' paintings, photographs and models showing the streets around your school. Write a speech for the opening ceremony, welcoming guests such as parents, teachers and local residents, introducing the exhibition and explaining how you organised it, from collecting the works to setting it up."
+  },
+  {
+   "q": "4",
+   "wordsGuide": 400,
+   "genre": "article",
+   "register": "semi-formal",
+   "topicTag": "FAMILY",
+   "hkLocal": true,
+   "role": "a student writer",
+   "audience": "readers of the school magazine (students, teachers, parents)",
+   "purpose": [
+    "recount",
+    "describe",
+    "reflect"
+   ],
+   "stance": "n/a",
+   "prompt": "Your school magazine is running a series called 'Recipes with a Story'. Write an article for the series about one occasion when you cooked a family dish with one of your grandparents, describing how you made it and what the experience meant to you."
+  },
+  {
+   "q": "5",
+   "wordsGuide": 400,
+   "genre": "story",
+   "register": "informal",
+   "topicTag": "FAMILY",
+   "hkLocal": false,
+   "role": "a story writer",
+   "audience": "readers of an online youth magazine",
+   "purpose": [
+    "narrate",
+    "entertain"
+   ],
+   "stance": "narrative",
+   "prompt": "An online youth magazine, Open Pages, is publishing short stories on the theme 'Unplugged'. Write a story that begins with the sentence 'At 7.42 pm, every light in the flat went out.' and shows how a power cut changes the way a family spends one evening at home."
+  }
+ ]
+}

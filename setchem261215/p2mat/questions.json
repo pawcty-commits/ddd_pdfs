@@ -1,0 +1,286 @@
+{
+  "subjectCode": "chem",
+  "paperNo": 2,
+  "part": "MAT",
+  "topicCode": "MAT",
+  "year": "CHEM-SET-3",
+  "mathDelimiter": "$",
+  "noticeZh": "非官方模擬練習 · 只供溫習之用",
+  "noticeEn": "Unofficial mock paper · for revision only",
+  "paperTitleZh": "化學 全新模擬卷 — 卷二 乙部 物料化學",
+  "paperTitle": "Chemistry Mock — Paper 2 Section B Materials Chemistry",
+  "durationMinutes": 60,
+  "totalMarks": 20,
+  "instructionsZh": "卷二三部分中選答兩部分。若選答本部分，各小題均須作答。除另有註明，數值答案須準確至三位有效數字。",
+  "instructionsEn": "Answer two of the three sections of Paper 2. If attempting this section, answer every part. Unless otherwise stated, give numerical answers to three significant figures.",
+  "questionCount": 1,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "part": "elective",
+      "topicCode": "MAT",
+      "marks": 20,
+      "totalMarks": 20,
+      "section": "B",
+      "stemZh": "物料化學：回答以下各小題。",
+      "stemEn": "Materials Chemistry: Answer the following parts.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 5,
+          "totalMarks": 5,
+          "questionTextZh": "在一個假設的聚合物研習中，P 和 Q 為不含交聯的線型聚合物。以下兩段鏈結構的末端短線表示鏈繼續延伸。\nP：$\\mathrm{-O(CH_2)_4CO-O(CH_2)_4CO-}$\nQ：$\\mathrm{-CH_2CH(COOCH_3)-CH_2CH(COOCH_3)-}$\n假設在所述完全水解條件下，各酯鍵均水解，碳-碳單鍵不斷裂。",
+          "questionTextEn": "In a hypothetical polymer investigation, P and Q are linear polymers without cross-links. The short bonds at the ends of the two chain segments represent continuation of the chain.\nP: $\\mathrm{-O(CH_2)_4CO-O(CH_2)_4CO-}$\nQ: $\\mathrm{-CH_2CH(COOCH_3)-CH_2CH(COOCH_3)-}$\nAssume that under the stated complete hydrolysis conditions, each ester linkage is hydrolysed and carbon–carbon single bonds are not broken.",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "在另一個假設試驗中，P 和 Q 各取含 0.0100 mmol 聚合物分子的樣本；每個分子有 24 個重複單位。P 的端基為羥基及羧基，Q 的端基不含額外碳原子。完全水解後，分析儀量度各樣本中含至少四個碳原子的有機分子的總摩爾數（每個連續的聚合物鏈作一個分子計）。兩個未標示的結果為 0.240 mmol 和 0.0100 mmol。一學生聲稱兩種聚合物的每個重複單位均有一個酯基，故兩種主鏈都會斷成小分子。把結果配對至 P 和 Q，並根據酯鍵的位置及所述分子數目的限制解釋為何這聲稱不成立。",
+              "questionTextEn": "In a separate hypothetical test, a sample containing 0.0100 mmol of polymer molecules is taken from each of P and Q; every molecule has 24 repeating units. P has hydroxyl and carboxyl end groups, and Q has no extra carbon atoms in its end groups. After complete hydrolysis an analyser measures the total amount of organic molecules containing at least four carbon atoms in each sample (each connected polymer chain is counted as one molecule). The two unlabelled results are 0.240 mmol and 0.0100 mmol. A student claims that since both polymers have one ester group per repeating unit, both backbones will break into small molecules. Match the results to P and Q, and explain why this claim fails in terms of ester-linkage location and the stated molecular-count constraint.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "在一個小規模模型中，由 P 的單體生成一些無環的線型分子。共消耗 14 個單體分子，收集 11 個水分子；假設水只由鏈間縮合生成，且每個產物均至少含兩個單體單位。寫出產物分子的數目及其中一個分子的單體單位數目的最大可能值。",
+              "questionTextEn": "In a small-scale model, acyclic linear molecules are made from the monomer of P. A total of 14 monomer molecules are consumed and 11 water molecules are collected. Assume water is formed only by joining chain ends in condensation and each product molecule contains at least two monomer units. State the number of product molecules and the maximum possible number of monomer units in one of them.",
+              "subParts": []
+            },
+            {
+              "label": "iii",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "在一個假設的製備紀錄中，Q 由單一種摩爾質量為 $86.0\\ \\text{g mol}^{-1}$ 的單體製成，且完全水解 Q 不會再生成該單體。某技術員提出單體是以消去水的縮合反應生成 Q 的羥基酸。寫出符合紀錄的單體的結構簡式及聚合類別，並以重複單位的質量及水解結果判斷該技術員提出的途徑是否成立。 （相對原子質量：C = 12.0，H = 1.0，O = 16.0）",
+              "questionTextEn": "In a hypothetical preparation record, Q is made from a single monomer of molar mass $86.0\\ \\text{g mol}^{-1}$, and complete hydrolysis of Q does not regenerate that monomer. A technician proposes a hydroxy-acid monomer forming Q by condensation with elimination of water. Write the condensed structural formula and polymerisation type consistent with the record, and use the repeat-unit mass and hydrolysis result to judge the proposed route. (Relative atomic masses: C = 12.0, H = 1.0, O = 16.0)",
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 7,
+          "totalMarks": 7,
+          "questionTextZh": "一種假設的金屬合金由 X 和 Y 組成。X、Y 的摩爾質量分別為 $48.0\\ \\text{g mol}^{-1}$ 和 $72.0\\ \\text{g mol}^{-1}$。其立方晶胞的邊長為 0.300 nm，密度為 $7.38\\ \\text{g cm}^{-3}$。假設晶胞的所有指定位置均由一個 X 或 Y 原子佔據，且沒有間隙原子。以下兩個結構模型分別在圖中顯示：模型 J 只有八個角位置；模型 K 有八個角位置及一個體心位置。\n（阿伏加德羅常數 = $6.02\\times10^{23}\\ \\text{mol}^{-1}$；1 nm = $10^{-7}$ cm）",
+          "questionTextEn": "A hypothetical alloy consists of metals X and Y, with molar masses $48.0\\ \\text{g mol}^{-1}$ and $72.0\\ \\text{g mol}^{-1}$ respectively. Its cubic unit cell has edge length 0.300 nm and density $7.38\\ \\text{g cm}^{-3}$. Assume every specified site is occupied by one X or Y atom, with no interstitial atoms. Two structural models are illustrated: J has eight corner sites only; K has eight corner sites and one body-centre site.\n(Avogadro constant = $6.02\\times10^{23}\\ \\text{mol}^{-1}$; 1 nm = $10^{-7}$ cm)",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "某獨立的假設測量報告聲稱，每三個晶胞平均合共有七個完整原子的等效數量，其中 Y 佔原子數至少三分之一。暫不參照 J 和 K 的結構，計算一摩爾這些晶胞的質量，並以該報告所容許的最小質量判斷報告能否與密度相符。",
+              "questionTextEn": "A separate hypothetical measurement report claims that every three unit cells contain, on average, a total equivalent of seven whole atoms, of which at least one third by number are Y. Without referring to the structures of J and K, calculate the mass of one mole of these unit cells and use the minimum mass allowed by the report to judge whether the report can be consistent with the density.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "在 (i) 的報告之外，另一項獨立的假設成分分析顯示 X 的質量百分率介乎 39.0% 和 41.0%（包括端值）。在以下候選模型中，每個晶胞的 X 和 Y 平均原子數目各為 0.500 的整數倍（可為零）。某技術員稱僅憑此質量百分率已可辨別 J 和 K。提出一個反例，並結合 (i) 中由密度算得的晶胞質量，推定唯一相符的模型及 X 和 Y 的平均原子數目。須以質量上限排除不符的結構模型。",
+              "questionTextEn": "Independently of the report in (i), a separate hypothetical composition analysis gives a percentage by mass of X between 39.0% and 41.0% inclusive. In the candidate models considered here, the average numbers of X and Y atoms per cell are each integer multiples of 0.500 (including zero). A technician claims that this mass percentage alone distinguishes J from K. Give a counterexample, then combine the composition evidence with the cell mass calculated from density in (i) to deduce the unique consistent model and the average numbers of X and Y atoms per cell. Use a mass upper bound to exclude the inconsistent structural model.",
+              "subParts": []
+            },
+            {
+              "label": "iii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "兩批上述合金的平均成分相同，但一批的 X 和 Y 佔據規則的位置，另一批的 X 和 Y 隨機佔據格點。若 X 和 Y 的原子大小不同，解釋為何單憑平均組成及密度不能判定兩批合金的可展性相同。",
+              "questionTextEn": "Two batches of the alloy have the same average composition, but X and Y occupy ordered sites in one and random lattice sites in the other. If X and Y have different atomic sizes, explain why average composition and density alone do not establish equal malleability.",
+              "subParts": []
+            },
+            {
+              "label": "iv",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "另一物料為一液晶顯示器的液晶層。假設不施加電壓時，這液晶層把線偏振光的偏振方向轉過 90°；施加電壓時不轉動偏振方向。現將兩片偏光片從互相垂直改為互相平行，但液晶層及電壓狀態不變。寫出在有電壓及無電壓時的明暗改變，並以液晶分子的排列解釋電壓可控制這些變化的原因。",
+              "questionTextEn": "Another material is the liquid-crystal layer of a liquid-crystal display. Assume that with no applied voltage it rotates the direction of linearly polarised light by 90°, whereas with voltage it does not rotate the polarisation direction. The two polarising filters are changed from crossed to parallel, without altering the liquid-crystal layer or the voltage states. State the brightness changes for both voltage states and explain, in terms of molecular arrangement, why voltage can control these changes.",
+              "subParts": []
+            }
+          ],
+          "hasImage": true,
+          "imageUrl": "",
+          "figureSpecId": "C3-P2MAT-b",
+          "imageDescription": "【構圖】兩個同大小透視立方線框 J、K；J 在八角畫相同空心圓，K 同樣八角另加體心空心圓。隱藏邊用虛線；不填 X 或 Y，不畫接觸或連線；邊長箭頭只標 0.300 nm。 【與過往分別】假設合金以兩種可能位置模型及密度排除，非鐵 ccp 配位數。 【標籤規範】J、K；0.300 nm；位置 Site。"
+        },
+        {
+          "label": "c",
+          "marks": 8,
+          "totalMarks": 8,
+          "questionTextZh": "以下為一種可拆式過濾匣的假設物料設計及試驗數據，並非商品規格。\n第一項試驗：過濾匣表面可使用兩種由同一物質製成的球狀納米粒子 S、L；其密度相同，粒徑分別為 20 nm 和 60 nm。模型中粒子不聚集，全部表面均可接觸流體。L 的每克可用表面積為 30.0 $\\text{m}^2\\text{ g}^{-1}$。使用後，S、L 各有其起始質量的 8.00% 和 2.00% 脫落。混合時表面積和脫落質量按各自質量相加。現須配製每克可用表面積不少於 54.0 $\\text{m}^2\\text{ g}^{-1}$，而脫落質量不多於 4.70% 的混合物；S 的質量分率須為 0.100 的整數倍。\n第二項試驗：可拆式過濾匣的承托物料另有兩個候選聚合物 U 和 V。各試驗起始時聚合物含 1.20 g 碳，並在相同有氧試驗條件下量度。假設空白所產生的二氧化碳可從各樣本總量中扣除，餘量來自聚合物的碳。\n物料 | 使用後保留的抗拉強度 / % | 生物試驗後乾質量減少 / % | 試驗收集的二氧化碳 / g\nU | 82.0 | 40.0 | 3.08\nV | 95.0 | 70.0 | 1.76\n空白（不加聚合物） | — | — | 0.440\n（相對原子質量：C = 12.0，O = 16.0）",
+          "questionTextEn": "The following are hypothetical material designs and test data for a removable filter cartridge, not commercial specifications.\nFirst test: the cartridge surface may use two spherical nanoparticles S and L made of the same substance. They have equal densities and diameters of 20 nm and 60 nm respectively. In the model the particles do not aggregate and their entire surfaces are accessible to the fluid. L has an accessible surface area of 30.0 $\\text{m}^2\\text{ g}^{-1}$. After use, 8.00% and 2.00% of the initial masses of S and L respectively detach. In a mixture, the areas and detached masses are additive according to the respective masses. A mixture must provide at least 54.0 $\\text{m}^2\\text{ g}^{-1}$ of accessible surface area and at most 4.70% detached mass; the mass fraction of S must be an integer multiple of 0.100.\nSecond test: two further candidate polymers U and V are considered for the support of the removable filter cartridge. Each polymer contains 1.20 g of carbon at the start of its test, under identical aerobic test conditions. Assume the carbon dioxide generated by the blank can be subtracted from each sample total and the remainder derives from polymer carbon.\nMaterial | Tensile strength retained after use / % | Dry mass loss after biological test / % | Carbon dioxide collected / g\nU | 82.0 | 40.0 | 3.08\nV | 95.0 | 70.0 | 1.76\nBlank (no polymer) | — | — | 0.440\n(Relative atomic masses: C = 12.0, O = 16.0)",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 4,
+              "totalMarks": 4,
+              "questionTextZh": "根據粒子的大小和兩項規格，推定 S 的質量分率唯一可行的數值。解釋你的答案。",
+              "questionTextEn": "Deduce the sole feasible mass fraction of S from the particle sizes and the two specifications. Explain your answer.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 4,
+              "totalMarks": 4,
+              "questionTextZh": "設計要求使用後保留的抗拉強度至少為 80.0%，並在該有氧試驗期間至少有一半聚合物的碳轉化為二氧化碳。某學生根據乾質量減少的百分率選用 V。評估此建議，計算兩物料的碳轉化百分率，並說明所得證據的限制。",
+              "questionTextEn": "The design requires at least 80.0% tensile strength retention after use and conversion of at least half the polymer carbon into carbon dioxide during the aerobic test. A student chooses V on the basis of percentage dry mass loss. Evaluate the proposal, calculate the carbon conversion percentages of both materials, and state a limitation of the evidence.",
+              "subParts": []
+            }
+          ]
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": false,
+      "isCrossTopic": true,
+      "crossTopics": [
+        "ORG",
+        "MW1"
+      ],
+      "usesHence": true,
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "CHEM-SET-3-P2MAT",
+      "_verify": {
+        "reference": "2021 P2 Section B (MAT) part (a); 2021 P2 Section B (MAT) part (b); 2021 P2 Section B (MAT) part (c)",
+        "referenceByPart": {
+          "a": {
+            "reference": "2021 P2 Section B (MAT) part (a)",
+            "referenceSkeleton": "form: monomers/polymer synthesis and material properties; MMA route in reference summary",
+            "skeleton": "allocate carbon-filtered molecule counts to hydrolysis paths → recover chain count and maximum length → reconstruct alkene and disprove hydroxy-acid route with mass and monomer recovery",
+            "skeleton-differs": "Reference family: form: monomers/polymer synthesis and material properties; MMA route in reference summary. Baseline path: distinguish backbone from pendant hydrolysis → recover chain count and maximum length → reconstruct addition monomer. Round 1 path: allocate carbon-filtered molecule counts to hydrolysis paths → recover chain count and maximum length → reconstruct alkene and disprove hydroxy-acid route with mass and monomer recovery. The new steps evaluate joint constraints or recover an input from new outcomes instead of the baseline’s simpler forward deduction; the frozen steps remain. Exact historical part text not supplied, comparison against kb avoidance/reference summary only.",
+            "motif": "sign/phase + inverse + true-but-wrong-scope"
+          },
+          "b": {
+            "reference": "2021 P2 Section B (MAT) part (b)",
+            "referenceSkeleton": "form: alloy/CCP coordination and liquid crystal applications; exact part chain unavailable",
+            "skeleton": "invert density and reject a fractional atom-inventory report via a composition-conditioned mass floor → construct mass-fraction counterexample then intersect discrete site models with upper mass bound → separate bulk/local evidence → reverse analyser boundary",
+            "skeleton-differs": "Reference family: form: alloy/CCP coordination and liquid crystal applications; exact part chain unavailable. Baseline path: cell mass → rule out site-count model → recover alloy composition → separate bulk and local evidence → reverse analyser boundary. Round 1 path: invert density and reject a fractional atom-inventory report via a composition-conditioned mass floor → construct mass-fraction counterexample then intersect discrete site models with upper mass bound → separate bulk/local evidence → reverse analyser boundary. The new steps evaluate joint constraints or recover an input from new outcomes instead of the baseline’s simpler forward deduction; the frozen steps remain. Exact historical part text not supplied, comparison against kb avoidance/reference summary only.",
+            "motif": "competing constraint + discrete feasibility"
+          },
+          "c": {
+            "reference": "2021 P2 Section B (MAT) part (c)",
+            "referenceSkeleton": "form: PLA vs stainless steel product judgement; exact chain unavailable",
+            "skeleton": "derive area per mass → intersect discrete release/area bounds → contrast corrected carbon conversion with apparent mass loss",
+            "skeleton-differs": "Reference family: form: PLA vs stainless steel product judgement; exact chain unavailable. New path: derive area per mass → intersect discrete release/area bounds → contrast corrected carbon conversion with apparent mass loss. Original reference text/part boundaries not fully supplied; comparison against avoidance summary, not independent certification.",
+            "motif": "competing constraint + sign/phase"
+          }
+        },
+        "skeleton": "allocate carbon-filtered molecule counts to hydrolysis paths → recover chain count and maximum length → reconstruct alkene and disprove hydroxy-acid route with mass and monomer recovery | invert density and reject a fractional atom-inventory report via a composition-conditioned mass floor → construct mass-fraction counterexample then intersect discrete site models with upper mass bound → separate bulk/local evidence → reverse analyser boundary | derive area per mass → intersect discrete release/area bounds → contrast corrected carbon conversion with apparent mass loss",
+        "skeleton-differs": "Reference family: form: monomers/polymer synthesis and material properties; MMA route in reference summary. Baseline path: distinguish backbone from pendant hydrolysis → recover chain count and maximum length → reconstruct addition monomer. Round 1 path: allocate carbon-filtered molecule counts to hydrolysis paths → recover chain count and maximum length → reconstruct alkene and disprove hydroxy-acid route with mass and monomer recovery. The new steps evaluate joint constraints or recover an input from new outcomes instead of the baseline’s simpler forward deduction; the frozen steps remain. Exact historical part text not supplied, comparison against kb avoidance/reference summary only. | Reference family: form: alloy/CCP coordination and liquid crystal applications; exact part chain unavailable. Baseline path: cell mass → rule out site-count model → recover alloy composition → separate bulk and local evidence → reverse analyser boundary. Round 1 path: invert density and reject a fractional atom-inventory report via a composition-conditioned mass floor → construct mass-fraction counterexample then intersect discrete site models with upper mass bound → separate bulk/local evidence → reverse analyser boundary. The new steps evaluate joint constraints or recover an input from new outcomes instead of the baseline’s simpler forward deduction; the frozen steps remain. Exact historical part text not supplied, comparison against kb avoidance/reference summary only. | Reference family: form: PLA vs stainless steel product judgement; exact chain unavailable. New path: derive area per mass → intersect discrete release/area bounds → contrast corrected carbon conversion with apparent mass loss. Original reference text/part boundaries not fully supplied; comparison against avoidance summary, not independent certification.",
+        "motif": "sign/phase + inverse + true-but-wrong-scope | competing constraint + discrete feasibility | competing constraint + sign/phase",
+        "setting": "Hypothetical backbone/pendant ester chain inventory, alloy cell-site alternatives, polariser reversal, removable filter nanoparticles and carbon fate; Round 1 leaf-local overlays: carbon-filtered hydrolysis counts, monomer mass and recovery check, fractional inventory mass bound, mass-percentage counterexample",
+        "difficultyRationale": "Round 1: a(i): Inverse allocation of two count measurements under a carbon-number filter discriminates side-group loss from backbone scission; the explicit chain structures still support a relatively direct explanation.; a(iii): Requires reconstruction of the alkene and two independent constraints rejecting hydroxy-acid condensation, rather than naming the polymerisation alone; familiar repeat-unit recognition remains.; b(ii): An explicit counterexample defeats composition-only model identification; a separate mass upper bound eliminates J and the discrete composition is checked. Density by itself already separates the structures, so the second datum is corroborative rather than necessary for uniqueness.; b(i): The density gives mass per cell rather than per atom; the report’s atom fraction and fractional atom inventory must both be propagated into a lower bound without using the later site models. Neither condition alone excludes the report.. Frozen leaf ratings and rationales carried unchanged.",
+        "predictedPctByLeaf": {
+          "a(i)": {
+            "pct": 29,
+            "rationale": "Counting methanol among the reported molecules or assuming each ester cleaved creates a backbone fragment produces the wrong mapping or explanation."
+          },
+          "a(ii)": {
+            "pct": 37,
+            "rationale": "Using 11 water molecules as degree of polymerisation, or assuming all chains equal."
+          },
+          "a(iii)": {
+            "pct": 29,
+            "rationale": "A candidate may give the addition monomer yet fail to explain both the missing 18.0 mass difference and why hydrolysis cannot reverse the C–C polymerisation."
+          },
+          "b(i)": {
+            "pct": 27,
+            "rationale": "Assuming every atom is X gives a lower bound of 112 g and leads to the wrong judgement; confusing mass fraction and atom fraction also invalidates the bound."
+          },
+          "b(ii)": {
+            "pct": 28,
+            "rationale": "Confusing equal atom numbers with equal masses, or thinking a 40% mass fraction implies two atoms, prevents a valid counterexample and full model proof."
+          },
+          "b(iii)": {
+            "pct": 46,
+            "rationale": "Inferring identical mechanical behaviour from the same composition or density."
+          },
+          "b(iv)": {
+            "pct": 36,
+            "rationale": "Treating voltage-on as dark regardless of the analyser orientation."
+          },
+          "c(i)": {
+            "pct": 28,
+            "rationale": "Choosing the smallest particles solely for surface area, or averaging diameters."
+          },
+          "c(ii)": {
+            "pct": 36,
+            "rationale": "Equating disappearing dry mass with mineralisation or failing to subtract the background."
+          }
+        },
+        "equations": [],
+        "leafRatings": {
+          "a(i)": {
+            "marks": 2,
+            "rating": 4.5,
+            "rationale": "Inverse allocation of two count measurements under a carbon-number filter discriminates side-group loss from backbone scission; the explicit chain structures still support a relatively direct explanation.",
+            "mechanisms": "sign/phase + inverse",
+            "designFloor": 5.0
+          },
+          "a(ii)": {
+            "marks": 2,
+            "rating": 4.5,
+            "rationale": "Finite chain end bookkeeping combined with a lower bound on other chain lengths.",
+            "mechanisms": "inverse + discrete feasibility",
+            "designFloor": 4.5
+          },
+          "a(iii)": {
+            "marks": 1,
+            "rating": 4.5,
+            "rationale": "Requires reconstruction of the alkene and two independent constraints rejecting hydroxy-acid condensation, rather than naming the polymerisation alone; familiar repeat-unit recognition remains.",
+            "mechanisms": "true-but-wrong-scope + inverse",
+            "designFloor": 5.0
+          },
+          "b(i)": {
+            "marks": 1,
+            "rating": 5.0,
+            "rationale": "The density gives mass per cell rather than per atom; the report’s atom fraction and fractional atom inventory must both be propagated into a lower bound without using the later site models. Neither condition alone excludes the report.",
+            "mechanisms": "competing constraint + inverse",
+            "designFloor": 5.0
+          },
+          "b(ii)": {
+            "marks": 2,
+            "rating": 4.5,
+            "rationale": "An explicit counterexample defeats composition-only model identification; a separate mass upper bound eliminates J and the discrete composition is checked. Density by itself already separates the structures, so the second datum is corroborative rather than necessary for uniqueness.",
+            "mechanisms": "discrete feasibility + competing constraint",
+            "designFloor": 5.0
+          },
+          "b(iii)": {
+            "marks": 2,
+            "rating": 4.0,
+            "rationale": "Mechanism plus limitation of a bulk observable; no unjustified ordered/random hardness ranking.",
+            "mechanisms": "competing constraint + true-but-wrong-scope",
+            "designFloor": 4.0
+          },
+          "b(iv)": {
+            "marks": 2,
+            "rating": 4.5,
+            "rationale": "Reverses the optical boundary condition while keeping the voltage-dependent molecular behaviour unchanged.",
+            "mechanisms": "sign/phase + competing constraint",
+            "designFloor": 5.0
+          },
+          "c(i)": {
+            "marks": 4,
+            "rating": 5.0,
+            "rationale": "Two opposed property bounds plus geometry and discrete recipe; no dominance stated.",
+            "mechanisms": "competing constraint + discrete feasibility",
+            "designFloor": 5.0
+          },
+          "c(ii)": {
+            "marks": 4,
+            "rating": 4.5,
+            "rationale": "Opposed rankings under mass loss and carbon conversion, corrected by blank; decision restricted to specified test.",
+            "mechanisms": "sign/phase + true-but-wrong-scope",
+            "designFloor": 4.5
+          }
+        },
+        "numericWorking": "a(i): P: DP=24, 23 backbone ester bonds; 24×0.0100=0.240 mmol of C5 hydroxy acid. Q: 24 pendant esters, 0 backbone scissions; 0.0100 mmol retained chains and 0.240 mmol methanol excluded (C1). | a(ii): Each condensation decreases the number of molecules by one; there are 14−11 = 3 polymer molecules. / The other two chains each contain at least two monomer units, so one polymer chain can contain at most 14−2−2 = 10 monomer units. | a(iii): C4H6O2 mass=4×12+6+2×16=86; hypothetical water-eliminating hydroxy acid mass=86+18=104 per repeat (end effects not part of repeat-unit mass); hydrolysis Q yields pendant COOH and methanol, not methyl acrylate. | b(i): m=119.95452 g per mol cells →120; 7/3×48=112 g if no Y constraint; minimum with Y≥1/3 = (7/3)×56=130.6666667 g →131; incompatible. | b(ii): J: x+y=1; x∈{0,.5,1}; at .5, mass 60 and wX=40%, but maximum mass 72<119.95452. K: x+y=2; x∈{0,.5,1,1.5,2}; masses 144,132,120,108,96; wX 0,18.1818,40,66.6667,100%; only K x=y=1 meets both (density rounded to 3 sf). | b(iii): Atoms of different sizes can distort the metal lattice, and their different local arrangements can alter the distribution of distortions. / Lattice distortion and arrangement affect resistance to the sliding of atomic layers; average density does not specify these local structures, so equal malleability cannot be established. | b(iv): No voltage: bright to dark; with voltage: dark to bright, because the transmission axis of the second polarising filter has rotated by 90°. / Liquid-crystal molecules have orientational order; an electric field can change their alignment, changing how the layer acts on polarised light. | c(i): For a sphere the surface-area-to-volume ratio is 6/d; at equal density the surface area per gram is inversely proportional to diameter, so S has three times the surface area per gram of L, i.e. 90.0 $\\text{m}^2\\text{ g}^{-1}$. / Let x be the mass fraction of S; the surface area requirement is $90.0x+30.0(1-x)\\geq54.0$, giving $x\\geq0.400$. / The detached mass percentage requirement is $8.00x+2.00(1-x)\\leq4.70$, giving $x\\leq0.450$. / Between the two limits, the only allowed mass fraction is 0.400 (surface area 54.0, detached mass percentage 4.40%). | c(ii): U polymer carbon conversion = $100(3.08-0.440)(12/44)/1.20=60.0\\%$ (subtract blank carbon dioxide). / V polymer carbon conversion = $100(1.76-0.440)(12/44)/1.20=30.0\\%$. / Both meet the tensile strength limit, but only U meets the carbon conversion requirement; dry mass loss may reflect fragmentation or loss of soluble material, not biodegradation to carbon dioxide. / Recommend U rather than V; carbon dioxide data from one aerobic test cannot establish complete biodegradation in other environments or account for all remaining carbon."
+      }
+    }
+  ]
+}

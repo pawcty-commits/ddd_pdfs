@@ -1,0 +1,1786 @@
+{
+  "subjectCode": "chem",
+  "paperNo": 1,
+  "part": "B",
+  "year": "CHEM-SET-3",
+  "mathDelimiter": "$",
+  "noticeZh": "非官方模擬練習 · 只供溫習之用",
+  "noticeEn": "Unofficial mock paper · for revision only",
+  "paperTitleZh": "化學 全新模擬卷 — 卷一乙部",
+  "paperTitle": "Chemistry Mock — Paper 1 Section B",
+  "durationMinutes": 150,
+  "totalMarks": 84,
+  "instructionsZh": "各題均須作答。第一部分共 56 分；第二部分共 28 分。有 ＊ 號標記的試題，將有一分給予達致有效傳意的答案。除另有註明，數值答案須準確至三位有效數字。",
+  "instructionsEn": "Answer all questions. Part I carries 56 marks and Part II carries 28 marks. For questions marked *, one mark is awarded for effective communication. Unless otherwise stated, give numerical answers to three significant figures.",
+  "questionCount": 14,
+  "sections": [
+    {
+      "part": "I",
+      "titleZh": "第一部分",
+      "titleEn": "Part I",
+      "totalMarks": 56,
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "part": "II",
+      "titleZh": "第二部分",
+      "titleEn": "Part II",
+      "totalMarks": 28,
+      "questionNumbers": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "questionNumber": 1,
+      "part": "I",
+      "topicCode": "MW1",
+      "marks": 4,
+      "totalMarks": 4,
+      "section": "B",
+      "stemZh": "在一個假設的焰色試驗中，P、Q、R 三種鹽的金屬離子組合各不相同：其中一種只含鋰離子、一種只含鈉離子，另一種含兩者。圖中列出三條金屬絲在放入各樣本之前及之後的紀錄。濾光片 F 阻隔黃色光並讓紅色光通過。在此模型中，鈉的黃色光可掩蓋鋰的紅色光；兩種離子的特徵光在各次取樣量下均可經適當觀察檢出。假設金屬絲上的污染物在試驗期間仍可發光。 在此模型中，如有鈉離子發光，未經濾光觀察可辨認黃色光。",
+      "stemEn": "In a hypothetical flame-test model, salts P, Q and R have distinct metal-ion compositions: one contains lithium ions alone, one sodium ions alone, and one both. The diagram records three wires before and after sampling. Filter F blocks yellow light and passes red light. In this model sodium emission can mask lithium emission; either ion is detectable at the sample sizes used with appropriate viewing. Assume contamination on a wire remains emissive during a test. In this model yellow emission is detectable in unfiltered viewing whenever sodium ions emit.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "Q 的金屬絲在取樣前後的觀察相同。某學生聲稱 Q 的金屬離子組合完全不能確定。評估其說法。",
+          "questionTextEn": "The wire for Q gives identical observations before and after sampling. A student claims that Q’s metal-ion composition is completely indeterminate. Evaluate the claim.",
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "單看 P 的紀錄，不能確定其中鈉的來源。參照 R 的紀錄及三種鹽的組合限制，推定 P 的金屬離子組合，並解釋。",
+          "questionTextEn": "The records for P alone do not establish the source of its sodium emission. Using the records for R and the restriction on the three compositions, deduce P’s metal-ion composition and explain.",
+          "subParts": []
+        },
+        {
+          "label": "c",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "另有鹽 V，金屬離子亦屬上述三個組合之一。學生用過 P 的金屬絲直接測試 V，未經 F 呈黃色而經 F 呈紅色。現只有一條新金屬絲及 F 可用。描述兩項操作及判據，使「V 含鈉但不含鋰」的結論有充分依據。",
+          "questionTextEn": "Another salt V has one of the same three possible compositions. A student tests V directly with the used P wire: yellow unfiltered, red through F. One fresh wire and F are available. Describe two operations and their decision criteria that would establish that V contains sodium but not lithium.",
+          "subParts": []
+        }
+      ],
+      "difficultyGrade": 5.0,
+      "difficultyScore": 5.0,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": true,
+      "isCrossTopic": false,
+      "crossTopics": [],
+      "usesHence": false,
+      "hasImage": true,
+      "imageUrl": "",
+      "figureSpecId": "C3-P1BQ1",
+      "imageDescription": "【構圖】Three rows with wire icons and columns 樣本 Sample, 空白 Blank (unfiltered / through F), 取樣後 After sampling (unfiltered / through F): P: yellow / no characteristic colour; yellow / red. Q: yellow / no characteristic colour; yellow / no characteristic colour. R: no characteristic colour / no characteristic colour; red / red. Show only observations, no assigned ions. 【與過往分別】Three distinct compositions and contaminated negative control, not condensate or a single positive flame. 【標籤規範】P,Q,R,F; 黃 Yellow; 紅 Red; 無特徵色 No characteristic colour; 未經濾光 Unfiltered; 經 F Through F.",
+      "designId": "CHEM-SET-3-P1BQ1",
+      "_verify": {
+        "reference": "2025 P1B Q2",
+        "skeleton": "infer a composition from a selective negative and nonempty set → assign remaining composition by exclusion across independent samples → design dual-channel confirmation",
+        "skeleton-differs": "Reference identifies condensate then describes flame test; revised chain establishes an otherwise unresolved composition using a global uniqueness constraint and dual controls.",
+        "motif": "competing constraint + discrete feasibility",
+        "setting": "three distinct salt compositions with contaminated flame blanks",
+        "difficultyRationale": "a: Selective negative plus nonempty set is a two-condition inference, but filtered absence is direct.; b: Candidate must use exclusion across distinct samples, not a local positive alone.; c: A valid negative and positive must both survive contamination and masking controls.",
+        "predictedPctByLeaf": {
+          "a": {
+            "pct": 39,
+            "rationale": "The contaminated blank misleads some; many will eliminate lithium immediately from the filtered result."
+          },
+          "b": {
+            "pct": 32,
+            "rationale": "Assigning P from its contaminated yellow observation alone overlooks the composition constraint."
+          },
+          "c": {
+            "pct": 34,
+            "rationale": "A fresh wire with yellow alone cannot exclude masked lithium; a filter alone cannot remove carryover."
+          }
+        },
+        "equations": [],
+        "referenceSkeleton": "heat hydrated salt → identify condensate/colour → describe flame test",
+        "leafRatings": {
+          "a": {
+            "marks": 1,
+            "rating": 4.0,
+            "rationale": "Selective negative plus nonempty set is a two-condition inference, but filtered absence is direct.",
+            "mechanisms": "competing constraint + discrete feasibility",
+            "designFloor": 5.0
+          },
+          "b": {
+            "marks": 1,
+            "rating": 4.5,
+            "rationale": "Candidate must use exclusion across distinct samples, not a local positive alone.",
+            "mechanisms": "discrete feasibility + competing constraint",
+            "designFloor": 5.0
+          },
+          "c": {
+            "marks": 2,
+            "rating": 4.5,
+            "rationale": "A valid negative and positive must both survive contamination and masking controls.",
+            "mechanisms": "competing constraint + sign/phase",
+            "designFloor": 5.0
+          }
+        },
+        "numericWorking": "a: The claim fails: the negative result through F excludes lithium ions; Q contains at least one of the specified metal ions, hence sodium ions. | b: The clean blank and red flame for R establish lithium without sodium; Q is the sodium composition, leaving P as the composition containing lithium and sodium ions. | c: Before contact with V, perform a blank flame test on the fresh wire; neither unfiltered nor filtered viewing should give characteristic emission.; Test a fresh portion of V; yellow unfiltered and no characteristic emission through F establish sodium ions and exclude lithium ions respectively."
+      }
+    },
+    {
+      "questionNumber": 2,
+      "part": "I",
+      "topicCode": "MET",
+      "marks": 5,
+      "totalMarks": 5,
+      "section": "B",
+      "stemZh": "在一個假設的金屬提取模型中，金屬可能是 M（相對原子質量 64.0，形成二價離子）或 N（相對原子質量 96.0，形成三價離子）。純氯化物 X 及純氧化物 Y 均含同一種金屬。從 0.270 g X 完全提取其金屬，得 0.128 g 金屬。另一樣本含 0.00100 mol Y 的化學式單位，完全提取金屬後得 0.192 g。相對原子質量：Cl = 35.5，O = 16.0。假設 X 和 Y 均為離子化合物，提取時不損失金屬。",
+      "stemEn": "In a hypothetical metal-extraction model the metal is either M (relative atomic mass 64.0, forming divalent ions) or N (relative atomic mass 96.0, forming trivalent ions). Pure chloride X and pure oxide Y contain the same metal. Complete extraction from 0.270 g X yields 0.128 g metal. Another sample contains 0.00100 mol formula units of Y and yields 0.192 g metal on complete extraction. Relative atomic masses: Cl = 35.5, O = 16.0. Assume X and Y are ionic compounds and extraction loses no metal.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "解釋為什麼 X 的數據不能辨別 M 和 N，並利用 Y 的數據推定 X 的化學式。",
+          "questionTextEn": "Explain why the data for X cannot distinguish M from N, and use the data for Y to deduce the formula of X.",
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "在另一個假設實驗中，兩塊固態 N 以 X 層隔開，並另以一條 N 金屬線接駁，形成兩條並聯通路。在兩個溫度下施加相同的交流電壓。較低溫度時 X 為固態，較高溫度時 X 已熔融，而 N 仍為固態。兩個溫度下的總電流讀數均為 0.300 A。移去 X 層而保持金屬線及其接駁不變，在這兩個溫度下分別量得 0.300 A 及 0.120 A。假設總電流讀數是兩通路電流讀數之和，且移去 X 不影響同溫度下金屬線的電流。學生指總電流不變表示 X 熔融後的導電性並無增加。評估這說法，並指出在較高溫度時 X 中的載流粒子。",
+          "questionTextEn": "In a separate hypothetical experiment, a layer of X separates two solid pieces of N, which are also joined by a wire of N, forming two parallel paths. The same alternating voltage is applied at two temperatures. At the lower temperature X is solid; at the higher temperature X is molten and N remains solid. The total current is 0.300 A at both temperatures. With the X layer removed but the wire and its connections unchanged, the currents at the two temperatures are 0.300 A and 0.120 A respectively. Assume the total current reading is the sum of the readings for the two paths and that removing X does not affect the wire current at the same temperature. A student argues that the unchanged total current shows no increase in the conductivity of X on melting. Evaluate the claim and identify the charge carriers in X at the higher temperature.",
+          "subParts": []
+        },
+        {
+          "label": "c",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "另一批標為 X 的固體每 0.250 g 只提取到 0.114 g 金屬。若唯一可能的雜質是 Y，且提取完全，這結果是否可行？以質量分率解釋。",
+          "questionTextEn": "Another batch labelled X yields 0.114 g metal per 0.250 g solid. If the sole possible impurity is Y and extraction is complete, is this result feasible? Explain using mass fractions.",
+          "subParts": []
+        },
+        {
+          "label": "d",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "在此模型中，碳還原 Y 需至少 900 °C；X 的熔點為 450 °C，N 的熔點為 840 °C。裝置的最高操作溫度為 800 °C。電解 X(aq) 時陰極產生氫氣而非金屬。在可選方法（碳還原 Y、電解 X(aq)、電解熔融 X）中，哪一方法可在此裝置提取 N 並於操作溫度收集固態 N？解釋。",
+          "questionTextEn": "In this model carbon reduction of Y requires at least 900 °C; X melts at 450 °C and N at 840 °C. The apparatus operates up to 800 °C. Electrolysis of X(aq) gives hydrogen rather than metal at the cathode. Which available method (carbon reduction of Y, electrolysis of X(aq), electrolysis of molten X) can extract and collect solid N at the operating temperature? Explain.",
+          "subParts": []
+        }
+      ],
+      "difficultyGrade": 5.0,
+      "difficultyScore": 5.0,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": false,
+      "isCrossTopic": true,
+      "crossTopics": [
+        "MW1"
+      ],
+      "usesHence": false,
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "CHEM-SET-3-P1BQ2",
+      "_verify": {
+        "reference": "2025 P1B Q1",
+        "skeleton": "degenerate chloride mass fractions → oxide formula multiplicity → parallel-path masking of ionic conduction → convex impurity bound and extraction window",
+        "skeleton-differs": "Reference starts from malleability and oxide electron diagrams; the new path separates two conductors by matched controls rather than inferring the carrier from aggregate current. The other assay and extraction steps remain frozen.",
+        "motif": "competing constraint + sign/phase + discrete feasibility",
+        "setting": "hypothetical degenerate chloride assays, parallel conduction control, extraction window",
+        "difficultyRationale": "a: Chloride data are deliberately degenerate; oxide formula-unit multiplicity breaks the tie.; b: Two paths have opposite changes; subtraction of matched controls is simple once the masking is recognised, but unchanged aggregate current is misleading.; c: Two endpoint mass fractions bound a mixture; the bound is a familiar weighted-average principle.; d: Must satisfy extraction and solid collection under a temperature bound, and distinguish aqueous/melt products.",
+        "predictedPctByLeaf": {
+          "a": {
+            "pct": 27,
+            "rationale": "A candidate using chloride percentage alone chooses a charge arbitrarily or counts one metal atom in N₂O₃."
+          },
+          "b": {
+            "pct": 34,
+            "rationale": "Candidates may equate the total current with the current through the ionic layer or identify electrons as the carriers."
+          },
+          "c": {
+            "pct": 34,
+            "rationale": "Some assume oxide impurity lowers metal yield; others recognise the convex bound without extended reasoning."
+          },
+          "d": {
+            "pct": 35,
+            "rationale": "Choosing carbon reduction or aqueous electrolysis based on a single familiar criterion misses a second restriction."
+          }
+        },
+        "equations": [],
+        "referenceSkeleton": "aluminium malleability → oxide electron diagram → oxide protective layer → anodising",
+        "leafRatings": {
+          "a": {
+            "marks": 2,
+            "rating": 5.0,
+            "rationale": "Chloride data are deliberately degenerate; oxide formula-unit multiplicity breaks the tie.",
+            "mechanisms": "competing constraint + discrete feasibility",
+            "designFloor": 5.0
+          },
+          "b": {
+            "marks": 1,
+            "rating": 4.5,
+            "rationale": "Two paths have opposite changes; subtraction of matched controls is simple once the masking is recognised, but unchanged aggregate current is misleading.",
+            "mechanisms": "competing constraint + sign/phase + true-but-wrong-scope",
+            "designFloor": 5.0
+          },
+          "c": {
+            "marks": 1,
+            "rating": 4.5,
+            "rationale": "Two endpoint mass fractions bound a mixture; the bound is a familiar weighted-average principle.",
+            "mechanisms": "discrete feasibility + competing constraint",
+            "designFloor": 5.0
+          },
+          "d": {
+            "marks": 1,
+            "rating": 4.5,
+            "rationale": "Must satisfy extraction and solid collection under a temperature bound, and distinguish aqueous/melt products.",
+            "mechanisms": "competing constraint + sign/phase",
+            "designFloor": 5.0
+          }
+        },
+        "numericWorking": "a: The metal mass fraction of both chlorides is identical: 64.0/135.0 = 96.0/202.5; both predict 0.128 g metal from 0.270 g.; Divalent oxide MO predicts 0.0640 g; trivalent oxide N₂O₃ predicts 0.192 g, hence X is $\\mathrm{NCl_3}$. | b: The claim is false: the X path carries 0 A initially but 0.180 A when molten; the decrease in wire current masks the increase through X, where mobile ions carry charge. | c: Not feasible: the metal mass fraction of X is 0.474 and of Y is 192/240 = 0.800; their mixture cannot be below 0.474, whereas the measured fraction is 0.456. | d: Electrolysis of molten X; above 450 °C but at or below 800 °C ions are mobile and N remains solid; carbon reduction exceeds the limit and aqueous electrolysis gives hydrogen."
+      }
+    },
+    {
+      "questionNumber": 3,
+      "part": "I",
+      "topicCode": "FF",
+      "marks": 6,
+      "totalMarks": 6,
+      "section": "B",
+      "stemZh": "在一個假設的烴類試驗中，無環純烴 X 每摩爾完全燃燒生成 5 mol 二氧化碳和 5 mol 水。在適當條件下，每摩爾 X 可與 1 mol 氫氣完全加成。圖中列出四個候選結構 P、Q、R、S。假設 X 可按此模型進行加成聚合；在其聚合物中，主鏈的相鄰兩個碳原子分別連有兩個甲基及一個氫原子和一個甲基。",
+      "stemEn": "In a hypothetical hydrocarbon test, complete combustion of one mole of pure acyclic hydrocarbon X yields 5 mol carbon dioxide and 5 mol water. Under suitable conditions one mole of X adds 1 mol hydrogen completely. Four candidate structures P, Q, R and S are shown. Assume X undergoes addition polymerisation in this model; in its polymer, two adjacent backbone carbons bear respectively two methyl groups, and one hydrogen atom and one methyl group.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "若取消 X 為純物質的限制，某學生提出等摩爾的無環烴 C₅H₁₂ 和 C₅H₈（後者含兩個碳-碳雙鍵）可重現題幹首兩項每摩爾的測試結果。只考慮燃燒及完全氫化，評估其說法。",
+          "questionTextEn": "If the purity restriction on X is removed, a student proposes that equal amounts of acyclic hydrocarbons C₅H₁₂ and C₅H₈ (the latter with two carbon–carbon double bonds) could reproduce the first two per-mole test results in the stem. Considering combustion and complete hydrogenation alone, evaluate the claim.",
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 4,
+          "totalMarks": 4,
+          "questionTextZh": "",
+          "questionTextEn": "",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "選出 X，並寫出其系統名稱。解釋為何 Q 不符合聚合物資料。",
+              "questionTextEn": "Select X and give its systematic name. Explain why Q fails the polymer data.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "在假設的低聚物模型中，兩個 X 分子加成相連，兩端各以一個氫原子封端。寫出該低聚物的分子式和一個符合所述主鏈取代方式的結構式。",
+              "questionTextEn": "In a hypothetical oligomer model, two X molecules are linked by addition and the two ends are each capped with one hydrogen atom. Give the molecular formula and one structural formula consistent with the stated backbone substitution pattern.",
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "一個樣本含 X、上述兩單位低聚物，亦可能含戊烷。已知在暗黑中每摩爾樣本分子消耗 0.400 mol 過量溴，且平均摩爾質量測定為 114.0 g mol⁻¹。假設這些條件下只有碳-碳雙鍵與溴反應。這兩項量度是否相容？（相對原子質量：C = 12.0，H = 1.0。）",
+          "questionTextEn": "A sample contains X, the two-unit oligomer above, and possibly pentane. In the dark it consumes 0.400 mol excess bromine per mole of sample molecules; its mean molar mass is reported as 114.0 g mol⁻¹. Assume bromine reacts with carbon–carbon double bonds only under these conditions. Are the two measurements compatible? (Relative atomic masses: C = 12.0, H = 1.0.)",
+          "subParts": []
+        }
+      ],
+      "difficultyGrade": 5.0,
+      "difficultyScore": 5.0,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": false,
+      "isCrossTopic": true,
+      "crossTopics": [
+        "ORG"
+      ],
+      "usesHence": false,
+      "hasImage": true,
+      "imageUrl": "",
+      "figureSpecId": "C3-P1BQ3",
+      "imageDescription": "【構圖】P CH2=CHCH2CH2CH3; Q CH2=C(CH3)CH2CH3; R (CH3)2C=CHCH3; S CH2=CHCH(CH3)CH3. Expanded bonds, no highlighted correct structure. 【與過往分別】polymer side groups and combustion constraints rather than hydrogenation branch matching 【標籤規範】P,Q,R,S; symbols only",
+      "designId": "CHEM-SET-3-P1BQ3",
+      "_verify": {
+        "reference": "2025 P1B Q4",
+        "skeleton": "construct mixture counterexample to bulk tests → preserve backbone discrimination and capped oligomer → reject inconsistent bromine and mean-mass constraints",
+        "skeleton-differs": "Reference is direct substitution/polymerisation; frozen backbone task retained, but new opening uses indistinguishable bulk averages and final leaf proves an unattainable mixture bound.",
+        "motif": "discrete feasibility + true-but-wrong-scope",
+        "setting": "hydrocarbon combustion counterexample and oligomer mass feasibility; original polymer side-group model retained",
+        "difficultyRationale": "a: Three averages must match, but the supplied counterexample is easy to evaluate once formulas are read.; b(i): Map both backbone substituent sets to an original double bond.; b(ii): Track double-bond conversion and chain-end inventory.; c: Use the bromine-specific fraction and a strict attainable mass bound rather than solve an unconstrained mixture.",
+        "predictedPctByLeaf": {
+          "a": {
+            "pct": 33,
+            "rationale": "A candidate conflates mean molecular formula with a pure species, although arithmetic is short."
+          },
+          "b(i)": {
+            "pct": 34,
+            "rationale": "Q gives a CH₂ backbone site and an ethyl branch, not the stated pattern."
+          },
+          "b(ii)": {
+            "pct": 35,
+            "rationale": "Copying the repeat-unit formula omits two end hydrogens."
+          },
+          "c": {
+            "pct": 28,
+            "rationale": "Treating oligomer repeat units as additional double bonds or allowing a negative impurity fraction makes an impossible measurement seem plausible."
+          }
+        },
+        "equations": [],
+        "referenceSkeleton": "homologous formula → alkane bromination → propene repeat unit",
+        "leafRatings": {
+          "a": {
+            "marks": 1,
+            "rating": 4.5,
+            "rationale": "Three averages must match, but the supplied counterexample is easy to evaluate once formulas are read.",
+            "mechanisms": "competing constraint + true-but-wrong-scope",
+            "designFloor": 5.0
+          },
+          "b(i)": {
+            "marks": 2,
+            "rating": 4.5,
+            "rationale": "Map both backbone substituent sets to an original double bond.",
+            "mechanisms": "inverse + competing constraint",
+            "designFloor": 5.0
+          },
+          "b(ii)": {
+            "marks": 2,
+            "rating": 4.5,
+            "rationale": "Track double-bond conversion and chain-end inventory.",
+            "mechanisms": "discrete feasibility + competing constraint",
+            "designFloor": 5.0
+          },
+          "c": {
+            "marks": 1,
+            "rating": 5.0,
+            "rationale": "Use the bromine-specific fraction and a strict attainable mass bound rather than solve an unconstrained mixture.",
+            "mechanisms": "discrete feasibility + competing constraint",
+            "designFloor": 5.0
+          }
+        },
+        "numericWorking": "a: Feasible: per mole of mixture the mean yields are 5 mol carbon dioxide and (6+4)/2 = 5 mol water; mean hydrogen uptake is (0+2)/2 = 1 mol, so these two tests do not establish a pure alkene. | b(i): R, 2-methylbut-2-ene.; Q would give a backbone CH₂ and another backbone carbon bearing methyl and ethyl groups, inconsistent with the data. | b(ii): Molecular formula C₁₀H₂₂.; For example (CH₃)₂CH–CH(CH₃)–C(CH₃)₂–CH₂–CH₃; adjacent backbone substitution matches the data. | c: Incompatible: X accounts for 0.400; the remaining molecules have molar mass at most 142 (the oligomer), giving a maximum mean molar mass of 0.400×70.0+0.600×142=113.2 g mol⁻¹; pentane lowers that maximum."
+      }
+    },
+    {
+      "questionNumber": 4,
+      "part": "I",
+      "topicCode": "MET",
+      "marks": 6,
+      "totalMarks": 6,
+      "section": "B",
+      "stemZh": "鋅粉和碘在少量水促進下反應，生成碘化鋅。假設在合適條件下反應完全至其中一種反應物耗盡，沒有碘揮發損失或副反應。兩次試驗各使用 2.37 g 鋅與 9.83 g 碘；試驗 II 另加入 0.830 g 鋅，且有 1.26 g 碘在反應前被取走。（相對原子質量：Zn = 65.4，I = 127.0。）",
+      "stemEn": "Zinc powder and iodine react with a small amount of water promoting the reaction, forming zinc iodide. Under suitable conditions assume reaction to exhaustion of one reactant, with no iodine volatilisation or side reactions. Runs I and II each start with 2.37 g zinc and 9.83 g iodine; in run II an additional 0.830 g zinc is supplied and 1.26 g iodine is removed before reaction. (Relative atomic masses: Zn = 65.4, I = 127.0.)",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 4,
+          "totalMarks": 4,
+          "questionTextZh": "",
+          "questionTextEn": "",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "在另一獨立試驗中，0.00500 mol Zn(s) 與 0.00500 mol I₂(s) 完全反應。分離固體產物並溶於水，再加入含 0.00600 mol Ag⁺(aq) 的硝酸銀溶液，生成碘化銀沉澱物。假設沉澱反應完全。寫出以最簡整數係數表示這兩個階段合併的淨化學方程式，顯示餘下的碘離子。",
+              "questionTextEn": "In a separate trial, 0.00500 mol Zn(s) reacts completely with 0.00500 mol I₂(s). The solid product is isolated, dissolved in water and treated with silver nitrate solution containing 0.00600 mol Ag⁺(aq), forming silver iodide precipitate. Assume precipitation is complete. Write the combined net chemical equation for the two stages using the smallest integer coefficients, showing the remaining iodide ions.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 3,
+              "totalMarks": 3,
+              "questionTextZh": "在 II 反應開始前再加入質量為 x 的碘。要求所得碘化鋅的理論質量至少為 12.0 g，而反應後須剩下至少 0.500 g 鋅。計算 x 的可行範圍（以 g 為單位）。",
+              "questionTextEn": "Before run II begins, an additional mass x of iodine is supplied. The theoretical zinc iodide yield must be at least 12.0 g, and at least 0.500 g zinc must remain after reaction. Calculate the feasible range of x in g.",
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "",
+          "questionTextEn": "",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "另一試驗使用與試驗 I 相同的初始用量。反應停止後，把未反應的鋅和碘分別完整收集。所收集的鋅與過量稀氫氯酸反應，在室內條件下釋出 84.0 $\\text{cm}^3$ 氫氣；收集到的未反應碘為 1.00 g。假設分析期間不損失任何物質，且氫氣的唯一來源是鋅。學生認為原先的反應未完全進行已足以解釋兩個讀數，並無反應物因其他途徑損失。以定量理由評估。 （在室內條件下，氣體的摩爾體積 = 24.0 $\\text{dm}^3$。）",
+              "questionTextEn": "Another trial uses the same initial quantities as run I. After the reaction stops, the unreacted zinc and iodine are separately recovered in full. The recovered zinc reacts with excess dilute hydrochloric acid to release 84.0 $\\text{cm}^3$ of hydrogen under room conditions; the mass of recovered unreacted iodine is 1.00 g. Assume no losses during analysis and that zinc is the sole source of hydrogen. A student claims incomplete reaction alone explains both readings, with no reactant lost by any other pathway. Evaluate the claim quantitatively. (Molar volume of gas under room conditions = 24.0 $\\text{dm}^3$.)",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "在 II（未加入額外的碘）中，把原有碘原子數的一半改以碘化鉀提供。學生認為碘化鋅的理論產量不變，因為碘的總原子數不變。評估其說法，並指出碘化鋅理論產量的變化。假設碘化鉀不參與其他反應。",
+              "questionTextEn": "In run II (without additional iodine), half the original iodine atoms are supplied as potassium iodide instead. A student predicts unchanged theoretical zinc iodide yield because the total iodine atom count is unchanged. Evaluate the claim and state the change in theoretical yield. Assume potassium iodide takes part in no other reaction.",
+              "subParts": []
+            }
+          ]
+        }
+      ],
+      "difficultyGrade": 5,
+      "difficultyScore": 5,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": true,
+      "isCrossTopic": true,
+      "crossTopics": [
+        "MW1"
+      ],
+      "usesHence": false,
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "CHEM-SET-3-P1BQ4",
+      "_verify": {
+        "reference": "2025 P1B Q3",
+        "skeleton": "combined net equation with residual ions → bounded iodine dosing → residual-metal gas assay and iodine inventory consistency test → distinguish molecular iodine from iodide",
+        "skeleton-differs": "Reference direct limiting-mass and magnesium combustion replaced by staged precipitation and a two-sided dosing interval; the new observation rejects incomplete reaction as a sufficient explanation by a conserved difference, not by the presence of hydrogen alone.",
+        "motif": "competing constraint + sign/phase",
+        "setting": "water-promoted zinc–iodine model, residual paired assays and dosing window",
+        "difficultyRationale": "a(i): A limited secondary precipitation must be combined with complete primary conversion; residual iodide must remain in the balanced aggregate equation.; a(ii): Opposed lower product and upper residual bounds must be translated into one limiting reagent interval.; b(i): Both residual species are observed; candidate must use the gas assay to reconstruct the invariant difference, not just cite the limiting reagent. The one-step difference is accessible once recognised.; b(ii): Must combine limiting status with redox speciation, not elemental atom count.",
+        "predictedPctByLeaf": {
+          "a(i)": {
+            "pct": 32,
+            "rationale": "Writing the familiar zinc iodide equation alone or precipitating all iodide ignores the second reagent limit."
+          },
+          "a(ii)": {
+            "pct": 26,
+            "rationale": "Increasing iodine improves yield but also consumes the zinc that must remain."
+          },
+          "b(i)": {
+            "pct": 32,
+            "rationale": "A common response accepts any two residual substances as proof of incomplete reaction without testing their amounts."
+          },
+          "b(ii)": {
+            "pct": 34,
+            "rationale": "Counting iodine in iodide as oxidising iodine gives an unchanged theoretical yield."
+          }
+        },
+        "equations": [
+          "Zn(s) + I2(s) -> ZnI2(s)",
+          "ZnI2(s) -> Zn^2+(aq) + 2I^-(aq)",
+          "Ag^+(aq) + I^-(aq) -> AgI(s)",
+          "5Zn(s) + 5I2(s) + 6Ag^+(aq) -> 5Zn^2+(aq) + 6AgI(s) + 4I^-(aq)",
+          "Zn(s) + 2H+(aq) -> Zn2+(aq) + H2(g)"
+        ],
+        "referenceSkeleton": "Mg/N2 limiting reagent → Mg combustion observations → N2 bond strength",
+        "leafRatings": {
+          "a(i)": {
+            "marks": 1,
+            "rating": 4.5,
+            "rationale": "A limited secondary precipitation must be combined with complete primary conversion; residual iodide must remain in the balanced aggregate equation.",
+            "mechanisms": "competing constraint + discrete feasibility",
+            "designFloor": 5.0
+          },
+          "a(ii)": {
+            "marks": 3,
+            "rating": 5.0,
+            "rationale": "Opposed lower product and upper residual bounds must be translated into one limiting reagent interval.",
+            "mechanisms": "competing constraint + discrete feasibility",
+            "designFloor": 5.0
+          },
+          "b(i)": {
+            "marks": 1,
+            "rating": 4.5,
+            "rationale": "Both residual species are observed; candidate must use the gas assay to reconstruct the invariant difference, not just cite the limiting reagent. The one-step difference is accessible once recognised.",
+            "mechanisms": "competing constraint + true-but-wrong-scope + sign/phase",
+            "designFloor": 5.0
+          },
+          "b(ii)": {
+            "marks": 1,
+            "rating": 4.5,
+            "rationale": "Must combine limiting status with redox speciation, not elemental atom count.",
+            "mechanisms": "sign/phase + competing constraint",
+            "designFloor": 5.0
+          }
+        },
+        "numericWorking": "a(i): Combined stages (precipitation): $\\mathrm{5Zn(s)+5I_2(s)+6Ag^+(aq)\\rightarrow 5Zn^{2+}(aq)+6AgI(s)+4I^-(aq)}$. | a(ii): Run II begins with 3.20 g zinc and 8.57 g iodine; iodine must be the limiting reactant if zinc remains.; The product bound requires (8.57+x)/254 ≥ 12.0/319.4; the residual zinc bound requires (8.57+x)/254 ≤ (3.20−0.500)/65.4 (stoichiometry).; Hence 0.973 g ≤ x ≤ 1.92 g (unrounded boundaries approximately 0.9729 and 1.9162 g; feasible iodine mass). | b(i): No. The hydrogen corresponds to 0.00350 mol residual zinc. With no loss, residual iodine must be 9.83/254 − (2.37/65.4 − 0.00350) = 0.00596 mol, or 1.51 g (approximately), not 1.00 g; incomplete reaction alone does not reconcile both inventories. | b(ii): Iodine is originally limiting in II; iodide ions are already in the reduced form and cannot replace iodine molecules as electron acceptors, so available molecular iodine and theoretical zinc iodide yield both halve."
+      }
+    },
+    {
+      "questionNumber": 5,
+      "part": "I",
+      "topicCode": "MW2",
+      "marks": 6,
+      "totalMarks": 6,
+      "section": "B",
+      "stemZh": "在一個假設的分子模型中，中心原子 X 有四粒最外層電子，Y 有六粒最外層電子。單價原子 A 和 B 各提供一粒電子與中心原子形成單鍵。各原子遵從八隅體結構（A、B 除外，它們遵從兩電子結構）。圖中顯示 P = XA₂B₂、Q = YA₂、R = YAB 的組成。A 和 B 的電負性均較 X 和 Y 高；在 X–A、X–B 鍵上，鍵偶極矩的大小相同。Y–A 和 Y–B 鍵偶極矩的大小亦相同。",
+      "stemEn": "In a hypothetical molecular model, central atoms X and Y have four and six outermost-shell electrons respectively. Monovalent atoms A and B each contribute one electron to a single bond with the central atom. Each atom obeys the octet rule (except A and B, which obey the duet rule). The diagram gives the compositions P = XA₂B₂, Q = YA₂ and R = YAB. A and B are more electronegative than X and Y; X–A and X–B bond dipoles have equal magnitude, and Y–A and Y–B bond dipoles also have equal magnitude.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 4,
+          "totalMarks": 4,
+          "questionTextZh": "",
+          "questionTextEn": "",
+          "subParts": [
+            {
+              "label": "i(1)",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "在另一個假設的模型 P′ 中，四條鍵的方向及原子排列仍符合 P 的電子排布模型；兩條 X–A 鍵的偶極矩大小各為兩條 X–B 鍵的兩倍，方向仍指向較具電負性的端原子。繪出 P′ 的三維結構，並以箭嘴標示合成偶極矩的方向（如有）。",
+              "questionTextEn": "In a separate hypothetical model P′, the four bond directions and atomic arrangement still satisfy the electron arrangement model for P; each X–A bond dipole has twice the magnitude of each X–B bond dipole, still directed towards the more electronegative terminal atom. Draw P′ in three dimensions and show the direction of its resultant dipole, if any, with an arrow.",
+              "subParts": []
+            },
+            {
+              "label": "i(2)",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "另設一個與 R 相關的假設粒子 S：把 R 的中心原子 Y 的一對孤電子對用來與一個不提供電子的 A⁺ 形成一條配位共價鍵。S 的中心仍符合八隅體結構。繪出 S 的三維結構（標示餘下的孤電子對及 A、B 原子），並指出其總電荷。",
+              "questionTextEn": "Consider a hypothetical species S related to R: one lone pair of central Y in R forms a coordinate covalent bond to an A⁺ that contributes no electron. The central atom of S retains an octet. Draw S in three dimensions (showing its remaining lone pair and A and B atoms) and indicate its total charge.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "某儀器測得 P 的總偶極矩為零。另一學生據此預測 R 的總偶極矩亦為零，理由是各鍵的偶極矩大小相同。分別評價兩個結果是否符合模型。",
+              "questionTextEn": "An instrument measures zero resultant dipole moment for P. Another student therefore predicts zero resultant dipole for R because its bond dipoles have equal magnitudes. Evaluate whether each result is consistent with the model.",
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "在另一個假設測試中，液體 Q 和 R 在相同壓強下的沸點分別為 80 °C 和 92 °C。以獨立的模型估算，若只計范德華力，分離等量 Q 和 R 分子所需的能量分別為 28 和 21 個能量單位。假設沸點排序反映整體分子間引力的排序，且兩種引力的能量貢獻可相加，只來自范德華力及永久偶極間引力。評價「Q 的永久偶極間引力較強」的說法。",
+          "questionTextEn": "In a separate hypothetical test, liquids Q and R boil at 80 °C and 92 °C respectively at equal pressure. An independent model estimates that separating equal amounts of Q and R molecules against van der Waals forces alone requires 28 and 21 energy units respectively. Assume the boiling-point order reflects the order of overall intermolecular attractions, whose energy contributions are additive and comprise van der Waals and permanent dipole attractions only. Evaluate the claim that Q has stronger permanent dipole attractions.",
+          "subParts": []
+        }
+      ],
+      "difficultyGrade": 5.0,
+      "difficultyScore": 5.0,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": false,
+      "isCrossTopic": true,
+      "crossTopics": [
+        "MW1"
+      ],
+      "usesHence": false,
+      "hasImage": true,
+      "imageUrl": "",
+      "figureSpecId": "C3-P1BQ5",
+      "imageDescription": "【構圖】Three formula cards P XA2B2, Q YA2, R YAB; no shapes or electron dots; include blank space for drawings. 【與過往分別】valence and hypothetical equal dipole data, not real BF3/NF3 【標籤規範】P,Q,R; symbols only",
+      "designId": "CHEM-SET-3-P1BQ5",
+      "_verify": {
+        "reference": "2025 P1B Q7",
+        "skeleton": "draw a tetrahedral dipole resultant after selectively changing two magnitudes → track lone-pair conversion and charged geometry → preserve frozen polarity/attraction comparisons",
+        "skeleton-differs": "Reference BF3/NF3 shape and viscosity comparison replaced by a resultant-direction drawing under unequal magnitudes and a charged coordination model; frozen original comparisons retained.",
+        "motif": "sign/phase + discrete feasibility",
+        "setting": "hypothetical equal dipoles with a directional-vector perturbation and lone-pair donation",
+        "difficultyRationale": "a(i)(1): A geometry-consistent drawing must encode the direction of a nonzero vector from symmetric unequal sets.; a(i)(2): Transfer a nonbonding pair into a bonding region without changing octet and preserve charge.; a(ii): Compare complete vector set and incomplete set; cannot generalise equality of individual magnitudes.; b: Opposed component and total order imply a reverse ordering of other component.",
+        "predictedPctByLeaf": {
+          "a(i)(1)": {
+            "pct": 32,
+            "rationale": "Assuming tetrahedral molecules are always nonpolar or aiming at one A gives the wrong vector."
+          },
+          "a(i)(2)": {
+            "pct": 33,
+            "rationale": "Keeping two lone pairs after coordination or making S neutral violates the constraints."
+          },
+          "a(ii)": {
+            "pct": 34,
+            "rationale": "Equal bond dipoles cancel only with appropriate directions."
+          },
+          "b": {
+            "pct": 34,
+            "rationale": "Focusing on the stronger dispersion component overlooks higher total for R."
+          }
+        },
+        "equations": [],
+        "referenceSkeleton": "BF3/NF3 shapes → polarity → viscosity of alcohols",
+        "leafRatings": {
+          "a(i)(1)": {
+            "marks": 1,
+            "rating": 4.5,
+            "rationale": "A geometry-consistent drawing must encode the direction of a nonzero vector from symmetric unequal sets.",
+            "mechanisms": "sign/phase + competing constraint",
+            "designFloor": 5.0
+          },
+          "a(i)(2)": {
+            "marks": 1,
+            "rating": 4.5,
+            "rationale": "Transfer a nonbonding pair into a bonding region without changing octet and preserve charge.",
+            "mechanisms": "discrete feasibility + competing constraint",
+            "designFloor": 5.0
+          },
+          "a(ii)": {
+            "marks": 2,
+            "rating": 4.5,
+            "rationale": "Compare complete vector set and incomplete set; cannot generalise equality of individual magnitudes.",
+            "mechanisms": "competing constraint + sign/phase",
+            "designFloor": 5.0
+          },
+          "b": {
+            "marks": 2,
+            "rating": 4.5,
+            "rationale": "Opposed component and total order imply a reverse ordering of other component.",
+            "mechanisms": "competing constraint + inverse",
+            "designFloor": 5.0
+          }
+        },
+        "numericWorking": "a(i)(1): Tetrahedral structure with two A and two B; the resultant dipole arrow points from X along the bisector of the two X–A bonds (not towards either A individually), since the four equal baseline bond dipoles cancel. | a(i)(2): S is a +1 trigonal pyramidal species $\\mathrm{[YA_2B]^+}$: central Y has three bonding pairs (two A, one B) and one lone pair. | a(ii): The four equal bond dipoles towards tetrahedral vertices cancel in P; the result is consistent.; R is bent; the two bond dipoles do not point in opposite directions and do not cancel; the prediction is inconsistent. | b: Q has the larger van der Waals contribution (28 > 21), but R has the higher boiling point and thus stronger overall intermolecular attractions in this model.; The permanent dipole contribution in R must therefore exceed that in Q by more than 7 energy units; the claim fails."
+      }
+    },
+    {
+      "questionNumber": 6,
+      "part": "I",
+      "topicCode": "AB",
+      "marks": 7,
+      "totalMarks": 7,
+      "section": "B",
+      "stemZh": "某有色水溶液含戊二酸和一種不與酸或鹼反應的深色染料。圖中顯示戊二酸的分子式。假設在所用條件下，染料不影響酸鹼平衡。戊二酸的相對分子質量 = 132.0。",
+      "stemEn": "A coloured aqueous solution contains glutaric acid and a dark dye that does not react with acid or base. The molecular formula of glutaric acid is shown. Assume the dye does not affect acid-base equilibria under the conditions used. Relative molecular mass of glutaric acid = 132.0.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "在另一個試驗中，取 0.00320 mol 純戊二酸，加入 0.00600 mol NaOH(aq) 時酸仍未完全中和；加入總共 0.00655 mol NaOH(aq) 時已確認有剩餘的強鹼。假設戊二酸的鹽基度為正整數，推定其鹽基度。",
+          "questionTextEn": "In a separate test, 0.00320 mol pure glutaric acid is not completely neutralised by 0.00600 mol NaOH(aq); when a total of 0.00655 mol NaOH(aq) has been supplied, excess strong base is established. Assuming the basicity of glutaric acid is a positive integer, deduce its basicity.",
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 6,
+          "totalMarks": 6,
+          "questionTextZh": "",
+          "questionTextEn": "",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "以酚酞對無色戊二酸樣本作滴定：滴定管盛酸，錐形瓶初始盛已知摩爾數的 NaOH(aq)。加入酸 18.40 cm³ 時，液滴落入處短暫無色，搖動後整體仍呈粉紅色；18.60 cm³ 時搖動後整體維持無色。學生以 18.40 cm³ 計算酸濃度，聲稱因酸用量較少，所得濃度較以 18.60 cm³ 計算的數值低。評估這項濃度比較，並指出較合適的終點讀數。",
+              "questionTextEn": "A colourless glutaric acid sample is titrated with phenolphthalein: acid is in the burette, and a known amount of NaOH(aq) is initially in the conical flask. At 18.40 cm³ acid added, the drop region briefly becomes colourless but the bulk remains pink after swirling; at 18.60 cm³ the bulk remains colourless after swirling. A student calculates the acid concentration using 18.40 cm³, claiming it is lower than the concentration calculated from 18.60 cm³ because less acid was delivered. Evaluate the concentration comparison and identify the more appropriate end-point reading.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 3,
+              "totalMarks": 3,
+              "questionTextZh": "從同一有色樣本製備兩個溶液 P 和 R。P 含 12.0 $\\text{cm}^3$ 原樣本及一個未知摩爾數的氫氧化鈉；R 含 18.0 $\\text{cm}^3$ 原樣本及 P 中所加氫氧化鈉摩爾數的兩倍。各以水調校成 150.0 $\\text{cm}^3$。從兩溶液各取 20.0 $\\text{cm}^3$ 等分，以 0.0800 M $\\mathrm{NaOH(aq)}$ 滴定至完全中和。兩個平均滴定體積為 18.50 和 8.50 $\\text{cm}^3$，但記錄失去 P、R 標籤。假設各次轉移及滴定均準確。判定兩記錄的歸屬，並計算原樣本中戊二酸的濃度（以 $\\text{g dm}^{-3}$ 為單位）。",
+              "questionTextEn": "Two solutions P and R are prepared from the same coloured sample. P contains 12.0 $\\text{cm}^3$ of the original sample and an unknown amount of sodium hydroxide; R contains 18.0 $\\text{cm}^3$ of the original sample and twice the amount of sodium hydroxide added to P. Each is made up with water to 150.0 $\\text{cm}^3$. A 20.0 $\\text{cm}^3$ aliquot from each is titrated with 0.0800 M $\\mathrm{NaOH(aq)}$ to complete neutralisation. The two mean titres are 18.50 and 8.50 $\\text{cm}^3$, but the P and R labels have been lost. Assume accurate transfers and titrations. Assign the records and calculate the concentration of glutaric acid in the original sample in $\\text{g dm}^{-3}$.",
+              "subParts": []
+            },
+            {
+              "label": "iii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "為核對 (b)(ii) 的結果，另把 12.0 $\\text{cm}^3$ 原樣本直接以水調校成 150.0 $\\text{cm}^3$，不預加鹼，稱為 S。分別從 S 及按 (b)(ii) 重新配製的 P 各取 20.0 $\\text{cm}^3$ 等分。現有 0.0800 M $\\mathrm{NaOH(aq)}$ 及 pH 計。深色染料掩蓋指示劑的顏色變化。學生建議比較兩者達到 pH 7 時所加鹼的體積，以核對 P 的預加鹼量。解釋如何選定兩個完全中和的終點，並計算在這些終點預期相差的滴定體積（指出何者較大）。",
+              "questionTextEn": "To check the result in (b)(ii), prepare S by making 12.0 $\\text{cm}^3$ of the original sample directly up to 150.0 $\\text{cm}^3$ with water, without a preliminary base dose. Take a 20.0 $\\text{cm}^3$ aliquot from S and another from freshly prepared P as in (b)(ii). A pH meter and 0.0800 M $\\mathrm{NaOH(aq)}$ are available. The dark dye masks indicator colour changes. A student proposes comparing the volumes of base added to reach pH 7 to check the preliminary dose in P. Explain how to select the two end-points for complete neutralisation and calculate the expected difference between the titres at those end-points, identifying the larger titre.",
+              "subParts": []
+            }
+          ]
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": true,
+      "isCrossTopic": true,
+      "crossTopics": [
+        "ORG"
+      ],
+      "usesHence": true,
+      "hasImage": true,
+      "imageUrl": "",
+      "figureSpecId": "C3-P1BQ6",
+      "imageDescription": "【構圖】Single formula card C5H8O4 with no expanded or skeletal bonds, no indicated acidic H or functional-group count. 【與過往分別】Dyed glutaric acid sample retained; molecular-formula card removes visible carboxyl-count shortcut. 【標籤規範】Chemical symbols only; no ionisable-H labels.",
+      "designId": "CHEM-SET-3-P1BQ6",
+      "_verify": {
+        "reference": "2025 P1B Q5",
+        "skeleton": "integer basicity bracket → reversed indicator persistence and bias → unlabeled coupled neutralisation balance with positivity check → pH-curve dose recovery control",
+        "skeleton-differs": "Reference counts ionisable H from a structure and calculates a directly labelled titre; the new unknown pre-dose and unlabeled pair require solving both equivalent inventories with a positivity rejection, then independently testing the dose by matched pH curves.",
+        "motif": "inverse + discrete feasibility + sign/phase",
+        "setting": "dyed glutaric acid, frozen basicity and reverse endpoint, unlabeled paired preparations and dose check",
+        "difficultyRationale": "a: Two inequalities plus integer basicity, but direct division gives a tight bracket.; b(i): A transient local response selects the wrong endpoint and the reversed titration orientation reverses the concentration bias.; b(ii): Two feasible-label hypotheses must be tested against positive chemical amounts; only one satisfies both coupled neutralisation balances. Unlike a standard aliquot calculation, the unknown pre-dose and missing labels jointly determine feasibility.; b(iii): Endpoint selection and direction of the independent dose check must both be correct; the dose comparison uses the newly recovered unknown rather than repeating the titre formula. The dose calculation itself is short.",
+        "predictedPctByLeaf": {
+          "a": {
+            "pct": 34,
+            "rationale": "A candidate rounds one trial alone or misinterprets excess base, but the integer is recognisable."
+          },
+          "b(i)": {
+            "pct": 34,
+            "rationale": "Applying the usual alkali-in-burette concentration error direction to acid-in-burette gives the opposite answer."
+          },
+          "b(ii)": {
+            "pct": 24,
+            "rationale": "Using the smaller titre for the smaller original sample produces a negative total acid equivalent; many candidates will ignore the unknown pre-dose or assume the labels from sample volume."
+          },
+          "b(iii)": {
+            "pct": 34,
+            "rationale": "Some choose pH 7 or the first steep region; others reverse which aliquot needs more alkali or forget aliquot scaling."
+          }
+        },
+        "equations": [
+          "C5H8O4(aq) + 2OH^-(aq) -> C5H6O4^2-(aq) + 2H2O(l)"
+        ],
+        "referenceSkeleton": "tartaric acid basicity → wine titration → red wine endpoint adaptation",
+        "leafRatings": {
+          "a": {
+            "marks": 1,
+            "rating": 4.5,
+            "rationale": "Two inequalities plus integer basicity, but direct division gives a tight bracket.",
+            "mechanisms": "inverse + discrete feasibility",
+            "designFloor": 5.0
+          },
+          "b(i)": {
+            "marks": 1,
+            "rating": 4.5,
+            "rationale": "A transient local response selects the wrong endpoint and the reversed titration orientation reverses the concentration bias.",
+            "mechanisms": "sign/phase + inverse",
+            "designFloor": 5.0
+          },
+          "b(ii)": {
+            "marks": 3,
+            "rating": 5.0,
+            "rationale": "Two feasible-label hypotheses must be tested against positive chemical amounts; only one satisfies both coupled neutralisation balances. Unlike a standard aliquot calculation, the unknown pre-dose and missing labels jointly determine feasibility.",
+            "mechanisms": "competing constraint + inverse step + discrete feasibility",
+            "designFloor": 5.0
+          },
+          "b(iii)": {
+            "marks": 2,
+            "rating": 4.5,
+            "rationale": "Endpoint selection and direction of the independent dose check must both be correct; the dose comparison uses the newly recovered unknown rather than repeating the titre formula. The dose calculation itself is short.",
+            "mechanisms": "sign/phase + competing constraint + true-but-wrong-scope",
+            "designFloor": 5.0
+          }
+        },
+        "numericWorking": "a: The basicity lies strictly between 0.00600/0.00320 = 1.875 and 0.00655/0.00320 = 2.047; the sole integer is 2. | b(i): 18.60 cm³ is more appropriate because the phenolphthalein change from pink to colourless persists after swirling; with fixed moles of NaOH the calculated acid concentration is inversely proportional to the recorded acid volume, so 18.40 cm³ gives a higher, not lower, concentration. | b(ii): The two further hydroxide amounts for the full preparations are 0.0800 × 0.01850 × 150.0/20.0 = 0.0111 mol and 0.00510 mol. Let x be the total hydroxide required by 12.0 cm³ of original sample and y the initial dose to P: the residual equivalents are x−y and 1.5x−2y.; Eliminate y: x = 4(x−y)−2(1.5x−2y). Assigning 8.50 cm³ to P gives x = −0.00180 mol, impossible. Thus P corresponds to 18.50 cm³ and R to 8.50 cm³; x = 0.0342 mol and y = 0.0231 mol (neutralisation).; Glutaric acid is dibasic; concentration = (0.0342/2) × 132.0/0.0120 = 188 g dm⁻³. | b(iii): Record pH against added base volume for each aliquot and select the midpoint of the final steep rise (the later equivalence region if two are resolved). A weak dibasic acid need not give a neutral solution at complete neutralisation, and the first equivalence region, if resolved, represents partial neutralisation.; S requires the larger titre: its additional hydroxide requirement is the preliminary dose in a 20.0 cm³ aliquot of P, 0.0231 × 20.0/150.0 = 0.00308 mol; the difference is 0.00308/0.0800 × 1000 = 38.5 cm³. Accept consistent follow-through from (b)(ii)."
+      }
+    },
+    {
+      "questionNumber": 7,
+      "part": "I",
+      "topicCode": "RDX",
+      "marks": 7,
+      "totalMarks": 7,
+      "section": "B",
+      "stemZh": "在一個假設的分隔式電解裝置中，兩槽各盛載足量 0.50 M 碘化鉀溶液，電極 X、Y 均為石墨；裝置的接線標記脫落。通電初期，在 X 附近的溶液取樣可使澱粉呈藍黑色，Y 附近收集氣體。量度得 Y 收集了 0.00340 mol 氫氣；X 槽中有 0.00110 mol 碘分子等量被隔板吸附，其餘仍在溶液中。假設所有碘物種均以 I₂ 等量表示、沒有其他電極反應，隔板容許離子遷移但不容許兩槽的碘及氫氧根反應。",
+      "stemEn": "In a hypothetical divided electrolytic apparatus, each compartment contains ample 0.50 M potassium iodide solution and both electrodes X and Y are graphite; the wiring labels have fallen off. Early in electrolysis a sample near X turns starch blue-black, and gas is collected near Y. Measurements show 0.00340 mol hydrogen collected at Y; the partition retains 0.00110 mol iodine equivalents from X, with the remainder in solution. Assume iodine species are expressed as I₂ equivalents, no other electrode reactions occur, and the partition permits ion migration but prevents reaction between iodine and hydroxide in the two compartments.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "暫停電解後，把 X 槽原來的溶液樣本封存，並在兩槽更換為新鮮碘化鉀溶液，再重新接駁電源。封存的 X 樣本仍使澱粉呈藍黑色，但重開後新生成的氫氣在 X 收集到。假設重開後仍只有題幹的兩種電極反應。推定此時 P 的極性，並解釋為什麼封存樣本的澱粉試驗不足以否定此推定。",
+          "questionTextEn": "After pausing electrolysis, archive a sample of the original X solution, replace both solutions with fresh potassium iodide solution, and reconnect the supply. The archived X sample still turns starch blue-black, but newly generated hydrogen is collected at X after restart. Assume the same two electrode reactions occur after restart. Deduce the polarity of P now and explain why the starch test on the archived sample does not refute this deduction.",
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "某學生根據 X 溶液中的碘量計算整個電路的電子摩爾數。寫出 X 的半反應式，計算 X 溶液中碘的摩爾數（以 I₂ 等量表示），並指出忽略隔板會使計算的電子摩爾數高了抑或低了。",
+          "questionTextEn": "A student calculates electron transfer through the whole circuit from iodine in the solution at X. Write the half equation at X, calculate the amount of iodine in solution at X (as I₂ equivalents), and state whether ignoring the partition overestimates or underestimates electron transfer.",
+          "subParts": []
+        },
+        {
+          "label": "c",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "返回題幹所述的首次電解。已知 Y 槽內鉀離子和碘離子的總摩爾數在一段時間內不變（兩種離子均可通過隔板），且 Y 槽溶液保持電中性。寫出 Y 的半反應式，並推定兩種離子的淨遷移方向。",
+          "questionTextEn": "Return to the original electrolysis in the stem. Over a time interval the total amount of potassium ions plus iodide ions in compartment Y remains unchanged (both ions can cross the partition), and the solution remains electrically neutral. Write the half equation at Y and deduce the net migration directions of both ions.",
+          "subParts": []
+        },
+        {
+          "label": "d",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "返回首次電解後的情況，只混合兩槽溶液，不加入隔板所吸附的碘。已知混合時可發生 $\\mathrm{I_2(aq)+2OH^-(aq)\\rightarrow I^-(aq)+IO^-(aq)+H_2O(l)}$。學生聲稱兩極的電荷轉移相等，故混合後不能有過剩的氫氧根離子。評估其說法（假設這是混合時唯一消耗氫氧根的反應）。",
+          "questionTextEn": "After the original electrolysis, mix the two solutions without adding iodine retained by the partition. Mixing can cause $\\mathrm{I_2(aq)+2OH^-(aq)\\rightarrow I^-(aq)+IO^-(aq)+H_2O(l)}$. A student claims that equal charge transfer at the electrodes means no excess hydroxide ions can remain after mixing. Evaluate the claim (assume this is the sole hydroxide-consuming reaction on mixing).",
+          "subParts": []
+        }
+      ],
+      "difficultyGrade": 5.0,
+      "difficultyScore": 5.0,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": true,
+      "isCrossTopic": false,
+      "crossTopics": [],
+      "usesHence": false,
+      "hasImage": true,
+      "imageUrl": "",
+      "figureSpecId": "C3-P1BQ7",
+      "imageDescription": "【構圖】Two compartments, porous separator, graphite X/Y, power supply terminals labelled P/Q not +/−; X connects P, Y connects Q. Gas collection at Y, no gas bubbles/colour. Sample vial at X, no test result shown. 【與過往分別】missing polarity and quantitative iodine retention; no zinc anode 【標籤規範】X,Y,P,Q; 多孔隔板 Porous partition; KI(aq); 石墨 Graphite",
+      "designId": "CHEM-SET-3-P1BQ7",
+      "_verify": {
+        "reference": "2025 P1B Q6",
+        "skeleton": "separate stale and fresh electrode signals → preserve dissolved-iodine measurement → solve simultaneous electroneutrality and salt-count conditions → reject equal-charge inference after phase exclusion",
+        "skeleton-differs": "Reference infers colour at electrode and precipitate; revised chain separates historical from current polarity, constrains two ion paths and distinguishes generation from available reactant.",
+        "motif": "sign/phase + true-but-wrong-scope",
+        "setting": "restarted divided KI cell with retained signal, constant salt-ion inventory and post-mix partition exclusion",
+        "difficultyRationale": "a: Historical and current observations must be separated, but hydrogen is a familiar direct diagnostic.; b: Use remote cathode gas to recover total iodine before distinguishing sampled vs captured product.; c: The salt-number and charge-neutrality constraints together uniquely fix two directions.; d: Equal production does not guarantee equal availability after phase separation.",
+        "predictedPctByLeaf": {
+          "a": {
+            "pct": 38,
+            "rationale": "Some candidates assign polarity from the archived starch result, yet others readily use the newly formed gas."
+          },
+          "b": {
+            "pct": 34,
+            "rationale": "Counting retained iodine as dissolved or treating H₂ electron ratio as 1 gives wrong inventory."
+          },
+          "c": {
+            "pct": 32,
+            "rationale": "Choosing potassium inflow alone balances charge but violates constant total salt-ion amount."
+          },
+          "d": {
+            "pct": 34,
+            "rationale": "Confusing total generated iodine with dissolved iodine predicts no residual alkali."
+          }
+        },
+        "equations": [
+          "2I^-(aq) -> I2(aq) + 2e^-",
+          "2H2O(l) + 2e^- -> H2(g) + 2OH^-(aq)",
+          "I2(aq) + 2OH^-(aq) -> I^-(aq) + IO^-(aq) + H2O(l)"
+        ],
+        "referenceSkeleton": "active zinc anode and graphite cathode → indicator near Y → zinc oxidation → precipitate",
+        "leafRatings": {
+          "a": {
+            "marks": 1,
+            "rating": 4.0,
+            "rationale": "Historical and current observations must be separated, but hydrogen is a familiar direct diagnostic.",
+            "mechanisms": "sign/phase + true-but-wrong-scope",
+            "designFloor": 5.0
+          },
+          "b": {
+            "marks": 3,
+            "rating": 4.5,
+            "rationale": "Use remote cathode gas to recover total iodine before distinguishing sampled vs captured product.",
+            "mechanisms": "inverse + competing constraint + sign/phase",
+            "designFloor": 5.0
+          },
+          "c": {
+            "marks": 2,
+            "rating": 4.5,
+            "rationale": "The salt-number and charge-neutrality constraints together uniquely fix two directions.",
+            "mechanisms": "competing constraint + sign/phase",
+            "designFloor": 5.0
+          },
+          "d": {
+            "marks": 1,
+            "rating": 4.5,
+            "rationale": "Equal production does not guarantee equal availability after phase separation.",
+            "mechanisms": "sign/phase + true-but-wrong-scope",
+            "designFloor": 5.0
+          }
+        },
+        "numericWorking": "a: P is now negative; newly generated hydrogen establishes reduction at X, while the blue-black colour of the archived sample reflects iodine formed before the pause and does not establish X’s reaction after restart. | b: $\\mathrm{2I^-(aq)\\rightarrow I_2(aq)+2e^-}$ (iodide oxidation).; Hydrogen at Y corresponds to 0.00680 mol electrons, hence total iodine is 0.00340 mol; dissolved iodine = 0.00340−0.00110 = 0.00230 mol.; Underestimates; iodine retained on the partition is also produced by oxidation of iodide ions but is omitted from the solution measurement. | c: Reduction of water: $\\mathrm{2H_2O(l)+2e^-\\rightarrow H_2(g)+2OH^-(aq)}$.; Hydroxide ions generated require charge compensation in Y; with constant total potassium plus iodide amount, potassium ions move into Y and iodide ions out of Y in equal amounts. | d: The claim fails: iodine retained by the partition is unavailable to consume its corresponding hydroxide ions; even if total electrode products match stoichiometrically, excess hydroxide can remain after mixing the solutions."
+      }
+    },
+    {
+      "questionNumber": 8,
+      "part": "I",
+      "topicCode": "RDX",
+      "marks": 6,
+      "totalMarks": 6,
+      "section": "B",
+      "stemZh": "圖中為一個假設的化學電池。半電池 A 有金屬 M 浸於含 M²⁺ 的溶液；半電池 B 有石墨電極浸於含兩種離子 J⁺、J³⁺ 的溶液。閉合電路後，A 的電極消耗了 0.00420 mol M，B 的 J⁺ 增加 0.00300 mol。兩槽沒有溶液互流；假設唯一的其他電極反應是 B 中氫離子被還原。供選的鹽橋為 KNO₃(aq) 或 KX(aq)。在此模型中，X⁻ 與 M²⁺ 形成不溶鹽，但與 J 的離子不反應；硝酸根和鉀離子不參與電極或沉澱反應。",
+      "stemEn": "The diagram shows a hypothetical chemical cell. Half-cell A contains metal M in a solution containing M²⁺; half-cell B contains a graphite electrode in a solution containing ions J⁺ and J³⁺. On closing the circuit, the amount of metal M at A decreases by 0.00420 mol and J⁺ at B increases by 0.00300 mol. There is no bulk flow of solution between the compartments; assume the only other electrode reaction is reduction of hydrogen ions at B. Available salt bridges contain KNO₃(aq) or KX(aq). In this model X⁻ forms an insoluble salt with M²⁺ but does not react with J ions; nitrate and potassium ions take part in neither electrode nor precipitation reactions.",
+      "parts": [
+        {
+          "label": "",
+          "marks": 6,
+          "totalMarks": 6,
+          "questionTextZh": "＊某學生認為 B 中的 J³⁺ 足以解釋 A 的金屬損失，且 KX 可代替 KNO₃ 作鹽橋。根據電子及離子收支評價這兩項說法。描述各電極的半反應（包括任何競爭反應），計算氫氣的摩爾數，並解釋電子流向、鹽橋中離子遷移方向及鹽橋選擇。",
+          "questionTextEn": "* A student claims that J³⁺ at B accounts for the metal loss at A, and KX can replace KNO₃ in the salt bridge. Evaluate both claims using electron and ion balances. Describe the electrode half reactions (including any competing reaction), calculate the amount of hydrogen, and explain the directions of electron flow and ion migration and the choice of salt bridge.",
+          "subParts": []
+        }
+      ],
+      "difficultyGrade": 5.0,
+      "difficultyScore": 5.0,
+      "star": true,
+      "communicationMark": true,
+      "isExperiment": true,
+      "isCrossTopic": true,
+      "crossTopics": [
+        "EN"
+      ],
+      "usesHence": false,
+      "hasImage": true,
+      "imageUrl": "",
+      "figureSpecId": "C3-P1BQ8",
+      "imageDescription": "【構圖】Two beakers A (M plate, M²⁺ solution) and B (graphite, J⁺ and J³⁺, H⁺ solution); load and switch on external circuit, removable U-shaped bridge labelled W. Do not show polarity or flow arrows, products or bubbles. 【與過往分別】parallel cathode reduction and precipitation condition 【標籤規範】A,B,W; M; 石墨 Graphite; 負載 Load; 鹽橋 Salt bridge",
+      "designId": "CHEM-SET-3-P1BQ8",
+      "_verify": {
+        "reference": "2025 P1B Q9",
+        "skeleton": "use anodic loss and two-electron ion reduction to recover competing cathodic gas → identify direction of charge carriers → reject bridge through precipitation despite compatible catholyte",
+        "skeleton-differs": "Unlike hydrogen–oxygen fuel cell description, solve a hidden parallel cathodic pathway and test bridge viability against anode chemistry.",
+        "motif": "inverse + competing constraint + sign/phase",
+        "setting": "hypothetical cell with competing reduction and bridge precipitation",
+        "difficultyRationale": "whole: The essay links electron partition to independent chemical compatibility and charge balance, but communication is less demanding.",
+        "predictedPctByLeaf": {
+          "whole": {
+            "pct": 34,
+            "rationale": "Ignoring 2e⁻ per J ion and the residual electron sink makes the bridge and gas reasoning incomplete."
+          }
+        },
+        "equations": [
+          "M(s) -> M2+(aq) + 2e^-",
+          "J3+(aq) + 2e^- -> J+(aq)",
+          "2H+(aq) + 2e^- -> H2(g)"
+        ],
+        "referenceSkeleton": "hydrogen–oxygen fuel cell construction → operation essay",
+        "leafRatings": {
+          "whole": {
+            "marks": 6,
+            "rating": 4.333333333333333,
+            "rationale": "The essay links electron partition to independent chemical compatibility and charge balance, but communication is less demanding.",
+            "mechanisms": "inverse + competing constraint + sign/phase",
+            "designFloor": 5.0,
+            "points": 26.0,
+            "subdividedRatings": {
+              "chemistry1": {
+                "marks": 1,
+                "rating": 4.5,
+                "designFloor": 5.0,
+                "rationale": "Individual chemistry criterion in corresponding MS step; assessed from required local inference."
+              },
+              "chemistry2": {
+                "marks": 1,
+                "rating": 4.5,
+                "designFloor": 5.0,
+                "rationale": "Individual chemistry criterion in corresponding MS step; assessed from required local inference."
+              },
+              "chemistry3": {
+                "marks": 1,
+                "rating": 5.0,
+                "designFloor": 5.0,
+                "rationale": "Individual chemistry criterion in corresponding MS step; assessed from required local inference."
+              },
+              "chemistry4": {
+                "marks": 1,
+                "rating": 4.5,
+                "designFloor": 5.0,
+                "rationale": "Individual chemistry criterion in corresponding MS step; assessed from required local inference."
+              },
+              "chemistry5": {
+                "marks": 1,
+                "rating": 4.5,
+                "designFloor": 5.0,
+                "rationale": "Individual chemistry criterion in corresponding MS step; assessed from required local inference."
+              },
+              "communication": {
+                "marks": 1,
+                "rating": 3.0,
+                "designFloor": 5.0,
+                "rationale": "Coherent communication is not itself a top-difficulty chemistry mechanism."
+              }
+            }
+          }
+        },
+        "numericWorking": "whole: A is the anode: $\\mathrm{M(s)\\rightarrow M^{2+}(aq)+2e^-}$, releasing 0.00840 mol electrons.; B is the cathode: $\\mathrm{J^{3+}(aq)+2e^-\\rightarrow J^+(aq)}$, consuming 0.00600 mol electrons, not accounting for all metal loss.; The remaining 0.00240 mol electrons are consumed by $\\mathrm{2H^+(aq)+2e^-\\rightarrow H_2(g)}$, giving 0.00120 mol hydrogen.; Electrons flow through the load from A to B; positive charge increases in A and decreases in B, so nitrate ions migrate towards A and potassium ions towards B.; Choose KNO₃; X⁻ is compatible with the ions at B but forms a precipitate with M²⁺ on migration towards A, changing its concentration and interfering with the chemical cell.; Coherent prose linking half equations, electron and ion migration, and precipitation; at least three chemistry marks earned.",
+        "starPointRatings": [
+          4.5,
+          4.5,
+          5.0,
+          4.5,
+          4.5,
+          3.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 9,
+      "part": "I",
+      "topicCode": "EN",
+      "marks": 9,
+      "totalMarks": 9,
+      "section": "B",
+      "stemZh": "在假設的量熱模型中，純固體 A 或 B 在同一溫度下與過量試劑 R(aq) 完全反應，每摩爾 A 或 B 分別生成 1 mol 或 2 mol 同一種氣體 G。反應 I 及 II 均使用 A、B 混合物，量熱器的總熱容分別為 0.800 和 1.20 kJ K⁻¹。I 中 A 和 B 的總摩爾數為 0.0600 mol，生成 0.0840 mol G，溫升 3.90 K；II 中總摩爾數同為 0.0600 mol，生成 0.102 mol G，溫升 3.35 K。假設兩個反應均無熱量散失，各反應熱可相加，反應混合物以初始溫度作為焓變的參照。 在 (b) 的假設模型中，A 和 B 每摩爾各消耗相同摩爾數的 R，沒有其他生成物。",
+      "stemEn": "In a hypothetical calorimetric model, pure solid A or B reacts completely with excess reagent R(aq) at the same temperature, yielding respectively 1 or 2 mol of the same gas G per mole of A or B. Runs I and II use mixtures of A and B; the total heat capacities of the calorimeters are respectively 0.800 and 1.20 kJ K⁻¹. In I the total amount of A and B is 0.0600 mol, 0.0840 mol G forms and the temperature rises by 3.90 K; in II the total amount is also 0.0600 mol, 0.102 mol G forms and the temperature rises by 3.35 K. Assume no heat loss, additive reaction heats, and enthalpy changes referenced to the initial temperature. In the hypothetical model in (b), each mole of A or B consumes the same amount of R, with no other products.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 5,
+          "totalMarks": 5,
+          "questionTextZh": "",
+          "questionTextEn": "",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "只在另一個獨立的誤差情境中，假設 II 的氣體讀數 0.102 mol 是收集到的量，另有 0.0200 mol G 未被收集。若 A、B 的起始總摩爾數仍為 0.0600 mol，這說法是否可能？解釋。",
+              "questionTextEn": "In a separate error scenario only, suppose the 0.102 mol gas reading for II is the amount collected and another 0.0200 mol G escaped collection. If the starting total amount of A and B is still 0.0600 mol, is this account possible? Explain.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "只在另一個獨立的誤差情境中，量熱器 II 的實際總熱容較所記錄數值高 0.200 kJ K⁻¹，而 I 的實際反應放出的熱量較以溫升計算所得多 0.700 kJ。若觀察到的溫升不變，這兩項修正能否使 I 的放熱量大於 II？計算兩個修正後的放熱量。",
+              "questionTextEn": "In a separate error scenario only, calorimeter II has an actual total heat capacity 0.200 kJ K⁻¹ greater than recorded, while the actual heat released in I is 0.700 kJ more than calculated from its temperature rise. With the observed temperature rises unchanged, can both corrections make I release more heat than II? Calculate the two corrected heat releases.",
+              "subParts": []
+            },
+            {
+              "label": "iii(1)",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "設 A 和 B 各自與 R(aq) 完全反應的摩爾焓變為 hA 和 hB。建立兩條聯立方程式來表示兩次試驗的焓變。",
+              "questionTextEn": "Let hA and hB be the molar enthalpy changes for complete reaction of A and B with R(aq). Establish two simultaneous equations for the enthalpy changes of the runs.",
+              "subParts": []
+            },
+            {
+              "label": "iii(2)",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "在一個使用 II 的量熱器的新反應中，將 II 的 0.0100 mol B 改以等摩爾的 A 代替，並由外界向量熱器供給 0.400 kJ 熱量。利用 (1) 的方程式，判斷此新反應的溫升可否達到 II 的 3.35 K。假設其餘條件不變。",
+              "questionTextEn": "In a new run using calorimeter II, replace 0.0100 mol of the B in II by an equal amount of A, and supply 0.400 kJ heat externally to the calorimeter. Using the equations in (1), decide whether the new temperature rise can reach 3.35 K as in II. Assume other conditions remain unchanged.",
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 4,
+          "totalMarks": 4,
+          "questionTextZh": "",
+          "questionTextEn": "",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "在另一假設的模型中，A 和 B 可分別經過同一試劑轉化成等量的一種固體產物 P（氣體 G 的摩爾數則按原有比例生成）。另已知 B(s) 可由 A(s) 和 G(g) 以 1:1 摩爾比生成。繪畫焓變循環，連結 A(s)+G(g)、B(s) 及 P 與相應氣體的共同終態，標明 hA、hB 的方向。",
+              "questionTextEn": "In a further hypothetical model, A and B can each be converted with the same reagent to equal amounts of solid product P (the gas G is formed in the original molar ratios). It is also given that B(s) can be formed from A(s) and G(g) in a 1:1 molar ratio. Draw an enthalpy cycle linking A(s)+G(g), B(s), and the common final state of P and the appropriate amount of gas, labelling the directions of hA and hB.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "利用 (b)(i)，計算 A(s)+G(g) → B(s) 的摩爾焓變。若改由液態 G(l) 起始，且 G(l) → G(g) 的摩爾焓變為 +64.0 kJ mol⁻¹（假設值），推定新途徑的焓變符號並計算數值。",
+              "questionTextEn": "Hence calculate the molar enthalpy change for A(s)+G(g) → B(s). If liquid G(l) is used instead and the molar enthalpy change for G(l) → G(g) is +64.0 kJ mol⁻¹ (hypothetical value), deduce the sign of the new route and calculate its value.",
+              "subParts": []
+            }
+          ]
+        }
+      ],
+      "difficultyGrade": 5.0,
+      "difficultyScore": 5.0,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": false,
+      "isCrossTopic": false,
+      "crossTopics": [],
+      "usesHence": true,
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "CHEM-SET-3-P1BQ9",
+      "_verify": {
+        "reference": "2025 P1B Q8",
+        "skeleton": "reject infeasible collection-loss story → compare distinct thermal corrections → retain simultaneous enthalpy equations → assess heat-compensated substitution → preserve common-state cycle",
+        "skeleton-differs": "Reference starts with formation definition and bond inventory; revised leaves test feasibility of loss and compensate heat perturbations while preserving the established calorimetric/Hess model.",
+        "motif": "competing constraint + sign/phase",
+        "setting": "hypothetical calorimeter with gas-loss bound and competing heat corrections; frozen Hess cycle",
+        "difficultyRationale": "a(i): One upper bound rules out a leak scenario; the factor of two is explicitly given in the shared stem.; a(ii): Two different corrections are compared, but both are straightforward once units are read.; a(iii)(1): Combines inverse composition and signed enthalpy balances.; a(iii)(2): Signed enthalpy difference must be transferred into a compensated thermal perturbation.; b(i): A spectator mole must be added to one path to match the common endpoint.; b(ii): Signed cycle subtraction and phase correction; distinguish gas vs liquid reference.",
+        "predictedPctByLeaf": {
+          "a(i)": {
+            "pct": 38,
+            "rationale": "Adding the missing gas without bounding the total is plausible, but the pure-B shortcut is readily found."
+          },
+          "a(ii)": {
+            "pct": 40,
+            "rationale": "Some add 0.200 directly as heat or use temperature ordering; many can apply q=CΔT."
+          },
+          "a(iii)(1)": {
+            "pct": 34,
+            "rationale": "Using gas yield as moles or positive heat released as ΔH reverses equations."
+          },
+          "a(iii)(2)": {
+            "pct": 28,
+            "rationale": "Using the negative hB−hA as a temperature decrease with the wrong sign predicts external heat overcompensates."
+          },
+          "b(i)": {
+            "pct": 34,
+            "rationale": "A one-G endpoint for both paths fails conservation."
+          },
+          "b(ii)": {
+            "pct": 34,
+            "rationale": "Reversing vaporisation or the Hess subtraction gives the wrong magnitude."
+          }
+        },
+        "equations": [],
+        "referenceSkeleton": "H2O2 formation → bond count → hydroquinone Hess cycle",
+        "leafRatings": {
+          "a(i)": {
+            "marks": 1,
+            "rating": 4.0,
+            "rationale": "One upper bound rules out a leak scenario; the factor of two is explicitly given in the shared stem.",
+            "mechanisms": "discrete feasibility + competing constraint",
+            "designFloor": 5.0
+          },
+          "a(ii)": {
+            "marks": 1,
+            "rating": 4.0,
+            "rationale": "Two different corrections are compared, but both are straightforward once units are read.",
+            "mechanisms": "competing constraint + sign/phase",
+            "designFloor": 5.0
+          },
+          "a(iii)(1)": {
+            "marks": 2,
+            "rating": 4.5,
+            "rationale": "Combines inverse composition and signed enthalpy balances.",
+            "mechanisms": "inverse + sign/phase",
+            "designFloor": 5.0
+          },
+          "a(iii)(2)": {
+            "marks": 1,
+            "rating": 5.0,
+            "rationale": "Signed enthalpy difference must be transferred into a compensated thermal perturbation.",
+            "mechanisms": "competing constraint + sign/phase",
+            "designFloor": 5.0
+          },
+          "b(i)": {
+            "marks": 2,
+            "rating": 4.5,
+            "rationale": "A spectator mole must be added to one path to match the common endpoint.",
+            "mechanisms": "competing constraint + sign/phase",
+            "designFloor": 5.0
+          },
+          "b(ii)": {
+            "marks": 2,
+            "rating": 4.5,
+            "rationale": "Signed cycle subtraction and phase correction; distinguish gas vs liquid reference.",
+            "mechanisms": "sign/phase + competing constraint",
+            "designFloor": 5.0
+          }
+        },
+        "numericWorking": "a(i): Not feasible: even with pure B the theoretical gas yield is 2×0.0600 = 0.120 mol; the claimed total yield of 0.122 mol exceeds that bound. | a(ii): No: the heat released in I is 0.800×3.90+0.700=3.82 kJ; in II it is (1.20+0.200)×3.35=4.69 kJ. | a(iii)(1): I: B = 0.0240 mol, A = 0.0360 mol; 0.0360 hA + 0.0240 hB = −3.12 kJ (molar enthalpy).; II: B = 0.0420 mol, A = 0.0180 mol; 0.0180 hA + 0.0420 hB = −4.02 kJ (molar enthalpy). | a(iii)(2): The two equations give hB−hA = −50.0 kJ mol⁻¹; the replacement decreases heat released by 0.500 kJ, exceeding the 0.400 kJ supplied, so the rise is below 3.35 K (about 3.27 K). | b(i): The upper nodes are A(s)+G(g)+R(aq) and B(s)+R(aq), connected by an arrow towards B formation.; The downward arrows are labelled hA and hB respectively and both point to P(s)+2G(g); one mole of G is a spectator on the A path. | b(ii): A(s)+G(g) → B(s): hA−hB = +50.0 kJ mol⁻¹ (enthalpy change).; Starting from G(l) adds the enthalpy of vaporisation +64.0; new ΔH = +114 kJ mol⁻¹, endothermic."
+      }
+    },
+    {
+      "questionNumber": 10,
+      "part": "II",
+      "topicCode": "PAT",
+      "marks": 4,
+      "totalMarks": 4,
+      "section": "B",
+      "stemZh": "在一個假設的周期表模型中，P、Q、R 是同一周期內原子序連續遞增的三個主族元素。三個純氯化物 X、Y、Z 分別含其中一種元素，每個化學式單位有一個該元素的原子。模型中，離子氯化物的金屬離子電荷數等於最外層電子數。資料如下（相對原子質量 Cl = 35.5）：\nX：相對化學式質量 111.0，每摩爾化學式單位含 71.0 g 氯；液態導電。\nY：相對化學式質量 74.5，每摩爾化學式單位含 35.5 g 氯；液態導電。\nZ：相對化學式質量 147.5，每摩爾化學式單位含 106.5 g 氯；液態不導電。\n模型亦含過渡金屬 T 的含氧離子 U = TO₄²⁻ 及 V = TO₄⁻，其中氧的氧化數為 −2。 各氯化物在此模型中為離子化合物或簡單分子物質。",
+      "stemEn": "In a hypothetical periodic-table model, P, Q and R are consecutive main-group elements in increasing atomic-number order in one period. Pure chlorides X, Y and Z each contain one of these elements, with one atom of it per formula unit. In the model, the cation charge number in an ionic chloride equals the outermost-shell electron count. Data (relative atomic mass Cl = 35.5):\nX: relative formula mass 111.0; 71.0 g chlorine per mole of formula units; conducts as a liquid.\nY: relative formula mass 74.5; 35.5 g chlorine per mole of formula units; conducts as a liquid.\nZ: relative formula mass 147.5; 106.5 g chlorine per mole of formula units; does not conduct as a liquid.\nThe model also includes oxygen-containing ions of transition metal T: U = TO₄²⁻ and V = TO₄⁻, with oxygen oxidation number −2. In this model each chloride is either ionic or simple molecular.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "某學生根據氯的質量分率遞增，把 Y、X、Z 配對 P、Q、R，並聲稱 Z 的氯含量最高，故其離子鍵結合的氯離子數亦最多。根據各項資料，判斷配對是否成立，並評估後半說法。",
+          "questionTextEn": "A student matches Y, X and Z to P, Q and R by increasing chlorine mass fraction, and claims that Z has the highest chlorine content and hence the largest number of ionically bonded chloride ions. Using the data, decide whether the matching is valid and evaluate the second claim.",
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "",
+          "questionTextEn": "",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "在一個只含 U 及 V 作含 T 物種的溶液中，每摩爾 T 的含氧離子所帶的總負電荷相當於 1.60 mol 單位負電荷。某學生聲稱大部分 T 具有較高的氧化數。評估其說法，並給出較高氧化數物種的摩爾分率。",
+              "questionTextEn": "In a solution whose T-containing species are U and V alone, the total negative charge on these oxygen-containing ions per mole of T corresponds to 1.60 mol unit negative charges. A student claims most T has the higher oxidation number. Evaluate the claim and give the mole fraction of the higher-oxidation-number species.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "在此模型的另一個試驗中，純 U 溶液加入無色配體後變色，但分析顯示每個 T 中心的氧化數仍為 +6。另一份溶液含 U 及 V，但在所用條件下兩者顏色相同。學生聲稱變色是證明 T 具有多種氧化數的必要且充分證據。利用兩個試驗分別評估其說法。",
+              "questionTextEn": "In another trial in this model a pure U solution changes colour on adding a colourless ligand, but analysis shows each T centre remains at oxidation number +6. Another solution contains U and V, whose colours are identical under the conditions used. A student claims that a colour change is necessary and sufficient evidence for variable oxidation numbers of T. Use the two trials to evaluate the claim separately.",
+              "subParts": []
+            }
+          ]
+        }
+      ],
+      "difficultyGrade": 5.0,
+      "difficultyScore": 5.0,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": false,
+      "isCrossTopic": true,
+      "crossTopics": [
+        "MET"
+      ],
+      "usesHence": false,
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "CHEM-SET-3-P1BQ10",
+      "_verify": {
+        "reference": "2025 P1B Q13",
+        "skeleton": "derive ionic formula multiplicities from mass data → distinguish a correct ordering from a false bonding inference → assign mixed oxidation states → test necessity and sufficiency of colour evidence",
+        "skeleton-differs": "Reference uses oxide pH and chromate/dichromate colour; new model uses liquid charge carriers, weighted ionic charges and two logical counterexamples.",
+        "motif": "true-but-wrong-scope + sign/phase",
+        "setting": "hypothetical chloride phase data with a correct-order/wrong-bonding inference and colour counterexamples",
+        "difficultyRationale": "a: A correct order is justified by a different constraint from the invalid ionic-bond inference.; b(i): Ion charge magnitude varies oppositely to metal oxidation number; mixture weighting selects majority.; b(ii): Two different counterexamples distinguish necessity from sufficiency.",
+        "predictedPctByLeaf": {
+          "a": {
+            "pct": 34,
+            "rationale": "Accepting or rejecting both claims together misses the distinction between stoichiometric count and bonding type."
+          },
+          "b(i)": {
+            "pct": 33,
+            "rationale": "Treating the more negative ion as the higher oxidation number reverses the species assignment."
+          },
+          "b(ii)": {
+            "pct": 34,
+            "rationale": "A colour change is treated as proof of redox, and lack of visible change as proof of unchanged oxidation state."
+          }
+        },
+        "equations": [],
+        "referenceSkeleton": "third-period oxide pH → chromium corrosion → chromate equilibrium",
+        "leafRatings": {
+          "a": {
+            "marks": 2,
+            "rating": 4.5,
+            "rationale": "A correct order is justified by a different constraint from the invalid ionic-bond inference.",
+            "mechanisms": "true-but-wrong-scope + sign/phase",
+            "designFloor": 5.0
+          },
+          "b(i)": {
+            "marks": 1,
+            "rating": 4.5,
+            "rationale": "Ion charge magnitude varies oppositely to metal oxidation number; mixture weighting selects majority.",
+            "mechanisms": "sign/phase + competing constraint",
+            "designFloor": 5.0
+          },
+          "b(ii)": {
+            "marks": 1,
+            "rating": 4.5,
+            "rationale": "Two different counterexamples distinguish necessity from sufficiency.",
+            "mechanisms": "true-but-wrong-scope + competing constraint",
+            "designFloor": 5.0
+          }
+        },
+        "numericWorking": "a: The conducting liquids Y and X are ionic compounds with 35.5/35.5=1 and 71.0/35.5=2 chloride ions per formula unit respectively; outermost-shell counts 1 and 2 establish the proposed Y, X, Z ordering.; Liquid Z does not conduct, consistent with a simple molecular substance; higher chlorine mass fraction does not establish chloride ions, since chlorine can be covalently bonded. | b(i): T has oxidation number +6 in U and +7 in V; if f is the mole fraction of V, 2(1−f)+f=1.60, so f=0.400 and the higher oxidation number is not the majority. | b(ii): Colour change is not sufficient: a change in coordination environment can alter colour without a change in oxidation number; nor is colour change necessary, because U and V can share a colour while T has oxidation numbers +6 and +7."
+      }
+    },
+    {
+      "questionNumber": 11,
+      "part": "II",
+      "topicCode": "RATE",
+      "marks": 4,
+      "totalMarks": 4,
+      "section": "B",
+      "stemZh": "在一個維持於適當高溫、定容的密閉反應容器內，一氧化二氮在催化劑存在下分解：$\\mathrm{2N_2O(g)\\rightarrow 2N_2(g)+O_2(g)}$。起始時，容器內有 0.0400 mol $\\mathrm{N_{2}O}$ 和 0.0200 mol 不參與反應的氮氣。把氣體視為理想氣體，反應完全進行。下圖顯示總壓強隨時間的變化。\n上述為試驗 I。在試驗 II，使用同一溫度、但體積為試驗 I 的 0.800 倍的密閉容器，起始時亦只含一氧化二氮和氮氣，且反應完全。試驗 II 的起始及最終總壓強分別為 120 和 159 kPa。在 40 s 時總壓強為 142 kPa，該瞬間總壓強的上升速率為 0.450 kPa s⁻¹。兩試驗均沒有氣體逸出。",
+      "stemEn": "In a closed reaction vessel maintained at a suitable elevated temperature and constant volume, nitrous oxide decomposes in the presence of a catalyst: $\\mathrm{2N_2O(g)\\rightarrow 2N_2(g)+O_2(g)}$. Initially, the vessel contains 0.0400 mol $\\mathrm{N_{2}O}$ and 0.0200 mol nitrogen that does not participate in the reaction. Treat the gases as ideal and assume complete decomposition. The graph shows total pressure against time.\nThe above is run I. In run II, a closed vessel at the same temperature but with 0.800 times the volume of the vessel in run I initially contains only nitrous oxide and nitrogen, and the reaction goes to completion. The initial and final total pressures in run II are 120 and 159 kPa respectively. At 40 s the total pressure is 142 kPa and its instantaneous rate of increase is 0.450 kPa s⁻¹. No gas escapes in either run.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "計算試驗 II 起始時一氧化二氮與氮氣的摩爾數之比（以最簡整數比表示）。並寫出試驗 II 每上升 1.00 kPa 總壓強所對應的一氧化二氮消耗摩爾數。",
+          "questionTextEn": "Calculate the ratio of the initial amounts of nitrous oxide to nitrogen in run II (in the simplest integer ratio). Also state the amount of nitrous oxide consumed per 1.00 kPa increase in total pressure in run II.",
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "某學生把兩試驗在 40 s 的總壓強與從反應開始起的壓強增幅分別用來比較未反應的一氧化二氮。根據兩試驗的資料，指出在 40 s 時哪個試驗有較大的未反應一氧化二氮摩爾數，及哪個有較高的未反應一氧化二氮濃度。解釋。",
+          "questionTextEn": "A student uses the total pressures at 40 s and the pressure increases since the start to compare the unreacted nitrous oxide in the two runs. From the data, identify which run has the greater amount of unreacted nitrous oxide at 40 s and which has the higher concentration of unreacted nitrous oxide. Explain.",
+          "subParts": []
+        },
+        {
+          "label": "c",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "試驗 II 在 40 s 的總壓強上升速率最少須為多少（以 $\\text{kPa s}^{-1}$ 為單位），才能使該瞬間一氧化二氮的消耗速率（以 $\\text{mol s}^{-1}$ 為單位）不低於試驗 I？根據坐標圖的切線及 (a) 的結果，判定試驗 II 的實際讀數是否符合這要求。",
+          "questionTextEn": "What minimum rate of increase of total pressure in run II at 40 s (in $\\text{kPa s}^{-1}$) would make its instantaneous rate of consumption of nitrous oxide (in $\\text{mol s}^{-1}$) at least that of run I? Use the graph tangent and the result of (a) to decide whether the observed reading in run II meets this requirement.",
+          "subParts": []
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": true,
+      "isCrossTopic": true,
+      "crossTopics": [
+        "MOLE"
+      ],
+      "usesHence": true,
+      "hasImage": true,
+      "imageUrl": "",
+      "figureSpecId": "C3-P1BQ11",
+      "imageDescription": "【構圖】Run I only. Wide graph x 0–160 s, major ticks 20 s, minor ticks 10 s; y 120–165 kPa, major ticks 5 kPa, minor grid 1 kPa. Reaction curve monotonic concave-down, begins (0,120), touches tangent at (40,145), approaches 160 kPa from below. Exact tangent crosses (20,137) and (60,153); dashed segment t=20 to 60. Construct curve with monotone smooth interpolation through (0,120),(20,135),(40,145),(60,151),(80,155),(120,158.5),(160,159.6) and enforce derivative 0.4 at 40. Do not print coordinates except axis ticks or label slope. Plot width at least 15 cm. 【與過往分別】Pressure calibration and tangent consumption, not KO2 CO2 absorption or P1A dry-gas blank. 【標籤規範】時間 Time / s; 總壓強 Total pressure / kPa; 切線 Tangent.",
+      "designId": "CHEM-SET-3-P1BQ11",
+      "_verify": {
+        "reference": "2025 P1B Q10",
+        "skeleton": "calibrate a different-volume vessel from initial/final pressures → oppose remaining amount and concentration rankings using endpoint deficits → test a slope threshold for equal absolute consumption",
+        "skeleton-differs": "Reference KO2 absorption asks mass and compares graph slopes; the revised run comparison requires resolving the unknown initial mixture in a different volume, choosing opposite orderings for amount versus concentration, and imposing an absolute-rate bound rather than simply comparing pressure slopes. No kinetic-model assumption needed.",
+        "motif": "inverse + competing constraint + true-but-wrong-scope",
+        "setting": "two constant-temperature N2O decomposition vessels with distinct volumes, composition and pressure endpoints",
+        "difficultyRationale": "a: The mixture is recovered from pressure endpoints in a different volume; the net pressure increment is not the reacted amount. Straight proportionality remains available once the correct physical basis is chosen.; b: The two true rankings are opposite and require an endpoint deficit, not initial increment or total pressure, followed by separating concentration from extensive amount. No rate law is assumed.; c: Requires a tangent-based rate, recalibration for a smaller vessel and a threshold inequality. The misleading greater measured slope is a genuine competing criterion, although the ratio is concise.",
+        "predictedPctByLeaf": {
+          "a": {
+            "pct": 32,
+            "rationale": "Candidates may treat the final pressure as pure product or carry over the pressure-to-moles calibration from the larger vessel."
+          },
+          "b": {
+            "pct": 27,
+            "rationale": "Using pressure already generated or equating larger amount with greater concentration yields the wrong ranking."
+          },
+          "c": {
+            "pct": 33,
+            "rationale": "A candidate may use a secant or compare the two slopes directly without converting them to absolute chemical consumption rates."
+          }
+        },
+        "equations": [
+          "2N2O(g) -> 2N2(g) + O2(g)"
+        ],
+        "referenceSkeleton": "KO2 absorbs CO2 → mass calculation → compare pressure slopes",
+        "leafRatings": {
+          "a": {
+            "marks": 2,
+            "rating": 4.5,
+            "rationale": "The mixture is recovered from pressure endpoints in a different volume; the net pressure increment is not the reacted amount. Straight proportionality remains available once the correct physical basis is chosen.",
+            "mechanisms": "inverse step + competing constraint + sign/phase",
+            "designFloor": 5.0
+          },
+          "b": {
+            "marks": 1,
+            "rating": 5.0,
+            "rationale": "The two true rankings are opposite and require an endpoint deficit, not initial increment or total pressure, followed by separating concentration from extensive amount. No rate law is assumed.",
+            "mechanisms": "competing constraint + sign/phase + true-but-wrong-scope",
+            "designFloor": 5.0
+          },
+          "c": {
+            "marks": 1,
+            "rating": 4.5,
+            "rationale": "Requires a tangent-based rate, recalibration for a smaller vessel and a threshold inequality. The misleading greater measured slope is a genuine competing criterion, although the ratio is concise.",
+            "mechanisms": "competing constraint + inverse step + true-but-wrong-scope",
+            "designFloor": 5.0
+          }
+        },
+        "numericWorking": "a: At the same temperature the amount per unit pressure in II is 0.800 × 0.0600/120 = 0.000400 mol kPa⁻¹. Initial total amount = 0.0480 mol. The decomposition of two moles of nitrous oxide increases total amount by one mole, so initial nitrous oxide = 2 × 39 × 0.000400 = 0.0312 mol.; Initial nitrogen = 0.0480−0.0312 = 0.0168 mol, so the ratio nitrous oxide : nitrogen = 13:7. The consumption factor is 8.00 × 10⁻⁴ mol per kPa (nitrous oxide). | b: Use the remaining pressure increases to completion, not the current total pressures: I, 160−145 = 15 kPa; II, 159−142 = 17 kPa. At the same temperature, remaining nitrous oxide concentration is proportional to this gap, but amount is proportional to gap × vessel volume. Hence II has higher concentration, whereas I has greater amount (15 versus 0.800×17 = 13.6 on a common scale). | c: The tangent slope in I is (153−137)/(60−20) = 0.400 kPa s⁻¹, giving nitrous oxide consumption 0.400 × 2 × 0.0600/120 = 4.00×10⁻⁴ mol s⁻¹. The minimum slope in II is (4.00×10⁻⁴)/(8.00×10⁻⁴) = 0.500 kPa s⁻¹; the observed 0.450 kPa s⁻¹ is insufficient despite being steeper than I. Accept consistent follow-through from (a)."
+      }
+    },
+    {
+      "questionNumber": 12,
+      "part": "II",
+      "topicCode": "ORG",
+      "marks": 6,
+      "totalMarks": 6,
+      "section": "B",
+      "stemZh": "圖顯示三種純有機化合物 P、Q、R 的結構。某假設樣本含這三種物質中的一種或多種。在指定條件下，酸化重鉻酸鉀(VI) 使每個可氧化的醇官能基完全轉化為酮基；不發生碳-碳鍵斷裂或其他反應。獨立分析得知每 1.00 mol 樣本分子在氧化後平均含 1.00 mol 酮基。另一分析測得每 1.00 mol 未氧化樣本分子含 2.00 mol 羥基。",
+      "stemEn": "The diagram shows the structures of three pure organic compounds P, Q and R. A hypothetical sample contains one or more of these substances. Under specified conditions acidified potassium dichromate(VI) converts each oxidisable alcohol functional group completely to a ketone group; no carbon-carbon bond cleavage or other reaction occurs. Independent analysis shows that after oxidation each 1.00 mol of sample molecules contains on average 1.00 mol ketone groups. Another analysis finds 2.00 mol hydroxyl groups per 1.00 mol of unoxidised sample molecules.",
+      "parts": [
+        {
+          "label": "",
+          "marks": 6,
+          "totalMarks": 6,
+          "questionTextZh": "＊某學生認為這兩項分析證明樣本為純 R。根據 P、Q、R 的官能基和它們在氧化時的結構變化，評價此說法。說明哪些羥基可生成酮基，提出另一個符合兩項分析的樣本組成（以摩爾百分率表示），並解釋第二項分析為何不能辨別這兩種組成。",
+          "questionTextEn": "* A student claims that the two analyses establish that the sample is pure R. Evaluate the claim using the functional groups of P, Q and R and the structural changes on oxidation. Explain which hydroxyl groups can yield ketone groups, propose another sample composition satisfying both analyses (as mole percentages), and explain why the second analysis cannot distinguish the two compositions.",
+          "subParts": []
+        }
+      ],
+      "difficultyGrade": 5.0,
+      "difficultyScore": 5.0,
+      "star": true,
+      "communicationMark": true,
+      "isExperiment": false,
+      "isCrossTopic": true,
+      "crossTopics": [
+        "MW2"
+      ],
+      "usesHence": false,
+      "hasImage": true,
+      "imageUrl": "",
+      "figureSpecId": "C3-P1BQ12",
+      "imageDescription": "【構圖】P=(CH3)2C(OH)–C(OH)(CH3)2; Q=CH3–CH(OH)–CH(OH)–CH2–CH2–CH3; R=(CH3)2C(OH)–CH(OH)–CH2–CH3. Display expanded connectivity with both O–H bonds; do not mark alcohol class or products. 【與過往分別】three diols and average oxidation; not C3H6O2 isomers or acid/alcohol boiling point 【標籤規範】P,Q,R; chemical symbols only",
+      "designId": "CHEM-SET-3-P1BQ12",
+      "_verify": {
+        "reference": "2025 P1B Q14",
+        "skeleton": "map local alcohol classes to oxidation products → derive equal-fraction relation from average → exhibit distinct feasible recipes → reject second measurement as non-independent",
+        "skeleton-differs": "Not boiling point/NaOH selectivity; distinguish underdetermined mixture composition despite two functional-group measurements.",
+        "motif": "competing constraint + discrete feasibility + inverse",
+        "setting": "three diol positional candidates and non-identifiable oxidation averages",
+        "difficultyRationale": "whole: Local alcohol classification feeds a nonunique mixture proof; communication remains less demanding than chemistry.",
+        "predictedPctByLeaf": {
+          "whole": {
+            "pct": 34,
+            "rationale": "Treating an average group count as a molecular identity or treating dependent measurements as independent."
+          }
+        },
+        "equations": [],
+        "referenceSkeleton": "infer two C3H6O2 isomers → boiling point → NaOH reactions",
+        "leafRatings": {
+          "whole": {
+            "marks": 6,
+            "rating": 4.166666666666667,
+            "rationale": "Local alcohol classification feeds a nonunique mixture proof; communication remains less demanding than chemistry.",
+            "mechanisms": "inverse + competing constraint + discrete feasibility",
+            "designFloor": 5.0,
+            "points": 25.0,
+            "subdividedRatings": {
+              "chemistry1": {
+                "marks": 1,
+                "rating": 4.0,
+                "designFloor": 5.0,
+                "rationale": "Individual chemistry criterion in corresponding MS step; assessed from required local inference."
+              },
+              "chemistry2": {
+                "marks": 1,
+                "rating": 4.0,
+                "designFloor": 5.0,
+                "rationale": "Individual chemistry criterion in corresponding MS step; assessed from required local inference."
+              },
+              "chemistry3": {
+                "marks": 1,
+                "rating": 4.5,
+                "designFloor": 5.0,
+                "rationale": "Individual chemistry criterion in corresponding MS step; assessed from required local inference."
+              },
+              "chemistry4": {
+                "marks": 1,
+                "rating": 5.0,
+                "designFloor": 5.0,
+                "rationale": "Individual chemistry criterion in corresponding MS step; assessed from required local inference."
+              },
+              "chemistry5": {
+                "marks": 1,
+                "rating": 4.5,
+                "designFloor": 5.0,
+                "rationale": "Individual chemistry criterion in corresponding MS step; assessed from required local inference."
+              },
+              "communication": {
+                "marks": 1,
+                "rating": 3.0,
+                "designFloor": 5.0,
+                "rationale": "Coherent communication is not itself a top-difficulty chemistry mechanism."
+              }
+            }
+          }
+        },
+        "numericWorking": "whole: Both hydroxyl groups in P are on tertiary carbon atoms with no attached hydrogen, so form no ketone groups under the stated oxidation conditions.; Both hydroxyl groups in Q are secondary alcohol groups and each yields a ketone group on oxidation, giving two per molecule.; R has one tertiary and one secondary alcohol functional group; oxidation gives one ketone group per molecule, so pure R satisfies the first analysis.; Another feasible composition is P 50.0%, Q 50.0%, R 0%; average number of ketone groups = 0.5×0+0.5×2 = 1.; P, Q and R each contain two hydroxyl groups per molecule; the second analysis is independent of composition and the analyses cannot rule out a P/Q mixture.; Coherent prose linking alcohol functional groups, oxidation products and the composition counterexample; at least three chemistry marks earned.",
+        "starPointRatings": [
+          4.0,
+          4.0,
+          4.5,
+          5.0,
+          4.5,
+          3.0
+        ]
+      }
+    },
+    {
+      "questionNumber": 13,
+      "part": "II",
+      "topicCode": "EQ",
+      "marks": 6,
+      "totalMarks": 6,
+      "section": "B",
+      "stemZh": "在一個假設的均相溶液體系中，兩個 X 分子可逆地結合成一個 Y 分子：$\\mathrm{2X(aq)\\rightleftharpoons Y(aq)}$。X 無色，Y 呈紫色；溶劑無色。在溫度 T 下，把 0.0600 mol X 和 0.0100 mol Y 配製成 0.500 dm³ 溶液。達致平衡時，Y 的摩爾數為 0.0200 mol。假設體積在反應期間不變，溶液在所用濃度範圍內可用濃度形式的平衡常數描述。",
+      "stemEn": "In a hypothetical homogeneous solution system, two molecules of X reversibly associate to form one molecule of Y: $\\mathrm{2X(aq)\\rightleftharpoons Y(aq)}$. X is colourless, Y is purple, and the solvent is colourless. At temperature T, 0.0600 mol X and 0.0100 mol Y are made up to a solution of 0.500 dm³. At equilibrium, the amount of Y is 0.0200 mol. Assume constant volume during reaction and that a concentration-based equilibrium constant describes the solution over the concentration range used.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "",
+          "questionTextEn": "",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "在同一溫度及體積下，另一學生以 0.0300 mol X 和 0.0250 mol Y 配製混合物，聲稱可達致題幹相同的平衡組成，且須進行淨正向反應。分別評估這兩項說法，並計算原來的平衡混合物中 X 的濃度。",
+              "questionTextEn": "At the same temperature and volume another student prepares a mixture with 0.0300 mol X and 0.0250 mol Y, claiming that the original equilibrium composition can be attained and that a net forward reaction is required. Evaluate both claims separately and calculate the concentration of X in the original equilibrium mixture.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "利用 (a)(i)，計算溫度 T 的 Kc（附單位）。若在原本平衡混合物中同時加入 0.0100 mol X 和若干 Y 而保持體積為 0.500 dm³，推定須加入多少摩爾 Y 才能使混合物在混合後仍處於平衡。",
+              "questionTextEn": "Hence calculate Kc at T, with its unit. If 0.0100 mol X and some Y are added simultaneously to the original equilibrium mixture while volume remains 0.500 dm³, deduce how many moles of Y must be added for the mixture to remain at equilibrium immediately after mixing.",
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "在時間 t，迅速以同溫溶劑把上述平衡混合物稀釋至 1.00 dm³，其後維持溫度及體積不變。於所提供坐標圖上草繪 Y 的濃度在 t 前後的變化，直至達致新的平衡。",
+          "questionTextEn": "At time t, the equilibrium mixture is rapidly diluted to 1.00 dm³ with solvent at the same temperature; temperature and volume are then held constant. On the supplied graph, sketch the concentration of Y before and after t until a new equilibrium is attained.",
+          "subParts": [],
+          "hasImage": true,
+          "imageUrl": "",
+          "figureSpecId": "C3-P1BQ13",
+          "imageDescription": "【構圖】Blank sketch graph width >=15 cm; x axis time arbitrary units, t marked near one-third; y 0–0.050 M, major ticks 0.010, minor 0.005. No curve or initial level drawn. Enough blank space to draw abrupt step and subsequent approach. 【與過往分別】Blank dilution graph, not Fe(SCN)2+ following solid addition. 【標籤規範】時間 Time; Y 的濃度 Concentration of Y / mol dm⁻³; t."
+        },
+        {
+          "label": "c",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "另一份原本的平衡混合物迅速冷卻至 T′ 並稀釋至原體積兩倍；在反應來得及進行之前，兩種物質濃度均為原來的一半。在 T′ 下獨立測得 Kc = 9.00 dm³ mol⁻¹。某學生認為冷卻使 Y 的生成有利，因此稀釋及冷卻後 Y 會淨生成。根據 Kc 和反應商數評價其說法的兩部分。",
+          "questionTextEn": "A separate portion of the original equilibrium mixture is rapidly cooled to T′ and diluted to twice its original volume; before reaction can occur both concentrations halve. Independently measured Kc at T′ is 9.00 dm³ mol⁻¹. A student argues that cooling favours formation of Y, so Y will be formed overall after dilution and cooling. Evaluate both parts of the claim using Kc and the reaction quotient.",
+          "subParts": []
+        }
+      ],
+      "difficultyGrade": 5.0,
+      "difficultyScore": 5.0,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": false,
+      "isCrossTopic": false,
+      "crossTopics": [],
+      "usesHence": true,
+      "hasImage": true,
+      "imageUrl": "",
+      "figureSpecId": "C3-P1BQ13",
+      "imageDescription": "【構圖】Blank sketch graph width >=15 cm; x axis time arbitrary units, t marked near one-third; y 0–0.050 M, major ticks 0.010, minor 0.005. No curve or initial level drawn. Enough blank space to draw abrupt step and subsequent approach. 【與過往分別】Blank dilution graph, not Fe(SCN)2+ following solid addition. 【標籤規範】時間 Time; Y 的濃度 Concentration of Y / mol dm⁻³; t.",
+      "designId": "CHEM-SET-3-P1BQ13",
+      "_verify": {
+        "reference": "2025 P1B Q11",
+        "skeleton": "test equivalent inventory and direction separately → preserve equilibrium compensation → preserve dilution graph → preserve competing cooling/dilution judgement",
+        "skeleton-differs": "Reference uses Fe(SCN) complex formation and cooling colour; revised a(i) compares two approach directions at identical conserved inventory while frozen downstream leaves remain intact.",
+        "motif": "discrete feasibility + sign/phase",
+        "setting": "hypothetical association with matched conserved inventory but opposite approach direction; frozen graph and compensation",
+        "difficultyRationale": "a(i): Conserved equivalent inventory and direction must be evaluated independently while preserving the frozen numerical input.; a(ii): Inverse equilibrium compensation after changing denominator quadratically.; b: Requires simultaneous dilution discontinuity and reaction quotient direction, then new plateau.; c: Compare K temperature trend and immediate Q against new K; competing perturbations reverse expected shift.",
+        "predictedPctByLeaf": {
+          "a(i)": {
+            "pct": 32,
+            "rationale": "Equating total molecule count instead of X equivalents or assuming equal final composition implies forward progress gives wrong judgement."
+          },
+          "a(ii)": {
+            "pct": 34,
+            "rationale": "Adding product in the same fractional ratio as X is wrong because the exponent is two."
+          },
+          "b": {
+            "pct": 34,
+            "rationale": "Many sketch an instant drop but incorrectly predict recovery or no further change."
+          },
+          "c": {
+            "pct": 34,
+            "rationale": "K increasing on cooling does not guarantee forward net reaction after simultaneous dilution."
+          }
+        },
+        "equations": [
+          "2X(aq) <=> Y(aq) [abstract model]"
+        ],
+        "referenceSkeleton": "FeSCN equilibrium formation/dissociation → added solid concentration graph → cooling colour",
+        "leafRatings": {
+          "a(i)": {
+            "marks": 1,
+            "rating": 4.5,
+            "rationale": "Conserved equivalent inventory and direction must be evaluated independently while preserving the frozen numerical input.",
+            "mechanisms": "discrete feasibility + sign/phase",
+            "designFloor": 5.0
+          },
+          "a(ii)": {
+            "marks": 2,
+            "rating": 4.5,
+            "rationale": "Inverse equilibrium compensation after changing denominator quadratically.",
+            "mechanisms": "inverse + competing constraint",
+            "designFloor": 5.0
+          },
+          "b": {
+            "marks": 1,
+            "rating": 5,
+            "rationale": "Requires simultaneous dilution discontinuity and reaction quotient direction, then new plateau."
+          },
+          "c": {
+            "marks": 2,
+            "rating": 4.5,
+            "rationale": "Compare K temperature trend and immediate Q against new K; competing perturbations reverse expected shift.",
+            "mechanisms": "sign/phase + competing constraint",
+            "designFloor": 5.0
+          }
+        },
+        "numericWorking": "a(i): Both have 0.0800 mol X equivalents, so the same equilibrium composition is attainable. However, the alternative contains more Y than the equilibrium 0.0200 mol and requires a net reverse reaction; original equilibrium [X]=(0.0800−2×0.0200)/0.500=0.0800 M. | a(ii): $K_c=0.0400/(0.0800)^2=6.25\\text{ dm}^3\\text{ mol}^{-1}$ (equilibrium constant).; After mixing [X]=0.100 M, required [Y]=6.25(0.100)^2=0.0625 M; added Y=(0.0625−0.0400)×0.500=0.01125 mol, i.e. 0.0113 mol. | b: Horizontal at 0.0400 M before t; sudden drop to 0.0200 M at t, followed by gradual decrease to a nonzero lower plateau (about 0.0153 M). All three qualitative features required. | c: Kc increases from 6.25 to 9.00, showing that cooling favours the forward reaction (forward exothermic); the first part is correct.; After dilution Q=0.0200/(0.0400)^2=12.5, exceeding Kc=9.00 at T′, so the net reverse reaction consumes Y; the second part is wrong."
+      }
+    },
+    {
+      "questionNumber": 14,
+      "part": "II",
+      "topicCode": "ORG",
+      "marks": 8,
+      "totalMarks": 8,
+      "section": "B",
+      "stemZh": "兩個無環溴代烷 A 和 B 的分子式均為 $\\mathrm{C_5H_{11}Br}$。A 和 B 各自進行消除反應；把各所得烯烴完全氫化，均生成同一烴 H。H 與溴在漫射陽光下進行一溴取代時，理論上可得三種不同的結構異構體（不另計立體異構體）。A 經水溶液中的氫氧根離子取代，所得醇完全氧化後的有機產物可與氫氧化鈉溶液進行中和。B 的消除反應可得兩種不同的烯烴結構異構體，其中一種展現順-反異構。假設上述轉化均不改變碳骨架；消除反應所指的是可由相鄰碳原子失去氫和溴而得的結構異構體，不論其相對產量。下圖顯示目標化合物 E 的結構。",
+      "stemEn": "Two acyclic bromoalkanes A and B both have molecular formula $\\mathrm{C_5H_{11}Br}$. A and B separately undergo elimination; complete hydrogenation of each alkene obtained gives the same hydrocarbon H. Monobromination of H in diffused sunlight can theoretically give three distinct structural isomers (stereoisomers not counted separately). After substitution of A by hydroxide ions in aqueous solution, complete oxidation of the resulting alcohol gives an organic product that undergoes neutralisation with sodium hydroxide solution. Elimination of B can give two distinct alkene structural isomers, one of which exhibits cis-trans isomerism. Assume these conversions preserve the carbon skeleton; the elimination products referred to are the structural isomers obtainable by removal of hydrogen and bromine from adjacent carbon atoms, regardless of relative yields. The structure of target compound E is shown.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "",
+          "questionTextEn": "",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "繪出 A 的結構式，並以 H 的一溴取代異構體數目及 A 的氧化產物性質解釋你的推定。",
+              "questionTextEn": "Draw the structural formula of A and justify your deduction using the number of monobromination isomers of H and the nature of the oxidation product from A.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "繪出 B 的結構式，並寫出由 B 消除所得的兩種烯烴的結構簡式，以支持你的答案。",
+              "questionTextEn": "Draw the structural formula of B and give the condensed structural formulae of both alkene elimination products of B to support your answer.",
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "學生認為 B 若展現對映異構，從 B 消除所得的每一種烯烴亦會展現順-反異構。評估這說法；以 B 及一個合適的消除產物的局部結構支持你的判斷。",
+          "questionTextEn": "A student argues that if B exhibits enantiomerism, every alkene obtained by eliminating from B will exhibit cis-trans isomerism. Evaluate the claim, using the local structures of B and one suitable elimination product to support your judgement.",
+          "subParts": []
+        },
+        {
+          "label": "c",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "現有等摩爾數 A 和 B 的混合物，須以不多於三個反應步驟製備 E（來自 A），並在加入乙醇前分離及收集由 B 所得的酮作第二種產品。可進行物理分離，不計為反應步驟；不准棄去 B 或任何一種主要有機產物。可使用乙醇及其他常用無機試劑。假設裝置以蒸餾分離兩種有機液體時，只有在其沸點相差至少 30 °C 才能收集兩種合格產品。以下為本假設分離模型所用的沸點差：兩種溴代烷 12 °C；兩種醇 19 °C；相應的醛和酮 1 °C；相應的羧酸和酮 83 °C。可在各反應後以常規方法除去無機物及水。提出符合要求的合成路線，寫出每一步的試劑、條件、所有主要有機產物的結構式，以及應進行上述蒸餾分離的階段和理由。",
+          "questionTextEn": "An equimolar mixture of A and B is available. In not more than three reaction steps, prepare E (from A) and also isolate and collect the ketone from B as a second product before adding ethanol. Physical separations do not count as reaction steps; neither B nor any principal organic product may be discarded. Ethanol and other common inorganic reagents are available. Assume a distillation apparatus collects two acceptable organic products only when their boiling points differ by at least 30 °C. The boiling-point differences used in this hypothetical separation model are: the two bromoalkanes, 12 °C; the two alcohols, 19 °C; the corresponding aldehyde and ketone, 1 °C; the corresponding carboxylic acid and ketone, 83 °C. Inorganic materials and water may be removed by routine work-up after each reaction. Propose a synthesis satisfying the requirements, giving reagents, conditions and the structures of all principal organic products at each step, and stating the stage at which the specified distillation separation should occur and why.",
+          "subParts": []
+        },
+        {
+          "label": "d",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "某學生建議把 (c) 的第一步改為以乙醇溶液中的 $\\mathrm{KOH}$ 加熱，然後把所得主要有機產物與水進行酸催化加成，再進行 (c) 的氧化及酯化。判斷這建議能否主要生成 E，並解釋。",
+          "questionTextEn": "A student proposes replacing the first step of (c) with heating with ethanolic $\\mathrm{KOH}$, followed by acid-catalysed addition of water to the principal organic product, and then carrying out the oxidation and esterification in (c). Decide whether this proposal would give E as the principal product, and explain.",
+          "subParts": []
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": false,
+      "isCrossTopic": false,
+      "crossTopics": [],
+      "usesHence": true,
+      "hasImage": true,
+      "imageUrl": "",
+      "figureSpecId": "C3-P1BQ14",
+      "imageDescription": "【構圖】Display target E expanded structure CH3–CH2–CH2–CH2–C(=O)–O–CH2–CH3, no name or starting structures; clearly distinguish carbonyl and single-bonded oxygen. 【與過往分別】Target-only ester figure with inverse bromide constraints rather than hydroxyacid branch map. 【標籤規範】E; chemical symbols only.",
+      "designId": "CHEM-SET-3-P1BQ14",
+      "_verify": {
+        "reference": "2025 P1B Q12",
+        "skeleton": "enumerate alkane substitution equivalence classes → constrain two bromides by oxidation and distinct elimination products → disprove transfer of stereoisomerism → co-product synthesis with timed distillation → frozen elimination/hydration counterexample",
+        "skeleton-differs": "Reference follows branches of a single hydroxyacid and lactone/diol/diene products; this design reconstructs a common skeleton by substitution symmetry and separately constrained reaction products, then requires a coupled three-step route with two retained products and a physical separation window. Frozen d remains valid because hydration gives mainly secondary alcohols rather than pentan-1-ol.",
+        "motif": "discrete feasibility + competing constraint + true-but-wrong-scope",
+        "setting": "C5 bromides inferred by substitution symmetry, dual-product ester/ketone synthesis with hypothetical distillation window",
+        "difficultyRationale": "a(i): Symmetry enumeration distinguishes all three carbon skeletons before the functional-group constraint fixes bromine position. The neutralisation clue is familiar, but not sufficient on its own.; a(ii): Once the common skeleton is recovered, both distinct beta positions and their equivalence under symmetry must be checked; the internal alkene also has distinct substituents. A correct inference from a(i) makes the task shorter.; b: Requires independent stereochemical conditions on two different local structures and a counterexample to transfer of stereoisomerism. The structures are already inferred, limiting the overall difficulty.; c: The synthesis must jointly conserve both substrates, collect a separate ketone before the final reaction, obey the three-step budget and locate the only successful distillation stage. Partial oxidation, premature separation and elimination are competing failures.; d: Tests downstream consequence of a plausible wrong branch, not reagent recall.",
+        "predictedPctByLeaf": {
+          "a(i)": {
+            "pct": 33,
+            "rationale": "Some count five substitution positions in pentane or select a branched primary bromoalkane from the acid observation alone."
+          },
+          "a(ii)": {
+            "pct": 34,
+            "rationale": "A candidate may count left and right elimination from 3-bromopentane as different products or confuse cis-trans forms with structural isomers."
+          },
+          "b": {
+            "pct": 34,
+            "rationale": "Candidates may treat asymmetry at a tetrahedral carbon as implying stereoisomerism at any alkene formed from it."
+          },
+          "c": {
+            "pct": 28,
+            "rationale": "A routine single-substrate route omits the ketone; stopping oxidation at an aldehyde or separating the alcohols violates the stated separation window."
+          },
+          "d": {
+            "pct": 42,
+            "rationale": "Some assume hydration exactly reverses elimination or that secondary alcohols give acids."
+          }
+        },
+        "equations": [
+          "C5H11Br(l) + OH^-(aq) -> C5H12O(l) + Br^-(aq)",
+          "C5H10O2(l) + C2H6O(l) <=> C7H14O2(l) + H2O(l)",
+          "C5H10(l) + H2O(l) -> C5H12O(l)"
+        ],
+        "referenceSkeleton": "hydroxyacid branches → lactone/diacid/diol/diene → hydrogenation",
+        "leafRatings": {
+          "a(i)": {
+            "marks": 1,
+            "rating": 4.5,
+            "rationale": "Symmetry enumeration distinguishes all three carbon skeletons before the functional-group constraint fixes bromine position. The neutralisation clue is familiar, but not sufficient on its own.",
+            "mechanisms": "discrete feasibility + competing constraint + inverse step",
+            "designFloor": 5.0
+          },
+          "a(ii)": {
+            "marks": 1,
+            "rating": 4.5,
+            "rationale": "Once the common skeleton is recovered, both distinct beta positions and their equivalence under symmetry must be checked; the internal alkene also has distinct substituents. A correct inference from a(i) makes the task shorter.",
+            "mechanisms": "discrete feasibility + competing constraint",
+            "designFloor": 5.0
+          },
+          "b": {
+            "marks": 1,
+            "rating": 4.5,
+            "rationale": "Requires independent stereochemical conditions on two different local structures and a counterexample to transfer of stereoisomerism. The structures are already inferred, limiting the overall difficulty.",
+            "mechanisms": "true-but-wrong-scope + discrete feasibility + sign/phase",
+            "designFloor": 5.0
+          },
+          "c": {
+            "marks": 3,
+            "rating": 5.0,
+            "rationale": "The synthesis must jointly conserve both substrates, collect a separate ketone before the final reaction, obey the three-step budget and locate the only successful distillation stage. Partial oxidation, premature separation and elimination are competing failures.",
+            "mechanisms": "competing constraint + discrete feasibility + sign/phase",
+            "designFloor": 5.0
+          },
+          "d": {
+            "marks": 2,
+            "rating": 4.5,
+            "rationale": "Tests downstream consequence of a plausible wrong branch, not reagent recall."
+          }
+        },
+        "numericWorking": "a(i): $\\mathrm{CH_3CH_2CH_2CH_2CH_2Br}$ (1-bromopentane). Of the three C5 alkane skeletons, pentane has three distinct substitution positions (1/5, 2/4, 3), whereas 2-methylbutane has four and 2,2-dimethylpropane one. The carboxylic acid product implies a primary alcohol, hence terminal bromine on the pentane skeleton. | a(ii): $\\mathrm{CH_3CH(Br)CH_2CH_2CH_3}$ (2-bromopentane); elimination gives $\\mathrm{CH_2{=}CHCH_2CH_2CH_3}$ and $\\mathrm{CH_3CH{=}CHCH_2CH_3}$. On the pentane skeleton, 1-bromopentane and 3-bromopentane would each yield one structural alkene only; the latter gives the internal alkene. | b: False. B has a chiral centre attached to H, Br, methyl and propyl groups; but pent-1-ene has two hydrogen atoms on one double-bonded carbon, so it cannot exhibit cis-trans isomerism. | c: Heat the mixture under reflux with aqueous $\\mathrm{NaOH}$ or $\\mathrm{KOH}$ (substitution), giving $\\mathrm{CH_3CH_2CH_2CH_2CH_2OH}$ and $\\mathrm{CH_3CH(OH)CH_2CH_2CH_3}$.; Heat under reflux with excess acidified potassium dichromate(VI): $\\mathrm{CH_3CH_2CH_2CH_2COOH}$ and $\\mathrm{CH_3COCH_2CH_2CH_3}$. Distil after this oxidation: 83 °C exceeds the separation threshold, whereas the earlier pairs (and the aldehyde/ketone pair) fail it. Collect the ketone and retain the acid for the next step.; Heat the separated carboxylic acid with ethanol and concentrated sulphuric acid catalyst (esterification), forming $\\mathrm{CH_3CH_2CH_2CH_2COOCH_2CH_3}$, E; the isolated ketone is retained separately. | d: Elimination gives pent-1-ene; acid-catalysed hydration predominantly gives pentan-2-ol by Markovnikov addition, not pentan-1-ol.; The secondary alcohol oxidises to pentan-2-one, not pentanoic acid, so the proposed sequence does not principally give E by esterification."
+      }
+    }
+  ]
+}

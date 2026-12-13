@@ -1,0 +1,1160 @@
+{
+ "setId": "ENG2-004",
+ "samples": [
+  {
+   "id": "1-H",
+   "q": "1",
+   "band": "high",
+   "scores": {
+    "content": 7,
+    "language": 6,
+    "organisation": 7
+   },
+   "text": "Subject: Re: A few questions before I arrive\n\nDear Mia,\n\nThank you for your message – my whole family is looking forward to meeting you on 9 January!\n\nFirst, please don't worry about taxis. The programme requires host families to meet their students at the airport, so my mum and I will be waiting for you in the Arrivals Hall when your flight lands at 6.40 pm. Look out for a sign with your name on it, and leave your luggage to us!\n\nSecondly, Hong Kong is definitely not summer all year. January is one of our coolest months, and the temperature can drop quite sharply at night, especially when it is windy. Please pack a warm jacket, a couple of jumpers and some comfortable trainers. Most flats here don't have heating, so warm pyjamas would be sensible too. You won't need many clothes for school, because Northgate College will lend you a uniform.\n\nAs for food, being vegetarian is no problem at all. My grandmother cooks plenty of tofu and vegetable dishes, and her tomato and egg stir-fry is the best I know.\n\nOn school days, we will leave home at about 7.30 am. Lessons run from 8.15 am to 3.30 pm, with a lunch break in the canteen. You will sit next to me in class, and my friends are eager to meet you.\n\nFor our free Saturday on 16 January, how about a short hike with a spectacular view of the harbour, followed by a vegetarian dim sum lunch? Let me know what you think!\n\nSee you soon,\nChris",
+   "commentary": {
+    "content": "All three questions are answered accurately and the input is used intelligently: the taxi idea is gently corrected by the airport rule, the weather myth is put right with clear packing advice, and vegetarian meals are made concrete. The school day and Saturday suggestion are specific, and the lunch idea takes her diet into account, showing a strong sense of the reader.",
+    "language": "Sentences are varied and accurate (so…, because…, especially when…, how about…) and the wording is natural and precise (requires, drop quite sharply at night, no problem at all). The tone is warm yet polite. The range is wide but not exceptional, hence 6.",
+    "organisation": "The email opens by responding to Mia, handles each question in its own paragraph, moves smoothly to the school day and the suggestion, and closes warmly. Paragraph focus is clear and the email conventions are complete."
+   },
+   "errors": []
+  },
+  {
+   "id": "1-M",
+   "q": "1",
+   "band": "mid",
+   "scores": {
+    "content": 4,
+    "language": 4,
+    "organisation": 5
+   },
+   "text": "Subject: Reply\n\nDear Mia,\n\nI am Chris Wong. I am very happy that you will come to Hong Kong and live in my home. I will answer your questions in this email.\n\nFirstly, you asked about how to go to my home from the airport. You don't need to take taxi. My father and me will go to the airport to pick you. We will wait you at the arrival hall. But if you want to go by yourself, you can also take a taxi, it is about 300 dollars.\n\nSecondly, about the clothes. Hong Kong is not summer all year, in January it is a little bit cold. So you should bring some warm clothes.\n\nThirdly, you are vegetarian. It is not a problem. My mother will cook some vegetables for you and we also can go to vegetarian restaurant.\n\nAbout the school day, you will go to Northgate College with me from Monday to Friday. The lessons are from 8.15 am to 3.30 pm. The school will lend you a uniform so you don't need to buy.\n\nFinally, on Saturday we can go to Mong Kok to go shopping. There are many shops there.\n\nIf you have any question, please tell me. I hope you enjoy in Hong Kong.\n\nBest regards,\nChris",
+   "commentary": {
+    "content": "All three questions and both extra points are attempted, so the task is just met. However, the writer offers to meet Mia and then says she can take a taxi alone, which contradicts the programme rules; the clothes and food answers are one sentence each; the school day mostly repeats the input; and the Saturday idea has no reason or link to Mia.",
+    "language": "Simple sentences are generally accurate, but there are errors with articles (take taxi), prepositions (wait you, pick you), pronouns (My father and me) and comma splices. Sentence patterns are repetitive (I am…, you will…), though meaning is rarely lost.",
+    "organisation": "Each point has its own paragraph and the email is easy to follow, but the Firstly / Secondly / Thirdly / Finally listing is mechanical and the self-introduction at the start is unnecessary. Overall coherent, so 5."
+   },
+   "errors": [
+    {
+     "quote": "how to go to my home",
+     "type": "word choice",
+     "fix": "how to get to my home"
+    },
+    {
+     "quote": "take taxi",
+     "type": "article",
+     "fix": "take a taxi"
+    },
+    {
+     "quote": "My father and me",
+     "type": "word form",
+     "fix": "My father and I"
+    },
+    {
+     "quote": "pick you.",
+     "type": "collocation",
+     "fix": "pick you up."
+    },
+    {
+     "quote": "wait you",
+     "type": "preposition",
+     "fix": "wait for you"
+    },
+    {
+     "quote": "you can also take a taxi, it is about 300 dollars",
+     "type": "task",
+     "fix": "Delete: the programme requires host families to meet students. (Also a comma splice.)"
+    },
+    {
+     "quote": "Hong Kong is not summer all year, in January",
+     "type": "punctuation",
+     "fix": "Hong Kong is not hot all year. In January"
+    },
+    {
+     "quote": "go to vegetarian restaurant",
+     "type": "article",
+     "fix": "go to a vegetarian restaurant"
+    },
+    {
+     "quote": "you don't need to buy.",
+     "type": "sentence structure",
+     "fix": "you don't need to buy one."
+    },
+    {
+     "quote": "any question",
+     "type": "plural",
+     "fix": "any questions"
+    },
+    {
+     "quote": "enjoy in Hong Kong",
+     "type": "sentence structure",
+     "fix": "enjoy your stay in Hong Kong"
+    },
+    {
+     "quote": "we also can go",
+     "type": "sentence structure",
+     "fix": "we can also go"
+    }
+   ]
+  },
+  {
+   "id": "1-L",
+   "q": "1",
+   "band": "low",
+   "scores": {
+    "content": 3,
+    "language": 2,
+    "organisation": 3
+   },
+   "text": "Hi Mia,\n\nI am Chris. Thank you your message. I very exciting you come to my home.\n\nYou ask how go to my home. You can take a taxi by yourself, it is very easy and not expensive. Taxi driver know my building.\n\nAbout clothes, Hong Kong is hot so you bring T-shirt and short is ok. Sometime in January is cold, maybe bring one jacket.\n\nYou are vegetarian, my family always eat meat and fish. But no problem, you can eat egg and rice everyday.\n\nSaturday 16 January is free day with host family. We can go to the shopping mall and eat fast food together, it is very fun.\n\nI hope you have happy time in Hong Kong. Reply me soon.\n\nChris",
+   "commentary": {
+    "content": "The task is only partly met. Mia is told to take a taxi alone, which contradicts the programme rule; the reply agrees that Hong Kong is hot instead of correcting her; the vegetarian answer is not reassuring; the school day is missing; and the Saturday line copies the input before adding a vague plan.",
+    "language": "Errors are frequent: agreement (Taxi driver know, my family always eat), structure (I very exciting you come, Sometime in January is cold), prepositions (Thank you your message, Reply me) and comma splices. Vocabulary is very limited and partly lifted from the input.",
+    "organisation": "There is an attempt to give each question a paragraph, but the paragraphs are short and fragmented, there is no proper opening, the ending is abrupt, and linking relies on But and so."
+   },
+   "errors": [
+    {
+     "quote": "Thank you your message",
+     "type": "preposition",
+     "fix": "Thank you for your message"
+    },
+    {
+     "quote": "I very exciting you come",
+     "type": "sentence structure",
+     "fix": "I am very excited that you are coming"
+    },
+    {
+     "quote": "You ask how go",
+     "type": "sentence structure",
+     "fix": "You asked how to get"
+    },
+    {
+     "quote": "You can take a taxi by yourself",
+     "type": "task",
+     "fix": "Contradicts the input: students must not travel from the airport alone; 'We will meet you at the airport.'"
+    },
+    {
+     "quote": "by yourself, it is very easy",
+     "type": "punctuation",
+     "fix": "by yourself. It is very easy"
+    },
+    {
+     "quote": "Taxi driver know",
+     "type": "agreement",
+     "fix": "Taxi drivers know"
+    },
+    {
+     "quote": "Hong Kong is hot so you bring",
+     "type": "task",
+     "fix": "January is cool in Hong Kong, so please bring warm clothes"
+    },
+    {
+     "quote": "T-shirt and short is ok",
+     "type": "plural",
+     "fix": "T-shirts and shorts are fine"
+    },
+    {
+     "quote": "Sometime in January is cold",
+     "type": "sentence structure",
+     "fix": "It is sometimes cold in January"
+    },
+    {
+     "quote": "my family always eat",
+     "type": "agreement",
+     "fix": "my family always eats"
+    },
+    {
+     "quote": "everyday",
+     "type": "word choice",
+     "fix": "every day"
+    },
+    {
+     "quote": "is free day with host family",
+     "type": "task",
+     "fix": "Copied from the input; rewrite: 'On Saturday 16 January we will have a free day.'"
+    },
+    {
+     "quote": "fast food together, it is very fun",
+     "type": "punctuation",
+     "fix": "fast food together. It will be fun"
+    },
+    {
+     "quote": "have happy time",
+     "type": "article",
+     "fix": "have a happy time"
+    },
+    {
+     "quote": "Reply me soon",
+     "type": "preposition",
+     "fix": "Reply to me soon"
+    },
+    {
+     "quote": "You are vegetarian, my family",
+     "type": "punctuation",
+     "fix": "You are vegetarian, but my family"
+    },
+    {
+     "quote": "eat egg",
+     "type": "plural",
+     "fix": "eat eggs"
+    }
+   ]
+  },
+  {
+   "id": "2-H",
+   "q": "2",
+   "band": "high",
+   "scores": {
+    "content": 7,
+    "language": 6,
+    "organisation": 6
+   },
+   "text": "Bottled Drinks Have No Place in Our Schools\n\nEvery lunchtime at my school, the queue at the tuck shop looks the same: students buying bottles of lemon tea, sports drinks and juice, finishing them in ten minutes and pushing the empty bottles into a bin that is already overflowing. I believe secondary schools should stop selling bottled drinks altogether, and that doing so would be easier and more valuable than many people assume.\n\nThe most obvious reason is plastic waste. A school of 900 students that sells even one bottle per student each school day produces around 18,000 empty bottles a month. Only a fraction of them ever reach a recycling bin; the rest are discarded with general waste. Schools teach us to reduce, reuse and recycle in assemblies and science lessons, yet the tuck shop quietly contradicts that lesson every single day.\n\nSecond, bottled drinks are a habit more than a necessity. Students rarely buy a bottle because they are desperately thirsty; they buy one because it is there, cold and convenient. Many of these drinks are also surprisingly sugary, and producing and transporting each bottle consumes energy long before anyone takes a sip. Removing them would not prevent anyone from drinking water – it would simply eliminate an easy, unhealthy option.\n\nCritics argue that schools rely on drink sales for income, or that students will just buy bottles from a convenience store on the way to school. Both points contain some truth, but neither is a reason to do nothing. A school's main purpose is not to make profits from its tuck shop, and a ban sends a clear message about what the school values, even if a few students still bring bottles from elsewhere.\n\nSo what are the alternatives? First, schools could install water dispensers with chilled water on every floor, not just one beside the hall, so that refilling a bottle becomes quicker than queuing to buy one. Second, the tuck shop could sell reusable bottles at cost price, perhaps after a student competition to design them, so that carrying one becomes something to be proud of. Third, the shop could still offer freshly made drinks in washable cups that are returned to the counter.\n\nNone of this requires an enormous budget, only a decision. If schools can expect students to bring their own textbooks and stationery every day, they can certainly expect them to bring their own bottles. Ending the sale of bottled drinks would be a small change at the counter, but a significant step towards showing students that caring for the environment is a habit we practise, not just a topic we study.",
+   "commentary": {
+    "content": "The stance is sustained throughout. Both main reasons are grounded in a concrete school scene and a simple estimate (900 students, about 18,000 bottles a month); an objection is anticipated and answered; and the three alternatives are specific and workable. Fully relevant, with a strong sense of the newsletter audience.",
+    "language": "Structures are varied and accurate (conditionals, semicolons, contrasts) and the vocabulary fits the topic without showing off (contradicts that lesson, at cost price, a habit more than a necessity). A few sentences are long rather than tightly controlled, hence 6.",
+    "organisation": "Introduction, two arguments, rebuttal, alternatives and conclusion are clearly staged, with clear topic sentences and an ending that echoes the opening. Links between body paragraphs rely partly on First / Second, so 6 rather than 7."
+   },
+   "errors": []
+  },
+  {
+   "id": "2-M",
+   "q": "2",
+   "band": "mid",
+   "scores": {
+    "content": 4,
+    "language": 4,
+    "organisation": 5
+   },
+   "text": "Should Schools Stop Selling Bottled Drinks?\n\nNowadays, many secondary schools in Hong Kong sell drinks in plastic bottles in their tuck shops or vending machines. In my opinion, I think schools should stop selling bottled drinks. In this essay, I will give some reasons and suggest what they can do instead.\n\nFirstly, plastic bottles are very bad to the environment. Many students buy a bottle drink every day and throw it away after drinking. These bottles will go to the landfill and it takes many years to disappear. If schools stop selling bottled drinks, there will be less rubbish. So it is good for the environment.\n\nSecondly, bottled drinks are not healthy. Many bottled drinks has a lot of sugar, for example lemon tea and soft drinks. If students drink too much sugar, they will become fat and have many diseases. Therefore schools should not sell these unhealthy drinks to students.\n\nMoreover, it can educate students. When schools stop selling bottled drinks, students will know that protecting environment is important. They will learn to bring their own bottle. This is a good education for students.\n\nHowever, some people think that bottled drinks are convenient. Students can buy a drink quickly when they are thirsty, especially after PE lessons. Also the tuck shop can earn money from selling drinks. I agree that bottled drinks have some advantages, but the disadvantages are more.\n\nWhat can schools do instead? First, schools can put more water dispensers in campus, so students can fill their bottles. Second, schools can sell some reusable bottles in the tuck shop. Third, teachers can remind students to bring their own bottle everyday.\n\nIn conclusion, I strongly believe that schools should stop selling bottled drinks because it is bad for the environment, it is not healthy and it can educate students. Everyone should take action to protect our environment. If we all work together, our world will become a better place.",
+   "commentary": {
+    "content": "The stance is clear and there are three reasons and three suggestions, but each point is a bare assertion plus one sentence, with no specific example or school situation. The third reason overlaps with the first, the paragraph conceding that bottled drinks have advantages blurs the one-sided stance without a real rebuttal, and the conclusion is formulaic. The task is just met.",
+    "language": "Simple sentences are generally accurate, but there are errors in agreement (Many bottled drinks has), prepositions (bad to, in campus), articles (protecting environment) and word form (a bottle drink). Vocabulary is repetitive (environment, students) with little beyond common words.",
+    "organisation": "The essay has a complete, clearly paragraphed structure (introduction, three points, opposing view, suggestions, conclusion), but linking is mechanical (Firstly / Secondly / Moreover / However) and the conclusion repeats the introduction before adding a cliché. Mostly effective, so 5."
+   },
+   "errors": [
+    {
+     "quote": "sell drinks in plastic bottles in their tuck shops or vending machines",
+     "type": "task",
+     "fix": "Copied from the prompt; open with your own description of the problem."
+    },
+    {
+     "quote": "In my opinion, I think",
+     "type": "word choice",
+     "fix": "I believe"
+    },
+    {
+     "quote": "bad to the environment",
+     "type": "preposition",
+     "fix": "bad for the environment"
+    },
+    {
+     "quote": "a bottle drink",
+     "type": "word form",
+     "fix": "a bottled drink"
+    },
+    {
+     "quote": "it takes many years to disappear",
+     "type": "cohesion",
+     "fix": "they take many years to break down"
+    },
+    {
+     "quote": "So it is good for the environment.",
+     "type": "cohesion",
+     "fix": "Repeats the previous sentence; delete."
+    },
+    {
+     "quote": "Many bottled drinks has",
+     "type": "agreement",
+     "fix": "Many bottled drinks have"
+    },
+    {
+     "quote": "become fat and have many diseases",
+     "type": "word choice",
+     "fix": "put on weight and face health problems"
+    },
+    {
+     "quote": "Moreover, it can educate students",
+     "type": "cohesion",
+     "fix": "Moreover, a ban can teach students a lesson"
+    },
+    {
+     "quote": "protecting environment",
+     "type": "article",
+     "fix": "protecting the environment"
+    },
+    {
+     "quote": "This is a good education for students.",
+     "type": "word choice",
+     "fix": "This is a valuable lesson for students."
+    },
+    {
+     "quote": "I agree that bottled drinks have some advantages, but the disadvantages are more.",
+     "type": "task",
+     "fix": "Weakens the required stance; rebut instead: 'Convenience is not a good enough reason because…'"
+    },
+    {
+     "quote": "the disadvantages are more",
+     "type": "sentence structure",
+     "fix": "the disadvantages outweigh them"
+    },
+    {
+     "quote": "in campus",
+     "type": "preposition",
+     "fix": "on campus"
+    },
+    {
+     "quote": "bring their own bottle everyday",
+     "type": "word choice",
+     "fix": "bring their own bottles every day"
+    },
+    {
+     "quote": "because it is bad for the environment",
+     "type": "agreement",
+     "fix": "because they are bad for the environment"
+    },
+    {
+     "quote": "If we all work together, our world will become a better place.",
+     "type": "task",
+     "fix": "Formulaic ending; end with a specific call, e.g. a trial ban this term."
+    }
+   ]
+  },
+  {
+   "id": "2-L",
+   "q": "2",
+   "band": "low",
+   "scores": {
+    "content": 3,
+    "language": 2,
+    "organisation": 2
+   },
+   "text": "Bottled Drinks\n\nNowaday, many school in Hong Kong sell bottled drinks. I think school should stop to sell bottled drinks. There are some reasons.\n\nFirst, plastic bottle is not good for environment. Student drink the drink and throw the bottle, it is many rubbish. The rubbish go to the sea, the fish eat it and die. Is very serious problem.\n\nSecond, students spend too much money. One bottle is about ten dollars, if buy everyday is many money. Students have no money to buy other things like lunch. Parents also worry about it.\n\nThird, bottle drinks have many sugar. Drink sugar make students fat and no healthy. When they fat, they cannot do sport well and they feel tired in lesson, so their result become bad.\n\nBut bottled drinks also have good point. It is convenience, when students is thirsty they can buy it fast. Some student like the taste very much. I think bottled drinks is good and bad.\n\nSchool can do something. For example school can put water machine. Students bring own bottle.\n\nIn conclusion, school should stop sell bottled drinks. Because it is bad for environment, waste money and no healthy. We should protect our earth, everybody can do it.",
+   "commentary": {
+    "content": "There is a stance and three reasons, but each is only one or two asserted sentences; the fourth paragraph says bottled drinks are 'good and bad', contradicting the required stance; and the alternatives get two undeveloped sentences. The task is only partly met.",
+    "language": "Errors are frequent: word form (stop to sell, convenience, no healthy), agreement (students is, The rubbish go), articles and plurals, missing subjects (Is very serious problem) and comma splices. Some sentences have to be guessed (if buy everyday is many money), and vocabulary is very limited and partly lifted from the prompt.",
+    "organisation": "There are paragraphs and First / Second / Third, but the ideas are not linked, the opposing view is mixed in without purpose, the suggestions paragraph is two sentences and the conclusion simply repeats. Organisation is loose."
+   },
+   "errors": [
+    {
+     "quote": "Nowaday",
+     "type": "spelling",
+     "fix": "Nowadays"
+    },
+    {
+     "quote": "many school",
+     "type": "plural",
+     "fix": "many schools"
+    },
+    {
+     "quote": "stop to sell",
+     "type": "word form",
+     "fix": "stop selling"
+    },
+    {
+     "quote": "plastic bottle is not good for environment",
+     "type": "article",
+     "fix": "plastic bottles are not good for the environment"
+    },
+    {
+     "quote": "Student drink the drink",
+     "type": "agreement",
+     "fix": "Students finish their drinks"
+    },
+    {
+     "quote": "throw the bottle, it is many rubbish",
+     "type": "sentence structure",
+     "fix": "throw the bottles away. This creates a lot of rubbish."
+    },
+    {
+     "quote": "The rubbish go",
+     "type": "agreement",
+     "fix": "The rubbish goes"
+    },
+    {
+     "quote": "Is very serious problem",
+     "type": "sentence structure",
+     "fix": "It is a very serious problem"
+    },
+    {
+     "quote": "if buy everyday is many money",
+     "type": "sentence structure",
+     "fix": "if students buy one every day, it costs a lot of money"
+    },
+    {
+     "quote": "bottle drinks have many sugar",
+     "type": "word form",
+     "fix": "bottled drinks contain a lot of sugar"
+    },
+    {
+     "quote": "make students fat and no healthy",
+     "type": "word form",
+     "fix": "makes students fat and unhealthy"
+    },
+    {
+     "quote": "When they fat",
+     "type": "sentence structure",
+     "fix": "When they are overweight"
+    },
+    {
+     "quote": "their result become bad",
+     "type": "agreement",
+     "fix": "their results become worse"
+    },
+    {
+     "quote": "have good point",
+     "type": "article",
+     "fix": "have some good points"
+    },
+    {
+     "quote": "It is convenience",
+     "type": "word form",
+     "fix": "They are convenient"
+    },
+    {
+     "quote": "students is thirsty",
+     "type": "agreement",
+     "fix": "students are thirsty"
+    },
+    {
+     "quote": "I think bottled drinks is good and bad.",
+     "type": "task",
+     "fix": "Contradicts the required stance; rebut the convenience point instead."
+    },
+    {
+     "quote": "put water machine",
+     "type": "word choice",
+     "fix": "put in more water dispensers"
+    },
+    {
+     "quote": "Students bring own bottle.",
+     "type": "sentence structure",
+     "fix": "Students can bring their own bottles."
+    },
+    {
+     "quote": "stop sell",
+     "type": "word form",
+     "fix": "stop selling"
+    },
+    {
+     "quote": "Because it is bad for environment, waste money and no healthy.",
+     "type": "sentence structure",
+     "fix": "This is because they harm the environment, waste money and are unhealthy."
+    },
+    {
+     "quote": "We should protect our earth, everybody can do it.",
+     "type": "punctuation",
+     "fix": "We should all protect the Earth. Everybody can help."
+    },
+    {
+     "quote": "Some student like",
+     "type": "plural",
+     "fix": "Some students like"
+    },
+    {
+     "quote": "I think school should stop",
+     "type": "plural",
+     "fix": "I think schools should stop"
+    }
+   ]
+  },
+  {
+   "id": "3-H",
+   "q": "3",
+   "band": "high",
+   "scores": {
+    "content": 6,
+    "language": 6,
+    "organisation": 7
+   },
+   "text": "Good afternoon, Principal, teachers, parents, fellow students and our special guests from the neighbourhood.\n\nHow many times have you walked past the old barber's shop at the corner without looking inside? Before this project, my honest answer was \"every day for five years\". That question is the reason this exhibition exists, and I am delighted to welcome you all to the opening of \"Ten Minutes from the School Gate\".\n\nThe idea started in September, when three classmates and I realised that we could describe a street in Paris more easily than the streets around our own school. So we invited every student to choose one place within a ten-minute walk of the gate and capture it in any way they liked. We received 86 entries: watercolours, black-and-white photographs, collages made from old shop receipts, and even a cardboard model of the minibus stop, complete with tiny passengers.\n\nPutting the show together taught us a great deal, not all of it about art. We had to persuade the school to let us use the hall for a whole week, borrow display boards from two neighbouring schools, and spend several evenings debating where each piece should go. In the end, we arranged the works as if you were taking a walk: you begin at the school gate on your left, pass the wet market and the bakery, and finish at the playground beside the bus terminus.\n\nI would especially like to thank the shopkeepers who allowed our artists to sketch inside their shops, and in some cases sat patiently while they were painted. Mrs Leung from the fruit stall is here today – you will find her portrait near the exit, and I promise it is a very good likeness.\n\nAs you walk around, I have one request. Please don't just glance at each piece and move on. Look for the small details our artists noticed: the hand-painted sign above the noodle shop, the cat that sleeps on the tailor's sewing machine, the tiny plants growing in the cracks of the pavement. Then, next time you walk to the MTR station, see if you can spot them for yourself.\n\nFinally, thank you to Ms Chow, our art teacher, for believing in a slightly ambitious idea, and thank you all for coming. The exhibition is now officially open – please enjoy your walk.",
+   "commentary": {
+    "content": "The exhibition (title, 86 entries, examples of each kind of work) and its preparation (borrowing the hall and boards, arranging the works as a walk) are both specific and relevant, and the thanks and the invitation to look for details show strong audience awareness. The difficulties of preparation are only touched on, so not every idea is fully developed: 6.",
+    "language": "Structures are varied and accurate, with effective spoken devices (an opening question, direct address, a light joke) and specific, vivid vocabulary (likeness, glance, complete with tiny passengers). A few long listing sentences keep it at 6.",
+    "organisation": "Address, hook, origin, preparation, thanks, a request to the audience and the opening declaration form a complete opening-ceremony speech. The walk idea links the beginning and end, and cohesion is natural throughout."
+   },
+   "errors": []
+  },
+  {
+   "id": "3-M",
+   "q": "3",
+   "band": "mid",
+   "scores": {
+    "content": 5,
+    "language": 4,
+    "organisation": 4
+   },
+   "text": "Good morning Principal, teachers, parents and my dear fellow students,\n\nI am Chris Wong, one of the organisers of this exhibition. Welcome to our exhibition \"Our Streets\". Today I want to tell you something about the exhibition and how we put it together.\n\nThis exhibition is about the streets around our school. There are many paintings, photographs and models made by our students. They show the shops, the market, the park and the bus stop near our school. Some works are about old shops and some are about new buildings. All the works are very beautiful and creative. I hope you will like them.\n\nHow did we put it together? It was not easy. First, me and three classmates had a meeting and we decided the topic. Then we asked students to join. Many students was interested and they sent us their works. After that, we needed to find a place to show the works. We asked the principal and he let us to use the school hall. Next, we put the works on the boards. It took us a lot of time, we stayed in school until very late for many days. Finally, everything was ready.\n\nDuring this project, we learnt many things. We learnt how to work in a team and how to solve problem. Sometimes we had different opinions, but we discussed and found a solution. I think it is a very valuable experience for us.\n\nI want to say thank you to our art teacher, Ms Chow. She gave us many useful advices. I also want to thank all the students who joined this exhibition. Without your help, this exhibition cannot be successful.\n\nIn the exhibition, you can see that our neighbourhood has many interesting things. We always walk past these places but we never notice them. I hope after visiting the exhibition, you will love our community more.\n\nLast but not least, I hope you enjoy the exhibition. Thank you for your attention.",
+   "commentary": {
+    "content": "Both parts of the task are covered: the theme and types of work are introduced, the preparation is explained, and there are thanks and a hope for the audience, so the speech is mostly relevant. However, the exhibition is described only in general terms (the shops, the market… very beautiful) with no individual work, the preparation is a list of steps, and the paragraph on lessons learnt is vague. Some ideas are developed, hence 5.",
+    "language": "Simple sentences are mostly accurate, but there are errors in agreement (Many students was), pronouns (me and three classmates), structure (let us to use), plurals (advices, problem) and tense (cannot be successful). Vocabulary is ordinary and repetitive (very, many).",
+    "organisation": "There is a proper address and close and paragraphs are clear, but the preparation is a First / Then / After that / Next / Finally sequence, 'Last but not least' is formulaic, and the lessons-learnt paragraph is weakly linked to what comes before and after."
+   },
+   "errors": [
+    {
+     "quote": "Today I want to tell you something about the exhibition and how we put it together.",
+     "type": "task",
+     "fix": "Echoes the prompt; open with a hook for the audience instead."
+    },
+    {
+     "quote": "very beautiful and creative",
+     "type": "word choice",
+     "fix": "Use a specific description, e.g. 'a cardboard model of the minibus stop'."
+    },
+    {
+     "quote": "me and three classmates",
+     "type": "word form",
+     "fix": "three classmates and I"
+    },
+    {
+     "quote": "decided the topic",
+     "type": "preposition",
+     "fix": "decided on the topic"
+    },
+    {
+     "quote": "Many students was interested",
+     "type": "agreement",
+     "fix": "Many students were interested"
+    },
+    {
+     "quote": "he let us to use",
+     "type": "sentence structure",
+     "fix": "he let us use"
+    },
+    {
+     "quote": "It took us a lot of time, we stayed",
+     "type": "punctuation",
+     "fix": "It took us a lot of time. We stayed"
+    },
+    {
+     "quote": "how to solve problem",
+     "type": "plural",
+     "fix": "how to solve problems"
+    },
+    {
+     "quote": "it is a very valuable experience",
+     "type": "tense",
+     "fix": "it was a very valuable experience"
+    },
+    {
+     "quote": "many useful advices",
+     "type": "plural",
+     "fix": "a lot of useful advice"
+    },
+    {
+     "quote": "cannot be successful",
+     "type": "tense",
+     "fix": "would not have been successful"
+    },
+    {
+     "quote": "Last but not least",
+     "type": "cohesion",
+     "fix": "Finally"
+    }
+   ]
+  },
+  {
+   "id": "3-L",
+   "q": "3",
+   "band": "low",
+   "scores": {
+    "content": 3,
+    "language": 3,
+    "organisation": 2
+   },
+   "text": "Hello everyone,\n\nMy name is Chris Wong. Today is the opening ceremony of the exhibition. I am very happy and nervous.\n\nThis exhibition have many paintings, photographs and models. It is about the streets around our school. You can see the street, the shop and the people. They are very nice. There is also some model, one model is the bus stop, it is make by paper. Please everybody go to see it.\n\nMe and three classmates organise this exhibition. We spend two months to prepare. We ask student to give their art. Some student not want, so we need to ask again and again. Is very tired. Then we put all thing in the hall, the hall is very big and we put it many hours.\n\nI like the photograph of the market very much. Because it have many colour and the fish is very fresh. My friend take this photo. He is very good in photo.\n\nAfter the speech have tea reception in the classroom 3B. Have some cake and drink, everybody can come.\n\nArt is very important for student. It can let us relax and happy. I hope everyone like art.\n\nThank you for come. I hope you enjoy. Bye bye.",
+   "commentary": {
+    "content": "The speech mentions the theme, one photograph, a model and a little about collecting works, but descriptions are empty (They are very nice), the preparation is mostly about students not wanting to take part, and the parts about refreshments and why art matters are only loosely connected to the task. Partly meets the task.",
+    "language": "Some short simple sentences are accurate, but tense errors are frequent (organise, spend, ask for past events), as are agreement errors (This exhibition have, it have) and missing subjects (Is very tired, have tea reception). Vocabulary is simple and errors often affect meaning.",
+    "organisation": "There is an address and a close, but the order jumps (works, preparation, a photo, refreshments, why art matters), sentences within paragraphs are fragmented, linking is limited to so, then and because, and 'Bye bye' does not suit the occasion."
+   },
+   "errors": [
+    {
+     "quote": "This exhibition have",
+     "type": "agreement",
+     "fix": "This exhibition has"
+    },
+    {
+     "quote": "They are very nice.",
+     "type": "word choice",
+     "fix": "Describe instead, e.g. 'They show how busy our streets are.'"
+    },
+    {
+     "quote": "There is also some model, one model is the bus stop",
+     "type": "plural",
+     "fix": "There are also some models. One of them is the bus stop"
+    },
+    {
+     "quote": "it is make by paper",
+     "type": "word form",
+     "fix": "it is made of paper"
+    },
+    {
+     "quote": "Please everybody go to see it.",
+     "type": "sentence structure",
+     "fix": "Everybody, please go and see it."
+    },
+    {
+     "quote": "Me and three classmates organise",
+     "type": "word form",
+     "fix": "Three classmates and I organised"
+    },
+    {
+     "quote": "We spend two months to prepare",
+     "type": "tense",
+     "fix": "We spent two months preparing"
+    },
+    {
+     "quote": "We ask student to give their art",
+     "type": "plural",
+     "fix": "We asked students to send us their artwork"
+    },
+    {
+     "quote": "Some student not want",
+     "type": "sentence structure",
+     "fix": "Some students did not want to"
+    },
+    {
+     "quote": "Is very tired.",
+     "type": "sentence structure",
+     "fix": "It was very tiring."
+    },
+    {
+     "quote": "put all thing in the hall, the hall is very big",
+     "type": "punctuation",
+     "fix": "put everything in the hall. The hall is very big"
+    },
+    {
+     "quote": "we put it many hours",
+     "type": "sentence structure",
+     "fix": "it took us many hours to set it up"
+    },
+    {
+     "quote": "Because it have many colour",
+     "type": "sentence structure",
+     "fix": "because it has many colours"
+    },
+    {
+     "quote": "My friend take this photo",
+     "type": "tense",
+     "fix": "My friend took this photo"
+    },
+    {
+     "quote": "very good in photo",
+     "type": "preposition",
+     "fix": "very good at photography"
+    },
+    {
+     "quote": "After the speech have tea reception in the classroom 3B.",
+     "type": "sentence structure",
+     "fix": "After the speech, there will be a tea reception in Room 3B."
+    },
+    {
+     "quote": "Have some cake and drink, everybody can come.",
+     "type": "punctuation",
+     "fix": "There will be cake and drinks. Everybody is welcome."
+    },
+    {
+     "quote": "Art is very important for student.",
+     "type": "task",
+     "fix": "Off-task general claim; talk about the exhibition itself."
+    },
+    {
+     "quote": "It can let us relax and happy",
+     "type": "sentence structure",
+     "fix": "It can help us relax and feel happy"
+    },
+    {
+     "quote": "I hope everyone like art",
+     "type": "agreement",
+     "fix": "I hope everyone likes art"
+    },
+    {
+     "quote": "Thank you for come",
+     "type": "word form",
+     "fix": "Thank you for coming"
+    },
+    {
+     "quote": "Bye bye.",
+     "type": "register",
+     "fix": "The exhibition is now open. Please enjoy it."
+    },
+    {
+     "quote": "I hope you enjoy.",
+     "type": "sentence structure",
+     "fix": "I hope you enjoy it."
+    }
+   ]
+  },
+  {
+   "id": "4-H",
+   "q": "4",
+   "band": "high",
+   "scores": {
+    "content": 7,
+    "language": 7,
+    "organisation": 6
+   },
+   "text": "Grandpa's Turnip Cake: A Recipe Measured in Handfuls\n\nEvery Lunar New Year, a tray of turnip cake appears on my grandparents' table, golden at the edges and generously studded with dried shrimp and Chinese sausage. For sixteen years I devoured it without a single thought about where it came from. This year, I finally asked Grandpa to teach me, and I discovered that the recipe had never been written down – it existed entirely in his hands.\n\nWe started early on a Saturday in his cramped kitchen in Tai Po. My first task was peeling and grating two enormous white radishes, which took almost forty minutes and left my arms aching. Grandpa, meanwhile, soaked the dried shrimp and diced the sausage into pieces so even that they looked machine-cut. When I asked how much rice flour to use, he simply scooped some into a bowl and said, \"This much.\" When I asked how long to steam it, he said, \"Until it's ready.\" I began to understand why nobody else in the family had learnt to make it.\n\nThe trickiest part was mixing the flour into the hot radish. Stir too little and the mixture turns lumpy; stir too much and it becomes gluey. Grandpa stood beside me, adjusting the angle of my wrist and telling me to slow down. While we stirred, he told me that his own mother had made the same dish in a village in Guangdong over a wood fire, and that he had learnt it by watching her, not by asking questions. I realised I was part of a tradition much older than a single recipe.\n\nAfter about an hour of steaming, we let the cake cool and cut it into thick slices to pan-fry. My first batch was soft in the middle, and several slices collapsed in the pan. Grandpa laughed and admitted that his first attempt had been even worse. The second batch came out crisp and firm, and when Grandma tasted it, she declared it \"almost as good as his\" – which I have decided to treat as the highest praise possible.\n\nThe most useful thing I brought home was not the cake, but a notebook. All morning I had written down every \"handful\" and \"this much\", secretly weighing the ingredients when Grandpa was not looking. Our family now has a written recipe for the first time.\n\nIf you have a grandparent who cooks, ask them to teach you one dish before you leave school. You will learn far more than the method. You may also find that a kitchen is one of the easiest places to have a long conversation with someone you thought you already knew.",
+   "commentary": {
+    "content": "The experience is highly specific: the setting, the division of tasks, Grandpa's replies, the failed first batch and the successful second. The meaning grows naturally from these details (an unwritten recipe, a family tradition, the notebook), and the ending speaks directly to magazine readers. Fully relevant and creative.",
+    "language": "Narrative tenses are accurate and structures are varied (the parallel 'Stir too little…; stir too much…', relative clauses), with specific, vivid vocabulary (grating, lumpy, gluey, machine-cut) and correctly punctuated dialogue. The voice is warm and personal throughout.",
+    "organisation": "An engaging title, then introduction, process, turning point, meaning and a reader-directed close, each paragraph with a clear focus. The two middle paragraphs both move the process forward at a similar pace, so 6."
+   },
+   "errors": []
+  },
+  {
+   "id": "4-M",
+   "q": "4",
+   "band": "mid",
+   "scores": {
+    "content": 4,
+    "language": 5,
+    "organisation": 4
+   },
+   "text": "Cooking with My Grandmother\n\nLast summer holiday, I cooked a family dish with my grandmother. The dish is steamed egg with minced pork. It is a very simple dish but it is very delicious. My grandmother cooks it for our family since I was a child.\n\nOn that day, I went to my grandmother's home in the morning. First, we went to the wet market to buy the pork. My grandmother chose the pork very carefully. Then we went back home and started to cook.\n\nFirst, we beat four eggs in a bowl and added some water. Then my grandmother taught me to put some salt and soy sauce into the minced pork and mix them well. After that, we put the pork at the bottom of a plate and poured the egg on it. My grandmother said the secret is to cover the plate, so the water will not drop into the egg. Finally, we steamed it for about fifteen minutes. The steamed egg was very smooth and it smelled very good.\n\nDuring the cooking, I made some mistakes. For example, I put too much water in the egg, so my grandmother needed to help me to add one more egg. She was very patient and she didn't angry with me. She told me that cooking need patience and practice.\n\nFrom this experience, I learnt many things. Firstly, I learnt how to cook a simple dish. In the future I can cook it for my family. Secondly, I learnt that cooking is not easy. Our parents and grandparents cook for us everyday, we should appreciate them. Thirdly, I learnt that spending time with grandparents is very important. Nowadays, many teenagers spend most of their time on their mobile phones and they seldom talk to their grandparents.\n\nIn conclusion, this was an unforgettable experience. I hope I can cook with my grandmother again. I also encourage all students to cook with your grandparents, because family is the most important thing in our life.",
+   "commentary": {
+    "content": "The article covers what was cooked, how and what it meant, so it is relevant, but the steps read like a recipe, the grandmother has almost no personality or dialogue, the mistake is mentioned in one sentence, and the meaning is three general points (cooking is not easy, family is important) plus a generalisation about teenagers and phones. Just meets the task; ideas under-developed.",
+    "language": "Most sentences are accurate, with some range (so…, that-clauses, reported speech). There are errors in tense (cooks it… since), word form (didn't angry), agreement (cooking need) and a comma splice, but meaning is always clear. Vocabulary is ordinary (very delicious, very good).",
+    "organisation": "There is a title and a clear time sequence, but First / Then / After that / Finally is followed by Firstly / Secondly / Thirdly, so linking is mechanical; the conclusion is formulaic and does not really address the magazine's readers."
+   },
+   "errors": [
+    {
+     "quote": "Last summer holiday, I cooked a family dish with my grandmother.",
+     "type": "task",
+     "fix": "Copied from the prompt; open with a specific moment instead, e.g. 'The first time Grandma let me hold the steamer, I nearly dropped it.'"
+    },
+    {
+     "quote": "My grandmother cooks it for our family since I was a child",
+     "type": "tense",
+     "fix": "My grandmother has cooked it for our family since I was a child"
+    },
+    {
+     "quote": "the water will not drop into the egg",
+     "type": "word choice",
+     "fix": "water will not drip into the egg"
+    },
+    {
+     "quote": "so my grandmother needed to help me to add one more egg",
+     "type": "sentence structure",
+     "fix": "so my grandmother helped me add one more egg"
+    },
+    {
+     "quote": "she didn't angry with me",
+     "type": "word form",
+     "fix": "she wasn't angry with me"
+    },
+    {
+     "quote": "cooking need patience",
+     "type": "agreement",
+     "fix": "cooking needs patience"
+    },
+    {
+     "quote": "Firstly, I learnt how to cook a simple dish.",
+     "type": "cohesion",
+     "fix": "Mechanical listing; write one connected paragraph of reflection."
+    },
+    {
+     "quote": "cook for us everyday, we should appreciate them",
+     "type": "punctuation",
+     "fix": "cook for us every day, so we should appreciate them"
+    },
+    {
+     "quote": "Nowadays, many teenagers spend most of their time on their mobile phones",
+     "type": "task",
+     "fix": "Off-topic generalisation; return to your own experience with your grandmother."
+    },
+    {
+     "quote": "this was an unforgettable experience",
+     "type": "word choice",
+     "fix": "Replace the cliché with something specific, e.g. 'I still think of her laugh whenever I steam eggs.'"
+    },
+    {
+     "quote": "I also encourage all students to cook with your grandparents",
+     "type": "cohesion",
+     "fix": "I also encourage all students to cook with their grandparents"
+    },
+    {
+     "quote": "family is the most important thing in our life",
+     "type": "task",
+     "fix": "Formulaic ending; state a specific meaning instead."
+    }
+   ]
+  },
+  {
+   "id": "4-L",
+   "q": "4",
+   "band": "low",
+   "scores": {
+    "content": 2,
+    "language": 3,
+    "organisation": 3
+   },
+   "text": "My Grandmother Dish\n\nMy grandmother is 75 years old. She live in Sham Shui Po with my grandfather. She is very kind and she very good at cooking. Every Sunday we go to her home to eat dinner and she cook many dishes.\n\nHer best dish is sweet and sour pork. Everybody in my family like it very much. Last month I go to her home and I want learn how to cook it. She say ok.\n\nWe cut the pork, then put the flour, then fry it. The oil is very hot and I very scare. I let my grandmother to fry. Then we cook the sauce with tomato sauce and sugar and pineapple. My grandmother tell me the sauce must not too sweet. It smell very nice.\n\nHong Kong have many famous food, for example dim sum, egg tart and milk tea. Many tourist come to Hong Kong to eat this food. I think Hong Kong food is the best in the world. My grandmother dish is also very delicious, more delicious than restaurant.\n\nI think cooking is very interesting. I will cook with my grandmother again next time. I love my grandmother very much.\n\nThank you for reading.",
+   "commentary": {
+    "content": "Cooking together takes up only one paragraph, and even there the grandmother does the frying while the writer watches. A whole paragraph about famous Hong Kong food is irrelevant, and the meaning is limited to 'cooking is very interesting' and 'I love my grandmother'. A very limited, intermittently relevant response.",
+    "language": "Short simple sentences can mostly be understood, but there are many errors in tense (Last month I go, She say), agreement (She live, It smell, Hong Kong have) and structure (she very good at, I very scare, must not too sweet). Vocabulary is simple and repetitive.",
+    "organisation": "There is a title and paragraphing, and most paragraphs have one focus, but the fourth paragraph interrupts the narrative, linking relies on then and and, and 'Thank you for reading' does not suit an article."
+   },
+   "errors": [
+    {
+     "quote": "My Grandmother Dish",
+     "type": "word form",
+     "fix": "My Grandmother's Dish"
+    },
+    {
+     "quote": "She live",
+     "type": "agreement",
+     "fix": "She lives"
+    },
+    {
+     "quote": "she very good at cooking",
+     "type": "sentence structure",
+     "fix": "she is very good at cooking"
+    },
+    {
+     "quote": "she cook many dishes",
+     "type": "agreement",
+     "fix": "she cooks many dishes"
+    },
+    {
+     "quote": "Everybody in my family like it",
+     "type": "agreement",
+     "fix": "Everybody in my family likes it"
+    },
+    {
+     "quote": "Last month I go to her home",
+     "type": "tense",
+     "fix": "Last month I went to her home"
+    },
+    {
+     "quote": "I want learn",
+     "type": "word form",
+     "fix": "I wanted to learn"
+    },
+    {
+     "quote": "She say ok.",
+     "type": "tense",
+     "fix": "She agreed."
+    },
+    {
+     "quote": "I very scare",
+     "type": "sentence structure",
+     "fix": "I was very scared"
+    },
+    {
+     "quote": "I let my grandmother to fry",
+     "type": "sentence structure",
+     "fix": "I let my grandmother fry it"
+    },
+    {
+     "quote": "My grandmother tell me the sauce must not too sweet",
+     "type": "sentence structure",
+     "fix": "My grandmother told me the sauce must not be too sweet"
+    },
+    {
+     "quote": "It smell very nice",
+     "type": "agreement",
+     "fix": "It smelled very nice"
+    },
+    {
+     "quote": "Hong Kong have many famous food",
+     "type": "agreement",
+     "fix": "Hong Kong has many famous dishes"
+    },
+    {
+     "quote": "Many tourist come",
+     "type": "plural",
+     "fix": "Many tourists come"
+    },
+    {
+     "quote": "I think Hong Kong food is the best in the world.",
+     "type": "task",
+     "fix": "Off-topic paragraph; write about cooking with your grandmother."
+    },
+    {
+     "quote": "more delicious than restaurant",
+     "type": "word choice",
+     "fix": "more delicious than restaurant food"
+    },
+    {
+     "quote": "Thank you for reading.",
+     "type": "register",
+     "fix": "Delete; end with a sentence of reflection."
+    },
+    {
+     "quote": "Then we cook the sauce",
+     "type": "tense",
+     "fix": "Then we cooked the sauce"
+    },
+    {
+     "quote": "The oil is very hot",
+     "type": "tense",
+     "fix": "The oil was very hot"
+    },
+    {
+     "quote": "My grandmother dish is",
+     "type": "word form",
+     "fix": "My grandmother's dish is"
+    }
+   ]
+  },
+  {
+   "id": "5-H",
+   "q": "5",
+   "band": "high",
+   "scores": {
+    "content": 7,
+    "language": 6,
+    "organisation": 7
+   },
+   "text": "At 7.42 pm, every light in the flat went out.\n\nFor a moment, nobody said anything. Then my little sister, Bella, wailed from her bedroom, \"My game didn't save!\" and the evening as we knew it was over.\n\nIt was a Thursday, which in our home meant the same routine as every other weekday. Dad ate dinner with one eye on the news, Mum answered work emails at the kitchen counter, Bella played on her tablet and I watched videos in my room with my headphones on. We shared a flat, but most nights we hardly shared a conversation.\n\nDad found a torch in the shoe cabinet, and Mum discovered a box of birthday candles in a drawer. By their tiny flames, we could see that the whole block opposite was dark too. With the air conditioner silent, the flat soon grew stuffy, so we opened every window and sat together on the living-room floor, the only place where the breeze reached.\n\n\"Well,\" said Dad, \"I suppose we'd better entertain ourselves.\" He disappeared into the storeroom and came back with a dusty pack of cards held together with a rubber band. He taught us a game he used to play with his brothers on the stairs of their old building, a game with such complicated rules that I suspect he invented half of them as he went along. Bella won three rounds in a row and accused him of cheating when she lost the fourth.\n\nLater, Mum told us about the typhoon nights of her childhood, when her family of six squeezed into one room and her grandmother told ghost stories by candlelight. Bella demanded one too. Mum's story was not particularly terrifying, but when a door slammed in the wind, all four of us screamed and then laughed until our stomachs hurt.\n\nMy phone battery was at 12%. I realised I had not checked it for over an hour.\n\nAt 9.26 pm, the lights flickered and came back on. The fridge hummed, the router blinked and the television woke up in the middle of a sentence. We all squinted at one another in the sudden brightness. Then Bella got up, walked to the switch and turned the main light off again.\n\n\"Just one more round,\" she said.\n\nNobody argued. Dad shuffled the cards, Mum moved the candles to the middle of the floor, and I put my phone face down on the sofa.\n\nThe following week, Bella stuck a handwritten notice on the fridge: THURSDAY UNPLUGGED NIGHT – 8 PM. NO SCREENS. CARDS PROVIDED. We have kept the tradition every week since, and Dad still has not explained the rules properly.",
+   "commentary": {
+    "content": "The given opening is used, and the contrast between the usual screen-filled routine and the evening of cards and stories is clear. Characters are distinct (Dad half-inventing the rules, Bella accusing him of cheating), the climax comes when the power returns and Bella switches the light off again, and the ending links neatly to the theme 'Unplugged'.",
+    "language": "Past-tense narration is accurate, dialogue is correctly punctuated and the verbs are vivid (wailed, flickered, hummed, squinted). Sentence length is varied for effect. A few sentences are fairly plain, hence 6.",
+    "organisation": "Opening, routine, change, climax and ending are clearly staged; single-line paragraphs (My phone battery was at 12%.) control the pace; and the ending echoes the opening."
+   },
+   "errors": []
+  },
+  {
+   "id": "5-M",
+   "q": "5",
+   "band": "mid",
+   "scores": {
+    "content": 4,
+    "language": 4,
+    "organisation": 5
+   },
+   "text": "At 7.42 pm, every light in the flat went out. My family and I were very surprised. At that time, my father was watching TV, my mother was cooking dinner and my brother and I were playing computer games in our room.\n\nMy father said, \"What happen? Is it a power cut?\" He looked out of the window and he saw that the other flats were also dark. So he knew it was a power cut in the whole building.\n\nMy mother found some candles and a torch. We sat in the living room together. It was very hot because there was no air conditioner. My brother was very angry because he cannot finish his game. I was also very bored because I cannot use my computer and my phone had little battery.\n\nThen my mother said, \"Let's eat dinner first.\" The dinner was already cooked so we ate dinner with candles. It was the first time we ate dinner with candles. During dinner, we talked about many things, for example school, work and our holiday plan. My father told us some funny stories when he was young. We all laughed very happily.\n\nAfter dinner, we played some games. We played cards and we played a game called \"guess the word\". My brother won many times and he was very happy. My mother also joined the game. I found that playing with my family is very interesting. We didn't feel bored anymore.\n\nAt about 10 pm, the electricity came back. The lights was on again. My brother wanted to continue his computer game, but my father said we should go to bed because it was very late.\n\nThis evening was very special for me. Before the power cut, we always used our phones and computers and we seldom talked to each other. But on that evening, we spent a happy time together. I learnt that family is very important and we should spend more time with our family. From that day on, we have a family game night every Saturday.",
+   "commentary": {
+    "content": "The given opening is used and there is a before/after contrast, so the story is relevant, but events are listed one after another (dinner, talking, games) with no detail of what was said or done; the characters are flat; when the power returns everyone simply goes to bed, so there is no climax; and the ending states the moral directly, with the game night added in one line. Just meets the task.",
+    "language": "Simple sentences are generally accurate and there is some range (past continuous, reported speech), but there are tense errors (cannot finish, cannot use, is very interesting), an agreement error (The lights was), a dialogue error (What happen?) and awkward collocations (spent a happy time, ate dinner with candles). Wording is repetitive (very, dinner, candles).",
+    "organisation": "Chronological paragraphs are clear, one stage per paragraph, and the story is easy to follow. However, the pacing is even with no build-up, and the final paragraph shifts from narrative to lecture. Mostly effective, so 5."
+   },
+   "errors": [
+    {
+     "quote": "What happen?",
+     "type": "tense",
+     "fix": "What happened?"
+    },
+    {
+     "quote": "my phone had little battery",
+     "type": "collocation",
+     "fix": "my phone battery was low"
+    },
+    {
+     "quote": "there was no air conditioner",
+     "type": "word choice",
+     "fix": "the air conditioning was off"
+    },
+    {
+     "quote": "he cannot finish his game",
+     "type": "tense",
+     "fix": "he could not finish his game"
+    },
+    {
+     "quote": "I cannot use my computer",
+     "type": "tense",
+     "fix": "I could not use my computer"
+    },
+    {
+     "quote": "we ate dinner with candles. It was the first time we ate dinner with candles",
+     "type": "cohesion",
+     "fix": "we ate by candlelight – something we had never done before"
+    },
+    {
+     "quote": "our holiday plan",
+     "type": "plural",
+     "fix": "our holiday plans"
+    },
+    {
+     "quote": "My father told us some funny stories when he was young",
+     "type": "sentence structure",
+     "fix": "My father told us some funny stories about when he was young"
+    },
+    {
+     "quote": "We played cards and we played a game",
+     "type": "cohesion",
+     "fix": "We played cards and a game"
+    },
+    {
+     "quote": "playing with my family is very interesting",
+     "type": "tense",
+     "fix": "playing with my family was a lot of fun"
+    },
+    {
+     "quote": "The lights was on again",
+     "type": "agreement",
+     "fix": "The lights were on again"
+    },
+    {
+     "quote": "we spent a happy time together",
+     "type": "collocation",
+     "fix": "we had a great time together"
+    },
+    {
+     "quote": "I learnt that family is very important and we should spend more time with our family.",
+     "type": "task",
+     "fix": "States the moral directly; show the change through action or dialogue."
+    },
+    {
+     "quote": "My family and I were very surprised.",
+     "type": "word choice",
+     "fix": "Use description instead, e.g. 'For a second, nobody moved.'"
+    }
+   ]
+  },
+  {
+   "id": "5-L",
+   "q": "5",
+   "band": "low",
+   "scores": {
+    "content": 3,
+    "language": 2,
+    "organisation": 3
+   },
+   "text": "At 7.42 pm, every light in the flat went out. I very scared. I am watching TV with my sister, suddenly is all dark.\n\nMy mother shout, \"No electric!\" My father go to find the torch but he cannot find. He hit the table and very pain. We all laugh.\n\nThen we sit in the sofa. No TV, no computer, no air-con. Very hot and boring. My sister want to play phone but her phone no battery. She cry.\n\nMy mother take out the candle. We eat the dinner with the candle, is very romantic. My father say when he is small, his home always no electric, so he used to it. He tell us he play with his brother in the street every night. My mother laugh and say it is like the old day.\n\nAfter eat, we play the card game. I win my father two time. My sister sleep on the sofa. It is very funny night.\n\nAt 10 pm, the light come back. Everybody go back to their room and use the phone again.\n\nI think power cut is good, because family can stay together and talk. But also not good because very hot and cannot do homework. I hope it will not happen again.",
+   "commentary": {
+    "content": "The given opening is used and there is a simple plot at home (looking for the torch, dinner by candlelight, cards), but events are fragmented and undeveloped; once the power returns everyone goes back to their phones, so the change is barely shown; and the ending turns into an opinion that power cuts are good and bad. Partly meets the task.",
+    "language": "Tense errors are extremely frequent (present tense throughout for past events), and many sentences lack a verb or subject (I very scared, Very hot and boring, is very romantic) or use the wrong word form (No electric, very pain, After eat). Some meaning has to be guessed (his home always no electric, so he used to it). Vocabulary is very limited.",
+    "organisation": "Paragraphs follow the order of events, so a beginning, middle and end can be seen, but sentences are short and fragmented, linking is limited to then, so and but, and the opinion at the end is disconnected from the story."
+   },
+   "errors": [
+    {
+     "quote": "I very scared",
+     "type": "sentence structure",
+     "fix": "I was very scared"
+    },
+    {
+     "quote": "I am watching TV",
+     "type": "tense",
+     "fix": "I was watching TV"
+    },
+    {
+     "quote": "suddenly is all dark",
+     "type": "sentence structure",
+     "fix": "when suddenly everything went dark"
+    },
+    {
+     "quote": "My mother shout",
+     "type": "tense",
+     "fix": "My mother shouted"
+    },
+    {
+     "quote": "No electric!",
+     "type": "word form",
+     "fix": "No electricity!"
+    },
+    {
+     "quote": "My father go to find the torch but he cannot find",
+     "type": "tense",
+     "fix": "My father went to look for the torch but could not find it"
+    },
+    {
+     "quote": "very pain",
+     "type": "word form",
+     "fix": "it was very painful"
+    },
+    {
+     "quote": "We all laugh",
+     "type": "tense",
+     "fix": "We all laughed"
+    },
+    {
+     "quote": "sit in the sofa",
+     "type": "preposition",
+     "fix": "sat on the sofa"
+    },
+    {
+     "quote": "Very hot and boring.",
+     "type": "sentence structure",
+     "fix": "It was very hot and boring."
+    },
+    {
+     "quote": "My sister want to play phone",
+     "type": "agreement",
+     "fix": "My sister wanted to play on her phone"
+    },
+    {
+     "quote": "her phone no battery",
+     "type": "sentence structure",
+     "fix": "her phone's battery was dead"
+    },
+    {
+     "quote": "She cry",
+     "type": "tense",
+     "fix": "She cried"
+    },
+    {
+     "quote": "We eat the dinner with the candle, is very romantic",
+     "type": "sentence structure",
+     "fix": "We ate dinner by candlelight. It felt special"
+    },
+    {
+     "quote": "when he is small",
+     "type": "tense",
+     "fix": "when he was small"
+    },
+    {
+     "quote": "his home always no electric, so he used to it",
+     "type": "sentence structure",
+     "fix": "his home often had no electricity, so he was used to it"
+    },
+    {
+     "quote": "He tell us he play",
+     "type": "tense",
+     "fix": "He told us he played"
+    },
+    {
+     "quote": "My mother laugh and say it is like the old day",
+     "type": "tense",
+     "fix": "My mother laughed and said it was like the old days"
+    },
+    {
+     "quote": "After eat",
+     "type": "word form",
+     "fix": "After eating"
+    },
+    {
+     "quote": "I win my father two time",
+     "type": "plural",
+     "fix": "I beat my father twice"
+    },
+    {
+     "quote": "My sister sleep",
+     "type": "tense",
+     "fix": "My sister fell asleep"
+    },
+    {
+     "quote": "It is very funny night",
+     "type": "article",
+     "fix": "It was a very fun night"
+    },
+    {
+     "quote": "the light come back",
+     "type": "agreement",
+     "fix": "the lights came back"
+    },
+    {
+     "quote": "Everybody go back",
+     "type": "tense",
+     "fix": "Everybody went back"
+    },
+    {
+     "quote": "I think power cut is good, because family can stay together and talk.",
+     "type": "task",
+     "fix": "The ending becomes an opinion; close with an event in the story instead."
+    },
+    {
+     "quote": "My mother take out the candle",
+     "type": "tense",
+     "fix": "My mother took out the candles"
+    },
+    {
+     "quote": "My father say",
+     "type": "tense",
+     "fix": "My father said"
+    }
+   ]
+  }
+ ]
+}

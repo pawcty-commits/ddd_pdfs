@@ -1,0 +1,632 @@
+[
+  {
+    "questionNumber": 1,
+    "section": "",
+    "category": "基本經濟概念/Basic economic concepts",
+    "questionText": "某香港樓宇的業主可將天台租予設備營運商甲、乙或丙，三者互相排斥，原租金出價依次遞減。甲要求業主停止另一樓層的收費服務；乙要求停止該服務的部分業務；丙不限制該服務。停止全部服務的淨收入損失高於甲、乙的原租金差額，但低於甲、丙的原租金差額。甲、丙的原租金差額又低於停止全部及部分服務的淨收入損失之和。其後甲、乙同額減租，丙則加租，加幅等於停止部分服務的淨收入損失。假設其他條款及服務的淨收入不變。選擇乙的機會成本會____；若乙其後退出，新條款下使淨收入極大化的是____。\nA Hong Kong building owner can lease a rooftop to one of three equipment operators, A, B or C. Their original rental bids are in descending order. A requires a paid service on another floor to cease; B requires part of that service to cease; C imposes no such restriction. The net receipts lost by discontinuing the whole service exceed the original bid difference between A and B but are less than that between A and C. The original bid difference between A and C is also less than the sum of the net receipts lost by discontinuing the whole service and by discontinuing part of it. A and B then reduce their bids by the same amount, while C raises its bid by the net receipts lost by discontinuing part of the service. Other terms and service receipts are unchanged. The opportunity cost of choosing B ____; if B subsequently withdraws, the net-receipt-maximising choice under the new terms is ____.",
+    "imageUrl": "q1.png",
+    "options": {
+      "A": "下降……甲\nfalls ...... A",
+      "B": "上升……甲\nrises ...... A",
+      "C": "上升……丙\nrises ...... C",
+      "D": "下降……丙\nfalls ...... C"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 2,
+    "section": "",
+    "category": "基本經濟概念/Basic economic concepts",
+    "questionText": "一名室內攀石設施會員可在某時段攀石、接受文件校對工作或在家休息，三者互斥。會費已付且不可退還，所有選項的直接利益及成本均可用貨幣衡量。若不計放棄其他用途，原本校對的淨利益高於休息。其後校對報酬下調而校對的直接成本不變，但休息的淨利益上升至原本校對淨利益與新校對淨利益之間。攀石的直接淨利益下降，跌幅大於校對淨利益的跌幅。下列哪項正確？\nA member of an indoor climbing facility can climb, accept proofreading work or rest at home during a particular period. These uses are mutually exclusive. The membership fee is paid and non-refundable. Direct benefits and costs are measurable in money. Before allowing for forgone alternatives, proofreading initially yields greater net benefit than resting. Its pay then falls with its direct costs unchanged, while the net benefit of resting rises to between the old and new net benefits of proofreading. The direct net benefit of climbing falls by more than the fall in the net benefit of proofreading. Which is correct?",
+    "imageUrl": "q2.png",
+    "options": {
+      "A": "攀石的機會成本下降，扣除機會成本後的淨得益下降。\nThe opportunity cost of climbing falls, and its net gain after opportunity cost falls.",
+      "B": "攀石的機會成本下降，扣除機會成本後的淨得益上升。\nThe opportunity cost of climbing falls, and its net gain after opportunity cost rises.",
+      "C": "攀石的機會成本上升，扣除機會成本後的淨得益下降。\nThe opportunity cost of climbing rises, and its net gain after opportunity cost falls.",
+      "D": "攀石的機會成本上升，扣除機會成本後的淨得益上升。\nThe opportunity cost of climbing rises, and its net gain after opportunity cost rises."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 3,
+    "section": "",
+    "category": "效率、公平和政府的角色/Efficiency, equity and the role of government",
+    "questionText": "香港某河道附近有甲、乙兩個用戶，各自已可租用私人水質監測服務，且各自的淨利益為正。兩份私人服務的租金分別為 Rₐ、Rᵦ，均反映實際資源成本。現可裝設一套共用預警系統，成本為 K，提供與兩份私人服務完全相同的保護；兩者可同時使用，不能排除其中一方，且使用共用系統後可取消原私人服務而不損失保護。另有一種較廉宜的系統，成本為 J，只保護甲，乙須保留原私人服務。假設 J<Rₐ<K，Rᵦ<K，兩系統不能同時裝設。哪項額外條件足以確立：共用系統有可讓雙方均得益的成本分攤方式，且其總社會盈餘較較廉宜系統高？\nTwo users, A and B, near a Hong Kong river can each rent a private water-quality monitoring service yielding positive net benefit. Their rents are Rₐ and Rᵦ, reflecting actual resource costs. A shared alert system costing K provides exactly the same protection as the two private services. Both can use it simultaneously without exclusion, and each can cancel the private service without losing protection. A cheaper system costing J protects A alone, leaving B to retain the private service. Assume J<Rₐ<K, Rᵦ<K, and the two systems cannot coexist. Which additional condition establishes that the shared system admits a cost allocation benefiting both users and yields greater total social surplus than the cheaper system?",
+    "imageUrl": "q3.png",
+    "options": {
+      "A": "K−J>Rᵦ",
+      "B": "K−J<Rᵦ",
+      "C": "K−Rₐ<Rᵦ",
+      "D": "K−J<Rₐ"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 4,
+    "section": "",
+    "category": "基本經濟概念/Basic economic concepts",
+    "questionText": "某地質樣本可用作研究、教學模型或儀器校準，每項用途均耗盡樣本。以下淨利益均指扣除直接成本後、尚未扣除機會成本的利益。原本研究是唯一淨利益最高的用途，校準的淨利益高於教學模型。後來只有研究的直接成本上升；研究仍是唯一最優用途。再後來，校準技術改善，研究的淨利益不變。此時選擇教學模型的機會成本不變，而選擇研究的機會成本上升。下列哪些陳述正確？\n(1) 技術改善後，校準的淨利益可能等於研究的淨利益。\n(2) 技術改善使選擇校準的機會成本上升。\n(3) 若改善後兩者淨利益相等，選擇研究相對校準的額外淨得益為零。\nA geological sample can be used for research, teaching models or instrument calibration, each exhausting the sample. Net benefits here exclude direct costs but not opportunity cost. Research initially uniquely maximises net benefit, and calibration yields more than teaching models. Later, only the direct cost of research rises, and research remains the unique best use. Subsequently calibration technology improves while research net benefit is unchanged. At this stage the opportunity cost of choosing teaching models is unchanged, but that of research rises. Which statements are correct?\n(1) After the improvement, calibration net benefit may equal research net benefit.\n(2) The improvement raises the opportunity cost of choosing calibration.\n(3) If their net benefits are equal after the improvement, research has zero additional net gain over calibration.",
+    "imageUrl": "q4.png",
+    "options": {
+      "A": "只有（1）、（2）\n(1) and (2) only",
+      "B": "只有（2）、（3）\n(2) and (3) only",
+      "C": "只有（1）、（3）\n(1) and (3) only",
+      "D": "只有（2）\n(2) only"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 5,
+    "section": "",
+    "category": "廠商與生產/Firms and production",
+    "questionText": "某假設經濟的測繪公司有 F 股有投票權普通股，全由創辦人持有，另有 E 股無投票權股份由其他人士持有（E 為正數）。所有股份每股享相同剩餘利潤分派權。公司須以相同每股發行價發行恰好 N 股新股予一名投資者，N 為正偶數，可分為有投票權或無投票權股份。投資者要求取得全部股份過半數的剩餘利潤分派權，並要求其認購的新股份至少一半有投票權。創辦人要求保留過半數投票權。每股有投票權股份只有一票；現有股份不作更改。哪個條件可確立存在符合各方要求的發行方式？\nA surveying company in a hypothetical economy has F voting ordinary shares held entirely by its founders and E non-voting shares held by other persons (E is positive). Every share carries equal residual profit distribution rights. To raise the required funds, the company must issue exactly N new shares at the same issue price to one investor. N is a positive even integer; new shares may carry votes or not. The investor requires more than half of residual profit distribution rights across the entire share issue, and at least half of the new shares must carry votes. The founders require a voting majority. Each voting share carries one vote; existing shares remain unchanged. Which condition establishes that an issue satisfying the requirements is possible?",
+    "imageUrl": "q5.png",
+    "options": {
+      "A": "F+E<N<2F",
+      "B": "F+E<N≤2F",
+      "C": "F<N<2F+E",
+      "D": "F+E≤N<2F"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 6,
+    "section": "",
+    "category": "廠商與生產/Firms and production",
+    "questionText": "某香港廠商發行普通股及定息債券。甲、乙分別以不同的購入價買入一股及一張債券。甲收取股息後出售股票；乙收取利息後出售債券。甲的股息金額低於乙的利息金額，但股息佔購入價的比例較高。兩人均以低於購入價的價格出售其資產。假設甲的總名義回報率為正，乙的總名義回報率高於甲；兩人面對相同正通脹率，沒有其他成本。下列哪些陳述是正確的？\n(1) 甲的購入價高於乙的購入價。\n(2) 兩項資本損失率之差大於兩項收入回報率之差。\n(3) 若甲的實質總回報率為負而乙的為正，假如甲改以購入價出售股票，甲的實質總回報率會變為正數。\nA Hong Kong firm issues ordinary shares and fixed-coupon bonds. A and B buy one share and one bond respectively at different purchase prices. A sells the share after receiving a dividend; B sells the bond after receiving a coupon. A’s dividend is smaller than B’s coupon, but the dividend as a proportion of the purchase price is higher. Both investors sell their assets below their respective purchase prices. A’s total nominal return rate is positive and B’s exceeds A’s. Both face the same positive inflation rate, with no other costs. Which statements are correct?\n(1) A’s purchase price exceeds B’s purchase price.\n(2) The difference in capital loss rates exceeds the difference in income yield rates.\n(3) If A’s total real return rate is negative and B’s positive, A’s total real return rate would become positive if A instead sold the share at its purchase price.",
+    "imageUrl": "q6.png",
+    "options": {
+      "A": "只有（1）、（2）\n(1) and (2) only",
+      "B": "只有（2）、（3）\n(2) and (3) only",
+      "C": "只有（1）、（3）\n(1) and (3) only",
+      "D": "只有（1）\n(1) only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 7,
+    "section": "",
+    "category": "廠商與生產/Firms and production",
+    "questionText": "某香港文件消毒服務商以兩條獨立生產線處理文件。甲線每小時的合格產量高於乙線。調整後，甲線每小時的合格產量不變，部分甲線工時改派乙線；乙線每小時的合格產量提升至略低於甲線。總工時不變。下列哪項資料足以判斷整間廠商的每工時平均合格產量是否上升？\nA Hong Kong document decontamination firm uses two independent lines. Line A initially produces more accepted documents per labour-hour than line B. After reorganisation, line A’s output per labour-hour is unchanged, some A labour-hours are reassigned to B, and B’s output per labour-hour rises to just below A’s. Total labour-hours are unchanged. Which information is sufficient to determine whether the firm’s average accepted output per labour-hour rises?",
+    "imageUrl": "q7.png",
+    "options": {
+      "A": "乙線原有及新工時，連同兩期兩線各期的僱用人數。\nB’s old and new labour-hours, together with both lines’ numbers of employees in both periods.",
+      "B": "甲線原有及新僱用人數，連同乙線的新平均產量。\nA’s old and new headcounts, together with B’s new average output.",
+      "C": "乙線原有及新工時，連同兩期兩線每工時合格產量。\nB’s old and new labour-hours, together with both lines’ output per labour-hour in both periods.",
+      "D": "甲線及乙線原有工時，連同乙線的新平均產量。\nA’s and B’s original labour-hours, together with B’s new average output."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 8,
+    "section": "",
+    "category": "廠商與生產/Firms and production",
+    "questionText": "某受價廠商製造防潮密封膜，只可選擇表中產量或停產。表列每日總成本。若廠商選擇生產 37 卷，並賺取正經濟利潤，下列哪個市價範圍可使 37 卷成為唯一利潤極大化的產量？\n\n| 產量（卷） | 0 | 19 | 37 | 58 |\n|---|---:|---:|---:|---:|\n| 總成本（$） | 133 | 589 | 1,219 | 2,059 |\nA price-taking firm produces moisture-resistant sealing film. It can choose an output in the table or shut down. The table gives daily total cost. If the firm produces 37 rolls and earns positive economic profit, which market price range makes 37 rolls its unique profit-maximising output?\n\n| Output (rolls) | 0 | 19 | 37 | 58 |\n|---|---:|---:|---:|---:|\n| Total cost ($) | 133 | 589 | 1,219 | 2,059 |",
+    "imageUrl": "q8.png",
+    "options": {
+      "A": "$24 < P < $40",
+      "B": "$33 < P < $40",
+      "C": "$35 ≤ P ≤ $40",
+      "D": "$35 < P < $40"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 9,
+    "section": "",
+    "category": "廠商與生產/Firms and production",
+    "questionText": "某香港海底電纜檢測廠商擬增加相同數目的檢測工作，並考慮收購定位資料供應商或另一檢測廠商。每項新增工作均需一份定位資料。定位供應商現已用盡容量，若把定位資料供合併廠商內部使用，便須放棄外部銷售；外部售價與檢測廠商原本向外購買定位資料的價格相同。若收購後另增定位容量，每份新增容量的完整經濟成本低於該價格。收購另一檢測廠商則可使用其剩餘檢測容量，節省的每項新增檢測成本高於零。假設收購支出及其他因素在兩方案中相同。以各收購方案下尚未增加檢測量的狀況為基準，哪項條件足以確立收購定位供應商的新增檢測增量經濟成本較低？\nA Hong Kong subsea-cable inspection firm plans the same increase in inspections under either acquisition of a positioning-data supplier or acquisition of another inspection firm. Every additional inspection requires one set of positioning data. The supplier is at capacity, so diverting existing data sets to internal use sacrifices external sales; their external price equals the inspection firm’s original purchase price. If new positioning capacity is added after acquisition, its full economic cost per extra set is below that price. Acquiring the inspection rival instead saves a positive cost per extra inspection through its spare inspection capacity. Acquisition outlays and other factors are identical under both plans. Using the position after each acquisition but before the increase in inspections as its own baseline, which condition establishes lower incremental economic cost for the extra inspections under acquisition of the data supplier?",
+    "imageUrl": "q9.png",
+    "options": {
+      "A": "新增定位容量足以供新增檢測，而每份購買價與新增定位成本之差高於每項檢測容量節省。\nNew positioning capacity covers extra inspections, and the purchase-price saving net of its cost exceeds the saving per inspection from spare capacity.",
+      "B": "現有定位容量足以供新增檢測，而每份購買價與現有定位直接成本之差高於每項檢測容量節省。\nExisting positioning capacity covers extra inspections, and the purchase-price saving net of its direct cost exceeds the saving per inspection from spare capacity.",
+      "C": "新增定位容量足以供新增檢測，而每份新增定位成本低於每項檢測容量節省。\nNew positioning capacity covers extra inspections, and its cost per set is below the saving per inspection from spare capacity.",
+      "D": "現有定位容量足以供新增檢測，而每份外部售價高於每項檢測容量節省。\nExisting positioning capacity covers extra inspections, and its external price exceeds the saving per inspection from spare capacity."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 10,
+    "section": "",
+    "category": "廠商與生產/Firms and production",
+    "questionText": "某香港資料備份廠商在期初選擇下列不可撤銷合約之一。基本合約收取較低定額費，並按每單位實際用量收費；進階合約收取較高定額費，涵蓋首批容量，超出容量後每單位收費與基本合約相同。兩者每單位服務的其他可變成本相同。廠商預計用量會超越首批容量，故選擇預計總成本較低的進階合約。其後實際用量為正但低於首批容量；按此用量計算，若當初選擇基本合約，總成本會較低。下列哪些陳述正確？\n(1) 兩份合約的定額費差額高於按實際用量計算的基本合約使用費，但低於按首批容量計算的基本合約使用費。\n(2) 在實際用量下，進階合約的每單位平均可變成本較基本合約低，即使其總成本較高。\n(3) 因基本合約在實際用量下總成本較低，停止本期生產便可節省進階合約較高的定額費。\nA Hong Kong data-backup firm chooses one of two non-cancellable contracts at the start of a period. The basic contract has a lower fixed fee and a per-unit usage charge. The advanced contract has a higher fixed fee covering an initial block of capacity; usage beyond that block carries the same per-unit charge as under the basic contract. Other variable costs per unit of service are identical. Forecast usage exceeds the initial block, so the firm chooses the advanced contract because forecast total cost is lower. Actual usage turns out to be positive but below the block limit; at that usage, the basic contract would have entailed lower total cost had it been chosen. Which statements are correct?\n(1) The fixed-fee difference exceeds the basic contract’s usage charge at actual usage but is below its usage charge for the initial block.\n(2) At actual usage, the advanced contract has lower average variable cost than the basic contract even though its total cost is higher.\n(3) Because the basic contract is cheaper at actual usage, shutting down this period saves the advanced contract’s higher fixed fee.",
+    "imageUrl": "q10.png",
+    "options": {
+      "A": "只有（1）、（2）\n(1) and (2) only",
+      "B": "只有（1）、（3）\n(1) and (3) only",
+      "C": "只有（2）、（3）\n(2) and (3) only",
+      "D": "只有（3）\n(3) only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 11,
+    "section": "",
+    "category": "廠商與生產/Firms and production",
+    "questionText": "某海洋監測廠商使用固定設備及勞力。每個工作期均有相同長度，每名工人工作相同時數。只有獲驗收的項目才計入產量。未獲驗收項目包括重做上期不合格項目的工作；本期完成的上期重做項目若獲驗收，仍計入本期產量。下表的「毛完成項目」包括全部重做項目；「上期重做項目」中有部分於本期仍未獲驗收，而「本期新項目未獲驗收」不包括重做項目。各欄為同一固定設備下的獨立生產計劃。假設各計劃之間每段新增工人的邊際產量一致。由乙至丙，與甲至乙比較，勞力邊際產量____；由乙至丙，勞力平均產量____。\n\n| 生產計劃 | 甲 | 乙 | 丙 |\n|---|---:|---:|---:|\n| 工人數目 | 27 | 46 | 63 |\n| 毛完成項目 | 1,716 | 3,584 | 5,260 |\n| 上期重做項目 | 216 | 414 | 756 |\n| 上期重做項目中獲驗收的數目 | 135 | 322 | 441 |\n| 本期新項目未獲驗收 | 285 | 602 | 1,387 |\nA marine-monitoring firm uses fixed equipment and labour. Each production period is of the same length, and every worker works the same hours. Output comprises accepted items. Items reworked from the preceding period count as current output if accepted this period. The table’s gross completions include all reworked items; some of those reworked items fail acceptance again, while rejected new items exclude reworked items. The columns are independent production plans with the same fixed equipment. Assume constant marginal product within each interval between plans. From B to C compared with A to B, marginal product of labour ____; from B to C, average product of labour ____.\n\n| Production plan | A | B | C |\n|---|---:|---:|---:|\n| Number of workers | 27 | 46 | 63 |\n| Gross completions | 1,716 | 3,584 | 5,260 |\n| Items reworked from preceding period | 216 | 414 | 756 |\n| Accepted items among reworked items | 135 | 322 | 441 |\n| Rejected new items this period | 285 | 602 | 1,387 |",
+    "imageUrl": "q11.png",
+    "options": {
+      "A": "上升……上升\nrises ...... rises",
+      "B": "上升……下降\nrises ...... falls",
+      "C": "下降……下降\nfalls ...... falls",
+      "D": "下降……上升\nfalls ...... rises"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 12,
+    "section": "",
+    "category": "市場與價格/Market and price",
+    "questionText": "某香港光纖維修服務每天有上午及下午各一個名額。甲兩個時段均可接受，惟最多使用一個；乙只可接受上午，丙只可接受下午。三人對可接受時段的願付額均為正；甲對上午的願付額高於乙對上午的願付額，甲對下午的願付額亦高於丙對下午的願付額。乙的願付額高於丙，而甲對上午相對下午的額外願付額小於乙與丙的願付額差距。假設兩名額的資源成本相同且固定，無界外影響。若營運商把兩名額共同分配以使總社會盈餘極大化，上午應分配予____；若改為先把上午名額配給對上午願付額最高者，再把下午名額配給餘下願付額最高的可接受者，總社會盈餘會____。\nA Hong Kong fibre-maintenance service has one morning and one afternoon slot daily. A can use either slot but at most one; B can use the morning alone and C the afternoon alone. All valuations for feasible slots are positive. A values the morning more than B does, and the afternoon more than C does. B’s valuation exceeds C’s, while A’s additional valuation of the morning over the afternoon is smaller than the difference between B’s and C’s valuations. Resource costs are identical and fixed for both slots; there are no external effects. If the operator jointly allocates the slots to maximise total social surplus, the morning should go to ____; if instead it allocates the morning first to the highest morning valuation and then the afternoon to the highest remaining feasible valuation, total social surplus ____.",
+    "imageUrl": "q12.png",
+    "options": {
+      "A": "甲……減少\nA ...... falls",
+      "B": "乙……減少\nB ...... falls",
+      "C": "乙……不變\nB ...... is unchanged",
+      "D": "甲……不變\nA ...... is unchanged"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 13,
+    "section": "",
+    "category": "市場與價格/Market and price",
+    "questionText": "香港兩種可互相替代的光譜檢測租賃服務甲及乙的需求曲線均向右下斜。甲的租金上升。另有事件使乙的需求曲線平行向左移。上述兩項變動對乙需求曲線的影響均為平行移動。乙的供應曲線保持不變且向右上斜，乙的新均衡租金低於原租金。其後甲的租金回復原水平，事件持續，而乙的供應曲線向右移。乙的最終均衡交易量高於最初的交易量。比較該事件的需求減幅與甲加租引致的需求增幅，以及乙的最終與最初租金，下列哪項必然正確？\nTwo substitutable spectrometry rental services A and B in Hong Kong have downward-sloping demand curves. A’s rental price rises. A separate event shifts B’s demand curve leftwards in parallel. Both effects on B’s demand curve are parallel shifts. B’s upward-sloping supply curve is unchanged and its new equilibrium rental price is below the initial price. A’s rental price then returns to its original level, the event persists, and B’s supply curve shifts rightwards. B’s final equilibrium quantity exceeds the initial quantity. Comparing the event’s demand reduction with the increase in demand caused by A’s price rise, and B’s final rental price with its initial price, which must hold?",
+    "imageUrl": "q13.png",
+    "options": {
+      "A": "事件的需求減幅較小；乙的最終租金較高。\nThe event’s demand reduction is smaller; B’s final rental price is higher.",
+      "B": "事件的需求減幅較大；乙的最終租金較高。\nThe event’s demand reduction is larger; B’s final rental price is higher.",
+      "C": "事件的需求減幅較大；乙的最終租金較低。\nThe event’s demand reduction is larger; B’s final rental price is lower.",
+      "D": "事件的需求減幅較小；乙的最終租金較低。\nThe event’s demand reduction is smaller; B’s final rental price is lower."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 14,
+    "section": "",
+    "category": "市場與價格/Market and price",
+    "questionText": "某香港樓宇的紅外線滲漏探測服務與超聲波探測服務互為替代品。前者的服務價格下跌，而後者採用新技術令每宗服務所需時間減少。假設兩市場的需求及供應曲線分別向右下及右上傾斜。若後者的均衡交易量下降，下列哪項正確？\nInfrared leak detection and ultrasonic detection services in Hong Kong are substitutes. The price of the former falls, while a new technique reduces the time needed per ultrasonic visit. Demand and supply curves in both markets slope downwards and upwards respectively. If the equilibrium quantity of ultrasonic visits falls, which is correct?",
+    "imageUrl": "q14.png",
+    "options": {
+      "A": "在原有交易量，後者的需求價下跌而供應價上升。\nAt the initial quantity, the latter’s demand price falls while its supply price rises.",
+      "B": "在原有交易量，後者的供應價下跌幅度大於需求價下跌幅度。\nAt the initial quantity, the fall in the latter’s supply price exceeds the fall in its demand price.",
+      "C": "在原有交易量，後者的需求價上升而供應價下跌。\nAt the initial quantity, the latter’s demand price rises while its supply price falls.",
+      "D": "在原有交易量，後者的需求價下跌幅度大於供應價下跌幅度。\nAt the initial quantity, the fall in the latter’s demand price exceeds the fall in its supply price."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 15,
+    "section": "",
+    "category": "市場與價格/Market and price",
+    "questionText": "某廠商在不變的需求曲線上把某種標本盒的售價降低。觀察所得的售量增幅（以原售量為基準）恰等於售價跌幅（以原售價為基準）。因此其總收入____；若以兩點平均值為基準計算需求彈性，所得數值____ 1。\nA firm reduces the price of a type of specimen box along an unchanged demand curve. The observed percentage increase in sales, using original sales as the base, equals the percentage decrease in price, using original price as the base. Its total revenue therefore ____; the elasticity of demand calculated using the midpoint bases is ____ 1.",
+    "imageUrl": "q15.png",
+    "options": {
+      "A": "下降……小於\nfalls ...... less than",
+      "B": "上升……大於\nrises ...... greater than",
+      "C": "不變……等於\nis unchanged ...... equal to",
+      "D": "下降……大於\nfalls ...... greater than"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 16,
+    "section": "",
+    "category": "市場與價格/Market and price",
+    "questionText": "某市場按整批交易密封袋，買家與賣家各可成交一批。表列每批最高願付額、賣家的直接交付成本及不交付時可獲得的回收收入。每個買家可向任何賣家購買，每個賣家的袋質素相同。政府對每批成交向賣家徵收相同證書費。市場選取可產生最高總私人交易得益的配對；只有嚴格正的私人交易得益才成交。現時恰有三批成交，並且原本第四低直接交付成本的賣家是其中之一。哪個證書費可符合觀察？\n\n| 代號 | A | B | C | D | E |\n|---|---:|---:|---:|---:|---:|\n| 買家願付額（元） | 283 | 271 | 243 | 209 | 187 |\n| 賣家直接成本（元） | 47 | 73 | 87 | 109 | 131 |\n| 不交付的回收收入（元） | 97 | 19 | 61 | 17 | 53 |\nA market trades sealing bags in whole batches. Each buyer and seller can trade one batch. The table gives maximum willingness to pay, sellers’ direct delivery costs and salvage receipts obtainable if they do not deliver. Buyers may purchase from any seller; bag quality is identical. A uniform certificate fee is charged to sellers per traded batch. The market selects matches maximising total private gains from exchange; a batch trades only if its private gain is strictly positive. Exactly three batches trade, including the seller with the fourth-lowest direct delivery cost. Which certificate fee is consistent with the observations?\n\n| Identifier | A | B | C | D | E |\n|---|---:|---:|---:|---:|---:|\n| Buyer valuation ($) | 283 | 271 | 243 | 209 | 187 |\n| Seller direct cost ($) | 47 | 73 | 87 | 109 | 131 |\n| Salvage receipt without delivery ($) | 97 | 19 | 61 | 17 | 53 |",
+    "imageUrl": "q16.png",
+    "options": {
+      "A": "$47",
+      "B": "$59",
+      "C": "$89",
+      "D": "$101"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 17,
+    "section": "",
+    "category": "市場與價格/Market and price",
+    "questionText": "香港寵物美容服務的市場需求曲線及供應曲線原為向右下斜及向右上斜的直線。其後需求曲線繞原縱軸截距旋轉，供應曲線平行向上移。新均衡價格高於原均衡價格，新均衡交易量亦較高。假設需求曲線的縱軸截距在兩個均衡點之上。下列哪項額外資料足以確立消費者盈餘下跌？\nA Hong Kong pet-grooming market initially has straight downward-sloping demand and upward-sloping supply. Demand then pivots around its original vertical intercept and supply shifts upwards in parallel. The new equilibrium price and quantity both exceed their original levels. The common vertical intercept of demand is above both equilibrium points. Which additional observation establishes that consumer surplus falls?",
+    "imageUrl": "q17.png",
+    "options": {
+      "A": "均衡價格相對原均衡價格的升幅大於均衡交易量相對原交易量的升幅。\nThe proportionate rise in equilibrium price from its original level exceeds the proportionate rise in quantity from its original level.",
+      "B": "需求曲線在原交易量與新交易量之間的價格跌幅小於原需求曲線在同一範圍的跌幅。\nThe fall in price along new demand from the original quantity to the new quantity is smaller than along original demand.",
+      "C": "最高願付價格與均衡價格的差額的比例跌幅大於交易量的比例升幅。\nThe proportionate fall in the gap between maximum willingness to pay and equilibrium price exceeds the proportionate rise in quantity.",
+      "D": "原交易量下新需求價格的比例升幅大於新供應價格的比例升幅。\nAt the original quantity the proportionate rise in demand price exceeds the proportionate rise in supply price."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 18,
+    "section": "",
+    "category": "市場與價格/Market and price",
+    "questionText": "某香港工業廢料分類市場的需求向右下傾斜，供應向右上傾斜，沒有界外影響。無政策時均衡價為 P₀。政府設價格上限 Pc（低於 P₀），並考慮向賣家就每宗完成服務提供相同補貼 s。成交以需求量及供應量中較小者為限。若有超額需求，政府發出免費配給權，且按原分配規則會有願付額較低者取得配給權而較高者未獲分配。政府可以准許配給權自由轉讓，假設轉讓沒有交易成本，且競爭令最終配給權分配至願付額最高者。哪個安排可恢復無政策時的總社會盈餘？（政府收支及貨幣轉移本身不耗用資源。）\nA Hong Kong industrial waste-sorting market has downward-sloping demand and upward-sloping supply, with no external effects. The no-policy equilibrium price is P₀. A price ceiling Pc below P₀ is imposed, and the government considers a uniform subsidy s to sellers for each completed job. Trades are limited by the smaller of quantity demanded and quantity supplied. If excess demand occurs, free rationing rights are issued, with the original allocation rule giving some rights to lower-valuation buyers while excluding higher-valuation buyers. The government can allow rights to be freely transferred; transfer is costless, and competition allocates final rights to the highest-valuation buyers. Which arrangement can restore total social surplus to the no-policy level? (Government revenue and expenditure and monetary transfers themselves use no resources.)",
+    "imageUrl": "q18.png",
+    "options": {
+      "A": "s = P₀−Pc；限制配給權轉讓。\ns = P₀−Pc; restrict transfer of rationing rights.",
+      "B": "s > P₀−Pc；准許配給權轉讓。\ns > P₀−Pc; allow transfer of rationing rights.",
+      "C": "s < P₀−Pc；准許配給權轉讓。\ns < P₀−Pc; allow transfer of rationing rights.",
+      "D": "s = P₀−Pc；准許配給權轉讓。\ns = P₀−Pc; allow transfer of rationing rights."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 19,
+    "section": "",
+    "category": "競爭與市場結構/Competition and market structure",
+    "questionText": "某香港海事翻譯市場的普通合約質素相同，顧客每期最多購買一份。各廠商均以 P 收費，其中甲考慮單獨加價至 P′。市場需求向右下傾斜。假設其他廠商維持 P，且會把有限容量優先分配予願付額最高的顧客；甲可滿足未獲服務而願意接受其價格的顧客。原本其他廠商的合計容量低於市場在 P′ 的需求量；擴容後，該容量介乎市場在 P′ 與 P 的需求量之間（嚴格不等）。市場需求曲線連續且不變。下列哪些陳述正確？\n(1) 擴容前，甲單獨加價至 P′ 會失去其全部合約。\n(2) 擴容後，甲在 P′ 的需求量為零，但在略高於 P 的某些價格仍有正需求量。\n(3) 擴容後甲在 P′ 的需求量為零，足以確立甲在 P 附近面對水平需求曲線。\nIn a Hong Kong maritime translation market, standard contracts are identical in quality and each customer buys at most one per period. All firms charge P, and firm A considers a unilateral increase to P′. Market demand slopes downwards. Other firms retain P and allocate their limited capacity first to customers with the highest valuations; A can serve unserved customers willing to pay its price. Initially combined rival capacity is below market quantity demanded at P′. Following an expansion, it is strictly between market quantities demanded at P′ and P. Market demand is continuous and unchanged. Which statements are correct?\n(1) Before expansion, A loses its contracts if it raises price unilaterally to P′.\n(2) After expansion, A has zero demand at P′ but positive demand at some prices slightly above P.\n(3) After expansion, zero demand for A at P′ establishes that A faces horizontal demand near P.",
+    "imageUrl": "q19.png",
+    "options": {
+      "A": "只有（1）\n(1) only",
+      "B": "只有（1）、（2）\n(1) and (2) only",
+      "C": "只有（2）\n(2) only",
+      "D": "只有（2）、（3）\n(2) and (3) only"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 20,
+    "section": "",
+    "category": "效率、公平和政府的角色/Efficiency, equity and the role of government",
+    "questionText": "某經濟只有甲、乙兩個等人數收入組別，組內收入一致，原本甲的收入高於乙，兩者收入均為正。兩組收入其後均上升，但乙的收入增長百分率較高，而甲在轉移前仍較乙富有。政府向每名甲組人士徵收相同定額稅，把全數稅款等額轉移予乙組人士。轉移後兩組收入均為正。以較高收入除以較低收入衡量相對收入差距，轉移後的比率恰等於原本（收入增長前）的比率。下列哪項必然正確？\nAn economy contains two equally sized income groups, A and B, with uniform positive incomes within each group. A initially earns more than B. Both incomes subsequently rise, but B’s percentage increase is greater; A remains richer before the transfer. The government levies an identical lump-sum tax on each A member and distributes the whole revenue equally to B members. Both groups still have positive incomes afterwards. Measuring the relative income gap as the higher income divided by the lower income, the post-transfer ratio exactly equals the original ratio before income growth. Which must hold?",
+    "imageUrl": "q20.png",
+    "options": {
+      "A": "甲轉移後收入高於乙轉移前收入；乙轉移後收入低於甲轉移前收入。\nA’s post-transfer income is above B’s pre-transfer income; B’s post-transfer income is below A’s pre-transfer income.",
+      "B": "甲轉移後收入等於乙轉移前收入；乙轉移後收入等於甲轉移前收入。\nA’s post-transfer income equals B’s pre-transfer income; B’s post-transfer income equals A’s pre-transfer income.",
+      "C": "甲轉移後收入高於乙轉移前收入；乙轉移後收入等於甲轉移前收入。\nA’s post-transfer income is above B’s pre-transfer income; B’s post-transfer income equals A’s pre-transfer income.",
+      "D": "甲轉移後收入低於乙轉移前收入；乙轉移後收入高於甲轉移前收入。\nA’s post-transfer income is below B’s pre-transfer income; B’s post-transfer income is above A’s pre-transfer income."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 21,
+    "section": "",
+    "category": "效率、公平和政府的角色/Efficiency, equity and the role of government",
+    "questionText": "圖中顯示某社區兩個時段的公共防潮措施的邊際私人利益（MPB）、邊際社會利益（MSB）及邊際社會成本（MSC）。措施由居民自費購買，邊際私人及社會成本相同。兩個時段的實際購買量均為私人市場均衡量。下列哪項可以由圖推斷？\nThe figure shows marginal private benefit (MPB), marginal social benefit (MSB) and marginal social cost (MSC) of communal moisture-control measures in two periods. Residents purchase them privately and marginal private and social costs are equal. In both periods actual purchases equal the private market equilibrium. Which can be inferred from the figure?",
+    "imageUrl": "q21.png",
+    "options": {
+      "A": "乙期每單位的界外利益較大，但效率損失較小。\nIn period B the external benefit per unit is greater, but deadweight loss is smaller.",
+      "B": "乙期每單位的界外利益較小，效率損失亦較小。\nIn period B the external benefit per unit is smaller, and deadweight loss is smaller.",
+      "C": "乙期每單位的界外利益較大，效率損失亦較大。\nIn period B the external benefit per unit is greater, and deadweight loss is greater.",
+      "D": "乙期每單位的界外利益較小，但效率損失較大。\nIn period B the external benefit per unit is smaller, but deadweight loss is greater."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 22,
+    "section": "",
+    "category": "效率、公平和政府的角色/Efficiency, equity and the role of government",
+    "questionText": "某假設經濟的河岸商戶甲、乙可各自裝設一套成本相同的防洪屏障，並為附近商戶帶來正面界外影響。兩人的私人利益均低於裝設成本，而甲的私人利益高於乙。未計下述審查成本，甲裝設的總社會盈餘為負，乙則為正。政府擬向通過資格審查且裝設屏障的商戶提供相同補貼；審查須由各商戶支付實際資源成本。甲的審查成本高於乙，差額超過甲、乙私人利益之差；乙的審查成本亦超過乙在未計審查成本時裝設屏障所產生的總社會盈餘。假設兩商戶只要支付各自的審查成本便符合資格；未申請補貼者毋須審查，商戶在私人淨得益為正時才會參與，沒有其他效應。下列哪些陳述正確？\n(1) 有資格審查時，可選擇一個補貼額使乙參與而甲不參與。\n(2) 若補貼額恰好令乙參與而甲不參與，此計劃可增加總社會盈餘。\n(3) 若取消資格審查，相同補貼不能促使乙裝設而阻止甲裝設。\nIn a hypothetical economy, riverside firms A and B can each install a flood barrier of identical cost, creating positive external effects for neighbours. Both private benefits are below installation cost, with A’s higher than B’s. Before the screening costs described below, A’s installation creates negative total social surplus and B’s positive surplus. The government proposes a uniform subsidy for firms that pass eligibility screening and install a barrier. Screening entails real resource costs borne by each applicant. A’s screening cost exceeds B’s by more than the difference in their private benefits; B’s screening cost also exceeds the total social surplus from B’s installation before screening. Each firm qualifies upon incurring its screening cost. Non-applicants need not undergo screening, firms participate if private net gain is positive, and there are no other effects. Which statements are correct?\n(1) With screening, a subsidy can be chosen that induces B to participate without A.\n(2) If the subsidy induces B to participate without A, the scheme increases total social surplus.\n(3) Without screening, a uniform subsidy cannot induce B to install while preventing A from installing.",
+    "imageUrl": "q22.png",
+    "options": {
+      "A": "只有（1）、（3）\n(1) and (3) only",
+      "B": "只有（1）、（2）\n(1) and (2) only",
+      "C": "只有（2）、（3）\n(2) and (3) only",
+      "D": "只有（2）\n(2) only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 23,
+    "section": "",
+    "category": "市場與價格/Market and price",
+    "questionText": "某香港防水塗層市場有有效價格上限，所有交易分配予願付價最高的買家，賣方按最低成本次序供應。政府降低價格上限，同時技術改進使向右上傾斜的直線供應曲線平行向右移。若交易量恰維持不變而上限仍有效，消費者盈餘及生產者盈餘會如何改變？假設需求曲線不變。\nA Hong Kong waterproof coating market has a binding price ceiling. Trades go to buyers with the highest willingness to pay and sellers with the lowest costs supply first. The government lowers the ceiling while technical improvement shifts the upward-sloping straight supply curve parallel to the right. Quantity transacted is exactly unchanged and the ceiling remains binding. How do consumer and producer surplus change? Demand is unchanged.",
+    "imageUrl": "q23.png",
+    "options": {
+      "A": "消費者盈餘上升；生產者盈餘不變。\nConsumer surplus rises; producer surplus is unchanged.",
+      "B": "消費者盈餘上升；生產者盈餘下降。\nConsumer surplus rises; producer surplus falls.",
+      "C": "消費者盈餘不變；生產者盈餘上升。\nConsumer surplus is unchanged; producer surplus rises.",
+      "D": "消費者盈餘下降；生產者盈餘不變。\nConsumer surplus falls; producer surplus is unchanged."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 24,
+    "section": "",
+    "category": "市場與價格/Market and price",
+    "questionText": "圖示某市場的需求 D、供應 S、價格上限 Pc 及政府設定的每期最高交易量 Qc。買賣雙方按最高願付價及最低成本配對。假設所有交易均以 Pc 進行。政府維持 Pc，將最高交易量由 Qc 提高至 Qd。下列哪些陳述正確？\n（1）新交易量等於 Qd。\n（2）消費者盈餘增加。\n（3）總社會盈餘增加。\nThe figure shows demand D, supply S, a price ceiling Pc and a government maximum transaction quantity Qc per period. Buyers and sellers are matched by highest willingness to pay and lowest cost. All trades take place at Pc. The government retains Pc and raises the maximum transaction quantity from Qc to Qd. Which statements are correct?\n(1) The new quantity transacted equals Qd.\n(2) Consumer surplus increases.\n(3) Total social surplus increases.",
+    "imageUrl": "q24.png",
+    "options": {
+      "A": "只有（1）、（2）\n(1) and (2) only",
+      "B": "只有（2）、（3）\n(2) and (3) only",
+      "C": "只有（1）、（3）\n(1) and (3) only",
+      "D": "只有（1）\n(1) only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 25,
+    "section": "",
+    "category": "經濟表現的量度/Measurement of economic performance",
+    "questionText": "下圖顯示兩間常住廠商在本期的若干交易（單位：百萬元）。甲的本期零件銷售包括期初零件存貨，甲本期所產零件悉數售出，並且甲把本期購入的進口原料部分留作期末原料存貨。乙把向甲購得的零件部分留作期末原料存貨，其餘用於本期製造感應器；乙亦耗用上期購入的進口零件。乙的感應器銷售包括期初製成品存貨，而未售出的本期製成品存入期末存貨。假設沒有其他中間消費或產品稅。兩間廠商對本期以市價計算的本地生產總值的總貢獻是多少？\nThe figure shows selected current-period transactions of two resident firms (in $ million). A’s current sales of components include opening component inventory and all components produced by A this period are sold; some of A’s current purchases of imported materials remain in its closing materials inventory. B keeps some components purchased from A in closing materials inventory and uses the rest to produce sensors this period. B also uses imported components bought in the preceding period. B’s sensor sales include opening finished-goods inventory, and unsold current production enters closing finished-goods inventory. Assume no other intermediate consumption or product taxes. What is the two firms’ combined contribution to current GDP at market prices?",
+    "imageUrl": "q25.png",
+    "options": {
+      "A": "$541 百萬元\n$541 million",
+      "B": "$624 百萬元\n$624 million",
+      "C": "$671 百萬元\n$671 million",
+      "D": "$703 百萬元\n$703 million"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 26,
+    "section": "",
+    "category": "經濟表現的量度/Measurement of economic performance",
+    "questionText": "某經濟只有甲、乙兩個生產部門。兩部門的實質本地生產總值均以同一基期價格計算，且可以相加。下表顯示兩期的資料。從首期至末期，整體本地生產總值平減物價指數及人均實質本地生產總值如何改變？\n\n| 項目 | 首期 | 末期 |\n|---|---:|---:|\n| 甲部門名義產出（百萬元） | 312 | 198 |\n| 甲部門產出平減物價指數 | 195 | 220 |\n| 乙部門名義產出（百萬元） | 42 | 152 |\n| 乙部門產出平減物價指數 | 84 | 95 |\n| 總人口（千人） | 91 | 112 |\nAn economy has just two production sectors, A and B. Their real GDP figures are measured at the same base-period prices and are additive. The table shows data for two periods. From the initial to the final period, how do the economy-wide GDP deflator and real GDP per capita change?\n\n| Item | Initial | Final |\n|---|---:|---:|\n| Sector A nominal output ($ million) | 312 | 198 |\n| Sector A output deflator | 195 | 220 |\n| Sector B nominal output ($ million) | 42 | 152 |\n| Sector B output deflator | 84 | 95 |\n| Total population (thousand) | 91 | 112 |",
+    "imageUrl": "q26.png",
+    "options": {
+      "A": "平減物價指數下跌；人均實質產出下跌。\nThe deflator falls; real GDP per capita falls.",
+      "B": "平減物價指數下跌；人均實質產出上升。\nThe deflator falls; real GDP per capita rises.",
+      "C": "平減物價指數上升；人均實質產出下跌。\nThe deflator rises; real GDP per capita falls.",
+      "D": "平減物價指數上升；人均實質產出上升。\nThe deflator rises; real GDP per capita rises."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 27,
+    "section": "",
+    "category": "宏觀經濟問題和政策/Macroeconomic problems and policies",
+    "questionText": "某地區最初有失業人士。一段期間內，部分就業人士退休並退出勞動人口，部分失業人士獲聘；原本不屬勞動人口的人士中，部分直接受聘，部分開始求職但未獲聘。各組人士互不重疊，且沒有其他身分轉變。期末就業人數與期初相同，仍有失業人士，而失業率低於期初。若原本不屬勞動人口而直接受聘的一組沒有加入，其餘轉變不變，期末失業率會____實際的期末失業率；實際獲聘的原失業人士人數____新加入而未獲聘的人數。\nA district initially has unemployed persons. During a period, some employed persons retire and leave the labour force, and some unemployed persons obtain jobs. Among persons initially outside the labour force, some enter directly into employment and others begin looking for work without obtaining jobs. The groups do not overlap and there are no other status changes. Final employment equals initial employment; some persons remain unemployed, and the unemployment rate falls. Had the group entering directly into employment stayed outside the labour force, with the other changes unchanged, the final unemployment rate would be ____ the actual final rate; the number of initially unemployed persons who obtain jobs is ____ the number of unsuccessful new jobseekers.",
+    "imageUrl": "q27.png",
+    "options": {
+      "A": "低於……多於\nbelow ...... greater than",
+      "B": "高於……少於\nabove ...... fewer than",
+      "C": "低於……少於\nbelow ...... fewer than",
+      "D": "高於……多於\nabove ...... greater than"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 28,
+    "section": "",
+    "category": "國民收入決定及價格水平/Determination of national income and price level",
+    "questionText": "某開放經濟的廠商發行新股。住戶認購新股的資金部分來自削減本期對本地消費品的計劃開支，其餘來自削減對進口消費品的計劃開支。廠商用所得款項購入本期新製的本地機械、進口機械及另一廠商的現有廠房。出售廠房的廠商將部分所得款項購買本期新製的本地設備，其餘用於償還銀行貸款。銀行的其他貸款不變。所有變動在各物價水平相同，政府購買、出口及其他計劃開支不變。下列哪項足以確立總需求曲線右移？\nA firm in an open economy issues new shares. Households finance subscriptions partly by cutting planned expenditure on domestically produced consumer goods and otherwise by cutting planned expenditure on imported consumer goods. The firm spends the proceeds on newly produced domestic machinery, imported machinery and another firm’s existing plant. The plant seller spends part of the receipts on newly produced domestic equipment and uses the remainder to repay bank loans. Other bank lending is unchanged. The changes are identical at every price level; government purchases, exports and other planned expenditure are unchanged. Which is sufficient to establish a rightward shift of aggregate demand?",
+    "imageUrl": "q28.png",
+    "options": {
+      "A": "兩間廠商的新機械及設備總開支超過住戶本地消費品開支的減幅。\nBoth firms’ combined spending on new machinery and equipment exceeds the fall in household spending on domestic consumer goods.",
+      "B": "新股所得扣除進口機械開支後超過住戶本地消費品開支的減幅。\nShare proceeds net of imported machinery expenditure exceed the fall in household spending on domestic consumer goods.",
+      "C": "廠房出售所得超過住戶進口消費品開支減幅與償還貸款額之和。\nPlant sale receipts exceed the sum of lost household spending on imported consumer goods and bank loan repayments.",
+      "D": "兩間廠商本地新機械及設備開支超過住戶本地消費品開支減幅。\nCombined new domestic machinery and equipment spending by both firms exceeds lost household spending on domestic consumer goods."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 29,
+    "section": "",
+    "category": "國民收入決定及價格水平/Determination of national income and price level",
+    "questionText": "圖中 E₀ 為某經濟原來的長期均衡點。持久的總需求改變、持久的充分就業產出改變及暫時的生產成本改變同時發生，短期均衡移至 E₁。假設 AD 及 SRAS 只會平行移動，暫時成本改變後來消失；充分就業產出的改變不直接移動短期總供應曲線，直至工資及其他要素價格完成長期調整。最終長期均衡的物價水平與 E₀ 相同。下列哪項與圖及上述條件相符？\nE₀ in the figure is an economy’s original long-run equilibrium. A persistent aggregate-demand change, a persistent change in full-employment output and a temporary production-cost change occur together, moving short-run equilibrium to E₁. Assume AD and SRAS shift only in parallel. The temporary cost change later disappears; the full-employment output change does not directly shift SRAS until wages and other factor prices complete long-run adjustment. The final long-run equilibrium price level equals that at E₀. Which is consistent with the figure and these conditions?",
+    "imageUrl": "q29.png",
+    "options": {
+      "A": "暫時成本上升；充分就業產出增加；最終產出高於 E₁ 的產出。\nTemporary costs rise; full-employment output rises; final output exceeds output at E₁.",
+      "B": "暫時成本上升；充分就業產出增加；最終產出低於 E₁ 的產出。\nTemporary costs rise; full-employment output rises; final output is below output at E₁.",
+      "C": "暫時成本下降；充分就業產出減少；最終產出高於 E₁ 的產出。\nTemporary costs fall; full-employment output falls; final output exceeds output at E₁.",
+      "D": "暫時成本下降；充分就業產出減少；最終產出低於 E₁ 的產出。\nTemporary costs fall; full-employment output falls; final output is below output at E₁."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 30,
+    "section": "",
+    "category": "貨幣與銀行/Money and banking",
+    "questionText": "某假設經濟只有甲、乙兩家銀行。兩銀行在日初均有超額儲備，且法定儲備比率相同並介乎零與百分百之間。甲的客戶向乙的客戶作存款轉帳；稍後乙的客戶向甲的客戶轉帳的金額較小。沒有現金流出銀行系統，亦沒有其他交易。兩銀行在日終按淨額以儲備結算，存款亦作相應淨變動。若甲有足夠實際儲備支付淨額，但日初超額儲備少於該淨額，下列哪些陳述正確？\n(1) 甲日終的法定儲備額高於日初。\n(2) 甲支付淨額後仍可能符合法定儲備要求。\n(3) 若甲日終儲備不足，乙超額儲備的增加額大於甲超額儲備的短缺額。\nA hypothetical economy has two banks, A and B. Both initially hold excess reserves and face the same required reserve ratio strictly between zero and one. A customer of A transfers deposits to a customer of B; later a customer of B transfers a smaller amount to a customer of A. There is no cash leakage and there are no other transactions. The banks settle net amounts in reserves at day end, with corresponding net changes in deposits. If A has sufficient actual reserves to settle but its opening excess reserves are smaller than its net settlement payment, which statements are correct?\n(1) A’s required reserves at day end exceed their opening level.\n(2) A may still satisfy its reserve requirement after paying the net amount.\n(3) If A ends with a reserve shortfall, B’s increase in excess reserves exceeds A’s shortfall.",
+    "imageUrl": "q30.png",
+    "options": {
+      "A": "只有（1）、（2）\n(1) and (2) only",
+      "B": "只有（2）、（3）\n(2) and (3) only",
+      "C": "只有（1）、（3）\n(1) and (3) only",
+      "D": "只有（1）\n(1) only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 31,
+    "section": "",
+    "category": "貨幣與銀行/Money and banking",
+    "questionText": "某經濟的銀行系統有統一法定儲備比率 18%。下表列出同一日兩個時點的儲備及存款，公眾持有的現金不變。時點乙的銀行系統超額儲備為零，但在時點甲至乙之間，沒有任何新貸款；中央銀行亦沒有改變儲備。唯一可能減少存款的交易為銀行客戶以存款向銀行償還貸款，而唯一可能增加存款的交易為銀行向公眾購入資產並貸記其戶口。若銀行向公眾購入資產共值 $87 百萬元，客戶以存款償還的貸款金額是多少？\n\n| 項目（百萬元） | 甲 | 乙 |\n|---|---:|---:|\n| 儲備 | 279 | 279 |\n| 存款 | 1,486 | X |\nAn economy has a uniform required reserve ratio of 18%. The table shows reserves and deposits at two times on the same day. Currency held by the public is unchanged. At time B excess reserves are zero, but no new loans are made between A and B, and the central bank does not change reserves. The only deposit-reducing transactions are customers repaying bank loans with deposits; the only deposit-increasing transactions are banks buying assets from the public and crediting their accounts. If banks purchase $87 million of assets from the public, what is the amount of loans repaid using deposits?\n\n| Item ($ million) | A | B |\n|---|---:|---:|\n| Reserves | 279 | 279 |\n| Deposits | 1,486 | X |",
+    "imageUrl": "q31.png",
+    "options": {
+      "A": "$11.52 百萬元\n$11.52 million",
+      "B": "$23 百萬元\n$23 million",
+      "C": "$64 百萬元\n$64 million",
+      "D": "$151 百萬元\n$151 million"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 32,
+    "section": "",
+    "category": "貨幣與銀行/Money and banking",
+    "questionText": "圖示某經濟原有貨幣需求曲線 Md₀ 及貨幣供應曲線 Ms₀。其後貨幣供應增至 Ms₁；同時資產性貨幣需求下降，交易性貨幣需求上升。圖中 A、B、C、D 分別位於四條可能的新需求曲線上，這些曲線均與 Md₀ 平行。若新均衡利率低於原有利率，而在原有利率下新貨幣需求量高於舊貨幣需求量，哪點符合兩項觀察？\nThe figure shows an economy’s original money demand Md₀ and money supply Ms₀. Money supply then rises to Ms₁; asset demand for money falls while transactions demand rises. A, B, C and D lie on four possible new demand curves, each parallel to Md₀. If the new equilibrium interest rate is below the original rate, but new money demand at the original rate exceeds old money demand, which point satisfies both observations?",
+    "imageUrl": "q32.png",
+    "options": {
+      "A": "A 點\nPoint A",
+      "B": "C 點\nPoint C",
+      "C": "B 點\nPoint B",
+      "D": "D 點\nPoint D"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 33,
+    "section": "",
+    "category": "貨幣與銀行/Money and banking",
+    "questionText": "某虛構經濟的 M1 包括公眾現金及可作支付的存款；M2 另包括銀行的其他公眾存款。表列兩期貨幣數據。部分其他存款到期，其中一部分轉至可作支付的存款，其餘提取現金。銀行發出新貸款，借款人把其中一部分留在可作支付的存款，另一部分直接存作其他存款。期內並無其他交易。若由到期存款轉至可作支付的存款共 $44 百萬元，借款人把多少新貸款存作其他存款？\n\n| 項目（百萬元） | 期初 | 期末 |\n|---|---:|---:|\n| 公眾現金 | 186 | 219 |\n| M1 | 659 | 771 |\n| M2 | 1,387 | 1,439 |\nIn a hypothetical economy M1 includes public currency and payment deposits; M2 also includes other public bank deposits. The table shows monetary data for two dates. Some other deposits mature, part being transferred to payment deposits and the rest withdrawn in cash. Banks make new loans; borrowers leave part of the proceeds in payment deposits and place the rest directly into other deposits. No other transactions occur. If $44 million of maturing deposits are transferred to payment deposits, how much of the new loans is placed in other deposits?\n\n| Item ($ million) | Beginning | End |\n|---|---:|---:|\n| Public currency | 186 | 219 |\n| M1 | 659 | 771 |\n| M2 | 1,387 | 1,439 |",
+    "imageUrl": "q33.png",
+    "options": {
+      "A": "$8 百萬元\n$8 million",
+      "B": "$17 百萬元\n$17 million",
+      "C": "$35 百萬元\n$35 million",
+      "D": "$60 百萬元\n$60 million"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 34,
+    "section": "",
+    "category": "宏觀經濟問題和政策/Macroeconomic problems and policies",
+    "questionText": "某借款人於訂立固定名義還款額的貸款時，預期下一期的物價水平及其實質收入。結果下一期物價水平低於預期，實質收入高於預期。實質收入相對預期的增幅，小於固定名義還款額的實質價值相對預期的增幅。假設沒有再借款或改約。下列哪項正確？\nWhen arranging a loan with a fixed nominal repayment, a borrower forecasts next period’s price level and real income. The actual next-period price level is lower than expected and real income is higher than expected. The proportional increase in real income relative to expectation is smaller than the proportional increase in the real value of the fixed nominal repayment relative to expectation. There is no refinancing or amendment of the contract. Which is correct?",
+    "imageUrl": "q34.png",
+    "options": {
+      "A": "實際名義收入低於預期；還款額佔收入的比例低於預期。\nActual nominal income is below expectation; repayment as a share of income is below expectation.",
+      "B": "實際名義收入高於預期；還款額佔收入的比例低於預期。\nActual nominal income is above expectation; repayment as a share of income is below expectation.",
+      "C": "實際名義收入低於預期；還款額佔收入的比例高於預期。\nActual nominal income is below expectation; repayment as a share of income is above expectation.",
+      "D": "實際名義收入高於預期；還款額佔收入的比例高於預期。\nActual nominal income is above expectation; repayment as a share of income is above expectation."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 35,
+    "section": "",
+    "category": "效率、公平和政府的角色/Efficiency, equity and the role of government",
+    "questionText": "圖中 T 為某虛構經濟的入息稅款，N 為扣除政府現金轉移後的淨稅款，Y 為應課稅收入。T 是穿過原點的直線，N 是分段直線。A、B、C 為 N 上的三點。政府考慮把每人的現金轉移改為在 B 的收入水平下原可獲得的金額，稅款 T 不變。假設其他因素不變。下列哪些陳述是正確的？\n(1) 採用建議後，從 A 的收入至 C 的收入，平均淨稅率會上升，而每元額外收入的淨稅款不變。\n(2) 在原制度下，從 B 至 C 的每元額外收入的淨稅款較從 A 至 B 低，但平均淨稅率從 B 至 C 上升。\n(3) 採用建議會同時提高收入分別為 A 及 C 的人士的可支配收入。\nIn the figure, T is income tax payable in a hypothetical economy, N is net tax payable after government cash transfers, and Y is assessable income. T is a straight line through the origin and N is piecewise linear. A, B and C are points on N. The government considers replacing each person’s cash transfer with the amount originally received at B’s income level, leaving T unchanged. Other things remain unchanged. Which statements are correct?\n(1) Under the proposal, from A’s income to C’s income the average net tax rate rises, while net tax per additional dollar of income remains constant.\n(2) Under the original system, net tax per additional dollar of income is lower from B to C than from A to B, but the average net tax rate rises from B to C.\n(3) The proposal raises disposable income for persons at both A’s and C’s income levels.",
+    "imageUrl": "q35.png",
+    "options": {
+      "A": "只有（1）、（2）\n(1) and (2) only",
+      "B": "只有（1）、（3）\n(1) and (3) only",
+      "C": "只有（2）、（3）\n(2) and (3) only",
+      "D": "只有（3）\n(3) only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 36,
+    "section": "",
+    "category": "貨幣與銀行/Money and banking",
+    "questionText": "某經濟原有貨幣供應、貨幣流通速度及實質產出均為正。根據貨幣數量方程式，若貨幣供應上升，而貨幣流通速度下降，實質產出維持不變。下列哪項額外資料足以確定物價水平下降？\nAn economy initially has positive money supply, velocity and real output. Under the quantity equation, suppose money supply rises, velocity falls and real output is unchanged. Which additional information is sufficient to establish a fall in the price level?",
+    "imageUrl": "q36.png",
+    "options": {
+      "A": "新舊流通速度之比高於舊新貨幣供應之比。\nThe new-to-old velocity ratio is above the old-to-new money supply ratio.",
+      "B": "新舊流通速度之比低於舊新貨幣供應之比。\nThe new-to-old velocity ratio is below the old-to-new money supply ratio.",
+      "C": "新舊流通速度之比低於新舊貨幣供應之比。\nThe new-to-old velocity ratio is below the new-to-old money supply ratio.",
+      "D": "舊新流通速度之比低於新舊貨幣供應之比。\nThe old-to-new velocity ratio is below the new-to-old money supply ratio."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 37,
+    "section": "",
+    "category": "宏觀經濟問題和政策/Macroeconomic problems and policies",
+    "questionText": "某經濟出現通脹（產出）差距。政府希望在短期內收窄差距，且在原有物價水平及收入下改善財政結餘。假設短期總供應曲線不變，住戶邊際消費傾向介乎零與一之間，沒有對外貿易，且沒有其他支出變動。以下哪項政策組合在措施規模適當且不論上述邊際消費傾向為何時，均能同時達成這兩個目標？\nAn economy has an inflationary output gap. The government wants to narrow the gap in the short run and improve its fiscal balance at the original price level and income. Assume SRAS is unchanged, households’ marginal propensity to consume lies between zero and one, there is no foreign trade and other spending does not change. Which policy package meets both objectives for any marginal propensity to consume in that range, if appropriately scaled?",
+    "imageUrl": "q37.png",
+    "options": {
+      "A": "增加政府採購，並以較小金額增加定額入息稅。\nRaise government purchases and raise lump-sum income taxes by a smaller amount.",
+      "B": "削減政府採購，並以較大金額削減定額入息稅。\nReduce government purchases and reduce lump-sum income taxes by a larger amount.",
+      "C": "削減政府採購，並以較小金額削減定額入息稅。\nReduce government purchases and reduce lump-sum income taxes by a smaller amount.",
+      "D": "增加政府採購，並以較大金額增加定額入息稅。\nRaise government purchases and raise lump-sum income taxes by a larger amount."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 38,
+    "section": "",
+    "category": "宏觀經濟問題和政策/Macroeconomic problems and policies",
+    "questionText": "某經濟原有向右下傾斜的總需求及向右上傾斜的短期總供應曲線。衝擊使兩曲線均向左移，產出下降。政府考慮兩個可行且互斥方案：甲透過貨幣政策把總需求向右移；乙透過減少生產成本把短期總供應向右移。每個方案只改變所述曲線，且各使產出高於衝擊後的水平。兩方案恰能達到同一個高於衝擊後水平的名義本地生產總值目標。下列哪些陳述正確？\n(1) 乙方案下的實質本地生產總值高於甲方案。\n(2) 乙方案下的貨幣購買力高於甲方案。\n(3) 由於兩方案達到相同名義本地生產總值，兩方案下的實質貨幣結餘必相同。\nAn economy initially has downward-sloping aggregate demand and upward-sloping short-run aggregate supply. A shock shifts both curves leftwards, reducing output. Two feasible and mutually exclusive responses are considered: A uses monetary policy to shift aggregate demand right; B reduces production costs to shift short-run aggregate supply right. Each changes the specified curve alone and raises output above its post-shock level. Both attain exactly the same nominal GDP target, above the post-shock level. Which statements are correct?\n(1) Real GDP under B exceeds that under A.\n(2) The purchasing power of money under B exceeds that under A.\n(3) Because both attain identical nominal GDP, real money balances under the two responses are equal.",
+    "imageUrl": "q38.png",
+    "options": {
+      "A": "只有（1）、（3）\n(1) and (3) only",
+      "B": "只有（1）、（2）\n(1) and (2) only",
+      "C": "只有（2）、（3）\n(2) and (3) only",
+      "D": "只有（3）\n(3) only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 39,
+    "section": "",
+    "category": "國民收入決定及價格水平/Determination of national income and price level",
+    "questionText": "圖中某經濟原處於短期均衡 E₀。政府的目標是令短期均衡產出達到充分就業水平 Yf，而物價水平不高於圖中的 Pa。政府可採用單獨的需求管理政策（不改變 SRAS），或單獨的供應改善政策（不改變 AD₀）；可連續調整幅度，LRAS 不變。根據圖中曲線位置，單獨需求管理政策____達成兩項目標；單獨供應改善政策____達成兩項目標。\nThe economy in the figure initially has short-run equilibrium E₀. The government wants short-run equilibrium output to reach full-employment output Yf while the price level does not exceed Pa. It can use either demand management alone (leaving SRAS unchanged) or supply improvement alone (leaving AD₀ unchanged); the magnitude can be adjusted continuously, and LRAS is unchanged. From the figure, demand management alone ____ achieve both objectives; supply improvement alone ____ achieve both objectives.",
+    "imageUrl": "q39.png",
+    "options": {
+      "A": "能……不能\ncan ...... cannot",
+      "B": "不能……不能\ncannot ...... cannot",
+      "C": "能……能\ncan ...... can",
+      "D": "不能……能\ncannot ...... can"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 40,
+    "section": "",
+    "category": "宏觀經濟問題和政策/Macroeconomic problems and policies",
+    "questionText": "某經濟原處長期均衡 E₀。政府同時改變每單位產出的收費及政府對本地新產出的購買，短期均衡移至 E₁。其後政府維持兩項政策，中央銀行進行公開市場操作，令短期均衡移至 E₂，產出回復原水平。假設政府購買只影響 AD，產出收費只影響 SRAS，公開市場操作只影響 AD；AD 與 SRAS 只會平行移動，LRAS 不變。下列哪項與圖相符？\nAn economy initially has long-run equilibrium E₀. The government changes both a charge per unit of output and its purchases of newly produced domestic output, moving short-run equilibrium to E₁. The government retains both policies while the central bank conducts an open-market operation, moving short-run equilibrium to E₂ at the original output level. Assume government purchases affect AD alone, the output charge affects SRAS alone, and the open-market operation affects AD alone. AD and SRAS shift only in parallel; LRAS is unchanged. Which is consistent with the figure?",
+    "imageUrl": "q40.png",
+    "options": {
+      "A": "提高產出收費；增加政府購買；中央銀行出售債券。\nRaise the output charge; increase government purchases; the central bank sells bonds.",
+      "B": "提高產出收費；減少政府購買；中央銀行購入債券。\nRaise the output charge; decrease government purchases; the central bank buys bonds.",
+      "C": "降低產出收費；增加政府購買；中央銀行購入債券。\nLower the output charge; increase government purchases; the central bank buys bonds.",
+      "D": "降低產出收費；減少政府購買；中央銀行出售債券。\nLower the output charge; decrease government purchases; the central bank sells bonds."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 41,
+    "section": "",
+    "category": "國際貿易和金融/International trade and finance",
+    "questionText": "某經濟的常住廠商為非常住客戶提供衛星數據分析，首期預收整項服務費，首期及末期各完成部分服務。同一廠商聘用一家非常住廠商，首期完成全部受聘服務，末期才收取服務費；兩份服務合約的總費用相同。該經濟的常住廠商亦在首期取得一筆海外投資股息的收款權，末期才收款。股息金額低於尚待末期完成的出口服務價值。末期該廠商向海外捐出一筆款項，金額低於該股息。假設國際收支按應計基礎記錄，捐款為經常轉移，沒有其他跨境交易。下列哪些陳述是正確的？\n(1) 首期錄得經常帳逆差，儘管跨境現金收入高於跨境現金支出。\n(2) 末期收取股息及支付服務費，使末期的海外要素收入淨值為正。\n(3) 合計兩期的經常帳差額為正，而末期經常帳亦錄得順差。\nA resident firm provides satellite-data analysis to a non-resident customer, receiving the entire service fee in advance in the initial period and performing part of the service in each of the initial and final periods. The resident firm hires a non-resident firm, which performs its entire contracted service in the initial period but is paid in the final period. The two service contracts have equal total fees. The resident firm also becomes entitled to a dividend on an overseas investment in the initial period, receiving the cash in the final period. The dividend is smaller than the value of the export service still to be performed in the final period. In the final period the firm donates an amount abroad smaller than that dividend. Assume balance-of-payments recording on an accrual basis, the donation is a current transfer, and there are no other cross-border transactions. Which statements are correct?\n(1) The initial period has a current-account deficit even though cross-border cash receipts exceed cross-border cash payments.\n(2) Receiving the dividend and paying the service fee in the final period makes net factor income from abroad positive in that period.\n(3) The combined current-account balance over the two periods is positive, and the final period also has a current-account surplus.",
+    "imageUrl": "q41.png",
+    "options": {
+      "A": "只有（1）、（2）\n(1) and (2) only",
+      "B": "只有（1）、（3）\n(1) and (3) only",
+      "C": "只有（2）、（3）\n(2) and (3) only",
+      "D": "只有（2）\n(2) only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 42,
+    "section": "",
+    "category": "國際貿易和金融/International trade and finance",
+    "questionText": "圖中顯示某小型開放經濟的工業隔熱材料市場，國際價格為 Pw。政府可對每單位進口徵收相同關稅 t，並向本地生產者就每單位本地產量提供相同補貼 s。圖中 Pa−Pw、Pb−Pa 及 Pc−Pb 相等。假設政策後仍可按國際價格進口，消費者與生產者分別面對含關稅價及另加補貼的價格。政府要求本地產量不少於 2q、本地消費量不少於 3q，且關稅收入須足以支付全部補貼。哪個政策組合可達標？\nThe figure shows the industrial insulation-material market of a small open economy with world price Pw. The government can levy a uniform tariff t per imported unit and pay domestic producers a uniform subsidy s per unit of domestic output. The price differences Pa−Pw, Pb−Pa and Pc−Pb are equal. Imports remain available at the world price; consumers face the tariff-inclusive price and producers additionally receive the subsidy. The government requires domestic production of at least 2q, domestic consumption of at least 3q, and tariff revenue sufficient to fund the entire subsidy. Which policy combination meets the targets?",
+    "imageUrl": "q42.png",
+    "options": {
+      "A": "t = Pa−Pw；s = Pb−Pw\nt = Pa−Pw; s = Pb−Pw",
+      "B": "t = Pc−Pw；s = 0\nt = Pc−Pw; s = 0",
+      "C": "t = Pb−Pw；s = Pa−Pw\nt = Pb−Pw; s = Pa−Pw",
+      "D": "t = Pa−Pw；s = Pa−Pw\nt = Pa−Pw; s = Pa−Pw"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 43,
+    "section": "",
+    "category": "國際貿易和金融/International trade and finance",
+    "questionText": "甲、乙兩經濟各可將工時用於生產氣象浮標或防腐塗料。表列每單位產量所需工時，工時投入可分割，生產力不變。起初兩地均生產兩種貨品，且可行產量足以作以下調整；兩種產量均可分割。現擬由乙減產若干浮標，甲增加同量浮標；兩地各自總工時不變，因而改變塗料產量。若要使兩地合計塗料產量增加 11 單位，且合計浮標產量不變，須轉移多少單位浮標的生產？（答案取至小數點後兩位。）\n\n| 每單位所需工時 | 甲 | 乙 |\n|---|---:|---:|\n| 浮標 | 21 | 39 |\n| 塗料 | 33 | 22 |\nEconomies A and B can allocate labour-hours to weather buoys or anti-corrosion coating. The table shows labour-hours per unit, with divisible labour-hours and constant productivity. Initially both produce both goods and have sufficient feasible output for the following adjustment; output of both goods is divisible. B plans to reduce buoy production and A to increase buoy production by the same amount; each economy’s total labour-hours remain unchanged, altering coating output. To increase combined coating output by 11 units while keeping combined buoy output unchanged, how many units of buoy production must be transferred? (Give the answer to two decimal places.)\n\n| Labour-hours per unit | A | B |\n|---|---:|---:|\n| Buoy | 21 | 39 |\n| Coating | 33 | 22 |",
+    "imageUrl": "q43.png",
+    "options": {
+      "A": "4.57 單位\n4.57 units",
+      "B": "6.21 單位\n6.21 units",
+      "C": "9.68 單位\n9.68 units",
+      "D": "17.29 單位\n17.29 units"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 44,
+    "section": "",
+    "category": "國際貿易和金融/International trade and finance",
+    "questionText": "某香港買家比較兩種功能相同的設備。甲地設備以甲幣報價，乙地設備以乙幣報價，首期兩者的港元價格相同。表中匯率為每單位左方貨幣可換取的右方貨幣數量。甲地廠商一直維持甲幣報價；乙地廠商在中期匯率變動後立即調整乙幣報價，使其設備的港元價格回復首期水平，其後維持該乙幣報價。假設沒有其他成本。下列哪些陳述是正確的？\n\n| 匯率 | 首期 | 中期 | 末期 |\n|---|---:|---:|---:|\n| 甲幣兌港元 | 4.4 | 6.6 | 5.72 |\n| 甲幣兌乙幣 | 14.6 | 17.52 | 21.9 |\n(1) 乙幣兌港元先升值，後貶值至低於首期水平。\n(2) 甲地設備相對乙地設備的價格從首期至中期及從中期至末期均上升。\n(3) 末期購買乙地設備的港元開支高於首期購買相同數量甲地設備的開支。\nA Hong Kong buyer compares two devices with identical functions. The device from economy A is quoted in currency A and the device from economy B in currency B. Initially their HK dollar prices are equal. Each exchange rate in the table is the amount of the currency on the right obtainable for one unit of the currency on the left. A’s firm keeps its currency-A quotation unchanged. Immediately after the middle-period exchange-rate changes, B’s firm adjusts its currency-B quotation to restore its device’s initial HK dollar price, then keeps that currency-B quotation unchanged. Assume no other costs. Which statements are correct?\n\n| Exchange rate | Initial | Middle | Final |\n|---|---:|---:|---:|\n| Currency A to HK dollars | 4.4 | 6.6 | 5.72 |\n| Currency A to currency B | 14.6 | 17.52 | 21.9 |\n(1) Currency B appreciates against the HK dollar and then depreciates below its initial level.\n(2) A’s device becomes more expensive relative to B’s device both from initial to middle and from middle to final.\n(3) Final HK dollar expenditure on B’s device exceeds initial expenditure on the same quantity of A’s device.",
+    "imageUrl": "q44.png",
+    "options": {
+      "A": "只有（1）、（3）\n(1) and (3) only",
+      "B": "只有（1）、（2）\n(1) and (2) only",
+      "C": "只有（2）、（3）\n(2) and (3) only",
+      "D": "只有（3）\n(3) only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 45,
+    "section": "",
+    "category": "國際貿易和金融/International trade and finance",
+    "questionText": "某假設經濟實行固定匯率制度，貨幣當局承諾按固定匯率向銀行買賣儲備貨幣；買賣均以本地貨幣儲備結算。某期內，銀行向當局買入及賣出儲備貨幣。當局另持有以第三種貨幣計值的外國資產；該貨幣兌儲備貨幣升值，當局沒有買賣該項資產。假設外匯儲備只由儲備貨幣及該項第三貨幣資產組成，各資產以其計值貨幣計算的價格不變，且沒有其他改變貨幣基礎或外匯儲備的交易。期末貨幣基礎減少，但以本地貨幣計算的外匯儲備總值增加。哪項正確？\nA hypothetical economy operates a fixed exchange-rate arrangement. Its authority undertakes to buy and sell reserve currency to banks at a fixed rate, settling transactions in domestic bank reserves. During a period banks both buy and sell reserve currency to the authority. The authority also holds foreign assets denominated in a third currency which appreciates against the reserve currency; it does not trade those assets. Assume foreign reserves consist of the reserve currency and the stated third-currency assets alone, each asset’s own-currency price is unchanged, and no other transactions change the monetary base or foreign reserves. The monetary base falls, yet the domestic-currency value of foreign reserves rises. Which is correct?",
+    "imageUrl": "q45.png",
+    "options": {
+      "A": "銀行淨賣出儲備貨幣；第三貨幣資產的估值增幅超過干預減少的儲備值。\nBanks sell reserve currency on net; valuation gains on third-currency assets exceed the reserve loss from intervention.",
+      "B": "銀行淨買入儲備貨幣；第三貨幣資產的估值增幅低於干預減少的儲備值。\nBanks buy reserve currency on net; valuation gains on third-currency assets are below the reserve loss from intervention.",
+      "C": "銀行淨賣出儲備貨幣；第三貨幣資產的估值增幅低於干預減少的儲備值。\nBanks sell reserve currency on net; valuation gains on third-currency assets are below the reserve loss from intervention.",
+      "D": "銀行淨買入儲備貨幣；第三貨幣資產的估值增幅超過干預減少的儲備值。\nBanks buy reserve currency on net; valuation gains on third-currency assets exceed the reserve loss from intervention."
+    },
+    "correctAnswer": "D"
+  }
+]

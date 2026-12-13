@@ -1,0 +1,506 @@
+[
+  {
+    "questionNumber": 1,
+    "section": "A",
+    "category": "營養和消化/Nutrition and Digestion",
+    "questionText": "一個消化及吸收的模型用兩種標記分別追蹤食物的蛋白質和澱粉。每種標記的初始量均為 $100$ 個單位。小分子產物形成後，部分被吸收，其餘隨未消化物排出。標記不會在模型內消失或轉換成其他物質。異常模型排出物內，蛋白質標記有 $50$ 個單位仍在大分子中，$10$ 個單位在小分子中；澱粉標記則分別有 $10$ 和 $45$ 個單位。\n可對兩類養料分別進行兩種改動：D 使尚未消化的大分子有一半轉成可吸收的小分子，在吸收前完成轉化，小分子的吸收比例維持不變；U 不改變消化量，但使小分子吸收比例升至 $100\\%$。每類養料可接受一種改動。\n\n若要使兩類養料各有至少 $60$ 個標記單位被吸收，以下哪項配對可行？\nA digestion and absorption model tracks dietary protein and starch with separate labels. The initial amount of each label is $100$ units. Some small-molecule products are absorbed and the remainder leaves with undigested material. Labels are neither lost nor converted into other substances in the model. In the abnormal model, the protein label in the egested material comprises $50$ units in large molecules and $10$ units in small molecules; the corresponding starch readings are $10$ and $45$ units.\nTwo modifications can be applied separately to the two nutrients: D converts half of the remaining undigested large molecules into absorbable small molecules before absorption, without changing the fraction of small molecules absorbed; U leaves digestion unchanged but raises the fraction of small molecules absorbed to $100\\%$. Each nutrient may receive one modification.\n\nWhich pairing would allow at least $60$ label units of each nutrient to be absorbed?",
+    "imageUrl": "q1.png",
+    "options": {
+      "A": "蛋白質：D；澱粉：U\nProtein: D; starch: U",
+      "B": "蛋白質：U；澱粉：D\nProtein: U; starch: D",
+      "C": "蛋白質：D；澱粉：D\nProtein: D; starch: D",
+      "D": "蛋白質：U；澱粉：U\nProtein: U; starch: U"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 2,
+    "section": "A",
+    "category": "氣體交換/Gas Exchange",
+    "questionText": "第 2 至 3 題參考下圖。兩個氣體交換模型 P 和 Q 各有一層讓氧和二氧化碳通過的薄膜，分隔流動的氣體和血液。氣體和血液均持續流動。各氣體百分率及流量已換算至相同溫度和壓力；每個模型的氣體流入和流出體積流量相同（儀器已作體積校正）。\n\n以下哪些陳述是正確的？\n(1) P 和 Q 內每分鐘由氣體進入血液的氧體積相同。\n(2) P 和 Q 內每分鐘由血液進入氣體的二氧化碳體積相同。\n(3) P 的氣體與血液之間每分鐘交換的兩種氣體總體積較 Q 大。\nDirections: Questions 2 and 3 refer to the diagram. Gas-exchange models P and Q each have a thin membrane permeable to oxygen and carbon dioxide, separating flowing gas and blood. Both streams flow continuously. Gas percentages and flow rates have been corrected to the same temperature and pressure; the inlet and outlet gas volume flow rates of each model are equal after correction.\n\nWhich of the following statements are correct?\n(1) The volume of oxygen entering the blood from the gas per minute is the same in P and Q.\n(2) The volume of carbon dioxide entering the gas from the blood per minute is the same in P and Q.\n(3) The combined volume of the two gases exchanged per minute is greater in P than in Q.",
+    "imageUrl": "q2.png",
+    "options": {
+      "A": "只有 (1) 和 (2)\n(1) and (2) only",
+      "B": "只有 (1) 和 (3)\n(1) and (3) only",
+      "C": "只有 (2) 和 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 和 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 3,
+    "section": "A",
+    "category": "物質轉運/Transport",
+    "questionText": "第 2 至 3 題參考下圖。兩個氣體交換模型 P 和 Q 各有一層讓氧和二氧化碳通過的薄膜，分隔流動的氣體和血液。氣體和血液均持續流動。各氣體百分率及流量已換算至相同溫度和壓力；每個模型的氣體流入和流出體積流量相同（儀器已作體積校正）。\n\n若模型內血液不消耗氧，而由氣體移出的氧均進入血液，以下哪項正確比較 P 與 Q 的流出血液含氧量？\nDirections: Questions 2 and 3 refer to the diagram. Gas-exchange models P and Q each have a thin membrane permeable to oxygen and carbon dioxide, separating flowing gas and blood. Both streams flow continuously. Gas percentages and flow rates have been corrected to the same temperature and pressure; the inlet and outlet gas volume flow rates of each model are equal after correction.\n\nIf blood does not consume oxygen in the models and the oxygen removed from the gas enters the blood, which comparison of the oxygen content of the outgoing blood in P and Q is correct?",
+    "imageUrl": "q3.png",
+    "options": {
+      "A": "P 比 Q 低 $0.060$ mL 氧/mL 血。\nP is $0.060$ mL oxygen/mL blood lower than Q.",
+      "B": "P 比 Q 高 $0.030$ mL 氧/mL 血。\nP is $0.030$ mL oxygen/mL blood higher than Q.",
+      "C": "P 比 Q 高 $0.060$ mL 氧/mL 血。\nP is $0.060$ mL oxygen/mL blood higher than Q.",
+      "D": "P 比 Q 低 $0.030$ mL 氧/mL 血。\nP is $0.030$ mL oxygen/mL blood lower than Q."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 4,
+    "section": "A",
+    "category": "營養和消化/Nutrition and Digestion",
+    "questionText": "在一個短時間的肝細胞營養同化模型中，研究員追蹤由腸道吸收的三批已標記氨基酸 P、Q、R。每批均含碳和氮標記；圖中列出各批的標記量。每批可完整地分配至蛋白質合成或脫氨作用，不能拆分。在脫氨作用中，該批的氮標記全進入尿素，碳標記則全進入糖原（經非含氮產物）。蛋白質合成保留兩種標記。研究期間形成的新蛋白質含 $11$ 個單位的碳標記，而尿素含 $7$ 個單位的氮標記。另有一批已吸收的葡萄糖 S，其碳標記全進入糖原；S 不含氮，不能在本模型中用於合成蛋白質。\n\n以下哪個組合正確顯示用於合成蛋白質的批次，以及新形成糖原內的碳標記總量？\nIn a short-term liver-cell nutrient assimilation model, researchers track three batches of labelled amino acids P, Q and R absorbed from the gut. Each carries carbon and nitrogen labels; the diagram gives the label amounts. Each batch can be assigned intact to protein synthesis or deamination, without splitting. During deamination, its nitrogen label enters urea and its carbon label enters glycogen via nitrogen-free products. Protein synthesis retains both labels. Newly formed protein contains $11$ carbon-label units and urea contains $7$ nitrogen-label units. A further batch of absorbed glucose S carries carbon label which all enters glycogen; S contains no nitrogen and cannot contribute to protein synthesis in this model.\n\nWhich combination correctly identifies the batches used in protein synthesis and the total carbon label in newly formed glycogen?",
+    "imageUrl": "q4.png",
+    "options": {
+      "A": "P、Q；$6$ 個單位\nP and Q; $6$ units",
+      "B": "P、R；$6$ 個單位\nP and R; $6$ units",
+      "C": "P、Q；$11$ 個單位\nP and Q; $11$ units",
+      "D": "P、R；$11$ 個單位\nP and R; $11$ units"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 5,
+    "section": "A",
+    "category": "物質轉運/Transport",
+    "questionText": "第 5 至 7 題參考下圖。某種穴居哺乳動物有兩種可遺傳的血紅蛋白類型 R 和 S。研究員在正常及較低的吸入氧水平下量度每 100 mL 血液離開肺及離開活躍組織時的含氧量。另在低氧環境下飼養兩組動物，記錄存活及繁殖情況；後代按每個原組成員的繁殖貢獻計算。兩組每隻成年動物的血流量在比較時相同。\n\n另建一個循環模型，兩條並聯的血流分別具有圖中 R 和 S 的含氧量特性；每條血流在同一環境下的離肺及離組織含氧量與圖中相同。兩條血流離開組織後混合，總血流量維持不變。\n以下哪些陳述是正確的？\n(1) 低氧時，若混合血的含氧量是 $10.0$ mL 氧/$100$ mL 血，S 的血流量較 R 大。\n(2) 低氧時，若兩條血流的流量相同，混合血在組織釋放的氧佔離肺所載氧的比例，較正常氧水平時高。\n(3) 低氧時，即使把 R 的血流量降至零（以 S 補足總血流量），釋放給組織的氧仍較正常氧水平下兩條血流量相同時少。\nDirections: Questions 5 to 7 refer to the diagram. A burrowing mammal has two heritable haemoglobin types R and S. Researchers measure oxygen content per 100 mL of blood leaving the lungs and leaving active tissues at normal and reduced inspired oxygen levels. They also record survival and reproduction in two groups kept under reduced oxygen, assigning offspring contributions to original group members. Adult blood flow per individual is equal in the comparisons.\n\nA further circulation model has two parallel blood streams with the oxygen-content characteristics of R and S in the diagram. The lung-outlet and tissue-outlet contents of each stream under a given condition are as shown. The streams mix after leaving the tissues; total blood flow is constant.\nWhich of the following statements are correct?\n(1) Under reduced oxygen, if the mixed blood contains $10.0$ mL oxygen per $100$ mL blood, the flow of S exceeds that of R.\n(2) With equal flow in the two streams, the fraction of oxygen carried from the lungs that is released to the tissues is higher under reduced oxygen than at normal oxygen.\n(3) Under reduced oxygen, even if R flow is reduced to zero (with S replacing it to maintain total flow), oxygen released to the tissues is less than at normal oxygen with equal flow in both streams.",
+    "imageUrl": "q5.png",
+    "options": {
+      "A": "只有 (1) 和 (2)\n(1) and (2) only",
+      "B": "只有 (1) 和 (3)\n(1) and (3) only",
+      "C": "只有 (2) 和 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 和 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 6,
+    "section": "A",
+    "category": "生物多樣性和進化/Biodiversity and Evolution",
+    "questionText": "第 5 至 7 題參考下圖。某種穴居哺乳動物有兩種可遺傳的血紅蛋白類型 R 和 S。研究員在正常及較低的吸入氧水平下量度每 100 mL 血液離開肺及離開活躍組織時的含氧量。另在低氧環境下飼養兩組動物，記錄存活及繁殖情況；後代按每個原組成員的繁殖貢獻計算。兩組每隻成年動物的血流量在比較時相同。\n\n若以每隻起初在組內的成年動物平均貢獻的後代數目比較兩類動物在低氧環境下的繁殖成效，哪項結論獲圖中數據支持？\nDirections: Questions 5 to 7 refer to the diagram. A burrowing mammal has two heritable haemoglobin types R and S. Researchers measure oxygen content per 100 mL of blood leaving the lungs and leaving active tissues at normal and reduced inspired oxygen levels. They also record survival and reproduction in two groups kept under reduced oxygen, assigning offspring contributions to original group members. Adult blood flow per individual is equal in the comparisons.\n\nIf reproductive success under reduced oxygen is compared using the mean offspring contribution per adult originally in each group, which conclusion is supported by the data?",
+    "imageUrl": "q6.png",
+    "options": {
+      "A": "R 與 S 兩類的繁殖成效大致相同。\nR and S have approximately equal reproductive success.",
+      "B": "R 的繁殖成效是 S 的 $1.5$ 倍。\nR has $1.5$ times the reproductive success of S.",
+      "C": "S 的繁殖成效是 R 的 $1.5$ 倍。\nS has $1.5$ times the reproductive success of R.",
+      "D": "S 的繁殖成效是 R 的 $2.0$ 倍。\nS has $2.0$ times the reproductive success of R."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 7,
+    "section": "A",
+    "category": "生物多樣性和進化/Biodiversity and Evolution",
+    "questionText": "第 5 至 7 題參考下圖。某種穴居哺乳動物有兩種可遺傳的血紅蛋白類型 R 和 S。研究員在正常及較低的吸入氧水平下量度每 100 mL 血液離開肺及離開活躍組織時的含氧量。另在低氧環境下飼養兩組動物，記錄存活及繁殖情況；後代按每個原組成員的繁殖貢獻計算。兩組每隻成年動物的血流量在比較時相同。\n\n另有紀錄顯示，原來 R 組的母代在低氧下繁殖，S 組的母代在正常氧水平下繁殖。研究員擬分辨血紅蛋白類型與母代氧水平是否影響後代在不同氧水平下的繁殖貢獻。兩類型在兩種母代氧水平下均可取得足夠數目的後代。各方案均控制食物、年齡和飼養時間。以下哪項方案能有效分辨血紅蛋白類型對氧水平改變的反應，而不混淆母代氧水平的影響或因存活而改變比較的基礎？\nDirections: Questions 5 to 7 refer to the diagram. A burrowing mammal has two heritable haemoglobin types R and S. Researchers measure oxygen content per 100 mL of blood leaving the lungs and leaving active tissues at normal and reduced inspired oxygen levels. They also record survival and reproduction in two groups kept under reduced oxygen, assigning offspring contributions to original group members. Adult blood flow per individual is equal in the comparisons.\n\nFurther records show that the mothers of the original R group reproduced under reduced oxygen, whereas the mothers of the S group reproduced at normal oxygen. Researchers wish to distinguish the effects of haemoglobin type and maternal oxygen conditions on offspring reproductive contribution under different oxygen levels. Sufficient offspring of both types are available from mothers at either oxygen level. Food, age and rearing duration are controlled in each proposal. Which arrangement can distinguish type-specific responses to oxygen changes without confounding maternal oxygen conditions or changing the basis of comparison through survival?",
+    "imageUrl": "q7.png",
+    "options": {
+      "A": "按類型及母代氧水平分層；各層在與母代相同氧水平飼養，以原組成員計算繁殖貢獻。\nStratify by type and maternal oxygen; rear each stratum at its maternal oxygen level and calculate reproductive contribution per original member.",
+      "B": "按類型及母代氧水平分層；各層隨機分配至兩種氧水平，以原組成員計算繁殖貢獻。\nStratify by type and maternal oxygen; randomly allocate each stratum to both oxygen levels and calculate reproductive contribution per original member.",
+      "C": "按類型及母代氧水平分層；各層隨機分配至兩種氧水平，以存活個體計算繁殖貢獻。\nStratify by type and maternal oxygen; randomly allocate each stratum to both oxygen levels and calculate reproductive contribution per surviving member.",
+      "D": "每類型選取不同母代氧水平的後代；各類型隨機分配至兩種氧水平，以原組成員計算繁殖貢獻。\nSelect offspring from a different maternal oxygen level for each type; randomly allocate each type to both oxygen levels and calculate reproductive contribution per original member."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 8,
+    "section": "A",
+    "category": "生物多樣性和進化/Biodiversity and Evolution",
+    "questionText": "一種小型草地爬行動物的背部有兩種斑紋表現 P 和 Q。研究員已證實在相同飼養條件下，各家系有可遺傳的斑紋差異，可按共同環境中的典型斑紋分為 P、Q 家系；成體斑紋亦可因背景而改變。將兩個初始組成相近的封閉種群分別飼養於有深色及淺色背景的圍欄，兩者均經歷相同光照。成體可繁殖一季，然後死亡。深色背景圍欄在成體死亡前有較高比例的 P。研究員認為深色背景下 P 的可遺傳特徵因自然選擇而增加，而非成體改變斑紋所致。\n\n比較兩個種群時，以下哪項額外結果最能補足由環境差異至可遺傳特徵頻率改變的因果關係？\nA small grassland reptile has two dorsal pattern phenotypes, P and Q. Researchers have established heritable pattern differences between families, classifying them as P or Q families by their typical pattern in a common environment; adult patterns can also change with background. Two closed populations with similar initial compositions are kept in enclosures with dark or pale backgrounds, both under the same illumination. Adults reproduce for one season and then die. Before adult death, the dark-background enclosure has a higher proportion of P. Researchers argue that the heritable P trait becomes more frequent on the dark background through natural selection rather than through adults changing their patterns.\n\nWhen comparing the two populations, which additional result would best complete the causal link from the environmental difference to a change in frequency of the heritable trait?",
+    "imageUrl": "q8.png",
+    "options": {
+      "A": "深色背景下 P 家系每名原成體的後代較 Q 多；深色組後代在共同環境中較多呈 P。\nP families contribute more offspring per original adult than Q on dark backgrounds; dark-group offspring show a higher P proportion in a common environment.",
+      "B": "深色背景內成體 P 的比例增加；按死亡前的斑紋分類，P 個體較重且產卵量較高。\nAdult P proportions rise on dark backgrounds; when classified by their patterns before death, P adults are heavier and produce more eggs.",
+      "C": "兩圍欄成體移到共同背景後，P 的比例相近，但深色背景圍欄原有較多能孵化的卵。\nAdult P proportions become similar after transfer to a common background, but the dark-background enclosure originally has more hatchable eggs.",
+      "D": "深色背景內新孵化的後代較多呈 P；從兩圍欄取出的 P 成體在相同背景下均保持原有斑紋。\nMore hatchlings show P within the dark enclosure, and adults with P patterns taken from both enclosures retain those patterns when transferred to a common background."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 9,
+    "section": "A",
+    "category": "分子遺傳學/Molecular Genetics",
+    "questionText": "下圖列出某基因的原有 mRNA 及兩種突變型 mRNA 的一段序列。核糖體已由上游開始轉譯，圖中三聯體均按原有閱讀次序排列。 除圖中所示的改變外，三者的序列相同。\n\n以下哪些陳述是正確的？\n(1) 突變型 M 所產生的多肽在這一段有兩個不同的氨基酸。\n(2) 突變型 N 所產生的多肽在這一段有一個不同的氨基酸。\n(3) 突變型 N 與原有 mRNA 所指定的多肽具有相同長度。\nThe figure shows a segment of the original mRNA of a gene and of two mutant mRNAs. Translation has already started upstream; the triplets shown are aligned in the original reading order. Apart from the changes shown, the three sequences are identical.\n\nWhich of the following statements are correct?\n(1) The polypeptide produced from mutant M has two different amino acids in this segment.\n(2) The polypeptide produced from mutant N has one different amino acid in this segment.\n(3) The polypeptides specified by mutant N and the original mRNA have the same length.",
+    "imageUrl": "q9.png",
+    "options": {
+      "A": "只有 (1) 和 (2)\n(1) and (2) only",
+      "B": "只有 (1) 和 (3)\n(1) and (3) only",
+      "C": "只有 (2) 和 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 和 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 10,
+    "section": "A",
+    "category": "分子遺傳學/Molecular Genetics",
+    "questionText": "研究員把一個雙鏈 DNA 分子（兩條鏈均帶標記）置於只有未帶標記核苷酸的環境中，讓它進行多輪複製。各輪所有 DNA 分子均複製一次，原有的 DNA 鏈不會被分解。下圖顯示某輪完成後的全部 DNA 分子。\n\n按 DNA 的半保留複製方式，哪項正確描述緊接圖示一輪之前的 DNA 分子？\nResearchers place one double-stranded DNA molecule, both strands labelled, in a medium containing only unlabelled nucleotides and allow repeated replication. Every DNA molecule replicates once per round; original strands are not degraded. The figure shows all DNA molecules at the end of a round.\n\nAccording to semiconservative DNA replication, which description of the DNA molecules immediately before the round shown is correct?",
+    "imageUrl": "q10.png",
+    "options": {
+      "A": "$1$ 個帶一條標記鏈，$3$ 個不帶標記鏈。\n$1$ with one labelled strand, $3$ with no labelled strands.",
+      "B": "$2$ 個各帶一條標記鏈，$2$ 個不帶標記。\n$2$ each with one labelled strand, $2$ with no labelled strands.",
+      "C": "$4$ 個各帶一條標記鏈，未有不帶標記的分子。\n$4$ each with one labelled strand, with no unlabelled molecules.",
+      "D": "$1$ 個帶兩條標記鏈，$3$ 個不帶標記鏈。\n$1$ with two labelled strands, $3$ with no labelled strands."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 11,
+    "section": "A",
+    "category": "細胞/Cells",
+    "questionText": "第 11 至 12 題參考下圖。研究員觀察一種卵生動物在卵殼內的早期胚胎。於觀察期間，胚胎沒有細胞死亡。細胞核的 DNA 總量及細胞數目在相鄰時段的平均變化如下圖。圖中的 T 時刻有$6$ 個已完成分裂的細胞，外界養料尚未進入卵內。\n\n哪項對 P、Q 兩時段的詮釋最合理？\nDirections: Questions 11 and 12 refer to the diagram. Researchers observe the early embryo of an egg-laying animal inside its egg shell. No embryonic cells die during observation. Mean changes in total nuclear DNA and cell number in successive periods are shown. At time T there are $6$ cells that have completed division, and external nutrients have not yet entered the egg.\n\nWhich interpretation of periods P and Q is most reasonable?",
+    "imageUrl": "q11.png",
+    "options": {
+      "A": "P 主要有 DNA 複製，Q 主要有胞質分裂。\nMainly DNA replication in P and cytokinesis in Q.",
+      "B": "P 主要有細胞融合，Q 主要有 DNA 分解。\nMainly cell fusion in P and DNA breakdown in Q.",
+      "C": "P 主要有胞質分裂，Q 主要有 DNA 複製。\nMainly cytokinesis in P and DNA replication in Q.",
+      "D": "P 主要有細胞死亡，Q 主要有 DNA 複製。\nMainly cell death in P and DNA replication in Q."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 12,
+    "section": "A",
+    "category": "生殖、生長和發育/Reproduction, Growth and Development",
+    "questionText": "第 11 至 12 題參考下圖。研究員觀察一種卵生動物在卵殼內的早期胚胎。於觀察期間，胚胎沒有細胞死亡。細胞核的 DNA 總量及細胞數目在相鄰時段的平均變化如下圖。圖中的 T 時刻有$6$ 個已完成分裂的細胞，外界養料尚未進入卵內。\n\n由 T 起，圖中$3$ 個表層前體和 $3$ 個內部前體各自沿其指定的發育途徑分裂。到觀察時刻，每個前體的後代均完成一輪或兩輪有絲分裂；同一前體的後代完成相同輪數。某時刻胚胎恰有 $20$ 個細胞，其中內部細胞比表層細胞多。哪個組合可能是當時的細胞數目？\nDirections: Questions 11 and 12 refer to the diagram. Researchers observe the early embryo of an egg-laying animal inside its egg shell. No embryonic cells die during observation. Mean changes in total nuclear DNA and cell number in successive periods are shown. At time T there are $6$ cells that have completed division, and external nutrients have not yet entered the egg.\n\nFrom T onwards, the $3$ surface precursors and $3$ inner precursors divide along their respective developmental pathways. At the observation time, each precursor lineage has completed either one or two rounds of mitosis, with all descendants of the same precursor completing the same number of rounds. At a certain time the embryo has exactly $20$ cells, with more inner cells than surface cells. Which combination of cell numbers is possible?",
+    "imageUrl": "q12.png",
+    "options": {
+      "A": "表層：$12$；內部：$8$\nSurface: $12$; inner: $8$",
+      "B": "表層：$9$；內部：$11$\nSurface: $9$; inner: $11$",
+      "C": "表層：$6$；內部：$14$\nSurface: $6$; inner: $14$",
+      "D": "表層：$8$；內部：$12$\nSurface: $8$; inner: $12$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 13,
+    "section": "A",
+    "category": "植物/Plants",
+    "questionText": "研究員把同一種在欠缺 J 和 K 的營養液中生長的草本植物隨機分組，分別供應含礦物質 J、K 或兩者的營養液，另設不含兩者的對照裝置。其他礦物質供應充足。圖中顯示各組最初和七日後的平均乾重。\n\n以下哪些陳述是正確的？\n(1) 在 K 的供應情況不變時，加入 J 均增加平均乾重的增幅。\n(2) 在 J 的供應情況不變時，加入 K 均增加平均乾重的增幅。\n(3) 同時加入 J 和 K 所增加的乾重少於兩者分別加入的增幅總和（相對對照裝置）。\nResearchers randomly allocate herbaceous plants of one species grown in a nutrient solution lacking J and K to nutrient solutions containing mineral J, mineral K, or both, with a control lacking both. Other minerals are supplied in sufficient amounts. The diagram shows mean initial and final dry masses after seven days.\n\nWhich of the following statements are correct?\n(1) Adding J increases the gain in mean dry mass regardless of whether K is supplied.\n(2) Adding K increases the gain in mean dry mass regardless of whether J is supplied.\n(3) The extra dry mass gained by adding both J and K is smaller than the sum of the separate extra gains relative to the control.",
+    "imageUrl": "q13.png",
+    "options": {
+      "A": "只有 (1) 和 (2)\n(1) and (2) only",
+      "B": "只有 (1) 和 (3)\n(1) and (3) only",
+      "C": "只有 (2) 和 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 和 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 14,
+    "section": "A",
+    "category": "植物/Plants",
+    "questionText": "研究員追蹤一株草本植物在一段生長期間的氮和鎂收支。初期及末期把葉組織分成原有葉片 P 和期間長成的新葉 Q。開始時 Q 的質量及礦物質含量可視為零。圖中列出 P 和 Q 的乾重及每克乾重的元素含量。根和莖內兩種元素的總量在期間均維持不變，期間沒有葉片脫落，也沒有元素流失至外界。兩種元素均可在植物內轉運。\n\n在該期間，哪個組合正確顯示 (i) 從 P 淨轉出的元素量佔 Q 最終該元素量的比例較高者，以及 (ii) 根從外界淨吸收量較大者？\nResearchers track nitrogen and magnesium balances in a herbaceous plant during growth. At the start and end, leaf tissue is classified as original leaves P and newly developed leaves Q. At the start, the mass and mineral content of Q can be regarded as zero. The diagram gives dry masses and elemental contents per gram of dry mass for P and Q. Total amounts of each element in roots and stems remain unchanged; no leaves are shed and neither element is lost to the surroundings. Both elements can be transported within the plant.\n\nWhich combination correctly identifies (i) the element with the larger net amount exported from P as a fraction of its final amount in Q, and (ii) the element with the greater net uptake by the roots from the surroundings during the period?",
+    "imageUrl": "q14.png",
+    "options": {
+      "A": "(i) 氮；(ii) 氮\n(i) nitrogen; (ii) nitrogen",
+      "B": "(i) 氮；(ii) 鎂\n(i) nitrogen; (ii) magnesium",
+      "C": "(i) 鎂；(ii) 氮\n(i) magnesium; (ii) nitrogen",
+      "D": "(i) 鎂；(ii) 鎂\n(i) magnesium; (ii) magnesium"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 15,
+    "section": "A",
+    "category": "植物/Plants",
+    "questionText": "研究員用同一種草本植物相近的莖段，探究活細胞的膨脹度對莖的支持作用。每段莖均在相同位置加相同的小負荷，記錄彎曲角度。每個莖段在測試期間沒有生長，所有莖段的木質化程度相若。下圖列出四組結果。\n\n哪項比較最有力地支持膨脹度的改變，而非放置時間或莖段粗幼差異，是彎曲角度改變的原因？\nResearchers use comparable stem segments from one herbaceous plant species to investigate the contribution of living-cell turgidity to stem support. The same small load is applied at the same position on each segment and the bending angle is measured. No segment grows during testing and lignification is similar in all segments. Four sets of results are shown.\n\nWhich comparison most strongly supports a change in turgidity, rather than elapsed time or variation in stem thickness, as the cause of the change in bending angle?",
+    "imageUrl": "q15.png",
+    "options": {
+      "A": "比較 P 與 Q 的起始角度，並把兩個起始角度的差歸因於膨脹度。\nCompare the initial angles for P and Q and attribute their difference to turgidity.",
+      "B": "比較 P、Q 的角度改變，再比較 R、S 的角度改變。\nCompare the changes in angle for P and Q, and also those for R and S.",
+      "C": "比較 P 與 R 的終角度，再比較 Q 與 S 的終角度。\nCompare final angles for P and R, and then final angles for Q and S.",
+      "D": "比較 P 與 S 的終角度，並把兩個終角度的差歸因於膨脹度。\nCompare the final angles for P and S and attribute their difference to turgidity."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 16,
+    "section": "A",
+    "category": "生殖、生長和發育/Reproduction, Growth and Development",
+    "questionText": "某種在水底產卵的魚會以鰭的擺動使水流過魚卵，亦會留在魚卵附近驅趕捕食者。研究員比較有親魚和無親魚照顧的魚卵，發現前者有較高孵化率，並有較多幼魚活至能獨立攝食。研究員提出：「親魚擺鰭增加魚卵的氧供應，因而增加能獨立攝食的幼魚數目；這效應並非由驅趕捕食者造成。」在模型實驗中，可用水流裝置重現擺鰭所產生的水流及氧供應，而不引入捕食者。\n\n以下哪項額外結果最能支持這個解釋？各實驗以相同數目的隨機分配魚卵開始，孵化後均移至相同育養環境。\nA fish that lays eggs on the bottom of a body of water moves its fins to create water flow over the eggs and stays near them to drive away predators. Researchers find higher hatching proportions and more fry reaching independent feeding among eggs with parental care than among eggs without it. They propose that fin movement increases oxygen supply to the eggs, thereby increasing the number of fry reaching independent feeding, rather than this effect being due to driving away predators. In a model experiment, a flow device can reproduce the water movement and oxygen supply generated by fin movement without introducing predators.\n\nWhich additional finding would best support this explanation? Each experiment begins with equal numbers of randomly allocated eggs, and all hatchlings are subsequently moved to identical rearing environments.",
+    "imageUrl": "q16.png",
+    "options": {
+      "A": "無捕食者時，有親魚組與無親魚組的孵化率相近，但有親魚組較多幼魚活至能獨立攝食。\nWith predators excluded, hatching proportions are similar with and without parents; however, more fry in the parental-care group reach independent feeding.",
+      "B": "有捕食者時，水流裝置提高魚卵附近的氧水平，並使孵化率增加至親魚組的水平。\nWith predators present, the flow device raises oxygen near the eggs and increases the hatching proportion to that observed with parental care.",
+      "C": "無親魚和捕食者時，水流提高孵化率；將魚卵附近的氧水平降回無水流水平後，孵化率仍維持升幅。\nWithout parents or predators, flow raises hatching; the increase persists when oxygen near the eggs is returned to the level measured without flow.",
+      "D": "無親魚和捕食者時，水流提高氧水平及最終幼魚數；維持水流但將氧降回無水流水平，增幅消失。\nWithout parents or predators, flow raises oxygen and final fry number; the gain disappears with oxygen restored to its no-flow level at constant flow."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 17,
+    "section": "A",
+    "category": "植物/Plants",
+    "questionText": "第 17 至 19 題參考下圖。研究員把同種幼嫩攀緣植物固定在直立支架上，芽可自由伸展。每組在固定總光強度及相同溫度下接受指定方向的光和指定的水分供應。圖中以 L、R 表示芽左、右兩側的伸長量；所有芽起初直立。\n\n以下哪些陳述是正確的？\n(1) 在光的方向相同時，較少水分供應令芽兩側的伸長量均減少。\n(2) 供水充足時，P 的兩側伸長量之和較 Q 和 S 大。\n(3) P 的芽可以伸長而不因兩側伸長量不同而彎曲。\nDirections: Questions 17 to 19 refer to the figure. Researchers attach young climbing plants of one species to upright supports, leaving the shoots free to elongate. Each group receives light from specified directions at a fixed total light intensity and a specified water supply, at equal temperature. L and R denote elongation of the left and right sides of the shoot. All shoots are initially upright.\n\nWhich of the following statements are correct?\n(1) With the same light direction, reduced water supply decreases elongation on both sides of the shoot.\n(2) With sufficient water, P has a greater sum of side elongations than Q and S.\n(3) Shoots in P can elongate without curvature arising from unequal elongation of their two sides.",
+    "imageUrl": "q17.png",
+    "options": {
+      "A": "只有 (1) 和 (2)\n(1) and (2) only",
+      "B": "只有 (1) 和 (3)\n(1) and (3) only",
+      "C": "只有 (2) 和 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 和 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 18,
+    "section": "A",
+    "category": "協調和反應/Coordination and Response",
+    "questionText": "第 17 至 19 題參考下圖。研究員把同種幼嫩攀緣植物固定在直立支架上，芽可自由伸展。每組在固定總光強度及相同溫度下接受指定方向的光和指定的水分供應。圖中以 L、R 表示芽左、右兩側的伸長量；所有芽起初直立。\n\n另一組同類植物先接受圖中一個未知設定一個時段，再接受 Q 的設定半個時段。假設每側伸長速率在各設定下恆定，已伸長部分不縮短，彎曲方向取決於累積的伸長差。最後兩側共伸長 $18.0$ mm，芽向 R 側彎曲。起初採用了哪個設定？\nDirections: Questions 17 to 19 refer to the figure. Researchers attach young climbing plants of one species to upright supports, leaving the shoots free to elongate. Each group receives light from specified directions at a fixed total light intensity and a specified water supply, at equal temperature. L and R denote elongation of the left and right sides of the shoot. All shoots are initially upright.\n\nAnother group of the same plants receives one unknown setting from the figure for one period, then setting Q for half a period. Assume constant elongation rates on each side within each setting, no shortening of elongated tissue, and curvature direction determined by cumulative differential elongation. Total elongation at the end is $18.0$ mm, and the shoots bend towards side R. Which setting was applied first?",
+    "imageUrl": "q18.png",
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 19,
+    "section": "A",
+    "category": "協調和反應/Coordination and Response",
+    "questionText": "第 17 至 19 題參考下圖。研究員把同種幼嫩攀緣植物固定在直立支架上，芽可自由伸展。每組在固定總光強度及相同溫度下接受指定方向的光和指定的水分供應。圖中以 L、R 表示芽左、右兩側的伸長量；所有芽起初直立。\n\n在另一實驗，研究員先以 Q 的設定處理芽一個時段，再立即改用 S 的設定半個時段，最後改用 R 的設定一個時段。假設每個設定下每側伸長速率恆定，已伸長部分不會縮短，彎曲的方向取決於兩側的累積伸長量差。最後哪項描述正確？\nDirections: Questions 17 to 19 refer to the figure. Researchers attach young climbing plants of one species to upright supports, leaving the shoots free to elongate. Each group receives light from specified directions at a fixed total light intensity and a specified water supply, at equal temperature. L and R denote elongation of the left and right sides of the shoot. All shoots are initially upright.\n\nIn another experiment, researchers apply setting Q for one period, immediately switch to S for half a period and finally apply R for one period. Assume constant elongation rates on each side under each setting, no shortening of previously elongated tissue, and that curvature direction depends on cumulative differential elongation. Which final description is correct?",
+    "imageUrl": "q19.png",
+    "options": {
+      "A": "向 R 彎曲，L 比 R 共多伸長 $4.0$ mm。\nBends towards R, with L elongating $4.0$ mm more than R in total.",
+      "B": "向 L 彎曲，R 比 L 共多伸長 $2.0$ mm。\nBends towards L, with R elongating $2.0$ mm more than L in total.",
+      "C": "保持直立，兩側的累積伸長量相同。\nRemains upright, with equal cumulative elongation on the two sides.",
+      "D": "向 L 彎曲，R 比 L 共多伸長 $4.0$ mm。\nBends towards L, with R elongating $4.0$ mm more than L in total."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 20,
+    "section": "A",
+    "category": "健康與疾病/Health and Diseases",
+    "questionText": "一種假設的傳染病在室內活動中可經飛沫及受污染的手傳播。某活動的模型估算：若不作干預，每節活動分別經兩途徑造成 $16$ 及 $12$ 宗感染。以下措施的估算減少宗數（飛沫／手）為 P $(9/1)$、Q $(4/7)$、R $(7/3)$、S $(2/6)$。任何兩措施並用時，其估算減少宗數有 $2$ 宗飛沫感染及 $1$ 宗經手感染重疊（同一感染只可扣減一次）。 各對措施的數據是獨立試驗的模型估算。\n\n若只可選兩項不同措施，哪個組合可使兩途徑各自的剩餘感染宗數均不多於 $5$？\nA hypothetical infectious disease spreads during indoor activities through droplets and contaminated hands. A model estimates $16$ and $12$ infections per session via the two routes, respectively, without intervention. Estimated reductions (droplet/hand) for measures P, Q, R and S are $(9/1)$, $(4/7)$, $(7/3)$ and $(2/6)$, respectively. For any pair of measures, $2$ droplet-route and $1$ hand-route infections are common to both estimated reductions; each infection can be subtracted once. Estimates for each pair refer to separate modelled trials.\n\nIf two different measures can be selected, which pair leaves no more than $5$ infections by each route?",
+    "imageUrl": "q20.png",
+    "options": {
+      "A": "Q 和 S\nQ and S",
+      "B": "P 和 R\nP and R",
+      "C": "P 和 Q\nP and Q",
+      "D": "R 和 S\nR and S"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 21,
+    "section": "A",
+    "category": "健康與疾病/Health and Diseases",
+    "questionText": "研究員以兩種血清 P、Q 和同一批吞噬細胞，測試兩種虛構的病原體 J、K。每項測試均用圖中指定數目的病原體，並量度相同時間後仍有活性的病原體數目。每種血清與病原體的配對均另設含血清但不含吞噬細胞的測試，其他條件相同。圖中數值為多次試驗的平均值。\n\n以下哪些陳述是正確的？\n(1) 不含吞噬細胞時，P 使 J 失去活性的比例較 Q 高。\n(2) 血清 P 中，加入吞噬細胞後 J 的最終失活比例較 K 高，儘管未加入吞噬細胞時情況相反。\n(3) 血清 Q 中，相對於各自不含吞噬細胞測試的活性病原體數目，加入吞噬細胞帶來的額外減幅以 K 較大。\nResearchers use two sera, P and Q, and the same batch of phagocytes to test two hypothetical pathogens J and K. Each test starts with the pathogen count specified in the diagram and measures the number remaining viable after the same time. Each serum–pathogen pairing also has a test with serum but without phagocytes, with other conditions unchanged. Values are means from repeated trials.\n\nWhich of the following statements are correct?\n(1) Without phagocytes, P renders a greater fraction of J non-viable than Q does.\n(2) With phagocytes added to serum P, the final fraction rendered non-viable is higher for J than K, although the reverse holds without phagocytes.\n(3) In serum Q, relative to the respective viable counts in the tests without phagocytes, adding phagocytes causes a greater additional proportional reduction for K.",
+    "imageUrl": "q21.png",
+    "options": {
+      "A": "只有 (1) 和 (2)\n(1) and (2) only",
+      "B": "只有 (1) 和 (3)\n(1) and (3) only",
+      "C": "只有 (2) 和 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 和 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 22,
+    "section": "A",
+    "category": "體內平衡/Homeostasis",
+    "questionText": "研究員以一個完整的血液葡萄糖調節模型探究正常組 N 和異常組 X。儀器可將血液葡萄糖水平固定於指定值：若模型本身使血液葡萄糖增加，儀器便移走等量葡萄糖；若使血液葡萄糖減少，儀器便加入等量葡萄糖。圖中每項試驗的葡萄糖水平、起始肝糖原量及其他影響葡萄糖的條件均相同（在同一葡萄糖水平內比較）。在低葡萄糖試驗，胰島素維持於相同低水平；在高葡萄糖試驗，胰高血糖素維持於相同低水平。圖中記錄待測激素的血液水平及儀器在相同時間內的葡萄糖轉移量；X+ 代表另一次試驗中額外供應待測激素，使其水平達圖中所示數值。激素水平反映分泌量，激素清除速率不變。\n\n根據兩組試驗，以下哪個組合最能解釋 X 在低、高葡萄糖水平下的調節缺陷？\nResearchers use an intact blood-glucose regulation model to compare normal group N with abnormal group X. An instrument holds blood glucose at a specified level: if the model itself increases blood glucose, the instrument removes an equivalent amount; if it decreases blood glucose, the instrument adds an equivalent amount. Within each glucose level, glucose concentration, starting liver glycogen and other conditions affecting glucose are matched. In the low-glucose test, insulin is held at the same low level; in the high-glucose test, glucagon is held at the same low level. The diagram records the blood level of the hormone under test and glucose transferred by the instrument over equal durations. X+ denotes a separate test with additional hormone supplied to achieve the indicated level. Hormone levels reflect secretion; hormone clearance is unchanged.\n\nFrom both sets of tests, which combination best explains the regulation defects in X at low and high glucose levels?",
+    "imageUrl": "q22.png",
+    "options": {
+      "A": "低：對胰高血糖素反應減弱；高：胰島素分泌不足\nLow: reduced response to glucagon; high: insufficient insulin secretion",
+      "B": "低：胰高血糖素分泌不足；高：對胰島素反應減弱\nLow: insufficient glucagon secretion; high: reduced response to insulin",
+      "C": "低：胰高血糖素分泌不足；高：胰島素分泌不足\nLow: insufficient glucagon secretion; high: insufficient insulin secretion",
+      "D": "低：對胰高血糖素反應減弱；高：對胰島素反應減弱\nLow: reduced response to glucagon; high: reduced response to insulin"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 23,
+    "section": "A",
+    "category": "生態系/Ecosystems",
+    "questionText": "研究員用裝有相同質量木碎的容器研究森林地面木碎的分解。小型碎屑食性動物可由入口進入容器；封閉入口會阻隔牠們，但也使木碎的含水量上升。現有兩種設定：P 的入口開放、含水量 $25\\%$；Q 的入口封閉、含水量 $40\\%$。P、Q 均在相同溫度下使用相同木材及相同初始分解者接種物。研究員可以獨立調節含水量，亦可改用隔網在保持入口開放的情況下阻隔碎屑食性動物。各設定均有重複，其他環境條件相同。 下列代號表示入口狀態：O＝開放無網；M＝開放有網；C＝封閉。\n\n封閉入口可能還有未知的物理效應（隔網經測試不引起該效應）。若要在入口開放的條件下，分辨碎屑食性動物的效應在兩種含水量下是否不同，並檢查封閉入口本身在 $40\\%$ 含水量下的效應，應增加以下哪組設定？\nResearchers study decomposition of forest-floor wood fragments in containers holding equal wood masses. Small detritivores can enter through an opening; closing the opening excludes them but also raises wood moisture content. Two existing settings are P with an open entrance and $25\\%$ moisture, and Q with a closed entrance and $40\\%$ moisture. P and Q use identical wood and initial decomposer inocula at the same temperature. Moisture can be adjusted independently; a mesh can also exclude detritivores while keeping the entrance open. All settings are replicated and other environmental conditions are identical. The following codes represent entrance conditions: O = open without mesh; M = open with mesh; C = closed.\n\nClosing the entrance may have an additional unknown physical effect (the mesh has been shown not to cause this effect). To determine, with entrances open, whether the detritivore effect differs between the two moisture levels, and to test the effect of closure itself at $40\\%$ moisture, which set of additional settings should be included?",
+    "imageUrl": "q23.png",
+    "options": {
+      "A": "M：$25\\%$；C：$25\\%$；O：$40\\%$\nM: $25\\%$; C: $25\\%$; O: $40\\%$",
+      "B": "M：$40\\%$；C：$25\\%$；O：$40\\%$\nM: $40\\%$; C: $25\\%$; O: $40\\%$",
+      "C": "M：$25\\%$；M：$40\\%$；C：$25\\%$\nM: $25\\%$; M: $40\\%$; C: $25\\%$",
+      "D": "M：$25\\%$；M：$40\\%$；O：$40\\%$\nM: $25\\%$; M: $40\\%$; O: $40\\%$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 24,
+    "section": "A",
+    "category": "基礎遺傳學/Basic Genetics",
+    "questionText": "第 24 至 25 題參考下圖。某種動物的基因有等位基因 K 和 k。K 對 k 為完全顯性，具有 K 的個體能製造有活性的消化酶 E，kk 個體不能。食物 M 所含的養料必須經 E 消化才可供生長使用；食物 N 含同種養料已消化的產物，其他營養和飼養條件相同。圖中數據來自已知基因型的個體；在本題模型中，生長結果由圖示規律決定。\n\n若把一隻 kk 個體由食物 M 轉為食物 N，以下哪個組合最能描述轉換後的情況？\nDirections: Questions 24 and 25 refer to the figure. A gene in an animal has alleles K and k. K is completely dominant over k: individuals with K produce active digestive enzyme E, whereas kk individuals do not. Food M contains a nutrient that must be digested by E before it can support growth. Food N contains the digested products of that nutrient; other nutrients and rearing conditions are identical. The data shown are from individuals of known genotype; in this model, growth follows the pattern shown.\n\nWhen a kk individual is switched from food M to food N, which combination best describes its condition after the switch?",
+    "imageUrl": "q24.png",
+    "options": {
+      "A": "有活性 E：無；能生長：能\nActive E: absent; growth: possible",
+      "B": "有活性 E：無；能生長：不能\nActive E: absent; growth: not possible",
+      "C": "有活性 E：有；能生長：能\nActive E: present; growth: possible",
+      "D": "有活性 E：有；能生長：不能\nActive E: present; growth: not possible"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 25,
+    "section": "A",
+    "category": "基礎遺傳學/Basic Genetics",
+    "questionText": "第 24 至 25 題參考下圖。某種動物的基因有等位基因 K 和 k。K 對 k 為完全顯性，具有 K 的個體能製造有活性的消化酶 E，kk 個體不能。食物 M 所含的養料必須經 E 消化才可供生長使用；食物 N 含同種養料已消化的產物，其他營養和飼養條件相同。圖中數據來自已知基因型的個體；在本題模型中，生長結果由圖示規律決定。\n\n以下哪些陳述是正確的？\n(1) 由 Kk × Kk 的後代中隨機選出一隻在 M 上能生長的個體，牠為 Kk 的理論概率是 $2/3$。\n(2) 由同一雜交的後代中隨機選出一隻在 N 上能生長的個體，牠為 Kk 的理論概率是 $1/2$。\n(3) 把在 M 上能生長的後代隨機選出並與 kk 個體交配，下一代不能在 M 生長的理論比例是 $1/2$。\nDirections: Questions 24 and 25 refer to the figure. A gene in an animal has alleles K and k. K is completely dominant over k: individuals with K produce active digestive enzyme E, whereas kk individuals do not. Food M contains a nutrient that must be digested by E before it can support growth. Food N contains the digested products of that nutrient; other nutrients and rearing conditions are identical. The data shown are from individuals of known genotype; in this model, growth follows the pattern shown.\n\nWhich of the following statements are correct?\n(1) An offspring from a Kk × Kk cross, randomly selected among those growing on M, has a theoretical probability of $2/3$ of being Kk.\n(2) An offspring from the same cross, randomly selected among those growing on N, has a theoretical probability of $1/2$ of being Kk.\n(3) When a randomly selected M-growing offspring is crossed with a kk individual, the theoretical proportion of the next generation unable to grow on M is $1/2$.",
+    "imageUrl": "q25.png",
+    "options": {
+      "A": "只有 (1) 和 (2)\n(1) and (2) only",
+      "B": "只有 (1) 和 (3)\n(1) and (3) only",
+      "C": "只有 (2) 和 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 和 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 26,
+    "section": "A",
+    "category": "基礎遺傳學/Basic Genetics",
+    "questionText": "某種假設的哺乳動物有一種由 X 染色體上的隱性等位基因 m 控制的酶缺乏特徵，正常等位基因為 M。該動物的性別決定方式與人類相同。下圖顯示一對親代交配所產生後代的理論表現型分布（非抽樣結果）。\n\n哪個組合的親代基因型與此分布相符？\nA hypothetical mammal has an enzyme-deficiency trait controlled by recessive allele m on the X chromosome; the normal allele is M. Sex determination is the same as in humans. The figure gives the theoretical phenotype distribution of offspring from a parental cross, rather than a sample result.\n\nWhich pair of parental genotypes is consistent with this distribution?",
+    "imageUrl": "q26.png",
+    "options": {
+      "A": "雌：$X^mX^m$；雄：$X^MY$\nFemale: $X^mX^m$; male: $X^MY$",
+      "B": "雌：$X^MX^m$；雄：$X^mY$\nFemale: $X^MX^m$; male: $X^mY$",
+      "C": "雌：$X^MX^m$；雄：$X^MY$\nFemale: $X^MX^m$; male: $X^MY$",
+      "D": "雌：$X^MX^M$；雄：$X^mY$\nFemale: $X^MX^M$; male: $X^mY$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 27,
+    "section": "A",
+    "category": "基礎遺傳學/Basic Genetics",
+    "questionText": "某種動物的性別決定方式與人類相同。有兩種互相獨立遺傳的特徵：特徵 P 由 X 染色體上的隱性等位基因 p 控制（P 為其顯性等位基因），特徵 Q 由體染色體上的顯性等位基因 Q 控制。親代雌性 $X^PX^pQq$ 與雄性 $X^PYQq$ 交配。假設兩種性別出現的概率相同，所有後代的存活機會相同。研究員把恰好表現其中一種特徵的後代分為組 I，其餘後代為組 II。\n\n以下哪項正確描述組 I 和組 II 的雄性比例與原有後代雄性比例（$50\\%$）的關係？\nSex determination in an animal is the same as in humans. Two traits are inherited independently: trait P is controlled by recessive X-linked allele p (P is its dominant allele), and trait Q by dominant autosomal allele Q. Female $X^PX^pQq$ is crossed with male $X^PYQq$. Both sexes are equally probable and all offspring have equal survival. Offspring expressing exactly one of the two traits are placed in group I; the remaining offspring form group II.\n\nWhich description of the male proportions in groups I and II relative to the original male proportion ($50\\%$) is correct?",
+    "imageUrl": "q27.png",
+    "options": {
+      "A": "組 I 仍為 $50\\%$；組 II 較高。\nGroup I remains at $50\\%$; group II is higher.",
+      "B": "組 I 較高；組 II 較低。\nGroup I is higher; group II is lower.",
+      "C": "組 I 較低；組 II 較高。\nGroup I is lower; group II is higher.",
+      "D": "組 I 較低；組 II 仍為 $50\\%$。\nGroup I is lower; group II remains at $50\\%$."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 28,
+    "section": "A",
+    "category": "細胞/Cells",
+    "questionText": "學生要用顯微鏡拍攝一條寬 $205$ µm 的薄組織帶，並分辨帶內兩個相距 $3.0$ µm 的細胞結構。每張影像的視野橫跨整條組織帶的寬度方向，連續影像必須有至少 $15$ µm 重疊。最多可拍三張，須覆蓋整條帶。顯微鏡的分辨距離是能辨認為兩個分開物體的最小距離。下圖列出四個鏡頭設定的資料。\n\n哪個設定符合拍攝及分辨兩項要求？\nA student needs to photograph a tissue strip $205$ µm wide and distinguish two cellular structures separated by $3.0$ µm within it. The horizontal field of each image lies across the width of the strip; successive images must overlap by at least $15$ µm. At most three images can be taken and the entire width must be covered. The resolution distance of a microscope is the minimum separation at which two objects can be distinguished. Four lens settings are shown.\n\nWhich setting satisfies both the coverage and resolution requirements?",
+    "imageUrl": "q28.png",
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 29,
+    "section": "A",
+    "category": "細胞/Cells",
+    "questionText": "從同一動物分離兩類活細胞 P 和 Q，在相同溫度、相同外液下短時間測量每個細胞的平均體積增幅。這段時間細胞的體積改變只源於水分淨移動；圖中的面積及體積為起始值。\n\n以下哪些陳述是正確的？\n(1) 每單位起始細胞膜面積計，P 的淨水分攝取量較 Q 大。\n(2) 每單位起始細胞體積計，Q 的淨水分攝取量較 P 大。\n(3) 每個 Q 細胞的平均淨水分攝取量較每個 P 細胞大。\nTwo types of living cells P and Q isolated from the same animal are placed in the same external solution at the same temperature for a short period. Mean volume gain per cell is measured. Volume changes during this period arise solely from net water movement; the areas and volumes in the figure are initial values.\n\nWhich of the following statements are correct?\n(1) Per unit initial membrane area, net water uptake is greater in P than in Q.\n(2) Per unit initial cell volume, net water uptake is greater in Q than in P.\n(3) Mean net water uptake per Q cell is greater than per P cell.",
+    "imageUrl": "q29.png",
+    "options": {
+      "A": "只有 (1) 和 (2)\n(1) and (2) only",
+      "B": "只有 (1) 和 (3)\n(1) and (3) only",
+      "C": "只有 (2) 和 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 和 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 30,
+    "section": "A",
+    "category": "細胞/Cells",
+    "questionText": "研究員探究兩種處理 X、Y 對細胞吞噬的影響。帶標記的微粒可黏附在細胞表面或被吞入細胞。試劑 Z 能消除細胞外微粒的標記訊號，但不會進入細胞。研究員在同一時間點記錄各組活細胞數、加入 Z 前及加入後仍有訊號的微粒數；加入 Z 的短時間內微粒位置不變。\n未處理：$40$ 個細胞，$360$、$240$ 粒。\nX：$30$ 個細胞，$270$、$90$ 粒。\nY：$50$ 個細胞，$300$、$150$ 粒。\n\n哪項與未處理組比較的結論正確？\nResearchers investigate effects of treatments X and Y on phagocytosis. Labelled particles may adhere to the cell surface or be engulfed. Reagent Z extinguishes the signal of extracellular particles but does not enter the cells. At the same time point, researchers count living cells and particles showing a signal before and after Z is added. Particle positions do not change during brief Z exposure.\nUntreated: $40$ cells, $360$ and $240$ particles.\nX: $30$ cells, $270$ and $90$ particles.\nY: $50$ cells, $300$ and $150$ particles.\n\nWhich conclusion relative to the untreated group is correct?",
+    "imageUrl": "q30.png",
+    "options": {
+      "A": "X 的每細胞表面微粒數相同，但相關微粒中被吞入的比例較低。\nX has the same surface particles per cell but a lower fraction of associated particles engulfed.",
+      "B": "Y 的每細胞相關微粒總數相同，但其中被吞入的比例較低。\nY has the same total associated particles per cell but a lower fraction engulfed.",
+      "C": "Y 的每細胞相關微粒總數較低，但其中被吞入的比例較高。\nY has fewer total associated particles per cell but a higher fraction engulfed.",
+      "D": "X 的每細胞相關微粒總數相同，但其中被吞入的比例較低。\nX has the same total associated particles per cell but a lower fraction engulfed."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 31,
+    "section": "A",
+    "category": "呼吸作用/Respiration",
+    "questionText": "第 31 至 33 題參考下圖。研究員以同一種非光合真菌的活細胞進行四項短時間試驗 P–S。各試驗的培養液含過量葡萄糖，pH 相同，指定氧供應及溫度在試驗期間保持恆定；活細胞的乾重不變。另取各組等量酶 E 樣本，以同組溫度和相同 pH 處理相同時間，再於共同的標準溫度及相同受質濃度下量度 E 的活性。E 參與真菌的呼吸作用。\n\n研究員要探究在活細胞乾重為 $3.0$ mg 時，$22$°C 至 $31$°C 的溫度改變是否在兩種氧供應下對 ATP 形成速率有不同影響。應增設哪兩個試驗？（每組依次列溫度、氧供應、活細胞乾重。）\nDirections: Questions 31 to 33 refer to the figure. Researchers carry out four short tests P–S on living cells of the same non-photosynthetic fungus. Each medium contains excess glucose, has the same pH, and is maintained at its specified oxygen supply and temperature; living-cell dry mass remains constant. Equal samples of enzyme E are separately exposed to the temperature of each group at the same pH for the same duration, and E activity is then measured at a common standard temperature and substrate concentration. E participates in respiration in the fungus.\n\nResearchers wish to investigate whether increasing the temperature from $22$°C to $31$°C affects the ATP formation rate differently under the two oxygen supplies at a living-cell dry mass of $3.0$ mg. Which two tests should be added? (Each setting lists temperature, oxygen supply and living-cell dry mass, respectively.)",
+    "imageUrl": "q31.png",
+    "options": {
+      "A": "$22$°C，充足，$3.0$ mg；$42$°C，零，$3.0$ mg\n$22$°C, sufficient, $3.0$ mg; $42$°C, zero, $3.0$ mg",
+      "B": "$22$°C，充足，$2.0$ mg；$22$°C，零，$3.0$ mg\n$22$°C, sufficient, $2.0$ mg; $22$°C, zero, $3.0$ mg",
+      "C": "$31$°C，充足，$2.0$ mg；$22$°C，零，$3.0$ mg\n$31$°C, sufficient, $2.0$ mg; $22$°C, zero, $3.0$ mg",
+      "D": "$22$°C，充足，$3.0$ mg；$22$°C，零，$3.0$ mg\n$22$°C, sufficient, $3.0$ mg; $22$°C, zero, $3.0$ mg"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 32,
+    "section": "A",
+    "category": "呼吸作用/Respiration",
+    "questionText": "第 31 至 33 題參考下圖。研究員以同一種非光合真菌的活細胞進行四項短時間試驗 P–S。各試驗的培養液含過量葡萄糖，pH 相同，指定氧供應及溫度在試驗期間保持恆定；活細胞的乾重不變。另取各組等量酶 E 樣本，以同組溫度和相同 pH 處理相同時間，再於共同的標準溫度及相同受質濃度下量度 E 的活性。E 參與真菌的呼吸作用。\n\n以下哪些陳述是正確的？\n(1) 每消耗 $1$ nmol 葡萄糖，R 所形成的 ATP 比 Q 多。\n(2) 每形成 $1$ nmol ATP，R 平均消耗的葡萄糖比 Q 多。\n(3) R 在缺乏氧的情況下仍形成 ATP，並檢出乙醇，支持葡萄糖可經缺氧途徑不完全分解。\nDirections: Questions 31 to 33 refer to the figure. Researchers carry out four short tests P–S on living cells of the same non-photosynthetic fungus. Each medium contains excess glucose, has the same pH, and is maintained at its specified oxygen supply and temperature; living-cell dry mass remains constant. Equal samples of enzyme E are separately exposed to the temperature of each group at the same pH for the same duration, and E activity is then measured at a common standard temperature and substrate concentration. E participates in respiration in the fungus.\n\nWhich of the following statements are correct?\n(1) For every $1$ nmol glucose consumed, R forms more ATP than Q.\n(2) For every $1$ nmol ATP formed, R consumes more glucose on average than Q.\n(3) R forms ATP in the absence of oxygen and produces detectable ethanol, supporting incomplete breakdown of glucose via an anaerobic pathway.",
+    "imageUrl": "q32.png",
+    "options": {
+      "A": "只有 (1) 和 (2)\n(1) and (2) only",
+      "B": "只有 (1) 和 (3)\n(1) and (3) only",
+      "C": "只有 (2) 和 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 和 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 33,
+    "section": "A",
+    "category": "新陳代謝和酶/Metabolism and Enzymes",
+    "questionText": "第 31 至 33 題參考下圖。研究員以同一種非光合真菌的活細胞進行四項短時間試驗 P–S。各試驗的培養液含過量葡萄糖，pH 相同，指定氧供應及溫度在試驗期間保持恆定；活細胞的乾重不變。另取各組等量酶 E 樣本，以同組溫度和相同 pH 處理相同時間，再於共同的標準溫度及相同受質濃度下量度 E 的活性。E 參與真菌的呼吸作用。\n\n研究員想在下一個試驗採用圖中的一個設定，要求每 mg 活細胞乾重每分鐘形成至少 $30$ nmol ATP，並且經溫度處理後的 E 活性至少為原有活性的 $80\\%$。若在指定試驗範圍內，哪個設定符合要求？\nDirections: Questions 31 to 33 refer to the figure. Researchers carry out four short tests P–S on living cells of the same non-photosynthetic fungus. Each medium contains excess glucose, has the same pH, and is maintained at its specified oxygen supply and temperature; living-cell dry mass remains constant. Equal samples of enzyme E are separately exposed to the temperature of each group at the same pH for the same duration, and E activity is then measured at a common standard temperature and substrate concentration. E participates in respiration in the fungus.\n\nResearchers wish to use one of the settings for a further test. ATP formation must be at least $30$ nmol per minute per mg living-cell dry mass, and E must retain at least $80\\%$ of its original activity after temperature exposure. Which setting satisfies both requirements within the tested range?",
+    "imageUrl": "q33.png",
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 34,
+    "section": "A",
+    "category": "新陳代謝和酶/Metabolism and Enzymes",
+    "questionText": "兩種純化的酶 E、F 均可分別催化受質 X、Y 的反應。圖中列出各酶在標準條件下每 mg 酶的初始產物形成速率。另有一種預處理令 E 在標準條件下的活性降至原有的 $50\\%$，而 F 的活性不變。取兩份等量但成分未知的 E、F 混合物：第一份直接加入過量 X；第二份先經上述預處理，再加入過量 Y。兩份均在標準條件下測量，產物形成速率依次為 $13.0$、$14.0$ µmol/min。已知在本範圍內各酶的速率與具活性的酶質量成正比，兩酶的速率可相加。\n\n哪個組合正確顯示每份混合物在預處理前的 E、F 質量？\nTwo purified enzymes E and F can each catalyse reactions with substrates X and Y. The figure gives initial product formation rates per mg of each enzyme under standard conditions. A pretreatment reduces the activity of E under standard conditions to $50\\%$ of its original value, leaving F unchanged. Two equal aliquots of an unknown E/F mixture are tested: the first receives excess X directly; the second is pretreated and then receives excess Y. Both are assayed under standard conditions, yielding $13.0$ and $14.0$ µmol/min respectively. Within this range, each enzyme’s rate is proportional to its active mass, and the rates of the two enzymes are additive.\n\nWhich combination gives the masses of E and F in each aliquot before pretreatment?",
+    "imageUrl": "q34.png",
+    "options": {
+      "A": "E：$6.0$ mg；F：$1.0$ mg\nE: $6.0$ mg; F: $1.0$ mg",
+      "B": "E：$5.0$ mg；F：$4.0$ mg\nE: $5.0$ mg; F: $4.0$ mg",
+      "C": "E：$3.0$ mg；F：$7.0$ mg\nE: $3.0$ mg; F: $7.0$ mg",
+      "D": "E：$4.0$ mg；F：$5.0$ mg\nE: $4.0$ mg; F: $5.0$ mg"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 35,
+    "section": "A",
+    "category": "新陳代謝和酶/Metabolism and Enzymes",
+    "questionText": "某反應室內的酶把受質轉化成產物，產物亦由另一裝置持續移走。產物不會在反應室內分解或經其他途徑流失。圖示三段等長時間 P、Q、R 內反應室剩餘的產物量，以及各時段移出的產物量。\n\n以下哪些陳述是正確的？\n(1) Q 時段內酶催化的產物形成速率比 P 時段低。\n(2) 雖然 Q 時段內反應室的產物量下降，但酶仍有催化作用。\n(3) 由於 R 時段反應室的產物量上升，R 的產物形成速率比 P 高。\nAn enzyme in a reaction chamber converts substrate into product, which is also continuously removed by a separate device. Product is neither degraded in the chamber nor lost by another route. The figure shows product remaining in the chamber and product removed during three equal periods P, Q and R.\n\nWhich of the following statements are correct?\n(1) The enzyme-catalysed product formation rate is lower in Q than in P.\n(2) Although the amount of product in the chamber decreases during Q, the enzyme is still catalysing the reaction.\n(3) Since the amount of product in the chamber increases during R, product formation is faster in R than in P.",
+    "imageUrl": "q35.png",
+    "options": {
+      "A": "只有 (1) 和 (2)\n(1) and (2) only",
+      "B": "只有 (1) 和 (3)\n(1) and (3) only",
+      "C": "只有 (2) 和 (3)\n(2) and (3) only",
+      "D": "(1)、(2) 和 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 36,
+    "section": "A",
+    "category": "細胞/Cells",
+    "questionText": "學生以立方體模擬細胞。每個模型細胞的六個面均直接接觸周圍液體，沒有相鄰細胞遮擋其表面。四個設定的細胞總體積均為 $216$ µm³，每個設定內各模型細胞的邊長相同。若要令所有細胞的中心至最近細胞膜的距離不超過 $1.5$ µm，且所有細胞的膜總面積至少為 $600$ µm²，須選符合兩項條件而細胞數最少的設定。\n\n應選哪個設定？\nA student models cells as cubes. All six faces of each model cell contact the surrounding liquid directly, with no neighbouring cells blocking any surface. In each of four settings, total cell volume is $216$ µm³ and the model cells are of equal edge length within that setting. The distance from every cell centre to the nearest membrane must not exceed $1.5$ µm and total membrane area must be at least $600$ µm². The setting satisfying both conditions with the fewest cells is required.\n\nWhich setting should be selected?",
+    "imageUrl": "q36.png",
+    "options": {
+      "A": "$1$ 個，邊長 $6.0$ µm\n$1$ cell, edge length $6.0$ µm",
+      "B": "$8$ 個，邊長 $3.0$ µm\n$8$ cells, edge length $3.0$ µm",
+      "C": "$27$ 個，邊長 $2.0$ µm\n$27$ cells, edge length $2.0$ µm",
+      "D": "$216$ 個，邊長 $1.0$ µm\n$216$ cells, edge length $1.0$ µm"
+    },
+    "correctAnswer": "C"
+  }
+]

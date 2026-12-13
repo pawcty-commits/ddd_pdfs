@@ -1,0 +1,301 @@
+{
+  "paperTitleZh": "企會財 全新模擬卷 — 卷二甲（會計單元）",
+  "paperTitle": "BAFS Mock — Paper 2A (Accounting)",
+  "durationMinutes": 150,
+  "totalMarks": 88,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "A",
+      "categoryZh": "財務會計",
+      "categoryEn": "Financial Accounting",
+      "difficultyGrade": 4.5,
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港一家氣壓量具零售商於 2026 年 8 月 31 日整理殘缺的分類帳。下表涵蓋結帳分錄前全部帳戶（暫記帳除外）。設備帳已包括本期新增設備，但未包括一張 $4 800 的服務發票；該發票全數借記購貨帳並正確貸記銀行存款帳。該服務原報價合共 $6 000，其中新設備首次使用前所必需的校準原報價比舊設備例行校準多 $2 000；供應商按兩項原報價的比例分攤折扣。東主評估一項耗資 $36 300 的擴充計劃；銀行的假設貸款條件為可借新設備帳面淨值的一半。東主要求初步盈利至少為擴充所需自籌款項的兩倍才擴充。初步盈利只反映表列收益及費用與該發票的更正；暫不計其餘三項錯誤，本期無期初或期末存貨，亦無其他盈利調整。\n另有三項互不相關的單邊錯誤：一項現銷正確借記 $6 900；其銷貨貸記為正確金額的三分之二。該銷貨貸記與一項供應商付款的銀行貸記合共 $11 100；供應商付款正確借記 $5 600。第三項為本月送貨費，已正確貸記銀行存款但借記遺漏。下表銀行入帳總額已反映這些錯誤。除所述外，分錄均已完成。\n\n分類帳結餘摘錄\n帳戶或項目 | 已核實資料\n設備及累積折舊 | 新增設備未折舊；舊設備累積折舊為其成本的四分之一。兩批設備帳面淨值合共 $67 800。新增設備成本與可退還的租金按金合共 $16 350。\n銀行存款帳 | 借貸兩方入帳總額合共 $156 000（包括承上結餘）；貸方入帳總額超出借貸總額一半的金額，比顧客訂金餘額少 $2 150。\n租金按金及顧客訂金 | 兩類按金未結清金額合共 $11 100；顧客訂金餘額為新增設備成本的一半再加 $750。尚未提供相關服務；租金按金可退還。\n銷貨 | 128 500\n購貨 | 74 800\n資本 | 原有資本 $9 400；本期已入帳的額外注資 $2 600\n\n試：\n編製未列暫記帳的試算表，列出借貸方小計。暫不更正上述錯誤。 (4 分)",
+          "questionTextEn": "A Hong Kong pressure-gauge retailer is reconstructing ledger records at 31 August 2026. The table covers all accounts before closing entries except suspense. Equipment includes the new equipment but excludes a $4 800 service invoice, debited entirely to purchases and correctly credited to cash at bank. The original quotations for the services totalled $6 000. The quotation for calibration essential before first use of new equipment exceeded that for routine calibration of old equipment by $2 000; the supplier apportioned the discount in proportion to the original quotations. Expansion costs $36 300. Assume the bank offers a loan of half the carrying amount of the new equipment. The owner proceeds only if preliminary profit is at least twice the expansion funding required from own resources. Preliminary profit reflects the listed revenue and expenses and correction of this invoice alone; disregard the other three errors, and assume no opening or closing inventory or other profit adjustments.\nThree independent one-sided errors remain: a cash sale was correctly debited at $6 900; its sales credit was two thirds of the correct amount. That sales credit and the bank credit for a supplier payment total $11 100; the supplier payment was correctly debited at $5 600. The third item is current-month delivery expense, correctly credited to cash at bank but with the debit omitted. The bank postings in the table reflect these errors. Other entries are complete.\n\nExtract of ledger balances\nAccount or item | Verified data\nEquipment and accumulated depreciation | New equipment has not been depreciated. Accumulated depreciation on old equipment equals one quarter of its cost. Combined carrying amount is $67 800. New equipment cost plus the refundable rental deposit totals $16 350.\nCash at bank | Combined Dr and Cr postings total $156 000 (including balances brought down); the excess of Cr postings over half this total is $2 150 less than the customer deposit balance.\nRental and customer deposits | Unsettled amounts of the two deposits total $11 100; customer deposits equal half the cost of new equipment plus $750. No relevant services have been delivered; the rental deposit is refundable.\nSales | 128 500\nPurchases | 74 800\nCapital | Existing capital $9 400; additional capital of $2 600 already recorded\n\nREQUIRED:\nPrepare the trial balance excluding suspense, showing the Dr and Cr subtotals. Do not correct the stated errors yet. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b",
+          "questionTextZh": "東主建議把整張服務發票轉入設備帳。單就該發票的更正，解釋其建議與適當處理會否得出相同的擴充決定。 (2 分)",
+          "questionTextEn": "The owner proposes transferring the entire service invoice to equipment. Considering the correction of this invoice alone, explain whether the proposal and the appropriate treatment lead to the same expansion decision. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "求更正前暫記帳的結餘（金額及借貸方），及第三項單邊錯誤的遺漏金額。 (2 分)",
+          "questionTextEn": "Find the suspense balance before correction (amount and side) and the omitted amount in the third one-sided error. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "section": "A",
+      "categoryZh": "財務會計",
+      "categoryEn": "Financial Accounting",
+      "difficultyGrade": 5,
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港一家雨量筒零售商採用定期盤存制及加權平均成本法，每月計算一次平均成本。4 月紀錄如下。商號所收貨品中，有一批是供應商寄銷，至月底未售，擁有權仍屬供應商，毋須付款；其餘已購入貨品的單價一致。購貨退出的貸項通知單不包括運費。運費帳合計 $1 650；送貨承辦商只按本月獲接納且未退回的銷貨每 8 件收 $9，其餘運費與自有購貨有關（即使退貨亦不獲退款）。不計運費，商號支付 $5 850，當中有可退還的供應商按金，其餘均為本月費用。另有尚未支付的服務發票，涵蓋 4 月及 5 月，4 月的服務佔發票總額三分之二。4 月該項服務的費用等於上述已付本月費用的五分之一。按金與未付發票的總額合共 $2 805。顧客於 4 月退回並獲接納的貨品全數可再出售。\n4 月 30 日，30 件自有期末存貨有瑕疵，每件可按 $45 出售，或每件付 $6 修理後按 $53 出售。修理承辦商每次另收 $24 啟動費；月底前最多可修理 10 件，所有修理必須於月底前完成，否則買家不接受修理品。未修理的貨品仍可按原報價出售。其餘自有存貨每件變現淨值 $58，無其他出售費用。\n\n4 月貨品紀錄\n項目 | 記錄\n期初存貨 | 240 件，每件 $45\n收貨記錄 | 400 件；自有貨品發票 $18 000；寄銷件數是本月購貨退出件數的三分之二。\n購貨退出 | 自有貨品貸項通知單 $3 000\n出貨記錄 | 440 件，每件定價 $76；4 月 30 日仍待顧客接納的件數與本月已獲接納的退貨件數相同，擁有權仍屬商號。其他自有存貨均在店內。\n銷貨退回 | 4 月已接納的退貨貸項通知單 $1 520；另有 5 月才退回並獲接納的 8 件，均按原價退貨\n\n試：\n計算 4 月每件貨品的加權平均成本。 (2 分)",
+          "questionTextEn": "A Hong Kong rain-gauge retailer uses periodic inventory and the weighted-average cost method, calculating an average once each month. April records follow. Some goods received are on consignment from a supplier and remain unsold and unpaid at month end, with title retained by the supplier; the other goods purchased have the same unit cost. The purchase-return credit note excludes freight. Carriage totals $1 650; the delivery contractor charges $9 per 8 units of sales accepted and not returned this month. The remainder relates to own purchases (not refunded even on returns). Excluding carriage, the business paid $5 850, including a refundable supplier deposit; the rest relates to expenses for April. A separate unpaid service invoice covers April and May, with two thirds of the invoice attributable to April. The April charge is one fifth of the other April expenses already paid. The deposit and the full unpaid invoice total $2 805. All customer returns accepted in April can be resold.\nAt 30 April, 30 units of own closing inventory are defective. Each can sell for $45 as is or for $53 after repairs costing $6 per unit. The repair contractor additionally charges $24 per repair session; at most 10 units can be repaired by month end, and repairs must be completed by month end or the buyer will not accept repaired units. Unrepaired units remain saleable at the original offer. Other own inventory has NRV of $58 per unit; there are no other selling costs.\n\nApril goods records\nItem | Record\nOpening inventory | 240 units at $45 each\nGoods received | 400 units; own goods invoiced at $18 000; consigned units equal two thirds of own units returned to suppliers this month.\nReturns outwards | Credit note of $3 000 for own goods\nDispatch record | 440 units at $76 each; units still awaiting customer acceptance at 30 April equal units of returns accepted this month, with title retained by the business. All other own closing inventory is on the premises.\nReturns inwards | Credit notes of $1 520 accepted in April; a further 8 units returned and accepted only in May, all at original price\n\nREQUIRED:\nCalculate the weighted-average cost per unit for April. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "編製截至 2026 年 4 月 30 日止月份的損益表，暫不作存貨減值調整。列出本店及仍在顧客手上的自有期末存貨件數。 (4 分)",
+          "questionTextEn": "Prepare the income statement for the month ended 30 April 2026 before inventory write-down. Show own closing inventory units on the premises and still held by customers. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "c",
+          "questionTextZh": "決定應否安排修理，並計算按可行售法調整後的毛利。 (2 分)",
+          "questionTextEn": "Decide whether repairs should be arranged and calculate adjusted gross profit using the feasible disposal method. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "section": "A",
+      "categoryZh": "成本會計",
+      "categoryEn": "Cost Accounting",
+      "difficultyGrade": 4.5,
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港一家防震腳墊生產商按實際生產機器小時吸收固定生產間接成本。2026 年下半年生產機器小時比上半年多 2 400。上半年及下半年每個機器小時（包括空轉）分別耗用 $4 及 $8 變動生產間接成本。上半年空轉機器小時為該期生產機器小時的 1/12，下半年為該期生產機器小時的 1/10。全年實際生產間接成本 $170 400；實際固定生產間接成本比已吸收的變動生產間接成本多 $39 600。只有生產機器小時的變動成本計入產品；空轉所耗的變動成本另列本期費用。全年產品已吸收的固定及變動生產間接成本合共 $148 800。年度預算生產間接成本總額 $186 000，預算每生產機器小時變動生產間接成本 $6.5。預定固定生產間接成本吸收率全年不變。\n\n試：\n求實際固定生產間接成本及預定固定生產間接成本吸收率。 (3 分)",
+          "questionTextEn": "A Hong Kong anti-vibration pad manufacturer absorbs fixed production overheads on actual productive machine hours. Productive machine hours in the second half of 2026 exceed those in the first half by 2 400. Variable production overhead per machine hour (including idle running) is $4 and $8 in the first and second halves respectively. Idle-running hours are 1/12 of productive machine hours in the first half and 1/10 in the second. Actual annual production overheads are $170 400; actual fixed production overheads exceed absorbed variable production overheads by $39 600. Only variable costs of productive hours are charged to products; variable idle-running costs are expensed separately. Total fixed and variable production overheads absorbed by products are $148 800. Annual budgeted total production overheads are $186 000; budgeted variable overhead per productive machine hour is $6.5. The predetermined fixed production overhead absorption rate remains unchanged throughout the year.\n\nREQUIRED:\nDetermine actual fixed production overheads and the predetermined fixed production overhead absorption rate. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "求預算機器小時及預算固定生產間接成本。 (3 分)",
+          "questionTextEn": "Determine budgeted machine hours and budgeted fixed production overheads. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "假設當年可以每段 75 生產機器小時為單位取消生產時段，而空轉安排不變。首 8 段每段可節省實際固定生產間接成本 $2 100，其後每段只可節省 $1 200。合約要求全年最少完成 8 400 生產機器小時，預定吸收率不變。解釋能否消除固定生產間接成本少吸收，並求最少取消段數。 (2 分)",
+          "questionTextEn": "Suppose productive machine hours could have been cancelled in blocks of 75 during the year, with idle-running arrangements unchanged. Each of the first eight cancelled blocks saves $2 100 of actual fixed production overheads; each later block saves only $1 200. Contracts require at least 8 400 productive machine hours for the year; the predetermined absorption rate remains unchanged. Explain whether under-absorption of fixed production overheads could be eliminated and determine the minimum number of blocks to cancel. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "section": "A",
+      "categoryZh": "財務會計",
+      "categoryEn": "Financial Accounting",
+      "difficultyGrade": 5,
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港一家金屬探測器租售商於 2026 年 12 月 31 日結帳。商號的租賃業務仍有充足資金及訂單。甲、乙兩批供轉售的探測器成本分別為 $21 600 及 $19 400；按現有狀況兩批全數的淨出售報價合共 $41 900。甲批全數仍待售且有瑕疵。乙批分成四份等量、等成本及等售價貨品，顧客只可按整份接納；已交付並獲接納的部分發票合計 $11 500，貨款下年才收到。存貨檢查表的一項合計數 $28 600，為甲批淨出售報價加乙批仍待售部分的原成本。無其他出售費用。東主有兩個方案：按兩批全數的總淨出售報價與總成本的差額確認本年盈利；或待收到現金才確認兩批貨品的任何損益。\n下表為未調整的應收貨款帳齡。90 日以上貨欠中，$12 000 已證實於年終無法收回，尚未撇銷。兩名顧客分屬 30 日或以下及 31 至 90 日組別；兩人原欠款合共 $21 000，較年長的貨欠比另一筆多 $11 000。2027 年 1 月 9 日兩人合共支付 $18 000，較年長的貨欠已清償，另一名顧客於年終已陷入財困，1 月證據顯示餘下貨欠預計不能收回，但尚未最終確定，商號將其列為個別呆帳準備。商號對未有個別證據的餘下貨欠按表列百分比估計呆帳。調整前呆帳準備帳貸記合共 $39 800，借記合共 $9 800（包括承上結餘）。\n\n年終應收貨款帳齡\n帳齡 | 總額 $ | 估計呆帳率\n30 日或以下 | 172 000 | 2%\n31 至 90 日 | 96 000 | 5%\n90 日以上 | 38 000 | 12%\n\n試：\n評估東主的兩個方案。以本年應確認的兩批貨品損益淨額及各方案的差額支持你的答案。 (4 分)",
+          "questionTextEn": "A Hong Kong metal-detector rental and retail business closes its accounts at 31 December 2026. Its rental operation has sufficient funds and orders. Batches A and B held for resale cost $21 600 and $19 400 respectively; net selling offers for the entirety of both batches total $41 900 in their present condition. All of A remains unsold and defective. B is divided into four equal lots of equal cost and selling price; customers can accept only whole lots. Invoices for lots delivered and accepted total $11 500, payable next year. One total of $28 600 on the inventory inspection sheet represents the net selling offer for A plus the original cost of the unsold portion of B. No other selling costs apply. The owner proposes either recognising the full difference between the total net offers and total cost of both batches as current profit or recognising no profit or loss on either batch until cash is received.\nThe table shows unadjusted receivables by age. Of debts over 90 days, $12 000 was confirmed irrecoverable at year end but not written off. Two customers belong to the 30-days-or-less and 31–90-days bands; their debts total $21 000, the older debt exceeding the other by $11 000. On 9 January 2027 they paid $18 000 in total; the older debt was settled in full. The other customer was already in financial difficulty at year end and January evidence indicates the unpaid remainder is expected to be unrecoverable but is not yet conclusively irrecoverable; the business includes it in a specific allowance. The business applies the table rates to remaining debts without individual evidence. Before adjustment, allowance for doubtful debts postings total $39 800 Cr and $9 800 Dr (including balances brought down).\n\nYear-end ageing of trade receivables\nAge | Total $ | Estimated doubtful debt rate\n30 days or less | 172 000 | 2%\n31 to 90 days | 96 000 | 5%\nOver 90 days | 38 000 | 12%\n\nREQUIRED:\nEvaluate both proposals. Support your answer with the net profit or loss to be recognised on the two batches this year and the difference under each proposal. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b",
+          "questionTextZh": "求年終應收貨款總額（未扣呆帳準備）、所需呆帳準備，及上述應收貨款相關調整對本年度淨利的金額和方向。 (4 分)",
+          "questionTextEn": "Find year-end gross trade receivables, the required allowance for doubtful debts, and the amount and direction of the effect of the receivables-related adjustments on current-year net profit. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "section": "A",
+      "categoryZh": "財務會計",
+      "categoryEn": "Financial Accounting",
+      "difficultyGrade": 5,
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港一家昆蟲觀察箱商號採用定期盤存制，只保存現金簿、總分類帳、應付帳款分類帳及應收帳款分類帳。賒購及賒銷貨品的個人帳分別保存在應付帳款及應收帳款分類帳；其他帳戶（現金及銀行存款除外）保存於總分類帳。同時為顧客及供應商的商號有兩個獨立個人帳。下表的交易 (5) 及 (6) 依次發生，之前收取的訂金已正確入帳。\n\n9 月交易\n編號 | 交易 | 金額 $\n1 | 甲商號既是賒帳顧客也是供應商。退貨貸項通知單已入帳；原顧客貨欠加貸項通知單金額合共 $5 800。雙方現協議抵銷餘下全部顧客貨欠，商號欠甲的貨款足夠。核對記錄顯示抵銷額等於交易 (2) 清還額加交易 (3) 永久轉用貨品的成本，再減 $1 250。 | —\n2 | 商號原欠乙供應商的貨款與其後已入帳的購貨退出金額合共 $5 250。該購貨退出金額比交易 (3) 永久轉用貨品的成本少 $1 350。東主現以私人資金清還餘款，毋須商號償還。 | —\n3 | 原供轉售貨品暫作展示，成本共 $3 200，早前用途未改變。現部分永久改作展示設備，其餘恢復待售。永久轉用部分的成本比交易 (4) 的實際退款多 $1 120。 | —\n4 | 丙原貨欠 $6 400；已入帳的收款比原貨欠多 $1 500。本日已入帳的另一張銷貨發票比交易 (1) 的貸項通知單少 $80。現以支票退回餘下多付款。 | —\n5 | 丁原訂貨品 $11 600，交貨前取消的部分比本次可抵銷貨欠的訂金多 $300。其餘已交付並獲接納，開出發票。 | —\n6 | 丁之前已正確記錄的預收訂金 $3 900；下次訂單保留額比取消部分的無條件不退款項多 $800；本次可抵銷額是保留額與不退款項合計再多 $300。其餘訂金按合約處理。 | —\n\n答題表 (a)\n編號 | 借記帳戶 | 帳冊 | 貸記帳戶 | 帳冊 | 金額 $\n1 |  |  |  |  | \n2 |  |  |  |  | \n3 |  |  |  |  | \n4 |  |  |  |  | \n\n答題表 (b)\n編號 | 借記帳戶 | 帳冊 | 貸記帳戶 | 帳冊 | 金額 $\n5 |  |  |  |  | \n6 |  |  |  |  | \n6 |  |  |  |  | \n\n試：\n就交易 (1) 至 (4)，各列出借記及貸記帳戶、其所屬帳冊及金額。 (4 分)",
+          "questionTextEn": "A Hong Kong insect-observation-box retailer uses a periodic inventory system and keeps only a cash book, general ledger, purchases ledger and sales ledger. Personal accounts for credit purchases and sales of goods are kept in the purchases and sales ledgers respectively; other accounts, apart from cash and cash at bank, are kept in the general ledger. A firm that is both customer and supplier has two separate personal accounts. Transactions (5) and (6) in the table occur in that order; the earlier deposit has already been correctly recorded.\n\nSeptember transactions\nNo. | Transaction | Amount $\n1 | Firm A is both a credit customer and a supplier. A returns credit note has been posted; original customer debt plus the credit note total $5 800. They agree to offset all remaining customer debt; the business owes A enough. A reconciliation record shows that the offset equals the settlement in (2) plus the cost of permanently converted goods in (3), less $1 250. | —\n2 | The original amount owed to supplier B plus the subsequently posted returns outwards total $5 250. Returns outwards are $1 350 less than the cost of permanently converted goods in (3). The owner settles the remaining debt privately without reimbursement. | —\n3 | Goods held for resale were temporarily displayed, costing $3 200 in total; the earlier display did not change intended use. Some are now permanently converted to display equipment and the remainder returned to resale stock. The cost of the permanently converted portion exceeds the actual refund in (4) by $1 120. | —\n4 | Firm C owed $6 400; its recorded receipt exceeded that debt by $1 500. A further sales invoice already posted today is $80 less than the credit note in (1). The remaining overpayment is refunded by cheque. | —\n5 | Firm D originally ordered goods of $11 600; the part cancelled before delivery exceeds the deposit available to offset the current debt by $300. The remainder was delivered, accepted and invoiced. | —\n6 | D’s previously recorded advance was $3 900; the amount retained for the next order exceeds the unconditional non-refundable amount on cancellation by $800. The amount available to offset the current debt is $300 more than those two amounts combined. Deal with the advance under the contract. | —\n\nAnswer grid (a)\nNo. | Account debited | Book | Account credited | Book | Amount $\n1 |  |  |  |  | \n2 |  |  |  |  | \n3 |  |  |  |  | \n4 |  |  |  |  | \n\nAnswer grid (b)\nNo. | Account debited | Book | Account credited | Book | Amount $\n5 |  |  |  |  | \n6 |  |  |  |  | \n6 |  |  |  |  | \n\nREQUIRED:\nFor transactions (1) to (4), state the accounts to be debited and credited, their books and the amounts. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b",
+          "questionTextZh": "就交易 (5) 至 (6)，各列出借記及貸記帳戶、其所屬帳冊及金額。 (2 分)",
+          "questionTextEn": "For transactions (5) to (6), state the accounts to be debited and credited, their books and the amounts. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "section": "B",
+      "categoryZh": "財務會計",
+      "categoryEn": "Financial Accounting",
+      "difficultyGrade": 5,
+      "figureSpecId": null,
+      "totalMarks": 12,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港一家光學校準服務有限公司於 2026 年 12 月 31 日編製草擬損益表，淨利為 $68 300（假設毋須作稅項調整）。試算表差額已記入暫記帳。發現下列錯誤：\n(1) 4 月 1 日支付 $14 400 保險費，保障至下年 3 月 31 日；4 至 9 月每月保費相同；10 至 12 月每月比原來多 $600，下年 1 至 3 月每月比原來多 $200。保單總額全數記作本年費用。另有 $1 800 下年續保保費由同一供應商預先收取，已正確記作預付款，不包括在 $14 400 內。\n(2) 收到 $12 600 預付款，涵蓋三個服務階段，首階段已完成；後兩階段各值首階段的 2/3 及 4/3，年終尚未完成。全數預付款已貸記本年服務收入。\n(3) 7 月 1 日購入及即時使用的一件設備，供應商定價為折扣後淨額的 20/19；折扣額 $1 800，已正確記錄付款，但發票淨額借記維修費；無殘值，按三年直線法按月折舊。本年未記錄該設備折舊。\n(4) 一項已完成的賒帳服務，其收入貸記比應收帳款正確借記多 150%；兩項入帳合共 $50 400。\n期初留存利潤 $93 600，普通盈餘儲備 $34 000。年終董事局已宣派每股 $0.1、$0.2 或 $0.3 中最高而同時符合以下兩項條件的普通股股息：年終普通盈餘儲備不少於 $42 000，且年終留存利潤不少於 $143 500。已發行普通股 62 000 股。董事局同日議決：扣除已宣派股息後的本年更正淨利，超出期初普通盈餘儲備的 21/17 的部分，一半轉撥至普通盈餘儲備（若不超過則不轉撥）。另建議下年派 $6 200 股息（年終尚未宣派）。上述分撥均未入帳。年終普通股股本 $260 000。\n年終銀行貸款本金結餘 $178 000。下一年度 6 月 30 日及 12 月 31 日各支付半年利息，年利率 4%，按各半年的期初未償還本金計；只有 6 月 30 日償還部分本金，餘下本金於再下一年度償還。下一年度兩次付款合共 $32 600。沒有其他長期債項或股東權益項目。公司以長期資金中由非流動借款提供的比例衡量槓桿。\n\n答題表 (b) — 留存利潤報表\n項目 | $\n\n試：\n編製更正四項錯誤的日記分錄。毋須分錄說明。 (4 分)",
+          "questionTextEn": "A Hong Kong optical-calibration service company prepared a draft income statement for the year ended 31 December 2026 showing net profit of $68 300 (assume no tax adjustment). The trial balance difference was entered in suspense. The following errors were discovered:\n(1) Insurance of $14 400 was paid on 1 April, covering up to 31 March next year; monthly premiums were equal from April to September; each month from October to December costs $600 more than the original monthly premium, and each month from January to March next year costs $200 more than the original monthly premium. The entire policy was expensed this year. A separate renewal advance of $1 800 to the same supplier was correctly recorded as a prepayment and is not included in $14 400.\n(2) An advance of $12 600 covers three service stages. The first was completed; the second and third are worth 2/3 and 4/3 of the first respectively and remain incomplete at year end. The entire advance was credited to current-year service revenue.\n(3) Equipment was acquired and put into use on 1 July. The supplier’s list price was 20/19 of the net amount; the discount was $1 800. Payment was recorded correctly but the net invoice amount was debited to repairs expense. There is no residual value; depreciation is monthly on a straight-line basis over three years. No depreciation has been recorded on this equipment.\n(4) For a completed credit service the revenue credit exceeded the correct receivables debit by 150%; the two postings totalled $50 400.\nOpening retained profits were $93 600 and general reserve $34 000. At year end the board declared the highest ordinary dividend per share among $0.1, $0.2 and $0.3 that satisfies both conditions: closing general reserve of at least $42 000 and closing retained profits of at least $143 500. There are 62 000 ordinary shares in issue. On the same day the board resolved to transfer to general reserve half the excess of corrected current-year net profit after the declared dividend over 21/17 of opening general reserve (nothing if not exceeded). A further $6 200 dividend is proposed for next year (not declared at year end). None of these appropriations has been recorded. Year-end ordinary share capital is $260 000.\nThe year-end bank loan principal is $178 000. Next year’s payments on 30 June and 31 December each include half-year interest at 4% per annum on principal outstanding at the start of the half-year. Principal is partly repaid on 30 June only, with the remainder due the following year. The two payments next year total $32 600. There are no other long-term debts or equity items. The company measures gearing as the proportion of long-term finance provided by non-current borrowings.\n\nAnswer grid (b) — Statement of retained profits\nItem | $\n\nREQUIRED:\nPrepare journal entries correcting the four errors. Narrations are not required. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b",
+          "questionTextZh": "編製截至 2026 年 12 月 31 日止年度的留存利潤報表，分項列出每項更正對淨利的影響。 (4 分)",
+          "questionTextEn": "Prepare the statement of retained profits for the year ended 31 December 2026, showing the separate effect of each correction on net profit. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "c",
+          "questionTextZh": "計算年終槓桿比率至小數後兩位。 (2 分)",
+          "questionTextEn": "Calculate year-end gearing to two decimal places. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "d",
+          "questionTextZh": "假設公司立即再借入一筆全數於超過一年後償還的銀行貸款，股東權益不變，且槓桿比率不得超過 30%。求可再借入的最高金額（以整元計）。 (2 分)",
+          "questionTextEn": "Assume the company immediately borrows an additional bank loan all repayable more than one year later, with equity unchanged and gearing not exceeding 30%. Determine the maximum additional loan in whole dollars. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "section": "B",
+      "categoryZh": "財務會計",
+      "categoryEn": "Financial Accounting",
+      "difficultyGrade": 5,
+      "figureSpecId": null,
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港一家地磚防滑測試商號的銀行存款帳於 2026 年 11 月 30 日有借方結餘 $42 680，未能與銀行月結單相符。假設銀行不會兌現票面日期距兌現日超過六個月的支票；剛滿六個月仍可兌現。下列為全部差異：\n(1) 兩張已入帳而未兌現的供應商支票：5 月 29 日 $8 240、5 月 30 日 $3 160。兩筆原貨欠未獲豁免，商號在年終撤銷已失效的支票。\n(2) 11 月 27 日收到兩張已借記銀行存款帳的顧客支票，票面日期分別為 11 月 30 日 $2 460 及 12 月 3 日 $7 360；前者已於 11 月 30 日存入銀行，但銀行 12 月 1 日才貸記；後者仍在商號手上。\n(3) 11 月 26 日交給供應商的支票 $2 300，票面日期 12 月 4 日，已貸記銀行存款帳。\n(4) 銀行於 11 月 30 日就一項已入帳的停止付款服務扣除費用 $180，並貸記保險賠償 $2 950，兩項均未入帳。\n(5) 兩名顧客各轉帳 $1 480，銀行均已貸記。商號共記三次，其中一筆屬重複記錄，已於 11 月 29 日作沖銷，沖銷已包括在上述帳面結餘。\n(6) 商號向同一供應商就兩張獨立發票各轉帳 $2 100，銀行兩筆均已扣款；商號共記三筆 $2 100 付款，尚未更正。\n(7) 11 月 25 日簽發並正確入帳的支票，12 月 2 日才兌現。\n(8) 11 月 30 日已正確入帳並交付銀行的另一筆存款，銀行於 12 月 1 日才貸記。該存款及 (7) 的支票面值合共 $11 040，支票比存款多 $2 520。\n(9) 銀行於 11 月 29 日錯誤扣除另一客戶的款項，12 月 4 日才更正；該更正與 (8) 在 12 月的入帳金額合共 $6 010。\n\n試：\n更新 2026 年 11 月 30 日的銀行存款帳並結平帳戶。 (6 分)",
+          "questionTextEn": "A Hong Kong floor-slip testing business has a debit balance of $42 680 in its cash at bank account at 30 November 2026, differing from the bank statement. Assume the bank will not honour cheques more than six months old; a cheque exactly six months old remains valid. The following are all differences:\n(1) Two recorded unpresented supplier cheques: $8 240 dated 29 May and $3 160 dated 30 May. Neither original debt is waived; the business cancels expired cheques at year end.\n(2) Two customer cheques received on 27 November were debited to cash at bank: $2 460 dated 30 November and $7 360 dated 3 December. The former was deposited on 30 November but credited by the bank on 1 December; the latter is still held by the business.\n(3) A supplier cheque of $2 300 handed over on 26 November, dated 4 December, was credited to cash at bank.\n(4) On 30 November the bank deducted a $180 fee for a stop-payment service already recorded, and credited insurance compensation of $2 950. Neither amount has been recorded.\n(5) Two customers each transferred $1 480 and the bank credited both. The business made three entries, including one duplicate which was reversed on 29 November; the reversal is included in the stated book balance.\n(6) Two separate invoices from the same supplier were each settled by electronic transfer of $2 100, and both were deducted by the bank. The business recorded three $2 100 payments; no correction has been made.\n(7) A correctly recorded cheque dated 25 November was presented only on 2 December.\n(8) Another correctly recorded deposit delivered to the bank on 30 November was credited on 1 December. This deposit and the cheque in (7) total $11 040 in face value, the cheque exceeding the deposit by $2 520.\n(9) The bank wrongly deducted another customer’s money on 29 November and corrected it on 4 December. That correction and the December posting of (8) total $6 010.\n\nREQUIRED:\nUpdate and balance the cash at bank account at 30 November 2026. (6 marks)",
+          "totalMarks": 6
+        },
+        {
+          "label": "b",
+          "questionTextZh": "銀行於 12 月 4 日作出上述更正後，月結單顯示貸方結餘 $53 890。12 月 1 日至該更正時，除上述日期屬這段期間的銀行入帳外，銀行並無記錄其他交易。倒推 11 月 30 日銀行月結單的結餘，並由該結餘開始編製當日銀行往來調節表。 (4 分)",
+          "questionTextEn": "After the correction on 4 December, the bank statement shows a credit balance of $53 890. From 1 December up to that correction, the bank recorded no transactions other than those above dated within this period. Recover the bank statement balance at 30 November and prepare the reconciliation statement at that date starting from that balance. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "section": "B",
+      "categoryZh": "成本會計",
+      "categoryEn": "Cost Accounting",
+      "difficultyGrade": 5,
+      "figureSpecId": null,
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港一家防滑扶手接頭生產商以邊際成本法及先進先出法為存貨估值。2026 年 9 月期初製成品有較早生產的 75 件，每件變動生產成本 $40，以及較後生產的 75 件，每件 $44。月內分兩批依次生產，共完成 1 100 件，首批比次批多 500 件；次批每件變動生產成本比首批多 $11。出貨紀錄有 1 080 件，其中 80 件按銷售或退回方式交客戶試用，月底仍未接納，擁有權仍屬商號；其餘全部獲接納，每件售 $88。沒有其他銷貨或退貨。\n9 月生產紀錄：直接原料 $24 200，直接人工 $18 700；一項按實際件數收取的承辦服務費 $15 900，包括按已完成產品件數收取的工場檢測費，以及按獲接納的銷貨件數收取的送貨費；每件檢測費為每件送貨費的 1.5 倍。固定生產間接成本 $18 600，固定行政費用 $7 200。沒有原料或在製品存貨變動。\n10 月份的資料：期初製成品已另行按合約售出，以下只考慮新訂單及新生產。已確認 800 件常規訂單，另有最多 240 件可接訂單，每件售價及變動銷售費用不變。總機器時間上限為 1 000 小時。自行製造一個零件需 0.25 機器小時及 $12 變動成本（已包括在 10 月預計每件 $48 的變動生產成本內）；每件產品另需 1 機器小時裝配，不論零件來源。供應商提出以每個 $20 供應零件，條件是商號將 10 月新生產的全部零件外購。外購時原自行製造零件的變動成本可節省，其他每件變動成本不變。內部成本報告每個自製零件另分配 $7 固定生產間接成本，但外購不會改變任何固定成本。不能加班或延後交件。\n\n試：\n編製截至 2026 年 9 月 30 日止月份的邊際成本法損益表。 (4 分)",
+          "questionTextEn": "A Hong Kong manufacturer of non-slip handrail connectors values inventory using marginal costing and FIFO. Opening finished goods in September 2026 comprise 75 earlier units at variable production cost of $40 each and 75 later units at $44 each. Two batches were completed in order during the month, totalling 1 100 units; the first batch exceeds the second by 500 units. Variable production cost per unit of the second batch exceeds that of the first by $11. Dispatch records show 1 080 units, including 80 delivered on sale-or-return for customer trial, not accepted by month end and still owned by the business; the remainder were accepted at $88 each. There were no other sales or returns.\nSeptember production records: direct materials $24 200, direct labour $18 700; a contractor’s variable service charge of $15 900 comprises factory testing per completed unit and delivery per accepted sales unit; the testing charge per unit is 1.5 times the delivery charge per unit. Fixed production overheads are $18 600 and fixed administrative expenses $7 200. No changes in raw materials or work in progress.\nOctober data: opening finished goods have been separately sold under contract; consider only new orders and new production below. There are 800 confirmed regular orders and potential additional orders of up to 240 units; selling price and variable selling expenses per unit remain unchanged. Total machine time is limited to 1 000 hours. Making a component in-house requires 0.25 machine hour and $12 variable cost (included in October’s expected variable production cost of $48 per unit); each product also requires 1 machine hour for assembly regardless of component source. A supplier offers components at $20 each on condition that all components for October’s new production are bought externally. Purchasing saves the in-house component variable cost; other unit variable costs are unchanged. The internal cost report also allocates $7 fixed production overheads to each component made in-house, but outsourcing changes no fixed costs. No overtime or delayed delivery is possible.\n\nREQUIRED:\nPrepare the marginal costing income statement for the month ended 30 September 2026. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b",
+          "questionTextZh": "從財務角度建議應否接受供應商的外購方案，以履行已確認訂單及在可行情況下接取額外訂單。列出計算步驟。 (3 分)",
+          "questionTextEn": "Advise, from a financial perspective, whether to accept the supplier’s outsourcing proposal, fulfil confirmed orders and take additional orders where feasible. Show your workings. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "假設供應商願意減價，其餘條款不變，求使接受外購方案不減少淨利的最高零件單價。 (3 分)",
+          "questionTextEn": "Assuming the supplier is willing to reduce its price and other terms remain unchanged, calculate the maximum component price at which outsourcing would not reduce profit. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "section": "C",
+      "categoryZh": "財務會計",
+      "categoryEn": "Financial Accounting",
+      "difficultyGrade": 5,
+      "figureSpecId": null,
+      "totalMarks": 18,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港一家岩石樣本盒批發兼零售商的貨倉於 2026 年 12 月 31 日失竊，部分存貨被偷，貨倉內的本年銷貨及購貨紀錄亦遭破壞。商號沒有其他存貨損失。下表為已核實的期初資產及負債結餘。商號所有購貨均為賒購；銷貨分為現銷及賒銷。\n已核實的本年資料：\n(i) 賒帳顧客還款 $272 000，銷貨退回 $3 800 全屬賒銷。年終應收貨款 $46 200，沒有其他應收貨款調整。\n(ii) 賒銷貨品按成本加成 25% 出售；現銷貨品毛利率為 35%。兩種銷貨的退貨均按原成本回復存貨。根據失竊前保存的內部毛利紀錄，本年未扣失竊損失的毛利為 $77 040。\n(iii) 支付供應商 $260 000，購貨退出 $4 400，年終應付貨款 $35 600，沒有其他應付貨款調整。\n(iv) 失竊後實際點算的存貨成本為 $32 400，全部仍可按原定價售出。保險公司於年終已同意賠償 $6 000，款項下年才收取。\n(v) 本年支付營業費用 $38 000，其中 $3 200 為下年預付款項，亦已包括清還期初應計營業費用。年終應計營業費用 $2 700。設備本年無增添或變賣，按年初帳面淨值的 10% 計算折舊。\n(vi) 東主年內由銀行提用作私人用途，金額記錄遺失，無額外注資。所有現銷款項、賒帳收款及上述付款均經銀行存款帳處理，沒有其他銀行交易。銀行留存的一項信貸評估紀錄顯示：以適當年終資本為起點，再扣去應收保險賠償及預付營業費用後，所得金額超過年終銀行存款的兩倍 $48 700；個別年終金額的記錄已遺失。\n\n2026 年 1 月 1 日結餘\n項目 | $\n設備帳面淨值 | 96 000\n存貨 | 54 000\n應收貨款 | 38 000\n銀行存款 | 62 500\n應付貨款 | 41 200\n應計營業費用 | 4 800\n\n試：\n編製截至 2026 年 12 月 31 日止年度的損益表，將失竊損失及保險賠償分開列示。 (10 分)",
+          "questionTextEn": "A Hong Kong wholesaler and retailer of rock specimen boxes suffered a burglary at its warehouse on 31 December 2026. Some inventory was stolen and the warehouse’s sales and purchases records for the year were also damaged. There were no other inventory losses. The table shows verified opening assets and liabilities. All purchases are on credit; sales comprise cash and credit sales.\nVerified information for the year:\n(i) Collections from credit customers were $272 000; returns inwards of $3 800 were entirely from credit sales. Closing trade receivables were $46 200, with no other receivables adjustments.\n(ii) Goods sold on credit are priced at a 25% mark-up on cost; cash sales have a gross profit ratio of 35%. Returned goods are restored to inventory at original cost. Internal gross profit records preserved before the theft show annual gross profit before the theft loss of $77 040.\n(iii) Payments to suppliers were $260 000, returns outwards $4 400 and closing trade payables $35 600, with no other payables adjustments.\n(iv) Inventory physically counted after the theft had a cost of $32 400 and can all be sold at original selling prices. The insurer agreed at year end to pay compensation of $6 000, to be received next year.\n(v) Operating expenses paid were $38 000, including prepayments of $3 200 for next year and settlement of opening accrued operating expenses. Closing accrued operating expenses were $2 700. No equipment was acquired or disposed of; depreciation is 10% of the opening net book value.\n(vi) The owner withdrew money from the bank for private use, but the amount is missing; there was no additional capital. All cash sales, collections from credit customers and the above payments were processed through cash at bank, with no other bank transactions. A surviving credit assessment record shows that correct closing capital, after deducting insurance compensation receivable and prepaid operating expenses for the bank’s assessment, exceeded twice the closing cash at bank by $48 700. The individual year-end balances are missing.\n\nBalances at 1 January 2026\nItem | $\nEquipment, net book value | 96 000\nInventory | 54 000\nTrade receivables | 38 000\nCash at bank | 62 500\nTrade payables | 41 200\nAccrued operating expenses | 4 800\n\nREQUIRED:\nPrepare the income statement for the year ended 31 December 2026, showing the theft loss and insurance compensation separately. (10 marks)",
+          "totalMarks": 10
+        },
+        {
+          "label": "b",
+          "questionTextZh": "編製 2026 年 12 月 31 日的財務狀況表，並求本年東主提用金額。 (5 分)",
+          "questionTextEn": "Prepare the statement of financial position as at 31 December 2026 and find the owner’s drawings for the year. (5 marks)",
+          "totalMarks": 5
+        },
+        {
+          "label": "c",
+          "questionTextZh": "往年銷貨毛利相等於銷貨成本的四分之一，且沒有非正常存貨損失。東主擬把今年的失竊損失全部列作銷貨成本。求可列入銷貨成本而仍使今年毛利率不低於往年的失竊損失最高金額，並簡單解釋為何這個金額不能作為選擇呈列方法的準則。 (3 分)",
+          "questionTextEn": "Last year gross profit equalled one quarter of cost of goods sold, with no abnormal inventory loss. The owner proposes including the entire theft loss in current-year cost of goods sold. Determine the maximum theft loss that could be included while keeping this year’s gross profit ratio at least as high as last year’s, and briefly explain why that amount cannot be used to choose the presentation method. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "section": "C",
+      "categoryZh": "財務會計",
+      "categoryEn": "Financial Accounting",
+      "difficultyGrade": 4.5,
+      "figureSpecId": null,
+      "totalMarks": 18,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港一家水文採樣設備租賃商號由甲及乙合夥，損益按 2:1 分配，採用變動資本帳。2026 年 1 月 1 日丙入夥，表一為入夥前結餘。設備重估為 $153 000，存貨重估為 $39 000，沒有商譽調整。乙在重估後把資本帳中的 $24 000 轉作借予合夥的貸款（年利率 6%）；丙投入設備作價 $36 000 及一筆銀行存款作資本，使丙在入夥後的資本帳結餘佔三人資本帳結餘總額的 5/16。新合夥損益按甲、乙、丙 4:3:2 分配。\n新協議：丙每年獲合夥人薪金 $18 000；若扣除合夥人貸款利息後的淨利達 $80 000，丙的薪金與盈利份額合計最少 $39 000，否則合計最少 $35 000。若不足額，甲先承擔最多 $4 000，其餘由乙承擔。\n2026 年度的損益表遺失，乙貸款利息已於年終付清。年內甲、乙、丙分別提用 $16 000、$11 000、$9 000；除本年損益及按協議分撥外，沒有其他資本變動。表二列出新合夥於 2026 年 12 月 31 日的資產及負債結餘（已包括所有交易）。\n三人決定於 2027 年 1 月 1 日解散合夥：設備中帳面淨值 $28 000 的一批由甲購入，並即時將全數款項存入合夥銀行帳戶（不是以資本抵銷）。其餘設備由外間買家購入，收款比甲購入設備的收款多 $77 000。設備、存貨變賣及應收貨款的收款合共 $254 000；其中存貨售得款項比收回應收貨款多 $13 000。甲批設備如售予外間買家，報價 $35 000，但合夥須另付 $2 000 送貨費；此建議未採納，並無該筆送貨費。收回應收貨款比全數清還應付貨款的金額多 $26 200。銀行支付的變產費用為外間買家購入設備的付款額的 1/20 減 $2 350；清還應付貨款與變產費用合共 $25 000。乙貸款本金須全數清還；無額外利息、資產、負債或其他交易。合夥協議訂明外部債務及變產費用清付後，須先清還合夥人貸款，再清還資本。\n\n表一 — 入夥前的財務狀況表摘錄\n項目 | $\n設備帳面淨值 | 135 000\n存貨 | 45 000\n應收貨款 | 36 000\n銀行存款 | 22 000\n應付貨款 | 28 000\n甲資本 | 140 000\n乙資本 | 70 000\n\n表二 — 2026 年 12 月 31 日資產及負債結餘\n項目 | $\n設備帳面淨值 | 168 000\n存貨 | 67 000\n應收貨款 | 52 000\n銀行存款 | 92 000\n應付貨款 | 22 000\n乙貸款 | 24 000\n\n試：\n編製 2026 年 1 月 1 日的多欄式資本帳，顯示入夥安排及入夥後資本結餘。 (6 分)",
+          "questionTextEn": "A Hong Kong hydrological sampling equipment rental business is a partnership of A and B, sharing profits and losses 2:1 and using fluctuating capital accounts. C is admitted on 1 January 2026; Table 1 shows balances before admission. Equipment is revalued to $153 000 and inventory to $39 000; there is no goodwill adjustment. After revaluation B converts $24 000 of capital into a loan to the partnership at 6% per annum; C introduces equipment valued at $36 000 and an amount of cash at bank so that C’s post-admission capital balance is 5/16 of the three partners’ combined capital balances. The new profit-and-loss sharing ratio of A, B and C is 4:3:2.\nUnder the new agreement, C receives a partner’s salary of $18 000 per year. If net profit after partner loan interest reaches $80 000, C’s combined salary and profit share is guaranteed to be at least $39 000; otherwise the minimum is $35 000. A bears the first $4 000 of any shortfall, and B bears the remainder.\nThe 2026 income statement is missing; B’s loan interest has been paid at year end. During the year, A, B and C drew $16 000, $11 000 and $9 000 respectively; apart from the year’s profit or loss and appropriation under the agreement there were no other capital changes. Table 2 shows assets and liabilities of the new partnership at 31 December 2026, including all transactions.\nThe partners decide to dissolve the partnership on 1 January 2027. A batch of equipment with carrying value $28 000 is bought by A, paid immediately in full into the partnership’s bank account (not offset against capital). The remaining equipment is sold to an outside buyer, whose equipment payment exceeds A’s by $77 000. Receipts from equipment, inventory and trade receivables total $254 000; inventory proceeds exceed collections of trade receivables by $13 000. An alternative outside offer for the batch bought by A was $35 000 but would have required the partnership to pay an additional $2 000 delivery charge; the offer was not accepted and that charge was not incurred. Receivables collected exceed the amount paid in full settlement of trade payables by $26 200. Realisation expenses paid from the bank equal 1/20 of the outside buyer’s equipment payment less $2 350; settlement of trade payables and realisation expenses total $25 000. The principal of B’s loan is to be repaid in full; there is no further interest, asset, liability or other transaction. The agreement specifies that after external debts and realisation expenses are paid, partner loans must be repaid before capital.\n\nTable 1 — Extract of statement of financial position before admission\nItem | $\nEquipment, net book value | 135 000\nInventory | 45 000\nTrade receivables | 36 000\nCash at bank | 22 000\nTrade payables | 28 000\nPartner A capital | 140 000\nPartner B capital | 70 000\n\nTable 2 — Assets and liabilities at 31 December 2026\nItem | $\nEquipment, net book value | 168 000\nInventory | 67 000\nTrade receivables | 52 000\nCash at bank | 92 000\nTrade payables | 22 000\nPartner B loan | 24 000\n\nREQUIRED:\nPrepare the capital accounts in columnar form on 1 January 2026, showing the admission arrangements and post-admission balances. (6 marks)",
+          "totalMarks": 6
+        },
+        {
+          "label": "b",
+          "questionTextZh": "編製截至 2026 年 12 月 31 日止年度的盈利分撥帳。 (4 分)",
+          "questionTextEn": "Prepare the appropriation account for the year ended 31 December 2026. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "c",
+          "questionTextZh": "編製 2027 年 1 月 1 日的變產帳。 (4 分)",
+          "questionTextEn": "Prepare the realisation account on 1 January 2027. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "d",
+          "questionTextZh": "簡單解釋解散時應如何處理乙的貸款及三名合夥人的資本，並以各合夥人可收回的資本金額支持你的解釋。 (4 分)",
+          "questionTextEn": "Briefly explain how B’s loan and the three partners’ capital should be dealt with on dissolution, supporting your explanation with the capital amount recoverable by each partner. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    }
+  ],
+  "subjectCode": "bafs",
+  "paperPart": "2A",
+  "sectionMarks": {
+    "A": 38,
+    "B": 32,
+    "C": 18
+  },
+  "answerRuleZh": "甲部及乙部各題均須作答。丙部選答一題。",
+  "answerRuleEn": "Answer ALL questions in Sections A and B. Answer ONE question in Section C."
+}

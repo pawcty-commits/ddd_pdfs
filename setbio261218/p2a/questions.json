@@ -1,0 +1,55 @@
+{
+  "paperTitleZh": "生物 全新模擬卷 — 卷二 甲部 人體生理學：調節與控制",
+  "paperTitle": "Biology Mock — Paper 2 Section A Human Physiology: Regulation and Control",
+  "durationMinutes": 60,
+  "totalMarks": 20,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "A",
+      "categoryZh": "人體生理學：調節與控制",
+      "categoryEn": "Human Physiology: Regulation and Control",
+      "difficultyGrade": "中難",
+      "figureSpecId": null,
+      "totalMarks": 20,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "(a)\n在一個冷室內，健康志願者靜坐，分別穿着三款衣物 P、Q 和 R。每次試驗的開始體溫相同，環境溫度及濕度相同。每次量度 $10$ min。P 和 Q 試驗中均觀察到顫抖，P 較明顯。下表為平均結果。除蒸發外，人體與環境交換的熱量合併稱為乾熱交換。負的體內熱量變化代表人體熱量減少。\n\n| 衣物 | 人體產熱 (kJ) | 體內熱量變化 (kJ) | 水分蒸發帶走的熱量 (kJ) |\n| P | $45.0$ | $-12.0$ | $6.0$ |\n| Q | $36.0$ | $-13.0$ | $4.0$ |\n| R | $43.0$ | $-8.0$ | $12.0$ |\n\n另有一個教學模型：連續兩個等長時段各選一款衣物（可重複），每段採用表中相應數值，假設各段的數值不受前一段影響。總體內熱量減少不可超過 $20.0$ kJ，而水分蒸發帶走的總熱量不可超過 $20.0$ kJ。\n\n(b)\n一名健康志願者在兩天的相同時段進行觀察。兩天的活動及進食相同，但第二天的環境較乾燥，期間經皮膚及呼吸道流失較多水分。每一天收集兩個連續等長時段的尿液，尿液收集完整。所量度的尿液溶質為一組溶解物質的總濃度；混合時溶質量守恆，體積可相加。\n\n| 日／時段 | 尿量 (L) | 尿液溶質濃度 (mmol L⁻¹) |\n| 第一日 I | $0.150$ | $360$ |\n| 第一日 II | $0.240$ | $260$ |\n| 第二日 I | $0.180$ | $240$ |\n| 第二日 II | 記錄遺失 | $615$ |\n\n第二日兩份尿液混合後，溶質濃度為 $390$ mmol L⁻¹。兩日開始時的血漿溶質濃度相同；第一日末變化很小，第二日 I 末升高，II 末接近初始值。\n解釋為什麼 P 的產熱較 Q 高，但 P 的體內熱量減少幅度與 Q 相近。（3 分）",
+          "questionTextEn": "(a)\nIn a cold chamber, healthy volunteers sit at rest wearing each of three garments, P, Q and R, in separate trials. Initial body temperature, ambient temperature and humidity are the same. Measurements cover $10$ min per trial. Shivering is observed in both P and Q trials and is more pronounced in P. Mean results are shown below. Heat exchange between the body and surroundings other than evaporation is collectively termed dry heat exchange. A negative change in body heat content represents a loss of body heat.\n\n| Garment | Heat production (kJ) | Change in body heat content (kJ) | Heat removed by evaporation (kJ) |\n| P | $45.0$ | $-12.0$ | $6.0$ |\n| Q | $36.0$ | $-13.0$ | $4.0$ |\n| R | $43.0$ | $-8.0$ | $12.0$ |\n\nIn a separate teaching model, one garment is chosen for each of two consecutive equal intervals (repetition permitted). Each interval uses the corresponding values in the table; these are assumed unaffected by the preceding interval. The total decrease in body heat content must not exceed $20.0$ kJ and the total heat removed by evaporation must not exceed $20.0$ kJ.\n\n(b)\nA healthy volunteer is observed during the same period on two days. Activity and food intake are the same, but the environment is drier on the second day, with greater water loss through the skin and respiratory tract. Urine is collected completely over two consecutive intervals of equal duration each day. The measured urine solute concentration refers to the total concentration of a set of dissolved substances; on mixing, solute amount is conserved and volumes are additive.\n\n| Day / interval | Urine volume (L) | Urine solute concentration (mmol L⁻¹) |\n| Day 1 I | $0.150$ | $360$ |\n| Day 1 II | $0.240$ | $260$ |\n| Day 2 I | $0.180$ | $240$ |\n| Day 2 II | Record missing | $615$ |\n\nAfter mixing the two urine collections on Day 2, the solute concentration is $390$ mmol L⁻¹. Initial plasma solute concentrations are the same on both days. The concentration changes little by the end of Day 1; on Day 2 it rises by the end of I and approaches the initial value by the end of II.\nExplain why heat production is higher with P than with Q, yet the decrease in body heat content is similar. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "推斷 R 相對 P 在乾熱交換方面的差異，並以數據解釋這差異如何影響體內熱量。（3 分）",
+          "questionTextEn": "Deduce the difference in dry heat exchange between R and P, and use the data to account for its effect on body heat content. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(iii)",
+          "questionTextZh": "評價「兩段均穿 R 是最合適的安排」這說法。找出符合兩項限制的衣物組合，並指出把模型套用於真人的一項不足之處。（4 分）",
+          "questionTextEn": "Evaluate the claim that wearing R in both intervals is the most suitable arrangement. Identify the garment combination satisfying both limits and one limitation of applying the model to real people. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "描述第一日由 I 至 II 尿液的變化，並比較溶質濃度與溶質排出量的變化方向。（3 分）",
+          "questionTextEn": "Describe the changes in urine from I to II on Day 1, comparing the direction of change in solute concentration with that in solute amount excreted. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "計算第二日 II 的尿量，以及該時段排出的溶質量。（3 分）",
+          "questionTextEn": "Calculate the urine volume and solute amount excreted in interval II on Day 2. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "解釋第二日 II 的尿液變化如何有助血漿溶質濃度回復，並說明為什麼尿液濃度本身不足以證明抗利尿激素分泌增加。（4 分）",
+          "questionTextEn": "Explain how the urine changes in interval II on Day 2 help restore plasma solute concentration, and why urine concentration alone does not establish increased ADH secretion. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    }
+  ]
+}

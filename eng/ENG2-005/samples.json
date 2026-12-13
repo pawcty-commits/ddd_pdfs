@@ -1,0 +1,1270 @@
+{
+  "setId": "ENG2-005",
+  "samples": [
+    {
+      "id": "1-H",
+      "q": "1",
+      "band": "high",
+      "scores": {
+        "content": 7,
+        "language": 7,
+        "organisation": 7
+      },
+      "text": "What we can fix\n\nHas a favourite toy stopped working? Before replacing it, bring it to Stitch, Click and Roll Repair Café. Our Design and Technology Club volunteers can help with torn clothes, damaged toys, bicycles and small battery-powered electrical items. Whether you have a loose button or a bicycle with a punctured tyre, we will examine the problem and explain what repairs are possible. For safety, electrical items will be assessed by experienced adult volunteers. Please note that we cannot accept mobile phones.\n\nWhen and where\n\nJoin us for our first session on Saturday, 23 January 2027, between 10.15 am and 12.45 pm. You will find us in the school's Design and Technology workshop on the ground floor. Students and neighbourhood residents are equally welcome. There is no need to have any previous repair experience: simply bring your curiosity and be prepared to learn alongside a volunteer.\n\nHow to take part\n\nTo reserve a slot, email stitchclickroll@example.hk with a brief description of the fault. This allows us to prepare suitable tools and materials in advance. You can also drop in without a reservation, provided there is space. Bring any loose pieces of your item along, as they may be useful during the repair. Although we cannot guarantee success, you will leave with a better understanding of your belongings. Give something you treasure a second chance!",
+      "commentary": {
+        "content": "All three headings are developed with accurate cover details, relevant repair examples and practical advice for both target groups. The additional suggestions are fictional candidate elaboration, consistent with the cover.",
+        "language": "Precise repair and booking vocabulary, varied sentence structures and qualifications communicate a friendly, responsible invitation without overpromising.",
+        "organisation": "The sequence moves naturally from suitable items to arrangements and practical next steps; each heading has a distinct reader-focused function."
+      },
+      "errors": []
+    },
+    {
+      "id": "1-M",
+      "q": "1",
+      "band": "mid",
+      "scores": {
+        "content": 4,
+        "language": 4,
+        "organisation": 4
+      },
+      "text": "What we can fix\n\nOur Design and Technology Club has opened a new Repair Café. You can bring many broken thing here, such as clothes, toys and bicycles. Our volunteers is ready to help you. Please remember we do not repair mobile phones. Repairing damaged objects is a good activity for our school. We hope people will think about the environment. There are many old things at home and we can still use them. You can save money instead of buy new things. This activity can also be a useful experience for our students and the local community.\n\nWhen and where\n\nThe first session will be in Saturday, 23 January 2027. It starts at 10.15 am and finish at 12.45 pm. It is held in the Design and Technology workshop on ground floor. We hope many people can participate. It is a nice place for this activity and our club members will be there to help.\n\nHow to take part\n\nMake a booking by send an email to stitchclickroll@example.hk. You can also come if there are enough space. It is very convenience for you. Please support our activity!",
+      "commentary": {
+        "content": "Gives the session details, restriction and ways to join, but misses eligible small electrical items and never explains a repair example. Generic benefits take up much of the first section; the candidate does not develop any useful booking advice.",
+        "language": "Basic sentences communicate the main message despite errors in agreement, articles, prepositions and verb forms. The vocabulary is generally ordinary and repetitive.",
+        "organisation": "The headings are retained, but the lengthy first section repeats general benefits while the joining section is disproportionately short and offers no development."
+      },
+      "errors": [
+        {
+          "quote": "many broken thing",
+          "type": "plural",
+          "fix": "many broken things"
+        },
+        {
+          "quote": "Our volunteers is",
+          "type": "agreement",
+          "fix": "Our volunteers are"
+        },
+        {
+          "quote": "instead of buy new things",
+          "type": "word form",
+          "fix": "instead of buying new things"
+        },
+        {
+          "quote": "will be in Saturday",
+          "type": "preposition",
+          "fix": "will be on Saturday"
+        },
+        {
+          "quote": "starts at 10.15 am and finish",
+          "type": "agreement",
+          "fix": "starts at 10.15 am and finishes"
+        },
+        {
+          "quote": "on ground floor",
+          "type": "article",
+          "fix": "on the ground floor"
+        },
+        {
+          "quote": "by send an email",
+          "type": "word form",
+          "fix": "by sending an email"
+        },
+        {
+          "quote": "if there are enough space",
+          "type": "agreement",
+          "fix": "if there is enough space"
+        },
+        {
+          "quote": "It is very convenience",
+          "type": "word form",
+          "fix": "It is very convenient"
+        },
+        {
+          "quote": "There are many old things at home and we can still use them.",
+          "type": "cohesion",
+          "fix": "Use the space to explain which electrical items are eligible rather than repeating a general benefit."
+        }
+      ]
+    },
+    {
+      "id": "1-L",
+      "q": "1",
+      "band": "low",
+      "scores": {
+        "content": 2,
+        "language": 2,
+        "organisation": 3
+      },
+      "text": "What we can fix\n\nOur school have a Repair Café. It is run by the Design and Technology Club. We can help you to fixing your old things. For example, toy and clothes. Bicycles also can bring here. It is very good for us. We don't fix mobile phones. So please not bring it. Small things with battery is good. I have many old things in my home. I think this things can use again. I hope you will bring your old things to us.\n\nWhen and where\n\nIt is in Saturday, 23 January. We start at 10.15 am. The place is the workshop on the ground floor. You can bring your things there. The students can come and the people near school also can comes. It is a good place for the students. Our school is open for you on this day.\n\nHow to take part\n\nYou can come if have space. You also can send email for us. Please coming to our school.",
+      "commentary": {
+        "content": "The leaflet mentions repair types and excludes phones but omits the year, closing time, full workshop name and booking address. Joining instructions are bare and the first two sections repeat vague remarks rather than providing usable details.",
+        "language": "Frequent basic errors in agreement, verb forms, articles and sentence construction obscure some information. The writer relies heavily on simple words and phrases.",
+        "organisation": "The three headings give the script a basic framework, but the repair section repeats itself and the joining section is skeletal. The reader receives little organised practical guidance."
+      },
+      "errors": [
+        {
+          "quote": "Our school have a Repair Café",
+          "type": "agreement",
+          "fix": "Our school has a Repair Café"
+        },
+        {
+          "quote": "help you to fixing your old things",
+          "type": "word form",
+          "fix": "help you to fix your old things"
+        },
+        {
+          "quote": "For example, toy and clothes.",
+          "type": "sentence structure",
+          "fix": "For example, you can bring toys and clothes."
+        },
+        {
+          "quote": "Bicycles also can bring here.",
+          "type": "sentence structure",
+          "fix": "Bicycles can also be brought here."
+        },
+        {
+          "quote": "please not bring it",
+          "type": "sentence structure",
+          "fix": "please do not bring them"
+        },
+        {
+          "quote": "Small things with battery is good.",
+          "type": "agreement",
+          "fix": "Small items powered by batteries are welcome."
+        },
+        {
+          "quote": "this things",
+          "type": "agreement",
+          "fix": "these things"
+        },
+        {
+          "quote": "things can use again",
+          "type": "sentence structure",
+          "fix": "things can be used again"
+        },
+        {
+          "quote": "in Saturday, 23 January.",
+          "type": "preposition",
+          "fix": "on Saturday, 23 January 2027."
+        },
+        {
+          "quote": "We start at 10.15 am.",
+          "type": "task",
+          "fix": "Include the finishing time as well: 10.15 am to 12.45 pm."
+        },
+        {
+          "quote": "The place is the workshop on the ground floor.",
+          "type": "task",
+          "fix": "Specify the Design and Technology workshop on the ground floor."
+        },
+        {
+          "quote": "people near school also can comes",
+          "type": "word form",
+          "fix": "people living near the school can also come"
+        },
+        {
+          "quote": "if have space",
+          "type": "sentence structure",
+          "fix": "if there is space"
+        },
+        {
+          "quote": "send email for us",
+          "type": "collocation",
+          "fix": "send us an email at stitchclickroll@example.hk to reserve a slot"
+        },
+        {
+          "quote": "Please coming to our school",
+          "type": "word form",
+          "fix": "Please come to our school"
+        },
+        {
+          "quote": "this things can use again",
+          "type": "agreement",
+          "fix": "these things can be used again"
+        }
+      ]
+    },
+    {
+      "id": "2-H",
+      "q": "2",
+      "band": "high",
+      "scores": {
+        "content": 7,
+        "language": 7,
+        "organisation": 7
+      },
+      "text": "Dear Editor,\n\nThe proposal to allow secondary school students to travel free on public transport deserves more attention than it has received from a transport company spokesperson. His main concerns are expense and journeys made without a purpose. I disagree with his conclusion: removing fares would widen educational opportunities, and a carefully designed scheme could address both concerns without encouraging irresponsible travel.\n\nThe cost of a journey should be considered in light of what a student might miss. Imagine a pupil living in Tseung Kwan O whose school arranges an extra revision class in Kowloon on a Saturday. Unlike an ordinary school day, attending involves an additional fare. If the pupil's family is struggling financially, even a small extra expense may keep the pupil away. Over the course of a term, such decisions could make a considerable difference. Free travel would allow students to decide whether an activity is worthwhile on educational grounds rather than according to how much money they have.\n\nAdmittedly, operators cannot simply absorb unlimited expenses. However, rejecting the idea before considering how it might work is unreasonable. I would favour a trial involving verified student travel passes, with operators receiving payment from a fund set up for the trial. Journey records could show whether extra services were necessary or whether students were mainly occupying seats on buses that would have run anyway. Such evidence would provide a much more reliable basis for calculating costs than an assumption that every extra passenger represents a major new cost.\n\nThe second argument also takes too narrow a view of what a journey can achieve. Consider a teenager in North Point who wants to spend an afternoon studying with a classmate in another district. There may be no teacher or examination requiring that journey, yet the opportunity to share notes and gain confidence is valuable. Similarly, independent visits to unfamiliar neighbourhoods could develop students' knowledge of their city. Education does not end when the school bell rings.\n\nNor does free travel mean that students have unlimited time or even wish to ride around aimlessly. Where overcrowding is a genuine concern, operators could monitor patterns during the trial and introduce reasonable daily limits on free journeys. Students could still travel to lessons and activities without turning the scheme into an invitation to occupy vehicles all day.\n\nRather than abandon the proposal without gathering evidence, I urge transport companies to work with schools to test a manageable scheme. A student pass should open doors that financial circumstances might otherwise close. Its value ought to be measured not solely in fares forgone, but also in opportunities gained.\n\nYours faithfully,\nChris Wong",
+      "commentary": {
+        "content": "Both objections receive developed rebuttals, plausible local examples and a practical conditional trial. The stance remains unequivocal; the illustrative pupils and proposed arrangements are hypothetical candidate inventions.",
+        "language": "Precise terms and controlled concessions make the argument persuasive without sounding inflated or discourteous.",
+        "organisation": "The sequence develops access, financial feasibility and purposeful travel before ending with a specific appeal."
+      },
+      "errors": []
+    },
+    {
+      "id": "2-M",
+      "q": "2",
+      "band": "mid",
+      "scores": {
+        "content": 4,
+        "language": 4,
+        "organisation": 4
+      },
+      "text": "Dear Editor,\n\nI am writing about the idea of free public transport for secondary school students in Hong Kong. A transport company spokesperson thinks it costs too much and students will make journeys for no reason. I am not agree with him. I believe this scheme should be supported.\n\nFirstly, students have many expense when they go to school. They have to buy school supplies and pay for the things they need. Free transport can reduce their financial burden. For example, a pupil in Tseung Kwan O may need to pay to go to a revision class in Kowloon. This kind of situation are not good for students. Free transport will be helpful for him. It is a important benefit because students can save money and parents can save money too. It will be good for the family.\n\nThe company also say that the expense is too high. I think students should be the priority and the cost should not stop this scheme. The company should not only think about its own expenses. They should discuss about this together. There can be a trial of the scheme first. It can provide some informations about the idea. I think the company will find it is a good thing. The problem of money is a problem but we should not give up the idea because it is beneficial for students.\n\nSecondly, I do not think students will travel for nothing. They can go to places for study or visit their classmates. Students have their own reasons to travel. They can learn more things by travel to different places. These journeys is worthwhile for them. It will make them more convenience to go out. They will have more opportunities and it is good to have these opportunities. Students do not always go out for fun and they have many things to do. I think the spokesperson should understand this.\n\nIn conclusion, I support this suggestion because it can help families and give students more chances. Free transport have many advantages. I hope the transport companies will consider to try this plan. It will be a good thing for Hong Kong and the students. I hope more people can support this idea.\n\nYours faithfully,\nChris Wong",
+      "commentary": {
+        "content": "Takes one side and mentions both objections, but the single local example is asserted rather than explored. The cost paragraph supplies no funding or cost-control mechanism, and the brief trial mention does not explain how it would work. The response just meets the task.",
+        "language": "Simple structures make the stance understandable, but recurrent verb, agreement, article and collocation errors limit control. Some relevant topic words are used without much precision.",
+        "organisation": "A letter opening and closing frame the response, but the cost discussion interrupts a paragraph pattern based on benefits. Repeated claims and mechanical links make progression weak."
+      },
+      "errors": [
+        {
+          "quote": "I am not agree with him",
+          "type": "sentence structure",
+          "fix": "I do not agree with him"
+        },
+        {
+          "quote": "students have many expense",
+          "type": "plural",
+          "fix": "students have many expenses"
+        },
+        {
+          "quote": "This kind of situation are",
+          "type": "agreement",
+          "fix": "This kind of situation is"
+        },
+        {
+          "quote": "a important benefit",
+          "type": "article",
+          "fix": "an important benefit"
+        },
+        {
+          "quote": "The company also say",
+          "type": "agreement",
+          "fix": "The company also says"
+        },
+        {
+          "quote": "They should discuss about this",
+          "type": "collocation",
+          "fix": "They should discuss this"
+        },
+        {
+          "quote": "some informations",
+          "type": "plural",
+          "fix": "some information"
+        },
+        {
+          "quote": "The problem of money is a problem but we should not give up the idea because it is beneficial for students.",
+          "type": "task",
+          "fix": "Explain how the cost concern could be addressed rather than merely repeating support for the idea."
+        },
+        {
+          "quote": "go to places for study",
+          "type": "collocation",
+          "fix": "go to places to study"
+        },
+        {
+          "quote": "by travel",
+          "type": "word form",
+          "fix": "by travelling"
+        },
+        {
+          "quote": "These journeys is",
+          "type": "agreement",
+          "fix": "These journeys are"
+        },
+        {
+          "quote": "make them more convenience to go out",
+          "type": "sentence structure",
+          "fix": "make it more convenient for them to go out"
+        },
+        {
+          "quote": "Free transport have",
+          "type": "agreement",
+          "fix": "Free transport has"
+        },
+        {
+          "quote": "consider to try",
+          "type": "word form",
+          "fix": "consider trying"
+        },
+        {
+          "quote": "I hope more people can support this idea.",
+          "type": "cohesion",
+          "fix": "End with a focused request instead of repeating support."
+        }
+      ]
+    },
+    {
+      "id": "2-L",
+      "q": "2",
+      "band": "low",
+      "scores": {
+        "content": 2,
+        "language": 2,
+        "organisation": 3
+      },
+      "text": "Dear Editor,\n\nI disagree the man from the transport company. He think students should pay for the bus. I think free transport are very good in Hong Kong. I am a secondary school student so I want to talk this things.\n\nStudents need many money for school. We have to buy book and food. A student live in Tseung Kwan O and he go to a class in Kowloon on Saturday. The bus money is not free for him. If the bus is free he can goes to the class. It is very good for his family, they can save the money. The family will happy. I think the company can help us because they have bus. They can try a student pass and see it is good or not. The money problem can be solve.\n\nAlso students can going to other places. My example is a student in North Point. He want to see a friend for study. They can study at the friend home. It is not for nothing. We can learn many thing in Hong Kong. I like go out with my friend too. We buy some food and it is a happy day. The bus have many people sometimes. There can be a limit but I don't know how to do it.\n\nSo I think it is a good thing. Free bus is good for us, we should have free bus. I hope you can giving us free transport. Because students like it very much. Please help us to have it. Thank you.\n\nChris Wong",
+      "commentary": {
+        "content": "The position is recognisable, but both objections receive very limited reasoning; the cost issue is dismissed and the outing detail adds little. The examples are invented.",
+        "language": "Frequent basic errors affect the expression of the examples and requests; vocabulary and sentence structures are very restricted.",
+        "organisation": "Some paragraph divisions are present, but repeated claims and a loosely connected ending limit the sense of a developed letter."
+      },
+      "errors": [
+        {
+          "quote": "I disagree the man",
+          "type": "collocation",
+          "fix": "I disagree with the spokesperson"
+        },
+        {
+          "quote": "He think students should pay",
+          "type": "agreement",
+          "fix": "He thinks students should pay"
+        },
+        {
+          "quote": "free transport are",
+          "type": "agreement",
+          "fix": "free transport is"
+        },
+        {
+          "quote": "talk this things",
+          "type": "sentence structure",
+          "fix": "discuss this issue"
+        },
+        {
+          "quote": "many money",
+          "type": "word choice",
+          "fix": "a lot of money"
+        },
+        {
+          "quote": "buy book and food",
+          "type": "plural",
+          "fix": "buy books and food"
+        },
+        {
+          "quote": "A student live",
+          "type": "agreement",
+          "fix": "A student lives"
+        },
+        {
+          "quote": "he go to a class",
+          "type": "agreement",
+          "fix": "he goes to a class"
+        },
+        {
+          "quote": "he can goes to the class",
+          "type": "word form",
+          "fix": "he can go to the class"
+        },
+        {
+          "quote": "his family, they",
+          "type": "punctuation",
+          "fix": "his family because they"
+        },
+        {
+          "quote": "The family will happy",
+          "type": "sentence structure",
+          "fix": "The family will be happy"
+        },
+        {
+          "quote": "because they have bus",
+          "type": "task",
+          "fix": "Explain how the operator would be compensated instead of assuming ownership of buses solves the cost issue."
+        },
+        {
+          "quote": "see it is good or not",
+          "type": "sentence structure",
+          "fix": "see whether it works"
+        },
+        {
+          "quote": "The money problem can be solve",
+          "type": "word form",
+          "fix": "The money problem can be solved"
+        },
+        {
+          "quote": "can going",
+          "type": "word form",
+          "fix": "can go"
+        },
+        {
+          "quote": "He want",
+          "type": "agreement",
+          "fix": "He wants"
+        },
+        {
+          "quote": "for study",
+          "type": "collocation",
+          "fix": "to study together"
+        },
+        {
+          "quote": "the friend home",
+          "type": "word form",
+          "fix": "his friend's home"
+        },
+        {
+          "quote": "many thing",
+          "type": "plural",
+          "fix": "many things"
+        },
+        {
+          "quote": "I like go out",
+          "type": "word form",
+          "fix": "I like going out"
+        },
+        {
+          "quote": "We buy some food and it is a happy day.",
+          "type": "task",
+          "fix": "Connect the example to a worthwhile journey rather than merely describing an outing."
+        },
+        {
+          "quote": "The bus have",
+          "type": "agreement",
+          "fix": "The bus has"
+        },
+        {
+          "quote": "Free bus is good for us, we should have free bus.",
+          "type": "cohesion",
+          "fix": "Summarise the two reasons without repeating the same assertion."
+        },
+        {
+          "quote": "can giving",
+          "type": "word form",
+          "fix": "can give"
+        },
+        {
+          "quote": "Because students like it very much.",
+          "type": "sentence structure",
+          "fix": "Join this fragment to the preceding sentence and give a substantive reason."
+        },
+        {
+          "quote": "Thank you.\n\nChris Wong",
+          "type": "register",
+          "fix": "Yours faithfully,\nChris Wong"
+        },
+        {
+          "quote": "students can going to other places",
+          "type": "word form",
+          "fix": "students can go to other places"
+        },
+        {
+          "quote": "you can giving us free transport",
+          "type": "word form",
+          "fix": "you can give us free transport"
+        }
+      ]
+    },
+    {
+      "id": "3-H",
+      "q": "3",
+      "band": "high",
+      "scores": {
+        "content": 7,
+        "language": 7,
+        "organisation": 7
+      },
+      "text": "Report on the use of AI chatbots for schoolwork\n\nPurpose and method\n\nThe aim of this report is to find out how students at our school use AI chatbots and what help they need. Eighty students from different year groups filled in an anonymous questionnaire. They could select more than one answer, so the percentages for each set of questions do not have to add up to a hundred.\n\nMain uses\n\nOf the respondents, 65% used chatbots to obtain explanations of difficult topics and 45% sought help with written assignments. Several students said that when they could not understand a mathematics problem from their textbooks, they asked for an alternative explanation. This indicates that chatbots can provide supplementary help outside lessons. However, the responses concerning written work also showed an important difference. While some students asked for feedback on sentences they had written, others requested complete paragraphs. The former still had to decide how to improve their work; the latter could submit a piece of writing without having learnt much in the process.\n\nReported problems\n\nThirty-five per cent of respondents reported receiving inaccurate answers. One student described a convincing explanation which did not agree with a formula in the textbook. What made the mistake difficult to spot was the confident way in which the answer was given. Another 30% were unsure what kinds of help teachers allowed. Even students who want to follow the rules may struggle to distinguish acceptable feedback from inappropriate assistance. As these figures are based on voluntary self-reporting, they should not be taken as exact measures of behaviour across the school.\n\nRecommendations\n\nTeachers could demonstrate a verification routine in class. Students could read an explanation from a chatbot, compare it with their textbook and then try a similar question on their own. By working with deliberately flawed examples as well as correct ones, they would learn to look for evidence rather than trust a response just because it sounds convincing.\n\nThe school should also set consistent rules for written assignments. For instance, checking grammar in a finished draft could be allowed, whereas submitting a paragraph written by a chatbot as one's own could be prohibited. Teachers could ask students to state what help they received when they hand in work. Such guidance would address the uncertainty reported in the survey. A second questionnaire could later be used to see whether students understand these rules.\n\nConclusion\n\nThe findings point to a need for practical instruction and clear expectations, so that students can benefit from these tools without giving up the chance to think for themselves.",
+      "commentary": {
+        "content": "The report interprets both uses and difficulties, acknowledges a methodological limitation and links feasible recommendations to the evidence. The 80 responses and all percentages and anecdotes are candidate-invented survey data.",
+        "language": "Varied reporting and cautious inference distinguish observations from conclusions; precise vocabulary and consistent register serve the teacher.",
+        "organisation": "The method, grouped findings and matched recommendations form a coherent chain, with a concise conclusion bringing the findings together."
+      },
+      "errors": []
+    },
+    {
+      "id": "3-M",
+      "q": "3",
+      "band": "mid",
+      "scores": {
+        "content": 4,
+        "language": 4,
+        "organisation": 5
+      },
+      "text": "Report on students' use of AI chatbots\n\nIntroduction\n\nThis survey was carried out to know how students in our school use AI chatbots for schoolwork and what problems they have. I gave an anonymous questionnaire to students in different forms and there was 80 replies. They could choose more than one answer for the questions.\n\nFindings\n\nFirstly, 65% of the students uses chatbots to explain difficult topics. Some students said they can ask the chatbot about maths questions if they do not understand the textbook. Also, 45% of the students asked for help on written assignments. This shows that chatbots are useful in different subjects. There are different kind of things students can ask. They can get more informations when they need it. Many students like to have this help and the survey shows that they use it for their schoolwork.\n\nThere are also problems with using these tools. In the survey, 35% of students said they had got inaccurate answers. A student said that the answer about a formula was different with the textbook. It is a problem for the students. Moreover, 30% of students was not sure what help is allowed by teachers. This may make them confusing. There are some problems in the survey and we should try to improve the situation of students.\n\nRecommendations\n\nIn order to improve the situation, I suggest the teachers to teach students to check answers. They can ask students to look at their textbooks. It is important to find the mistakes before use the answers. It will be useful for them to have the correct information in schoolwork. I think the teachers can help students to learn more about it.\n\nAlso, the school should have some clear rules about chatbots. It is important that the rules is clear. Students should pay attention on the rules. If there are clear rules, students will know more about the rules and they can follow it. This will be better for the students and also for the teachers.\n\nConclusion\n\nTo conclude, AI chatbots are useful but there are some difficulties about them. I hope the above suggestions will be useful for the school and students can use these tools in a better way.",
+      "commentary": {
+        "content": "The four percentages and 80 replies are the candidate’s invented survey, not real findings. All categories appear, but written work is barely described and the uncertainty finding leads only to a vague request for rules. There is little interpretation or implementation detail.",
+        "language": "Simple report language conveys the main survey data, but agreement, verb-pattern, preposition and noun errors occur throughout. Repetition limits lexical range.",
+        "organisation": "The report has recognisable sections and follows survey-to-action order; findings and recommendations are separated clearly, though their internal development is mechanical and repetitive."
+      },
+      "errors": [
+        {
+          "quote": "carried out to know",
+          "type": "collocation",
+          "fix": "carried out to find out"
+        },
+        {
+          "quote": "there was 80 replies",
+          "type": "agreement",
+          "fix": "there were 80 replies"
+        },
+        {
+          "quote": "65% of the students uses chatbots",
+          "type": "agreement",
+          "fix": "65% of the students used chatbots"
+        },
+        {
+          "quote": "help on written assignments",
+          "type": "preposition",
+          "fix": "help with written assignments"
+        },
+        {
+          "quote": "different kind of things",
+          "type": "plural",
+          "fix": "different kinds of things"
+        },
+        {
+          "quote": "get more informations",
+          "type": "plural",
+          "fix": "get more information"
+        },
+        {
+          "quote": "different with the textbook",
+          "type": "preposition",
+          "fix": "different from the explanation in the textbook"
+        },
+        {
+          "quote": "30% of students was not sure",
+          "type": "agreement",
+          "fix": "30% of students were not sure"
+        },
+        {
+          "quote": "This may make them confusing",
+          "type": "word form",
+          "fix": "This may make them confused"
+        },
+        {
+          "quote": "I suggest the teachers to teach",
+          "type": "sentence structure",
+          "fix": "I suggest that teachers teach"
+        },
+        {
+          "quote": "before use the answers",
+          "type": "word form",
+          "fix": "before using the answers"
+        },
+        {
+          "quote": "the rules is clear",
+          "type": "agreement",
+          "fix": "the rules are clear"
+        },
+        {
+          "quote": "pay attention on",
+          "type": "preposition",
+          "fix": "pay attention to"
+        },
+        {
+          "quote": "they can follow it",
+          "type": "agreement",
+          "fix": "they can follow them"
+        },
+        {
+          "quote": "students will know more about the rules",
+          "type": "cohesion",
+          "fix": "Specify what the rules would clarify rather than repeating the need for rules."
+        }
+      ]
+    },
+    {
+      "id": "3-L",
+      "q": "3",
+      "band": "low",
+      "scores": {
+        "content": 2,
+        "language": 2,
+        "organisation": 3
+      },
+      "text": "Report on AI chatbots\n\nIntroduction\n\nI do a survey for my teacher about chatbot in our school. There is 80 students from different forms who answered the questions. They did not write name. They can choose more than one answers. I want to know what students do with AI.\n\nFindings\n\nThe students uses it for school work. 65% use it to explain hard things and 45% wants help for writing. Some students ask a maths question, they get an answer for it. The students can get a sentence or a paragraph. It is very easy to get thing from it. I think it is a good things for students. We have many homework and we are tired after school.\n\n35% said the answers is wrong sometimes. A student get a formula that is not same with the book. It is bad for us. And 30% do not knew what the teacher let us to do with it. Some teacher say it is OK or not, we don't know it. It is very confuse. I like to use it because it help me do things. It is good if we don't need to wait for the teacher.\n\nRecommendations\n\nThe teacher should teaching us more. We can look in the book to see the answer is right. The teacher can show us the way. Also there need some rules. Students should follows the rules. We can write down what we do with AI. We can doing the survey again. I think students will be more easy to study. We should use it good and we should not do bad things. I hope my teacher will like my report.",
+      "commentary": {
+        "content": "All percentages appear but little distinction is made between uses, problems and their implications; personal opinions and vague advice displace analysis. All figures and examples are from the candidate’s fictional survey.",
+        "language": "Frequent verb, number, word-form and sentence-construction errors obscure some reporting; vocabulary is limited and the tone often becomes conversational.",
+        "organisation": "A report title and basic headings now identify the purpose, findings and recommendations. Ideas within the sections remain loosely connected, with abrupt shifts to personal opinions and an unfocused ending."
+      },
+      "errors": [
+        {
+          "quote": "I do a survey",
+          "type": "tense",
+          "fix": "I did a survey"
+        },
+        {
+          "quote": "about chatbot",
+          "type": "plural",
+          "fix": "about chatbots"
+        },
+        {
+          "quote": "There is 80 students",
+          "type": "agreement",
+          "fix": "There were 80 students"
+        },
+        {
+          "quote": "write name",
+          "type": "plural",
+          "fix": "write their names"
+        },
+        {
+          "quote": "more than one answers",
+          "type": "plural",
+          "fix": "more than one answer"
+        },
+        {
+          "quote": "The students uses",
+          "type": "agreement",
+          "fix": "The students used"
+        },
+        {
+          "quote": "45% wants help",
+          "type": "agreement",
+          "fix": "45% wanted help"
+        },
+        {
+          "quote": "maths question, they",
+          "type": "punctuation",
+          "fix": "maths question and they"
+        },
+        {
+          "quote": "get thing",
+          "type": "plural",
+          "fix": "get things"
+        },
+        {
+          "quote": "a good things",
+          "type": "plural",
+          "fix": "a good thing"
+        },
+        {
+          "quote": "many homework",
+          "type": "word choice",
+          "fix": "a lot of homework"
+        },
+        {
+          "quote": "35% said the answers is wrong sometimes",
+          "type": "agreement",
+          "fix": "35% said the answers were sometimes wrong"
+        },
+        {
+          "quote": "A student get",
+          "type": "tense",
+          "fix": "A student got"
+        },
+        {
+          "quote": "not same with",
+          "type": "collocation",
+          "fix": "not the same as"
+        },
+        {
+          "quote": "30% do not knew",
+          "type": "word form",
+          "fix": "30% did not know"
+        },
+        {
+          "quote": "what the teacher let us to do",
+          "type": "word form",
+          "fix": "what the teacher lets us do"
+        },
+        {
+          "quote": "Some teacher",
+          "type": "plural",
+          "fix": "Some teachers"
+        },
+        {
+          "quote": "OK or not, we",
+          "type": "punctuation",
+          "fix": "OK or not; we"
+        },
+        {
+          "quote": "It is very confuse",
+          "type": "word form",
+          "fix": "It is very confusing"
+        },
+        {
+          "quote": "it help me",
+          "type": "agreement",
+          "fix": "it helps me"
+        },
+        {
+          "quote": "The teacher should teaching us more",
+          "type": "word form",
+          "fix": "The teacher should teach us more"
+        },
+        {
+          "quote": "see the answer is right",
+          "type": "sentence structure",
+          "fix": "see whether the answer is right"
+        },
+        {
+          "quote": "there need some rules",
+          "type": "sentence structure",
+          "fix": "there need to be some rules"
+        },
+        {
+          "quote": "should follows",
+          "type": "word form",
+          "fix": "should follow"
+        },
+        {
+          "quote": "can doing",
+          "type": "word form",
+          "fix": "can do"
+        },
+        {
+          "quote": "students will be more easy to study",
+          "type": "sentence structure",
+          "fix": "it will be easier for students to study"
+        },
+        {
+          "quote": "use it good",
+          "type": "word form",
+          "fix": "use it responsibly"
+        },
+        {
+          "quote": "I hope my teacher will like my report.",
+          "type": "register",
+          "fix": "End with a brief conclusion linked to the survey results."
+        }
+      ]
+    },
+    {
+      "id": "4-H",
+      "q": "4",
+      "band": "high",
+      "scores": {
+        "content": 7,
+        "language": 7,
+        "organisation": 7
+      },
+      "text": "Carrots, conversation and a lesson in kindness\n\nI'll admit it: when I signed up to volunteer at the community kitchen in our neighbourhood in Hong Kong, I imagined myself serving meals and collecting grateful smiles from strangers. I wasn't particularly excited about the cooking. I thought I'd be the helpful one and everyone else would simply receive the help. By the time I went home, that neat little picture had fallen apart.\n\nMy first assignment was to chop carrots. The kitchen supervisor showed me how to keep the pieces roughly the same size so that they would cook evenly. I nodded confidently, then produced a hopelessly uneven pile that ranged from enormous chunks to ridiculous little scraps. She didn't laugh at my awkwardness. She pulled up a stool beside the bench and patiently demonstrated the technique again, making neat, even slices. Across the room, other volunteers were washing rice and stirring a pot of simmering soup. The aroma of the soup filled the humid, noisy kitchen. I began to feel like the least useful person there, but nobody made me feel unwelcome.\n\nAt lunchtime, I carried generous portions out to the communal dining area. An elderly man caught my attention because he was quietly rearranging the chairs to make room for another guest. When I brought him his meal, I assumed he would prefer to eat undisturbed. Instead, he asked whether the carrots were my work. Apparently, he'd spent years cooking for his own family. We ended up chatting about the practical shortcuts he'd discovered for preparing vegetables. His excitement was infectious. I'd arrived expecting to offer something, yet here I was receiving a free lesson!\n\nThe afternoon brought another unexpected discovery. When I started clearing tables, I found the man still talking to the guest next to him. They were laughing over a memory of buying vegetables at a street market. The kitchen wasn't just a place to collect lunch. It was a welcoming space where people could enjoy companionship without having to explain themselves or their financial circumstances.\n\nOn the way home, I thought about the assumptions I'd made about who could help and who needed help. In reality, the boundaries had blurred. The man had made a thoughtful gesture towards his neighbour, the cook had helped me, and I'd contributed a rather uneven pile of carrots. None of us had arrived empty-handed.\n\nNext time I volunteer, I want to arrive ready to listen, not just eager to serve. And perhaps I'll practise chopping carrots first. If you ever see a suspiciously uneven vegetable in your lunch, you'll know who might have been responsible!",
+      "commentary": {
+        "content": "Specific cooking and serving incidents reveal a credible change from expecting to give help to recognising mutual contributions. The kitchen, volunteers and guests are fictional.",
+        "language": "The relaxed voice, humour and sensory detail are supported by precise vocabulary and controlled variation in sentence length.",
+        "organisation": "The expectation at the start is challenged by two connected encounters, then resolved through reflection and a personal callback."
+      },
+      "errors": []
+    },
+    {
+      "id": "4-M",
+      "q": "4",
+      "band": "mid",
+      "scores": {
+        "content": 4,
+        "language": 4,
+        "organisation": 4
+      },
+      "text": "My day at a community kitchen\n\nHi everyone! Last weekend I went to a community kitchen in our neighbourhood in Hong Kong to gain some volunteering experience. Before I went there, I thought I will be able to help many people and they would be very grateful. I was a little worry about kitchen utensils because I do not have much experience of using them. I hoped it would be a useful day for me and I was looking forward to the day.\n\nFirstly, the kitchen supervisor asked me to prepare carrots. She told me to cut them in the same size but some pieces was large chunks and some were thin slices. I felt a bit embarrassed. She showed me how to do it again and she was very patience with me. Other volunteers were washing rice and stirring a pot of soup. Everyone had many work to do. I did not know that it would take so much time for us to make the food. It was quite tiring but I think it was a rewarding experience for me. I liked the aroma of the soup and I was relieved when the food was ready.\n\nSecondly, at lunchtime I helped to serve the meals. An elderly man moved some chairs for another guest. I gave him his meal. He gave me some advices about preparing vegetables. After that I helped clearing the tables. I saw the man and another guest talking about a street market and they looked happily. There was quite a lot of tasks to do. I thought it was a nice place for people and I felt a sense of satisfaction. I was quite tired at the end of the day.\n\nFinally, I went home. This volunteering experience was very importance to me. I thought I would only help other people but they also helped me. I learnt many things from the day. I think everyone have something to give and helping other people is meaningful. I feel that I have a memorable experience. I hope I can go to this place again and join more voluntary activities like this. I would like to do more things in my spare time because it is good. Hope you enjoyed reading about my day!",
+      "commentary": {
+        "content": "Recounts the same fictional day, but the elderly guest’s advice is reduced to a single line, with no conversation or explanation of its significance. Reflection is brief in substance and repeatedly labels the experience good or meaningful. The change of thinking is stated but not developed.",
+        "language": "The personal register is recognisable, but errors in tense, agreement, word forms and collocation recur even in simple statements. Repetitive vocabulary limits expressive range.",
+        "organisation": "The post relies on Firstly, Secondly and Finally. Lunch and clearing are crowded into one paragraph, and the ending repeats generic reactions rather than drawing the events together."
+      },
+      "errors": [
+        {
+          "quote": "I thought I will be able to help",
+          "type": "tense",
+          "fix": "I thought I would be able to help"
+        },
+        {
+          "quote": "a little worry",
+          "type": "word form",
+          "fix": "a little worried"
+        },
+        {
+          "quote": "in the same size",
+          "type": "preposition",
+          "fix": "to the same size"
+        },
+        {
+          "quote": "some pieces was large chunks",
+          "type": "agreement",
+          "fix": "some pieces were large chunks"
+        },
+        {
+          "quote": "she was very patience",
+          "type": "word form",
+          "fix": "she was very patient"
+        },
+        {
+          "quote": "Everyone had many work",
+          "type": "word choice",
+          "fix": "Everyone had a lot of work"
+        },
+        {
+          "quote": "I think it was a rewarding experience for me",
+          "type": "cohesion",
+          "fix": "Develop a specific lesson from the carrot preparation rather than repeating a vague positive judgement."
+        },
+        {
+          "quote": "gave me some advices",
+          "type": "plural",
+          "fix": "gave me some advice"
+        },
+        {
+          "quote": "helped clearing",
+          "type": "word form",
+          "fix": "helped clear"
+        },
+        {
+          "quote": "they looked happily",
+          "type": "word form",
+          "fix": "they looked happy"
+        },
+        {
+          "quote": "There was quite a lot of tasks",
+          "type": "agreement",
+          "fix": "There were quite a lot of tasks"
+        },
+        {
+          "quote": "very importance",
+          "type": "word form",
+          "fix": "very important"
+        },
+        {
+          "quote": "everyone have",
+          "type": "agreement",
+          "fix": "everyone has"
+        },
+        {
+          "quote": "I feel that I have a memorable experience.",
+          "type": "tense",
+          "fix": "I feel that I had a memorable experience."
+        },
+        {
+          "quote": "I learnt many things from the day.",
+          "type": "task",
+          "fix": "Explain what the experience meant rather than only asserting that lessons were learnt."
+        },
+        {
+          "quote": "I was a little worry",
+          "type": "word form",
+          "fix": "I was a little worried"
+        },
+        {
+          "quote": "very importance to me",
+          "type": "word form",
+          "fix": "very important to me"
+        }
+      ]
+    },
+    {
+      "id": "4-L",
+      "q": "4",
+      "band": "low",
+      "scores": {
+        "content": 2,
+        "language": 2,
+        "organisation": 3
+      },
+      "text": "A day of helping people\n\nLast weekend I go to volunteer at a kitchen in my neighbourhood in Hong Kong. It is for people who need meals. I want to help them and I think they will happy. I am not good in cooking but I want to try.\n\nIn the morning the woman tell me cut carrots. I cut some big and small one. She teach me again because I cannot cut it good. There is other people wash the rice and make soup. We are very busy and I felt tired. I like the food smell. It is a good place.\n\nThen I give the food to the old people and other people. An old man move the chairs for a guest. I give a portion of food for him. He ask me about the carrots and tell me how to cut it. He cooked for his family before. I feel happy. Later I cleaned the tables. The old man and a guest was talking about the market. They looks happy. The kitchen had many happy people.\n\nHelping people are very good. Everyone should go there and help other. Some people just sitting at home and play their phone. They must not be like this. We need to help people because it is good. I do not know how to cook very good but the woman help me. The man also taught me something. So this day made me happy. I want go there again if I have time. I hope you can do as I did. Thanks for read my blog.",
+      "commentary": {
+        "content": "The cooking and serving events are recognisable but thin; the response mostly asserts happiness and lectures readers instead of exploring the change in thinking. All events are invented.",
+        "language": "Frequent tense, verb-pattern and agreement errors impair the clarity of the simple narrative and the repeated language offers little expressive range.",
+        "organisation": "The chronology offers a basic framework but details remain disconnected from the generic exhortation and the ending is abrupt."
+      },
+      "errors": [
+        {
+          "quote": "I want to help them and I think",
+          "type": "tense",
+          "fix": "I wanted to help them and thought"
+        },
+        {
+          "quote": "they will happy",
+          "type": "sentence structure",
+          "fix": "they would be happy"
+        },
+        {
+          "quote": "good in cooking",
+          "type": "preposition",
+          "fix": "good at cooking"
+        },
+        {
+          "quote": "the woman tell me cut",
+          "type": "sentence structure",
+          "fix": "the woman told me to cut"
+        },
+        {
+          "quote": "big and small one",
+          "type": "plural",
+          "fix": "big and small ones"
+        },
+        {
+          "quote": "She teach me again",
+          "type": "tense",
+          "fix": "She taught me again"
+        },
+        {
+          "quote": "I cannot cut it good",
+          "type": "word form",
+          "fix": "I could not cut them well"
+        },
+        {
+          "quote": "There is other people wash",
+          "type": "sentence structure",
+          "fix": "There were other people washing"
+        },
+        {
+          "quote": "We are very busy",
+          "type": "tense",
+          "fix": "We were very busy"
+        },
+        {
+          "quote": "the food smell",
+          "type": "collocation",
+          "fix": "the smell of the food"
+        },
+        {
+          "quote": "Then I give the food",
+          "type": "tense",
+          "fix": "Then I gave the food"
+        },
+        {
+          "quote": "An old man move",
+          "type": "tense",
+          "fix": "An old man moved"
+        },
+        {
+          "quote": "a portion of food for him",
+          "type": "preposition",
+          "fix": "a meal to him"
+        },
+        {
+          "quote": "He ask me",
+          "type": "tense",
+          "fix": "He asked me"
+        },
+        {
+          "quote": "tell me how to cut it",
+          "type": "tense",
+          "fix": "told me how to cut them"
+        },
+        {
+          "quote": "The old man and a guest was talking",
+          "type": "agreement",
+          "fix": "The old man and a guest were talking"
+        },
+        {
+          "quote": "They looks happy",
+          "type": "agreement",
+          "fix": "They looked happy"
+        },
+        {
+          "quote": "Helping people are",
+          "type": "agreement",
+          "fix": "Helping people is"
+        },
+        {
+          "quote": "help other",
+          "type": "plural",
+          "fix": "help others"
+        },
+        {
+          "quote": "Some people just sitting at home and play their phone.",
+          "type": "sentence structure",
+          "fix": "Some people just sit at home and use their phones."
+        },
+        {
+          "quote": "They must not be like this.",
+          "type": "register",
+          "fix": "Reflect on your own assumptions rather than lecture readers."
+        },
+        {
+          "quote": "I want go",
+          "type": "word form",
+          "fix": "I want to go"
+        },
+        {
+          "quote": "Thanks for read my blog",
+          "type": "word form",
+          "fix": "Thanks for reading my blog"
+        },
+        {
+          "quote": "I feel happy.",
+          "type": "tense",
+          "fix": "I felt happy."
+        },
+        {
+          "quote": "cook very good",
+          "type": "word form",
+          "fix": "cook very well"
+        },
+        {
+          "quote": "Last weekend I go to volunteer",
+          "type": "tense",
+          "fix": "Last weekend I went to volunteer"
+        },
+        {
+          "quote": "the woman help me",
+          "type": "tense",
+          "fix": "the woman helped me"
+        },
+        {
+          "quote": "I give a portion",
+          "type": "tense",
+          "fix": "I gave a portion"
+        },
+        {
+          "quote": "He ask me about the carrots",
+          "type": "agreement",
+          "fix": "He asks me about the carrots"
+        }
+      ]
+    },
+    {
+      "id": "5-H",
+      "q": "5",
+      "band": "high",
+      "scores": {
+        "content": 7,
+        "language": 7,
+        "organisation": 7
+      },
+      "text": "Proposal for a student-run uniform and textbook exchange\n\nPurpose\n\nAt the end of each school year, students may find themselves with uniforms that no longer fit and textbooks they will never open again. At the same time, other families face the expense of buying replacements. I propose an exchange that would allow our school to put these unwanted belongings back into use without requiring students to spend any money.\n\nArrangement 1: A collection and checking system\n\nThe exchange could operate in the covered playground after lessons during the final week of the school year. A student team would take charge of setting up separate collection desks for uniforms and books. Volunteers would check the items brought in before accepting them: uniforms must be clean and in reasonable condition, while textbooks must have all their pages and match the editions needed for the following year. A teacher could supply the booklist in advance so that the student team can carry out the checks independently.\n\nAccepted uniforms would be sorted by size and textbooks by subject and year group. Volunteers could attach simple labels, so that students can find suitable items quickly. Anything unsuitable would be returned discreetly to its owner, with a brief explanation. This arrangement would prevent the exchange from becoming a dumping ground for unusable goods. It would also reassure parents that students were receiving items they could actually use.\n\nArrangement 2: An exchange using tokens\n\nInstead of exchanging belongings directly with one another, students would receive one paper token for each accepted item. They could then exchange each token for any available item, whether a textbook or a uniform. This would solve a common difficulty in direct exchanges: a student who needs a larger shirt may bring a book that nobody seeking a shirt happens to want.\n\nTo avoid leaving out students who have nothing suitable to contribute, unused tokens could be donated to a shared pool. Teachers could arrange for students who need assistance to collect these tokens privately. No money would change hands. Students would record the number of items received and exchanged, so the school can judge whether the scheme was worth repeating.\n\nThe system would reduce unnecessary purchases while encouraging students to take responsibility for resources they already own. Moreover, the student organisers would gain experience in planning, record-keeping and dealing considerately with their peers.\n\nRequest for approval\n\nI would appreciate permission to use the covered playground during the proposed week and to recruit student volunteers. With access to the booklist and a supply of scrap paper for tokens, we could test the scheme at minimal expense. The exchange would give our unwanted uniforms and textbooks a useful second life.",
+      "commentary": {
+        "content": "Two concrete arrangements address condition, edition, sorting, fairness and access, with reasons and a feasible approval request. All school details and token rules are fictional candidate proposals.",
+        "language": "The language is formal and precise with varied structures, clear conditions and appropriately qualified proposals.",
+        "organisation": "The need leads to two related procedures whose justifications follow directly, then to a focused approval request."
+      },
+      "errors": []
+    },
+    {
+      "id": "5-M",
+      "q": "5",
+      "band": "mid",
+      "scores": {
+        "content": 4,
+        "language": 4,
+        "organisation": 4
+      },
+      "text": "Proposal for a uniform and textbook exchange\n\nIntroduction\n\nI would like to suggest our school to have an exchange for second-hand uniforms and textbooks. Many students have some uniforms which are too small for them and books they do not need. Other students have to spend money on buying new items. This exchange will be a useful way to reduce the waste of these items and help the students.\n\nCollection and checking\n\nFirstly, I suggest holding the exchange in the covered playground after school in the last week of the school year. Students can bring their old uniforms and textbooks there. A group of student volunteers will be responsible of the collection. They can check the textbooks to see if they have all their page. The teacher can give them the booklist. This is important because there may have some things that other students cannot use. The volunteers can put the things in different group. It will be more convenience for the students to find the things they want. I think the activity can also help the volunteers to learn some useful skill. The school should give them support because they are doing a good thing for the school.\n\nExchange of items\n\nSecondly, students can receive a token when they bring a suitable item. They can use a token to get an item they needs. It does not need to be the same kind of item. Students do not need to pay any money for it. If there are some students who have nothing to bring, other students can give their extra tokens to a common pool and teachers can give the tokens for these students. The volunteers can help the students when they have problem. It can help the exchange to run more smooth. This method is fair and it will help students to save more money. Also, it can reduce waste of uniforms and textbooks.\n\nConclusion\n\nIn conclusion, I think these two suggestions is good for the school and the students. I hope the principal will agree to this activity. It is a good way of helping students and it can also help the environment. The activity can bring many benefit to the school. I believe the students will enjoy it and it will be a meaningful activity.",
+      "commentary": {
+        "content": "Proposes the same collection and no-payment token exchange but leaves uniform checks, textbook editions and sorting largely unspecified. Benefits are asserted, and the shared token pool is only briefly described. The recommendations are relevant but underdeveloped.",
+        "language": "Language is adequate to communicate the general proposal, though numerous agreement, noun, verb-form and preposition errors recur. A narrow range of structures conveys the plan.",
+        "organisation": "The proposal headings make the two arrangements easy to identify. However, the collection paragraph wanders into general praise and the conclusion repeats earlier claims rather than synthesising them."
+      },
+      "errors": [
+        {
+          "quote": "suggest our school to have",
+          "type": "sentence structure",
+          "fix": "suggest that our school set up"
+        },
+        {
+          "quote": "responsible of the collection",
+          "type": "preposition",
+          "fix": "responsible for the collection"
+        },
+        {
+          "quote": "have all their page",
+          "type": "plural",
+          "fix": "have all their pages"
+        },
+        {
+          "quote": "there may have",
+          "type": "sentence structure",
+          "fix": "there may be"
+        },
+        {
+          "quote": "different group",
+          "type": "plural",
+          "fix": "different groups"
+        },
+        {
+          "quote": "It will be more convenience for the students",
+          "type": "word form",
+          "fix": "It will be more convenient for the students"
+        },
+        {
+          "quote": "some useful skill",
+          "type": "plural",
+          "fix": "some useful skills"
+        },
+        {
+          "quote": "an item they needs",
+          "type": "agreement",
+          "fix": "an item they need"
+        },
+        {
+          "quote": "give the tokens for",
+          "type": "preposition",
+          "fix": "give the tokens to"
+        },
+        {
+          "quote": "when they have problem",
+          "type": "article",
+          "fix": "when they have a problem"
+        },
+        {
+          "quote": "run more smooth",
+          "type": "word form",
+          "fix": "run more smoothly"
+        },
+        {
+          "quote": "these two suggestions is",
+          "type": "agreement",
+          "fix": "these two suggestions are"
+        },
+        {
+          "quote": "many benefit",
+          "type": "plural",
+          "fix": "many benefits"
+        },
+        {
+          "quote": "This method is fair",
+          "type": "task",
+          "fix": "Explain why the tokens remove the need to find a direct exchange partner."
+        },
+        {
+          "quote": "The school should give them support because they are doing a good thing for the school.",
+          "type": "cohesion",
+          "fix": "Replace the repeated general judgement with specific sorting or checking instructions."
+        }
+      ]
+    },
+    {
+      "id": "5-L",
+      "q": "5",
+      "band": "low",
+      "scores": {
+        "content": 2,
+        "language": 2,
+        "organisation": 3
+      },
+      "text": "Proposal for exchange\n\nIntroduction\n\nI think our school need a place for old uniform and book. It is good because many students have the things they don't want. They can give it to other students. Buying new things are not good sometimes. We should save money.\n\nMy suggestion\n\nMy suggestion is put the things in the covered playground. It is after school in the last week of school. Some students can be helper. They needs to see the things are good for other students. The teacher can gives the book list. The things can put on tables. This is easy to find the things. It is very convenience.\n\nAlso we have tokens. One thing can gets a token. You can use the token to get other thing. You can get a book or a uniform and no need money. Some student have no things to give. Other students can giving their tokens to a place for them. It is good for the school.\n\nOther things\n\nI like buy new clothes but it cost money. The old clothes also is good if it is clean. People throw many thing away and it is bad. So we must not buy so much things. I often see nice clothes when I go to the shops. I want to buy it but I know I should not buy too many. I hope the principal can let us use the playground and find some helpers. We can do it good. It is a good idea because it is good for everyone. Many people like free things and we all want to have more things without paying.",
+      "commentary": {
+        "content": "Gives a location and a basic token idea, but checks, sorting and the distribution of donated tokens are not explained. Much of the ending discusses buying clothes in general rather than developing a workable proposal.",
+        "language": "Frequent elementary errors in agreement, countability, verb patterns and sentence construction restrict clarity. The repeated simple vocabulary limits precise explanation.",
+        "organisation": "The title and headings attempt the proposal format, but the broad final section is unfocused and the two arrangements are not clearly developed or connected."
+      },
+      "errors": [
+        {
+          "quote": "our school need a place",
+          "type": "agreement",
+          "fix": "our school needs a place"
+        },
+        {
+          "quote": "old uniform and book",
+          "type": "plural",
+          "fix": "old uniforms and books"
+        },
+        {
+          "quote": "give it to other students",
+          "type": "agreement",
+          "fix": "give them to other students"
+        },
+        {
+          "quote": "Buying new things are",
+          "type": "agreement",
+          "fix": "Buying new things is"
+        },
+        {
+          "quote": "My suggestion is put",
+          "type": "sentence structure",
+          "fix": "My suggestion is to put"
+        },
+        {
+          "quote": "be helper",
+          "type": "plural",
+          "fix": "be helpers"
+        },
+        {
+          "quote": "They needs to see the things",
+          "type": "agreement",
+          "fix": "They need to check the items"
+        },
+        {
+          "quote": "The teacher can gives the book list",
+          "type": "word form",
+          "fix": "The teacher can give the book list"
+        },
+        {
+          "quote": "The things can put on tables.",
+          "type": "sentence structure",
+          "fix": "The items can be put on tables."
+        },
+        {
+          "quote": "This is easy to find the things.",
+          "type": "sentence structure",
+          "fix": "This makes it easy to find the items."
+        },
+        {
+          "quote": "It is very convenience",
+          "type": "word form",
+          "fix": "It is very convenient"
+        },
+        {
+          "quote": "One thing can gets",
+          "type": "word form",
+          "fix": "Each accepted item earns"
+        },
+        {
+          "quote": "get other thing",
+          "type": "article",
+          "fix": "get another item"
+        },
+        {
+          "quote": "no need money",
+          "type": "sentence structure",
+          "fix": "no money is needed"
+        },
+        {
+          "quote": "Some student have no things to give",
+          "type": "plural",
+          "fix": "Some students have no items to give"
+        },
+        {
+          "quote": "can giving",
+          "type": "word form",
+          "fix": "can give"
+        },
+        {
+          "quote": "I like buy",
+          "type": "word form",
+          "fix": "I like buying"
+        },
+        {
+          "quote": "it cost money",
+          "type": "agreement",
+          "fix": "it costs money"
+        },
+        {
+          "quote": "The old clothes also is good if it is clean",
+          "type": "agreement",
+          "fix": "Old clothes are also useful if they are clean"
+        },
+        {
+          "quote": "many thing",
+          "type": "plural",
+          "fix": "many things"
+        },
+        {
+          "quote": "so much things",
+          "type": "word choice",
+          "fix": "so many things"
+        },
+        {
+          "quote": "I want to buy it",
+          "type": "agreement",
+          "fix": "I want to buy them"
+        },
+        {
+          "quote": "do it good",
+          "type": "word form",
+          "fix": "do it well"
+        },
+        {
+          "quote": "It is a good idea because it is good for everyone",
+          "type": "cohesion",
+          "fix": "Give a specific benefit of the exchange instead of repeating a vague claim."
+        },
+        {
+          "quote": "see the things are good for other students",
+          "type": "task",
+          "fix": "Explain what checks the volunteers would make."
+        },
+        {
+          "quote": "I often see nice clothes when I go to the shops.",
+          "type": "task",
+          "fix": "Use this space to explain how the school exchange would operate."
+        },
+        {
+          "quote": "can giving their tokens",
+          "type": "word form",
+          "fix": "can give their tokens"
+        }
+      ]
+    }
+  ]
+}

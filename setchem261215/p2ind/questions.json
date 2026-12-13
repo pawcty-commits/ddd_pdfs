@@ -1,0 +1,334 @@
+{
+  "subjectCode": "chem",
+  "paperNo": 2,
+  "part": "IND",
+  "topicCode": "IND",
+  "year": "CHEM-SET-3",
+  "mathDelimiter": "$",
+  "noticeZh": "非官方模擬練習 · 只供溫習之用",
+  "noticeEn": "Unofficial mock paper · for revision only",
+  "paperTitleZh": "化學 全新模擬卷 — 卷二 甲部 工業化學",
+  "paperTitle": "Chemistry Mock — Paper 2 Section A Industrial Chemistry",
+  "durationMinutes": 60,
+  "totalMarks": 20,
+  "instructionsZh": "卷二三部分中選答兩部分。若選答本部分，各小題均須作答。除另有註明，數值答案須準確至三位有效數字。",
+  "instructionsEn": "Answer two of the three sections of Paper 2. If attempting this section, answer every part. Unless otherwise stated, give numerical answers to three significant figures.",
+  "questionCount": 1,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "part": "elective",
+      "topicCode": "IND",
+      "marks": 20,
+      "totalMarks": 20,
+      "section": "A",
+      "stemZh": "工業化學：回答以下各小題。",
+      "stemEn": "Industrial Chemistry: Answer the following parts.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 5,
+          "totalMarks": 5,
+          "questionTextZh": "在一個假設的液相工業反應模型中，A 和 B 生成產物。速率方程為 $r=k[A]^m[B]^n$，m 和 n 均為 0、1 或 2。以下為混合後的起始濃度和初速率。假設在所示溫度範圍內速率方程形式不變，Arrhenius 方程中的頻率因子不變。\n實驗 | 溫度 / K | [A] / M | [B] / M | 初速率 / $\\text{mol dm}^{-3}\\text{ s}^{-1}$\n1 | 320 | 0.100 | 0.200 | 0.00400\n2 | 320 | 0.200 | 0.100 | 0.00800\n3 | 320 | 0.200 | 0.400 | 0.0320\n4 | 340 | 0.100 | 0.400 | 0.0240\n（氣體常數 R = $8.314\\ \\text{J mol}^{-1}\\text{ K}^{-1}$）",
+          "questionTextEn": "In a hypothetical industrial liquid-phase reaction model, A and B form products. The rate equation is $r=k[A]^m[B]^n$, where m and n are each 0, 1 or 2. The initial concentrations after mixing and the initial rates are shown below. Assume the form of the rate equation and the frequency factor in the Arrhenius equation remain unchanged over the temperature range shown.\nExperiment | Temperature / K | [A] / M | [B] / M | Initial rate / $\\text{mol dm}^{-3}\\text{ s}^{-1}$\n1 | 320 | 0.100 | 0.200 | 0.00400\n2 | 320 | 0.200 | 0.100 | 0.00800\n3 | 320 | 0.200 | 0.400 | 0.0320\n4 | 340 | 0.100 | 0.400 | 0.0240\n(Gas constant R = $8.314\\ \\text{J mol}^{-1}\\text{ K}^{-1}$)",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "在 320 K 下，新混合物 W 的 [A] 和 [B] 均為 0.150 M。一學生指出，W 和實驗 1 中 [A]+[B] 相等，並聲稱 W 的初速率是實驗 1 的 1.50 倍。從表中推定 m 和 n，並以所計算的速率比判斷這聲稱是否成立。",
+              "questionTextEn": "At 320 K, a new mixture W has [A] = [B] = 0.150 M. A student notes that [A]+[B] is the same in W and experiment 1 and claims that the initial rate of W is 1.50 times that of experiment 1. Deduce m and n from the table and use the calculated rate ratio to judge this claim.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "計算該反應的活化能（以 $\\text{kJ mol}^{-1}$ 為單位）。",
+              "questionTextEn": "Calculate the activation energy of the reaction (in $\\text{kJ mol}^{-1}$).",
+              "subParts": []
+            },
+            {
+              "label": "iii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "兩份溶液 X 和 Y 的總濃度 [A]+[B] 均為 0.300 M，且 [A] 和 [B] 各為 0.050 M 的正整數倍。X 在 320 K 的初速率為 $0.00675\\ \\text{mol dm}^{-3}\\text{ s}^{-1}$；Y 在 340 K 的初速率相同。兩份溶液的組成可否相同？並寫出 Y 的一個可行組成，或解釋為何並不存在。",
+              "questionTextEn": "In solutions X and Y, [A]+[B] is 0.300 M and each concentration is a positive integer multiple of 0.050 M. The initial rate of X at 320 K is $0.00675\\ \\text{mol dm}^{-3}\\text{ s}^{-1}$; Y has the same initial rate at 340 K. Can their compositions be identical? Give one feasible composition for Y or explain why none exists.",
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 8,
+          "totalMarks": 8,
+          "questionTextZh": "哈柏法涉及以下反應：$\\mathrm{N_2(g)+3H_2(g)}\\rightleftharpoons\\mathrm{2NH_3(g)}$。\n某假設工廠的反應器出口每小時含 150 mol 氮、450 mol 氫、100 mol 氨和 20.0 mol 氬。氬不參與反應。圖示可在冷凝器前（閥 X）及冷凝器後（閥 Y）排放部分氣流。冷凝器在此模型中液化進入其中的氨的 80.0%，其他氣體不被移除；各排放閥對所有進入該閥的氣態物種排放相同的分率。未排放的氣體循環再用。新供應的氬為每小時 1.80 mol。除 (i) 外，各小題均按上述固定出口流量模型計算。",
+          "questionTextEn": "The Haber process involves the reaction $\\mathrm{N_2(g)+3H_2(g)}\\rightleftharpoons\\mathrm{2NH_3(g)}$.\nIn a hypothetical plant, the reactor outlet contains 150 mol of nitrogen, 450 mol of hydrogen, 100 mol of ammonia and 20.0 mol of argon per hour. Argon does not react. The diagram shows two possible purge valves: X before the condenser and Y after it. In this model the condenser liquefies 80.0% of the ammonia entering it and removes no other gases; each purge valve discharges the same fraction of each gaseous species entering it. Gas not purged is recycled. Fresh argon enters at 1.80 mol per hour. Except in (i), use the stated fixed outlet-flow model.",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "另考慮兩個容器 S 和 T，初始時各載有相同的上述氣態平衡混合物。在恆溫下分別注入相同摩爾數的氬；S 保持總壓強不變，T 保持體積不變。假設氣體符合理想氣體模型。一學生聲稱，由於氬不參與反應，兩容器中的氨摩爾數均不變。寫出在各容器重新達致平衡時，氨的摩爾數相對初始值的變化（增多、減少或不變），並解釋這聲稱是否成立。",
+              "questionTextEn": "Consider separately two vessels S and T, initially containing identical mixtures at equilibrium for the above gaseous reaction. At constant temperature the same number of moles of argon is injected into each; total pressure is kept constant in S and volume is kept constant in T. Assume ideal-gas behaviour. A student claims that because argon does not react, the amount of ammonia remains unchanged in both vessels. State the change (increase, decrease or unchanged) in the amount of ammonia relative to its initial value in each vessel on re-attaining equilibrium, and explain whether the claim holds.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "關閉閥 X。在氬的每小時流入量等於排出量時，計算新供應的氮的每小時摩爾數。",
+              "questionTextEn": "Valve X is closed. When the hourly input and output of argon are equal, calculate the amount of fresh nitrogen supplied per hour.",
+              "subParts": []
+            },
+            {
+              "label": "iii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "某工程師提議關閉 Y 而在 X 排放，並保持氬的排出量不變。比較改動前後每小時收集的液態氨及排放的氨量。工程師聲稱收集量的減少等於排放量的增加，評估此說法並以循環量解釋。",
+              "questionTextEn": "An engineer proposes closing Y and purging at X instead, with argon discharge unchanged. Compare the hourly amounts of liquid ammonia collected and ammonia purged before and after the change. Evaluate the claim that the decrease in collection equals the increase in purged ammonia, explaining in terms of recycling.",
+              "subParts": []
+            },
+            {
+              "label": "iv",
+              "marks": 3,
+              "totalMarks": 3,
+              "questionTextZh": "因裝置限制，閥 X 的排放分率只可設定為 0.0300 或 0.0600；Y 可連續調校。工廠須維持氬的流入及排出量相等，且每小時排放的氨不得多於 4.50 mol。推定應選用 X 的哪一個設定，計算相應的 Y 排放分率，並解釋另一設定不合要求的原因。",
+              "questionTextEn": "Equipment constraints allow valve X to be set to 0.0300 or 0.0600; Y is continuously adjustable. Argon input and output must be equal, and ammonia purged must not exceed 4.50 mol per hour. Deduce the setting for X, calculate the corresponding purge fraction at Y, and explain why the other setting fails.",
+              "subParts": []
+            }
+          ],
+          "hasImage": true,
+          "imageUrl": "",
+          "figureSpecId": "C3-P2IND-b",
+          "imageDescription": "【構圖】由左至右畫混合器、反應器、分流閥 X、冷凝器、分流閥 Y。X、Y 各有向下排放支線；冷凝器向下液態產物出口；Y 主流返回左端混合器，新供氣入口由上接混合器。箭嘴只顯示工藝流向；不標答案數值。 【與過往分別】雙位置串聯分流、部分冷凝，非單一排氣迴路或轉化率坐標圖。 【標籤規範】新供氣 Fresh feed；反應器 Reactor；冷凝器 Condenser；排放 Purge；液態產物 Liquid product；循環 Recycle；X、Y。"
+        },
+        {
+          "label": "c",
+          "marks": 7,
+          "totalMarks": 7,
+          "questionTextZh": "氯鹼工業以離子交換膜電解濃氯化鈉溶液。圖中電極 P、Q 之間隔有一陽離子交換膜；A 槽通入濃氯化鈉溶液，B 槽通入水。在下列理想物料收支模型中，除 (ii) 外，忽略副反應。\n（相對原子質量：H = 1.0，O = 16.0，Na = 23.0，Cl = 35.5）",
+          "questionTextEn": "In the chlor-alkali industry, concentrated sodium chloride solution is electrolysed using an ion-exchange membrane. In the diagram, electrodes P and Q are separated by a cation-exchange membrane; concentrated sodium chloride solution enters compartment A and water enters compartment B. In the following ideal material-balance model, neglect side reactions except in (ii).\n(Relative atomic masses: H = 1.0, O = 16.0, Na = 23.0, Cl = 35.5)",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "電解時，探測器測得鈉離子從 A 槽遷移到 B 槽；在 B 槽收集到氫氣，且液體的 pH 上升。一學生將前一觀察解讀為 B 槽可收集到鈉金屬。根據兩項觀察，推定 P 和 Q 中哪個接駁直流電源的負端，寫出在該電極進行還原的物種及兩種產物，並判斷學生的解讀是否正確。",
+              "questionTextEn": "During electrolysis a detector records sodium ions migrating from compartment A to B; hydrogen is collected in B and the pH of its liquid rises. A student interprets the first observation as evidence that sodium metal can be collected in B. Using both observations, deduce which of P and Q is connected to the negative terminal of the d.c. supply, identify the species reduced at that electrode and its two products, and judge the student’s interpretation.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "膜受損時，部分氫氧根離子可進入 A 槽。在此副反應模型中，所有穿過膜的氫氧根離子均與氯氣反應生成氯離子及次氯酸根離子。寫出離子方程式，並解釋為何實際收集的氯氣和氫氧化鈉均會減少，即使通過電極的電量不變。",
+              "questionTextEn": "When the membrane is damaged, some hydroxide ions can enter A. In this side-reaction model, all hydroxide ions crossing the membrane react with chlorine to form chloride and hypochlorite ions. Write the ionic equation and explain why both collected chlorine and sodium hydroxide decrease even if the charge passed is unchanged.",
+              "subParts": []
+            },
+            {
+              "label": "iii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "理想的總反應為 $\\mathrm{2NaCl(aq)+2H_2O(l)}\\rightarrow\\mathrm{Cl_2(g)+2NaOH(aq)+H_2(g)}$。兩方案的化學反應相同。J 以氫氧化鈉為唯一目標產品；K 可把三種生成物中的任何非空組合列為目標產品。報告顯示 K 的原子經濟性介乎 98.6% 和 98.8%（包括端值）。推定 K 的目標產品組合，顯示它如何符合所述範圍，並計算 K 比 J 的原子經濟性增加多少個百分點。",
+              "questionTextEn": "The ideal overall reaction is $\\mathrm{2NaCl(aq)+2H_2O(l)}\\rightarrow\\mathrm{Cl_2(g)+2NaOH(aq)+H_2(g)}$. The chemical reaction is identical for both schemes. J regards sodium hydroxide as its sole desired product; K may designate any non-empty subset of the three products as desired. A report gives K’s atom economy as between 98.6% and 98.8% inclusive. Deduce K’s desired-product set, show how it fits the range, and calculate the increase in atom economy from J to K, in percentage points.",
+              "subParts": []
+            },
+            {
+              "label": "iv",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "在此假設的生產模型中，每生產 1.00 kg 氫氧化鈉，J 的用電量為 2.60 kWh，須處理的廢物為 0.900 kg；K 分別為 3.30 kWh 和 0.0400 kg。工廠可並行使用兩方案；K 所佔氫氧化鈉總產量的分率須為 0.100 的整數倍（可為 0 或 1）。兩方案的用電量和廢物質量可按各自產量相加。每公斤總產量的用電量不得高於 3.24 kWh，廢物不得多於 0.140 kg。推定符合兩項限制的所有 K 產量分率，並以原子經濟性的涵義解釋為何不能單憑 (iii) 選擇分率。",
+              "questionTextEn": "In this hypothetical production model, per 1.00 kg of sodium hydroxide produced, J uses 2.60 kWh and generates 0.900 kg of waste requiring treatment, whereas K uses 3.30 kWh and generates 0.0400 kg. The plant may run the two schemes in parallel; K’s fraction of the total sodium hydroxide output must be an integer multiple of 0.100 (including 0 or 1). Electricity use and waste mass are additive according to the respective outputs. Per kilogram of total output, electricity use must not exceed 3.24 kWh and waste must not exceed 0.140 kg. Deduce all output fractions for K that satisfy both limits and use the meaning of atom economy to explain why the fraction cannot be selected from (iii) alone.",
+              "subParts": []
+            }
+          ],
+          "hasImage": true,
+          "imageUrl": "",
+          "figureSpecId": "C3-P2IND-c",
+          "imageDescription": "【構圖】並列 A、B 兩槽，中間畫離子交換膜，A 槽左側 P 電極、B 槽右側 Q 電極。兩電極連至未標正負的直流電源。A 入濃氯化鈉溶液，B 入水，各有氣體出口，B 有液體出口；不畫離子箭嘴或產物標籤。 【與過往分別】膜失效與產品收支，不是一般電解產物配對。 【標籤規範】A、B、P、Q；膜 Membrane；濃氯化鈉溶液 Concentrated sodium chloride solution；水 Water；直流電源 d.c. supply。"
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": true,
+      "isCrossTopic": true,
+      "crossTopics": [
+        "EQ",
+        "RDX"
+      ],
+      "usesHence": true,
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "CHEM-SET-3-P2IND",
+      "_verify": {
+        "reference": "2021 P2 Section A (IND) part (a); 2021 P2 Section A (IND) part (b); 2021 P2 Section A (IND) part (c)",
+        "referenceByPart": {
+          "a": {
+            "reference": "2021 P2 Section A (IND) part (a)",
+            "referenceSkeleton": "form: activation energy/rate law from supplied formic-acid and temperature data",
+            "skeleton": "recover confounded reaction orders and falsify a fixed-total rate prediction → correct temperature/concentration ratio → integer-constrained mixture infeasibility",
+            "skeleton-differs": "Reference family: form: activation energy/rate law from supplied formic-acid and temperature data. Baseline path: opposing concentration perturbations → correct rate-constant ratio → integer-constrained infeasibility. Round 1 path: recover confounded reaction orders and falsify a fixed-total rate prediction → correct temperature/concentration ratio → integer-constrained mixture infeasibility. The new steps evaluate joint constraints or recover an input from new outcomes instead of the baseline’s simpler forward deduction; the frozen steps remain. Exact historical part text not supplied, comparison against kb avoidance/reference summary only.",
+            "motif": "inverse + true-but-wrong-scope"
+          },
+          "b": {
+            "reference": "2021 P2 Section A (IND) part (b)",
+            "referenceSkeleton": "form: industrial equilibrium conversion against temperature/pressure graphs",
+            "skeleton": "contrast inert-gas perturbations under two mutually exclusive vessel constraints → boundary nitrogen balance → switch purge order → intersect serial valve constraints",
+            "skeleton-differs": "Reference family: form: industrial equilibrium conversion against temperature/pressure graphs. Baseline path: inert at constant pressure → plant boundary balance → switch purge order → intersect serial valve constraints. Round 1 path: contrast inert-gas perturbations under two mutually exclusive vessel constraints → boundary nitrogen balance → switch purge order → intersect serial valve constraints. The new steps evaluate joint constraints or recover an input from new outcomes instead of the baseline’s simpler forward deduction; the frozen steps remain. Exact historical part text not supplied, comparison against kb avoidance/reference summary only.",
+            "motif": "sign/phase + true-but-wrong-scope"
+          },
+          "c": {
+            "reference": "2021 P2 Section A (IND) part (c)",
+            "referenceSkeleton": "form: industrial kinetics/equilibrium/green chemistry coverage in reference summary; exact chain unavailable",
+            "skeleton": "separate ion transport from discharge using joint observations → crossover consumes products → invert narrow atom-economy interval over product subsets → intersect discrete parallel-output bounds and judge metric scope",
+            "skeleton-differs": "Reference family: form: industrial kinetics/equilibrium/green chemistry coverage in reference summary; exact chain unavailable. Baseline path: infer compartment → crossover consumes products → change desired-product boundary → reject environmental dominance. Round 1 path: separate ion transport from discharge using joint observations → crossover consumes products → invert narrow atom-economy interval over product subsets → intersect discrete parallel-output bounds and judge metric scope. The new steps evaluate joint constraints or recover an input from new outcomes instead of the baseline’s simpler forward deduction; the frozen steps remain. Exact historical part text not supplied, comparison against kb avoidance/reference summary only.",
+            "motif": "true-but-wrong-scope + discrete feasibility + competing constraint"
+          }
+        },
+        "skeleton": "recover confounded reaction orders and falsify a fixed-total rate prediction → correct temperature/concentration ratio → integer-constrained mixture infeasibility | contrast inert-gas perturbations under two mutually exclusive vessel constraints → boundary nitrogen balance → switch purge order → intersect serial valve constraints | separate ion transport from discharge using joint observations → crossover consumes products → invert narrow atom-economy interval over product subsets → intersect discrete parallel-output bounds and judge metric scope",
+        "skeleton-differs": "Reference family: form: activation energy/rate law from supplied formic-acid and temperature data. Baseline path: opposing concentration perturbations → correct rate-constant ratio → integer-constrained infeasibility. Round 1 path: recover confounded reaction orders and falsify a fixed-total rate prediction → correct temperature/concentration ratio → integer-constrained mixture infeasibility. The new steps evaluate joint constraints or recover an input from new outcomes instead of the baseline’s simpler forward deduction; the frozen steps remain. Exact historical part text not supplied, comparison against kb avoidance/reference summary only. | Reference family: form: industrial equilibrium conversion against temperature/pressure graphs. Baseline path: inert at constant pressure → plant boundary balance → switch purge order → intersect serial valve constraints. Round 1 path: contrast inert-gas perturbations under two mutually exclusive vessel constraints → boundary nitrogen balance → switch purge order → intersect serial valve constraints. The new steps evaluate joint constraints or recover an input from new outcomes instead of the baseline’s simpler forward deduction; the frozen steps remain. Exact historical part text not supplied, comparison against kb avoidance/reference summary only. | Reference family: form: industrial kinetics/equilibrium/green chemistry coverage in reference summary; exact chain unavailable. Baseline path: infer compartment → crossover consumes products → change desired-product boundary → reject environmental dominance. Round 1 path: separate ion transport from discharge using joint observations → crossover consumes products → invert narrow atom-economy interval over product subsets → intersect discrete parallel-output bounds and judge metric scope. The new steps evaluate joint constraints or recover an input from new outcomes instead of the baseline’s simpler forward deduction; the frozen steps remain. Exact historical part text not supplied, comparison against kb avoidance/reference summary only.",
+        "motif": "inverse + true-but-wrong-scope | sign/phase + true-but-wrong-scope | true-but-wrong-scope + discrete feasibility + competing constraint",
+        "setting": "Hypothetical mixed-rate recipes, dual serial purge with partial NH3 condensation, chlor-alkali crossover and conflicting green limits; Round 1 leaf-local overlays: fixed-total W rate claim, paired inert vessels, gas/pH evidence, hidden product subset, discrete parallel schemes",
+        "difficultyRationale": "Round 1: c(iii): A narrow admissible mass interval forces inverse subset identification; the increment is absolute percentage points rather than a relative change. Only three products are available, limiting search complexity.; c(i): Requires linking ion transport to a different discharging species and rejecting a scope error, but gas and pH observations strongly cue a familiar membrane-cell half-reaction.; c(iv): Two limits give opposite inequalities, each with a non-grid endpoint; their intersection admits exactly one discrete output split, followed by metric-scope judgement.; a(i): The mark joins order recovery with a counterexample at fixed total concentration. Run 3/2 still isolates B, so this is not a fully confounded inverse problem.; b(i): Separates amount from mole fraction and total from partial pressure in opposing vessel constraints; standard equilibrium principle still recognisable.. Frozen leaf ratings and rationales carried unchanged.",
+        "predictedPctByLeaf": {
+          "a(i)": {
+            "pct": 28,
+            "rationale": "A candidate may recover n but miss the decrease in B in run 2, or use the 1.50 A factor as the entire W/1 ratio; all outputs are needed for the mark."
+          },
+          "a(ii)": {
+            "pct": 37,
+            "rationale": "Using the sixfold raw rate ratio instead of the threefold k ratio."
+          },
+          "a(iii)": {
+            "pct": 29,
+            "rationale": "Scaling a concentration by a factor of three ignores the simultaneous sum and integer increments."
+          },
+          "b(i)": {
+            "pct": 30,
+            "rationale": "The inert-gas rule is often transferred between constant-volume and constant-pressure cases; a correct outcome for just one vessel earns no mark."
+          },
+          "b(ii)": {
+            "pct": 37,
+            "rationale": "Counting recycled ammonia as newly formed, or counting only reacted nitrogen."
+          },
+          "b(iii)": {
+            "pct": 35,
+            "rationale": "Assuming the purge location changes argon removal or that the lost and recovered amounts must always offset."
+          },
+          "b(iv)": {
+            "pct": 27,
+            "rationale": "Adding two valve percentages directly or purging equal ammonia per argon at both locations."
+          },
+          "c(i)": {
+            "pct": 30,
+            "rationale": "Confusing transport with discharge loses the mark, even if the electrode polarity is correct; the coupled species and rejection are required."
+          },
+          "c(ii)": {
+            "pct": 38,
+            "rationale": "Assuming constant charge ensures the same isolated yields."
+          },
+          "c(iii)": {
+            "pct": 29,
+            "rationale": "Counting all products, or forgetting the coefficient of sodium hydroxide, gives the wrong subset; subtracting rounded percentages or dividing by J instead of the total reactant mass loses accuracy."
+          },
+          "c(iv)": {
+            "pct": 26,
+            "rationale": "Choosing K alone for atom economy breaches energy; rounding either bound to a tenth before intersecting them can wrongly admit 80% or 100%."
+          }
+        },
+        "equations": [
+          "N2(g) + 3H2(g) <=> 2NH3(g)",
+          "2Cl^-(aq) -> Cl2(g) + 2e^-",
+          "2H2O(l) + 2e^- -> H2(g) + 2OH^-(aq)",
+          "Cl2(g) + 2OH^-(aq) -> Cl^-(aq) + ClO^-(aq) + H2O(l)",
+          "2NaCl(aq) + 2H2O(l) -> Cl2(g) + 2NaOH(aq) + H2(g)"
+        ],
+        "leafRatings": {
+          "a(i)": {
+            "marks": 1,
+            "rating": 4.5,
+            "rationale": "The mark joins order recovery with a counterexample at fixed total concentration. Run 3/2 still isolates B, so this is not a fully confounded inverse problem.",
+            "mechanisms": "inverse + true-but-wrong-scope",
+            "designFloor": 5.0
+          },
+          "a(ii)": {
+            "marks": 2,
+            "rating": 4.5,
+            "rationale": "Temperature and concentration perturbations confounded in the rate ratio; correct sign and scale.",
+            "mechanisms": "inverse + competing constraint",
+            "designFloor": 4.5
+          },
+          "a(iii)": {
+            "marks": 2,
+            "rating": 5.0,
+            "rationale": "Discrete positive concentrations constrain both the rate and total; no solution is permitted.",
+            "mechanisms": "discrete feasibility + competing constraint",
+            "designFloor": 4.5
+          },
+          "b(i)": {
+            "marks": 1,
+            "rating": 4.5,
+            "rationale": "Separates amount from mole fraction and total from partial pressure in opposing vessel constraints; standard equilibrium principle still recognisable.",
+            "mechanisms": "sign/phase + true-but-wrong-scope",
+            "designFloor": 5.0
+          },
+          "b(ii)": {
+            "marks": 2,
+            "rating": 4.5,
+            "rationale": "Boundary includes saleable and purged ammonia as well as purged nitrogen.",
+            "mechanisms": "competing constraint + inverse",
+            "designFloor": 4.5
+          },
+          "b(iii)": {
+            "marks": 2,
+            "rating": 4.5,
+            "rationale": "Interchanging operations preserves the recycle fraction but changes collection/loss; distinguish local from general identity.",
+            "mechanisms": "sign/phase + true-but-wrong-scope",
+            "designFloor": 5.0
+          },
+          "b(iv)": {
+            "marks": 3,
+            "rating": 5.0,
+            "rationale": "The two serial purge positions have different NH3/Ar ratios and the residual fraction is multiplicative; discrete valve and loss cap.",
+            "mechanisms": "competing constraint + discrete feasibility",
+            "designFloor": 5.0
+          },
+          "c(i)": {
+            "marks": 1,
+            "rating": 4.0,
+            "rationale": "Requires linking ion transport to a different discharging species and rejecting a scope error, but gas and pH observations strongly cue a familiar membrane-cell half-reaction.",
+            "mechanisms": "true-but-wrong-scope + inverse",
+            "designFloor": 5.0
+          },
+          "c(ii)": {
+            "marks": 2,
+            "rating": 4.5,
+            "rationale": "Distinguish Faradaic formation from recovered product and link crossover to two losses.",
+            "mechanisms": "sign/phase + competing constraint",
+            "designFloor": 4.5
+          },
+          "c(iii)": {
+            "marks": 2,
+            "rating": 4.5,
+            "rationale": "A narrow admissible mass interval forces inverse subset identification; the increment is absolute percentage points rather than a relative change. Only three products are available, limiting search complexity.",
+            "mechanisms": "discrete feasibility + inverse",
+            "designFloor": 5.0
+          },
+          "c(iv)": {
+            "marks": 2,
+            "rating": 5.0,
+            "rationale": "Two limits give opposite inequalities, each with a non-grid endpoint; their intersection admits exactly one discrete output split, followed by metric-scope judgement.",
+            "mechanisms": "competing constraint + discrete feasibility",
+            "designFloor": 5.0
+          }
+        },
+        "numericWorking": "a(i): r3/r2=4=4^n; r2/r1=2=2^(m−n); n=1,m=2; W/1=27/16=1.6875; k320=2.00; rW=0.00675 mol dm−3 s−1. | a(ii): Correct for the concentrations in experiments 1 and 4: the rate constant ratio is $k_{340}/k_{320}=6/2=3$; substitute in $\\ln 3=(E_a/R)(1/320-1/340)$. / Activation energy = $49.7\\ \\text{kJ mol}^{-1}$. | a(iii): For an identical composition the rate constant at 340 K is three times that at 320 K, and the initial rate is non-zero; the compositions cannot be identical. / At 340 K, $k=6.00$, so $[A]^2[B]=0.001125$; checking all five discrete concentration pairs, none gives this product, hence there is no feasible composition. | b(i): For S at the instant after addition, p_i′=f p_i (0<f<1), Qp′/Kp=f^(2−1−3)=f^−2>1; for T p_i′=p_i, Qp′/Kp=1. | b(ii): The argon balance gives the purge fraction at Y = 1.80/20.0 = 0.0900; ammonia output (liquid plus purge) = 80.0 + 20.0 × 0.0900 = 81.8 mol per hour. / Fresh nitrogen = $81.8/2+150(0.0900)=54.4$ mol per hour (nitrogen balance). | b(iii): The purge fraction at X is also 0.0900; liquid ammonia decreases from 80.0 to $100(0.910)(0.800)=72.8$ mol per hour and ammonia purged rises from 1.80 to 9.00 mol per hour. / The claim holds in this model (both changes are 7.20 mol per hour) because recycled ammonia is the same in both cases: $100(0.910)(0.200)=18.2$ mol per hour. | b(iv): Let the purge fractions at X and Y be x and y; the argon balance requires $x+(1-x)y=0.0900$. / Ammonia loss = $100x+20(1-x)y=1.80+80x$ mol per hour; x = 0.0600 gives 6.60 mol per hour, exceeding the limit. / Choose x = 0.0300, giving an ammonia loss of 4.20 mol per hour and $y=(0.0900-0.0300)/0.9700=0.0619$, satisfying both constraints. | c(i): 2H2O(l)+2e−→H2(g)+2OH−(aq); migration Na+ A→B identifies B/Q; aqueous cathode products consistent with gas and alkaline liquid. | c(ii): $\\mathrm{Cl_2(g)+2OH^-(aq)}\\rightarrow\\mathrm{Cl^-(aq)+ClO^-(aq)+H_2O(l)}$ (hypochlorite ions). / The same charge may produce the same theoretical quantities, but the side reaction consumes chlorine and hydroxide ions, decreasing the collected amounts of both products. | c(iii): Mreact=2(58.5)+2(18)=153; product masses NaOH=80, Cl2=71, H2=2; nonempty subset sums 2,71,73,80,82,151,153; interval [150.858,151.164] contains 151 alone; K=98.69281046%, J=52.28758170%; Δ=7100/153=46.40522876 percentage points. | c(iv): x≥0.760/0.860=38/43≈0.88372093; x≤0.640/0.700=32/35≈0.91428571; grid 0,0.1,…,1 → x=0.9 only; E=3.23, W=0.126; x=0.8 W=0.212>0.140, x=1 E=3.30>3.24."
+      }
+    }
+  ]
+}

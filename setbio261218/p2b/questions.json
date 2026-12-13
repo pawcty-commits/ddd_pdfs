@@ -1,0 +1,55 @@
+{
+  "paperTitleZh": "生物 全新模擬卷 — 卷二 乙部 應用生態學",
+  "paperTitle": "Biology Mock — Paper 2 Section B Applied Ecology",
+  "durationMinutes": 60,
+  "totalMarks": 20,
+  "questions": [
+    {
+      "questionNumber": 2,
+      "section": "B",
+      "categoryZh": "應用生態學",
+      "categoryEn": "Applied Ecology",
+      "difficultyGrade": "中難",
+      "figureSpecId": null,
+      "totalMarks": 20,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "(a)\n兩個相似、彼此分隔的漁區 X 和 Y 有同種魚。該魚每年在 I 季末產卵，II 季末成年魚調查時，新加入成年魚種群的魚主要來自較早年份的幼魚。調查員估算成年魚數目，單位為千尾。兩區在 I 季的捕撈期不同：X 在產卵前開放，Y 在 I 季停止捕撈。各季的漁獲為成年魚數目，表中自然死亡亦指成年魚。成年魚並無遷入或遷出兩區。\n\n| 漁區／季 | 季初成年魚 (千尾) | 季末成年魚 (千尾) | 漁獲 (千尾) | 自然死亡 (千尾) |\n| X I | $92.0$ | $73.0$ | $25.0$ | $7.0$ |\n| X II | $73.0$ | $81.0$ | $8.0$ | $5.0$ |\n| Y I | $92.0$ | $93.0$ | $0$ | $8.0$ |\n| Y II | $93.0$ | $78.0$ | $34.0$ | $6.0$ |\n\nI 季末，在兩區用同一方法估算每千尾成年魚產卵量，數值相近。\n\n研究員追蹤年初已是成年魚的一批魚，以及 II 季新加入成年魚種群的一批魚。年末 X、Y 仍存活的年初成年魚數目分別為 $55.0$ 和 $50.0$ 千尾；II 季新加入成年魚中，同季死亡或被捕的數目分別為 $4.0$ 和 $5.0$ 千尾。\n\n(b)\n一片林地被道路及建築物分隔為核心區 J、K 和 L。保育人員研究兩種小型哺乳動物 M 和 N。M 可在樹冠間移動；N 在地面活動。下列是物種 M 在兩類試驗通道的紀錄；同一試驗內每個數目均指不同個體，同一個體依次經過各階段。\n\n| 通道 | 接近通道的個體數 | 進入通道的個體數 | 到達另一核心區的個體數 |\n| 樹冠橋 | $100$ | $60$ | $24$ |\n| 地面隧道 | $40$ | $20$ | $16$ |\n\n保育計劃可購入以下地段，建成指定通道。各地段只可整幅購入；各通道雙向通行，其他路線不能通行。須讓 M 和 N 各自由 J 到達 K 及 L（可經另一核心區）。預算為 $13$ 個資源單位。\n\n| 地段 | 連接 | 建成後可通行物種 | 費用 (資源單位) |\n| P | J–K | M、N | $7$ |\n| Q | K–L | M | $3$ |\n| R | J–L | N | $3$ |\n| S | J–L | M、N | $8$ |\n| T | K–L | M、N | $6$ |\n只考慮 I 季新加入成年魚種群的魚，描述 X 和 Y 在年末仍存活的魚數目及存活百分率的比較結果。以數據支持答案。（3 分）",
+          "questionTextEn": "(a)\nTwo similar, separate fishing grounds X and Y contain the same fish species. The fish spawn at the end of season I each year. Fish newly joining the adult population by the survey at the end of season II are mainly juveniles from earlier years. Surveyors estimate adult fish numbers in thousands. The fishing schedule differs in season I: X is open before spawning, while Y is closed during I. Seasonal catches and natural deaths in the table refer to adult fish. No adult fish immigrate into or emigrate from either ground.\n\n| Ground / season | Adults at start (thousands) | Adults at end (thousands) | Catch (thousands) | Natural deaths (thousands) |\n| X I | $92.0$ | $73.0$ | $25.0$ | $7.0$ |\n| X II | $73.0$ | $81.0$ | $8.0$ | $5.0$ |\n| Y I | $92.0$ | $93.0$ | $0$ | $8.0$ |\n| Y II | $93.0$ | $78.0$ | $34.0$ | $6.0$ |\n\nEgg production per thousand adults at the end of I, estimated by the same method in both grounds, is similar.\n\nResearchers track fish already adult at the start of the year and fish joining the adult population in season II. In X and Y respectively, $55.0$ and $50.0$ thousand of the adults present at the start of the year are alive at year end. Among fish joining the adult population in II, $4.0$ and $5.0$ thousand respectively die or are caught within that season.\n\n(b)\nA woodland is divided by roads and buildings into core areas J, K and L. Conservation workers study two small mammals M and N. M moves between tree crowns; N lives at ground level. The following records concern M at two trial passages. Each count within a trial refers to distinct individuals, and an individual passes through the stages in sequence.\n\n| Passage | number approaching | number entering | number reaching another core area |\n| Canopy bridge | $100$ | $60$ | $24$ |\n| Ground tunnel | $40$ | $20$ | $16$ |\n\nThe conservation programme can purchase the following plots to construct the specified passages. Each plot must be purchased whole; passages allow travel in both directions, and other routes are impassable. Both M and N must be able to travel from J to K and L (possibly via another core area). The budget is $13$ resource units.\n\n| Plot | Connection | Species able to cross after construction | Cost (resource units) |\n| P | J–K | M, N | $7$ |\n| Q | K–L | M | $3$ |\n| R | J–L | N | $3$ |\n| S | J–L | M, N | $8$ |\n| T | K–L | M, N | $6$ |\nConsidering fish joining the adult population in season I, describe how X and Y compare in the number and percentage of these fish surviving to year end. Support your answer with data. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "另一漁區預計來年年初有 $104$ 千尾成年魚；I、II 季分別有 $11$ 和 $19$ 千尾新加入成年魚種群，自然死亡數目分別為 $8$ 和 $10$ 千尾。成年魚不會遷移。管理員要求年末恰有 $82$ 千尾成年魚、產卵時至少有 $95$ 千尾成年魚。I 季的捕撈許可證每張可捕 $4$ 千尾，許可證的數目須為整數，且漁民會捕足每張許可證的限額。II 季最多可捕 $23$ 千尾。計算符合要求的兩季漁獲，並證明沒有另一個可行的分配。（3 分）",
+          "questionTextEn": "In another fishing ground, the projected adult population at the start of next year is $104$ thousand. In seasons I and II respectively, $11$ and $19$ thousand fish join the adult population, while $8$ and $10$ thousand die naturally. Adults do not migrate. Managers require exactly $82$ thousand adults at year end and at least $95$ thousand at spawning. Each season-I fishing licence permits a catch of $4$ thousand, the number of licences must be an integer, and each licence is fully used. The season-II catch cannot exceed $23$ thousand. Calculate the seasonal catches that satisfy the requirements and demonstrate that no other allocation is feasible. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(iii)",
+          "questionTextZh": "有人以全年末成年魚較多及全年漁獲相近為由，認為 X 的安排對下一代較有利。參考資料解釋為什麼此結論不成立。（4 分）",
+          "questionTextEn": "Someone argues that X is better for the next generation because it has more adults at year end and a similar annual catch. Explain why the conclusion is not supported by the data. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "若要改善 M 由接近通道至到達另一核心區的整體機會，保育人員應優先研究哪一類通道的哪個階段？解釋你的答案，以試驗數據支持。（3 分）",
+          "questionTextEn": "To improve the overall chance that M reaches another core area after approaching a passage, which stage of which passage should conservation workers investigate first? Explain your answer using the trial data. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "另一項試驗追蹤 J 內 $100$ 隻 M 和 $60$ 隻 N，在建成臨時通道前後的兩個等長時段，記錄各個體是否到達其物種通常繁殖的核心區（M 為 K，N 為 L）。兩時段均追蹤同一批個體，並無死亡或遷出研究範圍。\n\n| 物種 | 建成前曾到達的個體數 | 建成後曾到達的個體數 | 兩時段均曾到達的個體數 |\n| M | $20$ | $48$ | $12$ |\n| N | $40$ | $48$ | $34$ |\n\n保育人員想知道臨時通道在多大程度上令原先未能到達其通常繁殖核心區的個體取得通行機會。推斷哪個物種在這方面受惠較大，並以數據解釋為什麼用到達個體數的淨增幅作比較會得出不同結論。（3 分）",
+          "questionTextEn": "Another trial follows $100$ M and $60$ N from J in two equal periods before and after temporary passages are installed. It records whether each individual reaches the core area in which its species normally breeds (K for M, L for N). The same individuals are followed in both periods, with no deaths or departures from the study area.\n\n| Species | number reaching the area before installation | number reaching the area after installation | number reaching the area in both periods |\n| M | $20$ | $48$ | $12$ |\n| N | $40$ | $48$ | $34$ |\n\nConservation workers want to know how far the temporary passages give access to individuals that previously failed to reach their usual breeding core area. Deduce which species benefits more in this respect, and use data to explain why comparing net increases in the numbers reaching the area gives a different conclusion. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "有人提出購入 P、Q 和 R，並聲稱這是預算內唯一符合目標的安排。評價這說法，並說明為什麼建成通道後仍需追蹤繁殖情況。（4 分）",
+          "questionTextEn": "Someone proposes purchasing P, Q and R and claims this is the sole arrangement within budget that satisfies the goal. Evaluate the claim and explain why reproduction must still be monitored after construction. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    }
+  ]
+}

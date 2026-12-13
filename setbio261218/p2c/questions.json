@@ -1,0 +1,55 @@
+{
+  "paperTitleZh": "生物 全新模擬卷 — 卷二 丙部 微生物與人類",
+  "paperTitle": "Biology Mock — Paper 2 Section C Microorganisms and Humans",
+  "durationMinutes": 60,
+  "totalMarks": 20,
+  "questions": [
+    {
+      "questionNumber": 3,
+      "section": "C",
+      "categoryZh": "微生物與人類",
+      "categoryEn": "Microorganisms and Humans",
+      "difficultyGrade": "中難",
+      "figureSpecId": null,
+      "totalMarks": 20,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "(a)\n某食品工場試製以乳酸菌發酵的根莖片。三批試驗 P、Q 和 R 的根莖片、初始糖量和乳酸菌數相同，發酵時間相同；工場採用不同攪拌安排。每批初始乳酸總量為 $0.40$ g。工場量度全部鹽水的體積及乳酸濃度，並以獨立測試量度根莖片內的乳酸量。假設發酵期間乳酸的增加來自乳酸菌，而乳酸不會流失或被其他過程消耗。\n\n| 批次 | 末段鹽水體積 (L) | 鹽水乳酸濃度 (g L⁻¹) | 根莖片內乳酸 (g) | 發酵後活乳酸菌數 (十億個) |\n| P | $0.50$ | $8.4$ | $1.10$ | $4.8$ |\n| Q | $0.80$ | $6.2$ | $0.92$ | $5.6$ |\n| R | $0.62$ | $7.8$ | $1.34$ | $3.7$ |\n\n另測得三批末段鹽水的 pH 分別為 $3.8$、$4.1$ 和 $3.9$。工場希望每批新產乳酸不少於 $5.20$ g，並在發酵末段保留至少 $5.0$ 十億個活乳酸菌。\n\n(b)\n研究員在教學模型中比較兩種虛構抗生素 U 和 V 對同一種非致病性細菌的作用。以下三項試驗使用不同批次的細菌，彼此獨立。\n解釋為什麼 P 的鹽水乳酸濃度較 Q 高，並不表示 P 的乳酸菌在整段時間內產生較多乳酸。（3 分）",
+          "questionTextEn": "(a)\nA food factory trials fermentation of root-vegetable slices using lactic acid bacteria. Three batches P, Q and R have identical slices, initial amounts of sugar and bacterial numbers, and equal fermentation durations; different mixing arrangements are used. Each batch initially contains $0.40$ g of lactic acid. The total volume and lactic acid concentration of the brine are measured, and the amount of lactic acid in the slices is independently measured. Assume that the increase in lactic acid during fermentation is due to the bacteria, and that no lactic acid escapes or is consumed by other processes.\n\n| Batch | Final brine volume (L) | Brine lactic acid concentration (g L⁻¹) | Lactic acid in slices (g) | Living bacteria after fermentation (billions) |\n| P | $0.50$ | $8.4$ | $1.10$ | $4.8$ |\n| Q | $0.80$ | $6.2$ | $0.92$ | $5.6$ |\n| R | $0.62$ | $7.8$ | $1.34$ | $3.7$ |\n\nFinal brine pH values are $3.8$, $4.1$ and $3.9$ respectively. The factory wants each batch to produce at least $5.20$ g of new lactic acid and retain at least $5.0$ billion living lactic acid bacteria at the end of fermentation.\n\n(b)\nResearchers use a teaching model to compare two fictional antibiotics U and V on the same non-pathogenic bacterium. The following three trials use separate batches of bacteria and are independent.\nExplain why a higher brine lactic acid concentration in P than in Q does not indicate greater lactic acid production by bacteria over the whole period. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "推斷哪批的乳酸總產量最大，並解釋為什麼其發酵末段活乳酸菌數不能用來推斷整段發酵的每個細菌平均產酸速率。（3 分）",
+          "questionTextEn": "Deduce which batch produces the most lactic acid, and explain why its final viable bacterial count cannot be used to infer the mean acid production rate per bacterium over the entire fermentation. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(iii)",
+          "questionTextZh": "另一次發酵試驗取得三批產品 J、K 和 L。包裝每批產品時，工場保留全部根莖片及 $0.60$ L 均勻混合的鹽水，棄去餘下的鹽水。此過程不改變乳酸濃度或乳酸菌的存活情況。下列是包裝前的數據。\n\n| 批次 | 鹽水體積 (L) | 鹽水乳酸濃度 (g L⁻¹) | 根莖片內乳酸 (g) | 鹽水中活乳酸菌總數 (十億個) | 根莖片內活乳酸菌數 (十億個) |\n| J | $0.80$ | $7.5$ | $1.20$ | $4.8$ | $1.0$ |\n| K | $0.70$ | $6.4$ | $1.10$ | $4.9$ | $1.1$ |\n| L | $0.90$ | $5.0$ | $1.30$ | $7.2$ | $1.6$ |\n\n新產品規格要求每包乳酸總量不少於 $4.80$ g，活乳酸菌數不少於 $5.0$ 十億個。有人認為 J 或 L 都可取代 K。評價這說法，以數據證明哪個選擇符合新規格。（4 分）",
+          "questionTextEn": "A separate fermentation trial produces three batches J, K and L. In packaging each batch, the factory retains all the root-vegetable slices and $0.60$ L of uniformly mixed brine and discards the remaining brine. This process does not change the concentration of lactic acid or the survival of lactic acid bacteria. The following are pre-packaging data.\n\n| Batch | brine volume (L) | brine lactic acid concentration (g L⁻¹) | lactic acid in slices (g) | total living bacteria in brine (billions) | living bacteria in slices (billions) |\n| J | $0.80$ | $7.5$ | $1.20$ | $4.8$ | $1.0$ |\n| K | $0.70$ | $6.4$ | $1.10$ | $4.9$ | $1.1$ |\n| L | $0.90$ | $5.0$ | $1.30$ | $7.2$ | $1.6$ |\n\nThe new specification requires at least $4.80$ g total lactic acid and at least $5.0$ billion living lactic acid bacteria per package. Someone claims that either J or L could replace K. Evaluate this claim, using data to demonstrate which choice meets the new specification. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "第一項試驗中，研究員把各組的完整細菌分為懸浮和沉澱兩部分，分別充分混合。從各部分先取出一部分作另一項測試，其後才從餘下的物料抽取樣本作顯微鏡計數。兩次抽取的比例及樣本內完整細菌的數目如下；每次抽取均具代表性。\n\n| 抗生素 | 部分 | 首次取出比例 | 其後抽取餘下物料的比例 | 顯微鏡樣本內完整細菌數 (百萬個) |\n| U | 懸浮 | $1/2$ | $1/2$ | $96$ |\n| U | 沉澱 | $0$ | $1/2$ | $65$ |\n| V | 懸浮 | $3/4$ | $1/2$ | $54$ |\n| V | 沉澱 | $0$ | $1/5$ | $73$ |\n\n描述兩組在首次取出物料前的完整細菌總數的比較結果，並以數據解釋為什麼直接比較顯微鏡樣本的總數會導致不同結論。（3 分）",
+          "questionTextEn": "In trial 1, researchers separate the intact bacteria in each treatment into suspended and sediment fractions, each thoroughly mixed. Some material from each fraction is removed for another test, and only then is a sample taken from the remainder for microscopic counting. The two sampling proportions and the number of intact bacteria in the microscope samples are shown below. Each withdrawal is representative.\n\n| Antibiotic | fraction | proportion removed initially | proportion of remaining material then sampled | intact bacteria in microscope sample (millions) |\n| U | suspended | $1/2$ | $1/2$ | $96$ |\n| U | sediment | $0$ | $1/2$ | $65$ |\n| V | suspended | $3/4$ | $1/2$ | $54$ |\n| V | sediment | $0$ | $1/5$ | $73$ |\n\nDescribe how the two treatments compare in total intact bacterial numbers before the initial withdrawal of material, and explain with data why directly comparing the microscope-sample totals leads to a different conclusion. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "第二項試驗的結果如下。每部分的完整細菌數目已知。由每部分隨機抽取具代表性的細菌作繁殖測試。\n\n| 抗生素 | 部分 | 完整細菌數 (百萬個) | 繁殖測試結果 |\n| U | 懸浮 | $120$ | $90\\%$ 可繁殖 |\n| U | 沉澱 | $480$ | $80\\%$ 不可繁殖 |\n| V | 懸浮 | $360$ | $40\\%$ 不可繁殖 |\n| V | 沉澱 | $90$ | $10\\%$ 可繁殖 |\n\n有人聲稱在整批仍保持完整外形的細菌中，U 組抽到可繁殖細菌的機會較 V 組大。計算兩組的相關百分率及差距（以百分點表示），以判斷此說法。（3 分）",
+          "questionTextEn": "The following are results of trial 2. The intact count in each fraction is known. Representative bacteria are randomly sampled from each fraction to test their ability to reproduce.\n\n| Antibiotic | fraction | intact bacteria (millions) | reproduction-test result |\n| U | suspended | $120$ | $90\\%$ able to reproduce |\n| U | sediment | $480$ | $80\\%$ unable to reproduce |\n| V | suspended | $360$ | $40\\%$ unable to reproduce |\n| V | sediment | $90$ | $10\\%$ able to reproduce |\n\nSomeone claims that, among the intact bacteria in the whole batch, an intact bacterium drawn from U is more likely to be able to reproduce than one drawn from V. Calculate the relevant percentages and their difference in percentage points to judge this claim. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "第三項試驗記錄細菌在兩種外液中的完整外形百分率；外液 P 的水勢比細菌細胞質高，Q 的水勢與細胞質相近。沒有抗生素的設定作對照。\n\n| 設定 | P 中仍完整的細菌 (%) | Q 中仍完整的細菌 (%) |\n| U | $29$ | $82$ |\n| V | $85$ | $88$ |\n| 對照 | $93$ | $95$ |\n\n另一組來自 Q 的完整細菌在相同營養條件下接受繁殖測試，每個測試開始時的完整細菌數相同。下列是測試期間曾繁殖的細菌百分率。\n\n| 設定 | 原設定維持時 (%) | 移除抗生素後 (%) |\n| U | $64$ | $70$ |\n| V | $9$ | $68$ |\n| 對照（相同換液操作） | $81$ | $83$ |\n\n有人認為兩種抗生素使後代數目下降，必定是透過同一種不可逆的破壞機制。綜合兩組證據，解釋這說法為何不合理，以及為何資料不足以確定 V 的確切分子作用部位。（4 分）",
+          "questionTextEn": "Trial 3 records the percentage of bacteria remaining intact in two external solutions. Solution P has a higher water potential than the bacterial cytoplasm, whereas Q has a water potential close to that of the cytoplasm. A treatment without antibiotic serves as a control.\n\n| Treatment | bacteria remaining intact in P (%) | bacteria remaining intact in Q (%) |\n| U | $29$ | $82$ |\n| V | $85$ | $88$ |\n| Control | $93$ | $95$ |\n\nAnother set of intact bacteria from Q undergoes a reproduction test under identical nutritional conditions, starting with equal numbers of intact bacteria in each test. The percentages that reproduce during the test are shown below.\n\n| Treatment | original treatment maintained (%) | antibiotic removed (%) |\n| U | $64$ | $70$ |\n| V | $9$ | $68$ |\n| Control (same solution-replacement procedure) | $81$ | $83$ |\n\nSomeone argues that both antibiotics reduce offspring numbers through the same irreversible destructive mechanism. Integrate both sets of evidence to explain why the claim is unreasonable and why the data cannot establish the precise molecular target of V. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "setId": "ENG2-005",
+  "questions": {
+    "1": {
+      "taskRequirements": {
+        "mustInclude": [
+          "Use the three headed sections to cover the cover details relevant to each heading, not every cover detail under every heading. Under What we can fix, explain the kinds of belongings volunteers can help mend, respecting the mobile-phone exclusion.",
+          "Under When and where, give the correct first-session date, hours and venue from the cover.",
+          "Under How to take part, explain the email reservation route and the conditional walk-in option to the intended audience."
+        ],
+        "genreFeatures": [
+          "Use the three supplied headings to organise practical information.",
+          "Address readers directly in concise, welcoming sections rather than in a letter or essay.",
+          "Offer useful examples or joining advice in the writer's own words."
+        ],
+        "registerTone": "Semi-formal, approachable and practical; encourage participation without promising that every item can be repaired.",
+        "pitfalls": [
+          "Offering mobile-phone repairs or contradicting another cover detail.",
+          "Omitting the session date, time or venue, or making up replacement arrangements.",
+          "Copying the cover mechanically instead of explaining it to prospective visitors.",
+          "Using a letter or essay format or giving a general lecture about waste."
+        ]
+      },
+      "bandGuide": {
+        "content": {
+          "high": "Explains the scope and exclusion accurately with concrete examples, gives the complete session arrangements, and turns booking and walk-in information into useful advice for students and residents.",
+          "mid": "Covers most of the three headings but merely lists repair categories or repeats the benefits; attendance information may lack practical detail, although the central restriction is generally respected.",
+          "low": "Offers little beyond a list of broken items or generic encouragement; leaves important opening or joining details out, or misunderstands what the café can accept."
+        },
+        "language": {
+          "high": "Uses concise, accurate, varied sentences and precise repair and booking vocabulary, with natural invitations and clear qualifications suited to a community leaflet.",
+          "mid": "Communicates basic repair and attendance information through mostly simple sentences; awkward collocations, articles and agreement errors or mechanical phrasing limit clarity and variety.",
+          "low": "Relies on short, repetitive statements and prompt vocabulary; frequent errors in forms, plurals, tense or sentence construction obscure some practical advice."
+        },
+        "organisation": {
+          "high": "Develops three distinct, balanced sections in a purposeful sequence from suitable items to attendance and action; transitions and paragraph breaks help readers find information quickly.",
+          "mid": "Uses recognisable headings and some relevant grouping but repeats information across sections or develops it unevenly; connections are often mechanical.",
+          "low": "Headings may be present, but material is thin, misplaced or repeated; abrupt connections and missing practical steps make the leaflet difficult to follow."
+        },
+        "notes": "Accept any reasonable additional repair examples or participation advice consistent with the cover. The printed date, hours and venue are fixed, not candidate choices. Missing optional examples, the event name or extra preparation advice is not independently penalised. The excluded item must never be offered for repair. Extra length earns no additional credit."
+      }
+    },
+    "2": {
+      "taskRequirements": {
+        "mustInclude": [
+          "State and sustain a clear position on fare-free public transport specifically for secondary school students.",
+          "Develop distinct reasons for that position, addressing the spokesperson's concerns about cost and travel without a purpose; ground the argument in plausible Hong Kong examples."
+        ],
+        "genreFeatures": [
+          "Use a suitable salutation and sign-off.",
+          "Establish the issue and position early; organise reasons into developed paragraphs and close with a relevant appeal."
+        ],
+        "registerTone": "Formal, courteous and persuasive; address a general newspaper readership rather than the spokesperson personally.",
+        "pitfalls": [
+          "Presenting an undecided two-sided discussion.",
+          "Ignoring either of the spokesperson's concerns or broadening the topic to free transport for everybody.",
+          "Listing benefits or objections without explaining their consequences.",
+          "Ending with a slogan instead of a reasoned appeal."
+        ]
+      },
+      "bandGuide": {
+        "content": {
+          "high": "A clear and sustained position engages both concerns, using concrete local scenarios and explaining why the expected benefits or costs justify the conclusion.",
+          "mid": "A consistent position and relevant reasons are apparent, but rebuttal or supporting examples are thin, repetitive or asserted rather than explained.",
+          "low": "Only part of the issue is addressed; assertions about free travel or transport in general replace developed argument, and the stated objections may be largely ignored."
+        },
+        "language": {
+          "high": "Precise vocabulary for fares, access and spending supports varied, controlled argumentation; qualifications and contrasts are natural and the newspaper register is consistent.",
+          "mid": "Generally intelligible argument uses common vocabulary and some accurate structures; errors and repetitive causal patterns limit precision and persuasiveness.",
+          "low": "Short statements and restricted vocabulary dominate; frequent errors in agreement, word forms or sentence boundaries weaken the argument, with an uneven sense of register."
+        },
+        "organisation": {
+          "high": "The issue, stance, cost reasoning and purposeful-travel reasoning build towards a convincing conclusion; paragraphs have distinct functions and cohesive links make reasoning easy to follow.",
+          "mid": "A recognisable letter structure and separate reasons are present, but progression is mechanical and the conclusion tends to repeat previous claims.",
+          "low": "There is an attempt at a letter or argument, but ideas recur in a loose sequence with limited links and an abrupt or unfocused ending."
+        },
+        "notes": "Either agreement or disagreement is acceptable if sustained and supported. Reasonable hypothetical examples are accepted; no particular fare, route, policy or funding mechanism is required. A concession used to support a firm position is not an undecided discussion."
+      }
+    },
+    "3": {
+      "taskRequirements": {
+        "mustInclude": [
+          "Briefly identify the purpose and method of the school survey.",
+          "Present findings about both uses and difficulties, supported by at least two pieces of relevant survey evidence.",
+          "Recommend action in response to the reported findings."
+        ],
+        "genreFeatures": [
+          "Use an informative report title or clear opening identifying the purpose.",
+          "Group findings logically and separate them from recommendations.",
+          "Use a factual, reader-oriented style rather than a personal persuasive essay."
+        ],
+        "registerTone": "Formal and objective; interpret the results carefully and address a teacher who could act on them.",
+        "pitfalls": [
+          "Arguing for or against chatbots in general instead of reporting findings.",
+          "Offering figures with no explanation or findings with no supporting evidence.",
+          "Making recommendations unrelated to the survey.",
+          "Treating the fictional school's survey as an actual published study."
+        ]
+      },
+      "bandGuide": {
+        "content": {
+          "high": "A purposeful survey description is followed by coherent evidence on schoolwork uses and reported difficulties, careful interpretation and feasible recommendations directly linked to the findings.",
+          "mid": "Relevant findings and recommendations are present, but evidence is merely reported or repeated; the implications, limitations or connections to recommended action are weak.",
+          "low": "The response gives little useful survey evidence, omits a major aspect or drifts into general views about chatbots; advice is vague or poorly connected."
+        },
+        "language": {
+          "high": "Accurate, varied reporting structures distinguish findings from interpretation; precise vocabulary and cautious claims maintain an appropriate formal tone.",
+          "mid": "Common reporting expressions and simple structures generally communicate the findings, although word choice, agreement and sentence-pattern errors limit precision.",
+          "low": "Restricted vocabulary and frequent errors make findings or their meaning difficult to follow; the report may lapse into conversational or essay-like language."
+        },
+        "organisation": {
+          "high": "Purpose and method establish context, findings are grouped by issue, and recommendations follow logically from the evidence with efficient internal cohesion.",
+          "mid": "A recognisable report structure is used, but findings and recommendations are developed unevenly or connected mechanically.",
+          "low": "Some attempt at grouping is visible, but findings, personal views and advice are mixed or repeated, with weak progression."
+        },
+        "notes": "Any reasonable fictional survey results and methods consistent with the task are accepted. Statistics are candidate-created supporting evidence, not verified data about actual students. No particular sample size, percentages or report layout is required; a clear prose report is acceptable."
+      }
+    },
+    "4": {
+      "taskRequirements": {
+        "mustInclude": [
+          "Describe a personal experience of preparing food and serving meals at the community kitchen, using concrete moments.",
+          "Reflect on what the experience meant and how it changed the writer's thinking.",
+          "Maintain a personal perspective suited to readers of a blog."
+        ],
+        "genreFeatures": [
+          "Use a fitting title or engaging opening, a first-person voice and a personal ending.",
+          "Select meaningful moments rather than list a timetable; weave reflection into the narrative.",
+          "Direct address, questions or conversational touches are welcome but not obligatory."
+        ],
+        "registerTone": "Informal, warm and reflective; speak naturally to blog readers without lecturing or patronising the people at the kitchen.",
+        "pitfalls": [
+          "Reporting a timetable of tasks without personal reflection.",
+          "Preaching to readers or portraying people receiving meals merely as objects of pity.",
+          "Claiming the day was meaningful without concrete moments or a change in perspective.",
+          "Using formal essay language that removes the writer's personal voice."
+        ]
+      },
+      "bandGuide": {
+        "content": {
+          "high": "Vivid but selective moments from cooking and serving illustrate an identifiable shift in expectations or understanding; the reflection grows from the encounters and remains personal.",
+          "mid": "Relevant activities and feelings are described but the shift in thinking is asserted rather than explored, or important moments remain general.",
+          "low": "A thin account of chores or a generic lecture replaces personal reflection; the writer only partly conveys what the day meant."
+        },
+        "language": {
+          "high": "Natural conversational English, precise sensory details and flexible sentence lengths convey the writer's changing reactions without forced slang or formal essay phrasing.",
+          "mid": "Mostly understandable everyday English conveys actions and feelings; errors in tense, collocation or sentence construction and repeated expressions flatten the personal voice.",
+          "low": "Frequent errors in short sentences and limited vocabulary make the experience or feelings hard to follow; the voice may sound like instructions or a generic essay."
+        },
+        "organisation": {
+          "high": "An engaging opening sets up expectations; carefully chosen incidents build towards a personal insight and a satisfying close.",
+          "mid": "There is a recognisable sequence of events and a reflective ending, but transitions are mainly chronological and the final insight has weak links to the details.",
+          "low": "Some chronological order is apparent but events and general advice are loosely connected, repetitive or abruptly arranged."
+        },
+        "notes": "Any reasonable invented details consistent with a single day of volunteering are accepted. The candidate need not name the kitchen or provide exact times, quantities or a fixed blog format. Assess the personal insight rather than the scale of the service."
+      }
+    },
+    "5": {
+      "taskRequirements": {
+        "mustInclude": [
+          "Propose one or two concrete and workable arrangements for a student-run, second-hand uniform and textbook exchange with no money changing hands.",
+          "Explain how the arrangements would operate, including suitable practical details such as location, timing, checks or the exchange procedure.",
+          "End with a clear recommendation that the principal set up the exchange, with the benefits stated."
+        ],
+        "genreFeatures": [
+          "Give a suitable title or opening indicating the proposed scheme and its purpose.",
+          "Organise practical arrangements and their justifications into logical sections or paragraphs.",
+          "Close by seeking approval or support for the scheme."
+        ],
+        "registerTone": "Formal, constructive and feasible; address a principal who needs to assess the scheme's operation and value.",
+        "pitfalls": [
+          "Discussing second-hand products generally without proposing a school scheme.",
+          "Giving vague ideas without explaining how they would work.",
+          "Suggesting a shop, resale business or exchange involving money.",
+          "Failing to explain the benefits or address the principal."
+        ]
+      },
+      "bandGuide": {
+        "content": {
+          "high": "One or two well-developed arrangements form a workable student-run scheme, with concrete checks, access and exchange procedures and persuasive justifications linked to waste and affordability; approval is requested.",
+          "mid": "Relevant arrangements and benefits are outlined, but implementation, safeguards or reasons remain general; the request is recognisable but weakly justified.",
+          "low": "Only a limited outline of the scheme is given, with little explanation of operation or benefits; the response may drift into general comments about buying things."
+        },
+        "language": {
+          "high": "Precise and varied language for procedures, conditions and benefits maintains a formal proposal register; recommendations are clear and feasible.",
+          "mid": "Simple proposal language communicates the suggestions, but recurring agreement, word-choice and verb-pattern errors limit clarity; explanations tend to repeat.",
+          "low": "Basic vocabulary and frequent sentence-level errors obscure practical arrangements, and an informal or essay-like tone weakens the proposal."
+        },
+        "organisation": {
+          "high": "A clear statement of the need leads into distinct practical arrangements whose benefits and safeguards are integrated; the conclusion makes a specific request.",
+          "mid": "A recognisable proposal has an opening, suggested arrangements and a conclusion, but ideas are developed unevenly or separated from their justifications.",
+          "low": "Suggestions and general benefits are mixed or repeated in a loosely organised sequence, with little progress towards an actionable request."
+        },
+        "notes": "Accept any reasonable workable arrangements; no specific venue, day or exchange mechanism is mandatory. The items must be second-hand uniforms and textbooks, the exchange must be student-run, and no money may change hands. Optional extra details receive credit only when relevant; do not require a formal letter format."
+      }
+    }
+  }
+}

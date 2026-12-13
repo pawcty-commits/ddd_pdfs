@@ -1,0 +1,55 @@
+{
+  "paperTitleZh": "生物 全新模擬卷 — 卷二 丁部 生物工程",
+  "paperTitle": "Biology Mock — Paper 2 Section D Biotechnology",
+  "durationMinutes": 60,
+  "totalMarks": 20,
+  "questions": [
+    {
+      "questionNumber": 4,
+      "section": "D",
+      "categoryZh": "生物工程",
+      "categoryEn": "Biotechnology",
+      "difficultyGrade": "中難",
+      "figureSpecId": null,
+      "totalMarks": 20,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "(a)\n某研究室利用聚合酶鏈反應（PCR）量度兩份等質量食品原料 X 和 Y 中同一段植物 DNA 的含量。研究員將每份原料分成三份相等而均勻的樣本，按下表方式處理。所有樣本均使用相同的抽取程序及 PCR 條件。\n\n| 設定 | 額外加入目標 DNA 的時刻 | 加入量 (ng) |\n| I | 不加入 | $0$ |\n| II | 抽取 DNA 前 | $20.0$ |\n| III | 抽取 DNA 後、PCR 前 | $20.0$ |\n\n在這個教學模型中，儀器訊號與進入 PCR 的目標 DNA 量成正比，但比例可因樣本殘留物質而異。在抽取前加入的 DNA 與樣本內目標 DNA 的抽取回收比例相同；所有加入的 DNA 與樣本內目標 DNA 的擴增反應相同。三份同種原料的抽取物在 PCR 前的總體積相同；加入的 DNA 不改變其他物質的濃度。\n\n| 原料 | I 的訊號 (隨意單位) | II 的訊號 (隨意單位) | III 的訊號 (隨意單位) |\n| X | $48.0$ | $72.0$ | $108.0$ |\n| Y | $45.0$ | $81.0$ | $85.0$ |\n\n(b)\n研究員以體外受損軟骨模型探究幹細胞修復組織的可能作用。供體幹細胞帶有可遺傳、無害的標記，可辨認其後代。新形成的軟骨細胞須符合獨立的軟骨細胞鑒定準則。三組模型開始時含相同數目的原有軟骨細胞，培養時間相同。\n\nP：加入供體幹細胞，與原有細胞直接接觸。\nQ：供體幹細胞置於隔室；隔膜容許小型溶解物質通過，但不容許細胞通過。\nR：同 Q，但隔室中不放供體細胞。\n\n| 設定 | 末段原有細胞及其後代中的活軟骨細胞 (千個) | 帶標記的活軟骨細胞 (千個) | 新形成軟骨基質 (mg) | 抗壓表現 (隨意單位) |\n| P | $52.0$ | $18.0$ | $11.2$ | $74.0$ |\n| Q | $64.0$ | $0$ | $12.6$ | $81.0$ |\n| R | $40.0$ | $0$ | $6.4$ | $47.0$ |\n\n另一批 P 模型在培養末段移除帶標記細胞，但保留已形成的基質及其他細胞。移除後即時量得抗壓表現為 $72.0$ 隨意單位；經相同操作但沒有移除任何細胞的 P 模型為 $73.0$ 隨意單位。\n描述 X 和 Y 的原始訊號及在兩個加標設定中相對 I 的訊號增幅，並比較兩種增幅的排序。（3 分）",
+          "questionTextEn": "(a)\nA laboratory uses polymerase chain reaction (PCR) to measure the amount of the same plant DNA segment in two equal-mass food ingredients X and Y. Each ingredient is divided into three equal, homogeneous samples, treated as shown. All samples use the same extraction procedure and PCR conditions.\n\n| Treatment | Time of adding extra target DNA | Amount added (ng) |\n| I | No addition | $0$ |\n| II | Before DNA extraction | $20.0$ |\n| III | After DNA extraction, before PCR | $20.0$ |\n\nIn this teaching model, the instrument signal is proportional to the amount of target DNA entering PCR, but the proportionality may vary because of substances remaining in the sample. DNA added before extraction has the same extraction recovery fraction as the original target DNA; all added DNA has the same amplification response as the original target DNA. Extracts of the three samples of each ingredient have the same total volume before PCR; the added DNA does not change concentrations of other substances.\n\n| Ingredient | Signal in I (arbitrary units) | Signal in II (arbitrary units) | Signal in III (arbitrary units) |\n| X | $48.0$ | $72.0$ | $108.0$ |\n| Y | $45.0$ | $81.0$ | $85.0$ |\n\n(b)\nResearchers use an injured cartilage model in vitro to investigate possible roles of stem cells in tissue repair. Donor stem cells carry a harmless heritable label identifying their descendants. Newly formed cartilage cells must meet independent cartilage-cell identification criteria. The three models start with equal numbers of resident cartilage cells and are maintained for equal periods.\n\nP: donor stem cells are added in direct contact with resident cells.\nQ: donor stem cells are in a separate chamber; a membrane allows small dissolved substances, but not cells, to pass.\nR: as Q, but without donor cells in the chamber.\n\n| Treatment | Living cartilage cells from resident cells and their descendants at end (thousands) | Labelled living cartilage cells (thousands) | Newly formed cartilage matrix (mg) | Compression resistance (arbitrary units) |\n| P | $52.0$ | $18.0$ | $11.2$ | $74.0$ |\n| Q | $64.0$ | $0$ | $12.6$ | $81.0$ |\n| R | $40.0$ | $0$ | $6.4$ | $47.0$ |\n\nIn another set of P models, labelled cells are removed at the end, retaining previously formed matrix and other cells. Immediately afterwards, compression resistance is $72.0$ arbitrary units; P models receiving the same handling without cell removal give $73.0$ arbitrary units.\nDescribe the original signals and the signal increases relative to I in the two addition treatments for X and Y, comparing the rankings of the two increases. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "計算 X 和 Y 在設定 I 中各自抽取前原有的目標 DNA 質量。（3 分）",
+          "questionTextEn": "Calculate the original mass of target DNA before extraction in treatment I for X and Y. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(iii)",
+          "questionTextZh": "有人認為 X 和 Y 的抽取回收比例相同，兩者訊號差異源於 PCR。參考資料解釋這說法的不足之處，並說明 PCR 如何使少量目標 DNA 可被檢測。（4 分）",
+          "questionTextEn": "Someone claims that X and Y have the same extraction recovery fraction and that their signal differences arise from PCR. Explain the weakness of this claim using the data, and explain how PCR makes a small quantity of target DNA detectable. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "解釋為什麼 P 的結果支持幹細胞可形成軟骨細胞，但不能據此斷定細胞替代是修復的主要原因。（3 分）",
+          "questionTextEn": "Explain why results for P support the ability of stem cells to form cartilage cells but do not establish cell replacement as the main cause of repair. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "利用 Q 和 R 的結果推斷供體幹細胞對原有軟骨細胞的可能作用，並指出一項數據尚不能分辨的細胞過程。（3 分）",
+          "questionTextEn": "Using Q and R, deduce a possible effect of donor stem cells on resident cartilage cells, and identify one distinction between cellular processes that the data cannot resolve. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "評價以下推論：「移除帶標記細胞後抗壓表現幾乎不變，證明供體細胞形成的軟骨從未對 P 的修復有貢獻。」提出一項能進一步分辨供體及原有細胞所形成基質的探究。（4 分）",
+          "questionTextEn": "Evaluate the inference: “Compression resistance changes little after labelled cells are removed, proving that cartilage formed by donor cells never contributed to repair in P.” Propose an investigation that further distinguishes matrix formed by donor-derived cells from matrix formed by resident cells. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    }
+  ]
+}

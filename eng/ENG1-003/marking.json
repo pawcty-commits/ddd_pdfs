@@ -1,0 +1,791 @@
+{
+ "setId": "ENG1-003",
+ "answers": {
+  "1": {
+   "items": {
+    "i": {
+     "answer": "F",
+     "rate": 72
+    },
+    "ii": {
+     "answer": "F",
+     "rate": 70
+    },
+    "iii": {
+     "answer": "T",
+     "rate": 80
+    },
+    "iv": {
+     "answer": "T",
+     "rate": 70
+    },
+    "v": {
+     "answer": "NG",
+     "rate": 55
+    }
+   }
+  },
+  "2": {
+   "answer": "compounds",
+   "rate": 28,
+   "vocab": {
+    "word": "compounds",
+    "difficulty": "polysemy",
+    "clue": "para 4: 'A second biological process compounds the problem' – a second cause is added to the first"
+   }
+  },
+  "3": {
+   "answer": "C",
+   "rate": 62
+  },
+  "4": {
+   "items": {
+    "i": {
+     "answer": "✓",
+     "rate": 42
+    },
+    "ii": {
+     "answer": "private → public",
+     "rate": 62
+    },
+    "iii": {
+     "answer": "better → poorer",
+     "rate": 55,
+     "accept": [
+      "better → worse",
+      "better → poor",
+      "better → bad",
+      "better → low",
+      "better → lower"
+     ]
+    },
+    "iv": {
+     "answer": "lower → higher",
+     "rate": 50,
+     "accept": [
+      "lower → greater",
+      "lower → increased",
+      "lower → bigger"
+     ]
+    },
+    "v": {
+     "answer": "fewer → more",
+     "rate": 52
+    },
+    "vi": {
+     "answer": "early-morning → late-night",
+     "rate": 35,
+     "accept": [
+      "early-morning → night-time",
+      "early-morning → evening",
+      "early-morning → night",
+      "early-morning → late",
+      "early-morning → bedtime"
+     ]
+    }
+   },
+   "notes": "Line (i) is correct. Spelling of the corrected word must be correct."
+  },
+  "5": {
+   "answer": "B",
+   "rate": 48
+  },
+  "6": {
+   "answer": "cumulative",
+   "rate": 38,
+   "vocab": {
+    "word": "cumulative",
+    "difficulty": "rare",
+    "clue": "para 7: 'nearly three hours a week' – 34 minutes a night added up over a week"
+   }
+  },
+  "7": {
+   "answer": "(students) feeling less sleepy in class and biology grades rose",
+   "rate": 28,
+   "notes": "Both ideas are needed for 1 mark. Accept 'less sleepiness and better grades'. Do not accept 'the 34 minutes of extra sleep'."
+  },
+  "8": {
+   "items": {
+    "i": {
+     "answer": "chronotype",
+     "rate": 72
+    },
+    "ii": {
+     "answer": "larks",
+     "rate": 74
+    },
+    "iii": {
+     "answer": "survey",
+     "rate": 70
+    },
+    "iv": {
+     "answer": "earlier",
+     "rate": 52,
+     "reject": [
+      "early"
+     ]
+    },
+    "v": {
+     "answer": "marker",
+     "rate": 42
+    }
+   }
+  },
+  "9": {
+   "items": {
+    "i": {
+     "answer": "concessions",
+     "rate": 40,
+     "vocab": {
+      "word": "concessions",
+      "difficulty": "polysemy",
+      "clue": "para 9: 'few concessions to its owls' followed by early starts and long journeys"
+     }
+    },
+    "ii": {
+     "answer": "ample",
+     "rate": 50,
+     "vocab": {
+      "word": "ample",
+      "difficulty": "rare",
+      "clue": "para 9: contrast 'ample sleep on Saturday, too little from Monday to Friday'"
+     }
+    },
+    "iii": {
+     "answer": "reliance",
+     "rate": 62,
+     "vocab": {
+      "word": "reliance",
+      "difficulty": "collocation",
+      "clue": "para 9: 'a growing reliance on the bus journey as a second bedroom'"
+     }
+    },
+    "iv": {
+     "answer": "swear",
+     "rate": 60,
+     "vocab": {
+      "word": "swear",
+      "difficulty": "polysemy",
+      "clue": "para 10: 'I'm not on my phone all night, I swear – okay, sometimes'"
+     }
+    },
+    "v": {
+     "answer": "irritable",
+     "rate": 55,
+     "vocab": {
+      "word": "irritable",
+      "difficulty": "rare",
+      "clue": "para 11: listed with other effects of being short of sleep"
+     }
+    }
+   }
+  },
+  "10": {
+   "answer": "D",
+   "rate": 48,
+   "vocab": {
+    "word": "cost",
+    "difficulty": "polysemy",
+    "clue": "para 11: followed by a list of harms – more irritable, harder to concentrate, anxiety and depression"
+   }
+  },
+  "11": {
+   "answer": "tired students do not retain / remember what they are taught // the lesson disappears quickly from their memory",
+   "rate": 29,
+   "notes": "Accept any reasonable answer with the same meaning. Do not accept whole sentences copied without selection. Do not accept a literal explanation of a steamed-up mirror.",
+   "reject": [
+    "the mirror is wet",
+    "the classroom is hot"
+   ]
+  },
+  "12": {
+   "answer": "he (reluctantly) admits / accepts that she is right about one point (the students were livelier) but he still does not fully agree with her",
+   "rate": 27,
+   "notes": "Accept any reasonable answer with the same meaning. Do not accept whole sentences copied without selection. The idea of a partial / reluctant admission is needed; 'he agrees with her' alone is not enough. Accept wording such as 'grudging / reluctant / partial agreement' or 'he concedes one point but still has doubts'."
+  },
+  "13": {
+   "answer": "parents were ringing me in a panic // the bus company also charged extra for a later trip",
+   "rate": 55,
+   "notes": "Accept any answer referring to Mr Lui's / parents' / the bus company's problems with the later start (e.g. 'the problems Mr Lui mentions', parents' childcare worries, the extra bus cost); either problem alone, or both, is acceptable."
+  },
+  "14": {
+   "answer": "changing one part (the start time) affects / disturbs all the other parts (buses, working hours, sport)",
+   "rate": 48,
+   "notes": "Accept any reasonable answer with the same meaning. Do not accept whole sentences copied without selection."
+  },
+  "15": {
+   "answer": "some extra sleep at the weekend is fine, but a very long lie-in is harmful / makes the jetlag worse",
+   "rate": 36,
+   "notes": "Accept any reasonable answer with the same meaning. Do not accept whole sentences copied without selection. Accept an answer which only says that sleeping very late at weekends is harmful / undoes the benefit."
+  },
+  "16": {
+   "items": {
+    "i": {
+     "answer": "debt",
+     "rate": 70
+    },
+    "ii": {
+     "answer": "bedtimes",
+     "rate": 50
+    },
+    "iii": {
+     "answer": "median",
+     "rate": 29
+    },
+    "iv": {
+     "answer": "reorganised",
+     "rate": 48,
+     "accept": [
+      "reorganized"
+     ]
+    }
+   }
+  },
+  "17": {
+   "answer": "A",
+   "rate": 60
+  },
+  "18": {
+   "items": {
+    "i": {
+     "answer": "12",
+     "rate": 68
+    },
+    "ii": {
+     "answer": "14",
+     "rate": 72
+    },
+    "iii": {
+     "answer": "7",
+     "rate": 62
+    },
+    "iv": {
+     "answer": "8",
+     "rate": 58
+    },
+    "v": {
+     "answer": "11",
+     "rate": 62
+    }
+   },
+   "notes": "(i) Do not accept 13 (it lists consequences in general; the childcare worry is in paragraph 12)."
+  },
+  "19": {
+   "answer": "(the) Evergreen Neighbourhood Centre (for Seniors)",
+   "rate": 92
+  },
+  "20": {
+   "items": {
+    "i": {
+     "answer": "E",
+     "rate": 74
+    },
+    "ii": {
+     "answer": "D",
+     "rate": 70
+    },
+    "iii": {
+     "answer": "G",
+     "rate": 66
+    }
+   }
+  },
+  "21": {
+   "items": {
+    "i": {
+     "answer": "pace",
+     "rate": 61
+    }
+   }
+  },
+  "22": {
+   "answer": "family members (of the learners)",
+   "rate": 45,
+   "reject": [
+    "learners",
+    "applicants"
+   ]
+  },
+  "23": {
+   "items": {
+    "i": {
+     "answer": "alone",
+     "rate": 55
+    },
+    "ii": {
+     "answer": "first",
+     "rate": 50
+    }
+   }
+  },
+  "24": {
+   "items": {
+    "i": {
+     "answer": "T",
+     "rate": 66
+    },
+    "ii": {
+     "answer": "NG",
+     "rate": 40
+    },
+    "iii": {
+     "answer": "F",
+     "rate": 62
+    }
+   }
+  },
+  "25": {
+   "answer": "to tell learners not to be afraid of pressing the wrong button / making mistakes // to reassure them that they cannot damage the phone",
+   "rate": 75,
+   "notes": "Accept any reasonable answer with the same meaning. Do not accept whole sentences copied without selection."
+  },
+  "26": {
+   "items": {
+    "i": {
+     "answer": "Steps",
+     "rate": 45
+    },
+    "ii": {
+     "answer": "Tuesday",
+     "rate": 55,
+     "accept": [
+      "Tuesdays"
+     ]
+    },
+    "iii": {
+     "answer": "arrival",
+     "rate": 38
+    },
+    "iv": {
+     "answer": "Saturday",
+     "rate": 50,
+     "accept": [
+      "Saturdays"
+     ]
+    },
+    "v": {
+     "answer": "scams",
+     "rate": 40
+    }
+   }
+  },
+  "27": {
+   "items": {
+    "i": {
+     "answer": "training",
+     "rate": 50
+    },
+    "ii": {
+     "answer": "consent",
+     "rate": 28
+    }
+   }
+  },
+  "28": {
+   "answer": "A",
+   "rate": 70
+  },
+  "29": {
+   "answer": "so that the settings they learn are the ones they keep",
+   "rate": 40,
+   "notes": "Accept answers with the same meaning, e.g. 'they will keep using the settings they learn'."
+  },
+  "30": {
+   "answer": "D",
+   "rate": 50
+  },
+  "31": {
+   "answer": "B",
+   "rate": 75
+  },
+  "32": {
+   "items": {
+    "i": {
+     "answer": "F",
+     "rate": 70
+    },
+    "ii": {
+     "answer": "T",
+     "rate": 72
+    },
+    "iii": {
+     "answer": "NG",
+     "rate": 45
+    },
+    "iv": {
+     "answer": "F",
+     "rate": 50
+    }
+   }
+  },
+  "33": {
+   "items": {
+    "i": {
+     "answer": "dependent",
+     "rate": 10,
+     "accept": [
+      "reliant",
+      "dependant",
+      "relying",
+      "depending"
+     ],
+     "reject": [
+      "rely",
+      "depend"
+     ]
+    }
+   },
+   "notes": "Accept any word that fits 'was ___ on' grammatically and means 'relied': dependent, reliant, relying, depending. Do not accept base forms (rely, depend)."
+  },
+  "34": {
+   "items": {
+    "i": {
+     "answer": "break",
+     "rate": 55
+    },
+    "ii": {
+     "answer": "purpose",
+     "rate": 29
+    }
+   }
+  },
+  "35": {
+   "items": {
+    "i": {
+     "answer": "enlarge the text // make text bigger",
+     "rate": 60
+    },
+    "ii": {
+     "answer": "a picture glossary // display a glossary",
+     "rate": 45
+    },
+    "iii": {
+     "answer": "hands in pockets // learners do everything",
+     "rate": 40,
+     "accept": [
+      "do it themselves",
+      "learners do it",
+      "learners practise themselves",
+      "let learners do it",
+      "let learners practise"
+     ]
+    },
+    "iv": {
+     "answer": "a printed booklet // add own notes",
+     "rate": 50,
+     "accept": [
+      "give a booklet",
+      "give printed booklets",
+      "printed booklets"
+     ]
+    }
+   },
+   "notes": "Answers need not be grammatically perfect but must give the idea in the text. The word limit is strict: an answer of more than THREE words scores 0, even if the idea is correct. For (iii), accept the tutor keeping his hands in his pockets OR learners doing everything themselves. For (iii), accept answers meaning the tutors let learners do the steps themselves (e.g. 'let learners practise'). For (iv), accept 'give printed booklets'."
+  },
+  "36": {
+   "items": {
+    "i": {
+     "answer": "suspicious",
+     "rate": 20,
+     "accept": [
+      "wary",
+      "careful",
+      "cautious",
+      "aware",
+      "afraid",
+      "sceptical",
+      "skeptical",
+      "mindful",
+      "distrustful"
+     ],
+     "reject": [
+      "suspect",
+      "care"
+     ]
+    }
+   },
+   "notes": "Accept any adjective that fits 'to be ___ of' and means 'not trusting / on guard' (suspicious, wary, careful, cautious, aware, sceptical, mindful, distrustful)."
+  },
+  "37": {
+   "answer": "unreliable",
+   "rate": 45,
+   "vocab": {
+    "word": "unreliable",
+    "difficulty": "collocation",
+    "clue": "para 9: 'rather unreliable health advice' followed by 'I should check before I forward things'"
+   }
+  },
+  "38": {
+   "answer": "the (smart)phone",
+   "rate": 45,
+   "reject": [
+    "his house",
+    "a computer"
+   ]
+  },
+  "39": {
+   "answer": "C",
+   "rate": 28,
+   "vocab": {
+    "word": "Making the Connection",
+    "difficulty": "polysemy",
+    "clue": "paras 1, 7, 9: video call to grandson, tutor–learner friendship, chat group with classmates"
+   }
+  },
+  "40": {
+   "items": {
+    "i": {
+     "answer": "D",
+     "rate": 58
+    },
+    "ii": {
+     "answer": "A",
+     "rate": 70
+    },
+    "iii": {
+     "answer": "C",
+     "rate": 50
+    },
+    "iv": {
+     "answer": "B",
+     "rate": 52
+    }
+   }
+  },
+  "41": {
+   "answer": "C",
+   "rate": 70
+  },
+  "42": {
+   "answer": "settle the matter",
+   "rate": 40,
+   "vocab": {
+    "word": "settle the matter",
+    "difficulty": "idiom",
+    "clue": "Text 4: 'as if a proverb could settle the matter ... before I could assemble an objection'"
+   }
+  },
+  "43": {
+   "answer": "D",
+   "rate": 45
+  },
+  "44": {
+   "points": [
+    {
+     "answer": "home // the station / Bindaree // the family / her parents' care // childhood",
+     "rate": 40
+    },
+    {
+     "answer": "it is natural / unavoidable that children grow up and leave home",
+     "rate": 25
+    }
+   ],
+   "notes": "Accept any reasonable answer with the same meaning. Do not accept whole sentences copied without selection. (i) and (ii) are marked separately. For (ii), do not accept answers about real calves or cattle."
+  },
+  "45": {
+   "answer": "hated",
+   "rate": 72,
+   "vocab": {
+    "word": "hated",
+    "difficulty": "collocation",
+    "clue": "Text 4, last sentence: 'I hated Dad, and the dust...'"
+   }
+  },
+  "46": {
+   "answer": "(the) bells",
+   "rate": 72,
+   "reject": [
+    "institutions",
+    "the teachers"
+   ]
+  },
+  "47": {
+   "answer": "D",
+   "rate": 75
+  },
+  "48": {
+   "answer": "A",
+   "rate": 25
+  },
+  "49": {
+   "answer": "accept as a promotion",
+   "rate": 28,
+   "accept": [
+    "chose to accept as a promotion",
+    "as a promotion",
+    "to accept as a promotion"
+   ],
+   "vocab": {
+    "word": "accept as a promotion",
+    "difficulty": "figurative",
+    "clue": "para 2: the name gets shorter (Cattle Station → Station → Stash), which she treats as a rise in rank"
+   }
+  },
+  "50": {
+   "answer": "B",
+   "rate": 72
+  },
+  "51": {
+   "points": [
+    {
+     "answer": "Matron was watching / listening // there was no privacy",
+     "rate": 40
+    },
+    {
+     "answer": "the call was short / paid for with coins that soon ran out // there was no time to say how she really felt",
+     "rate": 30
+    }
+   ],
+   "notes": "Accept any TWO reasonable reasons which can be inferred from the text. Also accept: she did not want to worry her mother. If more than TWO points are given, mark the first TWO only."
+  },
+  "52": {
+   "items": {
+    "i": {
+     "answer": "scarce / limited // used very carefully",
+     "rate": 40
+    },
+    "ii": {
+     "answer": "unlimited / plentiful (hot water)",
+     "rate": 50
+    },
+    "iii": {
+     "answer": "out of the radio // by radio // from a teacher far away",
+     "rate": 60
+    },
+    "iv": {
+     "answer": "in a classroom of thirty-one // sitting in rows",
+     "rate": 50
+    },
+    "v": {
+     "answer": "never // nobody told her",
+     "rate": 42
+    },
+    "vi": {
+     "answer": "all the time // everybody told her",
+     "rate": 42
+    }
+   },
+   "notes": "Accept any reasonable answer of five words or fewer that reflects the contrast in paragraph 4. Answers in (i)/(ii) must show the difference in how plentiful water was; for (i) accept 'something you watched', 'measured with a stick' or 'shallow, shared baths'. For (iii) do not require 'alone'; accept 'a crackling voice (600 km away)'."
+  },
+  "53": {
+   "answer": "C",
+   "rate": 55
+  },
+  "54": {
+   "items": {
+    "i": {
+     "answer": "F",
+     "rate": 55
+    },
+    "ii": {
+     "answer": "T",
+     "rate": 42
+    },
+    "iii": {
+     "answer": "F",
+     "rate": 52
+    },
+    "iv": {
+     "answer": "NG",
+     "rate": 45
+    },
+    "v": {
+     "answer": "T",
+     "rate": 55
+    },
+    "vi": {
+     "answer": "F",
+     "rate": 58
+    }
+   }
+  },
+  "55": {
+   "answer": "B",
+   "rate": 60
+  },
+  "56": {
+   "answer": "Nell's mother refuses to wave // (Hollis's mother) waved until the dust swallowed us",
+   "rate": 35,
+   "notes": "Accept either Hollis's mother waving or Nell's mother refusing to wave, as both describe the detail that was changed. Do not accept the proverb or the car."
+  },
+  "57": {
+   "items": {
+    "i": {
+     "answer": "by mail plane",
+     "rate": 65
+    },
+    "ii": {
+     "answer": "in a stock agent's car",
+     "rate": 55
+    },
+    "iii": {
+     "answer": "a proverb about calves",
+     "rate": 50
+    },
+    "iv": {
+     "answer": "nothing (at all)",
+     "rate": 48
+    },
+    "v": {
+     "answer": "did not wave // held her hat",
+     "rate": 55
+    },
+    "vi": {
+     "answer": "waved until they disappeared // waved",
+     "rate": 48
+    }
+   },
+   "notes": "Accept any reasonable answer of five words or fewer. For (iii), accept a shortened quotation of the proverb."
+  },
+  "58": {
+   "points": [
+    {
+     "answer": "they would meet again soon // the parting was not serious // she was hiding her feelings",
+     "rate": 28
+    },
+    {
+     "answer": "showed her sadness openly // feared never seeing her again // it was a real, emotional farewell // she was very sad / upset",
+     "rate": 24
+    }
+   ],
+   "notes": "(i) and (ii) are marked separately. The answer must give the meaning of the behaviour, not just describe it (not waving / waving)."
+  },
+  "59": {
+   "answer": "persistent",
+   "rate": 45,
+   "vocab": {
+    "word": "persistent",
+    "difficulty": "collocation",
+    "clue": "para 4: 'That sensation doesn't disappear'"
+   }
+  },
+  "60": {
+   "answer": "(the word) homesickness",
+   "rate": 42,
+   "reject": [
+    "the novel",
+    "the phantom limb"
+   ]
+  },
+  "61": {
+   "answer": "(those) white gloves",
+   "rate": 80
+  },
+  "62": {
+   "items": {
+    "i": {
+     "answer": "C",
+     "rate": 75
+    },
+    "ii": {
+     "answer": "A",
+     "rate": 72
+    },
+    "iii": {
+     "answer": "D",
+     "rate": 72
+    }
+   }
+  }
+ }
+}
