@@ -168,6 +168,48 @@
         "script": "tapescript.pdf"
       },
       "audio": "audio.mp3"
+    },
+    {
+      "id": "ENG3-014",
+      "title": "Everyday shared expenses",
+      "theme": "Everyday shared expenses: the Asterquay Shared Costs Circle",
+      "examDate": "2026-12-17",
+      "examStartTime": "09:15",
+      "examEndTime": "12:10",
+      "pdfOpenHours": 14,
+      "dir": "eng3/ENG3-014",
+      "pdfs": {
+        "partA": "partA_qab.pdf",
+        "b1df": "partB1_datafile.pdf",
+        "b1qab": "partB1_qab.pdf",
+        "b2df": "partB2_datafile.pdf",
+        "b2qab": "partB2_qab.pdf",
+        "msA": "partA_markingscheme.pdf",
+        "msB": "partB_markingscheme.pdf",
+        "script": "tapescript.pdf"
+      },
+      "audio": "audio.mp3"
+    },
+    {
+      "id": "ENG3-015",
+      "title": "Keeping public clocks on time",
+      "theme": "Keeping public clocks on time: the Kivora Clock Unit",
+      "examDate": "2026-12-18",
+      "examStartTime": "09:15",
+      "examEndTime": "12:10",
+      "pdfOpenHours": 14,
+      "dir": "eng3/ENG3-015",
+      "pdfs": {
+        "partA": "partA_qab.pdf",
+        "b1df": "partB1_datafile.pdf",
+        "b1qab": "partB1_qab.pdf",
+        "b2df": "partB2_datafile.pdf",
+        "b2qab": "partB2_qab.pdf",
+        "msA": "partA_markingscheme.pdf",
+        "msB": "partB_markingscheme.pdf",
+        "script": "tapescript.pdf"
+      },
+      "audio": "audio.mp3"
     }
   ]
 }
