@@ -1,0 +1,55 @@
+{
+  "paperTitleZh": "生物 全新模擬卷 — 卷二 甲部 人體生理學：調節與控制",
+  "paperTitle": "Biology Mock — Paper 2 Section A Human Physiology: Regulation and Control",
+  "durationMinutes": 60,
+  "totalMarks": 20,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "A",
+      "categoryZh": "人體生理學：調節與控制",
+      "categoryEn": "Human Physiology: Regulation and Control",
+      "difficultyGrade": "中難",
+      "figureSpecId": null,
+      "totalMarks": 20,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "(a)\n一名發燒的病人在室溫保持不變的病房休息。發燒期間，下丘腦所調節的目標體溫可以改變。下表列出三段各為 $15$ min 的觀察紀錄。皮膚溫度、皮膚血流和出汗速率為各時段末的讀數。皮膚血流以相對數值表示。\n\n| 時段 | 核心體溫：初至末 (°C) | 皮膚溫度 (°C) | 皮膚血流（隨意單位） | 顫抖 | 出汗速率 (g min⁻¹) |\n| P | $37.6 → 38.2$ | $33.0$ | $28$ | 有 | $0.10$ |\n| Q | $39.1 → 39.1$ | $34.2$ | $55$ | 無 | $0.14$ |\n| R | $38.8 → 38.2$ | $35.6$ | $92$ | 無 | $1.48$ |\n\n(b)\n另一項探究中，一名健康成年志願者先平躺，然後站起來並保持站立。研究員在三個時刻量度其心搏率及心輸出量。\n\n| 時刻 | 心搏率 (beats min⁻¹) | 心輸出量 (L min⁻¹) |\n| P（平躺） | $65$ | $5.07$ |\n| Q（站起後 10 s） | $90$ | $4.23$ |\n| R（站起後 2 min） | $78$ | $4.84$ |\n\n心搏量為每次心室收縮泵出的血液體積。\n解釋時段 P 的皮膚血流和顫抖如何促使核心體溫上升。（3 分）",
+          "questionTextEn": "(a)\nA patient with a fever rests in a ward at constant room temperature. During a fever, the target body temperature regulated by the hypothalamus may change. The table shows observations during three periods of $15$ min each. Skin temperature, skin blood flow and sweating rate were recorded at the end of each period. Skin blood flow is expressed in arbitrary units.\n\n| Period | Core temperature: start to end (°C) | Skin temperature (°C) | Skin blood flow (arbitrary units) | Shivering | Sweating rate (g min⁻¹) |\n| P | $37.6 → 38.2$ | $33.0$ | $28$ | Present | $0.10$ |\n| Q | $39.1 → 39.1$ | $34.2$ | $55$ | Absent | $0.14$ |\n| R | $38.8 → 38.2$ | $35.6$ | $92$ | Absent | $1.48$ |\n\n(b)\nIn another investigation, a healthy adult volunteer lies flat, then stands up and remains standing. Heart rate and cardiac output are measured at three times.\n\n| Time | Heart rate (beats min⁻¹) | Cardiac output (L min⁻¹) |\n| P (lying flat) | $65$ | $5.07$ |\n| Q (10 s after standing) | $90$ | $4.23$ |\n| R (2 min after standing) | $78$ | $4.84$ |\n\nStroke volume is the volume of blood pumped out per ventricular contraction.\nExplain how the skin blood flow and shivering in period P contribute to the rise in core temperature. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "時段 P 和 R 末的核心體溫相同。推斷在這兩個時刻，下丘腦所調節的目標體溫與當時的核心體溫有何關係。以表中資料支持你的答案。（3 分）",
+          "questionTextEn": "Core temperature is the same at the end of periods P and R. Deduce how the target temperature regulated by the hypothalamus relates to core temperature at each of these two times. Support your answer with data from the table. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(iii)",
+          "questionTextZh": "有人認為時段 R 的核心體溫下降完全是出汗增加所致。參考上表，評價這個說法。（4 分）",
+          "questionTextEn": "A person claims that the fall in core temperature during R is entirely due to increased sweating. With reference to the table, evaluate this claim. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "描述由 P 至 Q 再至 R，心搏率及心輸出量的變化。（3 分）",
+          "questionTextEn": "Describe the changes in heart rate and cardiac output from P to Q and then to R. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "計算 Q 和 R 的心搏量，以及由 Q 至 R 心搏量的百分率增幅。（3 分）",
+          "questionTextEn": "Calculate stroke volume at Q and R, and the percentage increase in stroke volume from Q to R. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "解釋為什麼由平躺轉為站立後，Q 的心輸出量下降而心搏率上升。（4 分）",
+          "questionTextEn": "Explain why cardiac output decreases but heart rate increases at Q after the change from lying flat to standing. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    }
+  ]
+}

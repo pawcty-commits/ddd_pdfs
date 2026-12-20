@@ -1,0 +1,380 @@
+{
+  "paperTitleZh": "數學延伸部分 單元一（微積分與統計）全新模擬卷",
+  "paperTitle": "Mathematics Extended Part Module 1 (Calculus and Statistics) Mock",
+  "durationMinutes": 150,
+  "totalMarks": 100,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "A",
+      "categoryZh": "概率",
+      "categoryEn": "Probability",
+      "difficultyGrade": 3,
+      "figureSpecId": null,
+      "totalMarks": 5,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $A$ 及 $B$ 為兩事件。已知 $P(A)=\\frac38$、$P(B\\mid A\\prime)=\\frac32P(B\\mid A)$ 及 $P(A\\mid B\\prime)=\\frac9{20}$。\n求 $P(B)$。",
+          "questionTextEn": "Let $A$ and $B$ be two events. It is given that $P(A)=\\frac38$, $P(B\\mid A\\prime)=\\frac32P(B\\mid A)$ and $P(A\\mid B\\prime)=\\frac9{20}$.\nFind $P(B)$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "求 $P(A\\mid B)$。",
+          "questionTextEn": "Find $P(A\\mid B)$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "求 $P(A\\cup B)$。",
+          "questionTextEn": "Find $P(A\\cup B)$.",
+          "totalMarks": 1
+        }
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "section": "A",
+      "categoryZh": "置信區間",
+      "categoryEn": "Confidence intervals",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "某研究員欲估計一大批手工紙張中帶有水印的紙張的比例 $p$。從該批紙張中隨機選取一個 $250$ 張紙張的樣本。根據該樣本構作 $p$ 的 $\\beta\\%$ 近似置信區間 $(L,U)$。設 $\\hat p$ 為帶有水印的紙張的樣本比例。已知 $L$ 準確至三位小數為 $0.290$，而 $\\left|(U-L)-\\frac12(1-2\\hat p)\\right|\\le0.006$。\n求 $\\hat p$。",
+          "questionTextEn": "A researcher wishes to estimate the proportion $p$ of sheets bearing a watermark in a large batch of handmade paper. A random sample of $250$ sheets is taken from the batch. A $\\beta\\%$ approximate confidence interval $(L,U)$ for $p$ is constructed from the sample. Let $\\hat p$ be the sample proportion of sheets bearing a watermark. It is given that $L$ is $0.290$ correct to 3 decimal places and $\\left|(U-L)-\\frac12(1-2\\hat p)\\right|\\le0.006$.\nFind $\\hat p$.",
+          "totalMarks": 1
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "估計 $\\beta$ 的可能值的下界及上界。答案均準確至最接近的 $0.1$。",
+          "questionTextEn": "Estimate the lower and upper bounds of the possible values of $\\beta$. Give both answers to the nearest $0.1$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "研究員另從該批紙張中隨機選取 $n$ 張紙張，其中 $n$ 為 $7$ 的正整數倍。假設所選取的各張紙張是否帶有水印的情況互相獨立。利用 (a)(i) 的結果作為 $p$ 的估計值，求 $n$ 的最小值，使所選取的紙張中至少有兩張帶有水印且至少有三張沒有水印的概率大於 $0.995$。證明所有較小而符合倍數條件的 $n$ 均不滿足概率條件。",
+          "questionTextEn": "The researcher takes another random sample of $n$ sheets from the batch, where $n$ is a positive integer multiple of $7$. Assume that whether each selected sheet bears a watermark is independent of the others. Using the result of (a)(i) as an estimate of $p$, find the least $n$ such that the probability of at least two sheets bearing a watermark and at least three sheets not bearing a watermark is greater than $0.995$. Prove that all smaller values of $n$ satisfying the multiple condition fail the probability condition.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "section": "A",
+      "categoryZh": "正態分佈",
+      "categoryEn": "Normal distribution",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "在一項虛構的陶瓷上釉工序中，每塊試片的釉層厚度與指定厚度之差（以微米為單位）記為 $T$。$T$依循一平均值為 $1.7$ 及標準差為 $0.8$ 的正態分佈。若 $T$ 與 $2.1$ 的差的絕對值大於 $1.2$，則稱該讀數為超標讀數。假設各塊試片的讀數互相獨立。\n求某次讀數為超標讀數的概率。",
+          "questionTextEn": "In a hypothetical ceramic glazing process, the difference $T$ (in micrometres) between the glaze thickness on each test tile and a specified thickness follows a normal distribution with mean $1.7$ and standard deviation $0.8$. A reading is called out of tolerance if the absolute difference between $T$ and $2.1$ is greater than $1.2$. Assume that readings for different test tiles are independent.\nFind the probability that a reading is out of tolerance.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "求 $P(X\\le3)$。",
+          "questionTextEn": "Find $P(X\\le3)$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "求 $E(X)$。",
+          "questionTextEn": "Find $E(X)$.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "section": "A",
+      "categoryZh": "離散隨機變量",
+      "categoryEn": "Discrete random variables",
+      "difficultyGrade": 3,
+      "figureSpecId": null,
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $Y$ 為一離散隨機變量，其概率分佈如下表所示，其中 $p>0$ 及 $0<m<4$。\n$\\begin{array}{c|cccc}y&-5&m&2m+3&11\\\\\\hline P(Y=y)&2p&p&\\frac14&\\frac14\\end{array}$\n證明 $\\operatorname{Var}(Y)=\\frac{26m^2+20m+1349}{36}$。",
+          "questionTextEn": "Let $Y$ be a discrete random variable with the probability distribution shown below, where $p>0$ and $0<m<4$.\n$\\begin{array}{c|cccc}y&-5&m&2m+3&11\\\\\\hline P(Y=y)&2p&p&\\frac14&\\frac14\\end{array}$\nProve that $\\operatorname{Var}(Y)=\\frac{26m^2+20m+1349}{36}$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "已知 $\\operatorname{Var}(6Y-5)=31E(6Y)+930$。求 $m$ 的所有可能值。",
+          "questionTextEn": "It is given that $\\operatorname{Var}(6Y-5)=31E(6Y)+930$. Find all possible values of $m$.",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "section": "A",
+      "categoryZh": "不定積分",
+      "categoryEn": "Indefinite integration",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $f$ 為一函數，其定義域為所有實數，且 $f\\prime(x)=\\frac{e^{-x}(9-e^{-x})}{(e^{-x}+3)^3}$。\n求 $f(x)$，答案須含一任意常數。",
+          "questionTextEn": "Let $f$ be a function defined for all real numbers, with $f\\prime(x)=\\frac{e^{-x}(9-e^{-x})}{(e^{-x}+3)^3}$.\nFind $f(x)$, including an arbitrary constant.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "求 $f(x)$。",
+          "questionTextEn": "Find $f(x)$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "求 $\\lim_{x\\to\\infty}f(x)$。",
+          "questionTextEn": "Find $\\lim_{x\\to\\infty}f(x)$.",
+          "totalMarks": 1
+        }
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "section": "A",
+      "categoryZh": "二項式展開",
+      "categoryEn": "Binomial expansion",
+      "difficultyGrade": 4.5,
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $f(x)=\\frac{e^{4x}+2}{2e^{-x}+1}$，其中 $x$ 為實數。\n依 $x$ 的升冪次序展開 $f(x)$ 至含 $x^2$ 的項為止。",
+          "questionTextEn": "Let $f(x)=\\frac{e^{4x}+2}{2e^{-x}+1}$, where $x$ is real.\nExpand $f(x)$ in ascending powers of $x$ up to and including the term in $x^2$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "設 $k$ 為一實常數，而 $a$ 及 $b$ 分別為 $\\frac{f(kx)}{f(x)}$ 的展開式中 $x$ 及 $x^2$ 的係數。求 $k$ 的所有可能值，使 $-2\\le a\\le\\frac12$ 且 $b\\ge-\\frac13$。以真確值表示區間的端點。",
+          "questionTextEn": "Let $k$ be a real constant, and let $a$ and $b$ be the coefficients of $x$ and $x^2$ respectively in the expansion of $\\frac{f(kx)}{f(x)}$. Find all possible values of $k$ such that $-2\\le a\\le\\frac12$ and $b\\ge-\\frac13$. Give the endpoints of the intervals as exact values.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "section": "A",
+      "categoryZh": "導數的應用",
+      "categoryEn": "Applications of differentiation",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "考慮曲線 $C$：$y=(h-x^2)e^{-x/h}$，其中 $x$ 為實數，而 $h$ 為一正常數。已知 $C$ 在 $x=\\frac h2$ 處的切線斜率為 $C$ 在 $x=-h$ 處的切線斜率的 $-\\frac{11}{24e^{3/2}}$ 倍。\n證明 $h=\\frac73$。",
+          "questionTextEn": "Consider the curve $C$: $y=(h-x^2)e^{-x/h}$, where $x$ is real and $h$ is a positive constant. The slope of the tangent to $C$ at $x=\\frac h2$ is $-\\frac{11}{24e^{3/2}}$ times the slope of the tangent to $C$ at $x=-h$.\nProve that $h=\\frac73$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "求 $C$ 的極大點的坐標的真確值。",
+          "questionTextEn": "Find the exact coordinates of the maximum turning point of $C$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "在 $C$ 的兩條水平切線中，求與 $C$ 除切點外還有另一交點的水平切線的方程。解釋你的答案。",
+          "questionTextEn": "Of the two horizontal tangents to $C$, find the equation of the one that meets $C$ at another point besides its point of tangency. Explain your answer.",
+          "totalMarks": 1
+        }
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "section": "A",
+      "categoryZh": "定積分及面積",
+      "categoryEn": "Definite integration and areas",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $x>0$。\n求 $\\int 2x\\left([\\ln(x^2+2)]^2+2\\ln(x^2+2)\\right)\\,dx$。",
+          "questionTextEn": "Let $x>0$.\nFind $\\int 2x\\left([\\ln(x^2+2)]^2+2\\ln(x^2+2)\\right)\\,dx$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "求 $\\int\\frac{2x\\left([\\ln(x^2+2)]^2+2\\ln(x^2+2)+5\\right)}{(x^2+2)[1+\\ln(x^2+2)]^2}\\,dx$。",
+          "questionTextEn": "Find $\\int\\frac{2x\\left([\\ln(x^2+2)]^2+2\\ln(x^2+2)+5\\right)}{(x^2+2)[1+\\ln(x^2+2)]^2}\\,dx$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "考慮曲線 $C$：$y=2x\\{[\\ln(x^2+2)]^2+2\\ln(x^2+2)$\n$+\\frac{1+4/[1+\\ln(x^2+2)]^2}{x^2+2}-8-\\frac{13}{9e^2}\\}$，其中 $\\sqrt{e-2}\\le x\\le\\sqrt{e^3-2}$。求 $C$、$x$ 軸、直線 $x=\\sqrt{e-2}$ 及直線 $x=\\sqrt{e^3-2}$ 所圍成的區域的總面積，以 $e$ 表示答案。",
+          "questionTextEn": "Consider the curve $C$: $y=2x\\{[\\ln(x^2+2)]^2+2\\ln(x^2+2)$\n$+\\frac{1+4/[1+\\ln(x^2+2)]^2}{x^2+2}-8-\\frac{13}{9e^2}\\}$, where $\\sqrt{e-2}\\le x\\le\\sqrt{e^3-2}$. Find the total area of the regions bounded by $C$, the $x$-axis and the lines $x=\\sqrt{e-2}$ and $x=\\sqrt{e^3-2}$, expressing your answer in terms of $e$.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "section": "B",
+      "categoryZh": "正態分佈",
+      "categoryEn": "Normal distribution",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 12,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "在一個假設的黏合劑測試中，試樣凝固所需的時間 $X$（以分鐘為單位）依循一平均值為 $\\mu$ 及標準差為 $8$ 的正態分佈。若 $X<81.4$，試樣屬早凝類；若 $X>97$，試樣屬遲凝類；其餘屬中凝類。已知早凝類及遲凝類試樣合共佔 $33.34\\%$，而遲凝類試樣的百分比較早凝類的高 $6.20$ 個百分點。假設各試樣的凝固時間互相獨立。在本題中，使用題給百分比作概率計算。\n每組由 $5$ 個隨機選取的試樣組成。若一組內中凝類試樣數目分別大於早凝類及遲凝類試樣數目的兩倍，則該組為合格組。\n求 $\\mu$ 的估計值及隨機選取的一個試樣屬中凝類的概率。",
+          "questionTextEn": "In a hypothetical adhesive test, the setting time $X$ (in minutes) of a specimen follows a normal distribution with mean $\\mu$ and standard deviation $8$. A specimen is classified as early-setting if $X<81.4$, late-setting if $X>97$, and intermediate-setting otherwise. The early-setting and late-setting specimens together account for $33.34\\%$ of the specimens, and the percentage of late-setting specimens exceeds that of early-setting specimens by $6.20$ percentage points. Assume that the setting times of the specimens are independent. In this question, use the given percentages in probability calculations.\nEach group consists of $5$ randomly selected specimens. A group passes if the number of intermediate-setting specimens is strictly greater than twice the number of early-setting specimens and also strictly greater than twice the number of late-setting specimens.\nFind an estimate of $\\mu$ and the probability that a randomly selected specimen is intermediate-setting.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "求隨機選取的一組為合格組的概率。",
+          "questionTextEn": "Find the probability that a randomly selected group passes.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "求事件 $D$ 發生且恰有一組合格的概率。",
+          "questionTextEn": "Find the probability that $D$ occurs and exactly one group passes.",
+          "totalMarks": 3
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "已知事件 $D$ 發生，求兩組均合格的概率。",
+          "questionTextEn": "Given that $D$ occurs, find the probability that both groups pass.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(iii)",
+          "questionTextZh": "已知恰有一組合格，求合格組的中凝類試樣數目較不合格組的恰好多 $1$ 的概率。",
+          "questionTextEn": "Given that exactly one group passes, find the probability that the passing group contains exactly one more intermediate-setting specimen than the failing group.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "section": "B",
+      "categoryZh": "泊松分佈",
+      "categoryEn": "Poisson distribution",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 13,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "在一個假設的織布機測試中，每月上半月及下半月因斷線而停機的次數各自依循平均值為 $1.3$ 的泊松分佈。假設各半月的停機次數互相獨立。若某月的上半月及下半月各自的停機次數均不多於 $1$，則稱該月為良好月份。\n求某月為良好月份的概率。",
+          "questionTextEn": "In a hypothetical loom test, the numbers of stoppages due to thread breakage in the first and second halves of each month each follow a Poisson distribution with mean $1.3$. Assume that the numbers of stoppages in all half-month periods are independent. A month is called a good month if there is at most one stoppage in each of its two halves.\nFind the probability that a month is a good month.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "對未來三個月，操作員可選擇以下其中一個獎勵方案。\n方案 I：若恰有兩個良好月份，獲獎金 $600$ 元；若三個月均為良好月份，獲獎金 $1500$ 元；否則沒有獎金。\n方案 II：若三個月的停機總次數不多於 $5$，且三個上半月合共及三個下半月合共均至少有一次停機，獲獎金 $1800$ 元；否則沒有獎金。\n操作員宣稱方案 I 的獎金期望值較高，而且獲得獎金的概率亦較高。你是否同意？解釋你的答案。",
+          "questionTextEn": "For the next three months, the operator may choose one of the following reward schemes.\nScheme I: A reward of $600$ dollars is paid if exactly two months are good, and $1500$ dollars if all three months are good. Otherwise no reward is paid.\nScheme II: A reward of $1800$ dollars is paid if the total number of stoppages over the three months is at most $5$, with at least one stoppage in the three first halves combined and at least one in the three second halves combined. Otherwise no reward is paid.\nThe operator claims that Scheme I has both a higher expected reward and a higher probability of receiving a reward. Do you agree? Explain your answer.",
+          "totalMarks": 6
+        },
+        {
+          "label": "c(i)",
+          "questionTextZh": "以 $e$ 及 $\\lambda$ 表示 $P(X+Y=4,\\ X>0,\\ Y>0)$。",
+          "questionTextEn": "Express $P(X+Y=4,\\ X>0,\\ Y>0)$ in terms of $e$ and $\\lambda$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c(ii)",
+          "questionTextZh": "已知 $X+Y=4$ 時，兩種原因均導致停機的條件概率為 $\\frac{64}{81}$。求 $\\lambda$ 的所有可能值。",
+          "questionTextEn": "Given that $X+Y=4$, the conditional probability that stoppages occur due to both causes is $\\frac{64}{81}$. Find all possible values of $\\lambda$.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 11,
+      "section": "B",
+      "categoryZh": "梯形法則",
+      "categoryEn": "Trapezoidal rule",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 12,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "在一個假設的繩索模型中，一條長 $24$ cm 的繩索上各點的位置以坐標 $x$ 表示，其中 $1\\le x\\le25$，而 $x$ 的單位為 cm。繩索在坐標 $x$ 處的線密度為 $F(x)$ g/cm，其中 $F(x)=\\frac{\\sqrt{x+16}+e^{-\\sqrt{x}/2}}{2\\sqrt{x}}$。繩索的質量為 $D=\\int_1^{25}F(x)\\,dx$ g。\n利用代換 $t=\\sqrt{x}$ 將 $D$ 表示為關於 $t$ 的定積分，再利用梯形法則將 $t$ 的積分區間分成 $4$ 個相等的子區間，求 $D_1$。",
+          "questionTextEn": "In a hypothetical cord model, positions along a cord of length $24$ cm are described by the coordinate $x$, where $1\\le x\\le25$ and $x$ is measured in cm. The linear density of the cord at coordinate $x$ is $F(x)$ g/cm, where $F(x)=\\frac{\\sqrt{x+16}+e^{-\\sqrt{x}/2}}{2\\sqrt{x}}$. The mass of the cord is $D=\\int_1^{25}F(x)\\,dx$ g.\nUse the substitution $t=\\sqrt{x}$ to express $D$ as a definite integral in $t$, then apply the trapezoidal rule with $4$ equal subintervals in $t$ to find $D_1$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "$D_1$ 是 $D$ 的高估還是低估？解釋你的答案。",
+          "questionTextEn": "Is $D_1$ an overestimate or an underestimate of $D$? Explain your answer.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "求 $D_2$ 的真確值。",
+          "questionTextEn": "Find the exact value of $D_2$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "某人宣稱 $D_2$ 較 $D_1$ 接近 $D$。你是否同意？在不計算 $D$ 的真確值或以計算器作數值積分的情況下，解釋你的答案。",
+          "questionTextEn": "A person claims that $D_2$ is closer to $D$ than $D_1$ is. Do you agree? Explain your answer without evaluating $D$ exactly or using numerical integration on a calculator.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 12,
+      "section": "B",
+      "categoryZh": "指數及對數",
+      "categoryEn": "Exponential and logarithmic functions",
+      "difficultyGrade": 4.5,
+      "figureSpecId": null,
+      "totalMarks": 13,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "在一個假設的雙通道模擬器模型中，設 $t$ 為自測試開始所經過的分鐘數，其中 $0\\le t\\le12$。兩個通道的設定值 $A$ 及 $B$ 均為正數，且 $A+B=12$。設 $R(t)=A/B=a b^{t/2}$，其中 $a,b$ 為正常數。\n以 $t$ 為橫坐標，分別以下列兩個式為縱坐標繪成兩條直線：\n$\\ln\\frac{R(t)^2}{R(t+2)}$，其中 $0\\le t\\le10$；\n$\\ln\\frac{R(2t+3)^3}{R(t+2)}$，其中 $0\\le t\\le4$。\n該兩條直線的橫截距之積為 $8$，縱截距之和為 $-\\frac{13}{2}\\ln2$，且第一條直線的斜率為正數。求 $a$ 及 $b$，並解釋為何沒有其他可能值。",
+          "questionTextEn": "In a hypothetical two-channel simulator model, let $t$ be the number of minutes elapsed since the test began, where $0\\le t\\le12$. The settings $A$ and $B$ of the two channels are both positive and satisfy $A+B=12$. Let $R(t)=A/B=a b^{t/2}$, where $a,b$ are positive constants.\nTwo straight lines are obtained by plotting each of the following expressions against $t$:\n$\\ln\\frac{R(t)^2}{R(t+2)}$, where $0\\le t\\le10$;\n$\\ln\\frac{R(2t+3)^3}{R(t+2)}$, where $0\\le t\\le4$.\nThe product of the x-intercepts of the two lines is $8$, the sum of their y-intercepts is $-\\frac{13}{2}\\ln2$, and the slope of the first line is positive. Find $a$ and $b$, and explain why there are no other possible values.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "設 $N(t)$ 為時刻 $t$ 的反應指數。以 $t$ 表示 $N(t)$。對於固定的 $t$（$0\\le t\\le12$），求測試期間反應指數等於 $N(t)$ 的所有相異時刻之和。",
+          "questionTextEn": "Let $N(t)$ be the response index at time $t$. Express $N(t)$ in terms of $t$. For a fixed $t$ ($0\\le t\\le12$), find the sum of all distinct times during the test at which the response index equals $N(t)$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "在測試期間，是否可能在相隔 $6$ 分鐘的兩個時刻均有 $N\\ge21.6$？解釋你的答案。",
+          "questionTextEn": "Is it possible for $N\\ge21.6$ at two times exactly $6$ minutes apart during the test? Explain your answer.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "設 $u=2^{t/2-3}$。以 $u$ 及 $\\ln2$ 表示 $\\frac{dN}{dt}$ 及 $\\frac{d^2N}{dt^2}$。",
+          "questionTextEn": "Let $u=2^{t/2-3}$. Express $\\frac{dN}{dt}$ and $\\frac{d^2N}{dt^2}$ in terms of $u$ and $\\ln2$.",
+          "totalMarks": 4
+        },
+        {
+          "label": "b(iv)",
+          "questionTextZh": "描述在測試期間 $\\frac{dN}{dt}$ 的增減情況，並指出它在哪個時刻由正數變為負數。以真確值表示有關時刻。",
+          "questionTextEn": "Describe the intervals over which $\\frac{dN}{dt}$ increases or decreases during the test, and state the time at which it changes from positive to negative. Give the relevant times as exact values.",
+          "totalMarks": 2
+        }
+      ]
+    }
+  ]
+}

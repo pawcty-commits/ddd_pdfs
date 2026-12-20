@@ -1,0 +1,374 @@
+{
+  "paperTitleZh": "數學延伸部分 單元二（代數與微積分）全新模擬卷",
+  "paperTitle": "Mathematics Extended Part Module 2 (Algebra and Calculus) Mock",
+  "durationMinutes": 150,
+  "totalMarks": 100,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "A",
+      "categoryZh": "二項式定理",
+      "categoryEn": "Binomial theorem",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 5,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $m$ 及 $n$ 為正整數。\n展開 $(3t^2-5t^5)^4$。",
+          "questionTextEn": "Let $m$ and $n$ be positive integers.\nExpand $(3t^2-5t^5)^4$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "設 $P(x)=x^{7m}(3x^{2n}-5x^{5n})^4$。已知 $P(x)$ 的次數為 $10049$，且其偶數次項的係數之和為 $-2040$。利用 (a) 的結果，以一個整數參數表所有可能的有序數對 $(m,n)$，並列出該參數的取值範圍。",
+          "questionTextEn": "Let $P(x)=x^{7m}(3x^{2n}-5x^{5n})^4$. It is given that $P(x)$ has degree $10049$ and the sum of the coefficients of its even-degree terms is $-2040$. Using (a), express all possible ordered pairs $(m,n)$ in terms of an integer parameter and state the range of values of the parameter.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "section": "A",
+      "categoryZh": "從基本原理求導",
+      "categoryEn": "Differentiation from first principles",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 5,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $f(x)=\\sqrt{1+\\sin x}$，其中 $\\frac{3\\pi}{2}<x<\\frac{7\\pi}{2}$。\n若 $x$ 及 $x+h$ 均在 $f$ 的定義域內，證明 $f(x+h)-f(x)=2\\sin\\frac{h}{4}\\left(\\sin(\\frac{x}{2}+\\frac{h}{4})-\\cos(\\frac{x}{2}+\\frac{h}{4})\\right)$。",
+          "questionTextEn": "Let $f(x)=\\sqrt{1+\\sin x}$, where $\\frac{3\\pi}{2}<x<\\frac{7\\pi}{2}$.\nIf $x$ and $x+h$ both lie in the domain of $f$, prove that $f(x+h)-f(x)=2\\sin\\frac{h}{4}\\left(\\sin(\\frac{x}{2}+\\frac{h}{4})-\\cos(\\frac{x}{2}+\\frac{h}{4})\\right)$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "利用 (a) 的結果，從基本原理求 $f^{\\prime}(x)$。",
+          "questionTextEn": "Using (a), find $f^{\\prime}(x)$ from first principles.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "section": "A",
+      "categoryZh": "相關變率",
+      "categoryEn": "Related rates",
+      "difficultyGrade": 4,
+      "figureSpecId": "X2-6-Q3",
+      "totalMarks": 5,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "如圖所示，一長方形的長及闊分別為 $x$ cm 及 $y$ cm，其中 $x>y>0$。其對角線的長為 $d$ cm，而對角線與長邊的夾角為 $\\theta$ 弧度。設 $t$ 為以秒計的時間。長方形的周界及對角線的長分別以每秒 $2$ cm 的恆速率增加。\n以 $x$、$y$ 及 $d$ 表 $\\frac{dx}{dt}$。",
+          "questionTextEn": "As shown in the figure, a rectangle has length $x$ cm and width $y$ cm, where $x>y>0$. Its diagonal has length $d$ cm and makes an angle of $\\theta$ radians with a longer side. Let $t$ be the time in seconds. The perimeter and the diagonal length of the rectangle each increase at a constant rate of $2$ cm/s.\nExpress $\\frac{dx}{dt}$ in terms of $x$, $y$ and $d$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "當長方形的面積為 $120$ cm$^2$ 及 $d=17$ 時，利用 (a) 的結果，求 $\\theta$ 的變率。",
+          "questionTextEn": "When the area of the rectangle is $120$ cm$^2$ and $d=17$, use (a) to find the rate of change of $\\theta$.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "section": "A",
+      "categoryZh": "導數應用（漸近線及法線）",
+      "categoryEn": "Applications of differentiation (asymptotes and normals)",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $f(x)=a+\\frac{b}{(x+2)^2}$，其中 $a$ 及 $b$ 為常數，$b\\ne0$ 及 $x\\ne-2$。將 $y=f(x)$ 的圖像記為 $G$。已知 $G$ 的水平漸近線為 $y=3$，$f(0)<3$，而 $G$ 在 $x=0$ 處的法線通過 $(-\\frac94,3)$。\n求 $a$ 及 $b$。",
+          "questionTextEn": "Let $f(x)=a+\\frac{b}{(x+2)^2}$, where $a$ and $b$ are constants, $b\\ne0$ and $x\\ne-2$. Denote the graph of $y=f(x)$ by $G$. It is given that the horizontal asymptote of $G$ is $y=3$, $f(0)<3$ and the normal to $G$ at $x=0$ passes through $(-\\frac94,3)$.\nFind $a$ and $b$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "設 $u>0$。$P$ 為 $G$ 上的點，其 $x$ 坐標為 $u-2$。$G$ 在 $P$ 處的法線與水平漸近線相交於 $H$。求 $H$ 的 $x$ 坐標，以 $u$ 表示。",
+          "questionTextEn": "Let $u>0$. Let $P$ be the point on $G$ with $x$-coordinate $u-2$. The normal to $G$ at $P$ meets the horizontal asymptote at $H$. Find the $x$-coordinate of $H$ in terms of $u$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "某人宣稱：$H$ 與 $P$ 位於垂直漸近線的兩側，且 $H$ 較 $P$ 接近該漸近線，當且僅當 $\\sqrt[6]{36}<u<\\sqrt[6]{72}$。該宣稱是否正確？解釋你的答案。",
+          "questionTextEn": "Someone claims that $H$ and $P$ lie on opposite sides of the vertical asymptote and $H$ is closer to that asymptote than $P$ if and only if $\\sqrt[6]{36}<u<\\sqrt[6]{72}$. Is the claim correct? Explain your answer.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "section": "A",
+      "categoryZh": "數學歸納法",
+      "categoryEn": "Mathematical induction",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $r$ 為一大於 $1$ 的常數。\n利用數學歸納法，證明對所有正整數 $n$，$\\prod_{k=0}^{n-1}(1+r^{2^k})=\\frac{r^{2^n}-1}{r-1}$。",
+          "questionTextEn": "Let $r$ be a constant greater than $1$.\nProve by mathematical induction that $\\prod_{k=0}^{n-1}(1+r^{2^k})=\\frac{r^{2^n}-1}{r-1}$ for all positive integers $n$.",
+          "totalMarks": 4
+        },
+        {
+          "label": "b",
+          "questionTextZh": "利用 (a) 的結果，計算所有形如 $1+3^{2^k}$ 的因子（$k$ 為非負整數），而該因子嚴格介乎 $3^{16}+1$ 與 $3^{4096}$ 之間的連乘積。答案須以 $\\frac{3^p-1}{3^q-1}$ 的形式表示，其中 $p$ 及 $q$ 為正整數。",
+          "questionTextEn": "Using (a), evaluate the product of all factors of the form $1+3^{2^k}$, where $k$ is a non-negative integer and the factor lies strictly between $3^{16}+1$ and $3^{4096}$. Express the answer in the form $\\frac{3^p-1}{3^q-1}$, where $p$ and $q$ are positive integers.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "section": "A",
+      "categoryZh": "三角恆等式及方程",
+      "categoryEn": "Trigonometric identities and equations",
+      "difficultyGrade": 3.5,
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "對所有使 $1-\\cos4x\\ne0$ 的實數 $x$，定義 $F(x)=\\frac{\\cos^2x-\\cos^23x}{1-\\cos4x}$。\n證明 $\\cos^2x-\\cos^23x=\\sin2x\\sin4x$。",
+          "questionTextEn": "For all real numbers $x$ such that $1-\\cos4x\\ne0$, define $F(x)=\\frac{\\cos^2x-\\cos^23x}{1-\\cos4x}$.\nProve that $\\cos^2x-\\cos^23x=\\sin2x\\sin4x$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "利用 (a) 的結果，以 $\\cos2x$ 表 $F(x)$。",
+          "questionTextEn": "Using (a), express $F(x)$ in terms of $\\cos2x$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "設 $0<p<\\frac{\\pi}{2}$ 及 $\\frac{\\pi}{2}<q<\\pi$。若 $F(p)^2=F(q)^2$ 且 $\\sin4p\\sin4q<0$，證明 $p+q=\\pi$。",
+          "questionTextEn": "Let $0<p<\\frac{\\pi}{2}$ and $\\frac{\\pi}{2}<q<\\pi$. If $F(p)^2=F(q)^2$ and $\\sin4p\\sin4q<0$, prove that $p+q=\\pi$.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "section": "A",
+      "categoryZh": "不定積分及旋轉體體積",
+      "categoryEn": "Indefinite integration and volume of revolution",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "考慮曲線 $C_1:y=\\frac{x}{x^2+4}$ 及 $C_2:y=\\frac{2}{x+6}$，其中 $1\\le x\\le8$。\n求 $\\int\\frac{x^2}{(x^2+4)^2}\\,dx$。",
+          "questionTextEn": "Consider the curves $C_1:y=\\frac{x}{x^2+4}$ and $C_2:y=\\frac{2}{x+6}$, where $1\\le x\\le8$.\nExpress $\\int\\frac{x^2}{(x^2+4)^2}\\,dx$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "求兩曲線交點的 $x$ 坐標。",
+          "questionTextEn": "Find the $x$-coordinates of their points of intersection.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "設 $R$ 為在 $C_1$ 及 $C_2$ 兩者之下、$x$ 軸之上，且介乎直線 $x=1$ 與 $x=8$ 之間的區域。利用 (a) 的結果，求 $R$ 繞 $x$ 軸旋轉所得旋轉體的體積。",
+          "questionTextEn": "Let $R$ be the region below both $C_1$ and $C_2$, above the $x$-axis and between the lines $x=1$ and $x=8$. Using (a), evaluate the volume of the solid of revolution generated by revolving $R$ about the $x$-axis.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "section": "A",
+      "categoryZh": "矩陣",
+      "categoryEn": "Matrices",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "設 $M=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}$，其中 $a$、$b$、$c$ 及 $d$ 為實數，$b>3$。已知 $M^2=P$，其中 $P=\\begin{pmatrix}9&16\\\\8&17\\end{pmatrix}$。\n以 $b$ 表 $c$ 及 $d-a$。",
+          "questionTextEn": "Let $M=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}$, where $a$, $b$, $c$ and $d$ are real numbers and $b>3$. It is given that $M^2=P$, where $P=\\begin{pmatrix}9&16\\\\8&17\\end{pmatrix}$.\nExpress $c$ and $d-a$ in terms of $b$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "利用 (a)(i) 的結果，以 $b$ 表 $a$ 及 $d$。",
+          "questionTextEn": "Using (a)(i), evaluate $a$ and $d$ in terms of $b$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(iii)",
+          "questionTextZh": "利用 (a)(ii) 的結果，求矩陣 $M$ 的值。",
+          "questionTextEn": "Using (a)(ii), evaluate $M$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "設 $N$ 為一 $2\\times2$ 非奇異矩陣，使 $(M^2N)^{-1}+2(M^3N)^{-1}=M^{-1}$。求矩陣 $N$ 的值。",
+          "questionTextEn": "Let $N$ be a non-singular $2\\times2$ matrix such that $(M^2N)^{-1}+2(M^3N)^{-1}=M^{-1}$. Express $N$.",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "section": "B",
+      "categoryZh": "曲線描繪及面積",
+      "categoryEn": "Curve sketching and area",
+      "difficultyGrade": 4,
+      "figureSpecId": "X2-6-Q9",
+      "totalMarks": 13,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $f(x)=ax^4+bx^2+9$，其中 $a$ 及 $b$ 為實常數。將 $y=f(x)$ 的圖像記為 $G$。已知 $G$ 在 $y$ 軸上的駐點以外，有兩個相異駐點，其 $y$ 坐標均為 $-16$，且兩點的距離為 $2\\sqrt5$。\n求 $a$ 及 $b$。",
+          "questionTextEn": "Let $f(x)=ax^4+bx^2+9$, where $a$ and $b$ are real constants. Denote the graph of $y=f(x)$ by $G$. It is given that $G$ has two distinct stationary points other than the one on the $y$-axis, both with $y$-coordinate $-16$, and the distance between them is $2\\sqrt5$.\nFind $a$ and $b$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "某人宣稱，若水平線 $y=k$ 與 $G$ 有四個相異交點，則 $G$ 在該四點的切線斜率的平方和為 $320(k+16)$。該宣稱是否正確？解釋你的答案。",
+          "questionTextEn": "Someone claims that if the horizontal line $y=k$ meets $G$ at four distinct points, then the sum of the squares of the slopes of the tangents to $G$ at these four points is $320(k+16)$. Is the claim correct? Explain your answer.",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "設水平線 $y=h$ 與 $G$ 有四個相異交點，而兩個正的 $x$ 坐標中，較大者是較小者的兩倍。求 $h$。",
+          "questionTextEn": "Let the horizontal line $y=h$ meet $G$ at four distinct points, with the larger of the two positive $x$-coordinates twice the smaller. Find $h$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "d",
+          "questionTextZh": "設 $T$ 為 $G$ 上 $x$ 坐標為正的拐點。求 $G$ 上除 $T$ 外切線平行於 $G$ 在 $T$ 處的切線的所有點的 $x$ 坐標。",
+          "questionTextEn": "Let $T$ be the point of inflexion of $G$ with positive $x$-coordinate. Find the $x$-coordinates of all points on $G$, other than $T$, at which the tangent is parallel to the tangent to $G$ at $T$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "e",
+          "questionTextZh": "利用 (a) 及 (c) 的結果，求同時滿足 $x\\geq0$、$f(x)\\leq y\\leq0$ 及 $y\\geq h$ 的區域的面積。",
+          "questionTextEn": "Using (a) and (c), evaluate the area of the region satisfying $x\\geq0$, $f(x)\\leq y\\leq0$ and $y\\geq h$ simultaneously.",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "section": "B",
+      "categoryZh": "定積分的性質",
+      "categoryEn": "Properties of definite integrals",
+      "difficultyGrade": 4.5,
+      "figureSpecId": null,
+      "totalMarks": 12,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $f$ 為在 $[0,3]$ 上連續的函數。對 $0\\leq x\\leq3$，定義 $T(x)=\\sqrt{9-x^2}$ 及 $g(x)=f(x)+2f(T(x))$。已知 $g(x)=\\ln\\dfrac{(1+x^2)^4}{(10-x^2)^3}$。設 $I=\\int_0^3 xf(x)\\,dx$ 及 $J=\\int_0^3 x^3f(x)\\,dx$。\n證明 $\\int_0^3 xf(T(x))\\,dx=I$ 及 $\\int_0^3 x^3f(T(x))\\,dx=9I-J$。",
+          "questionTextEn": "Let $f$ be a continuous function on $[0,3]$. For $0\\leq x\\leq3$, define $T(x)=\\sqrt{9-x^2}$ and $g(x)=f(x)+2f(T(x))$. It is given that $g(x)=\\ln\\dfrac{(1+x^2)^4}{(10-x^2)^3}$. Let $I=\\int_0^3 xf(x)\\,dx$ and $J=\\int_0^3 x^3f(x)\\,dx$.\nProve that $\\int_0^3 xf(T(x))\\,dx=I$ and $\\int_0^3 x^3f(T(x))\\,dx=9I-J$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "利用 (a) 的結果，證明 $3I=\\int_0^3 xg(x)\\,dx$ 及 $J=\\int_0^3 (6x-x^3)g(x)\\,dx$。",
+          "questionTextEn": "Using (a), prove that $3I=\\int_0^3 xg(x)\\,dx$ and $J=\\int_0^3 (6x-x^3)g(x)\\,dx$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "利用 (b) 的結果，計算 $I$。",
+          "questionTextEn": "Using (b), evaluate $I$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "d",
+          "questionTextZh": "利用 (b) 及 (c) 的結果，計算 $J$。",
+          "questionTextEn": "Using (b) and (c), evaluate $J$.",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 11,
+      "section": "B",
+      "categoryZh": "線性方程組",
+      "categoryEn": "Systems of linear equations",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 12,
+      "parts": [
+        {
+          "label": "a(i1)",
+          "questionTextZh": "考慮實變數 $x,y,z$ 的線性方程組 $(E)$：$\\begin{cases}x-3y+2z=5\\\\2x+(p-6)y+5z=b+10\\\\3x-3y+(p+7)z=2b+22\\end{cases}$，其中 $p$ 及 $b$ 為實常數。\n假設 $(E)$ 有唯一解。證明 $p\\ne2$ 及 $p\\ne-3$。",
+          "questionTextEn": "Consider the system of linear equations $(E)$ in real variables $x,y,z$: $\\begin{cases}x-3y+2z=5\\\\2x+(p-6)y+5z=b+10\\\\3x-3y+(p+7)z=2b+22\\end{cases}$, where $p$ and $b$ are real constants.\nSuppose that $(E)$ has a unique solution. Prove that $p\\ne2$ and $p\\ne-3$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(i2)",
+          "questionTextZh": "利用 (a)(i)(1) 的結果，以 $p$ 及 $b$ 表 $(E)$ 的解。",
+          "questionTextEn": "Using (a)(i)(1), solve $(E)$ in terms of $p$ and $b$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(ii1)",
+          "questionTextZh": "假設 $p=2$ 且 $(E)$ 有解。求 $b$。",
+          "questionTextEn": "Suppose that $p=2$ and $(E)$ has a solution. Find $b$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii2)",
+          "questionTextZh": "利用 (a)(ii)(1) 的結果，解 $(E)$。",
+          "questionTextEn": "Using (a)(ii)(1), solve $(E)$.",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "假設 $b=7$，$p$ 為整數且 $(E)$ 有唯一解 $(x,y,z)$。某人宣稱，若 $z$ 為整數，則 $x$ 為偶整數，且 $x$ 及 $z$ 的唯一正公因數為 $1$。該宣稱是否正確？解釋你的答案。",
+          "questionTextEn": "Suppose that $b=7$, $p$ is an integer and $(E)$ has a unique solution $(x,y,z)$. Someone claims that if $z$ is an integer, then $x$ is an even integer and the only common positive divisor of $x$ and $z$ is $1$. Is the claim correct? Explain your answer.",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 12,
+      "section": "B",
+      "categoryZh": "向量",
+      "categoryEn": "Vectors",
+      "difficultyGrade": 4.5,
+      "figureSpecId": null,
+      "totalMarks": 13,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "設 $O$ 為原點，$\\mathbf u=2\\mathbf i+\\mathbf j+2\\mathbf k$，$\\mathbf v=2\\mathbf i-2\\mathbf j-\\mathbf k$，設 $\\mathbf w$ 同時與 $\\mathbf u$ 及 $\\mathbf v$ 正交，且 $|\\mathbf w|=|\\mathbf u|$ 及 $\\mathbf w\\cdot\\mathbf i>0$。點 $U$ 的位置向量為 $\\mathbf u$。\n求 $\\mathbf w$。",
+          "questionTextEn": "Let $O$ be the origin, $\\mathbf u=2\\mathbf i+\\mathbf j+2\\mathbf k$, $\\mathbf v=2\\mathbf i-2\\mathbf j-\\mathbf k$, and let $\\mathbf w$ be orthogonal to both $\\mathbf u$ and $\\mathbf v$, with $|\\mathbf w|=|\\mathbf u|$ and $\\mathbf w\\cdot\\mathbf i>0$. The position vector of $U$ is $\\mathbf u$.\nFind $\\mathbf w$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "利用 (a) 的結果，以 $t$ 及 $s$ 表 $|\\overrightarrow{OP}|^2$、$|\\overrightarrow{OQ}|^2$ 及 $\\overrightarrow{OP}\\cdot\\overrightarrow{OQ}$。",
+          "questionTextEn": "Using (a), find $|\\overrightarrow{OP}|^2$, $|\\overrightarrow{OQ}|^2$ and $\\overrightarrow{OP}\\cdot\\overrightarrow{OQ}$ in terms of $t$ and $s$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "設 $A$ 為 $\\triangle OPQ$ 的面積。以 $t$ 及 $s$ 表 $A^2$。",
+          "questionTextEn": "Let $A$ be the area of $\\triangle OPQ$. Find $A^2$ in terms of $t$ and $s$.",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "利用 (b)(i) 及 (b)(ii) 的結果，證明恰有一對 $(P,Q)$ 使 $A=27\\sqrt3$、$\\angle POQ=120^\\circ$，且 $|\\overrightarrow{OP}-\\overrightarrow{OU}|<|\\overrightarrow{OP}+\\overrightarrow{OU}|$。",
+          "questionTextEn": "Using (b)(i) and (b)(ii), prove that there is exactly one ordered pair $(P,Q)$ such that $A=27\\sqrt3$, $\\angle POQ=120^\\circ$, and $|\\overrightarrow{OP}-\\overrightarrow{OU}|<|\\overrightarrow{OP}+\\overrightarrow{OU}|$.",
+          "totalMarks": 4
+        }
+      ]
+    }
+  ]
+}

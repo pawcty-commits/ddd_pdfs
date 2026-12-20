@@ -1,0 +1,646 @@
+[
+ {
+  "questionNumber": 1,
+  "section": "A",
+  "category": "資訊處理\nInformation processing",
+  "questionText": "一個印章清冊的 A2:A5 依次顯示 0042、0018、0060、0036。兩格儲存數值並以四位數字顯示，其餘兩格儲存文字。SUM(A2:A5)=78。升序排列時數值先於文字，首格顯示 0018。原先哪兩格儲存文字？\nA seal register displays 0042, 0018, 0060, 0036 in A2:A5 respectively. Two cells store numbers displayed as four digits; the other two store text. SUM(A2:A5)=78. An ascending sort places numbers before text and the first cell displays 0018. Which original two cells store text?",
+  "imageUrl": "q1.png",
+  "options": {
+   "A": "A2, A3",
+   "B": "A2, A5",
+   "C": "A3, A4",
+   "D": "A4, A5"
+  },
+  "correctAnswer": "B",
+  "mcType": "calc",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 2,
+  "section": "A",
+  "category": "資訊處理\nInformation processing",
+  "questionText": "一個量度儀的封包最多 188 位元。每個封包有 14 位元表頭、每個字符佔 7 位元、每個整數佔 13 位元。字符與整數分開排列，每組末端須補至 8 位元的倍數（表頭不用補位）。哪個組合（字符數目、整數數目）超出上限，但刪去一個字符仍超出上限，而刪去一個整數則符合上限？\nA measuring device packet has a limit of 188 bits. Each packet has a 14-bit header; a character occupies 7 bits and an integer 13 bits. Characters and integers form separate groups, each padded to a multiple of 8 bits (the header is not padded). Which combination (number of characters, number of integers) exceeds the limit, still exceeds it after removing one character, but fits after removing one integer?",
+  "imageUrl": "q2.png",
+  "options": {
+   "A": "9, 8",
+   "B": "11, 7",
+   "C": "13, 6",
+   "D": "12, 7"
+  },
+  "correctAnswer": "D",
+  "mcType": "calc",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 3,
+  "section": "A",
+  "category": "資訊處理\nInformation processing",
+  "questionText": "數據庫表 DYELOT 有唯一代號 Tag 及可為 NULL 的整數欄 Strength。表列完整樣本；下列三個查詢的結果（包括重複次數，不計次序）相同。其後可獨立對樣本作以下改動。\n\nSELECT Tag FROM DYELOT;\nSELECT Tag FROM DYELOT WHERE Strength > 26;\nSELECT Tag FROM DYELOT WHERE Strength < 64;\n\n哪些陳述正確？\n(1) 將 R 的 Strength 改為 64，再刪除 R，三個結果仍相同。\n(2) 將 R 的 Strength 改為 NULL 並刪除 S，三個結果仍相同。\n(3) 將 R 和 S 的 Strength 分別改為 26 和 64，第二及第三個查詢的結果相同。\n\n表 1：DYELOT（DYELOT（完整樣本））\nTag | Strength\nR | 27\nS | 63\nU | 45\nDYELOT has a unique Tag and a nullable integer field Strength. The complete sample is shown. The three queries have identical results (including multiplicities, ignoring order). Apply each change independently to the sample.\n\nSELECT Tag FROM DYELOT;\nSELECT Tag FROM DYELOT WHERE Strength > 26;\nSELECT Tag FROM DYELOT WHERE Strength < 64;\n\nWhich statements are correct?\n(1) Set R’s Strength to 64, then delete R; the three results still agree.\n(2) Set R’s Strength to NULL and delete S; the three results still agree.\n(3) Set R and S’s Strength to 26 and 64 respectively; the second and third query results agree.\n\nTable 1: DYELOT (DYELOT (complete sample))\nTag | Strength\nR | 27\nS | 63\nU | 45",
+  "imageUrl": "q3.png",
+  "options": {
+   "A": "只有(1)\n(1) only",
+   "B": "只有(1)及(3)\n(1) and (3) only",
+   "C": "只有(1)及(2)\n(1) and (2) only",
+   "D": "只有(2)及(3)\n(2) and (3) only"
+  },
+  "correctAnswer": "A",
+  "mcType": "statements",
+  "topicCode": "IP",
+  "codeLang": "sql"
+ },
+ {
+  "questionNumber": 4,
+  "section": "A",
+  "category": "計算思維與程式編寫\nComputational thinking and programming",
+  "questionText": "陣列 a 初值為 [5, 9, 2]，索引由 0 開始。子程式 f 的 L 按參照傳遞，k 按值傳遞；若 L 按值傳遞則使用獨立副本。先執行 x←f(a,1)，再執行 y←f(a,x)。\n\nf(L,k):\n  L[k] ← L[(k+2) MOD 3]\n  傳回 (k+1) MOD 3\n\n哪些陳述正確？\n(1) x=2。\n(2) 若兩次呼叫均改為 L 按值傳遞，y 的值不變。\n(3) a 的最終內容為 [5, 5, 9]。\nArray a starts as [5, 9, 2], indexed from 0. In subprogram f, L is passed by reference and k by value; passing L by value uses an independent copy.\n\nf(L,k):\n  L[k] ← L[(k+2) MOD 3]\n  RETURN (k+1) MOD 3\n\nExecute x←f(a,1), then y←f(a,x).\nWhich statements are correct?\n(1) x=2.\n(2) If L is passed by value in both calls, y is unchanged.\n(3) The final contents of a are [5, 5, 9].",
+  "imageUrl": "q4.png",
+  "options": {
+   "A": "只有(1)\n(1) only",
+   "B": "只有(1)及(3)\n(1) and (3) only",
+   "C": "只有(1)及(2)\n(1) and (2) only",
+   "D": "只有(2)及(3)\n(2) and (3) only"
+  },
+  "correctAnswer": "C",
+  "mcType": "statements",
+  "topicCode": "CT",
+  "codeLang": "pseudo"
+ },
+ {
+  "questionNumber": 5,
+  "section": "A",
+  "category": "資訊處理\nInformation processing",
+  "questionText": "一個五位數字的陶管批號 d1d2d3d4d5 有效的條件是 (2d1+4d2+6d3+8d4+d5) 可被 12 整除。有效批號在把第 3 位數字加 2 後須仍有效（不得進位），且獨立把第 2 位數字加 3 後須仍有效（不得進位）。哪個批號符合全部條件？\nA five-digit pipe batch code d1d2d3d4d5 is valid when (2d1+4d2+6d3+8d4+d5) is divisible by 12. A valid code must remain valid after increasing digit 3 by 2 (no carry permitted), and must also remain valid after independently increasing digit 2 by 3 (no carry permitted). Which code meets the requirements?",
+  "imageUrl": "q5.png",
+  "options": {
+   "A": "23762",
+   "B": "26840",
+   "C": "27804",
+   "D": "29702"
+  },
+  "correctAnswer": "A",
+  "mcType": "calc",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 6,
+  "section": "A",
+  "category": "互聯網及其應用\nInternet and its applications",
+  "questionText": "石雕工場有壓縮檔甲及乙。甲的目錄可公開預覽，內容須密碼；甲含 north/list.txt（R）及 south/list.txt（S）。乙不設密碼，含 north/list.txt（T）及 south/new.txt（U）。空資料夾先解壓甲（已輸入密碼），再解壓乙。解壓保留路徑，遇同一路徑便覆寫。其後以該資料夾重建乙，不設密碼；原甲不變。哪些陳述正確？\n(1) 重建乙後，未知甲密碼者仍不能取得 S。\n(2) 重建乙含三個檔案，原甲仍含兩個。\n(3) 從原甲的公開目錄可得知 T。\nA stone-carving workshop has archives P and Q. P’s directory is public, but contents require a password; P contains north/list.txt (R) and south/list.txt (S). Q has no password and contains north/list.txt (T) and south/new.txt (U). Extract P (with its password) then Q into an empty folder, preserving paths and overwriting matching paths. Rebuild Q from that folder without a password; leave P unchanged. Which statements are correct?\n(1) After rebuilding Q, a person without P’s password still cannot obtain S.\n(2) Rebuilt Q contains three files; original P still contains two.\n(3) The public directory of original P reveals T.",
+  "imageUrl": "q6.png",
+  "options": {
+   "A": "只有(1)\n(1) only",
+   "B": "只有(1)及(2)\n(1) and (2) only",
+   "C": "只有(2)\n(2) only",
+   "D": "只有(2)及(3)\n(2) and (3) only"
+  },
+  "correctAnswer": "C",
+  "mcType": "statements",
+  "topicCode": "IN"
+ },
+ {
+  "questionNumber": 7,
+  "section": "A",
+  "category": "資訊處理\nInformation processing",
+  "questionText": "四個數值 U、V、W、X 分別為：U 是 6 位元二進制補碼 101101；V 是 5 位元二進制補碼 10110；W 是十六進制 1B 的負值；X 是十進制 −13。將四者各加 6 後，以 5 位元二進制補碼表示。哪項是可表示的結果的升序排列（不可表示者不列出）？\nFour values are U: the 6-bit two’s complement 101101; V: the 5-bit two’s complement 10110; W: the negative of hexadecimal 1B; and X: decimal −13. Add 6 to each and represent each result in 5-bit two’s complement. Which is the ascending order of the representable results (omit unrepresentable results)?",
+  "imageUrl": "q7.png",
+  "options": {
+   "A": "W, U, X",
+   "B": "X, V, U",
+   "C": "U, V, X",
+   "D": "U, X, V"
+  },
+  "correctAnswer": "D",
+  "mcType": "calc",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 8,
+  "section": "A",
+  "category": "資訊處理\nInformation processing",
+  "questionText": "兩個 6 位元二進制補碼算式分別為 011001+k 和 100101+k。k 是 6 位元二進制補碼；第一式使用 k 本身，第二式實際把 k 的位元樣式循環左移一位（最左位移至最右位）後才相加。哪個 k 令恰好第二式出現上溢錯誤？\nTwo 6-bit two’s complement expressions are 011001+k and 100101+k. The first uses k as given; the second actually rotates the bit pattern of k left by one position (the leftmost bit moves to the rightmost) before adding. Which k causes overflow in the second expression but not the first?",
+  "imageUrl": "q8.png",
+  "options": {
+   "A": "000101",
+   "B": "010010",
+   "C": "101011",
+   "D": "110101"
+  },
+  "correctAnswer": "D",
+  "mcType": "calc",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 9,
+  "section": "A",
+  "category": "資訊及通訊科技對社會的影響\nSocial implications of ICT",
+  "questionText": "一項虛構的街市資訊調查訪問 83 名檔戶。56 人在網站查閱批發價，49 人在即時通訊群組查閱批發價；7 人兩途徑均不用。在兩途徑均使用者中，19 人曾發現兩途徑的價格不同。兩途徑均使用且未發現價格不同的人佔使用至少一種途徑者多少？\nA fictional market information survey covers 83 stallholders. 56 check wholesale prices on a website, 49 in a messaging group, and 7 use neither. Among those using both, 19 have noticed different prices on the two channels. What fraction of those using at least one channel use both without noticing differing prices?",
+  "imageUrl": "q9.png",
+  "options": {
+   "A": "10/76",
+   "B": "29/76",
+   "C": "36/83",
+   "D": "19/83"
+  },
+  "correctAnswer": "A",
+  "mcType": "single",
+  "topicCode": "SI"
+ },
+ {
+  "questionNumber": 10,
+  "section": "A",
+  "category": "資訊處理\nInformation processing",
+  "questionText": "工作紙 Raw 的 A1=11、A2=17；工作紙 Calc 的 B1=Raw!A1+Raw!A2、B2=Raw!A2−Raw!A1、B3=B1−B2。工作紙 View 的 C1=Calc!B3、C2=Calc!B2。圖表 P 使用 C1；圖表 Q 使用 C2。所有公式自動重算。現把 Raw 的 A1、A2 各加 4。\n哪些陳述正確？\n(1) P 的數據改變而 Q 的不變。\n(2) C1 增加 4。\n(3) B1 的值改變而 B2 不變。\nOn worksheet Raw, A1=11 and A2=17; on Calc, B1=Raw!A1+Raw!A2, B2=Raw!A2−Raw!A1, B3=B1−B2. On View, C1=Calc!B3, C2=Calc!B2. Chart P uses C1; chart Q uses C2. Formulae recalculate automatically. Increase both Raw A1 and A2 by 4.\nWhich statements are correct?\n(1) P’s data changes but Q’s does not.\n(2) C1 increases by 4.\n(3) B1 changes but B2 does not.",
+  "imageUrl": "q10.png",
+  "options": {
+   "A": "只有(1)及(3)\n(1) and (3) only",
+   "B": "只有(3)\n(3) only",
+   "C": "只有(2)及(3)\n(2) and (3) only",
+   "D": "只有(1)及(2)\n(1) and (2) only"
+  },
+  "correctAnswer": "A",
+  "mcType": "statements",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 11,
+  "section": "A",
+  "category": "資訊處理\nInformation processing",
+  "questionText": "一份 PDF 有兩個連結：「版本 6」指向 https://docs.example/r/6，「版本 8」指向 https://docs.example/r/8。伺服器原把 /r/6 重新導向 /r/8，再導向版本 8 的檔案；現把 /r/8 改向版本 9 的檔案，其他設定不變。職員另存 PDF 副本，並在副本只把第一個連結的顯示文字改為「版本 9」，不改目標。瀏覽器無快取。依次點擊副本的第一及第二個連結，哪組是兩次所取得的版本及副本第二個連結的顯示文字？\nA PDF has two links: “Version 6” targets https://docs.example/r/6 and “Version 8” targets https://docs.example/r/8. The server originally redirects /r/6 to /r/8 and then to the version 8 file; it now redirects /r/8 to the version 9 file, with other settings unchanged. A worker saves a PDF copy and edits only the first link’s displayed text to “Version 9”, not its target. The browser has no cache. After following the first and second links in the copy, which triple gives both retrieved versions and the second link’s displayed text?",
+  "imageUrl": "q11.png",
+  "options": {
+   "A": "6；9；8\n6; 9; 8",
+   "B": "9；9；8\n9; 9; 8",
+   "C": "9；8；8\n9; 8; 8",
+   "D": "9；9；9\n9; 9; 9"
+  },
+  "correctAnswer": "B",
+  "mcType": "single",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 12,
+  "section": "A",
+  "category": "資訊處理\nInformation processing",
+  "questionText": "試算表 A2:B4 的三列依次為 K/31、M/18、T/26。D2= B2，D3=$B$3；D4=VLOOKUP(\"K\",A2:B4,2,FALSE)。先只把 A2:B4 按 B 欄升序排列（D 欄公式不移動或改寫），再縮窄 B 欄至部分數值無法完整顯示，最後把 B3 改為 29。\n哪些陳述正確？\n(1) D3 的最終值為 26。\n(2) D4 的最終值為 29。\n(3) D2 的最終值為 18。\nRows A2:B4 in a spreadsheet are K/31, M/18, T/26. D2=B2, D3=$B$3 and D4=VLOOKUP(\"K\",A2:B4,2,FALSE). Sort A2:B4 only by column B ascending (formulae in D neither move nor change), narrow B so some values cannot be fully displayed, then set B3 to 29.\nWhich statements are correct?\n(1) The final D3 is 26.\n(2) The final D4 is 29.\n(3) The final D2 is 18.",
+  "imageUrl": "q12.png",
+  "options": {
+   "A": "只有(1)及(3)\n(1) and (3) only",
+   "B": "只有(3)\n(3) only",
+   "C": "只有(2)及(3)\n(2) and (3) only",
+   "D": "只有(1)及(2)\n(1) and (2) only"
+  },
+  "correctAnswer": "B",
+  "mcType": "statements",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 13,
+  "section": "A",
+  "category": "資訊處理\nInformation processing",
+  "questionText": "灌溉記錄系統按感應器代號從換算表取乘數，把原始值換算為公升。正確代號 K、M 的乘數應為 3、5。原始記錄 K:7、M:11 在兩部電腦相同。電腦 P 使用舊程式及新換算表，輸出 35、33；Q 使用新程式及舊換算表，輸出 21、55。交換兩機的換算表後，P 輸出 21、55；Q 輸出 35、33。假設單一故障且讀取表時代號不變。哪項修正符合四次結果？\nAn irrigation logger multiplies raw readings by factors looked up by sensor ID. Correct factors for K and M are 3 and 5. Both computers have identical raw records K:7 and M:11. P uses old software with the new conversion table, yielding 35 and 33; Q uses new software with the old table, yielding 21 and 55. After exchanging tables, P yields 21 and 55; Q yields 35 and 33. Assume a single fault and unchanged IDs during lookup. Which correction fits all four results?",
+  "imageUrl": "q13.png",
+  "options": {
+   "A": "修正新程式的代號檢索次序\nCorrect ID lookup order in the new program",
+   "B": "修正原始記錄的感應器代號\nCorrect sensor IDs in the raw input records",
+   "C": "修正新表的乘數配對\nCorrect factor assignments in the new table",
+   "D": "修正舊表的乘數配對\nCorrect factor assignments in the old table"
+  },
+  "correctAnswer": "C",
+  "mcType": "single",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 14,
+  "section": "A",
+  "category": "計算思維與程式編寫\nComputational thinking and programming",
+  "questionText": "兩個驗收算法對整數 n 輸出 TRUE 或 FALSE。P 接受 16 至 42（包括首尾）的偶數；Q 接受大於 16 且不大於 42 的整數。以下每組均為獨立測試數據。\n哪些組別可證明 P、Q 不等價，而且同一組亦包含至少一個兩者輸出均為 TRUE 的個案？\n(1) 17、43\n(2) 41、42\n(3) 16、18\nTwo acceptance algorithms output TRUE or FALSE for integer n. P accepts even numbers from 16 to 42 inclusive; Q accepts integers greater than 16 and at most 42. Each group below is an independent test set.\nWhich groups demonstrate that P and Q are not equivalent and also include at least one case where both return TRUE?\n(1) 17, 43\n(2) 41, 42\n(3) 16, 18",
+  "imageUrl": "q14.png",
+  "options": {
+   "A": "只有(2)及(3)\n(2) and (3) only",
+   "B": "只有(1)及(3)\n(1) and (3) only",
+   "C": "只有(1)及(2)\n(1) and (2) only",
+   "D": "只有(2)\n(2) only"
+  },
+  "correctAnswer": "A",
+  "mcType": "statements",
+  "topicCode": "CT"
+ },
+ {
+  "questionNumber": 15,
+  "section": "A",
+  "category": "電腦系統基礎\nComputer system fundamentals",
+  "questionText": "一個珊瑚養殖記錄站要寄送 13 份檔案，每份原檔 18 MB。格式 P、Q、R、S 的每份檔案大小分別為 9、11、13、7 MB。收件電腦可開啟 P、Q、R；P、R、S 可保留全部養殖數據；寄件系統須另保留一份同格式副本，總儲存上限為 350 MB。傳送時每份須加 2 MB 表頭，總傳送上限 180 MB。哪種格式可行？\nA coral cultivation record station must send 13 files, each originally 18 MB. Formats P, Q, R and S use 9, 11, 13 and 7 MB per file respectively. The receiver can open P, Q and R; P, R and S preserve the complete cultivation data. The sender must retain another copy in the same format, with a total storage limit of 350 MB. Transmission adds a 2 MB header per file, with a total limit of 180 MB. Which format is feasible?",
+  "imageUrl": "q15.png",
+  "options": {
+   "A": "Q",
+   "B": "R",
+   "C": "S",
+   "D": "P"
+  },
+  "correctAnswer": "D",
+  "mcType": "single",
+  "topicCode": "CS"
+ },
+ {
+  "questionNumber": 16,
+  "section": "A",
+  "category": "資訊處理\nInformation processing",
+  "questionText": "一份香草種植筆記包含英文字母、常用中文字及一種大五碼不能表示的符號。此處假定 UTF-8 每種依次佔 1、3、4 位元組；大五碼匯出時依次佔 1、2、1 位元組（不可表示符號以 ? 取代）。原文 28 個字符，UTF-8 大小 67 位元組，大五碼匯出檔 43 位元組。沒有其他數據。\n哪些陳述正確？\n(1) 常用中文字有 15 個。\n(2) 英文字母有 10 個。\n(3) 不可表示的符號有 4 個。\nA herb cultivation note contains English letters, common Chinese characters and a symbol not representable in Big-5. Assume UTF-8 uses 1, 3 and 4 bytes respectively; Big-5 export uses 1, 2 and 1 bytes respectively (each unrepresentable symbol becomes ?). The original contains 28 characters, with 67 bytes in UTF-8 and 43 bytes in the Big-5 export. There is no other data.\nWhich statements are correct?\n(1) There are 15 common Chinese characters.\n(2) There are 10 English letters.\n(3) There are 4 unrepresentable symbols.",
+  "imageUrl": "q16.png",
+  "options": {
+   "A": "只有(1)及(3)\n(1) and (3) only",
+   "B": "只有(1)及(2)\n(1) and (2) only",
+   "C": "只有(2)及(3)\n(2) and (3) only",
+   "D": "只有(3)\n(3) only"
+  },
+  "correctAnswer": "B",
+  "mcType": "statements",
+  "topicCode": "IP"
+ },
+ {
+  "questionNumber": 17,
+  "section": "A",
+  "category": "電腦系統基礎\nComputer system fundamentals",
+  "questionText": "魚苗孵化設備每次收到水流警報便累積一筆記錄。控制規格要求每個警報在 0.9 秒內得到獨立回應，逾時即失敗。方案 P 每 0.6 秒開始處理此前累積的整批記錄，整批需 0.4 秒才同時輸出；方案 Q 每個警報到達便獨立處理，需 0.8 秒。假設處理可並行，沒有額外延遲；警報可在任意時刻到達。哪項判斷正確？\nA fish hatchery device accumulates a record for each flow alarm. The control specification requires a separate response to each alarm within 0.9 s; a late response fails. Plan P starts processing accumulated records every 0.6 s and outputs the whole batch together 0.4 s later. Plan Q processes each alarm independently on arrival, taking 0.8 s. Assume processing can overlap, with no extra delay, and alarms may arrive at any time. Which judgement is correct?",
+  "imageUrl": "q17.png",
+  "options": {
+   "A": "P 的成批處理可保證符合時限；Q 的實時處理不符合規格\nP’s batch processing guarantees the deadline; Q’s real-time processing cannot meet the specification",
+   "B": "P 的實時處理符合時限；Q 的成批處理不符合\nP’s real-time processing meets the deadline; Q’s batch processing does not",
+   "C": "P 的成批處理及 Q 的實時處理均符合時限\nP’s batch processing and Q’s real-time processing both meet the deadline",
+   "D": "P 的成批處理不保證時限；Q 的實時處理符合\nP’s batch processing may miss the deadline; Q’s real-time processing meets it"
+  },
+  "correctAnswer": "D",
+  "mcType": "single",
+  "topicCode": "CS"
+ },
+ {
+  "questionNumber": 18,
+  "section": "A",
+  "category": "電腦系統基礎\nComputer system fundamentals",
+  "questionText": "測試同一套花磚配對程式，輸入及其他設定固定。三次測試各自採用下表的規格，時間為完成同一工作所需秒數。假設沒有量度誤差。\n哪些陳述正確？\n(1) P 至 Q 的差異支持在原 CPU 下增加 RAM 可縮短時間。\n(2) P 至 R 的數據足以求出原 RAM 下增加 CPU 時鐘率的效益。\n(3) Q 至 R 的差異支持在較大 RAM 下增加 CPU 時鐘率可縮短時間。\n\n表 1：T18（測試）\nTrial | RAM (GB) | CPU (GHz) | Time (s)\nP | 6 | 1.7 | 91\nQ | 12 | 1.7 | 73\nR | 12 | 2.3 | 59\nThe same tile-matching program is tested with fixed input and other settings. The table shows configurations and seconds to complete the same work. Assume no measurement error.\nWhich statements are correct?\n(1) P to Q supports that increasing RAM with the original CPU reduces time.\n(2) P to R is sufficient to determine the benefit of raising clock rate with the original RAM.\n(3) Q to R supports that raising CPU clock rate with the larger RAM reduces time.\n\nTable 1: T18 (Trials)\nTrial | RAM (GB) | CPU (GHz) | Time (s)\nP | 6 | 1.7 | 91\nQ | 12 | 1.7 | 73\nR | 12 | 2.3 | 59",
+  "imageUrl": "q18.png",
+  "options": {
+   "A": "只有(1)及(3)\n(1) and (3) only",
+   "B": "只有(1)及(2)\n(1) and (2) only",
+   "C": "只有(2)及(3)\n(2) and (3) only",
+   "D": "只有(2)\n(2) only"
+  },
+  "correctAnswer": "A",
+  "mcType": "statements",
+  "topicCode": "CS"
+ },
+ {
+  "questionNumber": 19,
+  "section": "A",
+  "category": "電腦系統基礎\nComputer system fundamentals",
+  "questionText": "操作系統的監察工具列出程序目前累計讀取量及記憶體用量。程序若重啟，累計讀取量歸零；程序每次重啟前的最後讀取量均另行記錄。P 在 9:00 為 46 MB，9:08 為 19 MB；中間恰好重啟一次，重啟前累計 71 MB。Q 同期由 24 MB 增至 65 MB，沒有重啟。哪項配對正確？（P、Q 期間新增的讀取量）\nAn operating system monitor reports cumulative reads and current memory usage. A process restart resets cumulative reads; the last read total before each restart is logged separately. P reports 46 MB at 9:00 and 19 MB at 9:08; it restarted exactly once between them, with 71 MB immediately before restarting. Q rises from 24 MB to 65 MB without restarting. Which pair is correct? (New reads by P and Q during the interval)",
+  "imageUrl": "q19.png",
+  "options": {
+   "A": "25, 41",
+   "B": "65, 89",
+   "C": "44, 41",
+   "D": "90, 41"
+  },
+  "correctAnswer": "C",
+  "mcType": "single",
+  "topicCode": "CS"
+ },
+ {
+  "questionNumber": 20,
+  "section": "A",
+  "category": "電腦系統基礎\nComputer system fundamentals",
+  "questionText": "一個石材切割模擬程式先執行 8.4×10^9 條不能並行的指令，然後執行 7 組互不相依的工作，每組 3.6×10^9 條指令。每組只能分配給一個核心，不可拆分。電腦 P 有 3 個核心，每核心 2.8 GHz，每指令 2 個週期；Q 有 5 個核心，每核心 1.8 GHz，每指令 1 個週期。忽略其他開支。兩機各自最短完成時間相差多少秒（取三位有效數字）？\nA stone-cutting simulation first executes 8.4×10^9 non-parallelisable instructions, followed by 7 independent jobs of 3.6×10^9 instructions each. A job must run on a single core and cannot be split. Computer P has 3 cores at 2.8 GHz, with 2 cycles per instruction; Q has 5 cores at 1.8 GHz, with 1 cycle per instruction. Ignore other overhead. What is the difference between their minimum completion times in seconds (3 significant figures)?",
+  "imageUrl": "q20.png",
+  "options": {
+   "A": "1.83",
+   "B": "3.33",
+   "C": "5.05",
+   "D": "7.71"
+  },
+  "correctAnswer": "C",
+  "mcType": "calc",
+  "topicCode": "CS"
+ },
+ {
+  "questionNumber": 21,
+  "section": "A",
+  "category": "電腦系統基礎\nComputer system fundamentals",
+  "questionText": "一個編目工具啟動後依次讀 3600 個互不相鄰的 4 KB 區塊，再寫一個 96 MB 的連續檔。一次只發出一項讀取要求。假設讀取每區塊的時間已包括傳送，寫入時間只由連續寫入率決定。原硬碟每區塊需 7 ms、連續寫入率 48 MB/s；候選固態硬碟每區塊需 1 ms、連續寫入率 32 MB/s。\n哪些陳述正確？\n(1) 更換後整項工作需時增加。\n(2) 如另一工作只包含該連續寫入，更換後需時增加。\n(3) 更換後讀取階段省 21.6 秒。\nA cataloguing tool reads 3600 non-adjacent 4 KB blocks sequentially, then writes a contiguous 96 MB file. Only one read request is issued at a time. Read time per block includes transfer; write time depends solely on sequential write rate. The original disk takes 7 ms per block and writes at 48 MB/s; a candidate SSD takes 1 ms per block and writes at 32 MB/s.\nWhich statements are correct?\n(1) The replacement increases total job time.\n(2) For another job consisting solely of that sequential write, the replacement increases time.\n(3) The replacement saves 21.6 seconds in the read phase.",
+  "imageUrl": "q21.png",
+  "options": {
+   "A": "只有(1)及(3)\n(1) and (3) only",
+   "B": "只有(1)及(2)\n(1) and (2) only",
+   "C": "只有(1)\n(1) only",
+   "D": "只有(2)及(3)\n(2) and (3) only"
+  },
+  "correctAnswer": "D",
+  "mcType": "statements",
+  "topicCode": "CS"
+ },
+ {
+  "questionNumber": 22,
+  "section": "A",
+  "category": "電腦系統基礎\nComputer system fundamentals",
+  "questionText": "一部測量終端的 ROM 有啟動程式，開機把 SSD 的設定檔讀入 RAM。程式可改 RAM 設定；按「儲存」才把當時的 RAM 設定寫入 SSD。按「重新載入」則把 SSD 設定讀回 RAM。初始 SSD 設定為 47。第一次開機後改為 53 並儲存，再改為 59 並重新載入，改為 61 後突然斷電。再開機時，哪項為 RAM 設定及 SSD 設定？\nA measuring terminal has boot firmware in ROM. At startup it loads settings from SSD into RAM. The program edits RAM settings; Save writes the current RAM settings to SSD. Reload reads SSD settings into RAM. Initially the SSD setting is 47. After startup, edit to 53 and Save, edit to 59 and Reload, then edit to 61 before sudden power loss. At the next startup, what are the RAM and SSD settings?",
+  "imageUrl": "q22.png",
+  "options": {
+   "A": "53, 53",
+   "B": "47, 53",
+   "C": "59, 53",
+   "D": "61, 61"
+  },
+  "correctAnswer": "A",
+  "mcType": "single",
+  "topicCode": "CS"
+ },
+ {
+  "questionNumber": 23,
+  "section": "A",
+  "category": "資訊及通訊科技對社會的影響\nSocial implications of ICT",
+  "questionText": "紙漿烘乾槽的物聯網設備把三個感應器的讀值按設備代號及位置送往伺服器；S2 超過 33 才應發出警報。測試甲：獨立溫度計在 S1、S2、S3 量得 31、35、29，本機及伺服器均依次顯示 35、31、29。測試乙：在本機輸入測試值 24、36、28（繞過感應器及本機取值程序），伺服器顯示相同次序並發出警報；設備代號亦正確。假設只有一層出錯。哪項修正最符合記錄？\nAn IoT pulp drying chamber sends three sensor readings by device ID and position to a server; an alarm should sound when S2 exceeds 33. Test P: independent thermometers at S1, S2 and S3 read 31, 35 and 29; both local and server displays show 35, 31 and 29 in that order. Test Q: inject 24, 36 and 28 locally (bypassing sensors and local acquisition); the server shows the same order and sounds the alarm, with the correct device ID. Assume one faulty layer. Which correction best fits the records?",
+  "imageUrl": "q23.png",
+  "options": {
+   "A": "修正伺服器的設備登記配對\nCorrect the server’s device registration mapping",
+   "B": "修正傳輸時的讀值排列次序\nCorrect reading order during network transmission",
+   "C": "修正本機取值的位置配對\nCorrect local acquisition’s position mapping",
+   "D": "修正伺服器的警報門檻設定\nCorrect the server’s alarm threshold setting"
+  },
+  "correctAnswer": "C",
+  "mcType": "single",
+  "topicCode": "SI"
+ },
+ {
+  "questionNumber": 24,
+  "section": "A",
+  "category": "互聯網及其應用\nInternet and its applications",
+  "questionText": "一個串流接收器在第 1 秒開始前有 3 單位緩衝。每秒先接收下表指定的完整單位，然後若緩衝不少於 2 便播放 2 單位，否則該秒停止播放且保留緩衝。容量不限，不能補播已停止的秒數。\n哪些陳述正確？\n(1) 第 3 秒及第 5 秒停止播放。\n(2) 若初始緩衝增至 5 單位，六秒內不會停止播放。\n(3) 原設定下第 6 秒末有 2 單位緩衝。\n\n表 1：T24（每秒接收單位）\nSecond | 1 | 2 | 3 | 4 | 5 | 6\nUnits | 1 | 0 | 1 | 2 | 0 | 2\nA streaming receiver has 3 buffered units before second 1. Each second it first receives the specified number of complete units in the table, then plays 2 units if at least 2 are buffered; otherwise playback stalls for that second and the buffer is retained. Capacity is unlimited and stalled seconds cannot be made up.\nWhich statements are correct?\n(1) Playback stalls in seconds 3 and 5.\n(2) With an initial buffer of 5 units, there is no stall in the six seconds.\n(3) Under the original setting, 2 units remain at the end of second 6.\n\nTable 1: T24 (Units received per second)\nSecond | 1 | 2 | 3 | 4 | 5 | 6\nUnits | 1 | 0 | 1 | 2 | 0 | 2",
+  "imageUrl": "q24.png",
+  "options": {
+   "A": "只有(1)及(3)\n(1) and (3) only",
+   "B": "只有(1)及(2)\n(1) and (2) only",
+   "C": "只有(2)及(3)\n(2) and (3) only",
+   "D": "只有(1)\n(1) only"
+  },
+  "correctAnswer": "D",
+  "mcType": "statements",
+  "topicCode": "IN"
+ },
+ {
+  "questionNumber": 25,
+  "section": "A",
+  "category": "互聯網及其應用\nInternet and its applications",
+  "questionText": "手提電腦先接達有加密的公眾 WiFi 接達點 G，再經有線網絡到服務 S。要求 P 使用 HTTP；要求 Q 使用 HTTPS，連接直接終止於 S，證書有效。WiFi 加密只涵蓋電腦至 G；G 不解密 HTTPS。觀察者 X 只可被動監聽無線段，沒有密鑰；Y 只可被動監聽 G 至 S 的有線段，沒有其他密鑰。若改用不加密的 WiFi 而其餘設定不變，哪項配對正確？（改動後新增可讀 P 本文的觀察者；改動後可讀 Q 本文的觀察者）\nA laptop connects through an encrypted public WiFi access point G and then a wired network to service S. Request P uses HTTP; Q uses HTTPS terminating directly at S with a valid certificate. WiFi encryption covers only the laptop-to-G link; G does not decrypt HTTPS. Observer X can passively monitor only the wireless link and has no keys; Y can monitor only the wired link from G to S and has no other keys. Switch to unencrypted WiFi with other settings unchanged. Which pair is correct? (Observers newly able to read P’s body; observers able to read Q’s body after the change)",
+  "imageUrl": "q25.png",
+  "options": {
+   "A": "X；X\nX; X",
+   "B": "X；無\nX; neither",
+   "C": "Y；無\nY; neither",
+   "D": "Y；X\nY; X"
+  },
+  "correctAnswer": "B",
+  "mcType": "single",
+  "topicCode": "IN"
+ },
+ {
+  "questionNumber": 26,
+  "section": "A",
+  "category": "互聯網及其應用\nInternet and its applications",
+  "questionText": "檔案可同時經兩條互不共用的支線傳送，支線末端匯入同一條主線。支線 P 容量 73 Mbps，其中 29 Mbps 已被佔用；Q 容量 61 Mbps，其中 17 Mbps 已被佔用。主線容量 97 Mbps，其中 24 Mbps 已被佔用。兩支線均可連續傳送不同部分，主線可同時接收，忽略其他開支。若 P 的佔用增加 19 Mbps，整條路徑的最高有效傳輸率下降多少 Mbps？\nA file can be sent simultaneously over two independent branches merging into a shared trunk. Branch P has capacity 73 Mbps, of which 29 Mbps is occupied; Q has 61 Mbps, of which 17 Mbps is occupied. The trunk has 97 Mbps, of which 24 Mbps is occupied. The branches continuously send different portions and the trunk receives concurrently; ignore other overhead. If occupation on P increases by 19 Mbps, by how many Mbps does the maximum effective throughput fall?",
+  "imageUrl": "q26.png",
+  "options": {
+   "A": "0",
+   "B": "4",
+   "C": "15",
+   "D": "19"
+  },
+  "correctAnswer": "B",
+  "mcType": "calc",
+  "topicCode": "IN"
+ },
+ {
+  "questionNumber": 27,
+  "section": "A",
+  "category": "互聯網及其應用\nInternet and its applications",
+  "questionText": "一個零件查閱網站須同時儲存三個版本。每版本有 14 MB 的共用索引（各版本相同，可共用一份）及 19 MB 的專用內容。伺服器儲存上限 76 MB。首次瀏覽一個版本須下載索引和該版本內容，之後索引可重用。每次瀏覽傳送上限 30 MB。方案甲不壓縮；方案乙把索引壓至 8 MB、專用內容壓至 17 MB，兩者均無損。\n哪些陳述正確？\n(1) 乙符合儲存和首次瀏覽上限。\n(2) 甲的儲存符合上限，但首次瀏覽超出上限。\n(3) 甲先瀏覽另一版本後仍須下載 33 MB 才可瀏覽新版本。\nA parts reference website must store three versions simultaneously. Each version has a 14 MB shared index (identical across versions, stored once) and 19 MB of version-specific content. Server storage limit is 76 MB. First viewing a version requires the index and its content; the index can be reused thereafter. Transfer limit per view is 30 MB. Plan P uses no compression; Q losslessly reduces the index to 8 MB and content to 17 MB.\nWhich statements are correct?\n(1) Q meets both storage and first-view limits.\n(2) P meets the storage limit but exceeds the first-view limit.\n(3) After viewing another version, P still needs to download 33 MB to view a new version.",
+  "imageUrl": "q27.png",
+  "options": {
+   "A": "只有(2)及(3)\n(2) and (3) only",
+   "B": "只有(1)及(3)\n(1) and (3) only",
+   "C": "只有(1)及(2)\n(1) and (2) only",
+   "D": "只有(3)\n(3) only"
+  },
+  "correctAnswer": "C",
+  "mcType": "statements",
+  "topicCode": "IN"
+ },
+ {
+  "questionNumber": 28,
+  "section": "A",
+  "category": "互聯網及其應用\nInternet and its applications",
+  "questionText": "伺服器對網址 https://r.example/find?k=J 回覆重新導向至 https://s.example/find?k=J；對 https://r.example/find?k=M 則回覆本文 M，不重新導向。s.example 的 /find?k=J 回覆本文 T。瀏覽器沒有快取。\n哪些陳述正確？\n(1) 兩個原網址的路徑相同，但查詢字串不同。\n(2) 兩個原網址的最終域名相同。\n(3) 首個請求的最終本文與直接開啟 https://s.example/find?k=J 相同。\nA server redirects https://r.example/find?k=J to https://s.example/find?k=J; https://r.example/find?k=M instead returns body M with no redirect. On s.example, /find?k=J returns body T. The browser has no cache.\nWhich statements are correct?\n(1) The original URLs have the same path but different query strings.\n(2) The two original URLs end at the same domain name.\n(3) The first request’s final body is the same as directly opening https://s.example/find?k=J.",
+  "imageUrl": "q28.png",
+  "options": {
+   "A": "只有(1)及(2)\n(1) and (2) only",
+   "B": "只有(1)及(3)\n(1) and (3) only",
+   "C": "只有(2)\n(2) only",
+   "D": "只有(2)及(3)\n(2) and (3) only"
+  },
+  "correctAnswer": "B",
+  "mcType": "statements",
+  "topicCode": "IN"
+ },
+ {
+  "questionNumber": 29,
+  "section": "A",
+  "category": "計算思維與程式編寫\nComputational thinking and programming",
+  "questionText": "一個控制程序讀取字串，符號 ( 和 [ 表示兩種開始標記，) 和 ] 表示相應結束標記。每個結束標記必須配對最近仍未配對的開始標記，否則立即輸出 E；若讀完仍有未配對標記亦輸出 E，否則輸出 K。原字串為 ([[]])。只把第 3 個字符換為另一種開始標記。哪個再改一個字符的方法可使輸出 K？\nA controller reads a string. Symbols ( and [ are two opening markers, and ) and ] their corresponding closing markers. A closing marker must match the most recent unmatched opening marker, or E is output immediately; if unmatched openings remain at the end, output E, otherwise K. The original string is ([[]]). Replace character 3 with the other type of opening marker. Which further single-character change makes the output K?",
+  "imageUrl": "q29.png",
+  "options": {
+   "A": "第 5 個字符改為 )\nChange character 5 to )",
+   "B": "第 4 個字符改為 )\nChange character 4 to )",
+   "C": "第 2 個字符改為 (\nChange character 2 to (",
+   "D": "第 6 個字符改為 ]\nChange character 6 to ]"
+  },
+  "correctAnswer": "B",
+  "mcType": "trace",
+  "topicCode": "CT"
+ },
+ {
+  "questionNumber": 30,
+  "section": "A",
+  "category": "計算思維與程式編寫\nComputational thinking and programming",
+  "questionText": "全程變量 a 初值為 0。子程式 P 每次呼叫先令 a 加 1，再傳回輸入 x 是否為偶數；Q 每次呼叫先令 a 加 3，再傳回 a 是否小於 5。AND 由左至右短路求值。原算法為「如果 P(x) 則 如果 Q() 則 輸出 K」。以下每次獨立從 a=0 開始。\n哪些改寫對每個整數 x 均保留輸出及最終 a？\n(1) 如果 Q() AND P(x) 則輸出 K\n(2) b←P(x)；如果 b 則 b←Q()；如果 b 則輸出 K\n(3) 如果 P(x) AND Q() 則輸出 K\nGlobal variable a starts at 0. Each call of P first adds 1 to a, then returns whether input x is even. Each call of Q first adds 3 to a, then returns whether a is less than 5. AND evaluates left to right with short-circuiting. The original is “IF P(x) THEN IF Q() THEN OUTPUT K”. Each alternative starts independently at a=0.\nWhich rewrites preserve both output and final a for every integer x?\n(1) IF Q() AND P(x) THEN OUTPUT K\n(2) b←P(x); IF b THEN b←Q(); IF b THEN OUTPUT K\n(3) IF P(x) AND Q() THEN OUTPUT K",
+  "imageUrl": "q30.png",
+  "options": {
+   "A": "只有(2)及(3)\n(2) and (3) only",
+   "B": "只有(1)及(3)\n(1) and (3) only",
+   "C": "只有(1)及(2)\n(1) and (2) only",
+   "D": "只有(1)\n(1) only"
+  },
+  "correctAnswer": "A",
+  "mcType": "statements",
+  "topicCode": "CT"
+ },
+ {
+  "questionNumber": 31,
+  "section": "A",
+  "category": "計算思維與程式編寫\nComputational thinking and programming",
+  "questionText": "n 是介乎 1 至 24 的整數。\n\ns ← n\ni ← 0\n當 s > 6 AND i < 4 執行\n  如果 s MOD 2 = 0 則\n    s ← s / 2\n  否則\n    s ← s − 3\n  i ← i + 1\n輸出 s\n\n以下程序輸出恰為 6 的 n 值有多少個？MOD 表示除法餘數。\nn is an integer from 1 to 24.\n\ns ← n\ni ← 0\nWHILE s > 6 AND i < 4 DO\n  IF s MOD 2 = 0 THEN\n    s ← s / 2\n  ELSE\n    s ← s − 3\n  i ← i + 1\nOUTPUT s\n\nFor how many values of n does the following program output exactly 6? MOD denotes the remainder.",
+  "imageUrl": "q31.png",
+  "options": {
+   "A": "4",
+   "B": "5",
+   "C": "6",
+   "D": "7"
+  },
+  "correctAnswer": "D",
+  "mcType": "trace",
+  "topicCode": "CT",
+  "codeLang": "pseudo"
+ },
+ {
+  "questionNumber": 32,
+  "section": "A",
+  "category": "計算思維與程式編寫\nComputational thinking and programming",
+  "questionText": "陣列 B 初始為 [2, 8, 3, 7, 1, 4]，索引由 0 開始。\n\n設 i 由 0 至 5 執行\n  B[i] ← (B[(i+5) MOD 6]+B[i]) MOD 10\n設 i 由 5 至 1 遞減執行\n  如果 B[i] < B[i−1] 則\n    B[i] ← B[i−1] − B[i]\n\n以下程序結束時，陣列 B 的最後三個元素是甚麼？\nArray B starts as [2, 8, 3, 7, 1, 4], indexed from 0.\n\nFOR i FROM 0 TO 5 DO\n  B[i] ← (B[(i+5) MOD 6]+B[i]) MOD 10\nFOR i FROM 5 DOWN TO 1 DO\n  IF B[i] < B[i−1] THEN\n    B[i] ← B[i−1] − B[i]\n\nWhat are the final three elements of B after the program?",
+  "imageUrl": "q32.png",
+  "options": {
+   "A": "7, 1, 4",
+   "B": "4, 7, 3",
+   "C": "3, 5, 9",
+   "D": "5, 5, 1"
+  },
+  "correctAnswer": "C",
+  "mcType": "trace",
+  "topicCode": "CT",
+  "codeLang": "pseudo"
+ },
+ {
+  "questionNumber": 33,
+  "section": "A",
+  "category": "計算思維與程式編寫\nComputational thinking and programming",
+  "questionText": "某輸入—處理—輸出周期接收兩個不同正整數 a、b，輸出整數。測試記錄：(8,13)→5、(12,19)→7、(16,25)→9。假設規則為以下其中一項。哪項不可能是規則？\nAn input–process–output cycle accepts two distinct positive integers a and b and returns an integer. Test records: (8,13)→5, (12,19)→7 and (16,25)→9. Assume the rule is one of the following. Which rule is impossible?",
+  "imageUrl": "q33.png",
+  "options": {
+   "A": "輸出兩輸入值之差的絕對值\nOutput the absolute difference of the inputs",
+   "B": "輸出 a 除以 2 的整數商再加 1（不計餘數）\nOutput the integer quotient of a divided by 2, plus 1",
+   "C": "輸出 b 減去 a\nOutput b minus a",
+   "D": "輸出 b 除以 2 的商減 1（忽略餘數）\nOutput the integer quotient of b divided by 2, minus 1"
+  },
+  "correctAnswer": "D",
+  "mcType": "single",
+  "topicCode": "CT"
+ },
+ {
+  "questionNumber": 34,
+  "section": "A",
+  "category": "互聯網及其應用\nInternet and its applications",
+  "questionText": "一個標本庫要求每次開門均記錄獨立職員代號，離職者的資格可單獨撤銷，且開門須由兩類憑據驗證。智能卡每人獨有且可撤銷；生物特徵模板每人獨有且可停用；共用密碼全組相同。系統不容許兩人共用個人憑據。\n哪些方案符合全部要求？\n(1) 個人生物特徵加個人智能卡，兩者均核實為同一職員，停用其卡。\n(2) 個人智能卡加共用密碼，以卡號記錄職員並停用離職卡。\n(3) 共用智能卡加共用密碼，以卡號記錄並更改組密碼。\nA specimen store requires each door opening to log a distinct staff ID, individual revocation for leavers, and verification of two credential types. Smart cards are individually assigned and revocable; biometric templates are individual and can be disabled; a shared password is common to the group. Individual credentials may not be shared.\nWhich plans meet all requirements?\n(1) Individual biometrics plus individual smart card, both checked for the same worker; disable the leaver’s card.\n(2) Individual smart card plus shared password; log the card ID and disable a leaver’s card.\n(3) Shared smart card plus shared password; log the card ID and change the group password.",
+  "imageUrl": "q34.png",
+  "options": {
+   "A": "只有(2)及(3)\n(2) and (3) only",
+   "B": "只有(1)及(2)\n(1) and (2) only",
+   "C": "只有(1)及(3)\n(1) and (3) only",
+   "D": "只有(1)\n(1) only"
+  },
+  "correctAnswer": "B",
+  "mcType": "statements",
+  "topicCode": "IN"
+ },
+ {
+  "questionNumber": 35,
+  "section": "A",
+  "category": "互聯網及其應用\nInternet and its applications",
+  "questionText": "某維修組的測試電郵政策只可能檢查寄件域名是否在名單、連結域名是否在名單、或兩者均在名單。測試記錄如下（Y 為在名單，N 為不在名單）；Pass 代表系統放行，Block 代表系統拒絕。\n哪些陳述正確？\n(1) 現有記錄可排除只檢查寄件域名的政策。\n(2) 現有記錄可區分只檢查連結域名與同時檢查兩者。\n(3) 增加一次寄件域名 N、連結域名 Y 的測試可區分剩餘政策。\n\n表 1：T35（測試記錄）\nSender | Link | Result\nY | Y | Pass\nY | N | Block\nN | N | Block\nA repair group’s test email policy may check the sender domain against a list, the link domain against a list, or require both to be listed. The test log uses Y for listed and N for unlisted; Pass means the system allows the message.\nWhich statements are correct?\n(1) The records rule out checking the sender domain alone.\n(2) The records distinguish checking the link domain alone from checking both.\n(3) One additional test with sender N and link Y can distinguish the remaining policies.\n\nTable 1: T35 (Test log)\nSender | Link | Result\nY | Y | Pass\nY | N | Block\nN | N | Block",
+  "imageUrl": "q35.png",
+  "options": {
+   "A": "只有(1)及(2)\n(1) and (2) only",
+   "B": "只有(2)及(3)\n(2) and (3) only",
+   "C": "只有(1)及(3)\n(1) and (3) only",
+   "D": "只有(2)\n(2) only"
+  },
+  "correctAnswer": "C",
+  "mcType": "statements",
+  "topicCode": "IN"
+ },
+ {
+  "questionNumber": 36,
+  "section": "A",
+  "category": "互聯網及其應用\nInternet and its applications",
+  "questionText": "社團在紙本通告公布登入域名 members.example，另公布 help.example 只供支援。職員記錄四條連接：P 從電郵開啟 members.example.other.example，證書與該域名相符；Q 直接輸入 members.example，證書與域名相符，但重新導向 help.example（證書亦有效）；R 從已公布的 help.example 網頁點擊連結，最終為 members.example，證書相符；S 直接輸入 members.example，但瀏覽器報告證書域名不符。只按最終域名及有效證書判斷，哪項結論有根據？\nA club publishes members.example as its login domain on paper, and help.example for support. A worker records four connections: P follows an email to members.example.other.example with a matching certificate; Q enters members.example directly with a matching certificate, but is redirected to help.example (also valid); R follows a link from the published help.example site, ending at members.example with a matching valid certificate; S enters members.example directly but the browser reports a certificate-name mismatch. Judging solely by the final domain and valid certificate, which conclusion is supported?",
+  "imageUrl": "q36.png",
+  "options": {
+   "A": "P：有效證書可核實公布的登入域名\nP: a valid certificate authenticates the published login domain",
+   "B": "Q：直接輸入已公布的網址可核實最終登入域名\nQ: directly entering the published URL authenticates the final login domain",
+   "C": "S：最終域名相符可取代證書核實\nS: matching the final domain replaces certificate verification",
+   "D": "R：最終域名及有效證書均符合要求\nR: final domain and valid certificate meet the requirements"
+  },
+  "correctAnswer": "D",
+  "mcType": "single",
+  "topicCode": "IN"
+ },
+ {
+  "questionNumber": 37,
+  "section": "A",
+  "category": "資訊及通訊科技對社會的影響\nSocial implications of ICT",
+  "questionText": "一項虛構的電子繳費支援計劃比較兩區。甲區合資格者 185 人，獲支援 111 人，其中 74 人完成繳費；乙區合資格者 160 人，獲支援 80 人，其中 72 人完成繳費。計劃目標是提高全區合資格者的完成比例。若只可把甲區未完成但已獲支援者轉為完成者，至少多少人須轉為完成才令甲區比例嚴格高於乙區？\nA fictional electronic payment support scheme compares two districts. P has 185 eligible people, 111 assisted, of whom 74 complete payment. Q has 160 eligible, 80 assisted, of whom 72 complete payment. The aim is to increase completion among all eligible people. If only assisted non-completers in P can become completers, at least how many must do so for P’s proportion to strictly exceed Q’s?",
+  "imageUrl": "q37.png",
+  "options": {
+   "A": "8",
+   "B": "9",
+   "C": "10",
+   "D": "11"
+  },
+  "correctAnswer": "C",
+  "mcType": "single",
+  "topicCode": "SI"
+ },
+ {
+  "questionNumber": 38,
+  "section": "A",
+  "category": "資訊及通訊科技對社會的影響\nSocial implications of ICT",
+  "questionText": "某版權持有人甲授權小組透過指定網站分享原版電子樂譜，最多 28 次完整下載，不准以點對點方式分發。另一持有人乙只授權小組在內部電腦複製其註解檔兩份，不准上載。現已記錄 27 次樂譜下載及一份註解副本。假設沒有其他許可或適用豁免。\n哪些行為超出授權？\n(1) 在內部電腦再製作一份註解副本。\n(2) 以 BT 只分發一份原版樂譜。\n(3) 再在指定網站提供兩次完整樂譜下載。\nCopyright holder P authorises a group to share original digital sheet music via a designated website for at most 28 complete downloads, but not via peer-to-peer distribution. Holder Q authorises only two copies of an annotation file on internal computers, with no upload. There have been 27 sheet-music downloads and one annotation copy. Assume no other permission or applicable exception.\nWhich actions exceed the authorisations?\n(1) Make one more annotation copy on an internal computer.\n(2) Distribute one original sheet-music copy via BT.\n(3) Provide two further complete downloads of the sheet music via the designated website.",
+  "imageUrl": "q38.png",
+  "options": {
+   "A": "只有(2)及(3)\n(2) and (3) only",
+   "B": "只有(1)及(3)\n(1) and (3) only",
+   "C": "只有(1)及(2)\n(1) and (2) only",
+   "D": "只有(1)\n(1) only"
+  },
+  "correctAnswer": "A",
+  "mcType": "statements",
+  "topicCode": "SI"
+ },
+ {
+  "questionNumber": 39,
+  "section": "A",
+  "category": "資訊及通訊科技對社會的影響\nSocial implications of ICT",
+  "questionText": "編織計算工具的主程式授權允許免費使用、修改及公開分發修改版本。它可配合套件 P 或 Q，兩套件以獨立檔案使用。P 可免費使用及修改，修改版本可向已登記成員分發；Q 可付費使用及修改，原版可公開分發，修改版本只供修改者使用。小組已付 Q 的費用，成員均已登記。現有修改後的主程式及修改後的 P、Q。第一階段小組須把主程式與一個修改後的套件送給另一名成員；第二階段公開發布修改後的主程式及一個套件，該套件可回復原版，但須保留相容性（P、Q 原版均相容）。P 原版亦只可向已登記成員分發。哪項兩階段做法符合授權？\nA weaving calculator’s main program licence permits free use, modification and public distribution of modified versions. It works with package P or Q as separate files. P permits free use and modification; modified versions may be distributed to registered members. Q permits paid use and modification; originals may be distributed publicly, but modified versions may be used by the modifier only. The group has paid for Q and all members are registered. It has modified copies of the main program, P and Q. Stage 1: send the main program and one modified package to another member. Stage 2: publish the modified main program and one package publicly; the package may be restored to its original version, and both originals are compatible. Original P may also be distributed to registered members only. Which two-stage plan meets the licences?",
+  "imageUrl": "q39.png",
+  "options": {
+   "A": "第一階段修改 Q；第二階段原版 Q\nStage 1 modified Q; stage 2 original Q",
+   "B": "第一階段修改 P；第二階段原版 Q\nStage 1 modified P; stage 2 original Q",
+   "C": "第一階段修改 P；第二階段修改 Q\nStage 1 modified P; stage 2 modified Q",
+   "D": "第一階段修改 Q；第二階段原版 P\nStage 1 modified Q; stage 2 original P"
+  },
+  "correctAnswer": "B",
+  "mcType": "single",
+  "topicCode": "SI"
+ },
+ {
+  "questionNumber": 40,
+  "section": "A",
+  "category": "資訊及通訊科技對社會的影響\nSocial implications of ICT",
+  "questionText": "一個流動應用程式為離線地圖註記位置，亦可把註記匯出至用戶選定的檔案。它要求位置 L、通訊錄 C、檔案 F 三項權限。測試每次從相同狀態開始：L、C、F 均准許時，定位及匯出成功；只拒 L 時定位失敗、匯出成功；只拒 C 時兩者成功；只拒 F 時定位成功、匯出失敗。沒有測試同時拒絕兩項權限。\n哪些陳述正確？\n(1) 只拒 F 的結果證明 L 對匯出功能是必要的。\n(2) 按已完成的測試，C 可單獨撤銷而不影響兩項功能。\n(3) 現有測試足以證明同時拒 C 和 F 時定位仍成功。\nA mobile app annotates positions on an offline map and exports annotations to a user-selected file. It requests location L, contacts C and files F. Each test starts from the same state: with L, C and F granted both positioning and export succeed; denying L alone makes positioning fail but export succeeds; denying C alone leaves both working; denying F alone leaves positioning working but export fails. No test denies two permissions together.\nWhich statements are correct?\n(1) The F-only denial proves L is necessary for export.\n(2) The completed tests show C can be individually revoked without affecting either function.\n(3) The tests prove positioning still succeeds when both C and F are denied.",
+  "imageUrl": "q40.png",
+  "options": {
+   "A": "只有(1)及(2)\n(1) and (2) only",
+   "B": "只有(2)及(3)\n(2) and (3) only",
+   "C": "只有(1)及(3)\n(1) and (3) only",
+   "D": "只有(2)\n(2) only"
+  },
+  "correctAnswer": "D",
+  "mcType": "statements",
+  "topicCode": "SI"
+ }
+]

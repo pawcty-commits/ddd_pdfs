@@ -1,0 +1,632 @@
+[
+  {
+    "questionNumber": 1,
+    "section": "sectionA",
+    "category": "展開/Expansion",
+    "questionText": "展開及化簡 $(2u-v)(u+3v)-(u-v)(u+2v)$。\nExpand and simplify $(2u-v)(u+3v)-(u-v)(u+2v)$.",
+    "imageUrl": "q1.png",
+    "options": {
+      "A": "$u^2+6uv-v^2$",
+      "B": "$u^2+4uv-v^2$",
+      "C": "$3u^2+6uv-5v^2$",
+      "D": "$u^2+4uv-5v^2$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 2,
+    "section": "sectionA",
+    "category": "指數定律/Laws of indices",
+    "questionText": "設 $p$ 及 $q$ 均為正數。化簡 $\\left(\\dfrac{p^{-2}q^3}{(pq^{-1})^2}\\right)^{-3}\\dfrac{q^{12}}{p^7}$。\nLet $p$ and $q$ be positive numbers. Simplify $\\left(\\dfrac{p^{-2}q^3}{(pq^{-1})^2}\\right)^{-3}\\dfrac{q^{12}}{p^7}$.",
+    "imageUrl": "q2.png",
+    "options": {
+      "A": "$\\dfrac{p^5}{q^9}$",
+      "B": "$\\dfrac{p^5}{q^3}$",
+      "C": "$\\dfrac{q^3}{p^5}$",
+      "D": "$\\dfrac{1}{p^{19}q^3}$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 3,
+    "section": "sectionA",
+    "category": "聯立方程/Simultaneous equations",
+    "questionText": "已知 $3(u-v)+2v=p$ 及 $2(u+v)-3u=q$，其中 $p$ 及 $q$ 為實數。以 $p$ 及 $q$ 表 $2u+3v$。\nIt is given that $3(u-v)+2v=p$ and $2(u+v)-3u=q$, where $p$ and $q$ are real numbers. Express $2u+3v$ in terms of $p$ and $q$.",
+    "imageUrl": "q3.png",
+    "options": {
+      "A": "$\\dfrac{7p+9q}{5}$",
+      "B": "$\\dfrac{11p+7q}{5}$",
+      "C": "$\\dfrac{7p+11q}{5}$",
+      "D": "$\\dfrac{4p+11q}{5}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 4,
+    "section": "sectionA",
+    "category": "近似值/Approximation",
+    "questionText": "正數 $x$ 準確至三位有效數字為 $9.95$。若將 $1000x$ 準確至二位有效數字，下列哪項列出所有可能的結果？\nThe positive number $x$ is $9.95$ correct to 3 significant figures. If $1000x$ is rounded to 2 significant figures, which lists all possible results?",
+    "imageUrl": "q4.png",
+    "options": {
+      "A": "$1.0\\times10^4,\\ 1.1\\times10^4$",
+      "B": "$9.9\\times10^3,\\ 1.0\\times10^4$",
+      "C": "$9.8\\times10^3,\\ 1.0\\times10^4$",
+      "D": "$9.8\\times10^3,\\ 9.9\\times10^3$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 5,
+    "section": "sectionA",
+    "category": "多項式恆等式/Polynomial identities",
+    "questionText": "設 $a$、$b$ 及 $c$ 為常數。若 $(x+a)(2x-b)+c\\equiv 2(x-1)^2+3x$ 及 $b=3a+2$，則 $c-a=$\nLet $a$, $b$ and $c$ be constants. If $(x+a)(2x-b)+c\\equiv 2(x-1)^2+3x$ and $b=3a+2$, then $c-a=$",
+    "imageUrl": "q5.png",
+    "options": {
+      "A": "$-2$",
+      "B": "$2$",
+      "C": "$4$",
+      "D": "$6$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 6,
+    "section": "sectionA",
+    "category": "複合不等式/Compound inequalities",
+    "questionText": "設 $p>0$。求所有使 $x$ 及 $2x$ 均滿足不等式 $(x-4p)/3\\ge 2p-x$ 及 $5x-13p\\lt 2(x+4p)$ 的實數 $x$ 的取值範圍。\nLet $p>0$. Find the range of real values of $x$ for which both $x$ and $2x$ satisfy the inequalities $(x-4p)/3\\ge 2p-x$ and $5x-13p\\lt 2(x+4p)$.",
+    "imageUrl": "q6.png",
+    "options": {
+      "A": "$5p/4\\le x\\lt 7p/2$",
+      "B": "$5p/2\\le x\\lt 7p$",
+      "C": "$5p/4\\le x\\lt 7p$",
+      "D": "$5p/2\\le x\\lt 7p/2$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 7,
+    "section": "sectionA",
+    "category": "二次方程的根/Roots of quadratic equations",
+    "questionText": "設 $p>5$，而 $t$ 為方程 $2x^2-px+3=0$ 的任一根。以 $p$ 及 $t$ 表示的 $\\dfrac{4t^3-3pt^2+2t}{t^2}$ 可化簡為\nLet $p>5$ and let $t$ be either root of $2x^2-px+3=0$. The expression $\\dfrac{4t^3-3pt^2+2t}{t^2}$ in terms of $p$ and $t$ simplifies to",
+    "imageUrl": "q7.png",
+    "options": {
+      "A": "$\\dfrac{8t-11p}{3}$",
+      "B": "$\\dfrac{16t-7p}{3}$",
+      "C": "$\\dfrac{8t-7p}{3}$",
+      "D": "$\\dfrac{8t+7p}{3}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 8,
+    "section": "sectionA",
+    "category": "二次函數圖像/Graphs of quadratic functions",
+    "questionText": "圖中，拋物線 $y=ax^2+bx+c$ 與 $x$ 軸相交於 $P$ 及 $Q$。其對稱軸在 $y$ 軸右方，而 $P$ 在 $y$ 軸左方。下列何者必為正確？\nIn the figure, the parabola $y=ax^2+bx+c$ meets the $x$-axis at $P$ and $Q$. Its axis of symmetry lies to the right of the $y$-axis, and $P$ lies to the left of the $y$-axis. Which must be true?",
+    "imageUrl": "q8.png",
+    "options": {
+      "A": "$a+c>0$",
+      "B": "$a+b>0$",
+      "C": "$b+c<0$",
+      "D": "$b+c>0$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 9,
+    "section": "sectionA",
+    "category": "百分變化/Percentage change",
+    "questionText": "某平台將每張入場券的售價增加 $p\\%$，同時售出的入場券數目減少 $p\\%$，其中 $0\\lt p<100$。若總收入減少 $9\\%$，則 $p=$\nA platform increases the price per admission ticket by $p\\%$ while the number of tickets sold decreases by $p\\%$, where $0\\lt p<100$. If total revenue decreases by $9\\%$, then $p=$",
+    "imageUrl": "q9.png",
+    "options": {
+      "A": "$9$",
+      "B": "$18$",
+      "C": "$30$",
+      "D": "$90$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 10,
+    "section": "sectionA",
+    "category": "複利息/Compound interest",
+    "questionText": "兩個戶口各存入 $P$ 元，並以相同的正年利率 $r\\%$ 按年複利。甲戶口在一年結息後提取 $W$ 元，乙戶口在第二年結息後提取 $W$ 元。已知 $P>W>0$。若兩個戶口在第二年結息及提款後的結餘相差 $D$ 元，則 $r=$\nTwo accounts each receive $P$ dollars and earn the same positive annual interest rate of $r\\%$, compounded annually. Account A has a withdrawal of $W$ dollars just after the first year’s interest is credited; account B has a withdrawal of $W$ dollars just after the second year’s interest is credited. It is given that $P>W>0$. If their balances after the second year’s interest and withdrawals differ by $D$ dollars, then $r=$",
+    "imageUrl": "q10.png",
+    "options": {
+      "A": "$100D/(P-W)$",
+      "B": "$100D/W$",
+      "C": "$100D/P$",
+      "D": "$100W/D$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 11,
+    "section": "sectionA",
+    "category": "比/Ratio",
+    "questionText": "三段絲帶的原長度之比為 $3:5:8$。從每段剪去相同的正長度後，最短與中間一段的長度之比為 $1:2$。最短與最長一段的剩餘長度之比為何？\nThe original lengths of three ribbons are in the ratio $3:5:8$. After the same positive length is cut from each, the ratio of the shortest to the middle length is $1:2$. What is the ratio of the shortest to the longest remaining length?",
+    "imageUrl": "q11.png",
+    "options": {
+      "A": "$2:7$",
+      "B": "$1:4$",
+      "C": "$3:8$",
+      "D": "$1:3$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 12,
+    "section": "sectionA",
+    "category": "變分/Variation",
+    "questionText": "正數 $z$ 隨 $x$ 及 $y^2$ 正變，其中 $x,y>0$。當 $x$ 與 $y$ 互換時，$z$ 變為原來的 $4$ 倍。若把原來的 $y$ 加倍而維持原來的 $x$，再互換這兩個新數值，所得的 $z$ 為最初的多少倍？\nThe positive number $z$ varies directly as $x$ and as $y^2$, where $x,y>0$. Interchanging $x$ and $y$ makes $z$ four times its original value. If the original $y$ is doubled while the original $x$ is kept unchanged, and the two resulting values are then interchanged, by what factor is the original $z$ multiplied?",
+    "imageUrl": "q12.png",
+    "options": {
+      "A": "$4$",
+      "B": "$8$",
+      "C": "$16$",
+      "D": "$32$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 13,
+    "section": "sectionA",
+    "category": "點子圖案/Dot patterns",
+    "questionText": "圖中每個圖案均由一個長方形點陣及其右方一列點子組成。第 $n$ 個圖案的長方形有 $n+2$ 行，每行 $2n$ 粒點子；右方一列有 $n$ 粒點子。相鄰兩個圖案的點子數之差首次超過 $40$ 時，較後的一個是第幾個圖案？\nEach pattern in the figure consists of a rectangular array of dots and a separate column of dots to its right. The nth pattern has $n+2$ rows of $2n$ dots in the rectangle and $n$ dots in the extra column. When the difference in dot counts between consecutive patterns first exceeds $40$, what is the number of the later pattern?",
+    "imageUrl": "q13.png",
+    "options": {
+      "A": "$8$",
+      "B": "$9$",
+      "C": "$10$",
+      "D": "$11$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 14,
+    "section": "sectionA",
+    "category": "量度界限/Limits of accuracy",
+    "questionText": "一塊長方形展板的長及闊分別記錄為 $8.4$ 米及 $3.6$ 米，均準確至最接近的 $0.1$ 米。若實際長減實際闊的值恰為 $4.86$ 米，哪個不等式最準確地描述其實際周界 $P$（以米為單位）？\nThe length and width of a rectangular display board are recorded as $8.4$ m and $3.6$ m, both correct to the nearest $0.1$ m. If the actual length minus actual width is exactly $4.86$ m, which inequality describes its actual perimeter $P$ (in m) most precisely?",
+    "imageUrl": "q14.png",
+    "options": {
+      "A": "$23.8\\le P<24.2$",
+      "B": "$23.92\\le P<24.08$",
+      "C": "$23.68\\le P<24.08$",
+      "D": "$23.92\\lt P\\le24.08$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 15,
+    "section": "sectionA",
+    "category": "平面圖形面積/Areas of plane figures",
+    "questionText": "圖中，$KLM$ 為三角形。$U$ 及 $V$ 分別在 $KL$ 及 $KM$ 上。$UV$ 與 $LM$ 互不相交。$W$ 在 $UV$ 上，$UW:WV=2:3$。若 $\\triangle KUW$ 的面積為 $10$ 平方厘米，而 $\\triangle LMW$ 的面積為 $50$ 平方厘米，求 $\\triangle KLM$ 的面積（以平方厘米為單位）。\nIn the figure, $KLM$ is a triangle. $U$ and $V$ lie on $KL$ and $KM$ respectively. The straight lines $UV$ and $LM$ do not intersect. $W$ lies on $UV$ with $UW:WV=2:3$. If the areas of $\\triangle KUW$ and $\\triangle LMW$ are $10$ and $50$ square centimetres respectively, find the area of $\\triangle KLM$ (in square centimetres).",
+    "imageUrl": "q15.png",
+    "options": {
+      "A": "$75$",
+      "B": "$100$",
+      "C": "$125$",
+      "D": "$150$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 16,
+    "section": "sectionA",
+    "category": "圓錐平截頭體/Conical frusta",
+    "questionText": "兩個相似的實心直立圓錐體 $X$ 及 $Y$ 的底半徑之比為 $2:5$。將 $Y$ 沿一個與底平行的平面分成一個與 $X$ 全等的小圓錐體及一個平截頭體 $Z$。若 $Z$ 的體積為 $V$，而將 $X$ 的底半徑保持不變、高增加一倍後的新圓錐體的體積為 $W$，則 $W/V=$\nThe base radii of two similar solid right circular cones $X$ and $Y$ are in the ratio $2:5$. A plane parallel to the base divides $Y$ into a small cone congruent to $X$ and a frustum $Z$. The volume of $Z$ is $V$. If the height of $X$ is doubled while its base radius is unchanged, the resulting cone has volume $W$. Then $W/V=$",
+    "imageUrl": "q16.png",
+    "options": {
+      "A": "$\\dfrac{8}{117}$",
+      "B": "$\\dfrac{16}{125}$",
+      "C": "$\\dfrac{16}{117}$",
+      "D": "$\\dfrac{4}{21}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 17,
+    "section": "sectionA",
+    "category": "平行四邊形及相似三角形/Parallelograms and similar triangles",
+    "questionText": "圖中，$JKLM$ 為平行四邊形，$N$ 在 $JK$ 上，$P$ 在 $LM$ 上，使得 $JN:JK=2:5$ 及 $MP:ML=3:5$。$JP$ 與 $MN$ 相交於 $R$。若 $\\triangle JNR$ 的面積為 $12$ 平方厘米，求四邊形 $NKLP$ 的面積（以平方厘米為單位）。\nIn the figure, $JKLM$ is a parallelogram. $N$ lies on $JK$ and $P$ lies on $LM$ such that $JN:JK=2:5$ and $MP:ML=3:5$. $JP$ and $MN$ intersect at $R$. If the area of $\\triangle JNR$ is $12$ square centimetres, find the area of quadrilateral $NKLP$ (in square centimetres).",
+    "imageUrl": "q17.png",
+    "options": {
+      "A": "$39$",
+      "B": "$60$",
+      "C": "$75$",
+      "D": "$90$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 18,
+    "section": "sectionA",
+    "category": "三角比/Trigonometric ratios",
+    "questionText": "圖中，$K,L,M$ 依次在一直線上，$N$ 在該直線上方，使 $NL\\perp KM$。已知 $\\angle NKL=\\alpha$ 及 $\\angle NML=\\beta$。若 $T$ 為 $KM$ 的中點，則 $LT/NL$ 為\nIn the figure, $K,L,M$ lie on a straight line in that order. $N$ is above the line such that $NL\\perp KM$. It is given that $\\angle NKL=\\alpha$ and $\\angle NML=\\beta$. If $T$ is the mid-point of $KM$, then $LT/NL$ is",
+    "imageUrl": "q18.png",
+    "options": {
+      "A": "$\\dfrac{|1/\\tan\\alpha+1/\\tan\\beta|}{2}$",
+      "B": "$\\dfrac{|\\tan\\alpha-\\tan\\beta|}{2}$",
+      "C": "$|1/\\tan\\alpha-1/\\tan\\beta|$",
+      "D": "$\\dfrac{|1/\\tan\\alpha-1/\\tan\\beta|}{2}$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 19,
+    "section": "sectionA",
+    "category": "三角恆等式/Trigonometric identities",
+    "questionText": "設 $0^\\circ<\\theta<90^\\circ$。化簡 $\\dfrac{\\cos(180^\\circ-\\theta)}{1-\\sin^2\\theta}+\\dfrac{\\sin(90^\\circ-\\theta)}{\\sin^2\\theta}$。\nLet $0^\\circ<\\theta<90^\\circ$. Simplify $\\dfrac{\\cos(180^\\circ-\\theta)}{1-\\sin^2\\theta}+\\dfrac{\\sin(90^\\circ-\\theta)}{\\sin^2\\theta}$.",
+    "imageUrl": "q19.png",
+    "options": {
+      "A": "$\\dfrac{\\sin^2\\theta-\\cos^2\\theta}{\\cos\\theta\\sin^2\\theta}$",
+      "B": "$\\dfrac{\\cos^2\\theta-\\sin^2\\theta}{\\sin\\theta\\cos^2\\theta}$",
+      "C": "$\\dfrac{\\cos^2\\theta+\\sin^2\\theta}{\\cos\\theta\\sin^2\\theta}$",
+      "D": "$\\dfrac{\\cos^2\\theta-\\sin^2\\theta}{\\cos\\theta\\sin^2\\theta}$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 20,
+    "section": "sectionA",
+    "category": "圓的基本性質/Basic properties of circles",
+    "questionText": "圖中，$K,L,M,N$ 依次在同一圓上。$KL=LM$，且弦 $KM$ 與 $LN$ 相交於 $T$。若 $\\angle KNL=36^\\circ$ 及 $\\angle KTL=103^\\circ$，求 $\\angle KMN$。\nIn the figure, $K,L,M,N$ lie on a circle in that order. $KL=LM$, and chords $KM$ and $LN$ intersect at $T$. If $\\angle KNL=36^\\circ$ and $\\angle KTL=103^\\circ$, find $\\angle KMN$.",
+    "imageUrl": "q20.png",
+    "options": {
+      "A": "$36^\\circ$",
+      "B": "$41^\\circ$",
+      "C": "$67^\\circ$",
+      "D": "$77^\\circ$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 21,
+    "section": "sectionA",
+    "category": "圓及面積/Circles and areas",
+    "questionText": "圖中，$O$ 為圓心，弦 $KL$ 與弦 $MN$ 平行，分居 $O$ 的兩側。$KL=2a$、$MN=2b$，其中 $a>b>0$。已知兩弦至圓心的垂直距離之和為 $d$。梯形 $KLMN$ 的面積與 $\\triangle KOL$ 的面積之比為\nIn the figure, $O$ is the centre of a circle. The parallel chords $KL$ and $MN$ lie on opposite sides of $O$. $KL=2a$ and $MN=2b$, where $a>b>0$. The sum of their perpendicular distances from the centre is $d$. The ratio of the area of trapezium $KLMN$ to the area of $\\triangle KOL$ is",
+    "imageUrl": "q21.png",
+    "options": {
+      "A": "$\\dfrac{d^2(a+b)}{a(d^2-a^2+b^2)}$",
+      "B": "$\\dfrac{2d^2(a-b)}{a(d^2-a^2+b^2)}$",
+      "C": "$\\dfrac{2d^2(a+b)}{a(d^2-a^2+b^2)}$",
+      "D": "$\\dfrac{2d^2(a+b)}{a(d^2+a^2-b^2)}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 22,
+    "section": "sectionA",
+    "category": "正多邊形/Regular polygons",
+    "questionText": "一個正多邊形的兩個相鄰頂點及其中心構成一個三角形。該三角形的兩個底角各為其頂角的 $5/2$ 倍。下列何者正確？\nI. 連接每隔兩個頂點所得的正多邊形，其對角線數目為連接每隔一個頂點所得的正多邊形的一半。\nII. 由一個頂點出發，恰有 $6$ 條對角線短於通過中心的對角線。\nIII. 連接每隔一個頂點所得的正多邊形，其每個內角為 $120^\\circ$。\nTwo adjacent vertices and the centre of a regular polygon form a triangle. Each base angle of this triangle is $5/2$ times its vertex angle. Which of the following are true?\nI. The polygon formed by joining every third vertex has half as many diagonals as the polygon formed by joining alternate vertices.\nII. Exactly $6$ diagonals from a vertex are shorter than the diagonal through the centre.\nIII. The polygon formed by joining alternate vertices has interior angles of $120^\\circ$.",
+    "imageUrl": "q22.png",
+    "options": {
+      "A": "只有 III\nIII only",
+      "B": "只有 I\nI only",
+      "C": "只有 I 及 II\nI and II only",
+      "D": "只有 II 及 III\nII and III only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 23,
+    "section": "sectionA",
+    "category": "極坐標及反射/Polar coordinates and reflection",
+    "questionText": "在某極坐標系中，$O$ 為極點。點 $P$ 的極坐標為 $(r,\\theta)$，其中 $r>0$ 及 $0^\\circ<\\theta<90^\\circ$。$P$ 關於 $x$ 軸的反射像為 $Q$。若 $PQ=OP$，則 $Q$ 的極坐標為\nIn a polar coordinate system, $O$ is the pole. Point $P$ has polar coordinates $(r,\\theta)$, where $r>0$ and $0^\\circ<\\theta<90^\\circ$. $Q$ is the reflection of $P$ in the $x$-axis. If $PQ=OP$, then the polar coordinates of $Q$ are",
+    "imageUrl": "q23.png",
+    "options": {
+      "A": "$(r,330^\\circ)$",
+      "B": "$(r,315^\\circ)$",
+      "C": "$(r,300^\\circ)$",
+      "D": "$(r,345^\\circ)$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 24,
+    "section": "sectionA",
+    "category": "軌跡/Loci",
+    "questionText": "直角坐標平面上，動點 $P$ 在直線 $2x-y=7$ 上。$Q$ 為 $P$ 關於直線 $y=x$ 的反射像。設 $M$ 為 $PQ$ 上的一點，使得 $PM:MQ=1:2$（若 $P=Q$，則 $M=P$）。$M$ 的軌跡為\nIn the rectangular coordinate plane, moving point $P$ lies on the straight line $2x-y=7$. $Q$ is the reflection of $P$ in the line $y=x$. Let $M$ lie on $PQ$ such that $PM:MQ=1:2$ (with $M=P$ if $P=Q$). The locus of $M$ is",
+    "imageUrl": "q24.png",
+    "options": {
+      "A": "$2x-y=7$",
+      "B": "$5x-4y=-7$",
+      "C": "$4x-5y=7$",
+      "D": "$5x-4y=7$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 25,
+    "section": "sectionA",
+    "category": "直線圖像/Graphs of straight lines",
+    "questionText": "圖中，直線 $L_1:ax+by=1$ 與 $L_2:cx+dy=1$ 在正 $x$ 軸上的同一點 $P$ 相交。$L_1$ 與正 $y$ 軸相交於 $U$，$L_2$ 與負 $y$ 軸相交於 $V$。已知 $OU>OV$。下列何者正確？\nI. $a+c=0$。\nII. $b+d<0$。\nIII. 若 $L_1$ 與 $L_2$ 互相垂直，則 $a^2=-bd$。\nIn the figure, the straight lines $L_1:ax+by=1$ and $L_2:cx+dy=1$ meet at the same point $P$ on the positive $x$-axis. They meet the positive and negative $y$-axes at $U$ and $V$ respectively. It is given that $OU>OV$. Which of the following are true?\nI. $a+c=0$.\nII. $b+d<0$.\nIII. If $L_1$ and $L_2$ are perpendicular, then $a^2=-bd$.",
+    "imageUrl": "q25.png",
+    "options": {
+      "A": "只有 I\nI only",
+      "B": "只有 II\nII only",
+      "C": "只有 I 及 III\nI and III only",
+      "D": "只有 II 及 III\nII and III only"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 26,
+    "section": "sectionA",
+    "category": "圓方程/Equations of circles",
+    "questionText": "圓 $C$ 的圓心在 $x$ 軸上。圓 $C$ 通過 $(1,4)$ 及 $(7,2)$。求 $C$ 的方程。\nThe centre of circle $C$ lies on the $x$-axis. Circle $C$ passes through $(1,4)$ and $(7,2)$. Find its equation.",
+    "imageUrl": "q26.png",
+    "options": {
+      "A": "$(x-3)^2+y^2=20$",
+      "B": "$(x-3)^2+y^2=16$",
+      "C": "$(x-4)^2+y^2=25$",
+      "D": "$(x+3)^2+y^2=20$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 27,
+    "section": "sectionA",
+    "category": "期望值/Expected values",
+    "questionText": "某遊戲中，轉盤的三個區域分別標上 $A$、$B$ 及 $C$，面積之比為 $2:3:5$。指針停在各區域的概率與其面積成正比。停在 $A$ 或 $B$ 時分別獲 $3k$ 或 $k$ 分；停在 $C$ 時扣 $2k$ 分，其中 $k>0$。每次遊戲另獲固定的 $6$ 分。若一次遊戲的期望得分等於 $k$，則 $k=$\nIn a game, the three regions of a spinner are labelled $A$, $B$ and $C$, with areas in the ratio $2:3:5$. The probability of landing in each region is proportional to its area. Landing in $A$ or $B$ earns $3k$ or $k$ points respectively; landing in $C$ loses $2k$ points, where $k>0$. A fixed bonus of $6$ points is awarded for each game. If the expected score for one game is $k$, then $k=$",
+    "imageUrl": "q27.png",
+    "options": {
+      "A": "$\\dfrac{60}{19}$",
+      "B": "$\\dfrac{60}{11}$",
+      "C": "$6$",
+      "D": "$\\dfrac{20}{3}$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 28,
+    "section": "sectionA",
+    "category": "棒形圖及概率/Bar charts and probability",
+    "questionText": "圖中的棒形圖顯示某展覽一組導賞團各自的參加人數。每個導賞團的參加者互不重複。從全部參加者中隨機選出一人。該人來自一個有至少 $4$ 名參加者的導賞團的概率為\nThe bar chart shows the numbers of participants in a group of guided tours at an exhibition. No participant attends more than one tour. A participant is selected at random from all the participants. The probability that this participant attended a tour with at least $4$ participants is",
+    "imageUrl": "q28.png",
+    "options": {
+      "A": "$\\dfrac{9}{31}$",
+      "B": "$\\dfrac{17}{31}$",
+      "C": "$\\dfrac59$",
+      "D": "$\\dfrac{22}{31}$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 29,
+    "section": "sectionA",
+    "category": "框線圖/Box-and-whisker diagrams",
+    "questionText": "圖中的框線圖顯示兩組數據 $X$ 及 $Y$ 的分佈。把 $X$ 的每個數值乘以同一正數 $k$ 後，其四分位數間距與 $Y$ 的相同。此時 $X$ 的分佈域為\nThe box-and-whisker diagrams show the distributions of two sets of data $X$ and $Y$. Every value in $X$ is multiplied by the same positive number $k$ so that its inter-quartile range becomes equal to that of $Y$. The resulting range of $X$ is",
+    "imageUrl": "q29.png",
+    "options": {
+      "A": "$24$",
+      "B": "$30$",
+      "C": "$36$",
+      "D": "$48$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 30,
+    "section": "sectionA",
+    "category": "平均值、中位數及眾數/Mean, median and mode",
+    "questionText": "一組由 $9$ 個相異整數組成的數據的平均值為 $m$，中位數為 $m+2$。從該組數據中移去最小及最大數值，再加入兩個均等於 $m+2$ 的數值。已知原來最小及最大數值之和為 $2m$。下列關於新數據組的陳述何者正確？\nI. 平均值為 $m+2/9$。\nII. 中位數為 $m+2$。\nIII. 眾數恰好出現兩次。\nA set of $9$ distinct integers has mean $m$ and median $m+2$. Its least and greatest values are removed and two values both equal to $m+2$ are inserted. The sum of the original least and greatest values is $2m$. Which of the following statements about the new set are true?\nI. Its mean is $m+2/9$.\nII. Its median is $m+2$.\nIII. Its mode occurs exactly twice.",
+    "imageUrl": "q30.png",
+    "options": {
+      "A": "只有 II\nII only",
+      "B": "只有 I\nI only",
+      "C": "只有 I 及 III\nI and III only",
+      "D": "只有 II 及 III\nII and III only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 31,
+    "section": "sectionB",
+    "category": "代數分式/Algebraic fractions",
+    "questionText": "設 $p>2$。考慮代數式 $E=\\left(\\dfrac{x-p}{x+1}-\\dfrac{x-p}{x-1}\\right)\\div\\dfrac{x^2-p^2}{x^2-1}$。下列哪項依次為 $E$ 的最簡式，以及使原式沒有定義但該最簡式有定義的相異實數 $x$ 的數目？\nLet $p>2$. Consider $E=\\left(\\dfrac{x-p}{x+1}-\\dfrac{x-p}{x-1}\\right)\\div\\dfrac{x^2-p^2}{x^2-1}$. Which gives, respectively, the simplified expression for $E$ and the number of distinct real values of $x$ for which the original expression is undefined but the simplified expression is defined?",
+    "imageUrl": "q31.png",
+    "options": {
+      "A": "$-\\dfrac{2}{x+p}$, $3$",
+      "B": "$-\\dfrac{2}{x+p}$, $2$",
+      "C": "$-\\dfrac{2}{x-p}$, $3$",
+      "D": "$-\\dfrac{2}{x-p}$, $2$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 32,
+    "section": "sectionB",
+    "category": "對數線性關係/Linear relationships involving logarithms",
+    "questionText": "已知 $\\log_2 y$ 為 $\\log_4 x$ 的線性函數，其中 $x,y>0$。當 $x$ 乘以 $16$ 時，$y$ 除以 $8$。又當 $x=4$ 時，$y=32$。若 $xy^2=2^k$，則 $k$ 與 $\\log_2 x$ 的關係為\nIt is given that $\\log_2 y$ is a linear function of $\\log_4 x$, where $x,y>0$. Multiplying $x$ by $16$ divides $y$ by $8$. Also, $y=32$ when $x=4$. If $xy^2=2^k$, then the relation between $k$ and $\\log_2 x$ is",
+    "imageUrl": "q32.png",
+    "options": {
+      "A": "$k=13-2\\log_2 x$",
+      "B": "$k=10-\\frac32\\log_2 x$",
+      "C": "$k=13+\\frac12\\log_2 x$",
+      "D": "$k=13-\\frac12\\log_2 x$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 33,
+    "section": "sectionB",
+    "category": "二進制/Binary numerals",
+    "questionText": "設 $n$ 及 $m$ 為整數，且 $n>m\\ge3$。兩個二進制數分別由 $n$ 個及 $m$ 個連續的數字 $1$ 組成。兩數之積的二進制表示中，數字 $1$ 的數目為何？\nLet $n$ and $m$ be integers with $n>m\\ge3$. Two binary numerals consist of $n$ and $m$ consecutive digits $1$ respectively. How many digits $1$ are in the binary representation of their product?",
+    "imageUrl": "q33.png",
+    "options": {
+      "A": "$n$",
+      "B": "$m$",
+      "C": "$n+m-1$",
+      "D": "$n-m+1$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 34,
+    "section": "sectionB",
+    "category": "根與係數的關係/Relations between roots and coefficients",
+    "questionText": "設 $\\alpha$、$\\beta$ 為方程 $x^2-px+q=0$ 的相異實根，其中 $q\\ne0$。若 $\\alpha/\\beta+\\beta/\\alpha=7$，則 $p^2/q=$\nLet $\\alpha$ and $\\beta$ be distinct real roots of $x^2-px+q=0$, where $q\\ne0$. If $\\alpha/\\beta+\\beta/\\alpha=7$, then $p^2/q=$",
+    "imageUrl": "q34.png",
+    "options": {
+      "A": "$5$",
+      "B": "$7$",
+      "C": "$9$",
+      "D": "$14$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 35,
+    "section": "sectionB",
+    "category": "複數/Complex numbers",
+    "questionText": "設 $z=a+bi$，其中 $a,b$ 為實數且 $b\\ne0$。已知 $(3-2i)z$ 的虛部為其實部的兩倍。求 $a/b$。\nLet $z=a+bi$, where $a,b$ are real and $b\\ne0$. The imaginary part of $(3-2i)z$ is twice its real part. Find $a/b$.",
+    "imageUrl": "q35.png",
+    "options": {
+      "A": "$-\\dfrac14$",
+      "B": "$-\\dfrac18$",
+      "C": "$\\dfrac18$",
+      "D": "$8$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 36,
+    "section": "sectionB",
+    "category": "線性不等式解之域/Regions of linear inequalities",
+    "questionText": "圖中陰影三角形 $R$（包括邊界）由直線 $x=1$、$y=2x+1$ 及 $x+y=10$ 圍成。設 $(a,b)$ 為 $R$ 內或邊界上的任一點。下列何者必為正確？\nI. $a+b\\ge4$。\nII. $b-a\\ge3$。\nIII. $3a+b\\le16$。\nThe shaded triangular region $R$ (including its boundary) is bounded by the lines $x=1$, $y=2x+1$ and $x+y=10$. Let $(a,b)$ be any point in $R$ or on its boundary. Which of the following must be true?\nI. $a+b\\ge4$.\nII. $b-a\\ge3$.\nIII. $3a+b\\le16$.",
+    "imageUrl": "q36.png",
+    "options": {
+      "A": "只有 I\nI only",
+      "B": "只有 I 及 III\nI and III only",
+      "C": "只有 II\nII only",
+      "D": "只有 II 及 III\nII and III only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 37,
+    "section": "sectionB",
+    "category": "等比數列/Geometric sequences",
+    "questionText": "某等比數列的首項為 $a>0$，公比為 $r$。已知其第二項與第四項之和為 $-30$，而第三項為 $12$。下列何者正確？\nI. 首項的兩個可能值之積為 $144$。\nII. 首項與第五項之和可能為 $48$。\nIII. 若該數列的無限項之和存在，則其值為 $16$。\nA geometric sequence has first term $a>0$ and common ratio $r$. The sum of its second and fourth terms is $-30$, and its third term is $12$. Which of the following are true?\nI. The product of the two possible first terms is $144$.\nII. The sum of the first and fifth terms can be $48$.\nIII. If the sum to infinity exists, its value is $16$.",
+    "imageUrl": "q37.png",
+    "options": {
+      "A": "只有 II\nII only",
+      "B": "只有 I 及 III\nI and III only",
+      "C": "只有 I\nI only",
+      "D": "只有 II 及 III\nII and III only"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 38,
+    "section": "sectionB",
+    "category": "三角方程/Trigonometric equations",
+    "questionText": "設 $k$ 為常數且 $0\\lt k<1$。在 $0^\\circ\\le\\theta<360^\\circ$ 內，方程 $(\\cos\\theta-k)(\\sin\\theta-k)=0$ 恰有 $3$ 個相異根。則 $k=$\nLet $k$ be a constant with $0\\lt k<1$. In $0^\\circ\\le\\theta<360^\\circ$, the equation $(\\cos\\theta-k)(\\sin\\theta-k)=0$ has exactly $3$ distinct roots. Then $k=$",
+    "imageUrl": "q38.png",
+    "options": {
+      "A": "$\\dfrac14$",
+      "B": "$\\dfrac12$",
+      "C": "$\\dfrac{\\sqrt2}{2}$",
+      "D": "$\\dfrac{\\sqrt3}{2}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 39,
+    "section": "sectionB",
+    "category": "正弦函數圖像/Graphs of sine functions",
+    "questionText": "圖中為函數 $y=a\\sin(bx+c)$ 的部分圖像，其中 $a>0$、$b>0$，$0^\\circ\\le c<360^\\circ$，$x$ 以度為單位。圖像在 $x=2p$ 及 $x=8p$ 時達到相鄰的兩個最高點，在 $x=0$ 時正在上升，其中 $p>0$。則 $b$ 及 $c$ 分別為\nThe figure shows part of the graph of $y=a\\sin(bx+c)$, where $a>0$, $b>0$, $0^\\circ\\le c<360^\\circ$, and $x$ is measured in degrees. Consecutive maximum points occur at $x=2p$ and $x=8p$, and the graph is rising at $x=0$, where $p>0$. Then $b$ and $c$ are respectively",
+    "imageUrl": "q39.png",
+    "options": {
+      "A": "$60/p,\\ 330^\\circ$",
+      "B": "$120/p,\\ 210^\\circ$",
+      "C": "$45/p,\\ 0^\\circ$",
+      "D": "$60/p,\\ 30^\\circ$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 40,
+    "section": "sectionB",
+    "category": "圓的切線/Tangents to circles",
+    "questionText": "圖中，$TK$ 及 $TL$ 為圓在 $K$ 及 $L$ 的切線。點 $M$ 在優弧 $KL$ 上，而 $KM$ 與 $TL$ 的延長線相交於 $N$。已知 $\\angle KTL=\\alpha$ 及 $\\angle KNL=\\beta$，其中 $N,L,T$ 依次在一直線上。已知 $N,M,K$ 亦依次在一直線上。求 $\\angle LKM$。\nIn the figure, $TK$ and $TL$ are tangents to a circle at $K$ and $L$. Point $M$ lies on the major arc $KL$, and $KM$ meets the straight line $TL$ produced at $N$. It is given that $\\angle KTL=\\alpha$ and $\\angle KNL=\\beta$, with $N,L,T$ on a straight line in that order. It is also given that $N,M,K$ lie on a straight line in that order. Find $\\angle LKM$.",
+    "imageUrl": "q40.png",
+    "options": {
+      "A": "$90^\\circ-\\alpha/2+\\beta$",
+      "B": "$90^\\circ+\\alpha/2-\\beta$",
+      "C": "$180^\\circ-\\alpha-\\beta$",
+      "D": "$90^\\circ-\\alpha/2-\\beta$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 41,
+    "section": "sectionB",
+    "category": "圓與直線相切/Tangency of circles and straight lines",
+    "questionText": "設 $p>0$。圓 $C$ 的圓心在直線 $y=x+p$ 上，且其 $x$ 坐標為正。$C$ 與 $x$ 軸及直線 $5x-12y+32p=0$ 均相切。求 $C$ 的方程。\nLet $p>0$. The centre of circle $C$ lies on the straight line $y=x+p$ and has a positive $x$-coordinate. Circle $C$ is tangent to both the $x$-axis and the straight line $5x-12y+32p=0$. Find the equation of $C$.",
+    "imageUrl": "q41.png",
+    "options": {
+      "A": "$\\left(x-\\dfrac{7p}{20}\\right)^2+\\left(y-\\dfrac{27p}{20}\\right)^2=\\left(\\dfrac{27p}{20}\\right)^2$",
+      "B": "$\\left(x-\\dfrac{7p}{6}\\right)^2+\\left(y-\\dfrac{13p}{6}\\right)^2=\\left(\\dfrac{13p}{6}\\right)^2$",
+      "C": "$\\left(x-\\dfrac{33p}{20}\\right)^2+\\left(y-\\dfrac{53p}{20}\\right)^2=\\left(\\dfrac{53p}{20}\\right)^2$",
+      "D": "$\\left(x-\\dfrac{11p}{2}\\right)^2+\\left(y-\\dfrac{13p}{2}\\right)^2=\\left(\\dfrac{13p}{2}\\right)^2$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 42,
+    "section": "sectionB",
+    "category": "垂心/Orthocentres",
+    "questionText": "三角形 $KLM$ 的頂點 $K=(0,0)$、$L=(6,2)$，其垂心 $H$ 位於直線 $y=x-9$ 上，而 $M$ 位於直線 $y=2x+5$ 上。已知 $M$ 的 $x$ 坐標為正，求此坐標。\nTriangle $KLM$ has vertices $K=(0,0)$ and $L=(6,2)$. Its orthocentre $H$ lies on the straight line $y=x-9$, and $M$ lies on the straight line $y=2x+5$. Given that the x-coordinate of $M$ is positive, find this coordinate.",
+    "imageUrl": "q42.png",
+    "options": {
+      "A": "$2$",
+      "B": "$4$",
+      "C": "$5$",
+      "D": "$6$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 43,
+    "section": "sectionB",
+    "category": "排成一列/Arrangements in a row",
+    "questionText": "將 $8$ 件不同的展品排成一列，其中 $A$、$B$、$C$、$D$ 及 $E$ 為五件指定展品。已知 $A$ 在 $B$ 的左方，兩者之間恰有兩件展品，而 $C$ 必須在兩者之間。若 $D$ 在 $A$ 的左方且 $E$ 在 $B$ 的右方，則可排成多少不同的列？\nEight distinct exhibits are arranged in a row, with $A$, $B$, $C$, $D$ and $E$ being five specified exhibits. Exactly two exhibits lie between $A$ and $B$, with $A$ to the left of $B$ and $C$ between them. If $D$ is to the left of $A$ and $E$ is to the right of $B$, how many different rows can be formed?",
+    "imageUrl": "q43.png",
+    "options": {
+      "A": "$120$",
+      "B": "$144$",
+      "C": "$216$",
+      "D": "$240$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 44,
+    "section": "sectionB",
+    "category": "概率/Probability",
+    "questionText": "袋 $U$ 內有 $3$ 張寫上數字 $1$ 的卡及 $2$ 張寫上數字 $0$ 的卡；袋 $V$ 內有 $1$ 張寫上數字 $1$ 的卡及 $4$ 張寫上數字 $0$ 的卡。先從 $U$ 隨機抽一張卡，不放回。若抽得 $1$，便從 $V$ 隨機抽一張；若抽得 $0$，則從 $U$ 再隨機抽一張。求兩張卡上的數字之和為 $1$ 的概率。\nBag $U$ contains three cards marked $1$ and two cards marked $0$; bag $V$ contains one card marked $1$ and four cards marked $0$. A card is drawn at random from $U$ without replacement. If it shows $1$, a card is drawn at random from $V$; if it shows $0$, a second card is drawn at random from $U$. Find the probability that the sum of the numbers on the two cards is $1$.",
+    "imageUrl": "q44.png",
+    "options": {
+      "A": "$\\dfrac{3}{10}$",
+      "B": "$\\dfrac{12}{25}$",
+      "C": "$\\dfrac{18}{25}$",
+      "D": "$\\dfrac{39}{50}$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 45,
+    "section": "sectionB",
+    "category": "統計數據的移除/Removal of statistical observations",
+    "questionText": "一組數據由 $11$ 個相異實數組成，平均值為 $m$，中位數為 $t$，方差為 $v>0$。移去兩個數值 $m-d$ 及 $m+d$，其中 $d>0$，而其餘 $9$ 個數值的方差為 $w$。已知 $d^2=v/2$，且 $m-d\\lt t\\lt m+d$。下列何者正確？\nI. 餘下數據的平均值為 $m+d/9$。\nII. 餘下數據的中位數為 $t$。\nIII. $w=10v/9$。\nA set of data consists of $11$ distinct real numbers with mean $m$, median $t$ and variance $v>0$. Two values $m-d$ and $m+d$, where $d>0$, are removed, leaving nine values with variance $w$. It is given that $d^2=v/2$ and that $m-d\\lt t\\lt m+d$. Which of the following are true?\nI. The remaining data have mean $m+d/9$.\nII. The remaining median is $t$.\nIII. $w=10v/9$.",
+    "imageUrl": "q45.png",
+    "options": {
+      "A": "只有 I\nI only",
+      "B": "只有 II\nII only",
+      "C": "只有 I 及 III\nI and III only",
+      "D": "只有 II 及 III\nII and III only"
+    },
+    "correctAnswer": "D"
+  }
+]

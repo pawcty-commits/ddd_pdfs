@@ -1,0 +1,115 @@
+{
+  "setId": "ENG2-006",
+  "paper": "ENG-P2",
+  "title": "English Language Paper 2 Writing – Mock Paper 6",
+  "notice": "Unofficial mock paper · for revision only",
+  "durationMin": 120,
+  "instructions": [
+    "This paper consists of two parts, Part A and Part B. Answer Question 1 in Part A and ONE question from Part B.",
+    "Part A: write about 200 words. Part B: write about 400 words.",
+    "Do not use your real name. If you need a name, use 'Chris Wong'.",
+    "You may use the information given in a question, but do not simply copy it."
+  ],
+  "partA": {
+    "q": "1",
+    "wordsGuide": 200,
+    "genre": "email",
+    "register": "semi-formal",
+    "topicTag": "SCHOOL",
+    "hkLocal": true,
+    "role": "a student helping to plan a science lesson",
+    "audience": "the science teacher",
+    "purpose": [
+      "recommend",
+      "justify",
+      "reassure"
+    ],
+    "stance": "n/a",
+    "prompt": "Your Hong Kong school is hiring microscopes for a class science lesson. Your science teacher has sent you the notice below and wants every pupil to spend at least five minutes looking through a microscope individually. Write an email to your teacher recommending one package, justifying your choice against the other using the figures, and explaining how you would meet the teacher’s concern.",
+    "contentPoints": [
+      "Recommend one package and compare the two using the figures.",
+      "Explain how every pupil will have at least five minutes of individual viewing time."
+    ],
+    "input": {
+      "type": "notice",
+      "id": "P2-A-1",
+      "description": "Short hire notice with five text items and a black-and-white photograph of a microscope on a school laboratory bench. The photograph contains no additional information.",
+      "items": [
+        "Class size: 30 pupils",
+        "Hire budget: HK$550",
+        "Option A: 6 microscopes for 35 minutes; HK$360",
+        "Option B: 10 microscopes for 20 minutes; HK$540",
+        "Choose one package only; changeovers included in hire time"
+      ],
+      "caption": "Class size: 30 pupils • Hire budget: HK$550 • Option A: 6 microscopes for 35 minutes; HK$360 • Option B: 10 microscopes for 20 minutes; HK$540 • Choose one package only; changeovers included in hire time"
+    }
+  },
+  "partB": [
+    {
+      "q": "2",
+      "wordsGuide": 400,
+      "genre": "essay",
+      "register": "formal",
+      "topicTag": "HEALTH",
+      "hkLocal": true,
+      "role": "a secondary student",
+      "audience": "English teacher and classmates",
+      "purpose": [
+        "discuss",
+        "evaluate"
+      ],
+      "stance": "discuss",
+      "prompt": "Should every Hong Kong secondary pupil learn to cook a simple meal before graduation? Your school can free exactly six lesson hours annually; its only teaching kitchen holds 18 pupils maximum; no extra staff can be hired. Write an essay discussing both sides, specifying displaced lessons, rotations within these limits, provision for home cooks and dietary restrictions, and your position."
+    },
+    {
+      "q": "3",
+      "wordsGuide": 400,
+      "genre": "speech",
+      "register": "semi-formal",
+      "topicTag": "SCHOOL",
+      "hkLocal": true,
+      "role": "student union chairperson",
+      "audience": "fellow students and teachers at morning assembly",
+      "purpose": [
+        "announce",
+        "explain",
+        "persuade"
+      ],
+      "stance": "n/a",
+      "prompt": "As student union chairperson in Hong Kong, announce a one-month trial of phone-free Friday lunches; urgent calls remain allowed. It becomes permanent only if at least 70% of respondents support it; feedback closes the Monday after the final Friday. Write a speech explaining procedures, reasons, feedback, deadline and criterion, encouraging cooperation."
+    },
+    {
+      "q": "4",
+      "wordsGuide": 400,
+      "genre": "formal letter",
+      "register": "formal",
+      "topicTag": "CULT",
+      "hkLocal": true,
+      "role": "a secondary student",
+      "audience": "the school principal",
+      "purpose": [
+        "propose",
+        "justify",
+        "respond"
+      ],
+      "stance": "n/a",
+      "prompt": "Your Hong Kong school is considering giving pupils paper planners. The principal argues that free phone apps already do the job. Write a formal letter proposing one specific paper-planner scheme for 60 pupils within HK$900, explaining its benefits compared with apps and responding to the principal’s objection."
+    },
+    {
+      "q": "5",
+      "wordsGuide": 400,
+      "genre": "story",
+      "register": "semi-formal",
+      "topicTag": "TEEN",
+      "hkLocal": false,
+      "role": "a short story competition entrant",
+      "audience": "competition judges and general readers",
+      "purpose": [
+        "entertain",
+        "narrate"
+      ],
+      "stance": "narrative",
+      "prompt": "A short story competition invites entries about an unexpected encounter in an ordinary place. Write a story in which the umbrella is important to what happens, beginning with this sentence: “The lift stopped between floors, and the stranger beside me was holding my umbrella.”"
+    }
+  ]
+}

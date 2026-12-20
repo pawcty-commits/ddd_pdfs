@@ -1,0 +1,43 @@
+{
+  "paperTitleZh": "物理 全新模擬卷 — 卷二 選修 A 天文學及航天科學（結構題）",
+  "paperTitle": "Physics Mock — Paper 2 Elective A (Structured)",
+  "durationMinutes": 60,
+  "totalMarks": 10,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "A",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "中難",
+      "figureSpecId": "F5-P2ASQ",
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "兩個相距 $120\\ \\text{km}$ 的球形小天體 J 和 K，在圖示瞬間可視為位置固定。兩者球心連線上，坐標 $x$ 從 J 的球心量起，向 K 為正。探測儀在兩點量得的淨引力場強度分別為 $-0.0800\\ \\text{m s}^{-2}$（$x=40.0\\ \\text{km}$）及 $+0.0175\\ \\text{m s}^{-2}$（$x=80.0\\ \\text{km}$）。兩個天體均可視為球對稱，所有測點位於天體外。設兩者的質量分別為 $M_J,M_K$，忽略其他天體的引力及兩天體在量度期間的移動。取光速 $3.00\\times10^8\\ \\text{m s}^{-1}$。 J、K 的半徑分別為 $12.0\\ \\text{km}$ 及 $9.0\\ \\text{km}$，兩者面向對方的球面上各有一個無線電收發器。\n以 $GM_J$ 及 $GM_K$ 為未知數，根據兩個量度結果列出兩條方程。（2 分）",
+          "questionTextEn": "Two spherical small bodies J and K are $120\\ \\text{km}$ apart and may be regarded as fixed in position at the instant shown. On their line of centres, coordinate $x$ is measured from the centre of J towards K. A probe measures net gravitational field strengths of $-0.0800\\ \\text{m s}^{-2}$ at $x=40.0\\ \\text{km}$ and $+0.0175\\ \\text{m s}^{-2}$ at $x=80.0\\ \\text{km}$. Both bodies are spherically symmetric and all measurement points are outside them. Their masses are $M_J,M_K$. Neglect other gravitational fields and the motion of the bodies during measurement. Take the speed of light as $3.00\\times10^8\\ \\text{m s}^{-1}$. J and K have radii of $12.0\\ \\text{km}$ and $9.0\\ \\text{km}$ respectively, and each carries a radio transceiver on its surface facing the other body.\nUsing $GM_J$ and $GM_K$ as unknowns, write two equations from the measurements. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "求 $GM_J$ 及 $GM_K$ 的數值。（2 分）",
+          "questionTextEn": "Find numerical values of $GM_J$ and $GM_K$. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "求兩天體之間淨引力場為零的位置 $x_0$，並求無線電訊號在該處與 J 的收發器之間往返所需的時間。忽略收發器的處理時間。（3 分）",
+          "questionTextEn": "Find the position $x_0$ of zero net gravitational field between the bodies and the radio round-trip time between that position and the transceiver on J. Neglect transceiver processing time. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "d",
+          "questionTextZh": "現有四個候選探測儀位置，$x=70.0,71.0,73.0,75.0\\ \\text{km}$。要求淨引力場強度的量值不超過 $0.0040\\ \\text{m s}^{-2}$，且與 K 的收發器之間的無線電往返時間不超過 $0.260\\ \\text{ms}$。忽略收發器的處理時間。以計算判斷哪一位置符合兩個要求。（3 分）",
+          "questionTextEn": "Four candidate probe positions are $x=70.0,71.0,73.0,75.0\\ \\text{km}$. The magnitude of the net gravitational field must not exceed $0.0040\\ \\text{m s}^{-2}$, and the radio round-trip time to the transceiver on K must not exceed $0.260\\ \\text{ms}$. Neglect transceiver processing time. Determine by calculation which position meets both requirements. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    }
+  ]
+}

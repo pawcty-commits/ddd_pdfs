@@ -1,0 +1,464 @@
+[
+  {
+    "questionNumber": 1,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "一個沿直線移動的光學定位頭的加速度線圖如圖。在圖示時段內，它的位移為零。\n(1) 在 $t=1.4\\ \\text{s}$ 時，速率為零。\n(2) 初速度為負。\n(3) 末速度為正。\n哪些陳述正確？\nAn optical positioning head moves along a straight line. Its acceleration graph is shown. Its displacement over the interval is zero.\n(1) At $t=1.4\\ \\text{s}$ its speed is zero.\n(2) The initial velocity is negative.\n(3) The final velocity is positive.\nWhich statements are correct?",
+    "imageUrl": "q1.png",
+    "options": {
+      "A": "只有 (1) 及 (3)\n(1) and (3) only",
+      "B": "只有 (3)\n(3) only",
+      "C": "只有 (1) 及 (2)\n(1) and (2) only",
+      "D": "只有 (2)\n(2) only"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 2,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "一個測試升降架由靜止開始向上移動，須在較高的標記處靜止。可選的向上及向下加速度量值上限分別為 $a$ 及 $3a$，沒有速率限制。\n(1) 若兩個加速度上限互換，最高速率會增加。\n(2) 最短行程中，加速階段的位移是減速階段的三倍。\n(3) 最短行程中，加速階段的時間是減速階段的三倍。\n哪些陳述正確？\nA test lifting frame starts from rest and must stop at a higher marker. The limits on upward and downward acceleration magnitudes are $a$ and $3a$ respectively, with no speed limit.\n(1) If the two acceleration limits are interchanged, the peak speed increases.\n(2) In the shortest journey, the displacement during acceleration is three times that during braking.\n(3) In the shortest journey, the acceleration stage lasts three times the braking stage.\nWhich statements are correct?",
+    "imageUrl": "q2.png",
+    "options": {
+      "A": "只有 (3)\n(3) only",
+      "B": "只有 (1) 及 (3)\n(1) and (3) only",
+      "C": "只有 (2) 及 (3)\n(2) and (3) only",
+      "D": "只有 (1)\n(1) only"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 3,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "一個掃描探頭沿直線作勻加速運動。以固定起點量度的三個位置為：$t=0$ 時 $x=7.2\\ \\text{cm}$，$t=1.6\\ \\text{s}$ 時 $x=4.8\\ \\text{cm}$，$t=3.2\\ \\text{s}$ 時 $x=8.8\\ \\text{cm}$。哪一個位置在整段運動中恰好經過兩次？\nA scanning probe moves with constant acceleration along a straight line. Its positions from a fixed origin are $x=7.2\\ \\text{cm}$ at $t=0$, $x=4.8\\ \\text{cm}$ at $t=1.6\\ \\text{s}$ and $x=8.8\\ \\text{cm}$ at $t=3.2\\ \\text{s}$. Which position is passed exactly twice during the interval?",
+    "imageUrl": "q3.png",
+    "options": {
+      "A": "$4.0\\ \\text{cm}$",
+      "B": "$6.4\\ \\text{cm}$",
+      "C": "$7.6\\ \\text{cm}$",
+      "D": "$8.4\\ \\text{cm}$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 4,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "兩件相互扣合的實驗模組在光滑水平面上以共同速度向北移動。解除扣合後，兩模組的速度方向如圖。質量較大的模組速率為 $w$。兩模組的質量比（較大：較小）為 $5:3$。原來的共同速率是多少？\nTwo interlocked experimental modules move north together on a smooth horizontal surface. After release, their velocity directions are as shown. The heavier module has speed $w$. The mass ratio (heavier : lighter) is $5:3$. What was their common speed?",
+    "imageUrl": "q4.png",
+    "options": {
+      "A": "$\\frac{3}{8}w$",
+      "B": "$\\frac{5}{8}w$",
+      "C": "$\\frac{5}{6}w$",
+      "D": "$\\frac{8}{5}w$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 5,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "兩個假想球形天體 J、K 的表面重力加速度相同，半徑之比為 $8:27$。兩個探測器各自在其天體表面上方相同高度 $h$ 作圓周運動，角速度相同。忽略天體自轉及其他天體的影響。設 J 的半徑為 $R$。$h/R$ 及兩探測器的速率之比（J：K）分別為何？\nTwo hypothetical spherical bodies J and K have equal surface gravitational accelerations and radii in the ratio $8:27$. A probe moves in a circular orbit at the same height $h$ above each body; their angular speeds are equal. Neglect rotation of the bodies and other gravitational influences. Let the radius of J be $R$. What are $h/R$ and the ratio of probe speeds (J:K), respectively?",
+    "imageUrl": "q5.png",
+    "options": {
+      "A": "$0.900$; $4:9$",
+      "B": "$0.583$; $2:5$",
+      "C": "$1.111$; $8:17$",
+      "D": "$1.375$; $1:2$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 6,
+    "section": "A",
+    "category": "波動/Wave Motion",
+    "questionText": "一個波源由 $t=0$ 開始，每隔一個週期 $T$ 同時向界面兩側發出一個波峰。圖示波列充分展開後，波源發出一個波峰時的波峰位置；$t<0$ 時兩側介質未受擾動。探測器 J 固定於界面左方 $47\\ \\text{cm}$ 處，K 可放在界面右方 $24$ 至 $76\\ \\text{cm}$ 處。兩者由 $t=0$ 開始記錄。首次同時接收到波峰時，K 須較 J 已接收到更多波峰，而且該時刻須早於 $4T$。K 與界面的最大可行距離及該時刻 K 接收到的波峰序號（由第一個起計）分別為何？\nFrom $t=0$, a source emits one crest simultaneously into each side of an interface every period $T$. The diagram is a schematic snapshot of the established wave trains at an instant of crest emission; both media are undisturbed for $t<0$. Detector J is fixed $47\\ \\text{cm}$ to the left of the interface; K can be placed $24$ to $76\\ \\text{cm}$ to its right. Both record from $t=0$. At their first simultaneous crest arrival, K must have received more crests than J, and that instant must precede $4T$. What are the greatest feasible distance of K from the interface and the ordinal number of the crest reaching K at that instant (counting from the first crest)?",
+    "imageUrl": "q6.png",
+    "options": {
+      "A": "$28.5\\ \\text{cm}$; $3$",
+      "B": "$70.5\\ \\text{cm}$; $2$",
+      "C": "$49.5\\ \\text{cm}$; $3$",
+      "D": "$49.5\\ \\text{cm}$; $2$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 7,
+    "section": "A",
+    "category": "波動/Wave Motion",
+    "questionText": "圖中顯示同一列正弦橫波在兩個固定探測位置 J、K 的位移－時間線圖。J 位於 K 左方 $17\\ \\text{cm}$。波長介乎 $22\\ \\text{cm}$ 與 $30\\ \\text{cm}$ 之間。波的傳播方向及波長是哪一組？\nThe displacement–time graphs of a sinusoidal transverse wave at fixed detectors J and K are shown. J is $17\\ \\text{cm}$ to the left of K. The wavelength is between $22\\ \\text{cm}$ and $30\\ \\text{cm}$. Which pair gives the propagation direction and wavelength?",
+    "imageUrl": "q7.png",
+    "options": {
+      "A": "向右；$28.0\\ \\text{cm}$\nRight; $28.0\\ \\text{cm}$",
+      "B": "向左；$28.0\\ \\text{cm}$\nLeft; $28.0\\ \\text{cm}$",
+      "C": "向右；$25.5\\ \\text{cm}$\nRight; $25.5\\ \\text{cm}$",
+      "D": "向左；$25.5\\ \\text{cm}$\nLeft; $25.5\\ \\text{cm}$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 8,
+    "section": "A",
+    "category": "波動/Wave Motion",
+    "questionText": "兩個狹縫試驗使用同一單色波源。圖示遠處在中央方向兩側的相對強度（橫軸為 $\\sin\\theta$）。試驗 J 的狹縫闊度固定；試驗 K 的狹縫闊度後來改為原來的 $3/5$。若波源的頻率亦增至原來的 $5/4$，K 的新中央亮區闊度與 J 的原有中央亮區闊度之比為何？假設波速不變。在此試驗範圍內，中央亮區在所示橫軸上的闊度與波長成正比，與狹縫闊度成反比。\nTwo single-slit trials use the same monochromatic source. The far-field relative intensity on either side of the central direction is shown (horizontal axis $\\sin\\theta$). The slit width of J is fixed; the width of K is then changed to $3/5$ of its initial value. The source frequency is also increased by a factor $5/4$. What is the ratio of the new central maximum width of K to the original central maximum width of J, measured on the horizontal axis? Assume constant wave speed. In this test range the central maximum width on the plotted axis is proportional to wavelength and inversely proportional to slit width.",
+    "imageUrl": "q8.png",
+    "options": {
+      "A": "$21:40$",
+      "B": "$14:15$",
+      "C": "$7:5$",
+      "D": "$35:24$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 9,
+    "section": "A",
+    "category": "波動/Wave Motion",
+    "questionText": "一束光由透明介質 J 射向介質 K 的平面分界面。圖中 J、K 的折射率分別為 $1.72$ 及 $1.29$。光線在 J 中與分界面成 $\\phi$，可選的 $\\phi$ 為下列四值。若要發生全內反射，並使反射光線與入射光線（兩者傳播方向）的夾角至少為 $64^\\circ$，應選哪一個？\nA ray in transparent medium J strikes a plane interface with K. The refractive indices are $1.72$ and $1.29$ respectively. The ray in J makes angle $\\phi$ with the interface. Which available value of $\\phi$ permits total internal reflection and gives an angle of at least $64^\\circ$ between the propagation directions of the incident and reflected rays?",
+    "imageUrl": "q9.png",
+    "options": {
+      "A": "$26^\\circ$",
+      "B": "$36^\\circ$",
+      "C": "$43^\\circ$",
+      "D": "$57^\\circ$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 10,
+    "section": "A",
+    "category": "波動/Wave Motion",
+    "questionText": "一條兩端固定的均勻弦線可在頻率 $f$ 及 $\\frac{7}{5}f$ 形成駐波。在兩頻率之間恰有一個可形成駐波的頻率。\n(1) 兩頻率之差等於基頻的兩倍。\n(2) 將弦線長度減至原來的 $5/7$（波速不變）後，原有較高頻率對應七個波腹。\n(3) 較低頻率對應六個波腹。\n哪些陳述正確？\nA uniform string fixed at both ends forms stationary waves at frequencies $f$ and $\\frac{7}{5}f$. Exactly one other stationary-wave frequency lies between them.\n(1) The frequency difference equals twice the fundamental frequency.\n(2) After shortening the string to $5/7$ of its length (wave speed unchanged), the original higher frequency corresponds to seven antinodes.\n(3) The lower frequency corresponds to six antinodes.\nWhich statements are correct?",
+    "imageUrl": "q10.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (1) 及 (3)\n(1) and (3) only",
+      "C": "只有 (2)\n(2) only",
+      "D": "只有 (1) 及 (2)\n(1) and (2) only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 11,
+    "section": "A",
+    "category": "波動/Wave Motion",
+    "questionText": "一個理想薄凸透鏡用於檢視刻度片。兩個刻度片分別位於透鏡左方 $u$ 及 $3u$ 處。焦距 $f$ 滿足 $u<f<3u$。兩片的像分別為同樣大小的正立像及倒立像（兩片本身大小相同）。焦距是多少？\nAn ideal thin convex lens is used to inspect graduated plates. Two plates are placed separately at distances $u$ and $3u$ to the left of the lens. The focal length satisfies $u<f<3u$. Their images are respectively upright and inverted with equal image sizes (the plates have equal object sizes). What is the focal length?",
+    "imageUrl": "q11.png",
+    "options": {
+      "A": "$1.50u$",
+      "B": "$2.00u$",
+      "C": "$2.50u$",
+      "D": "$2.75u$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 12,
+    "section": "A",
+    "category": "波動/Wave Motion",
+    "questionText": "一塊平面鏡和一個不對稱方向標記置於水平面上。圖為初始俯視圖。鏡在原處逆時針旋轉 $19^\\circ$，同時標記逆時針旋轉 $47^\\circ$；兩者均繞各自的中心旋轉。\n(1) 鏡中標記的方向相對初始鏡像順時針旋轉 $9^\\circ$。\n(2) 鏡轉動後，鏡中標記的左右定向與實物相同。\n(3) 若標記改為順時針旋轉 $47^\\circ$，鏡中標記的方向相對初始鏡像逆時針旋轉 $85^\\circ$。\n哪些陳述正確？\nA plane mirror and an asymmetric direction marker stand on a horizontal surface. The initial top view is shown. The mirror rotates anticlockwise by $19^\\circ$ while the marker rotates anticlockwise by $47^\\circ$, each about its own centre.\n(1) The image marker turns clockwise by $9^\\circ$ relative to its initial image.\n(2) After rotating the mirror, the image marker has the same handedness as the object.\n(3) If the object marker instead turns clockwise by $47^\\circ$, the image marker turns anticlockwise by $85^\\circ$ relative to its initial image.\nWhich statements are correct?",
+    "imageUrl": "q12.png",
+    "options": {
+      "A": "只有 (1) 及 (3)\n(1) and (3) only",
+      "B": "只有 (3)\n(3) only",
+      "C": "只有 (2) 及 (3)\n(2) and (3) only",
+      "D": "只有 (2)\n(2) only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 13,
+    "section": "A",
+    "category": "波動/Wave Motion",
+    "questionText": "兩個互不相干的聲源 J、K 在兩個探測器 P、Q 處產生聲波。圖示各聲源單獨以基準輸出運作時的聲強。兩聲源可分別以基準輸出的 $x$ 倍及 $y$ 倍運作，其各自產生的聲強亦按相同比例改變。$x,y\\geq0$，且 $x+y\\leq1$。Q 的總聲強級不得超過 $10\\log_{10}5\\ \\text{dB}$。以圖中的聲強單位 $I_0$ 為參考，聲強級定義為 $10\\log_{10}(I/I_0)$。P 的最高可行聲強級是多少？\nTwo mutually incoherent sound sources J and K produce waves at detectors P and Q. The graph shows intensities when each source operates separately at its reference output. The sources may operate at factors $x$ and $y$ of their reference outputs, with their individual intensities scaling by the same factors. Here $x,y\\geq0$ and $x+y\\leq1$. The total sound intensity level at Q must not exceed $10\\log_{10}5\\ \\text{dB}$. Using the graph intensity unit $I_0$ as the reference, the sound intensity level is defined as $10\\log_{10}(I/I_0)$. What is the greatest feasible sound intensity level at P?",
+    "imageUrl": "q13.png",
+    "options": {
+      "A": "$6.02\\ \\text{dB}$",
+      "B": "$8.75\\ \\text{dB}$",
+      "C": "$9.33\\ \\text{dB}$",
+      "D": "$9.54\\ \\text{dB}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 14,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "一個帶負電的測試粒子在真空中在紙面內穿過均勻電場。圖示粒子在場內的兩個位置及速度方向。兩位置的速率相同，且方向互相垂直。忽略重力。電場方向是哪一個？\nA negatively charged test particle moves in the plane of the page through a uniform electric field in vacuum. Two positions and velocity directions within the field are shown. Its speeds at the two positions are equal, and the velocity directions are perpendicular. Neglect gravity. What is the direction of the electric field?",
+    "imageUrl": "q14.png",
+    "options": {
+      "A": "向上\nUpwards",
+      "B": "向左\nLeft",
+      "C": "向下\nDownwards",
+      "D": "向右\nRight"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 15,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "圖示非歐姆導體 J、K 的電流–電壓線圖。分別將 J、K 單獨接駁到同一個具有恆定內阻的電源時，電流分別為 $2.50\\ \\text{A}$ 及 $3.00\\ \\text{A}$。電源的電動勢及內阻不變。現把兩導體串聯接駁到該電源。電流及 J 與 K 的電阻之比（J：K，以小數表示）分別為何？\nThe current–voltage graphs of non-ohmic conductors J and K are shown. When J and K are connected separately to the same supply with constant internal resistance, the currents are $2.50\\ \\text{A}$ and $3.00\\ \\text{A}$ respectively. The emf and internal resistance of the supply remain unchanged. The two conductors are now connected in series to that supply. What are the current and the resistance ratio J:K (expressed as a decimal), respectively?",
+    "imageUrl": "q15.png",
+    "options": {
+      "A": "$1.50\\ \\text{A}$; $0.778$",
+      "B": "$1.75\\ \\text{A}$; $1.034$",
+      "C": "$2.00\\ \\text{A}$; $1.121$",
+      "D": "$1.75\\ \\text{A}$; $0.967$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 16,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "兩個電阻器 J、K 串聯，電阻分別為 $3R$ 及 $7R$，各自的額定功率分別為 $P$ 及 $2P$。電源電壓可調。\n(1) 在安全的最高電壓下，總耗散功率為 $20P/7$。\n(2) 逐漸增加電壓時，K 先達到額定功率。\n(3) 將兩電阻器改為並聯時，K 仍先達到額定功率。\n哪些陳述正確？\nResistors J and K are connected in series, with resistances $3R$ and $7R$ and respective power ratings $P$ and $2P$. The supply voltage is adjustable.\n(1) At the highest safe voltage the total power dissipation is $20P/7$.\n(2) As the voltage rises, K reaches its power rating first.\n(3) If the two resistors are reconnected in parallel, K still reaches its power rating first.\nWhich statements are correct?",
+    "imageUrl": "q16.png",
+    "options": {
+      "A": "只有 (2)\n(2) only",
+      "B": "只有 (1) 及 (3)\n(1) and (3) only",
+      "C": "只有 (1) 及 (2)\n(1) and (2) only",
+      "D": "只有 (1)\n(1) only"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 17,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "兩條均勻導電帶 J、K 的初始長度及截面積相同，J 的電阻率是 K 的 $7/4$。將 J 拉長至原長的 $s$ 倍，將 K 壓短至原長的 $4/5$；兩帶各自體積及電阻率保持不變。若變形後 J、K 的電阻之比為 $63:16$，$s$ 是多少？\nTwo uniform conducting ribbons J and K initially have the same length and cross-sectional area. The resistivity of J is $7/4$ of that of K. J is stretched to $s$ times its original length and K is shortened to $4/5$ of its original length; each ribbon retains its volume and resistivity. If the final resistance ratio J:K is $63:16$, what is $s$?",
+    "imageUrl": "q17.png",
+    "options": {
+      "A": "$0.96$",
+      "B": "$1.2$",
+      "C": "$1.5$",
+      "D": "$1.8$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 18,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "一個可充電的記錄器以不同模式運作，圖示流入電池的電流隨時間的變化（負值代表放電）。開始時電池儲存 $19.2\\ \\text{kC}$ 電荷，容量為 $25.2\\ \\text{kC}$；在充電階段若達容量上限，多餘電荷不儲存。四小時後電池內仍儲存多少電荷？\nA rechargeable logger operates in different modes. The graph shows current into its battery (negative for discharge). Initially the stored charge is $19.2\\ \\text{kC}$ and the capacity is $25.2\\ \\text{kC}$. During charging, excess charge is not stored once capacity is reached. What charge remains after four hours?",
+    "imageUrl": "q18.png",
+    "options": {
+      "A": "$10.6\\ \\text{kC}$",
+      "B": "$16.6\\ \\text{kC}$",
+      "C": "$19.9\\ \\text{kC}$",
+      "D": "$25.2\\ \\text{kC}$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 19,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "一對很長的平行直導線 J、K 垂直於紙面，位置及距離如圖。兩導線產生的合磁場在 M 點為零。若將 K 的電流的量值增至原來的 $7/5$ 而方向不變，新的零磁場點沿 JK 直線位於何處？\nTwo very long parallel wires J and K are perpendicular to the page; their positions and spacing are shown. Their resultant magnetic field is zero at M. If the magnitude of K’s current increases by a factor $7/5$ without reversing, where is the new zero-field point along JK?",
+    "imageUrl": "q19.png",
+    "options": {
+      "A": "$147\\ \\text{cm}$，在 K 右方。\n$147\\ \\text{cm}$ right of K.",
+      "B": "$58.8\\ \\text{cm}$，在 K 右方。\n$58.8\\ \\text{cm}$ right of K.",
+      "C": "$147\\ \\text{cm}$，在 J 左方。\n$147\\ \\text{cm}$ left of J.",
+      "D": "$58.8\\ \\text{cm}$，在 J 左方。\n$58.8\\ \\text{cm}$ left of J."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 20,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "兩個帶電粒子 J、K 同時垂直進入各自的均勻磁場，沿圖示圓弧運動至出口。兩磁場方向垂直紙面向外。J 與 K 的電荷量值之比為 $11:5$，原磁場強度之比為 $7:3$。原試驗中 K 較 J 遲 $7.0\\ \\mu\\text{s}$ 到達出口。重做試驗，把 J 的磁場強度增至原來 2 倍、K 的增至原來 4 倍，並調整入射速率使各粒子仍沿原圓弧運動。這次 J 較 K 遲 $2.0\\ \\mu\\text{s}$ 到達。J 與 K 的質量之比（以小數表示）為何？\nTwo charged particles J and K simultaneously enter their respective uniform magnetic fields at right angles to the fields and travel along the arcs shown to the exits. Both fields point out of the page. Their charge-magnitude ratio J:K is $11:5$, and the original field-strength ratio is $7:3$. Initially K reaches its exit $7.0\\ \\mu\\text{s}$ after J. In a repeat trial, J’s field strength is doubled and K’s quadrupled, with entry speeds adjusted so each follows its original arc. This time J reaches its exit $2.0\\ \\mu\\text{s}$ after K. What is the mass ratio J:K (expressed as a decimal)?",
+    "imageUrl": "q20.png",
+    "options": {
+      "A": "$2.33$",
+      "B": "$2.39$",
+      "C": "$3.50$",
+      "D": "$5.25$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 21,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "一個閉合導電線圈的電阻保持不變，自感可略去。均勻磁場方向固定，整個線圈均在磁場內。以線圈法線作為比較電流方向的共同參考，每次試驗開始時法線均指向磁場方向。進行三次獨立試驗，各歷時 $\\tau$。以 $s=t/\\tau$ 表示已過時間比例（$0\\leq s\\leq1$）。\n(1) 線圈平面垂直磁場；磁場強度及面積分別為 $B_0(1+s)$、$A_0(1-s/2)$。感生電流在試驗中改變方向。\n(2) 線圈平面垂直磁場；磁場強度及面積分別為 $B_0(1-s/2)$、$A_0(1+2s)$。感生電流在試驗中保持同一方向。\n(3) 磁場強度為 $B_0$，面積為 $A_0(1+s)$，線圈法線與磁場的夾角的餘弦為 $1-s/2$。首半段的平均感生電流方向與 (1) 的首半段相反。\n哪些陳述正確？\nA closed conducting coil has constant resistance and negligible self-inductance. The uniform field has a fixed direction and covers the entire coil. Compare current directions relative to the coil normal, chosen to point along the field at the start of each trial. Three independent trials each last $\\tau$. Write $s=t/\\tau$ for the elapsed fraction of a trial ($0\\leq s\\leq1$).\n(1) The coil plane is perpendicular to the field; field strength and area are $B_0(1+s)$ and $A_0(1-s/2)$. The induced current changes direction during the trial.\n(2) The coil plane is perpendicular to the field; field strength and area are $B_0(1-s/2)$ and $A_0(1+2s)$. The induced current keeps the same direction during the trial.\n(3) Field strength is $B_0$, area is $A_0(1+s)$ and the cosine of the angle between the coil normal and field is $1-s/2$. The direction of the mean induced current in the first half is opposite to that in the first half of (1).\nWhich statements are correct?",
+    "imageUrl": "q21.png",
+    "options": {
+      "A": "只有 (2)\n(2) only",
+      "B": "只有 (1) 及 (2)\n(1) and (2) only",
+      "C": "只有 (1)\n(1) only",
+      "D": "只有 (1) 及 (3)\n(1) and (3) only"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 22,
+    "section": "A",
+    "category": "電和磁/Electricity and Magnetism",
+    "questionText": "圖中為一個理想變壓器及兩個串聯電阻器組成的負載。原線圈接正弦交流電源，兩電阻分別為 $R$ 及 $4R$。在電源電壓方均根值固定下，次線圈匝數增至原來的 $3/2$，同時將兩電阻改為並聯。\n(1) 次線圈電壓方均根值增至原來的 $3/2$。\n(2) 原線圈電流方均根值增至原來的 $75/8$。\n(3) 次線圈電流方均根值增至原來的 $75/8$。\n哪些陳述正確？\nThe figure shows an ideal transformer supplying two series resistors of resistances $R$ and $4R$. The primary is connected to a sinusoidal AC source. With the primary RMS voltage fixed, the secondary turns are increased by a factor $3/2$ and the resistors are reconnected in parallel.\n(1) The secondary RMS voltage increases by a factor $3/2$.\n(2) The primary RMS current increases by a factor $75/8$.\n(3) The secondary RMS current increases by a factor $75/8$.\nWhich statements are correct?",
+    "imageUrl": "q22.png",
+    "options": {
+      "A": "只有 (1) 及 (2)\n(1) and (2) only",
+      "B": "只有 (3)\n(3) only",
+      "C": "只有 (1)\n(1) only",
+      "D": "只有 (1) 及 (3)\n(1) and (3) only"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 23,
+    "section": "A",
+    "category": "放射現象和核能/Radioactivity and Nuclear Energy",
+    "questionText": "圖示兩種假想核轉變 J、K，每次轉變各涉及一個圖示初始原子核。除圖示產物外，自由中子及光子可參與轉變；不涉及其他粒子。兩個理想計數器只記錄新產生的 P、Q 原子核，並按以下確切比例記錄：計數器 1 記錄 P 的 $2/3$ 及 Q 的全部；計數器 2 記錄 P 的 $1/3$ 及 Q 的 $2/3$。在同一時段，兩計數器的讀數分別為 27 及 15。若沒有其他核轉變或自由中子進出系統，自由中子數目的淨改變及 K 的轉變次數分別為何？\nThe diagram shows two hypothetical nuclear transformations J and K, each involving one of the indicated initial nuclei per event. Apart from the displayed products, free neutrons and photons may participate; no other particles are involved. Two ideal counters record newly produced P and Q nuclei in exact fractions: counter 1 records $2/3$ of P and all Q; counter 2 records $1/3$ of P and $2/3$ of Q. Over the same interval their readings are 27 and 15 respectively. If no other nuclear transformations occur and no free neutrons enter or leave the system, what are the net change in free neutron number and the number of K events, respectively?",
+    "imageUrl": "q23.png",
+    "options": {
+      "A": "零改變；18\nNo change; 18",
+      "B": "增加18；18\nGain of 18; 18",
+      "C": "減少9；18\nLoss of 9; 18",
+      "D": "減少9；27\nLoss of 9; 27"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 24,
+    "section": "A",
+    "category": "放射現象和核能/Radioactivity and Nuclear Energy",
+    "questionText": "一個假想放射性樣本的初始活度未知，圖示同一探測器在相隔相同時間的三次讀數。探測效率恆定，本底計數率恆定，樣本只含一種會衰變成穩定核素的放射性核素。讀數視為平均值。\n(1) 在 $t=22\\ \\text{h}$ 時未衰變核數目為初值的 $1/3$。\n(2) 本底計數率為 $19\\ \\text{min}^{-1}$。\n(3) 樣本的半衰期為 $11\\ \\text{h}$。\n哪些陳述正確？\nA hypothetical radioactive sample has unknown initial activity. The figure shows three readings of the same detector at equally spaced times. Detection efficiency and background count rate are constant; the sample contains one radioactive nuclide that decays to a stable nuclide. Treat readings as mean values.\n(1) At $t=22\\ \\text{h}$ the number of undecayed nuclei is one third of its initial value.\n(2) The background count rate is $19\\ \\text{min}^{-1}$.\n(3) The sample’s half-life is $11\\ \\text{h}$.\nWhich statements are correct?",
+    "imageUrl": "q24.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (2) 及 (3)\n(2) and (3) only",
+      "C": "只有 (3)\n(3) only",
+      "D": "只有 (1) 及 (2)\n(1) and (2) only"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 25,
+    "section": "A",
+    "category": "放射現象和核能/Radioactivity and Nuclear Energy",
+    "questionText": "兩個核 J 和 K 的核子數及每核子結合能見圖。每核子結合能指總結合能除以核內的核子數。考慮一個假想反應：J 和 K 結合，形成核 L 並放出一個中子。反應釋放能量 $10.7E$，其中 $E$ 為能量單位。核 L 的每核子結合能為何？\nThe nucleon numbers and binding energies per nucleon of nuclei J and K are shown. Binding energy per nucleon is total binding energy divided by the nucleon number. Consider a hypothetical reaction in which J and K combine to form nucleus L and release one neutron. The energy released is $10.7E$, where E is a unit of energy. What is the binding energy per nucleon of L?",
+    "imageUrl": "q25.png",
+    "options": {
+      "A": "$6.64E$",
+      "B": "$7.08E$",
+      "C": "$7.18E$",
+      "D": "$7.32E$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 26,
+    "section": "A",
+    "category": "放射現象和核能/Radioactivity and Nuclear Energy",
+    "questionText": "在兩個獨立的假想核反應中，相同種類的未知原子核 X 各與一粒 $\\alpha$ 粒子反應，然後放出若干自由質子及中子，所形成的原子核再作圖示次數的 $\\beta^-$ 衰變。J 中放出的自由質子與中子數目之比為 $1:2$；K 中為 $2:1$。兩反應均有自由質子及中子放出。X 的核子數及質子數分別為何？\nIn two independent hypothetical nuclear reactions, an unknown nucleus X of the same species reacts with one $\\alpha$ particle in each trial and emits some free protons and neutrons. The resulting nucleus then undergoes the indicated number of $\\beta^-$ decays. The emitted free proton-to-neutron number ratio is $1:2$ in J and $2:1$ in K. Both free protons and neutrons are emitted in each trial. What are the nucleon number and proton number of X, respectively?",
+    "imageUrl": "q26.png",
+    "options": {
+      "A": "$51$; $23$",
+      "B": "$54$; $24$",
+      "C": "$57$; $25$",
+      "D": "$60$; $26$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 27,
+    "section": "A",
+    "category": "熱和氣體/Heat and Gases",
+    "questionText": "圖示一個假想恆溫室，經兩條獨立熱傳遞路徑與外間區域 L、R 相連。沿每條路徑傳熱的率為其傳熱常數乘以兩端溫差。沒有其他熱交換。原裝置在室溫保持 $16\\ ^\\circ\\text{C}$ 時有以下兩個穩態：L、R 分別為 $4$、$34\\ ^\\circ\\text{C}$ 時，毋須供熱或抽熱；L、R 分別為 $10$、$30\\ ^\\circ\\text{C}$ 時，須以 $7.5\\ \\text{W}$ 抽熱。現加裝隔熱物料，令 L 路徑的傳熱常數成為原來的 $f$ 倍，R 不變。室溫須保持 $20\\ ^\\circ\\text{C}$。供熱上限為 $6.0\\ \\text{W}$，抽熱上限為 $18.5\\ \\text{W}$。在環境 I（L、R 分別為 $2$、$32\\ ^\\circ\\text{C}$）及 II（分別為 $8$、$42\\ ^\\circ\\text{C}$）下，哪個 $f$ 值均可行？\nA hypothetical temperature-controlled chamber is connected to external regions L and R by two independent heat-transfer paths as shown. The heat-transfer rate along each path is its thermal conductance multiplied by the temperature difference across it. There is no other heat exchange. With the chamber held at $16\\ ^\\circ\\text{C}$, the original arrangement has two steady states: when L and R are at $4$ and $34\\ ^\\circ\\text{C}$ respectively, neither heating nor cooling is needed; when they are at $10$ and $30\\ ^\\circ\\text{C}$, cooling of $7.5\\ \\text{W}$ is needed. Insulation is now added so that the conductance of the L path is a factor $f$ of its original value, with R unchanged. The chamber must be held at $20\\ ^\\circ\\text{C}$. Heating is limited to $6.0\\ \\text{W}$ and cooling to $18.5\\ \\text{W}$. Which value of $f$ is feasible in both environment I (L and R at $2$ and $32\\ ^\\circ\\text{C}$) and II (at $8$ and $42\\ ^\\circ\\text{C}$ respectively)?",
+    "imageUrl": "q27.png",
+    "options": {
+      "A": "$0.51$",
+      "B": "$0.56$",
+      "C": "$0.60$",
+      "D": "$0.65$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 28,
+    "section": "A",
+    "category": "熱和氣體/Heat and Gases",
+    "questionText": "兩個密閉容器各盛同一種理想單原子氣體。J 的氣體質量是 K 的 $7/3$ 倍，而 J、K 的絕對溫度之比為 $3:7$。兩者各自在固定體積下接受同量的熱，直至穩態。以 $U$ 表示內能、$\\overline{E}$ 表示分子平均動能。下列哪項比較正確？\nTwo sealed containers hold the same ideal monatomic gas. The gas mass in J is $7/3$ that in K and their absolute temperatures are in ratio J:K = $3:7$. Equal quantities of heat are then supplied at fixed volumes until equilibrium. Let $U$ denote internal energy and $\\overline{E}$ mean molecular kinetic energy. Which comparison is correct?",
+    "imageUrl": "q28.png",
+    "options": {
+      "A": "$U_J=U_K$；$\\overline{E}_J<\\overline{E}_K$\n$U_J=U_K$; $\\overline{E}_J<\\overline{E}_K$",
+      "B": "$U_J>U_K$；$\\overline{E}_J<\\overline{E}_K$\n$U_J>U_K$; $\\overline{E}_J<\\overline{E}_K$",
+      "C": "$U_J=U_K$；$\\overline{E}_J>\\overline{E}_K$\n$U_J=U_K$; $\\overline{E}_J>\\overline{E}_K$",
+      "D": "$U_J>U_K$；$\\overline{E}_J>\\overline{E}_K$\n$U_J>U_K$; $\\overline{E}_J>\\overline{E}_K$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 29,
+    "section": "A",
+    "category": "熱和氣體/Heat and Gases",
+    "questionText": "一團定量理想氣體經歷兩個不同的變化。過程 J 中 $pV^2$ 恆定；過程 K 中 $p^2V$ 恆定。在兩過程開始時氣體處於相同狀態，而兩過程的末體積均為初體積的 $5/3$。\n(1) 過程 K 的氣體溫度上升。\n(2) 過程 J 的末壓強較高。\n(3) 過程 J 的末溫度較低。\n哪些陳述正確？\nA fixed amount of ideal gas undergoes two different processes. In process J, $pV^2$ is constant; in process K, $p^2V$ is constant. The initial state is the same and the final volume in each process is $5/3$ of the initial volume.\n(1) The gas temperature rises in process K.\n(2) The final pressure is higher in process J.\n(3) The final temperature is lower in process J.\nWhich statements are correct?",
+    "imageUrl": "q29.png",
+    "options": {
+      "A": "只有 (2)\n(2) only",
+      "B": "只有 (2) 及 (3)\n(2) and (3) only",
+      "C": "只有 (1)\n(1) only",
+      "D": "只有 (1) 及 (3)\n(1) and (3) only"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 30,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "一個小型展示架重 $W$，由兩條輕繩 J、K 懸掛，方向如圖。另有一個向右水平力 $H$ 作用於展示架。J、K 可承受的最大張力分別為 $0.90W$ 及 $0.60W$。在保持展示架靜止且兩繩均不超額定張力的情況下，哪個 $H/W$ 可行？\nA small display frame of weight $W$ is suspended by light strings J and K, directed as shown. A rightward horizontal force $H$ also acts on the frame. The maximum tensions of J and K are $0.90W$ and $0.60W$ respectively. Which value of $H/W$ is feasible while the frame remains stationary and neither tension exceeds its rating?",
+    "imageUrl": "q30.png",
+    "options": {
+      "A": "$0.08$",
+      "B": "$0.17$",
+      "C": "$0.45$",
+      "D": "$0.79$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 31,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "一個均勻展示板重 $W$，以固定鉸位 O 支承並保持豎直。一個水平力 $F$ 作用於板的上端，另有一條輕繩在板的下端向右上拉。位置如圖。\n(1) 鉸位對板的水平作用力向右。\n(2) 輕繩的水平分力等於 $2F$。\n(3) 若 $F$ 增大，鉸位的豎直作用力會增大（向上為正）。\n哪些陳述正確？\nA uniform display panel of weight $W$ is hinged at O and held vertically. A horizontal force $F$ acts at its top and a light string pulls upwards and rightwards at its bottom. The positions are shown.\n(1) The horizontal force exerted by the hinge on the panel is to the right.\n(2) The horizontal component of the string tension equals $2F$.\n(3) If $F$ increases, the vertical hinge force increases (upward positive).\nWhich statements are correct?",
+    "imageUrl": "q31.png",
+    "options": {
+      "A": "只有 (1) 及 (2)\n(1) and (2) only",
+      "B": "只有 (1)\n(1) only",
+      "C": "只有 (1) 及 (3)\n(1) and (3) only",
+      "D": "只有 (2)\n(2) only"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 32,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "一個移動平台沿直線作勻加速運動，運動方向不變。它先後通過兩個長度均為 $L$ 的檢測區，兩區之間有一段空隙。通過第一及第二區的時間分別為 $3.6\\ \\text{s}$ 和 $2.4\\ \\text{s}$；由第一區離開到進入第二區需 $1.8\\ \\text{s}$。兩區之間的空隙長度最接近多少？\nA moving platform travels along a straight line with constant acceleration, without reversing. It passes through two detection zones each of length $L$. The transit times are $3.6\\ \\text{s}$ and $2.4\\ \\text{s}$ respectively, and the gap takes $1.8\\ \\text{s}$ to cross. What is the closest value of the gap length?",
+    "imageUrl": "q32.png",
+    "options": {
+      "A": "$0.500L$",
+      "B": "$0.625L$",
+      "C": "$0.641L$",
+      "D": "$0.750L$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 33,
+    "section": "A",
+    "category": "力和運動/Force and Motion",
+    "questionText": "一個小型升降台由電動機施加向上的可調拉力。圖示升降台向上運動時的加速度與拉力的關係（向上為正）。運動期間另受量值恆定而與速度方向相反的阻力。拉力上限為 $210\\ \\text{N}$。升降台初時以 $3.4\\ \\text{m s}^{-1}$ 向下運動。它改為以同一速率向上運動所需的最短時間最接近多少？取 $g=9.81\\ \\text{m s}^{-2}$。\nA small lifting platform is pulled upwards by an adjustable motor force. The graph shows acceleration against pulling force during upward motion (upwards positive). During motion a constant-magnitude resistive force acts opposite to the velocity. The pulling force is limited to $210\\ \\text{N}$. Initially the platform moves downwards at $3.4\\ \\text{m s}^{-1}$. What is the closest minimum time to reverse and reach the same speed upwards? Take $g=9.81\\ \\text{m s}^{-2}$.",
+    "imageUrl": "q33.png",
+    "options": {
+      "A": "$0.92\\ \\text{s}$",
+      "B": "$1.59\\ \\text{s}$",
+      "C": "$2.27\\ \\text{s}$",
+      "D": "$3.18\\ \\text{s}$"
+    },
+    "correctAnswer": "B"
+  }
+]

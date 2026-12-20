@@ -1,0 +1,244 @@
+{
+  "subjectCode": "chem",
+  "paperNo": 2,
+  "part": "ANA",
+  "year": "CHEM-SET-4",
+  "mathDelimiter": "$",
+  "noticeZh": "非官方模擬練習 · 只供溫習之用",
+  "noticeEn": "Unofficial mock paper · for revision only",
+  "paperTitleZh": "化學 全新模擬卷 — 卷二 丙部 分析化學",
+  "paperTitle": "Chemistry Mock Paper — Paper 2 Section C Analytical Chemistry",
+  "durationMinutes": 60,
+  "totalMarks": 20,
+  "instructionsZh": "本卷有三個選修部分，考生須選答其中兩個。各所選部分的分題均須作答。把答案寫在預留的空位內。",
+  "instructionsEn": "Answer two of the three elective sections in Paper 2. Answer every part of each chosen section. Write your answers in the spaces provided.",
+  "topicCode": "ANA",
+  "questionCount": 1,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "part": "elective",
+      "topicCode": "ANA",
+      "marks": 20,
+      "totalMarks": 20,
+      "section": "C",
+      "stemZh": "各分題涉及不同的化學模型或樣本。",
+      "stemEn": "The parts concern different chemical models or samples.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 5,
+          "totalMarks": 5,
+          "questionTextZh": "四個瓶 P、Q、R 和 S 各盛載以下四種不同的純化合物之一，且每種恰好出現一次。它們的分子式均為 $\\mathrm{C_7H_{12}O_2}$。\nA：庚-3-烯酸\nB：環己烷甲酸\nC：戊-2-烯酸乙酯\nD：環戊烷甲酸甲酯\n取各瓶的 1.00 mmol 等分配製兩種混合物。用新的等分分別進行每項測試。下表顯示每份混合物與過量溴（溶於一有機溶劑，於暗黑中）及過量碳酸氫鈉水溶液反應的結果。題設條件下溴只與碳-碳雙鍵加成；酯不水解，氣體定量收集。\n混合物　消耗溴的摩爾數 / mmol　釋出二氧化碳的摩爾數 / mmol\nP + Q　1.00　1.00\nQ + R　0　1.00",
+          "questionTextEn": "Four bottles P, Q, R and S each contain one of the following pure compounds, each compound occurring exactly once. All have molecular formula $\\mathrm{C_7H_{12}O_2}$.\nA: hept-3-enoic acid\nB: cyclohexanecarboxylic acid\nC: ethyl pent-2-enoate\nD: methyl cyclopentanecarboxylate\nTwo mixtures are made from 1.00 mmol portions from each relevant bottle. Fresh portions are used for each test. The table shows the results of reacting each mixture with excess bromine (dissolved in an organic solvent, in the dark) and with excess aqueous sodium hydrogencarbonate. Under the stated conditions bromine adds to carbon–carbon double bonds exclusively; esters do not hydrolyse and gas is collected quantitatively.\nMixture　Bromine consumed / mmol　Carbon dioxide released / mmol\nP + Q　1.00　1.00\nQ + R　0　1.00",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "根據兩項測試，寫出 P、Q、R 和 S 所有可能的對應組合（以 A、B、C、D 表示），並解釋。",
+              "questionTextEn": "From both tests, write down every possible assignment of P, Q, R and S (in terms of A, B, C, D), with explanation.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "只可從 R 或 S 其中一瓶取樣，使用溴（上述條件）或碳酸氫鈉水溶液作一次測試。指出哪些選擇能辨別 (a)(i) 的組合，並寫出若 P 為 A 時相應的預期觀察。",
+              "questionTextEn": "A single test may be performed on either R or S using bromine (as above) or aqueous sodium hydrogencarbonate. Identify which choices distinguish the assignments in (a)(i), and give the corresponding expected observations if P is A.",
+              "subParts": []
+            },
+            {
+              "label": "iii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "另一學生把 P + Q 的新混合物溶於一有機溶劑，再用碳酸氫鈉水溶液萃取，待氣泡停止後分離有機層和水層。酸在題設條件下定量轉為水層中的羧酸鹽，酯則留於有機層。酸化可使羧酸鹽回復為中性酸；如水層仍與有機層接觸，中性酸會定量轉回有機層。兩種物質的碳-碳雙鍵均不因酸鹼處理改變。已分離的有機層可使溴褪色。推定 P、Q 的身分，並解釋若在分離兩層前酸化混合物，為什麼上述有機層的測試便不能辨別這兩個可能組合。",
+              "questionTextEn": "Another student dissolves a fresh mixture P + Q in an organic solvent, extracts with aqueous sodium hydrogencarbonate, and separates the organic and aqueous layers after effervescence ceases. Under the stated conditions the acid is quantitatively transferred as carboxylate into the aqueous layer, while the ester stays in the organic layer. Acidification regenerates the neutral acid; if the aqueous layer is still in contact with the organic layer, the neutral acid quantitatively returns to the organic layer. The carbon–carbon double bonds of the compounds are unaffected by the acid–base treatment. The separated organic layer decolourises bromine. Deduce the identities of P and Q, and explain why acidifying the mixture before separating the layers makes the organic-layer test unable to distinguish the two possible assignments.",
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 7,
+          "totalMarks": 7,
+          "questionTextZh": "三瓶純化合物 X、Y 和 Z 是從一組有機化合物中選取的。組中各化合物的分子式均可表示為 $\\mathrm{C}_n\\mathrm{H}_{2n}\\mathrm{O}$，其中 $n$ 為 5、6 或 7，各化合物的碳鏈均無分支、無環，並屬於下列三類之一：\n• 醛，醛基位於鏈的一端；\n• 酮，羰基碳為第二個碳；\n• 醇，羥基在第二個碳，碳-碳雙鍵在羥基的另一端鏈末端。\n不考慮立體異構。儀器分別對每瓶純化合物進行分析，但只保留了下述匯總紀錄（並非把試樣混合進行光譜或化學測試）。所有讀數均為題設的模擬紀錄。\n（相對原子質量：H = 1.0，C = 12.0，O = 16.0）",
+          "questionTextEn": "Three bottles of pure compounds X, Y and Z were selected from a set of organic compounds. Every compound in the set has molecular formula $\\mathrm{C}_n\\mathrm{H}_{2n}\\mathrm{O}$, with $n$ equal to 5, 6 or 7, an unbranched acyclic carbon chain, and belongs to one of the following classes:\n• an aldehyde with its aldehyde group at the end of the chain;\n• a ketone with its carbonyl carbon at carbon 2;\n• an alcohol with hydroxyl at carbon 2 and a terminal carbon–carbon double bond at the opposite end of the chain.\nIgnore stereoisomerism. Instruments analyse the pure compounds separately; only the following aggregate records were retained (samples were not physically mixed for spectroscopy or chemical tests). All readings are simulated records for this question.\n(Relative atomic masses: H = 1.0, C = 12.0, O = 16.0)",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 3,
+              "totalMarks": 3,
+              "questionTextZh": "質譜分析得到每瓶化合物一個單正電荷的分子離子峰（忽略同位素峰）。X、Y 的分子離子峰的 $m/z$ 數值相差 14；Y、Z 的亦相差 14。三瓶的該三個 $m/z$ 數值之和為 300，而 X 的數值不小於 Z 的。推定 X、Y 和 Z 的分子式。",
+              "questionTextEn": "Mass spectrometry yields a singly positively charged molecular-ion peak for each compound (ignore isotope peaks). The molecular-ion $m/z$ values of X and Y differ by 14, as do those of Y and Z. The sum of the three $m/z$ values is 300, and X's value is not smaller than Z's. Deduce the molecular formula of each compound.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 4,
+              "totalMarks": 4,
+              "questionTextZh": "紅外光譜紀錄只包括在 1660 至 1770 $\\text{cm}^{-1}$ 區域是否出現羰基的強吸收；其他區域的紀錄遺失。銀鏡測試紀錄如下。表中數值是所述兩瓶中分別給予該結果的瓶數。\n分析　瓶組　符合所述結果的瓶數\n紅外：有羰基強吸收　X、Y　1\n紅外：有羰基強吸收　X、Z　1\n銀鏡：形成銀鏡　X、Y　0\n銀鏡：形成銀鏡　Y、Z　1\n推定 X、Y、Z 各自唯一的結構式，解釋如何從各組紀錄得出結論。另舉出一個符合所有質譜及紅外光譜資料、但與上述銀鏡紀錄不符的結構組合，以顯示銀鏡測試資料的必要性。",
+              "questionTextEn": "The retained IR records report only whether a strong carbonyl absorption occurs in the region 1660 to 1770 $\\text{cm}^{-1}$; records for other regions are lost. Silver-mirror test records are also given. Each number in the table counts how many of the indicated two bottles individually give the stated result.\nAnalysis　Bottles　Number giving stated result\nIR: strong carbonyl absorption　X, Y　1\nIR: strong carbonyl absorption　X, Z　1\nSilver mirror: mirror forms　X, Y　0\nSilver mirror: mirror forms　Y, Z　1\nDeduce the unique structural formula of each of X, Y and Z, explaining how the records lead to your conclusions. Give one alternative set of structures that fits all mass-spectrometric and IR data but contradicts the silver-mirror records, demonstrating why the chemical-test data are needed.",
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "marks": 8,
+          "totalMarks": 8,
+          "questionTextZh": "一種可接受一個質子的弱有機鹽基 B 存於水溶液中。在水層中，B 可呈中性分子 B 或帶電離子 $\\mathrm{BH^+}$；只有中性分子能進入不互溶的有機溶劑。兩次萃取各使用一個新的、原有 B 總摩爾數相同的水溶液等分。在萃取平衡時，水層體積均為 60.0 $\\text{cm}^3$。水層 pH 由緩衝溶液維持，使水層中 B 的總摩爾數（兩種形態之和）中呈中性的分率 $f$ 如下表所示。忽略體積改變、溶劑互溶及其他物種的分配。\n萃取　有機層體積 / $\\text{cm}^3$　水層的 $f$\nI　20.0　0.600\nII　60.0　0.300\n在相同溫度下，中性 B 的分配系數 $K$（有機層中性 B 濃度與水層中性 B 濃度的比）在兩次萃取中相同。",
+          "questionTextEn": "A weak organic base B that accepts one proton is present in an aqueous solution. In water, B may be a neutral molecule B or a charged ion $\\mathrm{BH^+}$; only the neutral molecules can enter an immiscible organic solvent. Each of two extractions uses a fresh aliquot of the original aqueous solution containing the same total number of moles of B. At extraction equilibrium the aqueous volume is 60.0 $\\text{cm}^3$ in either case. The pH is buffered so that the fraction $f$ of total B (both forms together) in the aqueous layer that is neutral is as shown. Neglect volume changes, mutual solvent solubility and partitioning of other species.\nExtraction　Organic-layer volume / $\\text{cm}^3$　Aqueous $f$\nI　20.0　0.600\nII　60.0　0.300\nAt the same temperature, the partition coefficient $K$ for neutral B (ratio of the neutral B concentration in the organic layer to that in the aqueous layer) is the same in the two extractions.",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "萃取 I 後，在任何分析轉移前，把整份分離的有機層均分為兩份。分析轉移步驟會使其中 B 損失某個固定但未知的分率。兩份的轉移回收分率相同；在轉移前向第二份加入 1.50 mmol 中性 B 作標準加入量，所加的 B 亦有相同的轉移回收分率。將各份轉移入過量強酸，使被轉移的 B 完全質子化，再以強鹼返滴定未反應的強酸。所選終點可忽略 $\\mathrm{BH^+}$ 的去質子化。\n各份（包括不含 B 的同體積溶劑空白）經相同處理後，在滴定中的淨背景酸當量相同；其大小不受 B 的轉移損失或強酸加入量影響。各讀數以可反應的氫離子或氫氧根離子的摩爾數表示。\n試驗　加入強酸 / mmol　返滴定用強鹼 / mmol\n空白　4.00　4.40\n第一份（未加標準）　3.00　2.20\n第二份（已加標準）　4.00　2.00\n計算在分析轉移前萃取 I 的整份有機層含有的 B 摩爾數，顯示背景校正和轉移回收的推理。",
+              "questionTextEn": "After Extraction I, before any analytical transfer, the entire separated organic layer is divided into two equal portions. An analytical transfer step loses an unknown fixed fraction of B. Both portions have the same transfer recovery fraction. Before transfer, 1.50 mmol of neutral B is added to the second portion as a standard; this added B has the same transfer recovery fraction. Each portion is transferred into excess strong acid so that all transferred B is protonated, and unreacted strong acid is back-titrated with strong alkali. The endpoint is chosen so that deprotonation of $\\mathrm{BH^+}$ is negligible.\nAfter identical processing, each portion (including an equal-volume solvent blank containing no B) contributes the same net background acid equivalent to its titration; this is independent of B loss in transfer and the acid charge. Readings are expressed as amounts of reactive hydrogen ions or hydroxide ions.\nTrial　Strong acid added / mmol　Strong alkali titre / mmol\nBlank　4.00　4.40\nFirst portion (unspiked)　3.00　2.20\nSecond portion (spiked)　4.00　2.00\nCalculate the amount of B in the whole organic layer of Extraction I before analytical transfer, showing the reasoning for both the background correction and the transfer recovery.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 3,
+              "totalMarks": 3,
+              "questionTextZh": "無須知道 $K$ 的數值，比較萃取 I 和 II 在平衡時 (1) 進入有機層的 B 的摩爾數，和 (2) 有機層中 B 的濃度。從分配系數、兩層的體積和水層中 B 的形態解釋兩項比較。",
+              "questionTextEn": "Without knowing the value of $K$, compare Extractions I and II at equilibrium in terms of (1) the number of moles of B transferred to the organic layer and (2) the concentration of B in that layer. Explain both comparisons using the partition coefficient, phase volumes and forms of B in water.",
+              "subParts": []
+            },
+            {
+              "label": "iii",
+              "marks": 3,
+              "totalMarks": 3,
+              "questionTextZh": "萃取 II 的獨立分析得出兩份候選的已校正空白及分析轉移損失的報告：有機層中的 B 為 3.60 mmol 或 4.80 mmol，其中一份因誤用稀釋倍數而錯誤。利用 (c)(i) 和上述萃取資料，判斷哪份報告可成立，並計算 $K$ 及每個原水溶液等分含有的 B 總摩爾數。解釋如何排除錯誤的報告。",
+              "questionTextEn": "Independent analysis of Extraction II gives two candidate reports corrected for blank and analytical-transfer loss: B in the organic layer is 3.60 mmol or 4.80 mmol, one being wrong because a dilution multiplier was misapplied. Using (c)(i) and the extraction data, determine which report is feasible and calculate $K$ and the total number of moles of B originally present in each aqueous aliquot. Explain how the wrong report is ruled out.",
+              "subParts": []
+            }
+          ]
+        }
+      ],
+      "difficultyGrade": 5.5,
+      "difficultyScore": 5.5,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": true,
+      "isCrossTopic": true,
+      "crossTopics": [
+        "AB",
+        "ORG",
+        "EQ",
+        "MOLE"
+      ],
+      "usesHence": true,
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "CHEM-SET-4-P2ANAQ1",
+      "_verify": {
+        "reference": "2021 P2 Section C (ANA) part (a); 2021 P2 Section C (ANA) part (b); 2021 P2 Section C (ANA) part (c)",
+        "referenceByPart": {
+          "a": "2021 P2 Section C (ANA) part (a)",
+          "b": "2021 P2 Section C (ANA) part (b)",
+          "c": "2021 P2 Section C (ANA) part (c)"
+        },
+        "referenceSkeleton": "(a) Supplied 2021 summary: distinguish aluminium sulphate and zinc sulphate using chemical tests; original part-level sequence not fully available.; (b) Supplied 2021 summary: cyclohexanol/cyclohexene IR and ester fragments at m/z 136/105/77; original spectra not available.; (c) Supplied 2021 summary: back titration of a 2.75 g crude sample and liquid-liquid extraction; original detailed sequence not available.",
+        "skeleton": "a(i): use zero alkene signal to allocate saturated pair → intersect complementary acid-status constraints → retain both bijective label assignments; a(ii): compare candidate histories under four permitted bottle/test pairs → identify distinguishing tests and conditional observations; a(iii): track acid and ester across selective ionisation → infer bottle identity from neutral organic-phase alkene signal → show reversal before separation destroys selectivity; b(i): derive discrete nominal molecular-ion candidates → enumerate same-endpoint and opposite-endpoint possibilities → use sum then non-strict ordering to select unique masses; b(ii): use paired chemical-tally exclusion to locate aldehyde → propagate carbonyl count through overlapping IR pairs → recover three unique structures via mass constraint → construct counterexample without chemical test; c(i): recover positive blank contribution → obtain transmitted B from each unequal acid dose → use added standard difference to invert transfer fraction → reconstruct pre-transfer extract inventory; c(ii): combine neutral aqueous fraction with partition coefficient and volume ratio → derive amount recovery ordering for any positive K → derive opposite concentration ordering without knowing K; c(iii): bound ratio of two recovery fractions for all positive K → reject impossible corrected report → solve inverse mass-partition relation for K and total input",
+        "skeleton-differs": "(a) reference (summary only): Supplied 2021 summary: distinguish aluminium sulphate and zinc sulphate using chemical tests; original part-level sequence not fully available. | new chain: use zero alkene signal to allocate saturated pair → intersect complementary acid-status constraints → retain both bijective label assignments / compare candidate histories under four permitted bottle/test pairs → identify distinguishing tests and conditional observations / track acid and ester across selective ionisation → infer bottle identity from neutral organic-phase alkene signal → show reversal before separation destroys selectivity; (b) reference (summary only): Supplied 2021 summary: cyclohexanol/cyclohexene IR and ester fragments at m/z 136/105/77; original spectra not available. | new chain: derive discrete nominal molecular-ion candidates → enumerate same-endpoint and opposite-endpoint possibilities → use sum then non-strict ordering to select unique masses / use paired chemical-tally exclusion to locate aldehyde → propagate carbonyl count through overlapping IR pairs → recover three unique structures via mass constraint → construct counterexample without chemical test; (c) reference (summary only): Supplied 2021 summary: back titration of a 2.75 g crude sample and liquid-liquid extraction; original detailed sequence not available. | new chain: recover positive blank contribution → obtain transmitted B from each unequal acid dose → use added standard difference to invert transfer fraction → reconstruct pre-transfer extract inventory / combine neutral aqueous fraction with partition coefficient and volume ratio → derive amount recovery ordering for any positive K → derive opposite concentration ordering without knowing K / bound ratio of two recovery fractions for all positive K → reject impossible corrected report → solve inverse mass-partition relation for K and total input",
+        "motif": "a(i): competing constraint (S): intersect two functional-group tallies across overlapping pools; a(ii): discrete feasibility (S): test identifiability on restricted bottles; a(iii): sign/phase discrimination (S): timing of protonation relative to phase separation; b(i): competing constraint: molecular-ion differences, aggregate sum and weak order relation; b(ii): competing constraint (BOTTLENECK): intersect overlapping spectral and selective chemical test records and prove non-identifiability of a reduced evidence set; c(i): inverse (S): signed blank and analyte-specific transfer recovery from paired standard addition; c(ii): competing constraint: recovery versus organic-phase concentration in ionisation-dependent partitioning; c(iii): inverse (BOTTLENECK): test candidate recoveries against a model-wide bound and recover unknown partition coefficient and feed",
+        "setting": "Overlapping aliquot tests on four C7H12O2 isomers; linked partial molecular-ion, IR and silver-mirror records for three homologous-series candidates; blank-corrected extraction of an ionisable monobasic analyte with a ratio bound.",
+        "difficultyRationale": "a(i): Each assay on a mixture constrains a pair, not an individual bottle; uniqueness is deliberately not available until an additional independent test.; a(ii): The usual test for an alkene is uninformative on either allowed bottle because that property is invariant across both surviving assignments.; a(iii): Both protocols use the same chemicals, but the order of phase separation versus protonation changes whether the alkene signal is associated with a particular functional class.; b(i): The absolute pair differences are not directed and admit equal endpoints. The aggregate sum and a weak ordering each eliminate a different residual ambiguity.; b(ii): An isolated IR tally or negative silver-mirror test does not identify its individual compound; the shared bottles force the allocation. A counterexample to using only spectra tests necessity, and each structural deduction earns a separate mark.; c(i): An unknown analyte-specific loss affects the unspiked and spiked samples proportionally; a difference isolates the recovery fraction only after acid-dose and signed-blank correction. This is an inverse calibration rather than direct titre subtraction.; c(ii): The lower neutral fraction and larger organic volume oppose one another. Recovery and concentration have different normalisations; both comparisons must hold for all positive K.; c(iii): An amount may exceed the first extraction and still be impossible. The bound is independent of the unknown feed; the surviving report then fixes both partition coefficient and original inventory.",
+        "difficultyRationaleByLeaf": {
+          "a(i)": "Each assay on a mixture constrains a pair, not an individual bottle; uniqueness is deliberately not available until an additional independent test.",
+          "a(ii)": "The usual test for an alkene is uninformative on either allowed bottle because that property is invariant across both surviving assignments.",
+          "a(iii)": "Both protocols use the same chemicals, but the order of phase separation versus protonation changes whether the alkene signal is associated with a particular functional class.",
+          "b(i)": "The absolute pair differences are not directed and admit equal endpoints. The aggregate sum and a weak ordering each eliminate a different residual ambiguity.",
+          "b(ii)": "An isolated IR tally or negative silver-mirror test does not identify its individual compound; the shared bottles force the allocation. A counterexample to using only spectra tests necessity, and each structural deduction earns a separate mark.",
+          "c(i)": "An unknown analyte-specific loss affects the unspiked and spiked samples proportionally; a difference isolates the recovery fraction only after acid-dose and signed-blank correction. This is an inverse calibration rather than direct titre subtraction.",
+          "c(ii)": "The lower neutral fraction and larger organic volume oppose one another. Recovery and concentration have different normalisations; both comparisons must hold for all positive K.",
+          "c(iii)": "An amount may exceed the first extraction and still be impossible. The bound is independent of the unknown feed; the surviving report then fixes both partition coefficient and original inventory."
+        },
+        "designFloorByLeaf": {
+          "a(i)": 5.0,
+          "a(ii)": 5.0,
+          "a(iii)": 5.0,
+          "b(i)": 5.5,
+          "b(ii)": 6.0,
+          "c(i)": 5.0,
+          "c(ii)": 5.5,
+          "c(iii)": 6.0
+        },
+        "difficultyByLeaf": {
+          "a(i)": 5.5,
+          "a(ii)": 5.0,
+          "a(iii)": 5.5,
+          "b(i)": 5.5,
+          "b(ii)": 6.0,
+          "c(i)": 5.5,
+          "c(ii)": 5.5,
+          "c(iii)": 6.0
+        },
+        "mechanismByLeaf": {
+          "a(i)": "competing constraint (S): intersect two functional-group tallies across overlapping pools",
+          "a(ii)": "discrete feasibility (S): test identifiability on restricted bottles",
+          "a(iii)": "sign/phase discrimination (S): timing of protonation relative to phase separation",
+          "b(i)": "competing constraint: molecular-ion differences, aggregate sum and weak order relation",
+          "b(ii)": "competing constraint (BOTTLENECK): intersect overlapping spectral and selective chemical test records and prove non-identifiability of a reduced evidence set",
+          "c(i)": "inverse (S): signed blank and analyte-specific transfer recovery from paired standard addition",
+          "c(ii)": "competing constraint: recovery versus organic-phase concentration in ionisation-dependent partitioning",
+          "c(iii)": "inverse (BOTTLENECK): test candidate recoveries against a model-wide bound and recover unknown partition coefficient and feed"
+        },
+        "skeletonByLeaf": {
+          "a(i)": "use zero alkene signal to allocate saturated pair → intersect complementary acid-status constraints → retain both bijective label assignments",
+          "a(ii)": "compare candidate histories under four permitted bottle/test pairs → identify distinguishing tests and conditional observations",
+          "a(iii)": "track acid and ester across selective ionisation → infer bottle identity from neutral organic-phase alkene signal → show reversal before separation destroys selectivity",
+          "b(i)": "derive discrete nominal molecular-ion candidates → enumerate same-endpoint and opposite-endpoint possibilities → use sum then non-strict ordering to select unique masses",
+          "b(ii)": "use paired chemical-tally exclusion to locate aldehyde → propagate carbonyl count through overlapping IR pairs → recover three unique structures via mass constraint → construct counterexample without chemical test",
+          "c(i)": "recover positive blank contribution → obtain transmitted B from each unequal acid dose → use added standard difference to invert transfer fraction → reconstruct pre-transfer extract inventory",
+          "c(ii)": "combine neutral aqueous fraction with partition coefficient and volume ratio → derive amount recovery ordering for any positive K → derive opposite concentration ordering without knowing K",
+          "c(iii)": "bound ratio of two recovery fractions for all positive K → reject impossible corrected report → solve inverse mass-partition relation for K and total input"
+        },
+        "predictedPctByLeaf": {
+          "a(i)": {
+            "pct": 24,
+            "rationale": "Students who read the positive signals as originating from the same molecule tend to omit the second consistent assignment."
+          },
+          "a(ii)": {
+            "pct": 25,
+            "rationale": "Candidates must identify tests which partition the candidate set, not merely tests which give positive observations."
+          },
+          "a(iii)": {
+            "pct": 24,
+            "rationale": "The order of acidification and phase separation, not just recalling carboxylate solubility, is essential to the inference."
+          },
+          "b(i)": {
+            "pct": 20,
+            "rationale": "Merely ranking the pair differences or choosing the middle molecular mass does not fix both endpoints; three independent pieces of information have to be combined."
+          },
+          "b(ii)": {
+            "pct": 15,
+            "rationale": "Full credit requires reconstructing linked functional classes, using each molecular formula, and constructing a distinct assignment that preserves both spectral records."
+          },
+          "c(i)": {
+            "pct": 24,
+            "rationale": "Candidates must distinguish net acid contamination from B consumption and recover the common transfer efficiency from the standard addition; applying the blank alone returns an incorrect amount."
+          },
+          "c(ii)": {
+            "pct": 19,
+            "rationale": "A qualitative pH rule alone can predict the wrong recovery ordering; even the correct recovery ordering does not by itself fix concentration."
+          },
+          "c(iii)": {
+            "pct": 14,
+            "rationale": "Candidates using recovery order alone accept both reports, while negative partition coefficients are physically infeasible. Full credit needs the admissibility proof and positive inverse solution."
+          }
+        },
+        "equations": [],
+        "numericWorking": "a(i): Q + R consumes no bromine, so Q and R are B and D in an unknown order; P and S are A and C. The two hydrogencarbonate results imply P and R have the same carboxylic-acid status, opposite to Q. / All assignments (P,Q,R,S) are (A,D,B,C) or (C,B,D,A). Both fit both tests, using each compound exactly once.; a(ii): Hydrogencarbonate on either R or S works. If P is A, R releases bubbles and S does not. Bromine is uninformative: R does not decolourise bromine in either assignment, S does in both.; a(iii): After separation the organic layer contains the ester, which decolourises bromine; it is the unsaturated ester C, so P = C and Q = B. / If acidification precedes separation, the aqueous carboxylate is protonated to neutral acid and returns to the organic layer. Both assignments now give acid plus ester in that layer, with one alkene-containing compound. Both decolourise bromine; the signal cannot be attributed specifically to the ester.; b(i): Molecular-ion $m/z=14n+16$, giving candidate values 86, 100, 114. / If X and Z have the same value, the two gaps of 14 give sums of 272, 286, 314 or 328, not 300. Hence all three values occur once and Y is the middle value, 100. / X is not smaller than Z, so X: 114, $\\mathrm{C_7H_{14}O}$; Y: 100, $\\mathrm{C_6H_{12}O}$; Z: 86, $\\mathrm{C_5H_{10}O}$.; b(ii): Neither X nor Y forms a silver mirror, but one of Y and Z does; Z is the aldehyde. Its formula gives Z = $\\mathrm{CH_3(CH_2)_3CHO}$. / Z has a carbonyl group and exactly one of X and Z does, so X has no carbonyl and must be the specified unsaturated alcohol. X = $\\mathrm{CH_3CH(OH)CH_2CH_2CH_2CH{=}CH_2}$. / Exactly one of X and Y has a carbonyl, so Y has one. Y gives no silver mirror and is a ketone. Y = $\\mathrm{CH_3CO(CH_2)_3CH_3}$. / Example: retain X, replace Y by $\\mathrm{CH_3(CH_2)_4CHO}$ and Z by $\\mathrm{CH_3COCH_2CH_2CH_3}$. The molecular formulae and both IR carbonyl counts are unchanged, but Y would form a silver mirror, contradicting the X,Y count of zero. Accept any valid counterexample.; c(i): The background is a positive acid equivalent $4.40-4.00=0.400$ mmol. The transferred amounts of B are $3.00+0.400-2.20=1.20$ and $4.00+0.400-2.00=2.40$ mmol. Their difference, 1.20 mmol, is the transferred fraction of the added standard, so the transfer recovery fraction is $1.20/1.50=0.800$. / The unspiked portion contained $1.20/0.800=1.50$ mmol before transfer; the whole organic layer contained $2\\times1.50=3.00$ mmol B.; c(ii): For initial total B amount $N$ and organic amount $x$, the neutral aqueous concentration is $f(N-x)/V_w$. Partitioning gives $x/V_o=Kf(N-x)/V_w$, or $x/(N-x)=KfV_o/V_w$. / $fV_o/V_w=0.200$ in I and 0.300 in II. For any $K>0$, II has the larger $x/(N-x)$ and hence larger recovered amount $x$. / Organic concentration is $KfN/(V_w+KfV_o)$. In II the numerator factor $f$ is smaller and the denominator is larger because $fV_o$ is larger; its organic concentration is lower. (Alternatively prove $x_{II}/x_I<1.50$, insufficient to offset the threefold volume.); c(iii): Partitioning and conservation give $x_I=N(0.200K)/(1+0.200K)$ and $x_{II}=N(0.300K)/(1+0.300K)$. Thus $x_{II}/x_I=1.50(1+0.200K)/(1+0.300K)$, strictly between 1 and 1.50 for positive $K$. $4.80/3.00=1.60$ is infeasible; use 3.60 mmol. / $3.60/3.00=1.20=1.50(1+0.200K)/(1+0.300K)$, giving $K=5.00$ (dimensionless). / Recovery fraction I is $0.200(5.00)/(1+0.200(5.00))=0.500$, so $N=3.00/0.500=6.00$ mmol. (Check: fraction II is 0.600.)",
+        "collisionCheck": "Compared with kb/03 Set 1 ANA (setting unavailable; coverage gap), Set 2 carbonyl contaminant / misplaced thermometer / paired-substrate back titration, Set 3 two-extraction impurity cap / TLC / simulated hydroxyketone / two-volume blank, kb/05 2021 ions/IR/ester fragments/2.75 g. Near-family chemical-test selection, IR/MS and extraction are mandated; here overlapping isomer inventories, partial cross-bottle spectral reports, unequal acid-dose signed blank and inverse neutral-species partition ratio replace those chains. No hydroxyketone or fixed fragment reference, chromatogram or repeated extraction used. Only one equilibrium extraction per fresh aliquot.",
+        "difficultyPointsUnrounded": 113.0,
+        "designPoints": 110.0,
+        "referenceCoverage": "Citations and reference chain descriptions are grounded in the supplied blueprint and avoidance summaries only; the complete 2021 P2 originals were not in the project."
+      }
+    }
+  ]
+}

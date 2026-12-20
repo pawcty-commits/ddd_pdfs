@@ -1,0 +1,794 @@
+{
+  "subjectCode": "math",
+  "paperNo": 1,
+  "part": "",
+  "year": "MATH-SET-5",
+  "paperTitleZh": "數學必修部分全新模擬卷",
+  "paperTitle": "Mathematics Compulsory Part Mock",
+  "durationMinutes": 135,
+  "totalMarks": 105,
+  "questionCount": 19,
+  "sections": [
+    {
+      "id": "sectionA1",
+      "titleZh": "甲部 (1)（35 分）",
+      "titleEn": "Section A(1) (35 marks)"
+    },
+    {
+      "id": "sectionA2",
+      "titleZh": "甲部 (2)（35 分）",
+      "titleEn": "Section A(2) (35 marks)"
+    },
+    {
+      "id": "sectionB",
+      "titleZh": "乙部（35 分）",
+      "titleEn": "Section B (35 marks)"
+    }
+  ],
+  "mathDelimiter": "$",
+  "noticeZh": "非官方模擬練習 · 只供溫習之用",
+  "noticeEn": "Unofficial mock paper · for revision only",
+  "instructionsZh": "考試開始宣布後，考生須先在第 1 頁的空位填寫考生編號。\n本試卷分三部分：甲部 (1)、甲部 (2) 及乙部。\n全部題目均須作答。考生須在試題答題簿提供的空位填寫答案。切勿在邊界寫上答案。在邊界寫上的答案將不予評閱。\n如有需要，可向監考員索取方格紙及補充答題紙。考生須在每張紙上填寫考生編號，註明題號，並用繩繫於本試題答題簿內。\n除特別指明外，須詳細列出所有算式。\n除特別指明外，數值答案須用真確值，或準確至三位有效數字的近似值表示。\n本試卷的附圖不一定依比例繪成。\n「考試完畢」宣布後，考生不會獲得額外時間填寫題號方格。",
+  "instructionsEn": "After the announcement of the start of the examination, you should first write your Candidate Number in the space provided on Page 1.\nThis paper consists of THREE sections, A(1), A(2) and B.\nAttempt ALL questions in this paper. Write your answers in the spaces provided in this Question-Answer Book. Do not write in the margins. Answers written in the margins will not be marked.\nGraph paper and supplementary answer sheets will be supplied on request. Write your Candidate Number and mark the question number box on each sheet, and fasten them with string INSIDE this book.\nUnless otherwise specified, all working must be clearly shown.\nUnless otherwise specified, numerical answers should be either exact or correct to 3 significant figures.\nThe diagrams in this paper are not necessarily drawn to scale.\nNo extra time will be given to candidates for filling in the question number boxes after the 'Time is up' announcement.",
+  "questions": [
+    {
+      "questionNumber": 1,
+      "topicCode": "IND",
+      "crossTopics": [],
+      "categoryZh": "指數定律",
+      "categoryEn": "Laws of indices",
+      "marks": 3,
+      "totalMarks": 3,
+      "section": "sectionA1",
+      "stemZh": "設 $r$ 及 $s$ 為非零實數。",
+      "stemEn": "Let $r$ and $s$ be non-zero real numbers.",
+      "parts": [
+        {
+          "label": "",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "化簡 $\\dfrac{(8r^{-2}s^3)^2}{(4r^3s^{-1})(2r^{-1}s)^3}$，並以正指數表示答案。",
+          "questionTextEn": "Simplify $\\dfrac{(8r^{-2}s^3)^2}{(4r^3s^{-1})(2r^{-1}s)^3}$, expressing your answer with positive indices."
+        }
+      ],
+      "difficultyGrade": 3.0,
+      "difficultyScore": 3.0,
+      "isClaimQuestion": false,
+      "usesHence": false,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-5-Q1"
+    },
+    {
+      "questionNumber": 2,
+      "topicCode": "ALG",
+      "crossTopics": [],
+      "categoryZh": "變換主項",
+      "categoryEn": "Change of subject",
+      "marks": 3,
+      "totalMarks": 3,
+      "section": "sectionA1",
+      "stemZh": "已知 $p>0$ 及 $q>0$。",
+      "stemEn": "It is given that $p>0$ and $q>0$.",
+      "parts": [
+        {
+          "label": "",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "令 $b$ 成為公式 $\\dfrac{p-b}{p+b}=\\dfrac{q}{q+2}$ 的主項。",
+          "questionTextEn": "Make $b$ the subject of the formula $\\dfrac{p-b}{p+b}=\\dfrac{q}{q+2}$."
+        }
+      ],
+      "difficultyGrade": 3,
+      "difficultyScore": 3,
+      "isClaimQuestion": false,
+      "usesHence": false,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-5-Q2"
+    },
+    {
+      "questionNumber": 3,
+      "topicCode": "PROB",
+      "crossTopics": [],
+      "categoryZh": "概率",
+      "categoryEn": "Probability",
+      "marks": 3,
+      "totalMarks": 3,
+      "section": "sectionA1",
+      "stemZh": "袋 $X$ 內有四張卡，分別寫上 $2$、$5$、$8$ 及 $11$。袋 $Y$ 內有五張卡，分別寫上 $1$、$4$、$6$、$10$ 及 $13$。從每個袋中各隨機抽出一張卡。",
+      "stemEn": "Bag $X$ contains four cards numbered $2$, $5$, $8$ and $11$. Bag $Y$ contains five cards numbered $1$, $4$, $6$, $10$ and $13$. One card is drawn at random from each bag.",
+      "parts": [
+        {
+          "label": "",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "求兩張卡上的數字之差的絕對值為 $12$ 的因數（但不為 $1$）的概率。",
+          "questionTextEn": "Find the probability that the absolute difference between the numbers on the two cards is a factor of $12$ other than $1$."
+        }
+      ],
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "isClaimQuestion": false,
+      "usesHence": false,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-5-Q3"
+    },
+    {
+      "questionNumber": 4,
+      "topicCode": "ALG",
+      "crossTopics": [],
+      "categoryZh": "因式分解",
+      "categoryEn": "Factorisation",
+      "marks": 4,
+      "totalMarks": 4,
+      "section": "sectionA1",
+      "stemZh": "",
+      "stemEn": "",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "因式分解 $6u^2v-9uv^2$。",
+          "questionTextEn": "Factorise $6u^2v-9uv^2$."
+        },
+        {
+          "label": "b",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "利用 (a) 的結果，將 $6u^2v-9uv^2+4u^2-12uv+9v^2$ 完全因式分解。",
+          "questionTextEn": "Hence, factorise $6u^2v-9uv^2+4u^2-12uv+9v^2$ completely."
+        }
+      ],
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-5-Q4"
+    },
+    {
+      "questionNumber": 5,
+      "topicCode": "INEQ",
+      "crossTopics": [],
+      "categoryZh": "複合不等式",
+      "categoryEn": "Compound inequalities",
+      "marks": 4,
+      "totalMarks": 4,
+      "section": "sectionA1",
+      "stemZh": "考慮複合不等式 $(*)$：$\\dfrac{5x-7}{3}>\\dfrac{2x+1}{2}$ 及 $\\dfrac{7-2x}{5}\\ge\\dfrac{x-19}{4}$。",
+      "stemEn": "Consider the compound inequalities $(*)$: $\\dfrac{5x-7}{3}>\\dfrac{2x+1}{2}$ and $\\dfrac{7-2x}{5}\\ge\\dfrac{x-19}{4}$.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "解 $(*)$。",
+          "questionTextEn": "Solve $(*)$."
+        },
+        {
+          "label": "b",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "寫出滿足 $(*)$ 的最小整數。",
+          "questionTextEn": "Write down the least integer satisfying $(*)$."
+        }
+      ],
+      "difficultyGrade": 3.5,
+      "difficultyScore": 3.5,
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-5-Q5"
+    },
+    {
+      "questionNumber": 6,
+      "topicCode": "PCT",
+      "crossTopics": [],
+      "categoryZh": "百分率",
+      "categoryEn": "Percentages",
+      "marks": 4,
+      "totalMarks": 4,
+      "section": "sectionA1",
+      "stemZh": "一盞陶瓷燈的成本為 $352$ 元。商戶出售該燈時須從售價中支付 $24$ 元的平台服務費。扣除成本及服務費後，商戶的盈利為成本的 $12.5\\%$。",
+      "stemEn": "A ceramic lamp costs 352 dollars. When the retailer sells the lamp, a platform service fee of 24 dollars is deducted from the selling price. After deducting the cost and the fee, the retailer makes a profit of $12.5\\%$ of the cost.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "求該燈的售價。",
+          "questionTextEn": "Find the selling price of the lamp."
+        },
+        {
+          "label": "b",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "該燈以標價八五折出售，並在折實價上再減 $22$ 元。求該燈的標價。",
+          "questionTextEn": "The lamp is sold at a discount of $15\\%$ on its marked price, followed by a further reduction of 22 dollars. Find its marked price."
+        }
+      ],
+      "difficultyGrade": 3,
+      "difficultyScore": 3,
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-5-Q6"
+    },
+    {
+      "questionNumber": 7,
+      "topicCode": "RATIO",
+      "crossTopics": [
+        "ALG"
+      ],
+      "categoryZh": "比及聯立方程",
+      "categoryEn": "Ratio and simultaneous equations",
+      "marks": 4,
+      "totalMarks": 4,
+      "section": "sectionA1",
+      "stemZh": "博物館將一批展品分放在甲、乙兩個儲物室。若從甲室移出 $18$ 件展品至乙室，兩室的展品數目便相等。若改為從乙室移出 $6$ 件展品至甲室（而不作上述移動），甲室的展品數目便是乙室的兩倍。",
+      "stemEn": "A museum stores some exhibits in two storerooms, A and B. If $18$ exhibits are moved from A to B, the numbers of exhibits in the two rooms become equal. If instead $6$ exhibits are moved from B to A (without making the former transfer), the number in A becomes twice that in B.",
+      "parts": [
+        {
+          "label": "",
+          "marks": 4,
+          "totalMarks": 4,
+          "questionTextZh": "求兩室原有的展品總數。",
+          "questionTextEn": "Find the original total number of exhibits in the two rooms."
+        }
+      ],
+      "difficultyGrade": 4.0,
+      "difficultyScore": 4.0,
+      "isClaimQuestion": false,
+      "usesHence": false,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-5-Q7"
+    },
+    {
+      "questionNumber": 8,
+      "topicCode": "CIRC",
+      "crossTopics": [],
+      "categoryZh": "圓的基本性質",
+      "categoryEn": "Properties of circles",
+      "marks": 5,
+      "totalMarks": 5,
+      "section": "sectionA1",
+      "stemZh": "圖中，$K$、$L$、$M$ 及 $N$ 依次位於同一圓上。弦 $KM$ 及 $LN$ 相交於點 $X$。已知 $LM=NK$、$\\angle KXL=101^\\circ$ 及 $\\angle KNL=29^\\circ$。",
+      "stemEn": "In the figure, $K$, $L$, $M$ and $N$ lie on a circle in this order. Chords $KM$ and $LN$ intersect at $X$. It is given that $LM=NK$, $\\angle KXL=101^\\circ$ and $\\angle KNL=29^\\circ$.",
+      "parts": [
+        {
+          "label": "",
+          "marks": 5,
+          "totalMarks": 5,
+          "questionTextZh": "求 $\\angle LKM$ 及 $\\angle KLM$。",
+          "questionTextEn": "Find $\\angle LKM$ and $\\angle KLM$."
+        }
+      ],
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "isClaimQuestion": false,
+      "usesHence": false,
+      "givenResult": "",
+      "hasImage": true,
+      "imageUrl": "",
+      "figureSpecId": "MC5-Q8",
+      "imageDescription": "Schematic circle with K,L,M,N in that cyclic order. Draw four chords forming the quadrilateral and diagonals KM and LN meeting at X. Mark LM and NK with equal-length ticks. Label only the given angles KXL 101° and KNL 29°. Omit centre, exact arc data, coordinates, inferred angles and any scale; the sketch is not a measurement reference.",
+      "designId": "MATH-SET-5-Q8"
+    },
+    {
+      "questionNumber": 9,
+      "topicCode": "MENS",
+      "crossTopics": [],
+      "categoryZh": "扇形",
+      "categoryEn": "Sectors",
+      "marks": 5,
+      "totalMarks": 5,
+      "section": "sectionA1",
+      "stemZh": "兩個扇形 $U$ 及 $V$ 的弧長相同。兩扇形的半徑之和為 $32\\ \\mathrm{cm}$，其面積之比為 $5:3$。兩扇形的面積之和為 $96\\pi\\ \\mathrm{cm}^2$。",
+      "stemEn": "Two sectors $U$ and $V$ have equal arc lengths. The sum of their radii is $32\\ \\mathrm{cm}$ and the ratio of their areas is $5:3$. The sum of their areas is $96\\pi\\ \\mathrm{cm}^2$.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "求扇形 $U$ 的角。",
+          "questionTextEn": "Find the angle of sector $U$."
+        },
+        {
+          "label": "b",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "以 $\\pi$ 表示扇形 $U$ 的周界。",
+          "questionTextEn": "Express the perimeter of sector $U$ in terms of $\\pi$."
+        }
+      ],
+      "difficultyGrade": 4,
+      "difficultyScore": 4,
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-5-Q9"
+    },
+    {
+      "questionNumber": 10,
+      "topicCode": "VAR",
+      "crossTopics": [
+        "QUAD"
+      ],
+      "categoryZh": "部分變分",
+      "categoryEn": "Partial variation",
+      "marks": 6,
+      "totalMarks": 6,
+      "section": "sectionA2",
+      "stemZh": "某工場每批校準 $n$ 個感應器，$n$ 為正整數。每個感應器的平均校準費 $f(n)$（以元為單位）一部分為常數，另一部分隨 $n$ 反變。已知 $f(8)=39$ 及 $f(20)=30$。",
+      "stemEn": "A workshop calibrates $n$ sensors in a batch, where $n$ is a positive integer. The average calibration charge per sensor, $f(n)$ (in dollars), is partly constant and partly varies inversely as $n$. It is given that $f(8)=39$ and $f(20)=30$.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "若一批有 $15$ 個感應器，求每個感應器的平均校準費。",
+          "questionTextEn": "Find the average calibration charge per sensor for a batch of $15$ sensors."
+        },
+        {
+          "label": "b",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "現將 $24$ 個感應器分成兩個非空批次校準。兩個批次的每個感應器平均校準費的算術平均值有可能恰為 $36$ 元嗎？試解釋你的答案。",
+          "questionTextEn": "Now $24$ sensors are divided into two non-empty batches for calibration. Is it possible for the arithmetic mean of the two per-sensor average charges to be exactly 36 dollars? Explain your answer."
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isClaimQuestion": true,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-5-Q10"
+    },
+    {
+      "questionNumber": 11,
+      "topicCode": "POLY",
+      "crossTopics": [],
+      "categoryZh": "多項式",
+      "categoryEn": "Polynomials",
+      "marks": 6,
+      "totalMarks": 6,
+      "section": "sectionA2",
+      "stemZh": "設 $f(x)=2x^4+ax^3+bx^2-4ax-4b-32$，其中 $a$ 及 $b$ 為常數。已知 $x-3$ 為 $f(x)$ 的因式，且當 $f(x)$ 除以 $x-1$ 時，餘數為 $30$。",
+      "stemEn": "Let $f(x)=2x^4+ax^3+bx^2-4ax-4b-32$, where $a$ and $b$ are constants. It is given that $x-3$ is a factor of $f(x)$ and the remainder when $f(x)$ is divided by $x-1$ is $30$.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "求 $a$ 及 $b$。",
+          "questionTextEn": "Find $a$ and $b$."
+        },
+        {
+          "label": "b",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "某人宣稱方程 $f(x)=0$ 的所有根均為整數。該宣稱是否正確？試解釋你的答案。",
+          "questionTextEn": "Someone claims that all the roots of the equation $f(x)=0$ are integers. Is the claim correct? Explain your answer."
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isClaimQuestion": true,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-5-Q11"
+    },
+    {
+      "questionNumber": 12,
+      "topicCode": "DISP",
+      "crossTopics": [],
+      "categoryZh": "幹葉圖",
+      "categoryEn": "Stem-and-leaf diagrams",
+      "marks": 7,
+      "totalMarks": 7,
+      "section": "sectionA2",
+      "stemZh": "某工場以儀器測量 $12$ 個零件的闊度。下列幹葉圖顯示該儀器讀數的分佈。設讀數 $r$ 與實際闊度 $w$（以 mm 為單位）滿足 $r=aw+b$，其中 $a$ 為正常數，$b$ 為常數。已知闊度第三小及第三大的零件，其實際闊度分別為 $25$ mm 及 $39$ mm。\n幹（十位） | 葉（個位）\n$4$ | $1$ $9$\n$5$ | $5$ $9$\n$6$ | $3$ $5$\n$7$ | $3$ $5$ $9$\n$8$ | $3$ $9$\n$9$ | $7$\n圖例：幹 $4$ 配葉 $1$ 表示讀數 $41$。",
+      "stemEn": "A workshop measures the widths of $12$ components with an instrument. The following stem-and-leaf diagram shows the distribution of the readings. The reading $r$ and the actual width $w$ (in mm) satisfy $r=aw+b$, where $a$ is a positive constant and $b$ is a constant. The components with the third smallest and third largest widths have actual widths of $25$ mm and $39$ mm respectively.\nStem (tens) | Leaf (units)\n$4$ | $1$ $9$\n$5$ | $5$ $9$\n$6$ | $3$ $5$\n$7$ | $3$ $5$ $9$\n$8$ | $3$ $9$\n$9$ | $7$\nKey: stem $4$ with leaf $1$ represents a reading of $41$.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "求實際闊度的分佈的平均值、中位數及分佈域。",
+          "questionTextEn": "Find the mean, the median and the range of the distribution of actual widths."
+        },
+        {
+          "label": "b",
+          "marks": 4,
+          "totalMarks": 4,
+          "questionTextZh": "現加入兩個零件的闊度（以毫米為單位的正整數）。新分佈的平均值及分佈域均較原來增加 $1$ 毫米。某人宣稱新分佈的中位數與原來相同。該宣稱是否正確？試解釋你的答案。",
+          "questionTextEn": "The widths of two more components (positive integers in mm) are now included. Both the mean and the range of the new distribution increase by $1$ mm. Someone claims that the median of the new distribution is unchanged. Is the claim correct? Explain your answer."
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isClaimQuestion": true,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-5-Q12"
+    },
+    {
+      "questionNumber": 13,
+      "topicCode": "PLANE",
+      "crossTopics": [],
+      "categoryZh": "全等三角形",
+      "categoryEn": "Congruent triangles",
+      "marks": 7,
+      "totalMarks": 7,
+      "section": "sectionA2",
+      "stemZh": "圖中，$KLMN$ 為一平行四邊形，其對角線相交於點 $T$。過 $T$ 的一直線分別與邊 $KL$ 及 $MN$ 相交於點 $R$ 及 $S$。",
+      "stemEn": "In the figure, $KLMN$ is a parallelogram whose diagonals intersect at $T$. A straight line through $T$ intersects the sides $KL$ and $MN$ at $R$ and $S$ respectively.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "證明 $\\triangle KRN\\cong\\triangle MSL$。",
+          "questionTextEn": "Prove that $\\triangle KRN\\cong\\triangle MSL$."
+        },
+        {
+          "label": "b",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "已知 $\\triangle MSL$ 的周界為 $70$ cm，$ML$ 比 $MS$ 長 $8$ cm，而 $SL$ 比 $MS$ 短 $1$ cm。$\\angle KRN$ 是否為直角？解釋你的答案。",
+          "questionTextEn": "It is given that the perimeter of $\\triangle MSL$ is $70$ cm, $ML$ is $8$ cm longer than $MS$, and $SL$ is $1$ cm shorter than $MS$. Is $\\angle KRN$ a right angle? Explain your answer."
+        },
+        {
+          "label": "c",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "若 $KL=37\\ \\mathrm{cm}$，求 $RT$ 的長度。",
+          "questionTextEn": "If $KL=37\\ \\mathrm{cm}$, find the length of $RT$."
+        }
+      ],
+      "difficultyGrade": 4.0,
+      "difficultyScore": 4.0,
+      "isClaimQuestion": true,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": true,
+      "imageUrl": "",
+      "figureSpecId": "MC5-Q13",
+      "imageDescription": "Draw a deliberately oblique parallelogram KLMN with K lower left, L lower right, M upper right and N upper left. Draw diagonals KM and LN crossing at T and a straight line RTS through T, with R on KL and S on MN. Draw NR and LS. Use a schematic shear so the right-angle judgement cannot be estimated. No equality ticks, numeric lengths, coordinates, right-angle marks or derived angle labels.",
+      "designId": "MATH-SET-5-Q13"
+    },
+    {
+      "questionNumber": 14,
+      "topicCode": "CIRCEQ",
+      "crossTopics": [
+        "COORD",
+        "LINE"
+      ],
+      "categoryZh": "圓方程",
+      "categoryEn": "Equations of circles",
+      "marks": 9,
+      "totalMarks": 9,
+      "section": "sectionA2",
+      "stemZh": "在直角坐標平面上，圓 $C$ 通過點 $P=(-5,2)$ 及第一象限內的點 $Q$。已知 $PQ=6\\sqrt5$，而直線 $PQ$ 與通過 $(2,1)$ 及 $(8,4)$ 的直線平行。圓 $C$ 的圓心 $G$ 與點 $(0,4)$ 及 $(6,-2)$ 等距。",
+      "stemEn": "In a rectangular coordinate plane, circle $C$ passes through $P=(-5,2)$ and a point $Q$ in the first quadrant. It is given that $PQ=6\\sqrt5$ and the straight line $PQ$ is parallel to the line passing through $(2,1)$ and $(8,4)$. The centre $G$ of circle $C$ is equidistant from $(0,4)$ and $(6,-2)$.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 5,
+          "totalMarks": 5,
+          "questionTextZh": "",
+          "questionTextEn": "",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "求線段 $PQ$ 的垂直平分線的方程。",
+              "questionTextEn": "Find the equation of the perpendicular bisector of $PQ$."
+            },
+            {
+              "label": "ii",
+              "marks": 3,
+              "totalMarks": 3,
+              "questionTextZh": "證明圓 $C$ 的方程為 $x^2+y^2-6x-2y-55=0$。",
+              "questionTextEn": "Prove that the equation of circle $C$ is $x^2+y^2-6x-2y-55=0$."
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 4,
+          "totalMarks": 4,
+          "questionTextZh": "設 $M$ 為 $PQ$ 的中點。將 $G$ 繞 $M$ 旋轉 $180^\\circ$ 至點 $R$。求通過 $P$、$Q$ 及 $R$ 的圓的直徑。",
+          "questionTextEn": "Let $M$ be the mid-point of $PQ$. Rotate $G$ about $M$ through $180^\\circ$ to the point $R$. Find the diameter of the circle passing through $P$, $Q$ and $R$."
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "givenResult": "$x^2+y^2-6x-2y-55=0$",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-5-Q14"
+    },
+    {
+      "questionNumber": 15,
+      "topicCode": "DISP",
+      "crossTopics": [],
+      "categoryZh": "標準分",
+      "categoryEn": "Standard scores",
+      "marks": 4,
+      "totalMarks": 4,
+      "section": "sectionB",
+      "stemZh": "某表演比賽分兩輪進行。在第一輪中，每名參賽者的罰分為 $2(100-s)$，其中 $s$ 為該參賽者的得分（以分為單位）。所有參賽者的罰分的平均值及標準差分別為 $72$ 及 $12$。另一名參賽者的罰分為 $78$，而嘉欣的罰分的標準分比該參賽者的低 $2$。",
+      "stemEn": "A performance competition consists of two rounds. In the first round, each contestant receives penalty points given by $2(100-s)$, where $s$ is the contestant’s score (in marks). The mean and standard deviation of the penalty points of all contestants are $72$ and $12$ respectively. Another contestant receives $78$ penalty points. Ka-yan’s standard score for the penalty points is $2$ less than that contestant’s.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "求嘉欣在第一輪的得分。",
+          "questionTextEn": "Find Ka-yan’s score in the first round."
+        },
+        {
+          "label": "b",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "在第二輪，兩名參賽者的得分分別為 $32$ 分及 $52$ 分，而他們的標準分分別為 $-2$ 及 $0.5$。嘉欣在第二輪取得 $59$ 分。她宣稱自己在第二輪的相對表現較第一輪為佳。該宣稱是否正確？試解釋你的答案。",
+          "questionTextEn": "In the second round, two contestants score $32$ marks and $52$ marks, with standard scores of $-2$ and $0.5$ respectively. Ka-yan scores $59$ marks in the second round. She claims that her relative performance in the second round is better than in the first round. Is the claim correct? Explain your answer."
+        }
+      ],
+      "difficultyGrade": 4.0,
+      "difficultyScore": 4.0,
+      "isClaimQuestion": true,
+      "usesHence": false,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-5-Q15"
+    },
+    {
+      "questionNumber": 16,
+      "topicCode": "PROB",
+      "crossTopics": [
+        "PERM"
+      ],
+      "categoryZh": "組合及概率",
+      "categoryEn": "Combinations and probability",
+      "marks": 4,
+      "totalMarks": 4,
+      "section": "sectionB",
+      "stemZh": "某電影節有 $5$ 部短片及 $6$ 部長片，各不相同。當中有 $2$ 部短片及 $4$ 部長片附設字幕。從短片中隨機選出 $2$ 部，並從長片中隨機選出 $2$ 部。每組符合此選片規則的四部電影獲選的機會相同。",
+      "stemEn": "A film festival has $5$ distinct short films and $6$ distinct feature films. Of these, $2$ short films and $4$ feature films have subtitles. Two short films and two feature films are randomly selected. Every set of four films satisfying this selection rule is equally likely.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "求恰好選出 $2$ 部附設字幕的電影的概率。",
+          "questionTextEn": "Find the probability that exactly $2$ selected films have subtitles."
+        },
+        {
+          "label": "b",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "求選出至少 $3$ 部附設字幕的電影的概率。",
+          "questionTextEn": "Find the probability that at least $3$ selected films have subtitles."
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isClaimQuestion": false,
+      "usesHence": false,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-5-Q16"
+    },
+    {
+      "questionNumber": 17,
+      "topicCode": "SEQ",
+      "crossTopics": [
+        "EXPLOG",
+        "INEQ"
+      ],
+      "categoryZh": "等差數列及對數",
+      "categoryEn": "Arithmetic sequences and logarithms",
+      "marks": 5,
+      "totalMarks": 5,
+      "section": "sectionB",
+      "stemZh": "設 $x_1,x_2,x_3,\\ldots$ 為一列正數，使 $\\log_5 x_1,\\log_5 x_2,\\log_5 x_3,\\ldots$ 為一等差數列。已知 $x_2x_8=5^{-8}$ 及 $\\dfrac{x_9}{x_4}=5^{15}$。對每個正整數 $j$，設 $y_j$ 為 $x_j$ 及 $\\dfrac1{x_j}$ 中較大的一個。",
+      "stemEn": "Let $x_1,x_2,x_3,\\ldots$ be a sequence of positive numbers such that $\\log_5 x_1,\\log_5 x_2,\\log_5 x_3,\\ldots$ is an arithmetic sequence. It is given that $x_2x_8=5^{-8}$ and $\\dfrac{x_9}{x_4}=5^{15}$. For every positive integer $j$, let $y_j$ be the larger of $x_j$ and $\\dfrac1{x_j}$.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "設 $n$ 為不小於 $7$ 的整數。以 $n$ 表等差數列 $\\log_5 x_1,\\log_5 x_2,\\ldots$ 中，首 $n$ 項的絕對值之和。",
+          "questionTextEn": "Let $n$ be an integer not less than $7$. Express, in terms of $n$, the sum of the absolute values of the first $n$ terms of the arithmetic sequence $\\log_5 x_1,\\log_5 x_2,\\ldots$."
+        },
+        {
+          "label": "b",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "求滿足 $\\log_5(y_1y_2\\cdots y_n)\\le50000$ 的最大正整數 $n$。",
+          "questionTextEn": "Find the greatest positive integer $n$ satisfying $\\log_5(y_1y_2\\cdots y_n)\\le50000$."
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-5-Q17"
+    },
+    {
+      "questionNumber": 18,
+      "topicCode": "FUNC",
+      "crossTopics": [
+        "QUAD",
+        "COORD",
+        "CIRCEQ"
+      ],
+      "categoryZh": "二次函數",
+      "categoryEn": "Quadratic functions",
+      "marks": 9,
+      "totalMarks": 9,
+      "section": "sectionB",
+      "stemZh": "設 $k\\ge1$。$f(x)$ 及 $g(x)$ 均為二次函數，其二次項的係數均為 $k$。已知 $f(2)=4k-2$、$f(-1)=k+16$、$g(0)=14$ 及 $g(1)-f(1)=16$。將 $y=f(x)$ 及 $y=g(x)$ 的圖像的頂點分別記為 $P$ 及 $Q$。$O$ 為原點。",
+      "stemEn": "Let $k\\ge1$. Both $f(x)$ and $g(x)$ are quadratic functions with leading coefficient $k$. It is given that $f(2)=4k-2$, $f(-1)=k+16$, $g(0)=14$ and $g(1)-f(1)=16$. Denote the vertices of the graphs of $y=f(x)$ and $y=g(x)$ by $P$ and $Q$ respectively. $O$ is the origin.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "圖像 $y=f(x)$ 是否與 $x$ 軸相交？試解釋你的答案。",
+          "questionTextEn": "Does the graph of $y=f(x)$ intersect the $x$-axis? Explain your answer."
+        },
+        {
+          "label": "b",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "利用配方法，以 $k$ 表 $P$ 及 $Q$ 的坐標。",
+          "questionTextEn": "Using the method of completing the square, express the coordinates of $P$ and $Q$ in terms of $k$."
+        },
+        {
+          "label": "c",
+          "marks": 4,
+          "totalMarks": 4,
+          "questionTextZh": "某人宣稱恰有兩個 $k$ 值使得 $\\triangle OPQ$ 的外心位於直線 $y=5$ 上。該宣稱是否正確？試解釋你的答案。",
+          "questionTextEn": "Someone claims that there are exactly two values of $k$ for which the circumcentre of $\\triangle OPQ$ lies on the straight line $y=5$. Is the claim correct? Explain your answer."
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isClaimQuestion": true,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-5-Q18"
+    },
+    {
+      "questionNumber": 19,
+      "topicCode": "TRIG",
+      "crossTopics": [
+        "MENS",
+        "PLANE"
+      ],
+      "categoryZh": "立體幾何及三角學",
+      "categoryEn": "Three-dimensional geometry and trigonometry",
+      "marks": 13,
+      "totalMarks": 13,
+      "section": "sectionB",
+      "stemZh": "圖中，一塊薄硬紙由中央三角形 $KLM$ 及分別沿其三邊接合的三角形 $KLU$、$LMV$ 及 $MKW$ 組成。已知 $KL=20\\ \\mathrm{cm}$ 及 $KM=15\\ \\mathrm{cm}$。$KL$ 的垂直平分線與 $KM$ 的延長線相交於點 $E$，使得 $KE=20\\ \\mathrm{cm}$。$\\triangle KLU$ 及 $\\triangle MKW$ 的周界之和為 $88\\ \\mathrm{cm}$，而 $LU$ 比 $KU$ 長 $2\\ \\mathrm{cm}$。另已知 $KW=KU$、$LV=LU$ 及 $MV=MW=12\\ \\mathrm{cm}$。",
+      "stemEn": "In the figure, a thin piece of card consists of a central triangle $KLM$ and three triangles $KLU$, $LMV$ and $MKW$ attached along its three sides respectively. It is given that $KL=20\\ \\mathrm{cm}$ and $KM=15\\ \\mathrm{cm}$. The perpendicular bisector of $KL$ intersects $KM$ produced at $E$ such that $KE=20\\ \\mathrm{cm}$. The sum of the perimeters of $\\triangle KLU$ and $\\triangle MKW$ is $88\\ \\mathrm{cm}$ and $LU$ is $2\\ \\mathrm{cm}$ longer than $KU$. It is also given that $KW=KU$, $LV=LU$ and $MV=MW=12\\ \\mathrm{cm}$.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 7,
+          "totalMarks": 7,
+          "questionTextZh": "",
+          "questionTextEn": "",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "求 $LM$ 的長度。",
+              "questionTextEn": "Find the length of $LM$."
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "求 $\\angle KLU$，答案準確至最接近的度。",
+              "questionTextEn": "Find $\\angle KLU$, correct to the nearest degree."
+            },
+            {
+              "label": "iii",
+              "marks": 3,
+              "totalMarks": 3,
+              "questionTextZh": "另製一塊硬紙，其中央三角形 $KLM$ 的 $KL$ 及 $KM$ 的長度不變，而 $LM$ 的長度（以 cm 為單位）為正偶整數。求其中央三角形的面積較原來中央三角形的面積的最大增幅（以 $\\mathrm{cm}^2$ 為單位）。",
+              "questionTextEn": "Another piece of card is made with the same lengths of $KL$ and $KM$ in its central triangle $KLM$, but the length of $LM$ (in cm) is a positive even integer. Find the greatest increase in the area of its central triangle over that of the original central triangle (in $\\mathrm{cm}^2$)."
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 6,
+          "totalMarks": 6,
+          "questionTextZh": "現把原來的硬紙卡沿 $KL$、$LM$ 及 $MK$ 摺起，使 $U$、$V$ 及 $W$ 在中央三角形所在平面的上方相遇於點 $Z$，形成一角錐體 $ZKLM$。求該角錐體的體積。",
+          "questionTextEn": "The original card is now folded along $KL$, $LM$ and $MK$ so that $U$, $V$ and $W$ meet at a point $Z$ above the plane of the central triangle, forming a pyramid $ZKLM$. Find the volume of the pyramid."
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": true,
+      "imageUrl": "",
+      "figureSpecId": "MC5-Q19",
+      "imageDescription": "Schematic non-overlapping triangular net: central KLM, triangle KLU outside KL, LMV outside LM, MKW outside MK. Label K,L,M,U,V,W. Show the three fold edges as dashed lines. Extend KM beyond M with a fine dashed line to E; draw the perpendicular bisector of KL as a fine construction line through E, with its foot on KL unlabelled. Label only supplied KL 20 cm, KM 15 cm, KE 20 cm and MV=MW=12 cm (matching ticks also possible). Matching ticks for KU/KW and LU/LV; do not label their lengths. Distort the schematic sufficiently to prevent angle or length inference; no derived angle, area, length, coordinates, apex or perpendicular height.",
+      "designId": "MATH-SET-5-Q19"
+    }
+  ]
+}

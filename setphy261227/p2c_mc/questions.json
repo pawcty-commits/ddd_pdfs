@@ -1,0 +1,114 @@
+[
+  {
+    "questionNumber": 1,
+    "section": "C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "一個假想能源效益標籤計劃以製冷能力除以輸入功率所得的比值評級。在同一類別內，第 1 級的比值至少為 4.6，第 2 級則由 3.8 至低於 4.6。冷氣機 J 和 K 同屬這類別，分別為第 1 及第 2 級；額定製冷能力之比為 $J:K=6:5$。\n(1) 若兩機額定輸入功率相同，K 的製冷能力較大。\n(2) J 的額定輸入功率有可能高於 K。\n(3) 若兩機各自以額定狀態移走相同熱量，J 的耗電較少。\n哪些陳述正確？\nA hypothetical energy-efficiency labelling scheme grades cooling capacity divided by input power. Within one category, Grade 1 requires a ratio of at least 4.6, and Grade 2 a ratio from 3.8 to below 4.6. Air conditioners J and K are in that category, with Grades 1 and 2 respectively; their rated cooling capacities have ratio $J:K=6:5$.\n(1) If their rated input powers are equal, K has the greater cooling capacity.\n(2) J may have a higher rated input power than K.\n(3) If each removes the same quantity of heat at its rated operating point, J consumes less electrical energy.\nWhich statements are correct?",
+    "imageUrl": "q1.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (2) 及 (3)\n(2) and (3) only",
+      "C": "只有 (3)\n(3) only",
+      "D": "只有 (1) 及 (2)\n(1) and (2) only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 2,
+    "section": "C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "一部熱泵在冬天和夏天分別用作製暖和製冷。冬天從室外吸收的熱量率為 $2.6P$，夏天排往室外的熱量率為 $4.4P$，其中 $P$ 為兩種模式相同的電功率。忽略其他熱交換。\n(1) 冬天供予室內的熱量率比夏天從室內抽走的熱量率大。\n(2) 冬天的製暖性能系數為 3.4。\n(3) 若冬天所需的供熱量等於夏天所需抽走的熱量，冬天耗電較多。\n哪些陳述正確？\nA heat pump is used for heating in winter and cooling in summer. In winter it absorbs heat from outdoors at a rate $2.6P$; in summer it rejects heat outdoors at $4.4P$, where $P$ is the same electrical input power in both modes. Neglect other heat exchanges.\n(1) Winter heat delivery indoors exceeds summer heat extraction indoors.\n(2) The heating COP in winter is 3.4.\n(3) If the heat required indoors in winter equals the heat to be removed indoors in summer, winter consumes more electrical energy.\nWhich statements are correct?",
+    "imageUrl": "q2.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (1) 及 (2)\n(1) and (2) only",
+      "C": "只有 (3)\n(3) only",
+      "D": "只有 (2) 及 (3)\n(2) and (3) only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 3,
+    "section": "C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "一個試驗櫃的兩個隔熱面 J 和 K 分別通向兩個溫度恆定的環境，其他面絕熱。櫃內溫度為 $36^\\circ\\text{C}$ 時，經 J 淨散熱 $72\\ \\text{W}$，經 K 則淨吸熱 $24\\ \\text{W}$。兩個環境的溫度分別為 $18^\\circ\\text{C}$ 及 $42^\\circ\\text{C}$。現將 J 的傳熱系數減半，K 不變。若櫃內有一個恆功率 $24\\ \\text{W}$ 的熱源，新的平衡溫度是多少？假設各面的傳熱率與溫差成正比。\nA test cabinet has two insulated faces J and K leading to separate constant-temperature surroundings; the other faces are perfectly insulated. At an internal temperature of $36^\\circ\\text{C}$, J loses heat at $72\\ \\text{W}$ and K gains heat at $24\\ \\text{W}$. Their surroundings are at $18^\\circ\\text{C}$ and $42^\\circ\\text{C}$ respectively. The thermal transmittance of J is now halved, while K is unchanged. If the cabinet contains a constant $24\\ \\text{W}$ heat source, what is its new equilibrium temperature? Assume heat transfer rates proportional to temperature differences.",
+    "imageUrl": "q3.png",
+    "options": {
+      "A": "$33^\\circ\\text{C}$",
+      "B": "$35^\\circ\\text{C}$",
+      "C": "$38^\\circ\\text{C}$",
+      "D": "$40^\\circ\\text{C}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 4,
+    "section": "C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "圖示一部電動升降貨台的能量資料。在一次下降過程中，貨台以勻速下降，電動機可作發電機。控制器在整段過程中消耗恆定電功率，並由同一電池供電。若下降時所得的重力勢能減少量為 $18\\ \\text{kJ}$，哪項正確描述電池的能量改變及貨台的機械能改變？\nThe figure gives energy data for an electric goods platform. During one descent the platform moves at constant speed and its motor can act as a generator. A controller consumes constant electrical power throughout, supplied by the same battery. If the gravitational potential energy decreases by $18\\ \\text{kJ}$, which correctly describes the battery energy change and the mechanical energy change of the platform?",
+    "imageUrl": "q4.png",
+    "options": {
+      "A": "$+7.8\\ \\text{kJ}$；$-18\\ \\text{kJ}$\n$+7.8\\ \\text{kJ}$; $-18\\ \\text{kJ}$",
+      "B": "$+10.8\\ \\text{kJ}$；$-18\\ \\text{kJ}$\n$+10.8\\ \\text{kJ}$; $-18\\ \\text{kJ}$",
+      "C": "$+10.8\\ \\text{kJ}$；$-14.4\\ \\text{kJ}$\n$+10.8\\ \\text{kJ}$; $-14.4\\ \\text{kJ}$",
+      "D": "$+4.8\\ \\text{kJ}$；$-18\\ \\text{kJ}$\n$+4.8\\ \\text{kJ}$; $-18\\ \\text{kJ}$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 5,
+    "section": "C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "兩部風力渦輪機 J、K 在相同空氣密度下運作。J 的葉片長度是 K 的 $3/4$，能量轉換效率是 K 的 $4/5$。兩者的風速可不同，效率視為恆定。\n(1) 若兩者風速相同，J 的輸出功率為 K 的 45%。\n(2) 若兩者輸出功率相同，J 所需的風速為 K 的 $\\sqrt{20/9}$ 倍。\n(3) 若 J 的風速為 K 的 1.30 倍，J 的輸出功率小於 K。\n哪些陳述正確？\nTwo wind turbines J and K operate at the same air density. J has blade length $3/4$ that of K and conversion efficiency $4/5$ that of K. Their wind speeds may differ, and efficiencies are treated as constant.\n(1) At equal wind speeds, J produces 45% of K’s output power.\n(2) At equal output powers, J requires $\\sqrt{20/9}$ times K’s wind speed.\n(3) If J’s wind speed is 1.30 times K’s, J produces less power than K.\nWhich statements are correct?",
+    "imageUrl": "q5.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (2)\n(2) only",
+      "C": "只有 (2) 及 (3)\n(2) and (3) only",
+      "D": "只有 (1) 及 (3)\n(1) and (3) only"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 6,
+    "section": "C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "一個展示櫃須在開放時提供不少於 $1350\\ \\text{lm}$ 的總光通量，在閉館時提供不少於 $360\\ \\text{lm}$。圖列出四種燈具組合。每日開放 $7.5\\ \\text{h}$，閉館照明 $4.0\\ \\text{h}$。同一組合的兩盞燈可獨立開關，開啟時按額定值運作。閉館時可選擇使用一盞或兩盞。在符合兩個光通量要求下，哪組每日耗電最少？\nA display cabinet requires at least $1350\\ \\text{lm}$ of total luminous flux when open and at least $360\\ \\text{lm}$ after closing. Four pairs of lamps are listed. It is open for $7.5\\ \\text{h}$ per day and lit after closing for $4.0\\ \\text{h}$. Each lamp in a pair can be switched independently and operates at its rated values when on. One or both may be used after closing. Which pair minimises daily energy use while satisfying both flux requirements?",
+    "imageUrl": "q6.png",
+    "options": {
+      "A": "J 組\nPair J",
+      "B": "K 組\nPair K",
+      "C": "L 組\nPair L",
+      "D": "M 組\nPair M"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 7,
+    "section": "C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "兩個點光源在一條水平直線上，離一個水平感光面的垂直高度均為 $h$。J 位於感光面中心 O 的正上方，K 則在水平距離 $\\sqrt3h$ 處。兩光源向各方向均勻發光。J 的光通量為 $\\Phi$，K 的光通量可調。在 O 處的總照明度要等於單獨將 J 提升至 $\\sqrt2h$ 並使其光通量增至 $3\\Phi$ 時的照明度。K 的光通量應為何？\nTwo isotropic point light sources are at vertical height $h$ above a horizontal photosensitive surface. J is directly above its centre O; K is horizontally displaced by $\\sqrt3h$. J has luminous flux $\\Phi$ and K has adjustable flux. The total illuminance at O must equal that produced by J alone when raised to $\\sqrt2h$ and increased to flux $3\\Phi$. What flux should K have?",
+    "imageUrl": "q7.png",
+    "options": {
+      "A": "$2\\Phi$",
+      "B": "$3\\Phi$",
+      "C": "$4\\Phi$",
+      "D": "$6\\Phi$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 8,
+    "section": "C",
+    "category": "能量和能源的使用/Energy and Use of Energy",
+    "questionText": "一個小型水力發電裝置有兩個獨立進水口，來自高於渦輪 $27\\ \\text{m}$ 及 $43\\ \\text{m}$ 的水源。兩股水各自流經相同的能量轉換系統，效率均為 82%，流經渦輪的總水質量流率為 $180\\ \\text{kg s}^{-1}$。發電輸出為 $49.0\\ \\text{kW}$。若低水源的流率減少 20%，而高水源的流率保持不變，輸出功率最接近哪一數值？取 $g=9.81\\ \\text{m s}^{-2}$，忽略出口動能。\nA small hydroelectric installation has two independent inlets from water sources $27\\ \\text{m}$ and $43\\ \\text{m}$ above the turbine. Both streams pass through identical energy-conversion systems of 82% efficiency. The total mass flow rate is $180\\ \\text{kg s}^{-1}$ and the electrical output is $49.0\\ \\text{kW}$. If the lower source’s flow rate is reduced by 20% while that of the upper source remains unchanged, what is the new output power closest to? Take $g=9.81\\ \\text{m s}^{-2}$ and neglect outlet kinetic energy.",
+    "imageUrl": "q8.png",
+    "options": {
+      "A": "$39.2\\ \\text{kW}$",
+      "B": "$42.0\\ \\text{kW}$",
+      "C": "$43.4\\ \\text{kW}$",
+      "D": "$44.5\\ \\text{kW}$"
+    },
+    "correctAnswer": "D"
+  }
+]

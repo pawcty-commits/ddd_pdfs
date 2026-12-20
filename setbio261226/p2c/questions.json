@@ -1,0 +1,55 @@
+{
+  "paperTitleZh": "生物 全新模擬卷 — 卷二 丙部 微生物與人類",
+  "paperTitle": "Biology Mock — Paper 2 Section C Microorganisms and Humans",
+  "durationMinutes": 60,
+  "totalMarks": 20,
+  "questions": [
+    {
+      "questionNumber": 3,
+      "section": "C",
+      "categoryZh": "微生物與人類",
+      "categoryEn": "Microorganisms and Humans",
+      "difficultyGrade": "中難",
+      "figureSpecId": null,
+      "totalMarks": 20,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "(a)\n某食品工場研究乾果的保存方法。乾果被隨機分配到三種包裝 P、Q 和 R，在相同溫度下保存 $10$ 天。各組乾果起始水分相若。表列包裝內的氧水平（每組在保存期間各自保持相若）、保存結束時的乾果水分百分率，以及保存前後每克乾物質的可培育霉菌菌落形成單位（CFU）。讀數為多個樣本的平均值。\n\n| 包裝 | 最終水分 (% 鮮重) | 氧水平 | 起始霉菌數 (10² CFU g⁻¹ 乾物質) | 最終霉菌數 (10² CFU g⁻¹ 乾物質) |\n| P | $21.8$ | 高 | $2.4$ | $9.0$ |\n| Q | $21.9$ | 低 | $5.8$ | $10.4$ |\n| R | $26.4$ | 高 | $3.6$ | $14.4$ |\n\n本試驗中霉菌以需氧方式生長。\n\n(b)\n另一工場以醋酸細菌把乙醇轉化為醋酸來製醋。兩個發酵槽 P 和 Q 起初盛有相同體積及成分的液體。研究員記錄乙醇、醋酸濃度及液體體積。體積減少主要來自水分蒸發；在以下計算中，假設蒸發造成的醋酸流失可忽略，亦沒有抽走醋酸。\n\n| 槽 | 時間 (h) | 乙醇 (g L⁻¹) | 醋酸 (g L⁻¹) | 液體體積 (L) |\n| P | $0$ | $45.0$ | $12.0$ | $1000$ |\n| P | $24$ | $31.6$ | $27.2$ | $975$ |\n| P | $48$ | $19.0$ | $44.8$ | $950$ |\n| Q | $0$ | $45.0$ | $12.0$ | $1000$ |\n| Q | $24$ | $34.1$ | $26.8$ | $950$ |\n| Q | $48$ | $23.0$ | $46.2$ | $900$ |\n解釋乾燥水果如何抑制霉菌生長。（3 分）",
+          "questionTextEn": "(a)\nA food factory investigates ways of preserving dried fruit. Fruit is randomly allocated to three types of packaging, P, Q and R, and stored at the same temperature for $10$ days. Initial moisture content is similar in the groups. The table shows oxygen levels inside the packages (approximately maintained during storage), final moisture content and culturable mould colony-forming units (CFU) per gram of dry matter before and after storage. Values are means of several samples.\n\n| Package | Final moisture (% fresh mass) | Oxygen level | Initial mould count (10² CFU g⁻¹ dry matter) | Final mould count (10² CFU g⁻¹ dry matter) |\n| P | $21.8$ | High | $2.4$ | $9.0$ |\n| Q | $21.9$ | Low | $5.8$ | $10.4$ |\n| R | $26.4$ | High | $3.6$ | $14.4$ |\n\nThe moulds in this trial grow aerobically.\n\n(b)\nAnother factory makes vinegar using acetic acid bacteria to convert ethanol to acetic acid. Fermentation tanks P and Q initially contain liquid of identical volume and composition. Researchers record ethanol and acetic acid concentrations and liquid volume. Volume decreases mainly through evaporation of water. For the calculation below, assume that loss of acetic acid by evaporation is negligible and no acid is withdrawn.\n\n| Tank | Time (h) | Ethanol (g L⁻¹) | Acetic acid (g L⁻¹) | Liquid volume (L) |\n| P | $0$ | $45.0$ | $12.0$ | $1000$ |\n| P | $24$ | $31.6$ | $27.2$ | $975$ |\n| P | $48$ | $19.0$ | $44.8$ | $950$ |\n| Q | $0$ | $45.0$ | $12.0$ | $1000$ |\n| Q | $24$ | $34.1$ | $26.8$ | $950$ |\n| Q | $48$ | $23.0$ | $46.2$ | $900$ |\nExplain how drying fruit inhibits mould growth. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "研究員希望選出在這段保存期間最能抑制霉菌數目相對增長的包裝。根據上表推斷應選哪種包裝，並提出該包裝最可能藉哪種環境條件限制霉菌生長。（3 分）",
+          "questionTextEn": "The researchers want the packaging that best limits the relative increase in mould count during storage. Deduce which package should be selected and suggest the environmental condition by which it most likely limits mould growth. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(iii)",
+          "questionTextZh": "有人根據表中最終霉菌數，聲稱 P 的乾果最適宜安全食用。評價這個說法。（4 分）",
+          "questionTextEn": "A person claims that the fruit from P is the safest to eat, based on the final mould counts. Evaluate this claim. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "描述兩槽在 $48$ h 內乙醇及醋酸濃度的變化（包括最終濃度的差異），並比較兩個 $24$ h 時段的醋酸濃度增幅。（3 分）",
+          "questionTextEn": "Describe the changes in ethanol and acetic acid concentrations in the two tanks over $48$ h (including differences in final concentrations), and compare the increases in acetic acid concentration in the two $24$ h periods. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "計算兩槽在 $48$ h 內各自淨增加的醋酸質量（以 kg 表示），並指出哪槽的淨增加量較大。（3 分）",
+          "questionTextEn": "Calculate the net increase in acetic acid mass in each tank over $48$ h (in kg) and identify the tank with the greater net increase. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "在另一批製醋液中，加強供氧可提高最初的醋酸生成速率，但即使繼續充分供氧，後期速率仍會下降。解釋這兩個現象。（4 分）",
+          "questionTextEn": "In another batch, increasing oxygen supply raises the initial rate of acetic acid production, but the rate falls later despite continued adequate oxygen supply. Explain both observations. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,827 @@
+{
+  "subjectCode": "math",
+  "year": "MATH-SET-6",
+  "noticeZh": "非官方模擬練習 · 只供溫習之用",
+  "noticeEn": "Unofficial mock paper · for revision only",
+  "paperNo": 1,
+  "part": "",
+  "paperTitleZh": "數學必修部分全新模擬卷",
+  "paperTitle": "Mathematics Compulsory Part Mock",
+  "durationMinutes": 135,
+  "totalMarks": 105,
+  "questionCount": 19,
+  "sections": [
+    {
+      "id": "sectionA1",
+      "titleZh": "甲部 (1)（35 分）",
+      "titleEn": "Section A(1) (35 marks)"
+    },
+    {
+      "id": "sectionA2",
+      "titleZh": "甲部 (2)（35 分）",
+      "titleEn": "Section A(2) (35 marks)"
+    },
+    {
+      "id": "sectionB",
+      "titleZh": "乙部（35 分）",
+      "titleEn": "Section B (35 marks)"
+    }
+  ],
+  "mathDelimiter": "$",
+  "instructionsZh": "考試開始宣布後，考生須先在第 1 頁的空位填寫考生編號。\n本試卷分三部分：甲部 (1)、甲部 (2) 及乙部。\n全部題目均須作答。考生須在試題答題簿提供的空位填寫答案。切勿在邊界寫上答案。在邊界寫上的答案將不予評閱。\n如有需要，可向監考員索取方格紙及補充答題紙。考生須在每張紙上填寫考生編號，註明題號，並用繩繫於本試題答題簿內。\n除特別指明外，須詳細列出所有算式。\n除特別指明外，數值答案須用真確值，或準確至三位有效數字的近似值表示。\n本試卷的附圖不一定依比例繪成。\n「考試完畢」宣布後，考生不會獲得額外時間填寫題號方格。",
+  "instructionsEn": "After the announcement of the start of the examination, you should first write your Candidate Number in the space provided on Page 1.\nThis paper consists of THREE sections, A(1), A(2) and B.\nAttempt ALL questions in this paper. Write your answers in the spaces provided in this Question-Answer Book. Do not write in the margins. Answers written in the margins will not be marked.\nGraph paper and supplementary answer sheets will be supplied on request. Write your Candidate Number and mark the question number box on each sheet, and fasten them with string INSIDE this book.\nUnless otherwise specified, all working must be clearly shown.\nUnless otherwise specified, numerical answers should be either exact or correct to 3 significant figures.\nThe diagrams in this paper are not necessarily drawn to scale.\nNo extra time will be given to candidates for filling in the question number boxes after the 'Time is up' announcement.",
+  "questions": [
+    {
+      "questionNumber": 1,
+      "topicCode": "ALG",
+      "crossTopics": [],
+      "categoryZh": "變換主項",
+      "categoryEn": "Change of subject",
+      "marks": 3,
+      "totalMarks": 3,
+      "section": "sectionA1",
+      "stemZh": "設 $u$ 及 $v$ 為實數。",
+      "stemEn": "Let $u$ and $v$ be real numbers.",
+      "parts": [
+        {
+          "label": "",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "令 $u$ 成為公式 $\\frac{u+v}{u-2}=\\frac{v+3}{2v-1}$ 的主項，並寫出所有令原公式沒有可取 $u$ 值的 $v$ 值。",
+          "questionTextEn": "Make $u$ the subject of the formula $\\frac{u+v}{u-2}=\\frac{v+3}{2v-1}$, and write down all values of $v$ for which the original formula admits no value of $u$.",
+          "subParts": []
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isClaimQuestion": false,
+      "usesHence": false,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-6-Q1"
+    },
+    {
+      "questionNumber": 2,
+      "topicCode": "IND",
+      "crossTopics": [],
+      "categoryZh": "指數定律",
+      "categoryEn": "Laws of indices",
+      "marks": 3,
+      "totalMarks": 3,
+      "section": "sectionA1",
+      "stemZh": "已知 $p,q$ 均為正數，且 $p^2=4q^3$。",
+      "stemEn": "It is given that $p,q$ are positive numbers and $p^2=4q^3$.",
+      "parts": [
+        {
+          "label": "",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "化簡 $\\frac{(p^{-3}q^2)^3(p^7q^{-2})}{q^2+2p^{-2}q^5}$，並以正指數表示答案。",
+          "questionTextEn": "Simplify $\\frac{(p^{-3}q^2)^3(p^7q^{-2})}{q^2+2p^{-2}q^5}$ and express your answer with positive indices.",
+          "subParts": []
+        }
+      ],
+      "difficultyGrade": 4.0,
+      "difficultyScore": 4.0,
+      "isClaimQuestion": false,
+      "usesHence": false,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-6-Q2"
+    },
+    {
+      "questionNumber": 3,
+      "topicCode": "APPROX",
+      "crossTopics": [],
+      "categoryZh": "近似值及誤差",
+      "categoryEn": "Approximation and errors",
+      "marks": 3,
+      "totalMarks": 3,
+      "section": "sectionA1",
+      "stemZh": "一塊長方形薄板的長及闊分別量得為 $1.26$ m 及 $0.84$ m，兩者均準確至最接近的 $0.01$ m。某人宣稱該薄板的周界為 $4.19$ m（準確至最接近的 $0.01$ m），且面積為 $1.07$ m$^2$（準確至最接近的 $0.01$ m$^2$）。",
+      "stemEn": "The measured length and width of a rectangular panel are $1.26$ m and $0.84$ m respectively, both correct to the nearest $0.01$ m. Someone claims that its perimeter is $4.19$ m (correct to the nearest $0.01$ m) and its area is $1.07$ m$^2$ (correct to the nearest $0.01$ m$^2$).",
+      "parts": [
+        {
+          "label": "",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "該宣稱是否正確？試解釋你的答案。",
+          "questionTextEn": "Is the claim correct? Explain your answer.",
+          "subParts": []
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isClaimQuestion": true,
+      "usesHence": false,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-6-Q3"
+    },
+    {
+      "questionNumber": 4,
+      "topicCode": "INEQ",
+      "crossTopics": [],
+      "categoryZh": "複合不等式",
+      "categoryEn": "Compound inequalities",
+      "marks": 4,
+      "totalMarks": 4,
+      "section": "sectionA1",
+      "stemZh": "考慮複合不等式 $(*)$：$\\frac{3x+5}{-2}>\\frac{x-1}{3}\\ge\\frac{5x+7603}{-4}$ 及（$x<-800$ 或 $x\\ge-300$）。",
+      "stemEn": "Consider the compound inequalities $(*)$: $\\frac{3x+5}{-2}>\\frac{x-1}{3}\\ge\\frac{5x+7603}{-4}$ and ($x<-800$ or $x\\ge-300$).",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "解 $(*)$。",
+          "questionTextEn": "Solve $(*)$.",
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "求滿足 $(*)$ 且恰為 $4$ 及 $6$ 中其中一個數的倍數的負整數的數目。",
+          "questionTextEn": "Find the number of negative integers satisfying $(*)$ that are multiples of exactly one of $4$ and $6$.",
+          "subParts": []
+        }
+      ],
+      "difficultyGrade": 4.0,
+      "difficultyScore": 4.0,
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-6-Q4"
+    },
+    {
+      "questionNumber": 5,
+      "topicCode": "PCT",
+      "crossTopics": [],
+      "categoryZh": "百分率",
+      "categoryEn": "Percentages",
+      "marks": 4,
+      "totalMarks": 4,
+      "section": "sectionA1",
+      "stemZh": "某工作坊的參加者以遙距或親身方式參加。原來親身參加的人數較遙距參加的人數多原有總人數的 $12\\%$。其後新加入的遙距參加者人數為原來親身參加人數的 $50\\%$，並有 $26$ 名親身參加者退出。現時遙距參加者佔總人數的 $60\\%$。",
+      "stemEn": "Participants in a workshop attend either remotely or in person. Originally, the number attending in person exceeds the number attending remotely by $12\\%$ of the original total. The number of new remote participants is $50\\%$ of the original number attending in person, and $26$ in-person participants withdraw. Remote participants now constitute $60\\%$ of the total.",
+      "parts": [
+        {
+          "label": "",
+          "marks": 4,
+          "totalMarks": 4,
+          "questionTextZh": "求原來參加者的總數。",
+          "questionTextEn": "Find the original total number of participants.",
+          "subParts": []
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isClaimQuestion": false,
+      "usesHence": false,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-6-Q5"
+    },
+    {
+      "questionNumber": 6,
+      "topicCode": "RATIO",
+      "crossTopics": [],
+      "categoryZh": "比",
+      "categoryEn": "Ratio",
+      "marks": 4,
+      "totalMarks": 4,
+      "section": "sectionA1",
+      "stemZh": "已知 $p>q>r>0$，$(p-q):(q-r)=5:3$ 及 $(p+q):(p+r)=23:20$。",
+      "stemEn": "It is given that $p>q>r>0$, $(p-q):(q-r)=5:3$ and $(p+q):(p+r)=23:20$.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "求 $p:q:r$。",
+          "questionTextEn": "Find $p:q:r$.",
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "設 $s$ 為一正數。若 $(p+s):(r+s)=3:2$，求 $\\frac{q+s}{p+r}$ 的值。",
+          "questionTextEn": "Let $s$ be a positive number. If $(p+s):(r+s)=3:2$, find the value of $\\frac{q+s}{p+r}$.",
+          "subParts": []
+        }
+      ],
+      "difficultyGrade": 4.0,
+      "difficultyScore": 4.0,
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-6-Q6"
+    },
+    {
+      "questionNumber": 7,
+      "topicCode": "CIRC",
+      "crossTopics": [],
+      "categoryZh": "圓的基本性質",
+      "categoryEn": "Properties of circles",
+      "marks": 4,
+      "totalMarks": 4,
+      "section": "sectionA1",
+      "stemZh": "圖中，兩個圓相交於點 $E$ 及點 $F$，圓心分別為 $M$ 及 $N$。點 $W$ 在圓心為 $M$ 的圓上，點 $X$ 在圓心為 $N$ 的圓上，且 $E,X,W$ 依此順序共線。$M$ 與 $W$ 位於直線 $EF$ 的同一側，而 $N$ 位於另一側。已知 $\\angle EWF=37^\\circ$、$\\angle EFW=68^\\circ$ 及 $\\angle EFX=11^\\circ$。",
+      "stemEn": "In the figure, two circles intersect at $E$ and $F$, with centres $M$ and $N$ respectively. Point $W$ lies on the circle with centre $M$, and point $X$ lies on the circle with centre $N$, with $E,X,W$ collinear in that order. $M$ and $W$ lie on the same side of the straight line $EF$, while $N$ lies on the other side. It is given that $\\angle EWF=37^\\circ$, $\\angle EFW=68^\\circ$ and $\\angle EFX=11^\\circ$.",
+      "parts": [
+        {
+          "label": "",
+          "marks": 4,
+          "totalMarks": 4,
+          "questionTextZh": "求 $\\angle MEW$ 及 $\\angle MEN$。",
+          "questionTextEn": "Find $\\angle MEW$ and $\\angle MEN$.",
+          "subParts": []
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isClaimQuestion": false,
+      "usesHence": false,
+      "givenResult": "",
+      "hasImage": true,
+      "imageUrl": "MC6-Q7.png",
+      "figureSpecId": "MC6-Q7",
+      "imageDescription": "Draw two overlapping circles intersecting at E and F. Place E at the left and F at the right. M and W lie above EF, N below EF. Draw one ray from E through X to W, with X on the upper arc of the circle centred at N and W on the upper arc of the circle centred at M. Join EW, FW, FX, EF, EM, EN and MN. Label all six points. Mark the three given angles at W and F only, with separate arcs. Schematic, intentionally not to scale; do not label central or requested angles or draw measuring guides.",
+      "designId": "MATH-SET-6-Q7"
+    },
+    {
+      "questionNumber": 8,
+      "topicCode": "PLANE",
+      "crossTopics": [],
+      "categoryZh": "相似三角形",
+      "categoryEn": "Similar triangles",
+      "marks": 5,
+      "totalMarks": 5,
+      "section": "sectionA1",
+      "stemZh": "圖中，點 $U$ 及點 $V$ 分別在三角形 $JKL$ 的邊 $JK$ 及 $KL$ 上。已知 $KJ=39$ cm、$KL=30$ cm，$JU$ 比 $LV$ 長 $12.6$ cm，且 $KU+KV=27.6$ cm。",
+      "stemEn": "In the figure, points $U$ and $V$ lie on sides $JK$ and $KL$ of triangle $JKL$ respectively. It is given that $KJ=39$ cm, $KL=30$ cm, $JU$ is $12.6$ cm longer than $LV$, and $KU+KV=27.6$ cm.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "證明 $\\triangle KJV\\sim\\triangle KLU$。",
+          "questionTextEn": "Prove that $\\triangle KJV\\sim\\triangle KLU$.",
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "若 $JV=36$ cm，則 $\\angle JUL$ 是否直角？試解釋你的答案。",
+          "questionTextEn": "If $JV=36$ cm, is $\\angle JUL$ a right angle? Explain your answer.",
+          "subParts": []
+        }
+      ],
+      "difficultyGrade": 4.0,
+      "difficultyScore": 4.0,
+      "isClaimQuestion": true,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": true,
+      "imageUrl": "MC6-Q8.png",
+      "figureSpecId": "MC6-Q8",
+      "imageDescription": "Draw a schematic scalene triangle JKL with K at lower left, J above and to the right, L to the right. Put U on JK and V on KL; join JV and LU. Label all five points and only the given lengths KJ 39 cm, KL 30 cm. Do not mark target angles, inferred segment lengths or use a right-angle marker. Not to scale.",
+      "designId": "MATH-SET-6-Q8"
+    },
+    {
+      "questionNumber": 9,
+      "topicCode": "DISP",
+      "crossTopics": [],
+      "categoryZh": "幹葉圖及概率",
+      "categoryEn": "Stem-and-leaf diagrams and probability",
+      "marks": 5,
+      "totalMarks": 5,
+      "section": "sectionA1",
+      "stemZh": "每次操作開始時，計時器顯示 $60$ 秒或 $76$ 秒，然後以每秒一秒的速率倒數。下表內剩餘時間不少於 $30$ 秒的各次操作均以 $76$ 秒開始，其餘均以 $60$ 秒開始。下面的幹葉圖顯示若干次操作完成時，計時器顯示的剩餘時間（以秒為單位）的分佈。\n幹（十位） | 葉（個位）\n$1$ | $1$ $4$ $6$ $6$ $8$\n$2$ | $0$ $2$ $4$ $4$ $4$ $9$\n$3$ | $1$ $3$ $6$\n圖例：$1\\mid1$ 表示 $11$ 秒。",
+      "stemEn": "At the start of each operation, a timer displays either $60$ or $76$ seconds and then counts down at one second per second. All operations with remaining times of at least $30$ seconds in the table started at $76$ seconds; the others started at $60$ seconds. The stem-and-leaf diagram below shows the distribution of the times remaining on the timer (in seconds) when a number of operations are completed.\nStem (tens) | Leaf (units)\n$1$ | $1$ $4$ $6$ $6$ $8$\n$2$ | $0$ $2$ $4$ $4$ $4$ $9$\n$3$ | $1$ $3$ $6$\nKey: $1\\mid1$ represents $11$ seconds.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "求實際操作所需時間的平均值及眾數。",
+          "questionTextEn": "Find the mean and the mode of the actual durations of the operations.",
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "從這些操作中隨機選取一次。求該次操作所需時間超過 (a) 中的眾數，且其餘各次操作所需時間的平均值大於 $40.5$ 秒的概率。",
+          "questionTextEn": "An operation is randomly selected from these operations. Find the probability that its duration exceeds the mode in (a) and the mean duration of the other operations exceeds $40.5$ seconds.",
+          "subParts": []
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-6-Q9"
+    },
+    {
+      "questionNumber": 10,
+      "topicCode": "LOCUS",
+      "crossTopics": [
+        "LINE",
+        "CIRCEQ"
+      ],
+      "categoryZh": "軌跡及圓方程",
+      "categoryEn": "Locus and equation of a circle",
+      "marks": 6,
+      "totalMarks": 6,
+      "section": "sectionA2",
+      "stemZh": "在直角坐標平面上，$A=(1,5)$，$B$ 為位於直線 $x=1$ 右方的另一點。設 $P$ 為一動點，使得 $PB^2=PA^2+48$。將 $P$ 的軌跡記為 $\\Gamma$。已知 $\\Gamma$ 通過點 $(2,-1)$，且線段 $AB$ 的中點在直線 $y=-1$ 上。",
+      "stemEn": "In a rectangular coordinate plane, $A=(1,5)$ and $B$ is another point to the right of the straight line $x=1$. Let $P$ be a moving point such that $PB^2=PA^2+48$. Denote the locus of $P$ by $\\Gamma$. It is given that $\\Gamma$ passes through $(2,-1)$ and the mid-point of $AB$ lies on the straight line $y=-1$.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "描述 $\\Gamma$ 與直線 $AB$ 之間的幾何關係，並解釋你的答案。",
+          "questionTextEn": "Describe the geometric relationship between $\\Gamma$ and the straight line $AB$. Explain your answer.",
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 4,
+          "totalMarks": 4,
+          "questionTextZh": "",
+          "questionTextEn": "",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "求直線 $AB$ 的方程。",
+              "questionTextEn": "Find the equation of the straight line $AB$.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "求以 $AB$ 為直徑的圓的方程。",
+              "questionTextEn": "Find the equation of the circle with $AB$ as a diameter.",
+              "subParts": []
+            }
+          ]
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-6-Q10"
+    },
+    {
+      "questionNumber": 11,
+      "topicCode": "DISP",
+      "crossTopics": [],
+      "categoryZh": "頻數分佈",
+      "categoryEn": "Frequency distribution",
+      "marks": 7,
+      "totalMarks": 7,
+      "section": "sectionA2",
+      "stemZh": "下表顯示一些工序中每次檢查所發現的瑕疵數目的分佈。\n瑕疵數目: $2$ / $6$ / $9$ / $13$ / $15$\n頻數: $1$ / $h$ / $k$ / $2$ / $1$\n其中 $h,k$ 為正整數。在瑕疵數目不少於 $6$ 的檢查中，瑕疵數目的平均值為 $8.9$（準確至最接近的 $0.1$）。在瑕疵數目不多於 $9$ 的檢查中，瑕疵數目的平均值為 $\\frac{95}{13}$。",
+      "stemEn": "The table below shows the distribution of the numbers of defects found in individual inspections of a process.\nNumber of defects: $2$ / $6$ / $9$ / $13$ / $15$\nFrequency: $1$ / $h$ / $k$ / $2$ / $1$\nHere $h,k$ are positive integers. For inspections with at least $6$ defects, the mean number of defects is $8.9$ (correct to the nearest $0.1$). For inspections with at most $9$ defects, the mean number of defects is $\\frac{95}{13}$.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 5,
+          "totalMarks": 5,
+          "questionTextZh": "求該分佈的中位數、四分位數間距及方差。",
+          "questionTextEn": "Find the median, the inter-quartile range and the variance of the distribution.",
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "現從紀錄中刪除兩次檢查的數據，而平均值維持不變。某人宣稱分佈域亦維持不變。該宣稱是否正確？試解釋你的答案。",
+          "questionTextEn": "The records of two inspections are now removed and the mean remains unchanged. Someone claims that the range also remains unchanged. Is the claim correct? Explain your answer.",
+          "subParts": []
+        }
+      ],
+      "difficultyGrade": 5.0,
+      "difficultyScore": 5.0,
+      "isClaimQuestion": true,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-6-Q11"
+    },
+    {
+      "questionNumber": 12,
+      "topicCode": "VAR",
+      "crossTopics": [
+        "CIRCEQ"
+      ],
+      "categoryZh": "部分變分及圓方程",
+      "categoryEn": "Partial variation and equation of a circle",
+      "marks": 7,
+      "totalMarks": 7,
+      "section": "sectionA2",
+      "stemZh": "已知 $f(x)$ 的一部分為常數，另一部分隨 $x$ 的立方正變。$f(2)+f(-1)=20$，$f(3)\\ne f(-1)$，且 $\\frac{f(1)+2f(-2)}{f(3)-f(-1)}=-\\frac38$。",
+      "stemEn": "It is given that $f(x)$ is partly constant and partly varies directly as the cube of $x$. $f(2)+f(-1)=20$, $f(3)\\ne f(-1)$ and $\\frac{f(1)+2f(-2)}{f(3)-f(-1)}=-\\frac38$.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "求 $f(-1)$。",
+          "questionTextEn": "Find $f(-1)$.",
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 4,
+          "totalMarks": 4,
+          "questionTextZh": "在直角坐標平面上，$E=(0,f(0))$、$F=(f(1),0)$ 及 $G=(f(-1),0)$。以 $\\pi$ 表示通過 $E,F,G$ 三點的圓的圓周。",
+          "questionTextEn": "In a rectangular coordinate plane, $E=(0,f(0))$, $F=(f(1),0)$ and $G=(f(-1),0)$. Express the circumference of the circle passing through $E,F,G$ in terms of $\\pi$.",
+          "subParts": []
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-6-Q12"
+    },
+    {
+      "questionNumber": 13,
+      "topicCode": "POLY",
+      "crossTopics": [],
+      "categoryZh": "多項式",
+      "categoryEn": "Polynomials",
+      "marks": 7,
+      "totalMarks": 7,
+      "section": "sectionA2",
+      "stemZh": "設 $h(x)=2x^4+ax^3-3x^2+bx-5$，其中 $a$ 及 $b$ 為實常數。已知 $h(x)$ 可被 $(x-1)^2$ 整除。",
+      "stemEn": "Let $h(x)=2x^4+ax^3-3x^2+bx-5$, where $a$ and $b$ are real constants. It is given that $h(x)$ is divisible by $(x-1)^2$.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 5,
+          "totalMarks": 5,
+          "questionTextZh": "求當 $h(x)$ 除以 $x^2+1$ 時所得的商。",
+          "questionTextEn": "Find the quotient when $h(x)$ is divided by $x^2+1$.",
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "方程 $h(x)=0$ 有多少個相異的有理根？試解釋你的答案。",
+          "questionTextEn": "How many distinct rational roots does the equation $h(x)=0$ have? Explain your answer.",
+          "subParts": []
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-6-Q13"
+    },
+    {
+      "questionNumber": 14,
+      "topicCode": "MENS",
+      "crossTopics": [],
+      "categoryZh": "圓錐平截頭體",
+      "categoryEn": "Circular conical frustum",
+      "marks": 8,
+      "totalMarks": 8,
+      "section": "sectionA2",
+      "stemZh": "某實心金屬直立圓錐的頂部被一平行於其底的平面切去，餘下的平截頭體的上底半徑為 $7$ cm。該平截頭體的下底半徑大於上底半徑的兩倍。通過原圓錐的軸作一平面，該平面與平截頭體相交所得的梯形的周界為 $76$ cm。該平截頭體的曲面面積為 $344\\pi$ cm$^2$。",
+      "stemEn": "The top of a solid metal right circular cone is removed by a plane parallel to its base. The upper base radius of the remaining frustum is $7$ cm. Its lower base radius is more than twice its upper base radius. A plane containing the axis of the original cone cuts the frustum in a trapezium of perimeter $76$ cm. The curved surface area of the frustum is $344\\pi$ cm$^2$.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 4,
+          "totalMarks": 4,
+          "questionTextZh": "求該平截頭體的高。",
+          "questionTextEn": "Find the height of the frustum.",
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 4,
+          "totalMarks": 4,
+          "questionTextZh": "",
+          "questionTextEn": "",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "以 $\\pi$ 表示該平截頭體的體積。",
+              "questionTextEn": "Express the volume of the frustum in terms of $\\pi$.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "現把該平截頭體熔鑄成兩個實心金屬球體，兩球體直徑之比為 $1:2$。假設過程中沒有損失金屬，求兩球體的直徑。",
+              "questionTextEn": "The frustum is now melted and recast into two solid metal spheres whose diameters are in the ratio $1:2$. Assuming no metal is lost in the process, find the diameters of the spheres.",
+              "subParts": []
+            }
+          ]
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-6-Q14"
+    },
+    {
+      "questionNumber": 15,
+      "topicCode": "PROB",
+      "crossTopics": [],
+      "categoryZh": "概率",
+      "categoryEn": "Probability",
+      "marks": 4,
+      "totalMarks": 4,
+      "section": "sectionB",
+      "stemZh": "袋 $X$ 內有 $4$ 個白色籌碼及 $3$ 個灰色籌碼。袋 $Y$ 內有 $2$ 個白色籌碼及 $3$ 個灰色籌碼。從袋 $X$ 中隨機同時抽出兩個籌碼。",
+      "stemEn": "Bag $X$ contains $4$ white counters and $3$ grey counters. Bag $Y$ contains $2$ white counters and $3$ grey counters. Two counters are randomly drawn from bag $X$ at the same time.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 1,
+          "totalMarks": 1,
+          "questionTextZh": "袋 $X$ 中有一個指定的白色籌碼及一個指定的灰色籌碼。已知抽出的兩個籌碼中至少有一個是這兩個指定籌碼之一，求抽出的兩個籌碼顏色相同的概率。",
+          "questionTextEn": "There is a specified white counter and a specified grey counter in bag $X$. Given that at least one of the two counters drawn is one of these specified counters, find the probability that the two counters are of the same colour.",
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "若從袋 $X$ 抽出的兩個籌碼顏色相同，則把兩個籌碼均放入袋 $Y$；若顏色不同，則只把白色籌碼放入袋 $Y$。隨後從袋 $Y$ 隨機同時抽出兩個籌碼。求這兩個籌碼顏色相同的概率。",
+          "questionTextEn": "If the two counters drawn from bag $X$ have the same colour, both are put into bag $Y$. If they have different colours, only the white counter is put into bag $Y$. Two counters are then randomly drawn from bag $Y$ at the same time. Find the probability that these two counters are of the same colour.",
+          "subParts": []
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isClaimQuestion": false,
+      "usesHence": false,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-6-Q15"
+    },
+    {
+      "questionNumber": 16,
+      "topicCode": "QUAD",
+      "crossTopics": [
+        "CIRCEQ",
+        "LINE"
+      ],
+      "categoryZh": "根與係數及圓",
+      "categoryEn": "Roots and coefficients and circles",
+      "marks": 5,
+      "totalMarks": 5,
+      "section": "sectionB",
+      "stemZh": "設 $a$ 及 $b$ 為實常數。",
+      "stemEn": "Let $a$ and $b$ be real constants.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 2,
+          "totalMarks": 2,
+          "questionTextZh": "已知 $b<0$。證明方程 $x^2+ax+b=0$ 的兩根中，其中一根為另一根的 $-3$ 倍，當且僅當 $3a^2+4b=0$。",
+          "questionTextEn": "It is given that $b<0$. Prove that one root of the equation $x^2+ax+b=0$ is $-3$ times the other root if and only if $3a^2+4b=0$.",
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "在直角坐標平面上，一斜率為負的直線通過點 $P=(2,-3)$，並與圓 $(x-5)^2+(y+3)^2=25$ 相交於兩點 $U,V$。$P$ 位於線段 $UV$ 上，且 $PU:PV=1:3$。求該直線的斜率。",
+          "questionTextEn": "In a rectangular coordinate plane, a straight line of negative slope passes through $P=(2,-3)$ and intersects the circle $(x-5)^2+(y+3)^2=25$ at two points $U,V$. $P$ lies on the segment $UV$ and $PU:PV=1:3$. Find the slope of the straight line.",
+          "subParts": []
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-6-Q16"
+    },
+    {
+      "questionNumber": 17,
+      "topicCode": "TRIG",
+      "crossTopics": [],
+      "categoryZh": "立體幾何",
+      "categoryEn": "Three-dimensional geometry",
+      "marks": 6,
+      "totalMarks": 6,
+      "section": "sectionB",
+      "stemZh": "圖中，四面體 $VJKL$ 的底 $JKL$ 在水平地面上。點 $H$ 位於線段 $JL$ 上，$VH$ 垂直於底 $JKL$。已知 $JK=10$ cm、$JL=14$ cm、$VJ=10$ cm、$VL=6\\sqrt2$ cm 及 $\\angle KJL=60^\\circ$。",
+      "stemEn": "In the figure, the base $JKL$ of tetrahedron $VJKL$ lies on horizontal ground. Point $H$ lies on the segment $JL$ and $VH$ is perpendicular to the base $JKL$. It is given that $JK=10$ cm, $JL=14$ cm, $VJ=10$ cm, $VL=6\\sqrt2$ cm and $\\angle KJL=60^\\circ$.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "求 $\\angle VJK$。",
+          "questionTextEn": "Find $\\angle VJK$.",
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 3,
+          "totalMarks": 3,
+          "questionTextZh": "某人宣稱平面 $VKL$ 與平面 $JKL$ 之間的銳角超過 $55^\\circ$。該宣稱是否正確？試解釋你的答案。",
+          "questionTextEn": "Someone claims that the acute angle between the planes $VKL$ and $JKL$ exceeds $55^\\circ$. Is the claim correct? Explain your answer.",
+          "subParts": []
+        }
+      ],
+      "difficultyGrade": 5.0,
+      "difficultyScore": 5.0,
+      "isClaimQuestion": true,
+      "usesHence": false,
+      "givenResult": "",
+      "hasImage": true,
+      "imageUrl": "MC6-Q17.png",
+      "figureSpecId": "MC6-Q17",
+      "imageDescription": "Draw an oblique schematic view of tetrahedron VJKL. J and L form the back edge of triangular base JKL, K lies towards the viewer. H lies on JL and V is vertically above H. Join VJ, VK, VL, VH and the three base edges. Indicate VH perpendicular to the base with a right-angle symbol at H. Label only given lengths and the given base angle. No inferred segment lengths, scale, coordinates, dihedral construction or answer markings.",
+      "designId": "MATH-SET-6-Q17"
+    },
+    {
+      "questionNumber": 18,
+      "topicCode": "SEQ",
+      "crossTopics": [
+        "EXPLOG"
+      ],
+      "categoryZh": "數列及對數",
+      "categoryEn": "Sequences and logarithms",
+      "marks": 8,
+      "totalMarks": 8,
+      "section": "sectionB",
+      "stemZh": "設 $x>4$，且 $4,x,y$ 依次為一等比數列的首三項。設 $t=2+\\frac{1}{\\log_{y/x}2}$。",
+      "stemEn": "Let $x>4$ and let $4,x,y$ be the first three terms of a geometric sequence, in that order. Let $t=2+\\frac{1}{\\log_{y/x}2}$.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 4,
+          "totalMarks": 4,
+          "questionTextZh": "以 $t$ 分別表示 $\\log_x16$、$\\log_4y$ 及 $\\log_xy$。",
+          "questionTextEn": "Express $\\log_x16$, $\\log_4y$ and $\\log_xy$ in terms of $t$ respectively.",
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 4,
+          "totalMarks": 4,
+          "questionTextZh": "已知 $\\log_x16$、$\\log_4y$ 及 $\\log_xy$ 依次為一等差數列的首三項。求該等差數列的公差。",
+          "questionTextEn": "It is given that $\\log_x16$, $\\log_4y$ and $\\log_xy$ are the first three terms of an arithmetic sequence, in that order. Find the common difference of the arithmetic sequence.",
+          "subParts": []
+        }
+      ],
+      "difficultyGrade": 5.0,
+      "difficultyScore": 5.0,
+      "isClaimQuestion": false,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-6-Q18"
+    },
+    {
+      "questionNumber": 19,
+      "topicCode": "COORD",
+      "crossTopics": [
+        "LINE",
+        "PLANE"
+      ],
+      "categoryZh": "三角形的心",
+      "categoryEn": "Centres of a triangle",
+      "marks": 12,
+      "totalMarks": 12,
+      "section": "sectionB",
+      "stemZh": "在直角坐標平面上，三角形 $ABC$ 的頂點為 $A=(-7,0)$、$B=(7,0)$ 及 $C=(t,12)$，其中 $0< t<7$。設 $G$ 及 $H$ 分別為三角形 $ABC$ 的外心及垂心。",
+      "stemEn": "In a rectangular coordinate plane, the vertices of triangle $ABC$ are $A=(-7,0)$, $B=(7,0)$ and $C=(t,12)$, where $0< t<7$. Let $G$ and $H$ be the circumcentre and the orthocentre of triangle $ABC$ respectively.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 4,
+          "totalMarks": 4,
+          "questionTextZh": "以 $t$ 表示 $G$ 及 $H$ 的坐標。",
+          "questionTextEn": "Express the coordinates of $G$ and $H$ in terms of $t$.",
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 8,
+          "totalMarks": 8,
+          "questionTextZh": "",
+          "questionTextEn": "",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "已知三角形 $ABH$ 及三角形 $ABG$ 的面積相差 $\\frac{21}{8}$。求 $t$。",
+              "questionTextEn": "It is given that the areas of triangles $ABH$ and $ABG$ differ by $\\frac{21}{8}$. Find $t$.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "設 $E=(10,20)$。點 $D$ 位於直線 $AB$ 延長越過 $B$ 的部分，且 $DC=DE$。$D,G,H$ 是否共線？試解釋你的答案。",
+              "questionTextEn": "Let $E=(10,20)$. Point $D$ lies on $AB$ produced beyond $B$ such that $DC=DE$. Are $D,G,H$ collinear? Explain your answer.",
+              "subParts": []
+            },
+            {
+              "label": "iii",
+              "marks": 4,
+              "totalMarks": 4,
+              "questionTextZh": "設 $I$ 為三角形 $ABC$ 的內心。求三角形 $GIH$ 與三角形 $ABC$ 的面積之比。",
+              "questionTextEn": "Let $I$ be the in-centre of triangle $ABC$. Find the ratio of the area of triangle $GIH$ to that of triangle $ABC$.",
+              "subParts": []
+            }
+          ]
+        }
+      ],
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "isClaimQuestion": true,
+      "usesHence": true,
+      "givenResult": "",
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "MATH-SET-6-Q19"
+    }
+  ]
+}

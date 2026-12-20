@@ -1,0 +1,37 @@
+{
+  "paperTitleZh": "物理 全新模擬卷 — 卷二 選修 D 醫學物理學（結構題）",
+  "paperTitle": "Physics Mock — Paper 2 Elective D (Structured)",
+  "durationMinutes": 60,
+  "totalMarks": 10,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "D",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F5-P2DSQ",
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一個用於測試超聲波掃描儀的模擬組織由兩層均勻物料 J、K 組成，兩界面互相平行。J 的密度及聲速分別為 $1050\\ \\text{kg m}^{-3}$ 及 $1480\\ \\text{m s}^{-1}$，K 的密度為 $1200\\ \\text{kg m}^{-3}$。換能器置於 J 的上表面，垂直發出短脈衝，在 $30.0\\ \\mu\\text{s}$ 及 $90.0\\ \\mu\\text{s}$ 後分別收到 J–K 界面及 K 底面的首次回波。已校正傳播散失後，J–K 界面的反射聲強佔入射聲強的比例為 $1/49$。獨立量度顯示總厚度介乎 $7.0$ 至 $7.6\\ \\text{cm}$。忽略換能器和模擬組織上表面間的傳播時間。\n求物料 J 的聲阻抗及厚度。（2 分）",
+          "questionTextEn": "A tissue phantom for testing an ultrasound scanner consists of two homogeneous layers J and K with parallel interfaces. J has density $1050\\ \\text{kg m}^{-3}$ and sound speed $1480\\ \\text{m s}^{-1}$; K has density $1200\\ \\text{kg m}^{-3}$. A transducer at the upper surface of J emits a short pulse normally. The first echoes from the J–K interface and the bottom of K arrive after $30.0\\ \\mu\\text{s}$ and $90.0\\ \\mu\\text{s}$ respectively. After correcting for propagation losses, the reflected intensity fraction at the J–K interface is $1/49$. An independent measurement gives the total thickness as between $7.0$ and $7.6\\ \\text{cm}$. Neglect travel time between the transducer and the phantom’s upper surface.\nFind the acoustic impedance and thickness of J. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "由反射聲強比例求物料 K 的聲阻抗的兩個可能值，並用回波時間及獨立厚度量度判斷哪個值正確。求 K 的實際聲速及厚度。（4 分）",
+          "questionTextEn": "Use the reflected intensity fraction to find the two possible acoustic impedances of K. Use the echo times and independent thickness measurement to determine which is correct. Find the actual sound speed and thickness of K. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "c",
+          "questionTextZh": "圖 (b) 中，換能器從 E 發出在 J 內與法線成 $22.0^\\circ$ 的窄聲束。聲束經 J–K 界面折射，在 K 的平坦底面作鏡面反射，最後返回 J 的上表面。求聲束在 K 內的折射角及返回位置與 E 的水平距離。三個接收器分別置於 E 右方 $5.0,6.8,8.0\\ \\text{cm}$；接收器與返回位置的水平間距不超過 $0.20\\ \\text{cm}$ 才能收到該回波。指出適合的接收器。（4 分）",
+          "questionTextEn": "In figure (b), the transducer at E emits a narrow beam at $22.0^\\circ$ to the normal within J. It refracts at the J–K interface, reflects specularly at the flat bottom of K and returns to the top of J. Find the refraction angle in K and the horizontal distance from E to the return point. Three receivers are at distances $5.0,6.8,8.0\\ \\text{cm}$ to the right of E. A receiver detects the echo if its horizontal distance from the return point is no more than $0.20\\ \\text{cm}$. Identify the suitable receiver. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    }
+  ]
+}

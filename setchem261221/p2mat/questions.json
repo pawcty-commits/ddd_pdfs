@@ -1,0 +1,243 @@
+{
+  "subjectCode": "chem",
+  "paperNo": 2,
+  "part": "MAT",
+  "year": "CHEM-SET-4",
+  "mathDelimiter": "$",
+  "noticeZh": "非官方模擬練習 · 只供溫習之用",
+  "noticeEn": "Unofficial mock paper · for revision only",
+  "paperTitleZh": "化學 全新模擬卷 — 卷二 乙部 物料化學",
+  "paperTitle": "Chemistry Mock Paper — Paper 2 Section B Materials Chemistry",
+  "durationMinutes": 60,
+  "totalMarks": 20,
+  "instructionsZh": "本卷有三個選修部分，考生須選答其中兩個。各所選部分的分題均須作答。把答案寫在預留的空位內。",
+  "instructionsEn": "Answer two of the three elective sections in Paper 2. Answer every part of each chosen section. Write your answers in the spaces provided.",
+  "topicCode": "MAT",
+  "questionCount": 1,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "part": "elective",
+      "topicCode": "MAT",
+      "marks": 20,
+      "totalMarks": 20,
+      "section": "B",
+      "stemZh": "各分題涉及不同的化學模型或樣本。",
+      "stemEn": "The parts concern different chemical models or samples.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 5,
+          "totalMarks": 5,
+          "questionTextZh": "一個交聯聚合物的簡化模型含六條質量相同的聚合物鏈，每條鏈恰有兩個可形成交聯橋的官能基。每條共價交聯橋連接兩條不同的鏈，並消耗各鏈的一個官能基；同一對鏈不能有多於一條橋。忽略形成交聯橋所引起的質量改變。由交聯橋連在一起的鏈構成一個組群。\n在此模型的清洗測試中，含一條或兩條鏈的組群可被溶劑洗走；含三條或以上鏈的組群則留在試片上。一次固化後共有四條交聯橋。試片在清洗測試中留住原有聚合物質量的三分之二，且恰有四條鏈各有至少一個未反應的交聯官能基。以下分題均參照這次固化後、尚未清洗的試片。",
+          "questionTextEn": "A simplified crosslinked-polymer model contains six chains of equal mass, each with exactly two functional groups available for forming crosslink bridges. Each covalent bridge connects two different chains and consumes one group on each; a given pair of chains cannot have more than one bridge. Neglect the mass change on forming bridges. Chains connected by bridges form a cluster.\nIn the model wash test, clusters of one or two chains are washed away by solvent; clusters of three or more remain on the specimen. After curing there are four bridges. The specimen retains two thirds of its original polymer mass in a wash test, and exactly four chains each have at least one unreacted crosslinking group. Refer to this cured specimen before washing in the following parts.",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "推定可被洗走的兩條鏈是否由一條交聯橋連接。以交聯橋和未反應官能基的分布解釋你的答案。",
+              "questionTextEn": "Deduce whether the two chains that can be washed away are joined by a bridge. Explain using the distribution of bridges and unreacted groups.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "再形成一條交聯橋（仍遵守每鏈兩個官能基的限制）。在一個破壞性測試中，隨即切斷原有四鏈組群中的一條原有交聯橋；新增的橋不被切斷。此時進行清洗測試，原有六條鏈均被留住。推定新增交聯橋連接了哪兩類端鏈，並描述被切斷的原有橋相對於新增橋的位置。解釋你的答案。",
+              "questionTextEn": "One additional bridge is formed, still subject to the two functional groups per chain. In a destructive test, one original bridge within the original four-chain cluster is then cut; the new bridge remains intact. All six original chains are retained in the ensuing wash test. Deduce which types of end chain the new bridge joined, and locate the original bridge that was cut relative to the new bridge. Explain.",
+              "subParts": []
+            },
+            {
+              "label": "iii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "比較 (a)(ii) 所推定的固化方法 J（在切斷任何橋之前），與另一方法 K：只以新增橋連接原有四鏈組群的兩端。兩方法各新增一條橋。在模型中，其他條件相同時，留在試片上的聚合物每條鏈平均具有的橋數（按留住的橋總數除以留住的鏈總數計）愈大，每克乾燥留住聚合物吸收的溶劑愈少。比較 J 和 K 的清洗後乾燥質量及每克乾燥留住聚合物的溶劑吸收量，並解釋為什麼不能單憑固化時的總橋數作出兩項比較。",
+              "questionTextEn": "Compare curing method J deduced in (a)(ii), before any bridge is cut, with method K, in which the new bridge simply joins the two ends of the original four-chain cluster. Both add one bridge. In this model, other conditions being equal, more bridges per retained chain (total retained bridges divided by total retained chains) means less solvent absorbed per gram of dry retained polymer. Compare the dry masses after washing and the solvent uptake per gram of dry retained polymer for J and K. Explain why the total bridge count on curing does not suffice for these comparisons.",
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 7,
+          "totalMarks": 7,
+          "questionTextZh": "某假設純金屬 M 在兩種固態晶相 P 和 Q 中具有不同的立方晶胞。P 為體心立方結構。M 的摩爾質量為 90.0 $\\text{g mol}^{-1}$，阿伏加德羅常數為 $6.02\\times10^{23}\\ \\text{mol}^{-1}$。晶粒內沒有空位；試片則可含封閉的空隙（沒有質量）。空隙體積不包括在晶體本身的體積內。\n兩片完全由晶相 P 組成的試片具有相同的封閉空隙體積，但外部體積不同：\n試片　外部體積 / $\\text{cm}^3$　質量 / g\n1　12.0　69.7\n2　20.0　125.5",
+          "questionTextEn": "A hypothetical pure metal M has different cubic unit cells in solid phases P and Q. P is body-centred cubic. The molar mass of M is 90.0 $\\text{g mol}^{-1}$ and the Avogadro constant is $6.02\\times10^{23}\\ \\text{mol}^{-1}$. The crystallites have no vacancies; a specimen may contain sealed voids of negligible mass. Void volume is not part of the crystal volume.\nTwo specimens consisting entirely of phase P have the same sealed-void volume but different external volumes:\nSpecimen　External volume / $\\text{cm}^3$　Mass / g\n1　12.0　69.7\n2　20.0　125.5",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "計算晶相 P 的立方晶胞邊長（以 nm 為單位）。",
+              "questionTextEn": "Calculate the cubic unit-cell edge length of phase P (in nm).",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "將試片 2 完全轉化為晶相 Q；質量及封閉空隙的體積均不變，外部體積變為 21.10 $\\text{cm}^3$。Q 的立方晶胞為簡單立方、體心立方或面心立方之一。另一儀器量得長度 0.450 nm，但其紀錄未能辨別這是晶胞的邊長還是一個面的對角線長度。推定 Q 的結構及該長度代表的量。展示你的推理。",
+              "questionTextEn": "Specimen 2 is converted completely to phase Q; its mass and sealed-void volume remain unchanged, while its external volume becomes 21.10 $\\text{cm}^3$. Q has either simple cubic, body-centred cubic or face-centred cubic unit cells. A second instrument measures a length of 0.450 nm, but its record does not distinguish the edge length from the diagonal of a face of the cell. Deduce the structure of Q and what the length represents. Show your reasoning.",
+              "subParts": []
+            },
+            {
+              "label": "iii",
+              "marks": 3,
+              "totalMarks": 3,
+              "questionTextZh": "某學生聲稱：「Q 中每個金屬原子的配位數較高，因此 Q 的密度必較高，而且最近鄰原子之間的距離必較短。」利用所得晶胞資料評估這項聲稱。若兩晶相的最近鄰原子中心間距被調校至相同數值，而晶胞類型維持不變，兩者的密度次序又會如何？解釋你的答案。",
+              "questionTextEn": "A student claims: “Each metal atom in Q has a higher coordination number, so Q must have a higher density and a shorter distance between nearest neighbours.” Assess the claim using the unit-cell results. If both phases were adjusted to have the same nearest-neighbour centre-to-centre distance while retaining their cell types, what would their density order be? Explain.",
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "marks": 8,
+          "totalMarks": 8,
+          "questionTextZh": "現研製一個以電場調校光程的光學元件及其透明保護膜。下列數據與關係均為題設的簡化模型，不代表任何市售物料。",
+          "questionTextEn": "An optical component with electrically adjustable optical path and a transparent protective coating is being developed. All data and relationships below are simplified models for the question, not specifications of commercial materials.",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 4,
+              "totalMarks": 4,
+              "questionTextZh": "元件以電場改變向列型液晶分子的平均取向，使光程改變。三種候選物料在 20 °C 至 36 °C 操作時的資料如下。$\\Delta n$ 是可達致的折射率改變量；$t_8$ 是液晶層厚度為 8.00 μm 時的切換時間。\n物料　$\\Delta n$（20 °C / 36 °C）　$t_8$ / ms（20 °C / 36 °C）\nA　0.220 / 0.130　10.0 / 5.00\nB　0.180 / 0.160　14.0 / 7.00\nC　0.250 / 0　8.00 / 不適用\nA 和 B 在整個溫度範圍內皆為向列相，$\\Delta n$ 和 $t_8$ 均隨溫度上升而單調下降。C 在 36 °C 時為各向同性液體；在所用電場下不能建立顯著的取向秩序。\n在模型中，液晶層厚度為 $d$ 時，光程改變量等於 $d\\Delta n$，切換時間等於 $t_8(d/8.00)^2$（$d$ 以 μm 表示）。在整個操作溫度範圍內，光程改變量須不少於 1.10 μm，而切換時間須不多於 12.0 ms。製造所得實際厚度可比指定的標稱厚度多或少最多 0.200 μm。解釋選用哪種物料，並推定能保證每件合乎要求的標稱厚度範圍。",
+              "questionTextEn": "An electric field changes the mean orientation of nematic liquid-crystal molecules in the component to change the optical path. Data for three candidates operating from 20 °C to 36 °C follow. $\\Delta n$ is the attainable change in refractive index; $t_8$ is the switching time at a liquid-crystal layer thickness of 8.00 μm.\nMaterial　$\\Delta n$ (20 °C / 36 °C)　$t_8$ / ms (20 °C / 36 °C)\nA　0.220 / 0.130　10.0 / 5.00\nB　0.180 / 0.160　14.0 / 7.00\nC　0.250 / 0　8.00 / not applicable\nA and B remain nematic throughout the range; both $\\Delta n$ and $t_8$ decrease monotonically as temperature rises. C is an isotropic liquid at 36 °C; the applied field cannot establish appreciable orientational order there.\nIn the model, at layer thickness $d$, the optical-path change is $d\\Delta n$ and the switching time is $t_8(d/8.00)^2$ ($d$ expressed in μm). Throughout the operating temperature range the optical-path change must be at least 1.10 μm and switching time at most 12.0 ms. The manufactured thickness may differ from the specified nominal thickness by up to 0.200 μm in either direction. Explain which material should be chosen and deduce the nominal thickness range that guarantees every item meets the requirements.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 4,
+              "totalMarks": 4,
+              "questionTextZh": "保護膜以固定總體積的球形氧化物納米粒子增強聚合物與粒子間的接觸。兩種粉末 P 和 Q 的氧化物相同，密度相同，但聚集情況不同。所給可接觸分率指粒子總表面中可與聚合物接觸的分率。\n粉末　原生粒子直徑 / nm　可接觸分率　只用該粉末的霧度\nP　12.0　0.600　7.00%\nQ　24.0　0.840　3.00%\n在模型中，聚合物可接觸的表面面積除以氧化物的總體積須至少為 $0.264\\ \\text{nm}^{-1}$。保護膜的霧度（散射光所致的混濁程度）須不多於 5.50%。混合粉末時，可接觸表面面積和霧度均按粉末的質量分率作線性加權，而 P 的質量分率只能以 0.0500 的整數倍調校。推定所有合規的配方，並評估「用較小原生粒子的粉末取代 Q，必能同時改善接觸和透明性」這一聲稱。",
+              "questionTextEn": "Spherical oxide nanoparticles of fixed total volume are added to the coating to increase polymer–particle contact. Powders P and Q are the same oxide of the same density but differ in aggregation. The accessible fraction is the fraction of total particle surface available for contact with the polymer.\nPowder　Primary diameter / nm　Accessible fraction　Haze using that powder alone\nP　12.0　0.600　7.00%\nQ　24.0　0.840　3.00%\nIn the model, accessible surface area divided by total oxide volume must be at least $0.264\\ \\text{nm}^{-1}$. Coating haze (cloudiness due to scattered light) must not exceed 5.50%. On blending, accessible surface area and haze are linearly weighted by powder mass fraction; the mass fraction of P can be adjusted only in integer multiples of 0.0500. Deduce all compliant formulations and assess the claim that replacing Q with the powder of smaller primary particles necessarily improves both contact and transparency.",
+              "subParts": []
+            }
+          ]
+        }
+      ],
+      "difficultyGrade": 6.0,
+      "difficultyScore": 6.0,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": true,
+      "isCrossTopic": true,
+      "crossTopics": [
+        "MW1",
+        "MW2",
+        "ORG"
+      ],
+      "usesHence": true,
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "CHEM-SET-4-P2MATQ1",
+      "_verify": {
+        "reference": "2021 P2 Section B (MAT) part (a); 2021 P2 Section B (MAT) part (b); 2021 P2 Section B (MAT) part (c)",
+        "referenceByPart": {
+          "a": "2021 P2 Section B (MAT) part (a)",
+          "b": "2021 P2 Section B (MAT) part (b)",
+          "c": "2021 P2 Section B (MAT) part (c)"
+        },
+        "referenceSkeleton": "(a) Supplied 2021 summary: polymer/biopolymer topics including natural rubber vulcanisation and methyl methacrylate synthesis; original part allocation not fully documented.; (b) Supplied 2021 summary: metallic cubic close packing and coordination (iron), with materials comparisons; original subpart sequence not available.; (c) Supplied 2021 summary: liquid-crystal uses and materials choices including PLA versus stainless steel; original subpart sequence not available.",
+        "skeleton": "a(i): partition six chains by retained mass → test path-plus-pair against cycle-plus-isolates → use number of chains bearing free sites; a(ii): require six-chain retention after a single original bridge cut → distinguish closure from intercluster connection → locate cleavage by permitted fragment sizes; a(iii): compare two equally cured specimens before cleavage → recompute bridge density in retained fraction → predict opposite ordering of retention and normalised swelling; b(i): subtract equal-void specimen volumes and masses → recover true crystal density → invert unit-cell mass/volume; b(ii): recover void volume from calibration → infer transformed crystal density → test edge and diagonal interpretations against discrete cell occupancies; b(iii): compare cell populations and volumes → compute nearest-neighbour distances along different diagonals → evaluate counterfactual at equal neighbour spacing; c(i): exclude isotropic phase → infer thermal worst cases and opposite manufacturing tolerance limits → intersect robust nominal-thickness windows; c(ii): derive effective surface-to-volume metric from primary size and accessible fraction → infer blend lower and upper bounds → select feasible discrete blend and reject size-only argument",
+        "skeleton-differs": "(a) reference (summary only): Supplied 2021 summary: polymer/biopolymer topics including natural rubber vulcanisation and methyl methacrylate synthesis; original part allocation not fully documented. | new chain: partition six chains by retained mass → test path-plus-pair against cycle-plus-isolates → use number of chains bearing free sites / require six-chain retention after a single original bridge cut → distinguish closure from intercluster connection → locate cleavage by permitted fragment sizes / compare two equally cured specimens before cleavage → recompute bridge density in retained fraction → predict opposite ordering of retention and normalised swelling; (b) reference (summary only): Supplied 2021 summary: metallic cubic close packing and coordination (iron), with materials comparisons; original subpart sequence not available. | new chain: subtract equal-void specimen volumes and masses → recover true crystal density → invert unit-cell mass/volume / recover void volume from calibration → infer transformed crystal density → test edge and diagonal interpretations against discrete cell occupancies / compare cell populations and volumes → compute nearest-neighbour distances along different diagonals → evaluate counterfactual at equal neighbour spacing; (c) reference (summary only): Supplied 2021 summary: liquid-crystal uses and materials choices including PLA versus stainless steel; original subpart sequence not available. | new chain: exclude isotropic phase → infer thermal worst cases and opposite manufacturing tolerance limits → intersect robust nominal-thickness windows / derive effective surface-to-volume metric from primary size and accessible fraction → infer blend lower and upper bounds → select feasible discrete blend and reject size-only argument",
+        "motif": "a(i): discrete feasibility (S): infer soluble-cluster connectivity from bridge and free-site counts; a(ii): competing constraint (S): reconstruct added connection and original bond cleavage from retained network; a(iii): sign/phase discrimination: wash-out versus crosslink-density normalisation; b(i): inverse: eliminate common sealed-void offset before cell reconstruction; b(ii): discrete feasibility (BOTTLENECK): discriminate two geometric interpretations via integral occupancy; b(iii): competing constraint (S): coordination topology versus volume per atom; c(i): competing constraint (BOTTLENECK): phase survival and all-temperature thickness window; c(ii): competing constraint: accessible nanoscale surface versus optical haze with discrete formulation",
+        "setting": "Six-chain covalent bridge network with selective wash-out and an unobserved cut; porosity-corrected density and ambiguous cubic-cell metric; thickness-window liquid-crystal light-path modulator and aggregated nanoparticle coating.",
+        "difficultyRationale": "a(i): The same retained mass and bridge count permit two distinct topologies; the distribution, not merely the total number, of unused groups separates them.; a(ii): This is a hidden intervention problem: one new crosslink and one subsequent cut leave a specimen retaining all chains. Retention after rather than before the cut fixes the location of both operations.; a(iii): Both routes add exactly one bridge, but the solvent selectively removes different networks; crosslinks per initial chain and per retained chain are not the same statistic.; b(i): Neither apparent density is the crystal density; equal additive void volumes create an unknown offset eliminated only by comparing both specimens.; b(ii): The length measurement alone is geometrically ambiguous and the mass/volume measurement includes a retained void. Only the edge interpretation produces a permitted integral cell population.; b(iii): An apparent contradiction between closer packing and density is resolved only by separating coordination from actual atom spacing; the counterfactual tests understanding.; c(i): Both nematic materials can meet the limits at some exact thickness; A fails only once both worst-case temperatures and opposite thickness tolerances are imposed. The selection is not a simple room-temperature property comparison.; c(ii): The smaller particles have more interface per volume yet greater observed haze after aggregation; a narrow intersection and a discrete recipe constraint are required. Four independent credit points.",
+        "difficultyRationaleByLeaf": {
+          "a(i)": "The same retained mass and bridge count permit two distinct topologies; the distribution, not merely the total number, of unused groups separates them.",
+          "a(ii)": "This is a hidden intervention problem: one new crosslink and one subsequent cut leave a specimen retaining all chains. Retention after rather than before the cut fixes the location of both operations.",
+          "a(iii)": "Both routes add exactly one bridge, but the solvent selectively removes different networks; crosslinks per initial chain and per retained chain are not the same statistic.",
+          "b(i)": "Neither apparent density is the crystal density; equal additive void volumes create an unknown offset eliminated only by comparing both specimens.",
+          "b(ii)": "The length measurement alone is geometrically ambiguous and the mass/volume measurement includes a retained void. Only the edge interpretation produces a permitted integral cell population.",
+          "b(iii)": "An apparent contradiction between closer packing and density is resolved only by separating coordination from actual atom spacing; the counterfactual tests understanding.",
+          "c(i)": "Both nematic materials can meet the limits at some exact thickness; A fails only once both worst-case temperatures and opposite thickness tolerances are imposed. The selection is not a simple room-temperature property comparison.",
+          "c(ii)": "The smaller particles have more interface per volume yet greater observed haze after aggregation; a narrow intersection and a discrete recipe constraint are required. Four independent credit points."
+        },
+        "designFloorByLeaf": {
+          "a(i)": 5.0,
+          "a(ii)": 5.0,
+          "a(iii)": 5.5,
+          "b(i)": 5.5,
+          "b(ii)": 6.0,
+          "b(iii)": 5.0,
+          "c(i)": 6.0,
+          "c(ii)": 5.5
+        },
+        "difficultyByLeaf": {
+          "a(i)": 5.5,
+          "a(ii)": 5.5,
+          "a(iii)": 5.5,
+          "b(i)": 5.5,
+          "b(ii)": 6.0,
+          "b(iii)": 5.5,
+          "c(i)": 6.0,
+          "c(ii)": 6.0
+        },
+        "mechanismByLeaf": {
+          "a(i)": "discrete feasibility (S): infer soluble-cluster connectivity from bridge and free-site counts",
+          "a(ii)": "competing constraint (S): reconstruct added connection and original bond cleavage from retained network",
+          "a(iii)": "sign/phase discrimination: wash-out versus crosslink-density normalisation",
+          "b(i)": "inverse: eliminate common sealed-void offset before cell reconstruction",
+          "b(ii)": "discrete feasibility (BOTTLENECK): discriminate two geometric interpretations via integral occupancy",
+          "b(iii)": "competing constraint (S): coordination topology versus volume per atom",
+          "c(i)": "competing constraint (BOTTLENECK): phase survival and all-temperature thickness window",
+          "c(ii)": "competing constraint: accessible nanoscale surface versus optical haze with discrete formulation"
+        },
+        "skeletonByLeaf": {
+          "a(i)": "partition six chains by retained mass → test path-plus-pair against cycle-plus-isolates → use number of chains bearing free sites",
+          "a(ii)": "require six-chain retention after a single original bridge cut → distinguish closure from intercluster connection → locate cleavage by permitted fragment sizes",
+          "a(iii)": "compare two equally cured specimens before cleavage → recompute bridge density in retained fraction → predict opposite ordering of retention and normalised swelling",
+          "b(i)": "subtract equal-void specimen volumes and masses → recover true crystal density → invert unit-cell mass/volume",
+          "b(ii)": "recover void volume from calibration → infer transformed crystal density → test edge and diagonal interpretations against discrete cell occupancies",
+          "b(iii)": "compare cell populations and volumes → compute nearest-neighbour distances along different diagonals → evaluate counterfactual at equal neighbour spacing",
+          "c(i)": "exclude isotropic phase → infer thermal worst cases and opposite manufacturing tolerance limits → intersect robust nominal-thickness windows",
+          "c(ii)": "derive effective surface-to-volume metric from primary size and accessible fraction → infer blend lower and upper bounds → select feasible discrete blend and reject size-only argument"
+        },
+        "predictedPctByLeaf": {
+          "a(i)": {
+            "pct": 23,
+            "rationale": "Treating the two washed-away chains as necessarily separate ignores the closed four-chain alternative and the free-site count."
+          },
+          "a(ii)": {
+            "pct": 23,
+            "rationale": "A candidate may find the connection between the clusters but fail to localise the cut; full credit requires the two connected-component constraints."
+          },
+          "a(iii)": {
+            "pct": 19,
+            "rationale": "Equal initial crosslink counts invite an equal-swelling answer, and the more retained polymer may be mistaken for the denser retained network."
+          },
+          "b(i)": {
+            "pct": 20,
+            "rationale": "Using the larger specimen as if nonporous is a credible wrong branch, and the body-centred cell count must still be used correctly."
+          },
+          "b(ii)": {
+            "pct": 15,
+            "rationale": "Full credit needs the common-void correction and rejection of a nonintegral cell population, not simply picking the largest packing number."
+          },
+          "b(iii)": {
+            "pct": 22,
+            "rationale": "A correct coordination comparison can earn partial credit, but assuming equal effective atom radii or equal cell edges gives the wrong density conclusion."
+          },
+          "c(i)": {
+            "pct": 15,
+            "rationale": "Even choosing the proper extreme temperature for each property is insufficient: opposite manufacturing deviations tighten the two bounds. A is a feasible exact-thickness distractor but fails robust production."
+          },
+          "c(ii)": {
+            "pct": 19,
+            "rationale": "Using primary size alone, neglecting inaccessible surfaces, or rounding the blend before imposing the haze cap each leads to a plausible failure."
+          }
+        },
+        "equations": [],
+        "numericWorking": "a(i): The two chains are joined by a bridge. If isolated, all four bridges lie within the retained four-chain cluster; maximum degree two forces a closed cycle with no free groups, leaving only the two isolated chains with free groups, contradicting four. A joined pair and a four-chain path with three bridges instead give four end chains bearing free groups.; a(ii): The new bridge joins an end of the four-chain cluster to an end of the two-chain cluster, forming a six-chain path. Closing the four-chain cluster would leave the two-chain cluster washable; the two-chain cluster itself cannot gain a second bridge between the same pair. / The cut is the original bridge incident on the four-chain end chain that meets the new bridge. Counting from the two-chain end of the six-chain path, it lies between chains three and four. Cutting it leaves two three-chain clusters; other original cuts leave a one- or two-chain cluster and cause loss.; a(iii): J forms a six-chain cluster and retains all six chains; K forms a four-chain cycle and a two-chain cluster, losing the latter. J has greater dry retained mass. / J has $5/6$ retained bridges per chain; K has $4/4=1$, hence K takes up less solvent per gram of dry retained polymer. Both originally have five bridges, but washing changes both the retained bridge and chain counts.; b(i): The identical void volumes cancel on subtraction; crystal density $\\rho_P=(125.5-69.7)/(20.0-12.0)=6.975\\ \\text{g cm}^{-3}$. A body-centred cubic cell contains two atoms, so $a^3=2(90.0)/(6.02\\times10^{23}\\rho_P)$. / $a=3.50\\times10^{-8}$ cm = 0.350 nm.; b(ii): Void volume $20.0-125.5/6.975\\simeq2.01\\ \\text{cm}^3$, hence $\\rho_Q=125.5/(21.10-2.01)\\simeq6.57\\ \\text{g cm}^{-3}$. / If the edge is 0.450 nm, $N=\\rho_Qa^3N_A/90.0\\simeq4.00$. If 0.450 nm is a face diagonal, $a=0.450/\\sqrt2$ nm and $N\\simeq1.41$, inconsistent with the allowed populations of 1, 2 or 4 atoms. Thus Q is face-centred cubic, and the reading is the edge length. (Allow reasonable measurement precision.); b(iii): Coordination numbers P = 8, Q = 12: that part is correct. But as atoms per cell double from 2 to 4, cell volume increases by about $(0.450/0.350)^3=2.13$, so Q has lower density. / Nearest-neighbour distances are $\\sqrt3 a_P/2\\simeq0.303$ nm for P and $a_Q/\\sqrt2\\simeq0.318$ nm for Q; Q actually has the longer distance. / At equal neighbour distance $d$, P has edge $2d/\\sqrt3$ and Q has edge $\\sqrt2d$. Q has more atoms per unit volume ($\\frac{4/(\\sqrt2d)^3}{2/(2d/\\sqrt3)^3}=\\frac{8}{3\\sqrt6}>1$), hence Q is denser in this counterfactual. (Accept an explanation by packing efficiency at equal effective radii.); c(i): Nematic liquid crystals have mean orientational order; an electric field can alter molecular orientation and optical properties. C is isotropic at 36 °C and the stated field cannot establish the required orientation, so no thickness attains the optical-path target there. / Minimum optical-path change occurs at 36 °C for the thinnest item. With nominal thickness $d_0$, A requires $d_0\\geq1.10/0.130+0.200=8.66154$ μm; B requires $d_0\\geq1.10/0.160+0.200=7.075$ μm. / Maximum switching time occurs at 20 °C for the thickest item. A requires $d_0\\leq8.00\\sqrt{12.0/10.0}-0.200=8.56356$ μm; B requires $d_0\\leq8.00\\sqrt{12.0/14.0}-0.200=7.20656$ μm. / A has no intersection of nominal-thickness bounds; choose B, $7.075\\leq d_0\\leq7.20656$ μm (about 7.08 to 7.21 μm, with unrounded bounds governing). Monotonicity ensures all intermediate temperatures and thicknesses within tolerance satisfy the requirements.; c(ii): Spherical surface area/volume = $6/D$. Multiplying by accessible fractions gives P $6(0.600)/12.0=0.300\\ \\text{nm}^{-1}$ and Q $6(0.840)/24.0=0.210\\ \\text{nm}^{-1}$. / Equal density makes mass fraction equal to volume fraction. For P fraction $x$, $0.300x+0.210(1-x)\\geq0.264$, hence $x\\geq0.600$. / The haze condition is $7.00x+3.00(1-x)\\leq5.50$ (numerical percentages), hence $x\\leq0.625$. / The sole permitted grid formulation is P 60.0%, Q 40.0% by mass. Increasing P improves accessible area but increases haze; primary particle size is not the same as the optical scattering behaviour of aggregates, so the claim fails.",
+        "collisionCheck": "Compared with kb/03 MAT Set 1 biobased polyethylene, Set 2 temperature labels / monomer purchasing / copper contacts, Set 3 backbone-pendant hydrolysis / alloy-site counting / polariser / filter particles; kb/05 2021 MMA, PLA lunchbox, iron ccp. Near-family cubic density and crosslink structure are mandated; the new pure-element porosity inversion and unlabeled geometric measurement do not use an alloy, and the coating uses accessible interface vs haze rather than filtration. No polariser state or thermochromic label. All dimensions, model network and material readings are authored.",
+        "difficultyPointsUnrounded": 115.0,
+        "designPoints": 110.0,
+        "referenceCoverage": "Citations and reference chain descriptions are grounded in the supplied blueprint and avoidance summaries only; the complete 2021 P2 originals were not in the project."
+      }
+    }
+  ]
+}

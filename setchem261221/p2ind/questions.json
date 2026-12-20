@@ -1,0 +1,283 @@
+{
+  "subjectCode": "chem",
+  "paperNo": 2,
+  "part": "IND",
+  "year": "CHEM-SET-4",
+  "mathDelimiter": "$",
+  "noticeZh": "非官方模擬練習 · 只供溫習之用",
+  "noticeEn": "Unofficial mock paper · for revision only",
+  "paperTitleZh": "化學 全新模擬卷 — 卷二 甲部 工業化學",
+  "paperTitle": "Chemistry Mock Paper — Paper 2 Section A Industrial Chemistry",
+  "durationMinutes": 60,
+  "totalMarks": 20,
+  "instructionsZh": "本卷有三個選修部分，考生須選答其中兩個。各所選部分的分題均須作答。把答案寫在預留的空位內。",
+  "instructionsEn": "Answer two of the three elective sections in Paper 2. Answer every part of each chosen section. Write your answers in the spaces provided.",
+  "topicCode": "IND",
+  "questionCount": 1,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "part": "elective",
+      "topicCode": "IND",
+      "marks": 20,
+      "totalMarks": 20,
+      "section": "A",
+      "stemZh": "各分題涉及不同的化學模型或樣本。",
+      "stemEn": "The parts concern different chemical models or samples.",
+      "parts": [
+        {
+          "label": "a",
+          "marks": 5,
+          "totalMarks": 5,
+          "questionTextZh": "一個模型反應遵從一級速率方程。在所研究的溫度範圍內，活化能 $E_a$ 為正值，而阿累尼烏斯方程中的常數不變。兩個恆溫實驗的溫度為 315 K 和 355 K；速率常數的顯示數值為 0.420 和 0.0280。兩個溫度標籤及時間單位均遺失，但已知其中一個顯示值以 $\\text{min}^{-1}$ 表示，另一個以 $\\text{s}^{-1}$ 表示。獨立校準顯示在 335 K 的速率常數介乎 0.0135 和 0.0155 $\\text{s}^{-1}$。\n（氣體常數 $R=8.314\\ \\text{J mol}^{-1}\\ \\text{K}^{-1}$）",
+          "questionTextEn": "A model reaction obeys a first-order rate equation. Its activation energy $E_a$ is positive, and the constants in the Arrhenius equation remain unchanged over the temperature range studied. Two constant-temperature runs were performed at 315 K and 355 K. The displayed rate constants were 0.420 and 0.0280. Both temperature labels and time units have been lost, but one display uses $\\text{min}^{-1}$ and the other $\\text{s}^{-1}$. An independent calibration places the rate constant at 335 K between 0.0135 and 0.0155 $\\text{s}^{-1}$.\n(Gas constant $R=8.314\\ \\text{J mol}^{-1}\\ \\text{K}^{-1}$)",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "推定各顯示值的時間單位及所對應的溫度，並計算該反應的活化能（以 $\\text{kJ mol}^{-1}$ 為單位）。",
+              "questionTextEn": "Deduce the time unit and temperature corresponding to each displayed value, and calculate the activation energy (in $\\text{kJ mol}^{-1}$).",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "利用 (a)(i) 的答案，考慮另外兩次實驗 P 和 Q。兩儀器分別顯示速率常數 0.840 和 0.0560，但各顯示值所用的時間單位（秒或分鐘）均遺失，且兩儀器不一定採用不同單位。獨立記錄顯示兩實驗的絕對溫度相差 40 至 50 K。計算 P 和 Q 的溫度。",
+              "questionTextEn": "Hence consider two further runs P and Q. The instruments display rate constants of 0.840 and 0.0560 respectively, but the time unit (second or minute) of each display has been lost; the instruments need not use different units. An independent record places the absolute difference between their temperatures between 40 and 50 K. Calculate the temperatures of P and Q.",
+              "subParts": []
+            },
+            {
+              "label": "iii",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "一名學生聲稱在 335 K，速率常數恰好等於原來兩個速率常數的幾何平均數（即兩者乘積的平方根，以相同時間單位表示）。這三個記錄可否同時準確成立？解釋你的答案。",
+              "questionTextEn": "A student claims that at 335 K the rate constant is exactly the geometric mean of the two original rate constants (the square root of their product, using a common time unit). Can all three records be exactly correct? Explain your answer.",
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 8,
+          "totalMarks": 8,
+          "questionTextZh": "在另一個恆溫模型氣體反應中，X 和 Y 代表兩種假設元素：\n$\\mathrm{2X_2(g)+Y_2(g)\\rightarrow 2X_2Y(g)}$\n速率方程為 $r=k[\\mathrm{X_2}]^m[\\mathrm{Y_2}]^n$，其中 $m,n$ 各為 0、1 或 2；$r$ 表示每單位體積每秒的 $\\mathrm{Y_2}$ 消耗摩爾數。各實驗的溫度相同。\n下表的濃度單位為 $\\text{mol dm}^{-3}$，讀數單位為 $\\text{mol dm}^{-3}\\ \\text{s}^{-1}$。\n實驗　[$\\mathrm{X_2}$]　[$\\mathrm{Y_2}$]　初速率讀數\n1　0.100　0.200　0.0400（$\\mathrm{Y_2}$ 消耗）\n2　0.200　0.100　0.160（$\\mathrm{X_2}$ 消耗）\n3　0.100　0.400　0.160（標籤遺失）\n4　0.100　0.100　0.0400（標籤遺失）\n實驗 3 和 4 的讀數來自同一個經校準的探測器，它在兩次實驗中均量度同一物種的消耗速率（$\\mathrm{X_2}$ 或 $\\mathrm{Y_2}$）。",
+          "questionTextEn": "In a separate constant-temperature model gas reaction, X and Y represent hypothetical elements:\n$\\mathrm{2X_2(g)+Y_2(g)\\rightarrow 2X_2Y(g)}$\nThe rate equation is $r=k[\\mathrm{X_2}]^m[\\mathrm{Y_2}]^n$, with $m,n$ each equal to 0, 1 or 2; $r$ is the molar consumption of $\\mathrm{Y_2}$ per unit volume per second. All runs are at the same temperature.\nConcentrations in the table are in $\\text{mol dm}^{-3}$ and readings in $\\text{mol dm}^{-3}\\ \\text{s}^{-1}$.\nRun　[$\\mathrm{X_2}$]　[$\\mathrm{Y_2}$]　Initial rate reading\n1　0.100　0.200　0.0400 ($\\mathrm{Y_2}$ consumed)\n2　0.200　0.100　0.160 ($\\mathrm{X_2}$ consumed)\n3　0.100　0.400　0.160 (label lost)\n4　0.100　0.100　0.0400 (label lost)\nThe readings in Runs 3 and 4 come from the same calibrated detector, which measures the consumption rate of the same species ($\\mathrm{X_2}$ or $\\mathrm{Y_2}$) in both runs.",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "totalMarks": 1,
+              "questionTextZh": "單根據實驗 1 和 2，可推定哪些 $(m,n)$ 的組合？解釋你的答案。",
+              "questionTextEn": "From Runs 1 and 2 alone, which pairs $(m,n)$ are possible? Explain your answer.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "推定 $m$ 和 $n$，並計算 $k$（連同其單位）。同時指出實驗 3 和 4 所量度的物種。",
+              "questionTextEn": "Deduce $m$ and $n$, calculate $k$ with its unit, and identify the species monitored in Runs 3 and 4.",
+              "subParts": []
+            },
+            {
+              "label": "iii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "另以兩個容器進行實驗。容器 A 的體積為 1.00 $\\text{dm}^3$，起始濃度與實驗 1 相同；容器 B 的體積為 2.00 $\\text{dm}^3$，起始 $[\\mathrm{X_2}]=0.0500$ M 及 $[\\mathrm{Y_2}]=0.600$ M。比較兩容器在起始時 (1) 每秒消耗 $\\mathrm{X_2}$ 的摩爾數，和 (2) 每秒消耗 $\\mathrm{Y_2}$ 的起始摩爾數的分率。解釋兩項比較。",
+              "questionTextEn": "Two further vessels are used. Vessel A has volume 1.00 $\\text{dm}^3$ and the initial concentrations of Run 1; Vessel B has volume 2.00 $\\text{dm}^3$, initial $[\\mathrm{X_2}]=0.0500$ M and $[\\mathrm{Y_2}]=0.600$ M. Compare (1) the initial number of moles of $\\mathrm{X_2}$ consumed per second and (2) the initial fraction of $\\mathrm{Y_2}$ consumed per second, in the two vessels. Explain both comparisons.",
+              "subParts": []
+            },
+            {
+              "label": "iv",
+              "marks": 3,
+              "totalMarks": 3,
+              "questionTextZh": "上述速率方程在反應進行期間亦適用。在另一恆定體積的容器內，起初沒有生成物。當生成物濃度達 0.100 M 時，兩反應物的剩餘濃度之和為 0.200 M。此時 $\\mathrm{X_2}$ 的濃度是 0.0400、0.0800、0.120 或 0.160 M 之一，而生成物的瞬間生成速率介乎 0.0400 和 0.0480 $\\text{mol dm}^{-3}\\ \\text{s}^{-1}$。若在不添加反應物的情況下仍可再生成至少 0.100 M 的生成物，推定起初兩反應物各自的濃度，並解釋你的推理。",
+              "questionTextEn": "The rate equation above also applies during reaction. In another constant-volume vessel there is initially no product. When the product concentration reaches 0.100 M, the sum of the remaining reactant concentrations is 0.200 M. At this time the $\\mathrm{X_2}$ concentration is one of 0.0400, 0.0800, 0.120 or 0.160 M, and the instantaneous rate of product formation is between 0.0400 and 0.0480 $\\text{mol dm}^{-3}\\ \\text{s}^{-1}$. If a further 0.100 M or more of product can still form without adding reactants, deduce the initial concentration of each reactant. Explain your reasoning.",
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "marks": 7,
+          "totalMarks": 7,
+          "questionTextZh": "接觸法製造硫酸的其中一個反應為：\n$\\mathrm{2SO_2(g)+O_2(g)\\rightleftharpoons 2SO_3(g)}$，$\\Delta H<0$。\n以下各項為簡化工業模型中的資料，並非實際工廠的操作數據。",
+          "questionTextEn": "One reaction in the manufacture of sulphuric acid by the Contact Process is:\n$\\mathrm{2SO_2(g)+O_2(g)\\rightleftharpoons 2SO_3(g)}$, $\\Delta H<0$.\nThe following data refer to a simplified industrial model, not measurements from an operating plant.",
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "兩裝置採用相同催化劑及起始氣體摩爾分率。甲在 690 K、150 kPa 操作；乙在 730 K、230 kPa 操作。量得甲、乙在首 2.00 s 的 $\\mathrm{SO_2}$ 轉化率分別為 5.00% 和 13.0%，而其平衡轉化率分別為 84.0% 和 78.0%。就平衡轉化率而言，哪一項條件的改變的影響較大？能否同樣確定哪一項改變對首 2.00 s 轉化率的影響較大？解釋你的答案。",
+              "questionTextEn": "Two units use the same catalyst and initial gas mole fractions. Unit I operates at 690 K and 150 kPa, Unit II at 730 K and 230 kPa. $\\mathrm{SO_2}$ conversions in the first 2.00 s are 5.00% and 13.0%, and equilibrium conversions are 84.0% and 78.0%, respectively. Which change in conditions has the greater effect on equilibrium conversion? Can the larger effect on conversion in the first 2.00 s likewise be identified? Explain your answer.",
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 2,
+              "totalMarks": 2,
+              "questionTextZh": "某次模型操作中，進入反應器的乾燥混合氣體含 $\\mathrm{SO_2}$、$\\mathrm{O_2}$ 和惰性氣體，共 0.800 mol，沒有 $\\mathrm{SO_3}$。離開反應器的氣體通過吸收器，吸收器除去 0.120 mol $\\mathrm{SO_3}$，但不除去其他氣體。吸收器出口的乾燥氣體共有 0.608 mol，其中 $\\mathrm{SO_2}$ 為 0.0360 mol。計算反應器內 $\\mathrm{SO_2}$ 的轉化率，以及生成的 $\\mathrm{SO_3}$ 被吸收的百分率。",
+              "questionTextEn": "In one model operation, a dry feed containing $\\mathrm{SO_2}$, $\\mathrm{O_2}$ and inert gas (no $\\mathrm{SO_3}$) totals 0.800 mol. The reactor outlet passes through an absorber, which removes 0.120 mol $\\mathrm{SO_3}$ but no other gas. The dry gas leaving the absorber totals 0.608 mol, including 0.0360 mol $\\mathrm{SO_2}$. Calculate the percentage conversion of $\\mathrm{SO_2}$ in the reactor and the percentage of the $\\mathrm{SO_3}$ formed that is absorbed.",
+              "subParts": []
+            },
+            {
+              "label": "iii",
+              "marks": 3,
+              "totalMarks": 3,
+              "questionTextZh": "工廠比較硫（路線 S）及黃鐵礦（路線 P）兩種原料的整體反應：\nS：$\\mathrm{2S(s)+3O_2(g)+2H_2O(l)\\rightarrow 2H_2SO_4(l)}$\nP：$\\mathrm{4FeS_2(s)+15O_2(g)+8H_2O(l)\\rightarrow 2Fe_2O_3(s)+8H_2SO_4(l)}$\n模型以化學計量所需的全部反應物質量為基準（不計過量氧氣、惰性氣體及循環物料）。S 的最終硫酸回收率等於 (c)(ii) 中 $\\mathrm{SO_2}$ 轉化率與 $\\mathrm{SO_3}$ 吸收分率的乘積；P 的最終硫酸回收率為 96.0%。兩路線每 kg 基準反應物的能量用量分別為 4.00 和 6.00 MJ。只把硫酸視為所需生成物。\n若合共投用 1.00 kg 基準反應物，須回收至少 0.675 kg 硫酸，而能量用量不得多於 5.20 MJ。判斷能否符合要求；如可行，計算分配至 P 的質量分率範圍。以原子經濟及實際回收量支持你的答案。\n（相對原子質量：H = 1.0，O = 16.0，S = 32.0，Fe = 56.0）",
+              "questionTextEn": "The plant compares sulphur (route S) and pyrites (route P), with overall reactions:\nS: $\\mathrm{2S(s)+3O_2(g)+2H_2O(l)\\rightarrow 2H_2SO_4(l)}$\nP: $\\mathrm{4FeS_2(s)+15O_2(g)+8H_2O(l)\\rightarrow 2Fe_2O_3(s)+8H_2SO_4(l)}$\nThe model uses the stoichiometrically required mass of all reactants as its basis (excluding excess oxygen, inert gases and recycled material). The final acid recovery fraction for S equals the product of the $\\mathrm{SO_2}$ conversion and $\\mathrm{SO_3}$ absorption fraction in (c)(ii); for P it is 96.0%. The energy used per kg of reactants on this basis is 4.00 and 6.00 MJ, respectively. Sulphuric acid is the sole desired product.\nFor a combined 1.00 kg of reactants on this basis, at least 0.675 kg acid must be recovered, using at most 5.20 MJ. Judge whether the requirements can be met; if feasible, calculate the range of the mass fraction allocated to P. Support your answer using atom economy and actual recovery.\n(Relative atomic masses: H = 1.0, O = 16.0, S = 32.0, Fe = 56.0)",
+              "subParts": []
+            }
+          ]
+        }
+      ],
+      "difficultyGrade": 5.5,
+      "difficultyScore": 5.5,
+      "star": false,
+      "communicationMark": false,
+      "isExperiment": true,
+      "isCrossTopic": true,
+      "crossTopics": [
+        "RATE",
+        "EQ",
+        "MOLE",
+        "EN"
+      ],
+      "usesHence": true,
+      "hasImage": false,
+      "imageUrl": "",
+      "figureSpecId": "",
+      "imageDescription": "",
+      "designId": "CHEM-SET-4-P2INDQ1",
+      "_verify": {
+        "reference": "2021 P2 Section A (IND) part (a); 2021 P2 Section A (IND) part (b); 2021 P2 Section A (IND) part (c)",
+        "referenceByPart": {
+          "a": "2021 P2 Section A (IND) part (a)",
+          "b": "2021 P2 Section A (IND) part (b)",
+          "c": "2021 P2 Section A (IND) part (c)"
+        },
+        "referenceSkeleton": "(a) Supplied 2021 summary: formic-acid reaction activation energy and a direct temperature-to-rate change; detailed original not available.; (b) Supplied 2021 summary: rate equation / units and kinetics questions; original part-level sequence not fully documented.; (c) Supplied 2021 summary: methane/steam conversion against temperature and pressure; original part-level sequence not fully documented.",
+        "skeleton": "a(i): construct both possible time-base histories → use positive Ea to attach temperatures → interpolate in reciprocal temperature and reject one calibration history → invert Ea; a(ii): construct two temperature branches per detector → test all four joint histories against independent gap → recover unique pair; a(iii): translate proposed geometric mean into reciprocal-temperature midpoint → reject arithmetic midpoint as a possible exact record; b(i): normalise species-specific initial rates → constrain difference of two orders → retain integer possibilities; b(ii): cancel the common stoichiometric detector factor across runs → combine with order-difference constraint → validate absolute calibration and k; b(iii): compare local rate with volume-scaled X2 loss → compare normalised Y2 depletion → reverse apparent rate ranking; b(iv): infer possible residual allocations from species-rate interval → intersect with stoichiometric capacity → undo earlier reaction extent; c(i): separate temperature/pressure effects on equilibrium from early-time conversion → infer relative dominance only where effects oppose; c(ii): subtract removal of SO3 from aggregate gas loss → reconstruct reaction extent and initial SO2 → infer conversion and captured fraction; c(iii): derive atom economy from net stoichiometry → convert to recovered product per charged mass → intersect acid-output and energy inequalities",
+        "skeleton-differs": "(a) reference (summary only): Supplied 2021 summary: formic-acid reaction activation energy and a direct temperature-to-rate change; detailed original not available. | new chain: construct both possible time-base histories → use positive Ea to attach temperatures → interpolate in reciprocal temperature and reject one calibration history → invert Ea / construct two temperature branches per detector → test all four joint histories against independent gap → recover unique pair / translate proposed geometric mean into reciprocal-temperature midpoint → reject arithmetic midpoint as a possible exact record; (b) reference (summary only): Supplied 2021 summary: rate equation / units and kinetics questions; original part-level sequence not fully documented. | new chain: normalise species-specific initial rates → constrain difference of two orders → retain integer possibilities / cancel the common stoichiometric detector factor across runs → combine with order-difference constraint → validate absolute calibration and k / compare local rate with volume-scaled X2 loss → compare normalised Y2 depletion → reverse apparent rate ranking / infer possible residual allocations from species-rate interval → intersect with stoichiometric capacity → undo earlier reaction extent; (c) reference (summary only): Supplied 2021 summary: methane/steam conversion against temperature and pressure; original part-level sequence not fully documented. | new chain: separate temperature/pressure effects on equilibrium from early-time conversion → infer relative dominance only where effects oppose / subtract removal of SO3 from aggregate gas loss → reconstruct reaction extent and initial SO2 → infer conversion and captured fraction / derive atom economy from net stoichiometry → convert to recovered product per charged mass → intersect acid-output and energy inequalities",
+        "motif": "a(i): inverse (S): independent intermediate calibration of two hidden time bases; a(ii): inverse (BOTTLENECK): recover both temperatures with missing time-base labels; a(iii): discrete feasibility (S): exact midpoint claim; b(i): competing constraint (S): stoichiometric rate and coupled concentration changes; b(ii): competing constraint (S): common unknown detector species; b(iii): sign/phase discrimination: local concentration rate versus extensive and fractional rate; b(iv): competing constraint (BOTTLENECK): reconstruct residual inventory under rate and attainable-production bounds; c(i): competing constraint (S): antagonistic equilibrium perturbations versus aligned kinetic effects; c(ii): inverse: separate reaction contraction and product capture; c(iii): competing constraint (BOTTLENECK): distinguish theoretical atom economy from recovered acid and joint blend feasibility",
+        "setting": "Lost temperature and time-unit tags in a first-order model; paired detector channels in an X2/Y2 model reaction; competing Contact-process conversion, recovery and blend bounds.",
+        "difficultyRationale": "a(i): Both unit assignments produce a positive activation energy and straddle the calibration range in absolute rate; the intermediate calibration tests the logarithmic interpolation, not just the ordering of k.; a(ii): Neither individual detector reading has a unit label; the constraint is the gap between hidden temperatures, not a given absolute-temperature range. Four branches must be compared, with independent method and answer credit.; a(iii): A comparison of two kinds of midpoint is required rather than another forward Arrhenius computation.; b(i): Both concentrations change in opposite directions and one sensor monitors a different species; no single-order inference is justified.; b(ii): A rate ratio across an unlabelled but common channel gives the second independent order constraint. A calibrated absolute reading checks the inferred species and k.; b(iii): The two metrics have different denominators: the lower concentration-rate vessel can consume more moles per second but a smaller fraction of its Y2 per second.; b(iv): The rate interval is deliberately non-identifying on its own; the remaining product capacity rejects a faster-looking but limiting-reagent-deficient branch. Partial credit for rate screening and capacity separately.; c(i): The two interventions oppose for equilibrium but not kinetics; interpreting a higher early conversion as a faster approach or as a pressure-only effect is not warranted.; c(ii): The absorber removes a gas while reaction also changes gas mole count; the aggregate loss cannot directly measure conversion. Two distinct fraction denominators are required.; c(iii): The higher atom-economy route is not the higher recovered-mass route. A narrow interval, rather than a single route with the greatest theoretical yield, is required.",
+        "difficultyRationaleByLeaf": {
+          "a(i)": "Both unit assignments produce a positive activation energy and straddle the calibration range in absolute rate; the intermediate calibration tests the logarithmic interpolation, not just the ordering of k.",
+          "a(ii)": "Neither individual detector reading has a unit label; the constraint is the gap between hidden temperatures, not a given absolute-temperature range. Four branches must be compared, with independent method and answer credit.",
+          "a(iii)": "A comparison of two kinds of midpoint is required rather than another forward Arrhenius computation.",
+          "b(i)": "Both concentrations change in opposite directions and one sensor monitors a different species; no single-order inference is justified.",
+          "b(ii)": "A rate ratio across an unlabelled but common channel gives the second independent order constraint. A calibrated absolute reading checks the inferred species and k.",
+          "b(iii)": "The two metrics have different denominators: the lower concentration-rate vessel can consume more moles per second but a smaller fraction of its Y2 per second.",
+          "b(iv)": "The rate interval is deliberately non-identifying on its own; the remaining product capacity rejects a faster-looking but limiting-reagent-deficient branch. Partial credit for rate screening and capacity separately.",
+          "c(i)": "The two interventions oppose for equilibrium but not kinetics; interpreting a higher early conversion as a faster approach or as a pressure-only effect is not warranted.",
+          "c(ii)": "The absorber removes a gas while reaction also changes gas mole count; the aggregate loss cannot directly measure conversion. Two distinct fraction denominators are required.",
+          "c(iii)": "The higher atom-economy route is not the higher recovered-mass route. A narrow interval, rather than a single route with the greatest theoretical yield, is required."
+        },
+        "designFloorByLeaf": {
+          "a(i)": 5.0,
+          "a(ii)": 6.0,
+          "a(iii)": 5.0,
+          "b(i)": 5.0,
+          "b(ii)": 5.0,
+          "b(iii)": 5.5,
+          "b(iv)": 6.0,
+          "c(i)": 5.0,
+          "c(ii)": 5.5,
+          "c(iii)": 6.0
+        },
+        "difficultyByLeaf": {
+          "a(i)": 5.5,
+          "a(ii)": 6.0,
+          "a(iii)": 5.5,
+          "b(i)": 5.0,
+          "b(ii)": 5.5,
+          "b(iii)": 5.5,
+          "b(iv)": 6.0,
+          "c(i)": 5.0,
+          "c(ii)": 5.5,
+          "c(iii)": 6.0
+        },
+        "mechanismByLeaf": {
+          "a(i)": "inverse (S): independent intermediate calibration of two hidden time bases",
+          "a(ii)": "inverse (BOTTLENECK): recover both temperatures with missing time-base labels",
+          "a(iii)": "discrete feasibility (S): exact midpoint claim",
+          "b(i)": "competing constraint (S): stoichiometric rate and coupled concentration changes",
+          "b(ii)": "competing constraint (S): common unknown detector species",
+          "b(iii)": "sign/phase discrimination: local concentration rate versus extensive and fractional rate",
+          "b(iv)": "competing constraint (BOTTLENECK): reconstruct residual inventory under rate and attainable-production bounds",
+          "c(i)": "competing constraint (S): antagonistic equilibrium perturbations versus aligned kinetic effects",
+          "c(ii)": "inverse: separate reaction contraction and product capture",
+          "c(iii)": "competing constraint (BOTTLENECK): distinguish theoretical atom economy from recovered acid and joint blend feasibility"
+        },
+        "skeletonByLeaf": {
+          "a(i)": "construct both possible time-base histories → use positive Ea to attach temperatures → interpolate in reciprocal temperature and reject one calibration history → invert Ea",
+          "a(ii)": "construct two temperature branches per detector → test all four joint histories against independent gap → recover unique pair",
+          "a(iii)": "translate proposed geometric mean into reciprocal-temperature midpoint → reject arithmetic midpoint as a possible exact record",
+          "b(i)": "normalise species-specific initial rates → constrain difference of two orders → retain integer possibilities",
+          "b(ii)": "cancel the common stoichiometric detector factor across runs → combine with order-difference constraint → validate absolute calibration and k",
+          "b(iii)": "compare local rate with volume-scaled X2 loss → compare normalised Y2 depletion → reverse apparent rate ranking",
+          "b(iv)": "infer possible residual allocations from species-rate interval → intersect with stoichiometric capacity → undo earlier reaction extent",
+          "c(i)": "separate temperature/pressure effects on equilibrium from early-time conversion → infer relative dominance only where effects oppose",
+          "c(ii)": "subtract removal of SO3 from aggregate gas loss → reconstruct reaction extent and initial SO2 → infer conversion and captured fraction",
+          "c(iii)": "derive atom economy from net stoichiometry → convert to recovered product per charged mass → intersect acid-output and energy inequalities"
+        },
+        "predictedPctByLeaf": {
+          "a(i)": {
+            "pct": 24,
+            "rationale": "A candidate has to keep both time-base histories and use a third reading on the correct reciprocal-temperature scale; choosing the plausible-looking rate ordering alone is not enough."
+          },
+          "a(ii)": {
+            "pct": 14,
+            "rationale": "Candidates who adopt a time unit for both displays or compare numerical readings before converting cannot reconcile the measured temperature gap. Full credit needs the unique joint branch."
+          },
+          "a(iii)": {
+            "pct": 22,
+            "rationale": "The intuitive arithmetic-midpoint interpretation is tempting; a correct counterexample requires understanding that ln k is linear in reciprocal temperature."
+          },
+          "b(i)": {
+            "pct": 24,
+            "rationale": "The doubled stoichiometric readout is often treated as a quadrupling of r, giving the wrong order difference."
+          },
+          "b(ii)": {
+            "pct": 23,
+            "rationale": "Inferring the order from one unlabelled reading alone can give two models; reconciling the ratio and unit of k is necessary for full credit."
+          },
+          "b(iii)": {
+            "pct": 19,
+            "rationale": "A single rate comparison cannot answer both asks; full credit needs both the volume factor and the initial inventory denominator."
+          },
+          "b(iv)": {
+            "pct": 14,
+            "rationale": "The feasible rate states are not ordered by remaining yield, and recovering initial feed needs the earlier extent; routine substitution into a single state is insufficient."
+          },
+          "c(i)": {
+            "pct": 25,
+            "rationale": "A memorised rule about lower temperature and higher pressure does not identify the net effect of the paired interventions."
+          },
+          "c(ii)": {
+            "pct": 20,
+            "rationale": "Treating the absorber removal as the entire reaction extent or treating total contraction as SO₂ loss leads to a plausible wrong solution."
+          },
+          "c(iii)": {
+            "pct": 14,
+            "rationale": "Full credit requires both actual recovery and stoichiometric atom economy, then two opposing blend limits. The two pure routes each fail a different limit."
+          }
+        },
+        "equations": [
+          "2X2(g) + Y2(g) -> 2X2Y(g)",
+          "2S(s) + 3O2(g) + 2H2O(l) -> 2H2SO4(l)",
+          "4FeS2(s) + 15O2(g) + 8H2O(l) -> 2Fe2O3(s) + 8H2SO4(l)",
+          "2SO2(g) + O2(g) <=> 2SO3(g)"
+        ],
+        "numericWorking": "a(i): The two possible (315 K,355 K) rate-constant pairs in $\\text{s}^{-1}$ are (0.00700,0.0280) and (0.000466667,0.420). With $g=(1/315-1/335)/(1/315-1/355)$, $k_{335}=k_{315}(k_{355}/k_{315})^g$. They give 0.01459 and 0.01715 respectively; only the first fits calibration. / 0.420 is per minute (315 K); 0.0280 per second (355 K). $E_a=R\\ln(4)/(1/315-1/355)=32.2\\ \\text{kJ mol}^{-1}$.; a(ii): For each candidate $k$ in $\\text{s}^{-1}$, $1/T=1/315-(R/E_a)\\ln(k/0.00700)$. P: 333.8 K or 515.7 K; Q: 379.1 K or 270.7 K. Compare the four possible gaps. / The sole admissible gap is 45.3 K; P = 334 K (per minute), Q = 379 K (per second).; a(iii): No. $\\ln k$ is linear in $1/T$; the geometric mean requires $1/T=(1/315+1/355)/2$, corresponding to about 333.8 K rather than 335 K. (Or establish that $k$ at 335 K exceeds the geometric mean.); b(i): Run 2 has $r=0.160/2=0.0800$, hence $2^m(1/2)^n=2$, or $m-n=1$; possible pairs are (1,0) and (2,1).; b(ii): The common detector factor cancels in the ratio: $0.160/0.0400=4=4^n$, so $n=1$ and (b)(i) gives $m=2$. / $k=0.0400/(0.100^2\\times0.200)=20.0\\ \\text{dm}^6\\ \\text{mol}^{-2}\\ \\text{s}^{-1}$; Run 3 has $r=0.0800$, and the reading is twice this, so $\\mathrm{X_2}$ consumption is monitored (also consistent with Run 4).; b(iii): $r_B/r_A=(0.0500/0.100)^2(0.600/0.200)=0.750$; the ratio of molar X₂ consumption rates is $0.750\\times2=1.50$, so B is greater. / The fractional Y₂ consumption rate is $r/[\\mathrm{Y_2}]$; B:A is $0.750/3=0.250$, so A is greater.; b(iv): Product formation rate is $2r=40.0x^2(0.200-x)$. The four rates are 0.01024, 0.03072, 0.04608 and 0.04096 (same unit); only 0.120 and 0.160 M satisfy the rate interval. / The maximum additional product concentration is $\\min(x,2(0.200-x))$; the two rate-admissible states allow 0.120 and 0.0800 M respectively. Thus residual X₂ is 0.120 M and Y₂ is 0.0800 M. / Formation of 0.100 M product has consumed 0.100 M X₂ and 0.0500 M Y₂. Initial concentrations: X₂ 0.220 M, Y₂ 0.130 M.; c(i): Raising temperature favours the endothermic reverse reaction; raising pressure favours the forward reaction with fewer gas moles. Unit II has the lower equilibrium conversion, so the adverse temperature effect on equilibrium conversion outweighs the pressure effect for these changes. / Higher temperature and higher reactant partial pressures can both promote the initial forward reaction. The combined two-second conversion cannot separate their effects and is not an individual instantaneous rate; the greater contribution cannot be identified.; c(ii): Reaction causes a gas-mole decrease of $0.800-0.608-0.120=0.0720$ mol, so SO₂ consumed (and SO₃ formed) is 0.144 mol; initial SO₂ is 0.180 mol. / SO₂ conversion = $0.144/0.180\\times100\\%=80.0\\%$; SO₃ absorbed = $0.120/0.144\\times100\\%=83.3\\%$.; c(iii): Route S has atom economy 100%; P has $8(98)/(4(120)+15(32)+8(18))\\times100\\%=71.0\\%$. / S recovers $0.120/0.180=0.666667$ kg per kg; P recovers $0.960\\times784/1104=0.681739$ kg. With mass fraction $f$ for P, $0.666667(1-f)+0.681739f\\geq0.675$, hence $f\\geq0.552885$. / $4.00(1-f)+6.00f\\leq5.20$, giving $f\\leq0.600$. The feasible range is approximately $0.553\\leq f\\leq0.600$; S alone fails the output requirement and P alone exceeds the energy cap.",
+        "collisionCheck": "Compared against kb/03 IND Set 1 steam reforming, Set 2 catalyst ageing / ammonia purge / methanol, Set 3 mixed-rate recipes / dual purge / chlor-alkali; kb/05 2021 formic acid and methane/steam. Near-family Arrhenius and paired rate-record inference necessarily retained; here the unit ambiguity, detector-species common gain, post-reaction residual inventory, SO3 recovery, and two-route mass/energy blend replace those chains. No shared reaction with MAT or ANA.",
+        "difficultyPointsUnrounded": 112.5,
+        "designPoints": 110.0,
+        "referenceCoverage": "Citations and reference chain descriptions are grounded in the supplied blueprint and avoidance summaries only; the complete 2021 P2 originals were not in the project."
+      }
+    }
+  ]
+}

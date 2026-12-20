@@ -1,0 +1,114 @@
+[
+  {
+    "questionNumber": 1,
+    "section": "B",
+    "category": "原子世界/Atomic World",
+    "questionText": "在玻爾氫原子模型中，一個原子由能級 $n=4$ 躍遷至某個較低的能級，所放出的光子能量等於躍遷前電子動能的三倍。\n(1) 躍遷後電子的動能為原來的三倍。\n(2) 躍遷後電子的軌道半徑為原來的四分之一。\n(3) 躍遷後電子的角動量為原來的一半。\n哪些陳述正確？\nIn the Bohr model of hydrogen, an atom makes a transition from level $n=4$ to a lower level, emitting a photon with three times the electron’s initial kinetic energy.\n(1) The final kinetic energy is three times its initial value.\n(2) The final orbital radius is one quarter of its initial value.\n(3) The final angular momentum is half its initial value.\nWhich statements are correct?",
+    "imageUrl": "q1.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (1) 及 (2)\n(1) and (2) only",
+      "C": "只有 (3)\n(3) only",
+      "D": "只有 (2) 及 (3)\n(2) and (3) only"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 2,
+    "section": "B",
+    "category": "原子世界/Atomic World",
+    "questionText": "一個顯微鏡的物鏡由可調圓孔限制。標本上兩點相距 $3.8\\ \\mu\\text{m}$，物鏡離標本 $72\\ \\text{mm}$。圖中列出四種光源與圓孔組合。要分辨兩點，且物鏡每秒收集的光能至少為 $2.5\\ \\mu\\text{J}$，應選哪一組？假設物鏡處光強均勻，忽略其他光學損失，採用瑞利判據。\nA microscope objective is limited by an adjustable circular aperture. Two specimen points are $3.8\\ \\mu\\text{m}$ apart and the objective is $72\\ \\text{mm}$ from the specimen. Four light-source and aperture combinations are listed. Which resolves the points while collecting at least $2.5\\ \\mu\\text{J}$ of light energy per second? Assume uniform intensity at the aperture, negligible other optical losses and the Rayleigh criterion.",
+    "imageUrl": "q2.png",
+    "options": {
+      "A": "J 組\nSetting J",
+      "B": "K 組\nSetting K",
+      "C": "L 組\nSetting L",
+      "D": "M 組\nSetting M"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 3,
+    "section": "B",
+    "category": "原子世界/Atomic World",
+    "questionText": "一個電子源所發出的電子均具有相同但未知的初動能。在三次獨立試驗中，電子分別經 $90\\ \\text{V}$、$250\\ \\text{V}$ 及 $V$ 的加速電勢差加速。首兩次所得德布羅意波長之比為 $3:2$。若第三次的波長為第一次的 $3/5$，求 $V$。採用非相對論近似。\nElectrons emitted by a source have the same unknown initial kinetic energy. In three independent trials they are accelerated through potential differences of $90\\ \\text{V}$, $250\\ \\text{V}$ and $V$ respectively. The de Broglie wavelengths in the first two trials are in the ratio $3:2$. If the third wavelength is $3/5$ of the first, find $V$. Use the non-relativistic approximation.",
+    "imageUrl": "q3.png",
+    "options": {
+      "A": "$250\\ \\text{V}$",
+      "B": "$290\\ \\text{V}$",
+      "C": "$318\\ \\text{V}$",
+      "D": "$410\\ \\text{V}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 4,
+    "section": "B",
+    "category": "原子世界/Atomic World",
+    "questionText": "一個掃描隧道顯微鏡在一個均勻平坦的導電標本上測試。在所考慮的間距範圍內，若探針與標本的間距減少 $0.040\\ \\text{nm}$，隧道電流加倍；間距增加相同數值則電流減半。探針在間距 $d$ 時的電流為 $I_0$。在一次測試中，探針與標本的間距每隔相同時間在 $d-0.040\\ \\text{nm}$ 及 $d+0.040\\ \\text{nm}$ 兩值間切換；忽略切換時間。\n(1) 平均隧道電流為 $1.50I_0$。\n(2) 若維持切換幅度並要使平均電流回復至 $I_0$，平均間距須增大。\n(3) 電流的最大值與最小值之差為 $I_0$。\n哪些陳述正確？\nA scanning tunnelling microscope is tested over a uniform flat conducting specimen. Throughout the gap range considered, reducing the tip–specimen gap by $0.040\\ \\text{nm}$ doubles the tunnelling current; increasing the gap by the same amount halves it. The current at gap $d$ is $I_0$. In a test the gap alternates between $d-0.040\\ \\text{nm}$ and $d+0.040\\ \\text{nm}$ for equal durations; neglect transition times.\n(1) The mean tunnelling current is $1.50I_0$.\n(2) To restore the mean current to $I_0$ while retaining the modulation amplitude, the mean gap must increase.\n(3) The difference between the maximum and minimum currents is $I_0$.\nWhich statements are correct?",
+    "imageUrl": "q4.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (1) 及 (3)\n(1) and (3) only",
+      "C": "只有 (2) 及 (3)\n(2) and (3) only",
+      "D": "只有 (2)\n(2) only"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 5,
+    "section": "B",
+    "category": "原子世界/Atomic World",
+    "questionText": "一片面積為 $0.36\\ \\text{m}^2$ 的薄膜含有均勻分佈的相同圓柱形直孔，每平方米有 $2.0\\times10^{14}$ 個孔。直孔佔薄膜體積的 8.0%，並貫穿整片薄膜。\n(1) 每個孔的直徑約為 $11\\ \\text{nm}$。\n(2) 若薄膜厚度加倍而其他資料不變，孔的直徑也加倍。\n(3) 孔的總數約為 $7.2\\times10^{13}$。\n哪些陳述正確？\nA film of area $0.36\\ \\text{m}^2$ contains identical straight cylindrical pores uniformly distributed at $2.0\\times10^{14}$ pores per square metre. The pores occupy 8.0% of its volume and extend through the film.\n(1) Each pore has a diameter of approximately $11\\ \\text{nm}$.\n(2) Doubling the film thickness with the other data unchanged doubles the pore diameter.\n(3) The total number of pores is approximately $7.2\\times10^{13}$.\nWhich statements are correct?",
+    "imageUrl": "q5.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (1) 及 (2)\n(1) and (2) only",
+      "C": "只有 (3)\n(3) only",
+      "D": "只有 (2) 及 (3)\n(2) and (3) only"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 6,
+    "section": "B",
+    "category": "原子世界/Atomic World",
+    "questionText": "兩粒帶正電的測試粒子分別經過一個固定點電荷，互不影響。它們從極遠處射入，再離開至極遠處。只有靜電力作功。量得粒子 J 在最接近固定電荷時的速率小於其初速率。\n(1) 固定電荷帶正電。\n(2) 粒子 J 在最接近處的電勢能低於初始值。\n(3) 另一粒子 K 即使以不同初速率射入，其末速率仍等於本身的初速率。\n哪些陳述正確？\nTwo positively charged test particles independently pass a fixed point charge. They arrive from very far away and subsequently leave to very far away. The electrostatic force is the only force doing work. Particle J is measured to have a lower speed at closest approach than its initial speed.\n(1) The fixed charge is positive.\n(2) J has lower electric potential energy at closest approach than initially.\n(3) Even if K has a different initial speed, its final speed equals its own initial speed.\nWhich statements are correct?",
+    "imageUrl": "q6.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (1) 及 (3)\n(1) and (3) only",
+      "C": "只有 (2)\n(2) only",
+      "D": "只有 (2) 及 (3)\n(2) and (3) only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 7,
+    "section": "B",
+    "category": "原子世界/Atomic World",
+    "questionText": "圖示某種假想原子的四個能級。一次吸收光譜試驗中，原子只佔據兩個能級，且這兩個能級均有足夠原子。連續光的光子能量範圍為 $0.8$ 至 $4.8\\ \\text{eV}$，儀器能記錄範圍內的全部束縛能級間吸收線。觀察到的吸收線能量為 $1.4,2.1,3.5\\ \\text{eV}$。原子佔據哪兩個能級？假設圖示能級間的躍遷均可發生，且不考慮電離。\nThe figure shows four levels of a hypothetical atom. In an absorption-spectrum trial, atoms occupy two levels, both with appreciable populations. The continuous illumination has photon energies from $0.8$ to $4.8\\ \\text{eV}$, and the instrument records every bound–bound absorption line in that range. The observed line energies are $1.4,2.1,3.5\\ \\text{eV}$. Which two levels are occupied? Assume transitions between the shown levels are permitted and disregard ionisation.",
+    "imageUrl": "q7.png",
+    "options": {
+      "A": "J 及 K\nJ and K",
+      "B": "J 及 L\nJ and L",
+      "C": "K 及 L\nK and L",
+      "D": "K 及 M\nK and M"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 8,
+    "section": "B",
+    "category": "原子世界/Atomic World",
+    "questionText": "圖示一種假想原子的能級。原子初時處於 L，吸收一個光子躍遷到 M，然後經一次或多次躍遷回到 J。某次事件中，探測器記錄到兩個能量均在 $1.5$ 至 $3.2\\ \\text{eV}$ 的放出光子，並且沒有其他放出光子。入射光子能量和兩個放出光子的能量差（量值）分別為何？假設各躍遷均可發生。\nThe figure shows the levels of a hypothetical atom. An atom initially at L absorbs one photon to reach M, then returns to J through one or more transitions. In one event the detector records two emitted photons, both within $1.5$ to $3.2\\ \\text{eV}$, and no other photon is emitted. What are the incident photon energy and the magnitude of the difference between the two emitted photon energies? Assume all transitions are permitted.",
+    "imageUrl": "q8.png",
+    "options": {
+      "A": "$1.8\\ \\text{eV}$；$0.4\\ \\text{eV}$\n$1.8\\ \\text{eV}$; $0.4\\ \\text{eV}$",
+      "B": "$2.8\\ \\text{eV}$；$1.6\\ \\text{eV}$\n$2.8\\ \\text{eV}$; $1.6\\ \\text{eV}$",
+      "C": "$1.8\\ \\text{eV}$；$1.6\\ \\text{eV}$\n$1.8\\ \\text{eV}$; $1.6\\ \\text{eV}$",
+      "D": "$3.4\\ \\text{eV}$；$0.6\\ \\text{eV}$\n$3.4\\ \\text{eV}$; $0.6\\ \\text{eV}$"
+    },
+    "correctAnswer": "A"
+  }
+]

@@ -1,0 +1,1180 @@
+{
+  "setId": "ENG2-006",
+  "samples": [
+    {
+      "id": "1-H",
+      "q": "1",
+      "band": "high",
+      "scores": {
+        "content": 6,
+        "language": 6,
+        "organisation": 7
+      },
+      "text": "Dear Science Teacher,\n\nI recommend hiring package A for our class. Although it provides fewer microscopes than package B, the longer hire period will give us sufficient viewing time without exhausting our budget.\n\nAt HK$360, A costs HK$180 less than B. Both packages are within the HK$550 limit, but A leaves HK$190 available for other lesson materials. B would allow smaller groups of three, whereas A requires groups of five. However, the additional fifteen minutes available with A makes the larger groups manageable.\n\nTo ensure that everyone has an individual turn, I suggest dividing our thirty pupils into six groups before the equipment arrives. Each microscope would have five users, with five minutes allocated to each pupil. This accounts for twenty-five of the thirty-five minutes, leaving ten minutes for instructions and changeovers. We can use a timer to prevent one enthusiastic pupil from monopolising the equipment.\n\nWhile waiting, pupils could sketch the specimen from a printed worksheet or record questions about what they expect to observe. Once they have had their turn, they can annotate their drawings. This arrangement would keep the lesson purposeful without requiring everyone to gather around the same lens.\n\nWould you be happy for me to prepare the group lists and rotation schedule in advance? I believe package A offers better value without compromising the individual experience you want for us.\n\nBest wishes,\nChris Wong",
+      "commentary": {
+        "content": "The comparison uses cost, capacity and time to support a feasible recommendation. The rotation explicitly meets the concern.",
+        "language": "Accurate comparative structures and relevant scientific vocabulary convey the proposal clearly.",
+        "organisation": "The numerical comparison leads directly to the rotation and a concise offer of help."
+      },
+      "errors": []
+    },
+    {
+      "id": "1-M",
+      "q": "1",
+      "band": "mid",
+      "scores": {
+        "content": 4,
+        "language": 4,
+        "organisation": 3
+      },
+      "text": "Dear Science Teacher,\n\nI think package A is more economical for our class. There are six microscope and it costs HK$360. Package B is HK$540, so A is more cheaper. Our budget is HK$550 and we can save money if we choose A. B has more equipment but its hire period is only twenty minutes. A has thirty-five minutes which is better for our lesson.\n\nFor the arrangement, we can put thirty students into six groups. Every group have five students. They can look through the microscope by turns. Each student should spend five minutes for looking at it. The teacher can use a timer to manage the rotation. We have ten minutes left for instructions and adjustments. This arrangement is convenience for us and reduces unnecessary delays. It is also a useful opportunity for observation.\n\nThe students who are waiting can complete a worksheet. They can record some informations about the specimen on a worksheet. I think they will enjoy the lesson very much. We should also listen to the teacher and don't make too much noise because it is important to avoid disruption.\n\nI hope you will agree my choice. Package A is good because it is cheaper and has more time. Thank you for reading my email.\n\nBest wishes,\nChris Wong",
+      "commentary": {
+        "content": "The figures and rotation are mostly correct, but the comparison is repeated rather than developed.",
+        "language": "Common comparative and agreement errors occur; the message remains understandable throughout.",
+        "organisation": "The closing repeats the opening, and the waiting activity is loosely related to the plan."
+      },
+      "errors": [
+        {
+          "quote": "six microscope",
+          "type": "plural",
+          "fix": "six microscopes"
+        },
+        {
+          "quote": "more cheaper",
+          "type": "word form",
+          "fix": "cheaper"
+        },
+        {
+          "quote": "Every group have",
+          "type": "agreement",
+          "fix": "Every group has"
+        },
+        {
+          "quote": "by turns",
+          "type": "collocation",
+          "fix": "in turns"
+        },
+        {
+          "quote": "for looking at it",
+          "type": "preposition",
+          "fix": "looking through it"
+        },
+        {
+          "quote": "is convenience",
+          "type": "word form",
+          "fix": "is convenient"
+        },
+        {
+          "quote": "some informations",
+          "type": "plural",
+          "fix": "some information"
+        },
+        {
+          "quote": "and don't make",
+          "type": "sentence structure",
+          "fix": "and not make"
+        },
+        {
+          "quote": "agree my choice",
+          "type": "preposition",
+          "fix": "agree with my choice"
+        }
+      ]
+    },
+    {
+      "id": "1-L",
+      "q": "1",
+      "band": "low",
+      "scores": {
+        "content": 2,
+        "language": 3,
+        "organisation": 2
+      },
+      "text": "Dear Teacher,\n\nI want choose A. It is more cheap and we have six microscope. We have many student in class and we can use it. B is expensive. I like science experiments because it is very interest. Last week we have a science lesson and I was happy.\n\nThe teacher want all student look for five minutes. We can make some group. I think everybody can look it because we have thirty-five minutes. Some people can wait and some can see. We don't need to waste many time. If we are good students we will listen teacher.\n\nI think we should have more science lesson. My friend like science too and he want to be a teacher. We can learn many thing in the laboratory. I hope you can buy this one. It is good for our class and we can get good marks. Please think about my idea.\n\nThank you,\nChris Wong",
+      "commentary": {
+        "content": "A preference is stated, but no cost comparison or workable allocation demonstrates the five-minute requirement.",
+        "language": "Basic errors are frequent, although short statements generally convey the intended meaning.",
+        "organisation": "The unrelated personal remarks interrupt the email and the practical plan remains unclear."
+      },
+      "errors": [
+        {
+          "quote": "want choose",
+          "type": "sentence structure",
+          "fix": "want to choose"
+        },
+        {
+          "quote": "more cheap",
+          "type": "word form",
+          "fix": "cheaper"
+        },
+        {
+          "quote": "six microscope",
+          "type": "plural",
+          "fix": "six microscopes"
+        },
+        {
+          "quote": "many student",
+          "type": "plural",
+          "fix": "many students"
+        },
+        {
+          "quote": "use it",
+          "type": "cohesion",
+          "fix": "use them"
+        },
+        {
+          "quote": "very interest",
+          "type": "word form",
+          "fix": "very interesting"
+        },
+        {
+          "quote": "Last week we have",
+          "type": "tense",
+          "fix": "Last week we had"
+        },
+        {
+          "quote": "teacher want",
+          "type": "agreement",
+          "fix": "teacher wants"
+        },
+        {
+          "quote": "all student look for five minutes",
+          "type": "sentence structure",
+          "fix": "all students to look through a microscope for five minutes"
+        },
+        {
+          "quote": "some group",
+          "type": "plural",
+          "fix": "some groups"
+        },
+        {
+          "quote": "look it",
+          "type": "preposition",
+          "fix": "look through a microscope"
+        },
+        {
+          "quote": "many time",
+          "type": "word choice",
+          "fix": "much time"
+        },
+        {
+          "quote": "listen teacher",
+          "type": "preposition",
+          "fix": "listen to the teacher"
+        },
+        {
+          "quote": "more science lesson",
+          "type": "plural",
+          "fix": "more science lessons"
+        },
+        {
+          "quote": "friend like",
+          "type": "agreement",
+          "fix": "friend likes"
+        },
+        {
+          "quote": "he want",
+          "type": "agreement",
+          "fix": "he wants"
+        },
+        {
+          "quote": "many thing",
+          "type": "plural",
+          "fix": "many things"
+        }
+      ]
+    },
+    {
+      "id": "2-H",
+      "q": "2",
+      "band": "high",
+      "scores": {
+        "content": 7,
+        "language": 6,
+        "organisation": 6
+      },
+      "text": "Cooking for every pupil: at what cost?\n\nA school-leaver who can prepare a simple dinner has gained a degree of independence. Making that skill compulsory, however, is not simply a matter of adding cooking to the curriculum. In our school, the limited kitchen space and the six hours available require a balance between practical experience and other educational priorities.\n\nThe strongest argument for the requirement is that opportunities to learn at home are unequal. A student whose parents return late from work might rarely receive guidance in preparing meals. A supervised course could introduce such students to the practical decisions involved in selecting ingredients, budgeting and organising several tasks at once. Leaving cooking entirely to families would mean that access to this experience depended on circumstances rather than need.\n\nHowever, the proposal has disadvantages. Six hours taken from existing lessons cannot simultaneously serve their original purpose. In addition, experienced home cooks might gain little from repeating basic steps, while a single recipe could leave out students with dietary restrictions. A compulsory course that offered little individual practice would hardly be worth the loss.\n\nConsider a class of thirty-six students in its final year. I would replace exactly six hours of its existing personal development lessons, accepting less time for discussions of household budgeting and other responsibilities. Divide those hours into six one-hour periods. In each period, eighteen students would use the kitchen while the other eighteen planned their meals in an ordinary classroom; the groups would exchange roles in the next period. Each group would thus receive three practical hours and three preparation hours within the same six hours, including time for cleaning and changeovers. The existing cooking teacher would supervise the kitchen and the class teacher already timetabled for personal development would supervise the other group. Neither a second kitchen nor additional recruitment would be necessary.\n\nDuring planning time, students with dietary restrictions could list alternative ingredients for the cooking teacher to approve at the changeover, before any food is prepared. Experienced home cooks could prepare a familiar dish independently, then attempt a variation within an allocated budget. Beginners would receive more direct guidance during their own kitchen turns. By organising tasks in advance, the teacher could devote limited practical time to cooking rather than lengthy explanations.\n\nThis arrangement depends on the availability of the two existing teachers; larger cohorts would require shorter turns, which might reduce its value. I therefore support the requirement in principle, but only where the timetable and staffing make meaningful practice possible. Demonstrating the ability to prepare an appropriate meal is a worthwhile aim; merely attending a compulsory lesson is not.",
+      "commentary": {
+        "content": "The class-size example connects the six hours, displaced lessons, kitchen occupancy and existing teachers, while evaluating access, prior experience and dietary needs. The final qualified position is justified.",
+        "language": "Accurate and varied structures express the trade-offs clearly; vocabulary such as compulsory, supervise and allocated is appropriate without overstatement.",
+        "organisation": "The progression from principle to costs to a worked scheme and its limitations is coherent, although the treatment is relatively compact."
+      },
+      "errors": []
+    },
+    {
+      "id": "2-M",
+      "q": "2",
+      "band": "mid",
+      "scores": {
+        "content": 4,
+        "language": 4,
+        "organisation": 4
+      },
+      "text": "Learning cooking at secondary school\n\nCooking is a useful skill which students can use when they leave school. Some people believe everyone should learn this skill. There are advantages and disadvantages about this idea and schools should consider both of them.\n\nFirstly, cooking can make students more independence. When their parents is working, they can make a meal instead of waiting for them. They can learn how to choose ingredients and prepare their own food. This is a good experience for their future life. Some students do not have a chance to learn cooking in home, so school lessons can give them this chance. It is fair for all the students to have this opportunity.\n\nHowever, it also bring some problems. Students have many subjects to study and they need time for revision. The school should replace six hours of personal development lessons every year, not other subjects. These lessons are useful too, but cooking is also a kind of personal development. The school has limited equipments and cannot recruit extra staff. This is another restriction for the school.\n\nFor a class of thirty-six pupils, the school can divided them into two groups of eighteen. In the first three hours one group cooks in the kitchen and the other group make plans for meals in a classroom. In the next three hours they change the place. The existing cooking teacher stays in the kitchen and the usual class teacher looks after the pupils in the classroom. In this arrangement each group have three hours of cooking. It can solve the problem of space and no more teachers are needed. Students can share the work in the kitchen and it will be more convenience.\n\nSome students already knows how to cook at home. They can do a more difficult dish. Some pupils have dietary restrictions and they can choose other ingredient. The teacher should be flexible to them. Everyone should have a chance to learn something in these lessons.\n\nIn my opinion, the benefits is greater than the disadvantages. Although there are difficulties, the arrangement can help students to learn cooking and it is a useful arrangement for the school. I agree with this idea as cooking is an important ability for our life.",
+      "commentary": {
+        "content": "Both sides are covered and two groups of eighteen have a workable three-hour turn each, with existing teachers. However, the educational loss and provision for both pupil groups are only briefly developed.",
+        "language": "Basic meaning is clear, but recurrent agreement, word-form and collocation errors and repetitive patterns limit accuracy and range.",
+        "organisation": "Paragraphs are generally focused and the rotation can be followed, but transitions are formulaic and the conclusion repeats the introduction."
+      },
+      "errors": [
+        {
+          "quote": "disadvantages about this idea",
+          "type": "preposition",
+          "fix": "disadvantages of this idea"
+        },
+        {
+          "quote": "make students more independence",
+          "type": "word form",
+          "fix": "make students more independent"
+        },
+        {
+          "quote": "parents is working",
+          "type": "agreement",
+          "fix": "parents are working"
+        },
+        {
+          "quote": "in home",
+          "type": "preposition",
+          "fix": "at home"
+        },
+        {
+          "quote": "it also bring",
+          "type": "agreement",
+          "fix": "it also brings"
+        },
+        {
+          "quote": "limited equipments",
+          "type": "plural",
+          "fix": "limited equipment"
+        },
+        {
+          "quote": "can divided",
+          "type": "word form",
+          "fix": "can divide"
+        },
+        {
+          "quote": "other group make plans",
+          "type": "agreement",
+          "fix": "other group makes plans"
+        },
+        {
+          "quote": "they change the place",
+          "type": "collocation",
+          "fix": "they exchange places"
+        },
+        {
+          "quote": "each group have",
+          "type": "agreement",
+          "fix": "each group has"
+        },
+        {
+          "quote": "more convenience",
+          "type": "word form",
+          "fix": "more convenient"
+        },
+        {
+          "quote": "students already knows",
+          "type": "agreement",
+          "fix": "students already know"
+        },
+        {
+          "quote": "do a more difficult dish",
+          "type": "collocation",
+          "fix": "prepare a more difficult dish"
+        },
+        {
+          "quote": "other ingredient",
+          "type": "plural",
+          "fix": "other ingredients"
+        },
+        {
+          "quote": "flexible to them",
+          "type": "preposition",
+          "fix": "flexible in accommodating them"
+        },
+        {
+          "quote": "benefits is greater",
+          "type": "agreement",
+          "fix": "benefits are greater"
+        },
+        {
+          "quote": "an important ability for our life",
+          "type": "collocation",
+          "fix": "an important life skill"
+        }
+      ]
+    },
+    {
+      "id": "2-L",
+      "q": "2",
+      "band": "low",
+      "scores": {
+        "content": 2,
+        "language": 3,
+        "organisation": 3
+      },
+      "text": "I think every student should learn cook before they leave school. Cooking is very useful for our life. My mother always make food for me and I like eat at home. If I grow up I must know how to make a food for myself. I can make rice and egg. Some of my friend can do this too. They are very good in cooking.\n\nThe school have six hours for this. It is not a long time but I think it is enough. We have many homeworks and we are very busy. Some people don't like cooking because they think study is more importance. I also have many test. I want to have less homework and I can go out with my friends. Sometimes we eat lunch in outside. The food is nice but I like my mother's food more.\n\nThere is only one kitchen and eighteen student can go there. We can make many group and go there one by one. It will be very convenience. The teacher can teaching us. I think the school should have more time to do it if it is not enough. We can learn many things in there. Some student already cook at home. They can teach me how to cooking. It will be fun. We can eat together and talk many things. I like it very much.\n\nI agree this idea because it is good to learn many skill. Cooking make us happy and we can do it in the future. I hope our school will have a good cooking lesson.",
+      "commentary": {
+        "content": "The response mentions the kitchen and groups but never demonstrates a feasible rotation, names displaced lessons or addresses dietary restrictions. Much of the argument is personal repetition.",
+        "language": "Several simple sentences are intelligible, but frequent agreement, plural, word-form and construction errors reduce precision and range.",
+        "organisation": "There is a loose sequence of advantages, objections and a conclusion, but the digression about lunch and vague arrangement weaken coherence."
+      },
+      "errors": [
+        {
+          "quote": "learn cook",
+          "type": "sentence structure",
+          "fix": "learn to cook"
+        },
+        {
+          "quote": "mother always make",
+          "type": "agreement",
+          "fix": "mother always makes"
+        },
+        {
+          "quote": "like eat",
+          "type": "sentence structure",
+          "fix": "like eating"
+        },
+        {
+          "quote": "make a food",
+          "type": "article",
+          "fix": "make some food"
+        },
+        {
+          "quote": "my friend can",
+          "type": "plural",
+          "fix": "my friends can"
+        },
+        {
+          "quote": "good in cooking",
+          "type": "preposition",
+          "fix": "good at cooking"
+        },
+        {
+          "quote": "school have six hours",
+          "type": "agreement",
+          "fix": "school has six hours"
+        },
+        {
+          "quote": "many homeworks",
+          "type": "plural",
+          "fix": "a lot of homework"
+        },
+        {
+          "quote": "think study is more importance",
+          "type": "word form",
+          "fix": "think studying is more important"
+        },
+        {
+          "quote": "many test",
+          "type": "plural",
+          "fix": "many tests"
+        },
+        {
+          "quote": "in outside",
+          "type": "preposition",
+          "fix": "outside"
+        },
+        {
+          "quote": "eighteen student",
+          "type": "plural",
+          "fix": "eighteen students"
+        },
+        {
+          "quote": "many group",
+          "type": "plural",
+          "fix": "several groups"
+        },
+        {
+          "quote": "go there one by one",
+          "type": "task",
+          "fix": "Specify group sizes and rotation durations that fit the six hours and the kitchen limit."
+        },
+        {
+          "quote": "very convenience",
+          "type": "word form",
+          "fix": "very convenient"
+        },
+        {
+          "quote": "can teaching",
+          "type": "word form",
+          "fix": "can teach"
+        },
+        {
+          "quote": "have more time to do it if it is not enough",
+          "type": "task",
+          "fix": "Keep the arrangement within exactly six hours and specify which existing lessons are replaced."
+        },
+        {
+          "quote": "Some student already cook",
+          "type": "plural",
+          "fix": "Some students already cook"
+        },
+        {
+          "quote": "how to cooking",
+          "type": "word form",
+          "fix": "how to cook"
+        },
+        {
+          "quote": "talk many things",
+          "type": "preposition",
+          "fix": "talk about many things"
+        },
+        {
+          "quote": "I agree this idea",
+          "type": "preposition",
+          "fix": "I agree with this idea"
+        },
+        {
+          "quote": "many skill",
+          "type": "plural",
+          "fix": "many skills"
+        },
+        {
+          "quote": "Cooking make us",
+          "type": "agreement",
+          "fix": "Cooking makes us"
+        }
+      ]
+    },
+    {
+      "id": "3-H",
+      "q": "3",
+      "band": "high",
+      "scores": {
+        "content": 6,
+        "language": 6,
+        "organisation": 6
+      },
+      "text": "Good morning, teachers and fellow students.\n\nPicture our lunch area on a Friday: a table full of classmates, yet everyone is looking down at a separate screen. We have spent the morning concentrating on our lessons. Should our only long break be another occasion when we barely notice one another?\n\nThe student union is introducing a one-month experiment: phone-free Friday lunch breaks. This is an invitation to change one habit, not an attempt to remove technology from our lives.\n\nHere is how the trial will work. During Friday lunch, keep your phone on silent and put it in your bag. There will be no collection of devices or inspection of messages. If you need to make or answer an urgent call, tell the teacher on duty and use your phone in the designated corner near the entrance to the hall. At the end of lunch, the usual school arrangements will resume.\n\nWhy have we chosen this particular break? The student union wants to make lunchtime more welcoming, especially for classmates who find it difficult to join conversations. It is intimidating to approach a group when every member seems occupied. Putting our screens aside may make that first greeting easier. Volunteers will also bring simple conversation cards and organise optional table games. Nobody will be required to perform or join a particular activity.\n\nAnother aim is to give ourselves a genuine pause between lessons. Perhaps we will discover that we return to the classroom feeling refreshed after a walk or a chat. We do not know whether the change will suit everyone; that is precisely why we are running a trial rather than announcing a permanent rule.\n\nYour feedback will determine what happens next. After each Friday session, you can place an anonymous comment in the feedback box outside the hall. Tell us what worked, what was inconvenient and what you would change. After the final Friday, class representatives will distribute a short ballot asking whether the scheme should continue. Return it by the following Monday. We will report the results at assembly. Only if at least seventy per cent of respondents support the scheme can it become permanent; otherwise the trial ends.\n\nSome of you may be worried about missing an important message. Please remember that the urgent-call arrangement is there for a reason. If another difficulty arises, speak to a teacher or a union representative instead of struggling in silence.\n\nFor just one lunch break each week, let us give this experiment a fair chance. You need not promise to enjoy it. All we ask is that you participate sincerely and tell us what you discover. Thank you.",
+      "commentary": {
+        "content": "Explains the trial, exception, reasons and feedback in practical terms, including the exact threshold and deadline.",
+        "language": "Natural spoken phrasing and accurate directions convey the policy without sounding punitive.",
+        "organisation": "The speech moves from shared experience to rules, reasons, decision process and a persuasive close."
+      },
+      "errors": []
+    },
+    {
+      "id": "3-M",
+      "q": "3",
+      "band": "mid",
+      "scores": {
+        "content": 5,
+        "language": 4,
+        "organisation": 4
+      },
+      "text": "Good morning teachers and students,\n\nI am speaking to you as the chairperson of the student union. We have a new experiment for our school. We will have phone-free lunch breaks on Fridays for one month. I hope all of you can support to our experiment and enjoy it.\n\nFirst, I want to tell you how the experiment works. On Friday when you are having lunch, please put your phone in your bag and keep it silent to avoid distractions. You should not playing games or looking at your messages. You can use it again when lunch is over. There is no need to give your phone to us. If you have a urgent call, you can tell the teacher and use your phone in the corner near the hall entrance. You should remember this rules.\n\nSecondly, why do we have this experiment? We think students spends too much time on their phones. At lunch many of us are looking at the phone and we have less chance for communication with our friends. If we put away our phone, we can talk more and become more close to each other. It is good for social interaction in our school. There will be some games and conversation cards for students who want to join. We can make more friends and have a happier lunch.\n\nAlso, students can have a better rest. We are busy with our lesson in the morning and we should relax at lunch. Phones take up our time. If we have fewer distractions, we will be more relaxing and we can study better afterwards. I think it is good for our concentration and interaction.\n\nWe also want to listen your feedback. There is a feedback box outside the hall and you can put your anonymous comments in it after Friday lunch. After the final Friday the class representatives will collect more opinion and feedback through a ballot. Please return it by Monday. If seventy per cent of the people who reply support it, the plan can continue permanently. We will tell you the result.\n\nI know some students may not interested in this experiment, but please try it. I hope the plan can be success and everyone will have a good time. Please cooperate with us and thank you for your listening.",
+      "commentary": {
+        "content": "Covers the practical arrangements and decision process, but reasons are repetitive and the minimum threshold is not expressed precisely.",
+        "language": "A number of agreement, word form and collocation errors occur, but the spoken message is understandable.",
+        "organisation": "Clear main sections and a closing appeal, though transitions are predictable and mechanical."
+      },
+      "errors": [
+        {
+          "quote": "support to our experiment",
+          "type": "preposition",
+          "fix": "support our experiment"
+        },
+        {
+          "quote": "should not playing",
+          "type": "word form",
+          "fix": "should not play"
+        },
+        {
+          "quote": "or looking",
+          "type": "word form",
+          "fix": "or look"
+        },
+        {
+          "quote": "a urgent call",
+          "type": "article",
+          "fix": "an urgent call"
+        },
+        {
+          "quote": "this rules",
+          "type": "agreement",
+          "fix": "these rules"
+        },
+        {
+          "quote": "students spends",
+          "type": "agreement",
+          "fix": "students spend"
+        },
+        {
+          "quote": "more close",
+          "type": "word choice",
+          "fix": "closer"
+        },
+        {
+          "quote": "our lesson",
+          "type": "plural",
+          "fix": "our lessons"
+        },
+        {
+          "quote": "more relaxing",
+          "type": "word form",
+          "fix": "more relaxed"
+        },
+        {
+          "quote": "listen your feedback",
+          "type": "preposition",
+          "fix": "listen to your feedback"
+        },
+        {
+          "quote": "more opinion and feedback",
+          "type": "plural",
+          "fix": "more opinions and feedback"
+        },
+        {
+          "quote": "may not interested",
+          "type": "sentence structure",
+          "fix": "may not be interested"
+        },
+        {
+          "quote": "can be success",
+          "type": "word form",
+          "fix": "can be successful"
+        },
+        {
+          "quote": "thank you for your listening",
+          "type": "collocation",
+          "fix": "thank you for listening"
+        }
+      ]
+    },
+    {
+      "id": "3-L",
+      "q": "3",
+      "band": "low",
+      "scores": {
+        "content": 3,
+        "language": 2,
+        "organisation": 2
+      },
+      "text": "Good morning everybody. Today I want talking about mobile phone. I am the chairperson and we has a plan for Friday lunch. We will do it for one month. You cannot using phone at lunch. Please put it in your bag. Some students always play phone in school. It is not good. You must listen me. If you have urgent call you can tell teacher. After lunch you can use it.\n\nPhone is very bad for us. My friend have a phone and he play games every day. He also play games at home and his mother is not happy. I like games too and sometimes I play it at night. My mother tell me to sleep but I want to play. We need study hard. We have many exam and our parents want we get good marks. Phone can make us not study. So you should not play too much.\n\nAt lunch we can talk with friend. It is more better. You can make many friend and you can eat your food. We have games for you. It will be fun. I think every people will happy. I hope you will like it. Friday is a good day because we can go home and have a holiday next day.\n\nYou can give us some idea. We want to know you like it or no. Please tell us in the box before Monday. We need many people to say yes. I think our plan is very success. I hope everyone can join us and we will be happy. That is all. Thank you for listen me.",
+      "commentary": {
+        "content": "The trial and exception are partly described, but the deadline is ambiguous and the numerical criterion is missing.",
+        "language": "Frequent basic errors in verbs, plurals and word forms reduce clarity and precision.",
+        "organisation": "A greeting and conclusion frame the speech, but the home-phone digression and vague feedback weaken its sequence."
+      },
+      "errors": [
+        {
+          "quote": "want talking",
+          "type": "word form",
+          "fix": "want to talk"
+        },
+        {
+          "quote": "mobile phone.",
+          "type": "plural",
+          "fix": "mobile phones."
+        },
+        {
+          "quote": "we has",
+          "type": "agreement",
+          "fix": "we have"
+        },
+        {
+          "quote": "cannot using",
+          "type": "word form",
+          "fix": "cannot use"
+        },
+        {
+          "quote": "play phone",
+          "type": "collocation",
+          "fix": "play games on their phones"
+        },
+        {
+          "quote": "listen me",
+          "type": "preposition",
+          "fix": "listen to me"
+        },
+        {
+          "quote": "have urgent call",
+          "type": "article",
+          "fix": "have an urgent call"
+        },
+        {
+          "quote": "tell teacher",
+          "type": "article",
+          "fix": "tell a teacher"
+        },
+        {
+          "quote": "My friend have",
+          "type": "agreement",
+          "fix": "My friend has"
+        },
+        {
+          "quote": "he play games",
+          "type": "agreement",
+          "fix": "he plays games"
+        },
+        {
+          "quote": "He also play",
+          "type": "agreement",
+          "fix": "He also plays"
+        },
+        {
+          "quote": "I play it at night",
+          "type": "cohesion",
+          "fix": "I play them at night"
+        },
+        {
+          "quote": "mother tell",
+          "type": "agreement",
+          "fix": "mother tells"
+        },
+        {
+          "quote": "need study",
+          "type": "sentence structure",
+          "fix": "need to study"
+        },
+        {
+          "quote": "many exam",
+          "type": "plural",
+          "fix": "many exams"
+        },
+        {
+          "quote": "want we get",
+          "type": "sentence structure",
+          "fix": "want us to get"
+        },
+        {
+          "quote": "make us not study",
+          "type": "collocation",
+          "fix": "stop us from studying"
+        },
+        {
+          "quote": "with friend",
+          "type": "plural",
+          "fix": "with friends"
+        },
+        {
+          "quote": "more better",
+          "type": "word form",
+          "fix": "better"
+        },
+        {
+          "quote": "many friend",
+          "type": "plural",
+          "fix": "many friends"
+        },
+        {
+          "quote": "every people will happy",
+          "type": "sentence structure",
+          "fix": "everyone will be happy"
+        },
+        {
+          "quote": "some idea",
+          "type": "plural",
+          "fix": "some ideas"
+        },
+        {
+          "quote": "like it or no",
+          "type": "word choice",
+          "fix": "like it or not"
+        },
+        {
+          "quote": "very success",
+          "type": "word form",
+          "fix": "very successful"
+        },
+        {
+          "quote": "Thank you for listen me",
+          "type": "collocation",
+          "fix": "Thank you for listening to me"
+        }
+      ]
+    },
+    {
+      "id": "4-H",
+      "q": "4",
+      "band": "high",
+      "scores": {
+        "content": 6,
+        "language": 7,
+        "organisation": 6
+      },
+      "text": "Dear Principal,\n\nI am writing to propose a paper-planner trial for sixty pupils in our school. While I appreciate your concern that free phone applications already offer a means of organising schoolwork, I believe a small investment in printed planners could address some difficulties that the applications do not solve.\n\nMy proposal is to produce a plain, undated booklet for each participant, with a weekly timetable on one page and space for assignments on the facing page. Rather than purchase commercial diaries, we could ask a printer for a quotation. If printing and binding cost HK$13 per booklet, sixty copies would cost HK$780, leaving HK$120 of the HK$900 allowance for replacement copies or price changes. We should proceed only if the actual quotation falls within the budget.\n\nThe layout would be designed around school needs. A pupil preparing for several tests could see deadlines side by side and break larger assignments into smaller tasks. During a lesson, pupils could enter instructions immediately without taking out their phones. Teachers could also demonstrate how to plan a week's workload using the same layout, so that the booklet becomes a practical learning tool rather than another piece of stationery.\n\nYou are right that applications have advantages. Reminders can be particularly useful for pupils who forget appointments, and changes can be made without crossing anything out. However, a free application is only valuable if the pupil uses it consistently. A pupil who opens a phone to check homework may find unrelated notifications competing for attention. Paper provides a dedicated space for school tasks and can be consulted without a device. I am not suggesting that pupils abandon useful digital tools; the booklet would offer an alternative.\n\nTo avoid spending money on unwanted planners, I suggest inviting sixty volunteers from different year groups to participate for one term. At the end, we could ask whether they found it easier to keep track of assignments, and whether they preferred the booklet or their previous method. We could also ask teachers for observations. This would give the school a basis for deciding whether it is worth spending more money, rather than relying solely on enthusiasm for a new product.\n\nI would be grateful if you would consider approving this limited trial. It would allow pupils to explore an alternative approach to organising their responsibilities while keeping the financial commitment small and retaining the benefits of free applications for those who prefer them. I would be happy to help prepare a draft layout for your consideration.\n\nYours faithfully,\nChris Wong",
+      "commentary": {
+        "content": "Offers a concrete scheme with a conditional cost plan and a thoughtful response to the free-app objection.",
+        "language": "Accurate varied structures and appropriately formal, precise expressions sustain the persuasive register.",
+        "organisation": "The proposal is introduced promptly, supported by cost and comparative benefits, and concluded with a clear request."
+      },
+      "errors": []
+    },
+    {
+      "id": "4-M",
+      "q": "4",
+      "band": "mid",
+      "scores": {
+        "content": 4,
+        "language": 3,
+        "organisation": 5
+      },
+      "text": "Dear Principal,\n\nI am writing to suggest about a paper planner scheme for our school. I know that you think free apps can do the same job, but I think paper planners have some advantages and our students can benefit from them. I hope you can consider my suggestion.\n\nFirstly, I suggest we buy sixty paper planners for sixty students. The price of each planner can be HK$13 and the total price is HK$780. It is within our budget and there is still some money left for replacement copies. The planners should have a timetable and some space for homework. Students can write their homework and examination dates on it. This will be a useful arrangement for our students.\n\nSecondly, paper planners can help students to concentrate on their study. If we use phones, there are many message and notifications and we may look at other things. With paper planners students can focus on their works. Also, it is convenient for students to take it out in the classroom. They can write things by their own and look at it when they need to know what they have to do. It is useful for organising time and they can have a better organisation of their work.\n\nI understand that apps are free of charge. They can also give reminders and students do not need to spend money on it. But I think paper planners is better because they are easy to use. Students can use them without a phone and they can write their own things in different colours. It is worth to spend money on them because they are useful.\n\nI suggest the students use the planners for one term. They can tell the school if they like them. If the scheme is success, the school can think about it again next year. I think the scheme is not very expensive and students will enjoy it. It can improve their ability of managing time.\n\nIn conclusion, I hope you can agree my suggestion. The scheme can bring benefits to our school and it does not cost too much. Thank you for your consideration and I look forward to hear from you.\n\nYours faithfully,\nChris Wong",
+      "commentary": {
+        "content": "Gives a costed scheme and mentions the objection, but benefits and value are largely asserted and repeated.",
+        "language": "Repeated agreement, word form and collocation errors weaken the otherwise recognisable formal letter.",
+        "organisation": "Paragraphs have distinct functions and the request is clear, although transitions are formulaic."
+      },
+      "errors": [
+        {
+          "quote": "suggest about",
+          "type": "collocation",
+          "fix": "suggest"
+        },
+        {
+          "quote": "on it. This",
+          "type": "cohesion",
+          "fix": "in them. This"
+        },
+        {
+          "quote": "their study",
+          "type": "word choice",
+          "fix": "their studies"
+        },
+        {
+          "quote": "many message",
+          "type": "plural",
+          "fix": "many messages"
+        },
+        {
+          "quote": "their works",
+          "type": "word choice",
+          "fix": "their work"
+        },
+        {
+          "quote": "take it out",
+          "type": "cohesion",
+          "fix": "take them out"
+        },
+        {
+          "quote": "by their own",
+          "type": "preposition",
+          "fix": "on their own"
+        },
+        {
+          "quote": "look at it when",
+          "type": "cohesion",
+          "fix": "look at them when"
+        },
+        {
+          "quote": "money on it",
+          "type": "cohesion",
+          "fix": "money on them"
+        },
+        {
+          "quote": "paper planners is",
+          "type": "agreement",
+          "fix": "paper planners are"
+        },
+        {
+          "quote": "worth to spend",
+          "type": "collocation",
+          "fix": "worth spending"
+        },
+        {
+          "quote": "scheme is success",
+          "type": "word form",
+          "fix": "scheme is successful"
+        },
+        {
+          "quote": "ability of managing",
+          "type": "collocation",
+          "fix": "ability to manage"
+        },
+        {
+          "quote": "agree my suggestion",
+          "type": "preposition",
+          "fix": "agree with my suggestion"
+        },
+        {
+          "quote": "look forward to hear",
+          "type": "word form",
+          "fix": "look forward to hearing"
+        }
+      ]
+    },
+    {
+      "id": "4-L",
+      "q": "4",
+      "band": "low",
+      "scores": {
+        "content": 2,
+        "language": 2,
+        "organisation": 2
+      },
+      "text": "Dear Principal,\n\nI want talk about the paper planner. I think it is very use for student. I have a paper planner and I like it very much. My mother buy it for me last year. I can write many thing on it. I like to draw picture and put some colour on the paper. My friend also have one and we like to look at it.\n\nOur school can buy planner for us. There are sixty student. We have HK$900 and I think it is enough. We can buy some nice one and we can choose our colour. I don't know the price but it will not very expensive. I hope the school can give it to us. We can use it every days and it will be good.\n\nPhone is not good. Many people plays games on phone. I also play game after school. My father always tell me don't play too much. I think we should not using phone in class. Paper is good and it can let us to write. We can write homework and we can get good mark. I like to use pen because I can write big word or small word. My writing is not very nice but I like it.\n\nI think our school should buy it for all people. Please give us the planner because we will very happy. I hope you can do it quickly. It is a good things for students. Thank you for read my letter.\n\nChris Wong",
+      "commentary": {
+        "content": "Requests planners but does not offer a costed scheme or respond meaningfully to the free-app objection.",
+        "language": "Frequent errors in basic sentence structure, agreement and word forms obscure parts of the request.",
+        "organisation": "The letter has a greeting but ideas drift into personal anecdotes and the closing is abrupt."
+      },
+      "errors": [
+        {
+          "quote": "want talk",
+          "type": "sentence structure",
+          "fix": "want to talk"
+        },
+        {
+          "quote": "very use",
+          "type": "word form",
+          "fix": "very useful"
+        },
+        {
+          "quote": "for student",
+          "type": "plural",
+          "fix": "for students"
+        },
+        {
+          "quote": "mother buy",
+          "type": "tense",
+          "fix": "mother bought"
+        },
+        {
+          "quote": "many thing",
+          "type": "plural",
+          "fix": "many things"
+        },
+        {
+          "quote": "draw picture",
+          "type": "plural",
+          "fix": "draw pictures"
+        },
+        {
+          "quote": "friend also have",
+          "type": "agreement",
+          "fix": "friend also has"
+        },
+        {
+          "quote": "buy planner",
+          "type": "plural",
+          "fix": "buy planners"
+        },
+        {
+          "quote": "sixty student",
+          "type": "plural",
+          "fix": "sixty students"
+        },
+        {
+          "quote": "some nice one",
+          "type": "plural",
+          "fix": "some nice ones"
+        },
+        {
+          "quote": "will not very expensive",
+          "type": "sentence structure",
+          "fix": "will not be very expensive"
+        },
+        {
+          "quote": "every days",
+          "type": "plural",
+          "fix": "every day"
+        },
+        {
+          "quote": "Phone is not good",
+          "type": "plural",
+          "fix": "Phones are not good"
+        },
+        {
+          "quote": "people plays",
+          "type": "agreement",
+          "fix": "people play"
+        },
+        {
+          "quote": "on phone",
+          "type": "article",
+          "fix": "on their phones"
+        },
+        {
+          "quote": "play game",
+          "type": "plural",
+          "fix": "play games"
+        },
+        {
+          "quote": "father always tell me don't play",
+          "type": "sentence structure",
+          "fix": "father always tells me not to play"
+        },
+        {
+          "quote": "should not using",
+          "type": "word form",
+          "fix": "should not use"
+        },
+        {
+          "quote": "let us to write",
+          "type": "sentence structure",
+          "fix": "let us write"
+        },
+        {
+          "quote": "good mark",
+          "type": "plural",
+          "fix": "good marks"
+        },
+        {
+          "quote": "big word or small word",
+          "type": "plural",
+          "fix": "big words or small words"
+        },
+        {
+          "quote": "we will very happy",
+          "type": "sentence structure",
+          "fix": "we will be very happy"
+        },
+        {
+          "quote": "a good things",
+          "type": "agreement",
+          "fix": "a good thing"
+        },
+        {
+          "quote": "Thank you for read",
+          "type": "word form",
+          "fix": "Thank you for reading"
+        }
+      ]
+    },
+    {
+      "id": "5-H",
+      "q": "5",
+      "band": "high",
+      "scores": {
+        "content": 6,
+        "language": 7,
+        "organisation": 6
+      },
+      "text": "The lift stopped between floors, and the stranger beside me was holding my umbrella.\n\nFor a moment I forgot about the silent display above the doors. There was no mistaking the crooked handle or the little patch of yellow thread around its strap. Mum had repaired that strap years ago, complaining that I treated my belongings as disposable. Yet here it was, in the hands of a girl wearing a volunteer's badge.\n\n“Sorry,” I said, pointing. “Where did you get that?”\n\nShe glanced at the umbrella. “From a box downstairs. Why?”\n\nI explained that I had left it beside the entrance to the building while delivering a parcel to my aunt. The girl frowned and pressed the alarm button. A voice assured us that someone was checking the lift. Only then did she examine the umbrella more closely.\n\n“There was a notice on the box,” she said. “Take one if you need one. I assumed this was part of the collection.”\n\nI remembered the cardboard box near the entrance. I had propped my umbrella against it, without bothering to read the notice. My indignation dissolved into embarrassment. The girl offered to return it immediately, but as I reached for the handle, I noticed her soaked sleeves. She explained that she had been helping with a children's reading session upstairs. Her own umbrella had broken on the way there.\n\n“Keep it for now,” I said, withdrawing my hand. “I'm not going outside yet.”\n\nShe hesitated. “Are you sure?”\n\nThe lift gave a gentle shudder and the display lit up again. By the time the doors opened at my aunt's floor, we had arranged to meet in the entrance lobby when we were both ready to leave.\n\nAn hour later, I found the girl kneeling beside the cardboard box. She had separated the donated umbrellas from those that people might have left temporarily. Above them, she was attaching two handwritten signs to the wall. I laughed when she held up a strip of yellow ribbon.\n\n“For the borrowed ones,” she explained. “So we can tell them apart.”\n\nTogether we secured the ribbon around the handle of each donated umbrella. When we finished, I looked at the yellow stitching on my own. I had intended to take it home, but the box contained only a handful of umbrellas and the rain was still falling.\n\nI tied one more ribbon, placed my umbrella inside and followed the girl towards the bus stop. We shared her newly borrowed shelter on the way. Mum would probably complain again, I thought. This time, though, I had a rather better explanation.",
+      "commentary": {
+        "content": "The distinctive umbrella motivates the encounter, mistaken assumption and later shared action; the resolution grows naturally from the opening.",
+        "language": "Accurate narrative tense, precise detail and restrained dialogue create an expressive but readable voice.",
+        "organisation": "The brief lift interruption leads to discovery, then a second scene resolves both the misunderstanding and the umbrella motif."
+      },
+      "errors": []
+    },
+    {
+      "id": "5-M",
+      "q": "5",
+      "band": "mid",
+      "scores": {
+        "content": 5,
+        "language": 3,
+        "organisation": 4
+      },
+      "text": "The lift stopped between floors, and the stranger beside me was holding my umbrella.\n\nI looked at the unfamiliar girl and I was very surprise. The umbrella was yellow at the strap and I knew it was mine. My mother has repaired it a long time ago. I was going to my aunt's home to give her a parcel and I left my umbrella downstairs. I did not know why the girl had it.\n\n“Where did you get this umbrella?” I asked her. She looked at me with a strange face. She said she took it from a donation box downstairs. I told her it was belonged to me. She said there was a notice for the donated umbrellas and people could take umbrellas from the box. She also pressed the alarm button because the lift was not moving. Someone told us to wait in the lift and they would check it.\n\nI remembered that I put my umbrella near to the box. I did not read the notice at the entrance. So I knew it was my mistake too and I was a little embarrassed. The girl said she was a volunteer and she was helping some children to read books. She told me her umbrella was broke. Her clothes was wet because it was raining. I felt sorry about her. She wanted to give my umbrella back to me but I said she could keep it first. She thanked me.\n\nAfter a while, the lift start to move again. I was very happy. We agreed to meet downstairs later. I went to my aunt's home and gave the parcel to her. After we talked for some time I went downstairs again.\n\nI saw the girl was putting some sign near the donation box. She said she wanted to make the entrance more clear for people. She had some yellow ribbons and wanted to put them on the umbrellas in the box. I helped her to doing it. It did not take a long time. I thinked it was a sensible idea because people would not make the same mistake.\n\nAt last I decided to leave my umbrella in the box. I put a ribbon on it. The girl and I went to the bus stop together with the umbrella she borrowed. I was relieved to meet a new friend. I learnt that we should be kind to other people and we should not get angry easily.",
+      "commentary": {
+        "content": "A complete encounter is present, but character reactions and the significance of the final decision are only simply explained.",
+        "language": "The story is understandable despite tense shifts, word forms and awkward dialogue descriptions.",
+        "organisation": "Chronology is clear, but transitions are repetitive and the final moral replaces a developed emotional resolution."
+      },
+      "errors": [
+        {
+          "quote": "very surprise",
+          "type": "word form",
+          "fix": "very surprised"
+        },
+        {
+          "quote": "mother has repaired it a long time ago",
+          "type": "tense",
+          "fix": "mother repaired it a long time ago"
+        },
+        {
+          "quote": "with a strange face",
+          "type": "collocation",
+          "fix": "with a puzzled expression"
+        },
+        {
+          "quote": "it was belonged",
+          "type": "sentence structure",
+          "fix": "it belonged"
+        },
+        {
+          "quote": "near to the box",
+          "type": "preposition",
+          "fix": "near the box"
+        },
+        {
+          "quote": "umbrella was broke",
+          "type": "word form",
+          "fix": "umbrella was broken"
+        },
+        {
+          "quote": "clothes was",
+          "type": "agreement",
+          "fix": "clothes were"
+        },
+        {
+          "quote": "felt sorry about her",
+          "type": "preposition",
+          "fix": "felt sorry for her"
+        },
+        {
+          "quote": "keep it first",
+          "type": "word choice",
+          "fix": "keep it for now"
+        },
+        {
+          "quote": "lift start",
+          "type": "tense",
+          "fix": "lift started"
+        },
+        {
+          "quote": "some sign",
+          "type": "plural",
+          "fix": "some signs"
+        },
+        {
+          "quote": "more clear",
+          "type": "word choice",
+          "fix": "clearer"
+        },
+        {
+          "quote": "helped her to doing",
+          "type": "word form",
+          "fix": "helped her to do"
+        },
+        {
+          "quote": "I thinked",
+          "type": "tense",
+          "fix": "I thought"
+        }
+      ]
+    },
+    {
+      "id": "5-L",
+      "q": "5",
+      "band": "low",
+      "scores": {
+        "content": 3,
+        "language": 2,
+        "organisation": 3
+      },
+      "text": "The lift stopped between floors, and the stranger beside me was holding my umbrella.\n\nI was very scare. I looked at girl and she had my umbrella. It was my most favourite one because my mother gave it to me. There was yellow things on it. My mother repaired it by her own. I asked her why did she have it. She told me she got it in box downstairs. I put it at near the box when I went to my aunt's home. I don't know there is a notice. She said sorry with me. She pressed a button and a man told us waiting.\n\nThe girl was very nice and I talked to her. She said she helped some children to read book. Her umbrella was break and she was wet. I said she could use mine. It was rain outside. We waited for some times and then the lift was moving again. I was happily and I went to my aunt's home. I gave her parcel. We talked many things and she gave me some foods. It was very nice food. I like going to her home.\n\nThen I went downstairs. The girl was there. She have some yellow ribbon and put them on umbrella. I helped her to putting them on and I put my umbrella in the box. She was happy. We went to the bus stop and she shared the umbrella to me. It was a very good day. I am very happy because I have a new friend. I think we should help other people. I will not forget this day.",
+      "commentary": {
+        "content": "The basic mix-up is recognisable but the ribbon and donation appear with little explanation, and the visit digresses from the encounter.",
+        "language": "Many basic tense and agreement errors, simple vocabulary and imprecise references weaken the telling.",
+        "organisation": "The story follows time order loosely but has abrupt scene changes and an underprepared resolution."
+      },
+      "errors": [
+        {
+          "quote": "very scare",
+          "type": "word form",
+          "fix": "very scared"
+        },
+        {
+          "quote": "looked at girl",
+          "type": "article",
+          "fix": "looked at the girl"
+        },
+        {
+          "quote": "There was yellow things",
+          "type": "agreement",
+          "fix": "There were yellow things"
+        },
+        {
+          "quote": "by her own",
+          "type": "preposition",
+          "fix": "on her own"
+        },
+        {
+          "quote": "why did she have it",
+          "type": "sentence structure",
+          "fix": "why she had it"
+        },
+        {
+          "quote": "in box",
+          "type": "article",
+          "fix": "in a box"
+        },
+        {
+          "quote": "I don't know there is",
+          "type": "tense",
+          "fix": "I didn't know there was"
+        },
+        {
+          "quote": "said sorry with me",
+          "type": "preposition",
+          "fix": "said sorry to me"
+        },
+        {
+          "quote": "told us waiting",
+          "type": "word form",
+          "fix": "told us to wait"
+        },
+        {
+          "quote": "read book",
+          "type": "plural",
+          "fix": "read books"
+        },
+        {
+          "quote": "umbrella was break",
+          "type": "word form",
+          "fix": "umbrella was broken"
+        },
+        {
+          "quote": "It was rain",
+          "type": "word form",
+          "fix": "It was raining"
+        },
+        {
+          "quote": "some times",
+          "type": "plural",
+          "fix": "some time"
+        },
+        {
+          "quote": "talked many things",
+          "type": "preposition",
+          "fix": "talked about many things"
+        },
+        {
+          "quote": "She have some yellow ribbon",
+          "type": "agreement",
+          "fix": "She had some yellow ribbons"
+        },
+        {
+          "quote": "on umbrella",
+          "type": "plural",
+          "fix": "on the umbrellas"
+        },
+        {
+          "quote": "helped her to putting",
+          "type": "word form",
+          "fix": "helped her to put"
+        },
+        {
+          "quote": "shared the umbrella to me",
+          "type": "preposition",
+          "fix": "shared the umbrella with me"
+        },
+        {
+          "quote": "I am very happy because I have",
+          "type": "tense",
+          "fix": "I was very happy because I had"
+        },
+        {
+          "quote": "most favourite",
+          "type": "word choice",
+          "fix": "favourite"
+        },
+        {
+          "quote": "at near",
+          "type": "preposition",
+          "fix": "near"
+        },
+        {
+          "quote": "was happily",
+          "type": "word form",
+          "fix": "was happy"
+        },
+        {
+          "quote": "gave her parcel",
+          "type": "article",
+          "fix": "gave her a parcel"
+        },
+        {
+          "quote": "some foods",
+          "type": "plural",
+          "fix": "some food"
+        }
+      ]
+    }
+  ]
+}

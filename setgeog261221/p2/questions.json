@@ -1,0 +1,1258 @@
+{
+  "subjectCode": "geog",
+  "paperNo": 2,
+  "year": "GEOG-SET-5",
+  "format": "2025",
+  "paperTitleZh": "地理 全新模擬卷 — 卷二",
+  "paperTitle": "Geography Mock — Paper 2",
+  "durationMinutes": 75,
+  "totalMarks": 30,
+  "sectionMarks": {
+    "E": 18,
+    "F": 12
+  },
+  "noticeZh": "非官方模擬練習 · 只供溫習之用",
+  "noticeEn": "Unofficial mock paper · for revision only",
+  "instructionsZh": "參考題目所附資料作答。",
+  "instructionsEn": "Refer to the given information when answering.",
+  "answerRule": "戊部及己部各選答一題。所選兩題可來自相同或不同的選修單元。",
+  "answerRuleEn": "Answer ONE question from Section E and ONE question from Section F. The two questions may be from the same or different electives.",
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "E",
+      "topicCode": "DE",
+      "crossTopics": [],
+      "elective": "DE",
+      "marks": 18,
+      "stemZh": "圖 1a 至 1c 為香港某假設山谷的資料。",
+      "stemEn": "Figures 1a–1c show information for a hypothetical Hong Kong valley.",
+      "figures": [
+        {
+          "id": "F1a",
+          "kind": "sketchmap",
+          "titleZh": "圖 1a：香港某虛構山谷的地質略圖",
+          "titleEn": "Figure 1a: Geology of a hypothetical Hong Kong valley",
+          "figureSpecId": "G5-P2Q1-a",
+          "imageDescription": "【構圖】North up, map 1.6 km east-west by 1.2 km north-south. Parallel east-west alternating sandstone and mudstone beds; narrow north-south igneous dyke D crosses both beds. Valley stream flows west to east within a mudstone band, crosses D at K; tributary follows mudstone east of D and crosses sandstone bands upstream. Elevations upstream bed 82 m, immediately downstream 65 m; upstream tributary has 2 m steps at sandstone bands. Mark L on sandstone band and M on mudstone band, both at 95 m and 28° slope; exposures at L and M face same direction. 【數據】D 25 m wide; sandstone 100 m bands; mudstone 140 m bands. Draw L and M on comparable valley-side slopes. 【標示】D,K,L,M, geology legend, stream arrows, north and scale as overlays; do not label landform or process. Monochrome; captions and readable labels as separate typeset overlays, not embedded in artwork."
+        },
+        {
+          "id": "F1b",
+          "kind": "photo-desc",
+          "titleZh": "圖 1b：K、L 及 M 的照片描述",
+          "titleEn": "Figure 1b: Photo descriptions of K, L and M",
+          "figureSpecId": "G5-P2Q1-b",
+          "imageDescription": "Text-only photo description; no realistic image. Monochrome; captions and readable labels as separate typeset overlays, not embedded in artwork.",
+          "descZh": "K：河水從堅硬的近垂直岩帶頂部跌落，岩帶下游有凹穴。L：厚層砂岩，裂縫疏落；砂粒從岩面剝落。M：薄層泥岩，岩層面密集，雨後表面裂開成薄片。D 的晶粒細小，沒有層理，切穿兩種沉積岩。",
+          "descEn": "K: Water drops from the top of a hard, near-vertical rock band; a hollow occurs downstream at its foot. L: Thick-bedded sandstone with widely spaced cracks; sand grains detach from the surface. M: Thin-bedded mudstone with closely spaced bedding planes; after rain its surface splits into flakes. D has fine crystals and no bedding and cuts across both sedimentary rocks."
+        },
+        {
+          "id": "F1c",
+          "kind": "graph",
+          "titleZh": "圖 1c：兩場降雨及 M 的地表觀察（資料來源：虛構數據，只供練習）",
+          "titleEn": "Figure 1c: Two rain events and surface observations at M (Source: fictional data for practice)",
+          "figureSpecId": "G5-P2Q1-c",
+          "imageDescription": "【構圖】Two aligned bar panels showing six successive hourly rain totals; event P [0,12,36,24,0,0] mm and event Q [12,12,12,12,12,12] mm; identical axis 0–40 mm. Below each, plot observed detached flakes collected in equal area at end of hours 2,4,6: P [8,26,30] g; Q [9,19,47] g. Same dry initial conditions. 【標示】P,Q,hours,mm,g, legend as overlays. No fitted curve. Monochrome; captions and readable labels as separate typeset overlays, not embedded in artwork."
+        }
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "questionTextZh": "回答以下各小題。 (6 分)",
+          "questionTextEn": "Answer the following subparts. (6 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "questionTextZh": "指出 K 的地貌。 (1 分)",
+              "questionTextEn": "Identify the landform at K. (1 mark)",
+              "task": "identify",
+              "figureRefs": [
+                "G5-P2Q1-a",
+                "G5-P2Q1-b"
+              ],
+              "drawTask": null,
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 5,
+              "questionTextZh": "參考圖 1a 及 1b，解釋 K 的形成及為何附近支流的跌水高度較小。 (5 分)",
+              "questionTextEn": "With reference to Figures 1a and 1b, explain the formation of K and why the steps in the nearby tributary are lower. (5 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G5-P2Q1-a",
+                "G5-P2Q1-b"
+              ],
+              "drawTask": null,
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 8,
+          "questionTextZh": "回答以下各小題。 (8 分)",
+          "questionTextEn": "Answer the following subparts. (8 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 4,
+              "questionTextZh": "參考圖 1a 及 1b，解釋 D 與 L、M 岩石在形成過程及岩石結構上的差異。 (4 分)",
+              "questionTextEn": "With reference to Figures 1a and 1b, explain differences in formation and rock structure between D and the rocks at L and M. (4 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G5-P2Q1-a",
+                "G5-P2Q1-b"
+              ],
+              "drawTask": null,
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 4,
+              "questionTextZh": "參考圖 1b 及 1c，解釋兩場總雨量相同的降雨為何在 M 造成不同的岩石碎片蒐集量；說明數據對判別風化作用的限制。 (4 分)",
+              "questionTextEn": "With reference to Figures 1b and 1c, explain why two rain events of equal total rainfall result in different quantities of rock flakes collected at M, and explain a limitation of the data in identifying weathering. (4 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G5-P2Q1-b",
+                "G5-P2Q1-c"
+              ],
+              "drawTask": null,
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "marks": 4,
+          "questionTextZh": "M 下方擬建行人徑，而 L 下方現有小徑需保留。試討論是否應將有限的工程資源用於 M 的岩面覆蓋，而不改善兩段小徑的排水。 (4 分)",
+          "questionTextEn": "A footpath is proposed below M while the existing path below L must be retained. Discuss whether limited engineering resources should be spent on covering the rock face at M rather than improving drainage along both paths. (4 marks)",
+          "task": "discuss",
+          "figureRefs": [
+            "G5-P2Q1-a",
+            "G5-P2Q1-b",
+            "G5-P2Q1-c"
+          ],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": false,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": true,
+      "difficultyGrade": 4.25,
+      "difficultyScore": 4.25,
+      "_verify": {
+        "reference": "2015 P2 Q2",
+        "reference-skeleton": "Match city climate data → explain seasonal winds and precipitation hazards.",
+        "skeleton": "Read cross-cutting resistant band and tributary bedding → account for differential steps → infer intrusive sequence → separate wetting duration from fragment transport → weigh face treatment against path drainage.",
+        "skeleton-differs": "Rock structure and process attribution replace matching climate data and wind frequencies.",
+        "motif": "competing constraints: lithology, cross-cutting structure, duration of wetting and drainage",
+        "setting": "Hypothetical HK sandstone/mudstone valley with dyke, waterfall, rainfall P/Q and path treatment.",
+        "difficultyRationale": "ai: Identification accessible from photo description.; aii: Must link contrasting structural geometry and relief to differential erosion.; bi: Cross-cutting evidence and contrasting sedimentary processes; conventional geology.; bii: Equal rainfall totals conceal duration; measured detached mass is confounded.; c: Source prevention versus pathway control, with judgement across sites.",
+        "predictedPctByLeaf": {
+          "ai": {
+            "pct": 54,
+            "rationale": "Identification accessible from photo description. Author estimate of full-credit attainment, uncalibrated."
+          },
+          "aii": {
+            "pct": 40,
+            "rationale": "Must link contrasting structural geometry and relief to differential erosion. Author estimate of full-credit attainment, uncalibrated."
+          },
+          "bi": {
+            "pct": 45,
+            "rationale": "Cross-cutting evidence and contrasting sedimentary processes; conventional geology. Author estimate of full-credit attainment, uncalibrated."
+          },
+          "bii": {
+            "pct": 41,
+            "rationale": "Equal rainfall totals conceal duration; measured detached mass is confounded. Author estimate of full-credit attainment, uncalibrated."
+          },
+          "c": {
+            "pct": 41,
+            "rationale": "Source prevention versus pathway control, with judgement across sites. Author estimate of full-credit attainment, uncalibrated."
+          }
+        },
+        "difficultyByLeaf": {
+          "ai": {
+            "marks": 1,
+            "designPoints": 3.5,
+            "points": 3.5,
+            "rating": 3.5,
+            "rationale": "Identification accessible from photo description."
+          },
+          "aii": {
+            "marks": 5,
+            "designPoints": 22,
+            "points": 21.25,
+            "rating": 4.25,
+            "rationale": "Must link contrasting structural geometry and relief to differential erosion."
+          },
+          "bi": {
+            "marks": 4,
+            "designPoints": 16.5,
+            "points": 16,
+            "rating": 4,
+            "rationale": "Cross-cutting evidence and contrasting sedimentary processes; conventional geology."
+          },
+          "bii": {
+            "marks": 4,
+            "designPoints": 15,
+            "points": 17.0,
+            "rating": 4.25,
+            "rationale": "Equal rainfall totals conceal duration; measured detached mass is confounded."
+          },
+          "c": {
+            "marks": 4,
+            "designPoints": 19,
+            "points": 17.0,
+            "rating": 4.25,
+            "rationale": "Source prevention versus pathway control, with judgement across sites."
+          }
+        }
+      }
+    },
+    {
+      "questionNumber": 2,
+      "section": "E",
+      "topicCode": "WC",
+      "crossTopics": [],
+      "elective": "WC",
+      "marks": 18,
+      "stemZh": "圖 2a 及 2b 顯示南半球某虛構大陸西岸的氣象資料。",
+      "stemEn": "Figures 2a and 2b show meteorological data for a fictional Southern Hemisphere west coast.",
+      "figures": [
+        {
+          "id": "F2a",
+          "kind": "sketchmap",
+          "titleZh": "圖 2a：南半球某大陸西岸兩個月份的平均氣壓及風向（資料來源：虛構數據，只供練習）",
+          "titleEn": "Figure 2a: Mean pressure and winds in two months on a hypothetical Southern Hemisphere west coast (Source: fictional data for practice)",
+          "figureSpecId": "G5-P2Q2-a",
+          "imageDescription": "【構圖】Two maps same domain 15–40°S, ocean west of straight N–S coastline, broad land east, plateau interior. Month R: closed 1004 and 1008 hPa contours centred inland at 25°S, outer 1012; ocean closed 1024, outer 1020 at 30°S; month S: closed inland 1028, outer 1024/1020 at 25°S, ocean 1016/1012 near 35°S. Mask central values with blank circles P (land) and Q (ocean) on each map; retain outer contour labels. At western side of P show surface wind arrow towards SW for S (outward, anticlockwise), towards NE for R (inward, clockwise); at same point north of P show arrow towards east and slightly south for R, west and slightly north for S. Inland monthly mean temperature R 32°C S 16°C, ocean R 22°C S 19°C. 【標示】R,S,P,Q, isobar values, latitudes, temperatures, north, coast and wind arrows as overlays; do not name seasons or systems. Monochrome; captions and readable labels as separate typeset overlays, not embedded in artwork."
+        },
+        {
+          "id": "F2b",
+          "kind": "sketchmap",
+          "titleZh": "圖 2b：R 月某日的天氣略圖及觀測站（資料來源：虛構數據，只供練習）",
+          "titleEn": "Figure 2b: Synoptic chart and stations on a day in month R (Source: fictional data for practice)",
+          "figureSpecId": "G5-P2Q2-b",
+          "imageDescription": "【構圖】Map at 30–36°S, western ocean, land east. Low centre 998 hPa offshore to south-west; cold front extends from centre NW across the coastward ocean, moving east; its northern segment reaches the coastal plain so coastal observation sites can straddle it. Station J at coastal plain just ahead of front, K at coastal plain behind front at same latitude and altitude (separate along-front position), both at 30 m (place J farther east than K along the same latitude within the broad coastal plain); J 27°C, dew point 19°C, wind NW; K 18°C, dew point 14°C, wind SW, showers. Station L 900 m on seaward west slope inland east of J, station M 900 m east slope separated by ridge 1400 m. Before front, J wind NW, after passage SW; both winds have landward component. For c, assume wind from W, cloud base 700 m, ridge 1400 m, L/M at 900 m. 【標示】front triangles indicating eastward movement, isobars 998/1002/1006, J,K,L,M, ridge, winds and values, coast and compass as overlays. Monochrome; captions and readable labels as separate typeset overlays, not embedded in artwork."
+        }
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 7,
+          "questionTextZh": "回答以下各小題。 (7 分)",
+          "questionTextEn": "Answer the following subparts. (7 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "questionTextZh": "指出 R 月在該大陸所處的季節。 (1 分)",
+              "questionTextEn": "Identify the season of month R on the continent. (1 mark)",
+              "task": "identify",
+              "figureRefs": [
+                "G5-P2Q2-a"
+              ],
+              "drawTask": null,
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 6,
+              "questionTextZh": "參考圖 2a，描述及解釋 P、Q 之間氣壓差在 R、S 兩月的轉變。解釋 P 西側風向的轉變與氣壓分佈是否一致。 (6 分)",
+              "questionTextEn": "With reference to Figure 2a, describe and explain the change in pressure contrast between P and Q in months R and S. Explain whether the change of wind direction west of P is consistent with the pressure distribution. (6 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G5-P2Q2-a"
+              ],
+              "drawTask": null,
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 7,
+          "questionTextZh": "回答以下各小題。 (7 分)",
+          "questionTextEn": "Answer the following subparts. (7 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 3,
+              "questionTextZh": "參考圖 2b，比較 J、K 的氣溫、露點及風向。 (3 分)",
+              "questionTextEn": "With reference to Figure 2b, compare temperature, dew point and wind direction at J and K. (3 marks)",
+              "task": "compare",
+              "figureRefs": [
+                "G5-P2Q2-b"
+              ],
+              "drawTask": null,
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 4,
+              "questionTextZh": "解釋圖 2b 的天氣系統如何造成 J、K 的上述差異及 K 的陣雨。 (4 分)",
+              "questionTextEn": "Explain how the weather system in Figure 2b accounts for the differences between J and K and the showers at K. (4 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G5-P2Q2-b"
+              ],
+              "drawTask": null,
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "marks": 4,
+          "questionTextZh": "假設鋒面已通過，而西風持續，海面空氣受地形抬升至 700 m 開始凝結。試討論 L 和 M 雖然海拔相同，是否適宜用 L 的降水記錄代表 M 的降水。 (4 分)",
+          "questionTextEn": "Assume the front has passed, westerly winds persist, and sea air begins to condense when lifted to 700 m. Discuss whether the precipitation record at L can represent M, despite their equal elevations. (4 marks)",
+          "task": "discuss",
+          "figureRefs": [
+            "G5-P2Q2-b"
+          ],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": false,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": false,
+      "difficultyGrade": 4.0,
+      "difficultyScore": 4.0,
+      "_verify": {
+        "reference": "2015 P2 Q3",
+        "reference-skeleton": "Compare public transport shares → interpret rail network saturation → evaluate coordination.",
+        "skeleton": "Recover seasonal reversal of land–sea pressure gradient → validate vector orientation with Southern Hemisphere circulation → explain frontal air-mass replacement → assess equal-elevation proxy across orographic pathways.",
+        "skeleton-differs": "Pressure and air-mass mechanisms replace transport growth and network coordination.",
+        "motif": "sign/phase: hemisphere and season; pressure–wind consistency",
+        "setting": "Southern Hemisphere west coast, thermal pressure reversal, front and rain-shadow proxy.",
+        "difficultyRationale": "ai: Large land temperature contrast provides accessible seasonal clue.; aii: Pressure sign and surface wind deflection must agree in both seasons.; bi: Direct paired readings; little conceptual discrimination.; bii: Frontal sequence and contrasting source latitudes.; c: Equal elevation misleading when air follows different vertical pathways, conditional judgement.",
+        "predictedPctByLeaf": {
+          "ai": {
+            "pct": 59,
+            "rationale": "Large land temperature contrast provides accessible seasonal clue. Author estimate of full-credit attainment, uncalibrated."
+          },
+          "aii": {
+            "pct": 39,
+            "rationale": "Pressure sign and surface wind deflection must agree in both seasons. Author estimate of full-credit attainment, uncalibrated."
+          },
+          "bi": {
+            "pct": 61,
+            "rationale": "Direct paired readings; little conceptual discrimination. Author estimate of full-credit attainment, uncalibrated."
+          },
+          "bii": {
+            "pct": 45,
+            "rationale": "Frontal sequence and contrasting source latitudes. Author estimate of full-credit attainment, uncalibrated."
+          },
+          "c": {
+            "pct": 39,
+            "rationale": "Equal elevation misleading when air follows different vertical pathways, conditional judgement. Author estimate of full-credit attainment, uncalibrated."
+          }
+        },
+        "difficultyByLeaf": {
+          "ai": {
+            "marks": 1,
+            "designPoints": 3.5,
+            "points": 3.25,
+            "rating": 3.25,
+            "rationale": "Large land temperature contrast provides accessible seasonal clue."
+          },
+          "aii": {
+            "marks": 6,
+            "designPoints": 25.5,
+            "points": 25.5,
+            "rating": 4.25,
+            "rationale": "Pressure sign and surface wind deflection must agree in both seasons."
+          },
+          "bi": {
+            "marks": 3,
+            "designPoints": 12,
+            "points": 9.75,
+            "rating": 3.25,
+            "rationale": "Direct paired readings; little conceptual discrimination."
+          },
+          "bii": {
+            "marks": 4,
+            "designPoints": 15,
+            "points": 16,
+            "rating": 4,
+            "rationale": "Frontal sequence and contrasting source latitudes."
+          },
+          "c": {
+            "marks": 4,
+            "designPoints": 20,
+            "points": 17.0,
+            "rating": 4.25,
+            "rationale": "Equal elevation misleading when air follows different vertical pathways, conditional judgement."
+          }
+        }
+      }
+    },
+    {
+      "questionNumber": 3,
+      "section": "E",
+      "topicCode": "TR",
+      "crossTopics": [],
+      "elective": "TR",
+      "marks": 18,
+      "stemZh": "某香港商業區（假設個案）研究送貨活動對道路的影響。表 3a 及圖 3b、3c 顯示資料。",
+      "stemEn": "A hypothetical Hong Kong commercial district studies the impact of deliveries on roads. Table 3a and Figures 3b and 3c provide data.",
+      "figures": [
+        {
+          "id": "F3a",
+          "kind": "table",
+          "titleZh": "表 3a：某香港商業區工作日貨運資料（資料來源：虛構數據，只供練習）",
+          "titleEn": "Table 3a: Weekday freight data for a hypothetical Hong Kong commercial district (Source: fictional data for practice)",
+          "figureSpecId": "G5-P2Q3-a",
+          "imageDescription": "Native bilingual table; no external image required. Monochrome; captions and readable labels as separate typeset overlays, not embedded in artwork.",
+          "tableData": {
+            "columnsZh": [
+              "項目",
+              "時期 I",
+              "時期 II"
+            ],
+            "columnsEn": [
+              "Item",
+              "Period I",
+              "Period II"
+            ],
+            "rows": [
+              {
+                "cellsZh": [
+                  "貨車送貨架次（每日）",
+                  "240",
+                  "300"
+                ],
+                "cellsEn": [
+                  "Van delivery trips/day",
+                  "240",
+                  "300"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "貨運單車送貨架次（每日）",
+                  "60",
+                  "150"
+                ],
+                "cellsEn": [
+                  "Cargo-cycle delivery trips/day",
+                  "60",
+                  "150"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "貨車平均載貨量（kg/架次）",
+                  "200",
+                  "180"
+                ],
+                "cellsEn": [
+                  "Mean van load (kg/trip)",
+                  "200",
+                  "180"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "貨運單車平均載貨量（kg/架次）",
+                  "50",
+                  "60"
+                ],
+                "cellsEn": [
+                  "Mean cargo-cycle load (kg/trip)",
+                  "50",
+                  "60"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "09:00–10:00 到達的貨車（架次）",
+                  "24",
+                  "48"
+                ],
+                "cellsEn": [
+                  "Van arrivals 09:00–10:00 (trips)",
+                  "24",
+                  "48"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "該時段平均卸貨時間（分鐘）",
+                  "15",
+                  "10"
+                ],
+                "cellsEn": [
+                  "Mean unloading time during that hour (min)",
+                  "15",
+                  "10"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "F3b",
+          "kind": "sketchmap",
+          "titleZh": "圖 3b：商業區的土地利用及街道略圖",
+          "titleEn": "Figure 3b: Land use and streets in the commercial district",
+          "figureSpecId": "G5-P2Q3-b",
+          "imageDescription": "【構圖】One east-west 2-lane one-way main street. North side retail units, south office buildings. All van loading takes place in 6 marked bays on north kerb (one van per bay); junctions at west and east ends, bus stop downstream east of bays, no off-street loading in retail units; side street S south to public car park, connected to main street via junction, cannot accommodate large vans at turn. Vacant ground-floor storage unit W on south-west corner with off-street access for 2 vans simultaneously, adjacent to a cycle route to retail units. 【標示】W,S, bays, bus stop, junction, uses, travel arrows; external labels. No queue arrows. Monochrome; captions and readable labels as separate typeset overlays, not embedded in artwork."
+        },
+        {
+          "id": "F3c",
+          "kind": "photo-desc",
+          "titleZh": "圖 3c：繁忙時間街景的照片描述",
+          "titleEn": "Figure 3c: Photo description of the street in the busy hour",
+          "figureSpecId": "G5-P2Q3-c",
+          "imageDescription": "Text-only photo description; no realistic image. Monochrome; captions and readable labels as separate typeset overlays, not embedded in artwork.",
+          "descZh": "有些貨車在卸貨位旁停車等候，佔用一條行車線。巴士在後方排隊。貨運單車可停在指定車架，貨物以手推車從車架送到店內。",
+          "descEn": "Some vans stop beside the loading bays while waiting and occupy a traffic lane. Buses queue behind. Cargo cycles can park at designated racks, and goods are wheeled from racks into shops."
+        }
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "questionTextZh": "回答以下各小題。 (6 分)",
+          "questionTextEn": "Answer the following subparts. (6 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 3,
+              "questionTextZh": "參考表 3a，比較兩種送貨方式在時期 I 至 II 的架次增長率及貨運量的絕對增幅。 (3 分)",
+              "questionTextEn": "With reference to Table 3a, compare the two delivery modes in terms of trip growth rates and absolute increases in freight volume from Period I to II. (3 marks)",
+              "task": "compare",
+              "figureRefs": [
+                "G5-P2Q3-a"
+              ],
+              "drawTask": null,
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 3,
+              "questionTextZh": "參考圖 3b、3c 及表 3a，解釋貨運單車在區內最後一段送貨的區位優勢及限制。 (3 分)",
+              "questionTextEn": "With reference to Figures 3b, 3c and Table 3a, explain a locational advantage and a limitation of cargo cycles for last-mile deliveries in the district. (3 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G5-P2Q3-a",
+                "G5-P2Q3-b",
+                "G5-P2Q3-c"
+              ],
+              "drawTask": null,
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 5,
+          "questionTextZh": "參考表 3a 及圖 3b、3c，解釋為何時期 II 的平均卸貨時間縮短，但 09:00–10:00 的交通擠塞仍可能比時期 I 嚴重。 (5 分)",
+          "questionTextEn": "With reference to Table 3a and Figures 3b and 3c, explain why congestion between 09:00 and 10:00 may worsen in Period II despite shorter mean unloading times. (5 marks)",
+          "task": "explain",
+          "figureRefs": [
+            "G5-P2Q3-a",
+            "G5-P2Q3-b",
+            "G5-P2Q3-c"
+          ],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "c",
+          "marks": 3,
+          "questionTextZh": "建議三項可在不增加主街卸貨位數目的情況下紓緩上述擠塞的交通管理措施。 (3 分)",
+          "questionTextEn": "Suggest three traffic management measures to alleviate this congestion without increasing the number of main-street loading bays. (3 marks)",
+          "task": "suggest",
+          "figureRefs": [
+            "G5-P2Q3-b",
+            "G5-P2Q3-c"
+          ],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "d",
+          "marks": 4,
+          "questionTextZh": "假設時期 II 有 12 架貨車可改到 10:00–11:00 卸貨，餘下貨車中有 8 架可改在 W 卸貨，W 每架卸貨需 18 分鐘。各架貨車在主街均需卸貨 10 分鐘。10:00–11:00 的主街六個卸貨位各已預約首 50 分鐘（合共 300 位分鐘），W 在 09:00–10:00 沒有其他預約。試討論兩項轉移安排能否在不把擠塞轉往下一時段下解決 09:00–10:00 的問題。 (4 分)",
+          "questionTextEn": "Assume 12 Period II vans can unload from 10:00 to 11:00 and eight of the remaining vans can unload at W, taking 18 minutes each there. Every van requires 10 minutes at a main-street bay. Each of the six main-street bays has its first 50 minutes booked from 10:00 to 11:00 (300 bay-minutes in total); W has no other bookings during 09:00–10:00. Discuss whether the two transfers can resolve the 09:00–10:00 problem without shifting congestion to the following hour. (4 marks)",
+          "task": "discuss",
+          "figureRefs": [
+            "G5-P2Q3-a",
+            "G5-P2Q3-b"
+          ],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": false,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": true,
+      "difficultyGrade": 4.0,
+      "difficultyScore": 4.0,
+      "_verify": {
+        "reference": "2015 P2 Q4",
+        "reference-skeleton": "Compare regional population/economic and pollution data → interpret industrial output and air pollution changes.",
+        "skeleton": "Distinguish trip and tonnage growth → recover kerb occupancy demand from arrivals and dwell → link waiting to traffic obstruction → test simultaneous and subsequent-hour whole-bay scheduling.",
+        "skeleton-differs": "Freight stopping time and discrete bay scheduling replace regional industrial/pollution trends.",
+        "motif": "inverse: occupancy demand from arrivals and dwell; discrete feasibility across time slots",
+        "setting": "Hypothetical HK retail delivery, 6 kerb bays, cargo cycles, W 2 bays and booking constraints.",
+        "difficultyRationale": "ai: Different trip and volume metrics, equal volume increases.; aii: Direct site evidence and conventional mode limitations.; b: Recover hidden time occupancy and distinguish mean dwell from aggregate obstruction.; c: Several familiar strategies, limited constraint.; d: Separate per-bay whole jobs from aggregate minutes and test transfer across two time windows.",
+        "predictedPctByLeaf": {
+          "ai": {
+            "pct": 49,
+            "rationale": "Different trip and volume metrics, equal volume increases. Author estimate of full-credit attainment, uncalibrated."
+          },
+          "aii": {
+            "pct": 55,
+            "rationale": "Direct site evidence and conventional mode limitations. Author estimate of full-credit attainment, uncalibrated."
+          },
+          "b": {
+            "pct": 41,
+            "rationale": "Recover hidden time occupancy and distinguish mean dwell from aggregate obstruction. Author estimate of full-credit attainment, uncalibrated."
+          },
+          "c": {
+            "pct": 55,
+            "rationale": "Several familiar strategies, limited constraint. Author estimate of full-credit attainment, uncalibrated."
+          },
+          "d": {
+            "pct": 29,
+            "rationale": "Separate per-bay whole jobs from aggregate minutes and test transfer across two time windows. Author estimate of full-credit attainment, uncalibrated."
+          }
+        },
+        "difficultyByLeaf": {
+          "ai": {
+            "marks": 3,
+            "designPoints": 11,
+            "points": 11.25,
+            "rating": 3.75,
+            "rationale": "Different trip and volume metrics, equal volume increases."
+          },
+          "aii": {
+            "marks": 3,
+            "designPoints": 11,
+            "points": 10.5,
+            "rating": 3.5,
+            "rationale": "Direct site evidence and conventional mode limitations."
+          },
+          "b": {
+            "marks": 5,
+            "designPoints": 20.5,
+            "points": 21.25,
+            "rating": 4.25,
+            "rationale": "Recover hidden time occupancy and distinguish mean dwell from aggregate obstruction."
+          },
+          "c": {
+            "marks": 3,
+            "designPoints": 11.5,
+            "points": 10.5,
+            "rating": 3.5,
+            "rationale": "Several familiar strategies, limited constraint."
+          },
+          "d": {
+            "marks": 4,
+            "designPoints": 22,
+            "points": 19.0,
+            "rating": 4.75,
+            "rationale": "Separate per-bay whole jobs from aggregate minutes and test transfer across two time windows."
+          }
+        }
+      }
+    },
+    {
+      "questionNumber": 4,
+      "section": "E",
+      "topicCode": "ZD",
+      "crossTopics": [],
+      "elective": "ZD",
+      "marks": 18,
+      "stemZh": "圖 4a 至 4c 為珠江三角洲某假設地區的家電再製造業資料。再製造指將舊產品拆解、修復及測試後，重新製成合規格產品。",
+      "stemEn": "Figures 4a–4c show information for appliance remanufacturing in a hypothetical district in the Zhujiang Delta. Remanufacturing means dismantling, restoring and testing used products to produce items meeting specified standards.",
+      "figures": [
+        {
+          "id": "F4a",
+          "kind": "sketchmap",
+          "titleZh": "圖 4a：珠江三角洲某假設地區的略圖",
+          "titleEn": "Figure 4a: Sketch map of a hypothetical district in the Zhujiang Delta",
+          "figureSpecId": "G5-P2Q4-a",
+          "imageDescription": "【構圖】Schematic flat delta district, not real geography. River flows north to south; urban residential belt on west bank, existing appliance manufacturing estate E on east bank, used-appliance collection depot C on west bank, bridge in centre. Potential sites X adjacent to estate E, Y adjacent to depot C. Separate road links. X vacant floor 2,400 m², Y 4,000 m²; technician training centre adjacent to X; wastewater treatment link X spare 18 m³/day, Y spare 8 m³/day. Both have comparable electricity supply. 【標示】X,Y,E,C, roads, bridge, river, floor areas and treatment capacities as overlays. Monochrome; captions and readable labels as separate typeset overlays, not embedded in artwork."
+        },
+        {
+          "id": "F4b",
+          "kind": "table",
+          "titleZh": "表 4b：該地區的經濟及工業資料（資料來源：虛構數據，只供練習）",
+          "titleEn": "Table 4b: Economic and industrial data for the district (Source: fictional data for practice)",
+          "figureSpecId": "G5-P2Q4-b",
+          "imageDescription": "Native bilingual table; no external image required. Monochrome; captions and readable labels as separate typeset overlays, not embedded in artwork.",
+          "tableData": {
+            "columnsZh": [
+              "項目",
+              "時期 I",
+              "時期 II"
+            ],
+            "columnsEn": [
+              "Item",
+              "Period I",
+              "Period II"
+            ],
+            "rows": [
+              {
+                "cellsZh": [
+                  "地區生產總值（百萬元）",
+                  "900",
+                  "1200"
+                ],
+                "cellsEn": [
+                  "Gross district product (million yuan)",
+                  "900",
+                  "1200"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "製造業佔地區生產總值（%）",
+                  "48",
+                  "42"
+                ],
+                "cellsEn": [
+                  "Manufacturing share of district product (%)",
+                  "48",
+                  "42"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "製造業就業人數",
+                  "6000",
+                  "4800"
+                ],
+                "cellsEn": [
+                  "Manufacturing employment",
+                  "6000",
+                  "4800"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "製造業增加值中再製造所佔比例（%）",
+                  "5",
+                  "25"
+                ],
+                "cellsEn": [
+                  "Remanufacturing share of manufacturing value added (%)",
+                  "5",
+                  "25"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "每月新製家電（千件）",
+                  "80",
+                  "60"
+                ],
+                "cellsEn": [
+                  "New appliances manufactured per month (thousand units)",
+                  "80",
+                  "60"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "每月再製家電（千件）",
+                  "4",
+                  "24"
+                ],
+                "cellsEn": [
+                  "Appliances remanufactured per month (thousand units)",
+                  "4",
+                  "24"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "F4c",
+          "kind": "photo-desc",
+          "titleZh": "圖 4c：再製造工場的照片描述",
+          "titleEn": "Figure 4c: Photo description of a remanufacturing workshop",
+          "figureSpecId": "G5-P2Q4-c",
+          "imageDescription": "Text-only photo description; no realistic image. Monochrome; captions and readable labels as separate typeset overlays, not embedded in artwork.",
+          "descZh": "舊家電經拆解及測試，可用部件按型號分格存放；清洗工序使用水及清潔劑。部分部件須運往原廠測試，另有不合規格的部件須妥善處理。工人使用診斷儀器及製造商提供的技術資料。",
+          "descEn": "Used appliances are disassembled and tested; usable components are sorted into compartments by model. Cleaning uses water and detergent. Some components must be sent to the original factory for testing; unsuitable parts require appropriate disposal. Workers use diagnostic equipment and manufacturers’ technical information."
+        }
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 4,
+          "questionTextZh": "參考表 4b，描述及解釋為何製造業佔地區生產總值的比例下降，但其每名就業者的增加值仍可上升。 (4 分)",
+          "questionTextEn": "With reference to Table 4b, describe and explain why manufacturing value added per worker can increase despite a falling manufacturing share of district product. (4 marks)",
+          "task": "explain",
+          "figureRefs": [
+            "G5-P2Q4-b"
+          ],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 4,
+          "questionTextZh": "參考圖 4c 及表 4b，描述及解釋工業生產模式的轉變如何改變區內工業聯繫。 (4 分)",
+          "questionTextEn": "With reference to Figure 4c and Table 4b, describe and explain how the changing production pattern modifies industrial linkages in the district. (4 marks)",
+          "task": "explain",
+          "figureRefs": [
+            "G5-P2Q4-b",
+            "G5-P2Q4-c"
+          ],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "c",
+          "marks": 6,
+          "questionTextZh": "回答以下各小題。 (6 分)",
+          "questionTextEn": "Answer the following subparts. (6 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 2,
+              "questionTextZh": "參考圖 4a 及 4c，指出兩項妨礙再製造業擴展的區位限制。 (2 分)",
+              "questionTextEn": "With reference to Figures 4a and 4c, identify two locational constraints on remanufacturing expansion. (2 marks)",
+              "task": "identify",
+              "figureRefs": [
+                "G5-P2Q4-a",
+                "G5-P2Q4-c"
+              ],
+              "drawTask": null,
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 4,
+              "questionTextZh": "解釋政府如何在不擴張工業用地的情況下，改善再製造業的兩項區位條件。 (4 分)",
+              "questionTextEn": "Explain how the government could improve two locational conditions for remanufacturing without expanding industrial land. (4 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G5-P2Q4-a",
+                "G5-P2Q4-c"
+              ],
+              "drawTask": null,
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "d",
+          "marks": 4,
+          "questionTextZh": "再製造業擬設兩條生產線。每條需 1 200 m² 樓面、6 名具診斷技術的工人及每日 7 m³ 廢水處理容量。X、Y 分別可聘用 9 及 14 名這類工人。若 X、Y 分設生產線，每天額外運輸及清洗共需在 Y 處理 2 m³ 廢水。假設上述資源不能跨地點共用。試討論是否應將兩條生產線集中於 X 或 Y，而非分設。 (4 分)",
+          "questionTextEn": "Two remanufacturing lines are proposed. Each requires 1,200 m² floor space, six diagnostic technicians and wastewater treatment capacity of 7 m³/day. X and Y can recruit nine and 14 such workers respectively. If lines are split between X and Y, extra transport-related cleaning requires treatment of a further 2 m³/day at Y. Assume these resources cannot be shared between sites. Discuss whether the two lines should be concentrated at X or Y rather than split. (4 marks)",
+          "task": "discuss",
+          "figureRefs": [
+            "G5-P2Q4-a",
+            "G5-P2Q4-c"
+          ],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": false,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": true,
+      "difficultyGrade": 4.0,
+      "difficultyScore": 4.0,
+      "_verify": {
+        "reference": "2015 P2 Q1",
+        "reference-skeleton": "Locate geological features → relate rocks to relief → assess mass-movement measures.",
+        "skeleton": "Separate sector share, absolute value and worker productivity → trace reverse material and information links → assess shared services without land addition → diagnose different binding constraints in every location configuration.",
+        "skeleton-differs": "Economic accounting, reverse logistics and feasibility replace geological identification and slope treatment.",
+        "motif": "competing constraints: non-transferable floor space, technicians and treatment capacity",
+        "setting": "Hypothetical ZDR appliance remanufacturing, X/Y, 2400/4000 m², labour 9/14, wastewater 18/8 and split overhead.",
+        "difficultyRationale": "a: Share and absolute value move in opposite directions, further denominator needed.; b: Reverse supply-chain links inferred from mix and process.; ci: Direct identification from map and description.; cii: Specific shared service and skill supply with fixed footprint.; d: Every configuration fails a different constraint; compare targeted remedies and judgement.",
+        "predictedPctByLeaf": {
+          "a": {
+            "pct": 44,
+            "rationale": "Share and absolute value move in opposite directions, further denominator needed. Author estimate of full-credit attainment, uncalibrated."
+          },
+          "b": {
+            "pct": 46,
+            "rationale": "Reverse supply-chain links inferred from mix and process. Author estimate of full-credit attainment, uncalibrated."
+          },
+          "ci": {
+            "pct": 54,
+            "rationale": "Direct identification from map and description. Author estimate of full-credit attainment, uncalibrated."
+          },
+          "cii": {
+            "pct": 45,
+            "rationale": "Specific shared service and skill supply with fixed footprint. Author estimate of full-credit attainment, uncalibrated."
+          },
+          "d": {
+            "pct": 29,
+            "rationale": "Every configuration fails a different constraint; compare targeted remedies and judgement. Author estimate of full-credit attainment, uncalibrated."
+          }
+        },
+        "difficultyByLeaf": {
+          "a": {
+            "marks": 4,
+            "designPoints": 15.5,
+            "points": 16,
+            "rating": 4,
+            "rationale": "Share and absolute value move in opposite directions, further denominator needed."
+          },
+          "b": {
+            "marks": 4,
+            "designPoints": 15.5,
+            "points": 16,
+            "rating": 4,
+            "rationale": "Reverse supply-chain links inferred from mix and process."
+          },
+          "ci": {
+            "marks": 2,
+            "designPoints": 7.5,
+            "points": 7.0,
+            "rating": 3.5,
+            "rationale": "Direct identification from map and description."
+          },
+          "cii": {
+            "marks": 4,
+            "designPoints": 16.5,
+            "points": 16,
+            "rating": 4,
+            "rationale": "Specific shared service and skill supply with fixed footprint."
+          },
+          "d": {
+            "marks": 4,
+            "designPoints": 21,
+            "points": 19.0,
+            "rating": 4.75,
+            "rationale": "Every configuration fails a different constraint; compare targeted remedies and judgement."
+          }
+        }
+      }
+    },
+    {
+      "questionNumber": 5,
+      "section": "F",
+      "topicCode": "DE",
+      "crossTopics": [],
+      "elective": "DE",
+      "marks": 12,
+      "stemZh": "香港某假設山坡的道路上方有裸露岩面。岩面的一組節理向路面傾斜，另一組近垂直。坡腳曾被削去以擴闊道路。",
+      "stemEn": "A hypothetical Hong Kong road lies beneath an exposed rock face. One joint set dips towards the road and another is nearly vertical. The slope toe was cut back to widen the road.",
+      "figures": [],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "questionTextZh": "解釋岩石結構、風化作用及坡腳改動如何共同影響岩塊由坡面脫離及道路受威脅的情況。 (6 分)",
+          "questionTextEn": "Explain how rock structure, weathering and modification of the slope toe interact to influence detachment of rock blocks and the threat to the road. (6 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 6,
+          "questionTextZh": "試討論在長遠維護這段道路方面，岩栓加固是否較坡腳攔石設施有效。假設有些岩塊由多條節理分隔，而攔石設施的可用空間有限。 (6 分)",
+          "questionTextEn": "Discuss whether rock bolting is more effective than rockfall interception at the slope toe for the long-term maintenance of this road. Assume some blocks are separated by several joints and space for interception is limited. (6 marks)",
+          "task": "discuss",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": true,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": true,
+      "difficultyGrade": 4.25,
+      "difficultyScore": 4.25,
+      "_verify": {
+        "reference": "2015 P2 Q6",
+        "reference-skeleton": "Explain planetary wind circulation → discuss its relative influence on climatic zones.",
+        "skeleton": "Resolve joint intersection and daylighting against slope geometry → trace toe support removal → distinguish rock detachment from interception → condition treatment choice on anchorage and impact capacity.",
+        "skeleton-differs": "Joint-controlled block failure and engineering feasibility replace global circulation and climate belts.",
+        "motif": "discrete feasibility: anchor beyond weak planes versus finite interception",
+        "setting": "Hypothetical HK road cut, joint-bound block detachment, bolts versus rockfall interception.",
+        "difficultyRationale": "a: Requires structural geometry and different modes of block movement.; b: Trade-off source stabilisation vs interception with two engineering limits.",
+        "predictedPctByLeaf": {
+          "a": {
+            "pct": 45,
+            "rationale": "Requires structural geometry and different modes of block movement. Author estimate of full-credit attainment, uncalibrated."
+          },
+          "b": {
+            "pct": 35,
+            "rationale": "Trade-off source stabilisation vs interception with two engineering limits. Author estimate of full-credit attainment, uncalibrated."
+          }
+        },
+        "difficultyByLeaf": {
+          "a": {
+            "marks": 6,
+            "designPoints": 24,
+            "points": 24,
+            "rating": 4,
+            "rationale": "Requires structural geometry and different modes of block movement."
+          },
+          "b": {
+            "marks": 6,
+            "designPoints": 26.5,
+            "points": 27.0,
+            "rating": 4.5,
+            "rationale": "Trade-off source stabilisation vs interception with two engineering limits."
+          }
+        }
+      }
+    },
+    {
+      "questionNumber": 6,
+      "section": "F",
+      "topicCode": "WC",
+      "crossTopics": [],
+      "elective": "WC",
+      "marks": 12,
+      "stemZh": "某虛構沿岸農業區的降雨集中於數個月份。淡水地下水供應農田及居民；附近濕地亦依賴地下水排出。某年全年降雨量接近平均，但雨季開始較遲，數場強降雨在雨季末出現。",
+      "stemEn": "A fictional coastal farming district receives rainfall concentrated in a few months. Fresh groundwater supplies farms and households; nearby wetlands also depend on groundwater discharge. In one year annual rainfall is near average, but the wet season starts late and several intense storms occur towards its end.",
+      "figures": [],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "questionTextZh": "解釋該年仍可能出現農業及生活用水短缺的原因，以及對沿岸地下水的影響。 (6 分)",
+          "questionTextEn": "Explain why agricultural and domestic water shortages may still occur in that year, and the effects on coastal groundwater. (6 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 6,
+          "questionTextZh": "試討論長遠而言，限制旱季抽取地下水是否較增設雨水貯存設施更能保障該地區的供水及濕地。 (6 分)",
+          "questionTextEn": "Discuss whether restricting dry-season groundwater abstraction is more effective than adding rainwater storage in safeguarding the district’s water supply and wetlands in the long run. (6 marks)",
+          "task": "discuss",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": true,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": false,
+      "difficultyGrade": 4.5,
+      "difficultyScore": 4.5,
+      "_verify": {
+        "reference": "2015 P2 Q7",
+        "reference-skeleton": "Explain favourable Hong Kong logistics factors → assess ZDR infrastructure effects.",
+        "skeleton": "Separate annual rain from timing and effective recharge → trace water quantity and salinity feedback → compare withdrawal controls and capture of otherwise lost storm runoff under ecological discharge needs.",
+        "skeleton-differs": "Seasonal recharge and quality constraints replace logistics and regional infrastructure.",
+        "motif": "competing constraints: usable water timing, water quality and groundwater-dependent wetland",
+        "setting": "Fictional coastal groundwater district, late intense wet season, pumping vs rainfall storage.",
+        "difficultyRationale": "a: Normal total masks timing, runoff and water quality.; b: Supply and demand measures interact through head and ecological discharge.",
+        "predictedPctByLeaf": {
+          "a": {
+            "pct": 42,
+            "rationale": "Normal total masks timing, runoff and water quality. Author estimate of full-credit attainment, uncalibrated."
+          },
+          "b": {
+            "pct": 35,
+            "rationale": "Supply and demand measures interact through head and ecological discharge. Author estimate of full-credit attainment, uncalibrated."
+          }
+        },
+        "difficultyByLeaf": {
+          "a": {
+            "marks": 6,
+            "designPoints": 24,
+            "points": 25.5,
+            "rating": 4.25,
+            "rationale": "Normal total masks timing, runoff and water quality."
+          },
+          "b": {
+            "marks": 6,
+            "designPoints": 26.5,
+            "points": 27.0,
+            "rating": 4.5,
+            "rationale": "Supply and demand measures interact through head and ecological discharge."
+          }
+        }
+      }
+    },
+    {
+      "questionNumber": 7,
+      "section": "F",
+      "topicCode": "TR",
+      "crossTopics": [],
+      "elective": "TR",
+      "marks": 12,
+      "stemZh": "某香港假設市區有兩片土地利用相異的地帶。住宅主要位於西面，東面有早班及晚班交替的工場；中間的商業街有大量短時泊車需求，巴士亦經該街往返兩地。部分早班工人上班時首班巴士尚未開出。",
+      "stemEn": "A hypothetical Hong Kong urban district has two contrasting land-use zones. Housing is mainly in the west and factories with early and late shifts are in the east. The commercial street between them has substantial short-stay parking demand and carries buses between the zones. Some early-shift workers start before the first bus runs.",
+      "figures": [],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "questionTextZh": "解釋該區土地利用形態和活動時間如何共同引起不同時段及路段的交通問題。 (6 分)",
+          "questionTextEn": "Explain how land-use patterns and the timing of activities combine to produce transport problems at different times and road sections. (6 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 6,
+          "questionTextZh": "試討論若政府提高商業街的泊車收費，長遠紓緩區內運輸問題的成效是否較推行巴士優先措施大。 (6 分)",
+          "questionTextEn": "Discuss whether increasing parking charges on the commercial street would be more effective than bus-priority measures in alleviating the district’s transport problems in the long run. (6 marks)",
+          "task": "discuss",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": true,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": true,
+      "difficultyGrade": 4.25,
+      "difficultyScore": 4.25,
+      "_verify": {
+        "reference": "2015 P2 Q8",
+        "reference-skeleton": "Explain manufacturing challenges since 1990 → assess brand-marketing effectiveness.",
+        "skeleton": "Infer direction and timing of commuting from spatial separation and shift schedule → distinguish parking search from through-flow delay → test policy against service-hour exclusion and displacement.",
+        "skeleton-differs": "Timed accessibility and distinct traffic-generating processes replace manufacturing marketing.",
+        "motif": "inverse: recover problem timing and location from land use and operating schedules",
+        "setting": "Hypothetical HK shift-work district, housing west, factories east, commercial street parking and buses.",
+        "difficultyRationale": "a: Two activity schedules and through versus destination flows must be linked.; b: Charges and priority address different mechanisms; access gap changes ranking.",
+        "predictedPctByLeaf": {
+          "a": {
+            "pct": 46,
+            "rationale": "Two activity schedules and through versus destination flows must be linked. Author estimate of full-credit attainment, uncalibrated."
+          },
+          "b": {
+            "pct": 35,
+            "rationale": "Charges and priority address different mechanisms; access gap changes ranking. Author estimate of full-credit attainment, uncalibrated."
+          }
+        },
+        "difficultyByLeaf": {
+          "a": {
+            "marks": 6,
+            "designPoints": 24,
+            "points": 24,
+            "rating": 4,
+            "rationale": "Two activity schedules and through versus destination flows must be linked."
+          },
+          "b": {
+            "marks": 6,
+            "designPoints": 26.5,
+            "points": 27.0,
+            "rating": 4.5,
+            "rationale": "Charges and priority address different mechanisms; access gap changes ranking."
+          }
+        }
+      }
+    },
+    {
+      "questionNumber": 8,
+      "section": "F",
+      "topicCode": "ZD",
+      "crossTopics": [],
+      "elective": "ZD",
+      "marks": 12,
+      "stemZh": "珠江三角洲某假設工業區的企業由製造低價標準金屬零件轉向小批量高精度零件。舊工場的清洗及表面處理設備仍在使用，新訂單要求更嚴格的品質記錄。部分工場租用短期租約的樓面。",
+      "stemEn": "In a hypothetical industrial district in the Zhujiang Delta, firms shift from low-priced standard metal parts to small batches of precision parts. Old cleaning and surface-treatment equipment remains in use, and new orders require stricter quality records. Some workshops occupy premises on short leases.",
+      "figures": [],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "questionTextZh": "描述及解釋上述工業升級如何改變區內的勞工、土地及環境管理需求。 (6 分)",
+          "questionTextEn": "Describe and explain how this industrial upgrading changes labour, land and environmental management requirements in the district. (6 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 6,
+          "questionTextZh": "試討論長遠而言，政府資助企業改用封閉循環清洗設備，是否較提供共用清洗及廢水處理服務更能促進該區的綠色製造。 (6 分)",
+          "questionTextEn": "Discuss whether government subsidies for closed-loop cleaning equipment would promote green manufacturing in the district more effectively than shared cleaning and wastewater-treatment services in the long run. (6 marks)",
+          "task": "discuss",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": true,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": true,
+      "difficultyGrade": 4.25,
+      "difficultyScore": 4.25,
+      "_verify": {
+        "reference": "2015 P2 Q5",
+        "reference-skeleton": "Explain intense granite weathering → discuss relative role of weathering in Hong Kong relief.",
+        "skeleton": "Trace precision-batch transition to changing skill, space and contamination control → compare private process-specific capital with shared treatment under tenure and quality constraints → judge by residual waste load.",
+        "skeleton-differs": "Industrial process and tenure replace geomorphological weathering.",
+        "motif": "competing constraints: tenure, floor space, process compatibility and technology cost",
+        "setting": "Hypothetical ZDR precision-metal small workshops, closed-loop cleaning versus shared service.",
+        "difficultyRationale": "a: Links upgrading with environmental quality control rather than generic productivity.; b: Different lease horizons and quality constraints change policy ranking.",
+        "predictedPctByLeaf": {
+          "a": {
+            "pct": 46,
+            "rationale": "Links upgrading with environmental quality control rather than generic productivity. Author estimate of full-credit attainment, uncalibrated."
+          },
+          "b": {
+            "pct": 35,
+            "rationale": "Different lease horizons and quality constraints change policy ranking. Author estimate of full-credit attainment, uncalibrated."
+          }
+        },
+        "difficultyByLeaf": {
+          "a": {
+            "marks": 6,
+            "designPoints": 24,
+            "points": 24,
+            "rating": 4,
+            "rationale": "Links upgrading with environmental quality control rather than generic productivity."
+          },
+          "b": {
+            "marks": 6,
+            "designPoints": 26.5,
+            "points": 27.0,
+            "rating": 4.5,
+            "rationale": "Different lease horizons and quality constraints change policy ranking."
+          }
+        }
+      }
+    }
+  ]
+}

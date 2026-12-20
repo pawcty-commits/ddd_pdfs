@@ -1,0 +1,55 @@
+{
+  "paperTitleZh": "生物 全新模擬卷 — 卷二 丁部 生物工程",
+  "paperTitle": "Biology Mock — Paper 2 Section D Biotechnology",
+  "durationMinutes": 60,
+  "totalMarks": 20,
+  "questions": [
+    {
+      "questionNumber": 4,
+      "section": "D",
+      "categoryZh": "生物工程",
+      "categoryEn": "Biotechnology",
+      "difficultyGrade": "中難",
+      "figureSpecId": null,
+      "totalMarks": 20,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "(a)\n研究員在林地收集某種雀鳥自然脫落的新鮮羽毛，藉 DNA 指紋分析辨認個體。兩次調查的範圍、時段長度及搜尋方法相同。羽毛所附的細胞提供 DNA。研究員以聚合酶鏈反應擴增三個具變異的 DNA 區域，然後用凝膠電泳分析。下表列出每個樣本在各區域所檢出的 DNA 片段長度。為以下的計算，假設同一個體的三區域組合相同，不同個體的組合不同，且沒有測試誤差。\n\n| 調查 | 羽毛樣本 | 區域 I (bp) | 區域 II (bp) | 區域 III (bp) |\n| $1$ | A | $120,\\,128$ | $204,\\,212$ | $156,\\,160$ |\n| $1$ | B | $124,\\,132$ | $200,\\,208$ | $152,\\,164$ |\n| $1$ | C | $120,\\,128$ | $204,\\,212$ | $156,\\,160$ |\n| $1$ | D | $120,\\,128$ | $200,\\,212$ | $152,\\,160$ |\n| $2$ | E | $124,\\,132$ | $200,\\,208$ | $152,\\,164$ |\n| $2$ | F | $116,\\,128$ | $204,\\,216$ | $156,\\,164$ |\n| $2$ | G | $120,\\,128$ | $204,\\,212$ | $156,\\,160$ |\n| $2$ | H | $116,\\,128$ | $204,\\,216$ | $156,\\,164$ |\n\n(b)\n某食品工場研發一種檢測致敏蛋白質 X 的方法。單克隆抗體能與 X 的一個特定部分結合；結合的抗體越多，儀器所記錄的訊號越強。研究員懷疑加熱食物會影響測試。所有樣本均以同一不含 X 的食品混合物製備，加入 X 的樣本各加入相同質量的 X。加熱組經相同加熱處理，冷卻後才測試。用另一種不依賴抗體結合的方法證實 P、Q、S 和 T 中的 X 來源蛋白質總量相若；這方法不反映蛋白質形狀。\n\n| 樣本 | 食品混合物的處理 | X 的加入時間 | 抗體測試訊號（隨意單位） |\n| P | 未加熱 | 製備時加入 | $90$ |\n| Q | 經加熱 | 加熱前加入 | $12$ |\n| R | 經加熱 | 不加入 | $2$ |\n| S | 經加熱 | 冷卻後加入 | $86$ |\n| T | 未加熱 | 測試前加入 | $91$ |\n\n工場暫以訊號達 $30$ 隨意單位或以上為陽性結果。\n描述凝膠電泳如何使 DNA 片段形成可作比較的帶，並以表中 A 和 D 為例，說明比較不同區域的重要性。（3 分）",
+          "questionTextEn": "(a)\nResearchers collect freshly shed feathers of a bird species in a woodland and identify individuals using DNA fingerprinting. The area, duration and search method are the same on both surveys. Cells attached to the feathers provide DNA. Three variable DNA regions are amplified by polymerase chain reaction and analysed by gel electrophoresis. The table shows DNA fragment lengths detected in each region for each sample. For the calculation below, assume that the combined three-region profile is identical within an individual but differs between individuals, with no testing error.\n\n| Survey | Feather sample | Region I (bp) | Region II (bp) | Region III (bp) |\n| $1$ | A | $120,\\,128$ | $204,\\,212$ | $156,\\,160$ |\n| $1$ | B | $124,\\,132$ | $200,\\,208$ | $152,\\,164$ |\n| $1$ | C | $120,\\,128$ | $204,\\,212$ | $156,\\,160$ |\n| $1$ | D | $120,\\,128$ | $200,\\,212$ | $152,\\,160$ |\n| $2$ | E | $124,\\,132$ | $200,\\,208$ | $152,\\,164$ |\n| $2$ | F | $116,\\,128$ | $204,\\,216$ | $156,\\,164$ |\n| $2$ | G | $120,\\,128$ | $204,\\,212$ | $156,\\,160$ |\n| $2$ | H | $116,\\,128$ | $204,\\,216$ | $156,\\,164$ |\n\n(b)\nA food factory develops a test for allergenic protein X. A monoclonal antibody binds to a particular part of X; the greater the amount of antibody bound, the stronger the instrument signal. Researchers suspect that heating the food affects the test. All samples are prepared from the same food mixture initially free of X, and equal masses of X are added to the samples receiving X. Heated samples undergo the same heat treatment and are tested after cooling. A separate method independent of antibody binding confirms similar amounts of protein material derived from X in P, Q, S and T; this method does not measure protein shape.\n\n| Sample | Treatment of food mixture | Time of addition of X | Antibody test signal (arbitrary units) |\n| P | Unheated | Added during preparation | $90$ |\n| Q | Heated | Added before heating | $12$ |\n| R | Heated | Not added | $2$ |\n| S | Heated | Added after cooling | $86$ |\n| T | Unheated | Added before test | $91$ |\n\nThe factory provisionally defines a signal of $30$ arbitrary units or above as positive.\nDescribe how gel electrophoresis produces comparable bands of DNA fragments, and use samples A and D to illustrate the importance of comparing different regions. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "計算兩次調查合共辨認的不同個體數，以及第一次調查已辨認的個體中，在第二次調查再被辨認的百分率。（3 分）",
+          "questionTextEn": "Calculate the total number of different individuals identified over both surveys and the percentage of individuals identified on the first survey that were identified again on the second. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(iii)",
+          "questionTextZh": "解釋為什麼這種調查不能確定未在第二次調查被辨認的個體已死亡，並解釋在實際 DNA 指紋分析中如何降低錯誤辨認個體的風險。（4 分）",
+          "questionTextEn": "Explain why the survey cannot establish that an individual not identified on the second survey has died, and explain how the risk of incorrect individual identification can be reduced in actual DNA fingerprinting. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "解釋為什麼單克隆抗體適合用於檢測蛋白質 X。（3 分）",
+          "questionTextEn": "Explain why monoclonal antibodies are suitable for detecting protein X. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "研究員提出兩個解釋：加熱使 X 較難與抗體結合；或加熱使食物混合物本身干擾抗體測試。參考表中資料，推斷哪個解釋較獲支持。（3 分）",
+          "questionTextEn": "Researchers propose two explanations: heating makes X less able to bind the antibody, or heating makes the food mixture itself interfere with the antibody test. With reference to the data, deduce which explanation is better supported. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "工場計劃單憑上述抗體測試的陰性結果，判斷經加熱食品不含 X。評價這個做法。（4 分）",
+          "questionTextEn": "The factory plans to use a negative result from this antibody test alone to decide that heat-processed food contains no X. Evaluate this practice. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    }
+  ]
+}

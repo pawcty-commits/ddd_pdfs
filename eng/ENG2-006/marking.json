@@ -1,0 +1,202 @@
+{
+  "setId": "ENG2-006",
+  "questions": {
+    "1": {
+      "taskRequirements": {
+        "mustInclude": [
+          "Recommend either package and compare its cost, capacity and hire time with the alternative using the notice.",
+          "Present a workable rotation allowing all 30 pupils at least five minutes of individual viewing, within the chosen hire time and budget."
+        ],
+        "genreFeatures": [
+          "Appropriate greeting and sign-off for a teacher.",
+          "Open with a clear recommendation.",
+          "Concise paragraphs linking figures to a practical plan."
+        ],
+        "registerTone": "Respectful and direct, with a helpful rather than demanding tone.",
+        "pitfalls": [
+          "Combining packages despite the explicit restriction.",
+          "Confusing hire duration with individual viewing time.",
+          "Ignoring changeovers or assuming that all pupils can view simultaneously.",
+          "Listing figures without using them to justify the recommendation."
+        ]
+      },
+      "bandGuide": {
+        "content": {
+          "high": "Compares both packages accurately, explains trade-offs and demonstrates a feasible rotation meeting the five-minute minimum.",
+          "mid": "Recommends a package with some relevant figures but gives limited comparison or a vague rotation.",
+          "low": "Expresses a preference with little numerical support and fails to establish individual viewing time."
+        },
+        "language": {
+          "high": "Uses precise comparative and conditional language in a courteous email.",
+          "mid": "Communicates a basic recommendation with repeated structures or awkward numerical explanations.",
+          "low": "Frequent errors and vague references obscure the recommendation and instructions."
+        },
+        "organisation": {
+          "high": "Moves naturally from recommendation to quantified comparison and practical rotation, with a fitting close.",
+          "mid": "Has recognisable email sections but links between figures and the proposed plan are weak.",
+          "low": "Ideas and figures are scattered; the teacher must infer the plan."
+        },
+        "notes": "Either package is acceptable. For A, five pupils per microscope need at least 25 of 35 minutes; for B, three pupils per microscope need at least 15 of 20 minutes. Accept any feasible allocation and reasonable supporting details; no particular activity during waiting time is required."
+      }
+    },
+    "2": {
+      "taskRequirements": {
+        "mustInclude": [
+          "Discuss reasons for and against requiring every secondary pupil to learn to cook a simple meal before graduation.",
+          "Identify the existing lessons that the exactly six released annual hours replace and weigh the educational trade-off.",
+          "Explain how the proposed arrangement operates within those same six hours, with rotations or grouping that keep occupancy at or below 18 in the sole teaching kitchen without hiring extra staff.",
+          "Address pupils who already cook at home and pupils with dietary restrictions within the proposed arrangement.",
+          "State a reasoned personal position on the requirement."
+        ],
+        "genreFeatures": [
+          "Discursive introduction identifying the requirement and practical constraints.",
+          "Reasoned discussion of both sides, with a feasible arrangement evaluated rather than a bare list of benefits.",
+          "Concluding judgement that follows from the trade-offs."
+        ],
+        "registerTone": "Formal, measured and analytical, with qualified claims and clear explanations of practical arrangements.",
+        "pitfalls": [
+          "Recycling a generic essay on life skills and treating the limits as incidental.",
+          "Adding after-school lessons or failing to identify the lessons displaced.",
+          "Assuming a second kitchen, more than 18 pupils in the kitchen at once, or additional hired staff.",
+          "Saying groups will rotate without explaining how their turns fit into the six hours.",
+          "Treating experienced home cooks as beginners or offering a single compulsory recipe regardless of dietary needs.",
+          "Giving only one side or concluding without a reasoned judgement."
+        ]
+      },
+      "bandGuide": {
+        "content": {
+          "high": "Balances the educational case for and against compulsion and integrates exactly six hours of displaced lessons, a credible time-and-capacity rotation with existing staffing, and suitable provision for experienced cooks and pupils with dietary restrictions into one feasible scheme. Evaluates that scheme to justify the conclusion.",
+          "mid": "Discusses both sides and gives at least a workable grouping or rotation that fits within the six hours and the 18-pupil limit without extra hires. Names the displaced lessons and attempts the pupil-group requirements, although the trade-off, integration or explanation may be uneven. A superficial capacity mention without a workable response does not qualify for mid Content.",
+          "low": "Offers generic claims or partial discussion; merely mentions capacity or groups without showing a workable response within the six hours, breaches the capacity or staffing limit, or substantially misunderstands the task. Superficial mention of the capacity constraint places Content in this band even if other arguments are relevant."
+        },
+        "language": {
+          "high": "Uses a range of accurate structures, precise timetable and grouping vocabulary, and appropriately qualified evaluative language to communicate the scheme and its limitations.",
+          "mid": "Uses mostly intelligible language to explain the rotation and arguments, but repeated sentence patterns or errors in agreement, word forms and comparisons limit precision.",
+          "low": "Frequent basic errors and restricted vocabulary obscure timing, grouping or relationships between ideas."
+        },
+        "organisation": {
+          "high": "Develops both sides logically, linking the timetable and kitchen constraints to inclusion and the final judgement rather than isolating them as afterthoughts.",
+          "mid": "Recognisable discursive paragraphs, with a broadly followable rotation explanation but mechanical transitions or loosely connected pupil-group points.",
+          "low": "Repeats or loosely lists reasons; the timetable or kitchen details interrupt rather than develop the argument, and the ending is weakly connected."
+        },
+        "notes": "Either conclusion is acceptable, including opposition to a universal requirement after evaluating a feasible limited scheme. No school or cohort size, recipe, particular displaced subject, precise number of rotations or method of assessment is prescribed. Accept reasonable stated assumptions and workable arrangements with existing staff, provided the total released time remains exactly six hours, no more than 18 pupils use the sole kitchen at any one time, and no extra staff are hired. Evaluate feasibility on the candidate’s stated assumptions. No penalty for not using a particular illustrative class size. Extra length earns no credit."
+      }
+    },
+    "3": {
+      "taskRequirements": {
+        "mustInclude": [
+          "Explain the one-month Friday-lunch trial and urgent-call exception.",
+          "Explain the reasons for the trial and encourage cooperation.",
+          "Explain how feedback is collected, including the deadline on the Monday after the final Friday.",
+          "Explain that permanence requires support from at least 70% of respondents."
+        ],
+        "genreFeatures": [
+          "Direct greeting and audience address.",
+          "Speakable sentences with practical instructions.",
+          "Inclusive appeal for participation and feedback."
+        ],
+        "registerTone": "Conversational but respectful, inclusive rather than punitive.",
+        "pitfalls": [
+          "Proposing an immediate permanent ban or a whole-day ban.",
+          "Ignoring urgent calls.",
+          "Giving no feedback method or omitting the Monday deadline.",
+          "Confusing 70% of respondents with 70% of the entire school or treating permanence as automatic regardless of results."
+        ]
+      },
+      "bandGuide": {
+        "content": {
+          "high": "Makes the trial practical, explains its rationale and gives a usable feedback mechanism, exact deadline and threshold.",
+          "mid": "Addresses arrangements and reasons but feedback, deadline or criterion is weakly explained.",
+          "low": "Discusses phones generally without making the trial, feedback or decision rule usable."
+        },
+        "language": {
+          "high": "Uses accurate instructions, audience-sensitive persuasion and varied spoken patterns.",
+          "mid": "Uses understandable but repetitive spoken language, with occasional awkward directions.",
+          "low": "Frequent basic errors and inappropriate commands undermine communication."
+        },
+        "organisation": {
+          "high": "Moves from shared experience through arrangements and reasons to deadline, decision rule and appeal.",
+          "mid": "Recognisable speech, mostly ordered, but transitions and decision explanation are mechanical.",
+          "low": "Ideas are scattered and audience directions hard to locate."
+        },
+        "notes": "Accept any feasible feedback arrangement and implementation consistent with the one-month trial, urgent-call exception, Monday deadline and 70% threshold among respondents. No minimum turnout or statistical calculation is required."
+      }
+    },
+    "4": {
+      "taskRequirements": {
+        "mustInclude": [
+          "Propose one specific paper-planner scheme covering 60 pupils with a cost plan within HK$900.",
+          "Explain the scheme’s benefits compared with phone apps.",
+          "Respond directly to the principal’s claim that free apps already do the job."
+        ],
+        "genreFeatures": [
+          "Formal salutation and complimentary close.",
+          "State the purpose and proposal early.",
+          "Use clear supporting paragraphs and a courteous request."
+        ],
+        "registerTone": "Formal and respectful, practical rather than confrontational.",
+        "pitfalls": [
+          "Writing an article about a trend rather than a letter to the principal.",
+          "Proposing a scheme without specifying how it serves 60 pupils.",
+          "Exceeding the budget or leaving the cost impossible to assess.",
+          "Dismissing apps without answering the free-app objection."
+        ]
+      },
+      "bandGuide": {
+        "content": {
+          "high": "Presents a concrete affordable scheme, demonstrates the cost and distinguishes paper’s benefits from apps while acknowledging the objection.",
+          "mid": "Gives a recognisable proposal and relevant benefits, but cost, scope or counter-argument lacks development.",
+          "low": "Expresses liking for paper without a viable scheme or response to the objection."
+        },
+        "language": {
+          "high": "Uses precise cost and comparison language, persuasive but courteous phrasing and accurate varied structures.",
+          "mid": "Simple formal language communicates the main request, with awkward expressions and repetitive comparison.",
+          "low": "Frequent errors and informal or demanding phrasing obscure the proposal."
+        },
+        "organisation": {
+          "high": "Leads with the request, develops the affordable scheme and responds logically to the objection before a courteous close.",
+          "mid": "Recognisable letter with some focused paragraphs, though cost and rebuttal may feel disconnected.",
+          "low": "Loose paragraphs and weak letter conventions make the request difficult to follow."
+        },
+        "notes": "Accept any single feasible scheme serving 60 pupils within HK$900. Invented unit prices are acceptable if clearly proposed and arithmetic is correct. Do not require a particular planner design, trial duration or assessment method."
+      }
+    },
+    "5": {
+      "taskRequirements": {
+        "mustInclude": [
+          "Begin with the supplied sentence verbatim.",
+          "Develop an unexpected encounter and make the umbrella significant to the plot.",
+          "Bring the story to a meaningful conclusion."
+        ],
+        "genreFeatures": [
+          "A consistent narrative viewpoint.",
+          "A developed sequence of events, with dialogue or description where effective."
+        ],
+        "registerTone": "Engaging narrative prose, with a register suited to characters and events.",
+        "pitfalls": [
+          "Treating the umbrella as a decorative detail only.",
+          "Omitting or changing the prescribed opening.",
+          "Writing a long description of being in a lift without a developed encounter."
+        ]
+      },
+      "bandGuide": {
+        "content": {
+          "high": "Builds a credible encounter around the umbrella, develops tension or discovery and delivers a satisfying resolution.",
+          "mid": "Provides a recognisable encounter and resolution but develops motivations or the umbrella connection only superficially.",
+          "low": "Produces disconnected events or an incidental umbrella with little development of the encounter."
+        },
+        "language": {
+          "high": "Uses controlled narrative tense, precise description and natural dialogue with varied sentence patterns.",
+          "mid": "Meaning is clear but tense control, dialogue or descriptive language is uneven.",
+          "low": "Frequent basic errors and limited vocabulary obscure the narrative sequence or characters’ actions."
+        },
+        "organisation": {
+          "high": "Opening, complication, discovery and resolution are effectively connected; pacing and paragraphing support the narrative.",
+          "mid": "Events are mostly chronological but transitions or the climax are underdeveloped.",
+          "low": "Events are loosely connected, repeated or resolved abruptly without preparation."
+        },
+        "notes": "Accept any credible genre of story consistent with the supplied opening and the umbrella’s significance. A title, moral, specific setting and exact type of ending are not required."
+      }
+    }
+  }
+}

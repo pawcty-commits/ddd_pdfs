@@ -1,0 +1,301 @@
+{
+  "paperTitleZh": "企會財 全新模擬卷 — 卷二甲（會計單元）",
+  "paperTitle": "BAFS Mock — Paper 2A (Accounting)",
+  "durationMinutes": 150,
+  "totalMarks": 88,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "A",
+      "categoryZh": "財務會計",
+      "categoryEn": "Financial Accounting",
+      "difficultyGrade": 4.5,
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港一家提供地下電纜定位服務的獨資商號於 2026 年 8 月 31 日編製試算表，借貸兩方總額不相等。下表列出結帳分錄前的草擬結餘。\n\n草擬帳戶結餘\n帳戶 | 借方 $ | 貸方 $\n銀行存款 | 36 400 | \n設備 | 100 400 | \n應收貨款 | 7 100 | \n營業費用 | 49 600 | \n服務收益 |  | 116 400\n資本 |  | 65 000\n應付貨款 |  | 22 600\n\n覆核發現：\n(1) 一項服務發票的金額已正確貸記服務收益，但借記顧客帳戶時誤記為 $6 900。發票的正確金額未能即時查閱。\n(2) 由應收帳款分類帳編製應收貨款總額時，一個 $3 900 的借方結餘被當作貸方結餘。此結餘與 (1) 的顧客帳戶無關。\n(3) 一項 $8 400 的設備例行修理費已正確貸記銀行存款，但誤借記設備帳。\n除以上各項外，帳戶結餘均正確。商號尚未開設暫記帳，毋須作其他期末調整。\n試：\n編製更正後的試算表。 (4 分)",
+          "questionTextEn": "A Hong Kong sole proprietorship providing underground cable location services prepared a trial balance on 31 August 2026. Its two sides did not agree. The table shows the draft balances before closing entries.\n\nDraft account balances\nAccount | Dr $ | Cr $\nCash at bank | 36 400 | \nEquipment | 100 400 | \nTrade receivables | 7 100 | \nOperating expenses | 49 600 | \nService revenue |  | 116 400\nCapital |  | 65 000\nTrade payables |  | 22 600\n\nA review revealed the following:\n(1) A service invoice was correctly credited to service revenue but posted to the customer’s account as $6 900. The correct invoice amount is not immediately available.\n(2) In compiling total trade receivables from the sales ledger, a debit balance of $3 900 was treated as a credit balance. It relates to a different customer from (1).\n(3) A routine equipment repair costing $8 400 was correctly credited to cash at bank but debited to equipment.\nApart from the above, the balances are correct. No suspense account has been opened and no other period-end adjustment is required.\nREQUIRED:\nPrepare the corrected trial balance. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b",
+          "questionTextZh": "計算 (1) 的服務發票正確金額，並解釋 (2) 對草擬試算表差額的影響。 (2 分)",
+          "questionTextEn": "Calculate the correct amount of the service invoice in (1), and explain the effect of (2) on the draft trial balance difference. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "簿記員更正了 (2) 及 (3)，卻建議把服務收益調低至試算表平衡，而不更正 (1) 的顧客帳戶。與正確做法比較，說明該建議對本期淨利及期末營運資金的影響，並列出各項差額。 (2 分)",
+          "questionTextEn": "The bookkeeper corrects (2) and (3), but proposes reducing service revenue until the trial balance agrees rather than correcting the customer’s account in (1). Compared with the correct treatment, explain the effects on net profit and closing working capital, stating the amount of each difference. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "section": "A",
+      "categoryZh": "成本會計",
+      "categoryEn": "Cost Accounting",
+      "difficultyGrade": 4,
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港一家窗簾配重鏈生產商採用先進先出法為製成品估值。下表為截至 2026 年 6 月 30 日止季度的資料。沒有期初或期末在製品存貨。期初製成品的單位成本包括上季度吸收的固定生產間接成本。所有售出製成品的售價相同。\n\n季度資料\n項目 | 數量／金額\n期初製成品（件） | 150\n期初製成品每件吸收成本 | $62\n其中：每件固定生產間接成本 | $14\n本季生產量（件） | 850\n本季銷售量（件） | 760\n每件售價 | $98\n本季每件預定固定生產間接成本吸收額 | $18\n本季實際固定生產間接成本 | $16 320\n每售出一件的變動銷售費用 | $9\n固定銷售費用 | $4 300\n按吸收成本法計算的淨利（已調整少吸收或多吸收額） | $13 980\n\n試：\n計算本季每件製成品的變動生產成本。 (2 分)",
+          "questionTextEn": "A Hong Kong curtain-weight chain manufacturer values finished goods using FIFO. The table gives data for the quarter ended 30 June 2026. There is no opening or closing work in progress. The unit cost of opening finished goods includes fixed production overheads absorbed in the preceding quarter. All finished units sold have the same selling price.\n\nQuarterly data\nItem | Quantity / amount\nOpening finished goods (units) | 150\nAbsorption cost per opening unit | $62\nOf which: fixed production overhead per unit | $14\nUnits produced | 850\nUnits sold | 760\nSelling price per unit | $98\nPredetermined fixed production overhead absorbed per unit this quarter | $18\nActual fixed production overheads | $16 320\nVariable selling expense per unit sold | $9\nFixed selling expenses | $4 300\nAbsorption costing net profit (after adjustment for under- or over-absorption) | $13 980\n\nREQUIRED:\nCalculate the variable production cost per unit of finished goods produced this quarter. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "編製截至 2026 年 6 月 30 日止季度按邊際成本法計算的損益表。 (4 分)",
+          "questionTextEn": "Prepare the marginal costing income statement for the quarter ended 30 June 2026. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "c",
+          "questionTextZh": "假設本季銷售量為 850 件，其他資料不變（淨利隨銷售量調整）。解釋兩種成本法計算的淨利是否相同，並計算兩者的差額。 (2 分)",
+          "questionTextEn": "Suppose sales this quarter were 850 units, with all other data unchanged (net profit changes with sales volume). Explain whether the two costing methods would report equal net profits and calculate the difference. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "section": "A",
+      "categoryZh": "財務會計",
+      "categoryEn": "Financial Accounting",
+      "difficultyGrade": 4.5,
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港一家銷售顯微鏡玻片的有限公司於每年 9 月 30 日結帳。設備按直線法逐月計算折舊，購入並投入使用的月份計折舊，變賣月份不計折舊；折舊不超過成本減殘值。下表為兩部包裝設備的資料。\n\n設備資料\n項目 | 甲 | 乙\n購入及投入使用日期 | 2022 年 10 月 1 日 | 2024 年 3 月 1 日\n成本 | $96 000 | $132 000\n殘值 | $12 000 | $12 000\n使用年限（年） | 4 | 5\n\n2026 年 2 月 1 日，乙設備以 $95 000 售出並收妥款項。甲設備一直使用至 2026 年 9 月 30 日；公司同意於 2026 年 10 月 1 日以 $18 400 交付甲設備，屆時擁有權才轉移。顧客於 9 月 28 日支付訂金 $6 400，餘款於交付時支付。\n截至 2026 年 9 月 30 日止年度的草擬淨利為 $168 500，已把乙設備全部售價及甲設備訂金計作收益，但未記錄本年度兩部設備的折舊或乙設備的其餘變賣分錄。以往年度折舊已正確記錄；其他資料均正確，忽略稅項。\n試：\n計算本年度甲、乙設備各自的折舊費用，以及乙設備於變賣日的帳面淨值。 (3 分)",
+          "questionTextEn": "A Hong Kong limited company wholesaling microscope slides closes its accounts on 30 September each year. Equipment is depreciated monthly on a straight-line basis, charging depreciation from the month of acquisition and use but not in the month of disposal; accumulated depreciation cannot exceed cost less residual value. The table gives details of two packing machines.\n\nEquipment data\nItem | X | Y\nDate acquired and brought into use | 1 October 2022 | 1 March 2024\nCost | $96 000 | $132 000\nResidual value | $12 000 | $12 000\nUseful life (years) | 4 | 5\n\nOn 1 February 2026 machine Y was sold for $95 000 and the proceeds were received. Machine X remained in use through 30 September 2026. The company agreed to deliver X for $18 400 on 1 October 2026, when ownership would pass. The buyer paid a deposit of $6 400 on 28 September and will pay the balance on delivery.\nDraft net profit for the year ended 30 September 2026 is $168 500. It includes the entire proceeds of Y and the deposit on X as revenue but does not include current-year depreciation on either machine or the other disposal entries for Y. Depreciation in previous years was correctly recorded; all other data are correct. Ignore tax.\nREQUIRED:\nCalculate the depreciation expense for each of X and Y for the current year, and the net book value of Y on its disposal date. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "計算截至 2026 年 9 月 30 日止年度更正後的淨利。 (3 分)",
+          "questionTextEn": "Calculate the corrected net profit for the year ended 30 September 2026. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "假設甲設備改於 2026 年 9 月 30 日交付，擁有權即日轉移，餘款亦於當日收妥。公司本年度按原有折舊政策計算。董事認為更正後的淨利會比原安排增加 $18 400。你是否同意？解釋並計算淨利的實際變動。 (2 分)",
+          "questionTextEn": "Suppose X were instead delivered on 30 September 2026, ownership passed and the balance was received that day. The original depreciation policy applies. A director claims corrected profit would be $18 400 higher than under the original arrangement. Do you agree? Explain and calculate the actual change in profit. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "section": "A",
+      "categoryZh": "財務會計",
+      "categoryEn": "Financial Accounting",
+      "difficultyGrade": 5,
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港一家批發工業用防漏托盤的有限公司擬於下月申請續借銀行貸款。下表為公司於 2026 年 9 月 30 日的草擬財務資料。流動資產中除存貨外，其餘均屬速動資產。非流動銀行貸款內有 $20 000 須於 2027 年 3 月 31 日清還，草擬報表未予分類。\n\n財務資料（草稿）\n項目 | $\n流動資產 | 180 000\n其中：存貨 | 78 000\n流動負債 | 104 000\n\n銀行假設要求審查時流動比率至少為 1.50:1，速動比率至少為 1.00:1。公司計劃先以銀行存款支付應付貨款 $24 000，再以每箱 $480 的現金價出售部分存貨。每箱成本為 $600，存貨可按整箱出售。假設存貨售價僅適用於本次特別清貨，未售存貨的變現淨值不低於成本。除上述事項外，審查前沒有其他交易。銀行存款足以支付貨款。\n試：\n解釋貸款的正確分類及清還 $24 000 應付貨款對兩項比率的影響。參照更正及付款前後的數值作答。比率計至小數後兩位。 (4 分)",
+          "questionTextEn": "A Hong Kong wholesaler of industrial spill trays plans to renew a bank loan next month. The table shows draft financial information as at 30 September 2026. All current assets other than inventory are quick assets. Of the non-current bank loan, $20 000 is due on 31 March 2027 and has not been reclassified in the draft statement.\n\nFinancial information (draft)\nItem | $\nCurrent assets | 180 000\nOf which: inventory | 78 000\nCurrent liabilities | 104 000\n\nAssume the bank requires a current ratio of at least 1.50:1 and a quick ratio of at least 1.00:1 at review. The company plans to pay $24 000 of trade payables from cash at bank, then sell some inventory for cash at $480 per carton. Each carton costs $600 and only whole cartons can be sold. Assume this price applies only to the special clearance sale; unsold inventory has net realisable value at least equal to cost. There are no other transactions before the review. Cash at bank is sufficient to pay the trade payables.\nREQUIRED:\nExplain the effect of correctly classifying the loan and of paying $24 000 of trade payables on both ratios. Refer to the figures before and after the correction and payment. Give ratios to two decimal places. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b",
+          "questionTextZh": "公司按計劃清貨時，計算可同時符合銀行兩項比率要求的最少及最多出售箱數。毋須把比率四捨五入至兩個小數位才作判斷。 (4 分)",
+          "questionTextEn": "Calculate the minimum and maximum numbers of cartons that can be sold under the plan while satisfying both bank ratio requirements. Assess the requirements using unrounded ratios. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "section": "A",
+      "categoryZh": "成本會計",
+      "categoryEn": "Cost Accounting",
+      "difficultyGrade": 4.5,
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港一家防塵刷頭生產商下月需要 400 個配件。商號可自製或一次過向外界購買整批配件。自製每個配件需直接原料 $7、直接人工 $5、變動生產間接成本 $2 及半個機器小時；外購價每個 $18。\n\n下月相關成本比較表（待填）\n項目 | 自製 $ | 外購 $\n直接原料 | ____ | ____\n直接人工及變動生產間接成本 | ____ | ____\n外購成本 | ____ | ____\n放棄的邊際貢獻 | ____ | ____\n相關成本合計 | ____ | ____\n\n下月尚餘 200 個機器小時可用。若外購配件，可用該等機器小時生產另一款刷頭，每件需四分之一個機器小時，售出每件可獲邊際貢獻 $4.50，預計最多售出 600 件。固定生產間接成本分攤額為每個配件 $6，不論採用何方案，固定成本總額不變。假設自製所需直接原料及人工均須另行支付；沒有其他成本或生產限制。\n試：\n完成上表，以比較自製及外購方案的相關成本。 (4 分)",
+          "questionTextEn": "A Hong Kong manufacturer of dusting brush heads needs 400 components next month. It may make them or buy the whole order externally. Making each component requires direct materials of $7, direct labour of $5, variable production overhead of $2 and half a machine hour. The external purchase price is $18 each.\n\nRelevant cost comparison for next month (to complete)\nItem | Make $ | Buy $\nDirect materials | ____ | ____\nDirect labour and variable production overheads | ____ | ____\nExternal purchase cost | ____ | ____\nContribution forgone | ____ | ____\nTotal relevant cost | ____ | ____\n\nThere are 200 machine hours available next month. If the components are bought, these hours can be used to make another brush head, requiring a quarter of a machine hour per unit and earning a contribution of $4.50 per unit sold, with maximum forecast sales of 600 units. Allocated fixed production overhead is $6 per component; total fixed cost is unchanged under either plan. Assume the direct materials and labour for internal manufacture require additional payments; there are no other costs or production constraints.\nREQUIRED:\nComplete the table to compare the relevant costs of making and buying. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b",
+          "questionTextZh": "假設另一款刷頭的最高銷售量改為 300 件。編製簡表列出兩方案的相關成本合計，並建議應採用哪個方案及其可節省的成本。 (2 分)",
+          "questionTextEn": "Suppose maximum sales of the other brush head are revised to 300 units. Complete a brief comparison table showing total relevant costs of both plans, and recommend a plan with its cost saving. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "section": "B",
+      "categoryZh": "成本會計",
+      "categoryEn": "Cost Accounting",
+      "difficultyGrade": 4.5,
+      "figureSpecId": null,
+      "totalMarks": 12,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港一家試管架生產商採用吸收成本法及先進先出法為製成品估值。下表為截至 2026 年 10 月 31 日止月份的資料。商號沒有期初存貨及期末在製品存貨。\n\n月份資料\n項目 | 數量／金額\n生產量（件） | 1 200\n銷售量（件） | 900\n每件售價 | $91\n每件變動生產成本 | $42\n每件預定固定生產間接成本吸收額 | $15\n草擬實際固定生產間接成本 | $19 400\n草擬銷售和行政費用 | $12 800\n\n月末覆核時發現：\n(1) 實際固定生產間接成本中包括展示室租金 $2 400，這項租金與生產無關，亦未計入銷售和行政費用。\n(2) 期末尚未售出的製成品中，80 件有輕微損壞。每件可於修理後以 $55 出售，尚須支付每件修理費 $6 及銷售費用 $4。其餘製成品的變現淨值均高於吸收成本。商號已按吸收成本記錄全部期末製成品，尚未作存貨撇減。存貨撇減列入銷貨成本。\n商號把固定生產間接成本的少吸收或多吸收額調整於當月銷貨成本。\n試：\n就 (1) 及 (2) 編製所需的更正及調整日記分錄。毋須分錄說明。 (4 分)",
+          "questionTextEn": "A Hong Kong test-tube rack manufacturer uses absorption costing and FIFO to value finished goods. The table gives data for the month ended 31 October 2026. There is no opening inventory or closing work in progress.\n\nMonthly data\nItem | Quantity / amount\nUnits produced | 1 200\nUnits sold | 900\nSelling price per unit | $91\nVariable production cost per unit | $42\nPredetermined fixed production overhead absorbed per unit | $15\nDraft actual fixed production overheads | $19 400\nDraft selling and administrative expenses | $12 800\n\nThe month-end review reveals:\n(1) Actual fixed production overheads include $2 400 showroom rent. It is unrelated to production and has not been included in selling and administrative expenses.\n(2) Of unsold finished goods at month end, 80 units are slightly damaged. Each can be sold for $55 after repair, with repair costs of $6 and selling expenses of $4 per unit still to be incurred. The net realisable value of every other finished unit exceeds its absorption cost. All closing finished goods have been recorded at absorption cost; no write-down has been recorded. Inventory write-downs are charged to cost of goods sold.\nUnder- or over-absorbed fixed production overheads are adjusted in cost of goods sold for the month.\nREQUIRED:\nPrepare the necessary correcting and adjusting journal entries for (1) and (2). Narrations are not required. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b",
+          "questionTextZh": "編製截至 2026 年 10 月 31 日止月份更正後按吸收成本法計算的損益表。 (4 分)",
+          "questionTextEn": "Prepare the corrected absorption costing income statement for the month ended 31 October 2026. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "c",
+          "questionTextZh": "若商號為內部分析改用邊際成本法，計算 2026 年 10 月 31 日期末製成品的存貨值，並解釋損壞品在此成本基礎下是否需要撇減。 (2 分)",
+          "questionTextEn": "If the business used marginal costing instead for internal analysis, calculate the closing finished goods inventory value as at 31 October 2026 and explain whether the damaged units need a write-down under this cost basis. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "d",
+          "questionTextZh": "計算改用邊際成本法所得的本月淨利，並解釋淨利差額為何不是期末存貨件數乘以每件固定生產間接成本吸收額。 (2 分)",
+          "questionTextEn": "Calculate this month’s net profit under marginal costing and explain why the profit difference is not simply closing inventory units multiplied by the fixed production overhead absorbed per unit. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "section": "B",
+      "categoryZh": "財務會計",
+      "categoryEn": "Financial Accounting",
+      "difficultyGrade": 4.5,
+      "figureSpecId": null,
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港一家供應食品包裝封口紙的商號於 2026 年 11 月 30 日的銀行存款帳顯示貸方結餘 $8 460。同日銀行月結單顯示透支 $3 200。覆核發現下列全部差異：\n(1) 一名顧客匯款 $6 900 償付貨欠。銀行從匯款扣除代收手續費 $180，只將淨額存入商號帳戶；商號已按 $6 900 記錄收款，未記手續費。\n(2) 銀行按商號的定期付款指示支付服務費 $1 560，商號未有記錄。\n(3) 銀行將到期的定期存款本金 $12 000 連同利息 $700 轉入往來帳戶，商號未有記錄。\n(4) 銀行直接借記 $2 640 清付供應商貨款，商號卻在銀行存款帳記作同額收款。\n(5) 銀行把商號一張 $2 350 的付款支票重複扣帳一次。該支票在商號帳內已正確記錄一次。\n(6) 另一張正確記錄及已兌現的付款支票為 $4 860，但銀行只扣帳 $4 680。\n(7) 一張 $3 480 的顧客支票已於 11 月 30 日存入銀行並記帳，銀行翌月才入帳。\n(8) 另有一張付款支票已在商號帳內正確記錄，至月底仍未兌現；覆核時未能辨認支票副本的金額，惟銀行存款帳的結餘已包括該筆付款。\n銀行確認會在下月更正其錯誤。\n試：\n更新銀行存款帳，並結平帳戶及列出承上結餘。 (6 分)",
+          "questionTextEn": "A Hong Kong supplier of sealing paper for food packaging has a credit balance of $8 460 in its cash at bank account on 30 November 2026. The bank statement on the same date shows an overdraft of $3 200. A review identifies all of the following differences:\n(1) A customer remitted $6 900 to settle a debt. The bank withheld a collection fee of $180 and credited only the net amount; the business recorded the $6 900 receipt but omitted the fee.\n(2) The bank paid a service charge of $1 560 under the business’s standing order; it is unrecorded by the business.\n(3) The bank transferred a matured term deposit principal of $12 000 and interest of $700 into the current account; the business has not recorded this.\n(4) The bank made a direct debit of $2 640 to settle a supplier’s debt, but the business recorded an equal receipt in the cash at bank account.\n(5) The bank debited a payment cheque of $2 350 a second time. The business correctly recorded the cheque once.\n(6) Another correctly recorded and cleared payment cheque is for $4 860, but the bank debited only $4 680.\n(7) A customer cheque of $3 480 was deposited and recorded on 30 November, but the bank credited it in the following month.\n(8) One further payment cheque was correctly recorded by the business but remained unpresented at month end. Its amount cannot be read on the cheque copy during the review, but the balance of the cash at bank account includes the payment.\nThe bank confirms that it will correct its errors next month.\nREQUIRED:\nUpdate the cash at bank account, balance it off and show the balance brought down. (6 marks)",
+          "totalMarks": 6
+        },
+        {
+          "label": "b",
+          "questionTextZh": "由銀行月結單結餘開始，編製 2026 年 11 月 30 日的銀行往來調節表，並求出 (8) 的付款支票金額。 (4 分)",
+          "questionTextEn": "Starting with the bank statement balance, prepare the bank reconciliation statement as at 30 November 2026 and determine the amount of the payment cheque in (8). (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "section": "B",
+      "categoryZh": "成本會計",
+      "categoryEn": "Cost Accounting",
+      "difficultyGrade": 4.5,
+      "figureSpecId": null,
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港一家冷藏箱分隔板生產商採用邊際成本法及先進先出法為製成品估值。同一產品經零售及批發兩種途徑出售。下表為 2026 年 9 月的資料。所有售出的產品均已交付；沒有在製品存貨。\n\n2026 年 9 月資料\n項目 | 數量／金額\n期初製成品（件） | 100\n期初製成品每件變動生產成本 | $37\n本月生產量（件） | 900\n本月每件變動生產成本 | $41\n零售銷售量（件） | 500\n零售每件售價 | $80\n零售每售一件的變動銷售費用 | $6\n批發銷售量（件） | 300\n批發每件售價 | $70\n批發每售一件的變動銷售費用 | $2\n固定生產、銷售和行政成本合計 | $23 000\n\n2026 年 10 月，預計每件變動生產成本為 $44，固定生產、銷售和行政成本合計為 $25 000。商號最多可生產 950 件，9 月期末存貨可供 10 月銷售。批發商已承諾在 10 月購入 450 件，商號希望 10 月淨利至少達 $5 000。除上述變動外，售價及每件變動銷售費用維持不變。\n試：\n編製截至 2026 年 9 月 30 日止月份按邊際成本法計算的損益表。 (4 分)",
+          "questionTextEn": "A Hong Kong manufacturer of dividers for insulated boxes uses marginal costing and FIFO to value finished goods. The same product is sold through retail and wholesale channels. The table gives September 2026 data. All units sold have been delivered; there is no work in progress.\n\nSeptember 2026 data\nItem | Quantity / amount\nOpening finished goods (units) | 100\nVariable production cost per opening unit | $37\nUnits produced | 900\nCurrent variable production cost per unit | $41\nRetail units sold | 500\nRetail price per unit | $80\nRetail variable selling expense per unit sold | $6\nWholesale units sold | 300\nWholesale price per unit | $70\nWholesale variable selling expense per unit sold | $2\nTotal fixed production, selling and administrative costs | $23 000\n\nIn October 2026, variable production cost is expected to be $44 per unit and total fixed production, selling and administrative costs $25 000. The business can produce at most 950 units, and September closing inventory is available for October sales. A wholesaler has committed to buy 450 units in October. The business targets October net profit of at least $5 000. Apart from the stated changes, selling prices and variable selling expenses per unit remain unchanged.\nREQUIRED:\nPrepare the marginal costing income statement for the month ended 30 September 2026. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b",
+          "questionTextZh": "假設 10 月零售需求充足，計算商號在履行批發訂單後，為達到淨利目標所需的最低零售銷售量，並說明現有生產能力是否足夠。 (3 分)",
+          "questionTextEn": "Assuming sufficient retail demand in October, calculate the minimum retail sales volume needed to reach the profit target after fulfilling the wholesale order, and state whether existing production capacity is sufficient. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "其後商號估計 10 月零售最多只可售 560 件。批發商願意把訂單增至 600 件，條件是全部 600 件採用同一修訂批發價。計算接受修訂訂單時可達到原定淨利目標的最低每件批發價，並列出計算所採用的零售銷售量。 (3 分)",
+          "questionTextEn": "The business subsequently forecasts October retail sales of at most 560 units. The wholesaler offers to increase the order to 600 units provided the same revised wholesale price applies to all 600. Calculate the lowest wholesale price per unit that would achieve the original profit target if the revised order is accepted, and state the retail sales volume used in the calculation. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "section": "C",
+      "categoryZh": "成本會計",
+      "categoryEn": "Cost Accounting",
+      "difficultyGrade": 5,
+      "figureSpecId": null,
+      "totalMarks": 18,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港一家生產紡紗筒管的獨資商號採用吸收成本法及先進先出法為製成品估值。表一為 2025 年 10 月 1 日的帳戶結餘。期初及期末均無原料或在製品存貨。所有原料均以賒帳購入，所有銷貨均為賒銷。\n截至 2026 年 9 月 30 日止年度：\n\n2025 年 10 月 1 日帳戶結餘\n項目 | $\n設備（按成本） | 240 000\n累積折舊 — 設備 | 60 000\n製成品存貨 | 12 800\n應收貨款 | 18 600\n銀行存款 | 32 400\n應付貨款 | 21 800\n銀行貸款 | 80 000\n資本 | 142 000\n\n截至 2026 年 9 月 30 日止年度的交易\n項目 | $\n賒購原料 | 87 000\n收自顧客的款項 | 294 000\n付予供應商的款項 | 92 000\n已付直接人工 | 45 000\n已付變動生產間接成本 | 18 000\n已付固定生產間接成本 | 32 000\n已付銷售佣金 | 15 000\n已付行政費用 | 13 200\n已付貸款利息 | 3 600\n東主現金提用 | 12 000\n\n(1) 預算生產量為 3 200 件，預算固定生產間接成本為 $57 600。實際生產 3 000 件，售出 2 840 件，每件售價 $108。固定生產間接成本按生產件數吸收，少吸收或多吸收額在本年度銷貨成本調整。期初製成品為 200 件，每件吸收成本 $64。期末所有製成品的變現淨值高於成本。\n(2) 表二列出本年度有關交易。原料購入後全數用於生產。本年度實際變動生產成本由直接原料、直接人工及變動生產間接成本組成。\n(3) 設備全屬生產用途，無新增或變賣；按成本每年 10% 折舊，計入固定生產間接成本。本年度固定生產間接成本的現金支出另有 $2 800 尚未支付。銷售佣金每售一件為 $6，尚未付清。已付行政費用中包括下年度費用 $1 800。\n(4) 年結日撇銷應收貨款 $1 200，並按撇帳後應收貨款的 5% 設立呆帳準備。\n(5) 銀行貸款年利率為 6%，本年末（計算整年利息後）已償還本金 $20 000，餘額於 2028 年 9 月 30 日到期。本年利息尚未付清。東主年內沒有額外注資。除上述資料外，本年度沒有其他交易或調整，忽略稅項。\n試：\n編製截至 2026 年 9 月 30 日止年度按吸收成本法計算的損益表。 (10 分)",
+          "questionTextEn": "A Hong Kong sole proprietor manufacturing yarn bobbins values finished goods using absorption costing and FIFO. Table 1 shows account balances on 1 October 2025. There is no opening or closing inventory of raw materials or work in progress. All raw materials are bought on credit, and all sales are on credit.\nFor the year ended 30 September 2026:\n\nAccount balances on 1 October 2025\nItem | $\nEquipment (at cost) | 240 000\nAccumulated depreciation — equipment | 60 000\nFinished goods inventory | 12 800\nTrade receivables | 18 600\nCash at bank | 32 400\nTrade payables | 21 800\nBank loan | 80 000\nCapital | 142 000\n\nTransactions for the year ended 30 September 2026\nItem | $\nCredit purchases of raw materials | 87 000\nReceipts from customers | 294 000\nPayments to suppliers | 92 000\nDirect labour paid | 45 000\nVariable production overheads paid | 18 000\nFixed production overheads paid | 32 000\nSales commission paid | 15 000\nAdministrative expenses paid | 13 200\nLoan interest paid | 3 600\nCash drawings | 12 000\n\n(1) Budgeted production is 3 200 units and budgeted fixed production overheads are $57 600. Actual production is 3 000 units and sales are 2 840 units at $108 each. Fixed production overheads are absorbed on units produced; under- or over-absorption is adjusted in cost of goods sold for the year. Opening finished goods comprise 200 units at an absorption cost of $64 each. Net realisable value of all closing finished goods exceeds cost.\n(2) Table 2 shows transactions for the year. All raw materials purchased are used in production. Actual variable production costs comprise direct materials, direct labour and variable production overheads.\n(3) All equipment is used in production, with no additions or disposals. Depreciation at 10% per annum on cost is included in fixed production overheads. In addition to the cash payments for fixed production overheads, $2 800 remains unpaid. Sales commission is $6 per unit sold and has not been fully paid. Administrative expenses paid include $1 800 relating to next year.\n(4) At year end, trade receivables of $1 200 are written off and an allowance for doubtful debts of 5% of remaining receivables is established.\n(5) The bank loan bears interest at 6% per annum; $20 000 principal is repaid at year end after interest for the full year has accrued. The remaining principal is due on 30 September 2028. Interest for the year is not fully paid. The owner introduces no additional capital. There are no other transactions or adjustments for the year. Ignore tax.\nREQUIRED:\nPrepare the absorption costing income statement for the year ended 30 September 2026. (10 marks)",
+          "totalMarks": 10
+        },
+        {
+          "label": "b",
+          "questionTextZh": "編製商號於 2026 年 9 月 30 日的財務狀況表。 (5 分)",
+          "questionTextEn": "Prepare the business’s statement of financial position as at 30 September 2026. (5 marks)",
+          "totalMarks": 5
+        },
+        {
+          "label": "c",
+          "questionTextZh": "假設本年度商號多生產 100 件製成品但沒有售出；這些製成品的變現淨值高於成本。每件變動生產成本與原來相同，額外變動生產成本全數於本年度以銀行存款支付；實際固定生產間接成本、預定吸收率及其餘資料維持不變。東主認為多生產可同時改善帳面淨利及銀行存款結餘。簡單解釋他的看法，並計算兩項結餘的變動。 (3 分)",
+          "questionTextEn": "Suppose the business had produced 100 additional finished units during the year but sold none of them; their NRV exceeds cost. Variable production cost per unit is unchanged and all additional variable production costs are paid from cash at bank during the year. Actual fixed production overheads, the predetermined absorption rate and all other data remain unchanged. The owner thinks extra production improves both reported profit and cash at bank. Briefly comment on this view, calculating the changes in both figures. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "section": "C",
+      "categoryZh": "財務會計",
+      "categoryEn": "Financial Accounting",
+      "difficultyGrade": 4.5,
+      "figureSpecId": null,
+      "totalMarks": 18,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港一家出租玻璃器皿消毒設備的合夥商號由甲及乙經營，損益按 4:3 分配，採用變動資本帳，財務年終為 10 月 31 日。\n2025 年 11 月 1 日，甲、乙的資本帳結餘分別為 $96 000 及 $144 000，乙另借予商號 $36 000，貸款利率為每年 5%。截至 2026 年 10 月 31 日止年度，未扣乙貸款利息前淨利為 $72 860；本年貸款利息尚未入帳及支付。合夥協議訂明：資本利息按年率 6% 計算，以期初資本及年內額外注資所佔月份為準，不因年內提用而調整；提用利息按年率 4% 及提用後所佔月份計算；乙每年獲合夥人薪金 $21 600。甲於 2026 年 5 月 1 日額外注資 $28 000，於 2 月 1 日提用 $18 000；乙於 8 月 1 日提用 $24 000。其餘盈利尚未分撥，除上述外沒有其他資本變動或往來帳。\n兩人協議於 2026 年 11 月 1 日解散合夥。下表列出 2026 年 10 月 31 日的資產及對外負債結餘。乙貸款本金及應付乙的本年利息另行結算。\n\n2026 年 10 月 31 日結餘\n項目 | $\n設備（帳面淨值） | 240 000\n備用零件存貨 | 36 000\n應收貨款 | 46 000\n銀行存款 | 31 860\n應付貨款 | 19 000\n\n解散安排如下：\n(1) 乙以協定價 $90 000 接收部分設備，餘下設備以 $136 900 售出並存入銀行。\n(2) 欠一名供應商 $14 000，該供應商接受部分備用零件存貨（協定價 $12 600）作全數清償，毋須支付現金；其餘存貨以 $18 000 售出。其餘應付貨款以銀行存款全數清還。\n(3) 應收貨款收回 $41 800，餘額無法收回。以銀行存款付變產費用 $3 200。\n(4) 乙貸款及應付乙的本年貸款利息以銀行存款全數支付，然後兩人以銀行存款結清資本帳。假設所有變產交易即日完成，沒有其他交易。\n試：\n編製截至 2026 年 10 月 31 日止年度的盈利分撥帳。 (6 分)",
+          "questionTextEn": "X and Y operate a Hong Kong partnership renting glassware sanitising equipment. Profits and losses are shared in the ratio 4:3, fluctuating capital accounts are used, and the financial year ends on 31 October.\nOn 1 November 2025, X’s and Y’s capital balances were $96 000 and $144 000 respectively. Y had also lent the business $36 000 at 5% per annum. Net profit for the year ended 31 October 2026 before interest on Y’s loan is $72 860; that interest is neither recorded nor paid. The agreement provides for interest on capital at 6% per annum based on opening capital and the time for which any additional capital is invested, without adjustment for drawings; interest on drawings at 4% per annum based on the months since withdrawal; and a partner’s salary of $21 600 per annum for Y. X introduced additional capital of $28 000 on 1 May 2026 and withdrew $18 000 on 1 February. Y withdrew $24 000 on 1 August. The remaining profit has not been appropriated. Apart from the above, there are no other capital changes or current accounts.\nThe partners agree to dissolve the partnership on 1 November 2026. The table gives assets and external liabilities on 31 October 2026. Y’s loan principal and interest due to Y for the year are settled separately.\n\nBalances on 31 October 2026\nItem | $\nEquipment (net book value) | 240 000\nSpare-parts inventory | 36 000\nTrade receivables | 46 000\nCash at bank | 31 860\nTrade payables | 19 000\n\nThe dissolution arrangements are as follows:\n(1) Y takes over some equipment at an agreed value of $90 000. The remaining equipment is sold for $136 900 and the proceeds are banked.\n(2) A supplier owed $14 000 accepts some spare-parts inventory at an agreed value of $12 600 in full settlement without cash payment; the remaining inventory is sold for $18 000. All remaining trade payables are settled from cash at bank.\n(3) $41 800 is collected from trade receivables; the rest is irrecoverable. Realisation expenses of $3 200 are paid from cash at bank.\n(4) Y’s loan and the year’s interest due to Y are paid in full from cash at bank; the partners then settle their capital accounts in cash. All realisation transactions are completed that day, with no other transactions.\nREQUIRED:\nPrepare the appropriation account for the year ended 31 October 2026. (6 marks)",
+          "totalMarks": 6
+        },
+        {
+          "label": "b",
+          "questionTextZh": "編製 2026 年 11 月 1 日的變產帳。 (4 分)",
+          "questionTextEn": "Prepare the realisation account on 1 November 2026. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "c",
+          "questionTextZh": "編製兩名合夥人由 2025 年 11 月 1 日至 2026 年 11 月 1 日的多欄式資本帳，直至結清為止。 (4 分)",
+          "questionTextEn": "Prepare the partners’ capital accounts in columnar form from 1 November 2025 to 1 November 2026 until final settlement. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "d",
+          "questionTextZh": "假設原定以現金出售的設備中，有一件原定售價為 $65 000。乙要求改以同一協定價額外接收此設備，其他解散安排（包括乙貸款及利息以銀行存款清還）維持不變。簡單解釋乙能否在毋須再注資下接收額外設備，以及此安排對甲最終收到的現金有何影響。以數值支持答案。 (4 分)",
+          "questionTextEn": "Suppose one item of equipment originally to be sold for cash has a selling price of $65 000. Y requests to take it over additionally at the same agreed value. All other dissolution arrangements, including payment of Y’s loan and interest from cash at bank, remain unchanged. Briefly explain whether Y can take the additional item without contributing further capital, and the effect on X’s final cash receipt. Support your answer with figures. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    }
+  ],
+  "subjectCode": "bafs",
+  "paperPart": "2A",
+  "sectionMarks": {
+    "A": 38,
+    "B": 32,
+    "C": 18
+  },
+  "answerRuleZh": "甲部及乙部各題均須作答。丙部選答一題。",
+  "answerRuleEn": "Answer ALL questions in Sections A and B. Answer ONE question in Section C."
+}

@@ -1,0 +1,43 @@
+{
+  "paperTitleZh": "物理 全新模擬卷 — 卷二 選修 B 原子世界（結構題）",
+  "paperTitle": "Physics Mock — Paper 2 Elective B (Structured)",
+  "durationMinutes": 60,
+  "totalMarks": 10,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "中難",
+      "figureSpecId": "F5-P2BSQ",
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一個真空光電試驗裝置的金屬表面受單色光照射。光電子由一個窄孔進入均勻磁場，進入方向與磁場垂直。窄孔的安排只選取沿指定方向射出的電子，不改變其速率；未加額外電勢差時，電子在進入磁場前沒有經歷電勢差。磁場強度為 $8.00\\times10^{-4}\\ \\text{T}$。使用波長 $400\\ \\text{nm}$ 的光時，所觀察到的最大軌道半徑為 $4.50\\ \\text{mm}$；改用另一束單色光時，最大半徑為 $6.00\\ \\text{mm}$。假設每次均能探測到最大動能的光電子。\n數據：$e=1.60\\times10^{-19}\\ \\text{C}$，$m_e=9.11\\times10^{-31}\\ \\text{kg}$，$h=6.63\\times10^{-34}\\ \\text{J s}$，$c=3.00\\times10^8\\ \\text{m s}^{-1}$。\n求第一束光所產生的光電子的最大動能，以 eV 表示。（2 分）",
+          "questionTextEn": "In an evacuated photoelectric apparatus a metal surface is illuminated by monochromatic light. Photoelectrons enter a uniform magnetic field through a narrow aperture in a direction perpendicular to the field. The aperture arrangement selects electrons travelling in a specified direction without changing their speed; before an additional voltage is applied, electrons experience no potential difference before entering the field. The field strength is $8.00\\times10^{-4}\\ \\text{T}$. With $400\\ \\text{nm}$ light the largest observed orbital radius is $4.50\\ \\text{mm}$; with a different monochromatic beam it is $6.00\\ \\text{mm}$. Assume maximum-energy photoelectrons are detected in each trial.\nData: $e=1.60\\times10^{-19}\\ \\text{C}$, $m_e=9.11\\times10^{-31}\\ \\text{kg}$, $h=6.63\\times10^{-34}\\ \\text{J s}$, $c=3.00\\times10^8\\ \\text{m s}^{-1}$.\nFind the maximum kinetic energy of the photoelectrons produced by the first beam, in eV. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "求金屬的功函數（以 eV 表示）及第二束光的波長。（3 分）",
+          "questionTextEn": "Find the metal’s work function in eV and the wavelength of the second beam. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "現於電子進入磁場前加上同一個加速電勢差 $U$，兩束光仍分開試驗，磁場不變。要求第一束光的最大軌道半徑至少為 $6.00\\ \\text{mm}$，而第二束光的最大軌道半徑不超過 $7.30\\ \\text{mm}$。可選 $U=0.80,0.95,1.10\\ \\text{V}$。求合適的設定，並以計算支持答案。（3 分）",
+          "questionTextEn": "The same accelerating potential difference $U$ is now applied before electrons enter the unchanged magnetic field, with the two light beams still tested separately. The maximum radius for the first beam must be at least $6.00\\ \\text{mm}$, and that for the second must not exceed $7.30\\ \\text{mm}$. Available settings are $U=0.80,0.95,1.10\\ \\text{V}$. Find the suitable setting and support the answer by calculation. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "d",
+          "questionTextZh": "保持 $U$ 及磁場不變，將第二束光的強度減半而波長不變。解釋最大軌道半徑及每秒射出的光電子數目各有何變化。假設光電子產生率正比於入射光子率。（2 分）",
+          "questionTextEn": "Keeping $U$ and the magnetic field fixed, halve the second beam’s intensity without changing wavelength. Explain the changes in the maximum orbital radius and the number of photoelectrons emitted per second. Assume emission rate is proportional to incident photon rate. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    }
+  ]
+}

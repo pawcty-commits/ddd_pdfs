@@ -1,0 +1,305 @@
+{
+  "paperTitleZh": "物理 全新模擬卷 — 卷一乙部",
+  "paperTitle": "Physics Mock — Paper 1 Section B",
+  "durationMinutes": 150,
+  "totalMarks": 84,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "中難",
+      "figureSpecId": "F5-P1BQ1",
+      "totalMarks": 9,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一個長度為 $0.84\\ \\text{m}$ 的剛性共鳴管兩端封閉，內有同一種單原子理想氣體。管內縱波在兩端形成位移波節。聲波速率 $v$ 與分子方均根速率 $c$ 的關係為 $v=\\sqrt{5/9}\\,c$。在狀態 J 及 K，氣體均達熱平衡；兩狀態間可經活門取走部分氣體。圖 1 顯示在兩個狀態量得的相鄰共鳴頻率及壓強。狀態 J 的氣體溫度為 $285\\ \\text{K}$。\n求狀態 J 的聲波速率。（2 分）",
+          "questionTextEn": "A rigid resonant tube of length $0.84\\ \\text{m}$ is closed at both ends and contains a monatomic ideal gas of one species. Longitudinal waves have displacement nodes at both ends. The sound speed $v$ and the molecular r.m.s. speed $c$ are related by $v=\\sqrt{5/9}\\,c$. The gas is in thermal equilibrium in states J and K; some gas may be removed through a valve between the states. Figure 1 shows two adjacent resonant frequencies and the pressure measured in each state. The gas temperature in J is $285\\ \\text{K}$.\nFind the speed of sound in state J. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "求狀態 K 的氣體溫度及兩狀態的分子數目之比 $N_K/N_J$。（3 分）",
+          "questionTextEn": "Find the gas temperature in state K and the ratio of the numbers of molecules $N_K/N_J$. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "從分子運動論解釋，為甚麼分子數目減少而壓強仍可增加。（2 分）",
+          "questionTextEn": "Using the kinetic theory, explain why the pressure can rise even though the number of molecules falls. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "d",
+          "questionTextZh": "若管內壓強不可超過 $110\\ \\text{kPa}$，能否在不取走氣體的情況下由 J 達到 K 的共鳴頻率？以計算支持答案。（2 分）",
+          "questionTextEn": "If the pressure in the tube must not exceed $110\\ \\text{kPa}$, can the resonant frequencies of K be reached from J without removing gas? Support your answer with a calculation. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F5-P1BQ2",
+      "totalMarks": 11,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一個水平方向移動的小發光標記 P 位於透明液體的平面表面下 $0.48\\ \\text{m}$，深度不變。空氣中的光學探測器 D 位於液面上 $0.36\\ \\text{m}$，其正下方液面上的點為 O。以 O 為水平坐標原點，向右為正。光由 P 抵達 D；在空氣中光線與向上法線的有號夾角為 $\\alpha$（向右偏為正）。液體內的相應有號角為 $\\beta$。校準時量得 $\\sin\\alpha=0.75$ 及 $\\sin\\beta=0.60$。假設空氣折射率為 1，液體折射率恆定，P 作勻加速直線運動。運動期間的讀數見圖 2。\n求液體折射率。（2 分）",
+          "questionTextEn": "A small luminous marker P moves horizontally at a constant depth of $0.48\\ \\text{m}$ below the plane surface of a transparent liquid. An optical detector D in air is $0.36\\ \\text{m}$ above the surface, directly above point O. Take O as the horizontal coordinate origin and rightwards as positive. Light travels from P to D; the signed angle of the ray in air to the upward normal is $\\alpha$ (positive towards the right). The corresponding signed angle in the liquid is $\\beta$. During calibration, $\\sin\\alpha=0.75$ and $\\sin\\beta=0.60$. Take the refractive index of air as 1 and that of the liquid as constant. P moves with uniform acceleration along a straight line. The readings during its motion are shown in Figure 2.\nFind the refractive index of the liquid. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "求 $t=0$ 和 $t=0.92\\ \\text{s}$ 時 P 的水平坐標。（3 分）",
+          "questionTextEn": "Find the horizontal coordinates of P at $t=0$ and $t=0.92\\ \\text{s}$. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "求 P 的加速度及 $t=0.46\\ \\text{s}$ 時的速度，並指出方向。（3 分）",
+          "questionTextEn": "Find the acceleration of P and its velocity at $t=0.46\\ \\text{s}$, giving their directions. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "d",
+          "questionTextZh": "在 $t=1.04\\ \\text{s}$ 時，探測器已升至液面上 $0.42\\ \\text{m}$，仍在 O 的正上方。它只接收 $|\\sin\\alpha|\\leq 0.85$ 的光線。假設 P 的運動不變，判斷探測器此時能否接收到 P 的光。（3 分）",
+          "questionTextEn": "At $t=1.04\\ \\text{s}$ the detector has been raised to $0.42\\ \\text{m}$ above the surface, still directly above O. It accepts rays with $|\\sin\\alpha|\\leq0.85$. Assuming P continues its motion unchanged, decide whether the detector can receive light from P at this instant. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F5-P1BQ3",
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "學生利用水平力感應器板探究一個彈性試樣垂直撞擊板時的動量改變。板的讀數 $F$ 是板對試樣的向上作用力（未接觸時讀數為零）。可用的器材包括電子磅、米尺、高速攝影機、力感應器板及數據記錄儀。試樣在板上方從靜止釋放，撞擊後彈起。取 $g=9.81\\ \\text{m s}^{-2}$，忽略空氣阻力。\n描述實驗程序，包括如何量度試樣撞擊前後的速率及板在一次撞擊中給予試樣的衝量。（3 分）",
+          "questionTextEn": "A student uses a horizontal force-sensor plate to investigate the change in momentum of an elastic specimen during a vertical impact. Its reading $F$ is the upward force of the plate on the specimen (zero out of contact). The available equipment is an electronic balance, a metre rule, a high-speed camera, a force-sensor plate and a data logger. The specimen is released from rest above the plate and rebounds after impact. Take $g=9.81\\ \\text{m s}^{-2}$ and neglect air resistance.\nDescribe the experimental procedure, including how to measure the specimen’s speeds just before and after impact and the impulse delivered by the plate in one impact. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "以 $m$ 表示試樣質量，$u$ 和 $w$ 分別表示撞擊前及回彈後速率，$\\tau$ 表示接觸時間。寫出板給予試樣的衝量，並解釋為甚麼它不同於試樣的動量改變量。（2 分）",
+          "questionTextEn": "Let $m$ be the specimen mass, $u$ and $w$ its speeds immediately before and after impact, and $\\tau$ the contact duration. Write an expression for the impulse delivered by the plate and explain why it differs from the change in momentum. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "質量為 $0.135\\ \\text{kg}$ 的試樣進行兩次試驗，兩次的釋放高度差均為 $0.46\\ \\text{m}$，回彈高度差均為 $0.19\\ \\text{m}$。接觸時間分別為 $0.028\\ \\text{s}$ 和 $0.044\\ \\text{s}$；板記錄的衝量分別為 $0.659\\ \\text{N s}$ 和 $0.680\\ \\text{N s}$。學生認為板的讀數在每次接觸時均少了一個相同的恆定力；另一學生則認為板在兩次試驗中均少記錄了相同的衝量。根據數據，哪個解釋較合理？（3 分）",
+          "questionTextEn": "A specimen of mass $0.135\\ \\text{kg}$ undergoes two trials. The release height difference is $0.46\\ \\text{m}$ in both, and the rebound height difference is $0.19\\ \\text{m}$ in both. The contact durations are $0.028\\ \\text{s}$ and $0.044\\ \\text{s}$; the recorded plate impulses are $0.659\\ \\text{N s}$ and $0.680\\ \\text{N s}$ respectively. One student suggests that during contact the plate reading is too low by the same constant force in both trials. Another suggests that the same impulse is missing in both trials. Which explanation is better supported by the data? (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F5-P1BQ4",
+      "totalMarks": 9,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一個小圓片在水平氣墊桌上移動。由 $t=0$ 起，圓片受到大小和方向恆定的水平淨力。圖 4 是攝影機在相隔 $0.16\\ \\text{s}$ 的四個時刻所記錄的圓片中心位置。取圖中坐標軸的正方向，圓片質量為 $0.32\\ \\text{kg}$。\n求水平淨力的兩個坐標分量。（2 分）",
+          "questionTextEn": "A small disc moves on a horizontal air table. From $t=0$ it experiences a horizontal net force of constant magnitude and direction. Figure 4 shows the centre positions recorded by a camera at four instants spaced $0.16\\ \\text{s}$ apart. Use the positive directions of the axes shown. The mass of the disc is $0.32\\ \\text{kg}$.\nFind the two coordinate components of the horizontal net force. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "求標記 2 所對應時刻（即 $t=0.32\\ \\text{s}$）圓片的速率及運動方向（相對於正 $x$ 軸）。（3 分）",
+          "questionTextEn": "Find the speed and direction of motion (relative to the positive $x$-axis) at mark 2, i.e. at $t=0.32\\ \\text{s}$. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "若淨力持續不變，求 $t=0$ 之後圓片速率最小的時刻。（2 分）",
+          "questionTextEn": "If the net force remains unchanged, find the instant after $t=0$ at which the speed of the disc is a minimum. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "d",
+          "questionTextZh": "恰在 (c) 所求時刻，淨力的方向突然轉動直角，而大小不變。若要圓片其後停下，從上方看，淨力應順時針還是逆時針轉動？求轉動後至停下的時間。（2 分）",
+          "questionTextEn": "Exactly at the instant found in (c), the net force direction suddenly turns through a right angle without changing magnitude. To bring the disc to rest subsequently, should the force turn clockwise or anticlockwise as seen from above? Find the time from the turn until the disc stops. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F5-P1BQ5",
+      "totalMarks": 14,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一條長弦線的兩端裝有振動器 P、Q，分別產生向右及向左傳播的正弦橫波；兩波頻率相同，且各振動器在同一設定下單獨運作或同時運作時產生的波不變。裝置使末端反射可略去。坐標原點 O 位於弦線中部。當只開動 P 時，圖 5(a) 顯示某時刻的波形。開動 P 及 Q 並達穩定振動後，圖 5(b) 顯示位於 $x=0$ 及 $x=0.18\\ \\text{m}$ 的質點的位移–時間線圖；此時 P 所產生的波在 $x=0$ 的位移於 $t=0$ 為零且正向上運動。取向上為正。\n求兩波的波長、頻率及波速。（3 分）",
+          "questionTextEn": "Vibrators P and Q at the ends of a long string generate sinusoidal transverse waves travelling rightwards and leftwards respectively, at the same frequency. With a given setting, each vibrator produces the same wave whether operating alone or together with the other. The arrangement makes end reflections negligible. The origin O is near the middle of the string. With only P operating, Figure 5(a) shows the waveform at one instant. With both P and Q operating and steady oscillations established, Figure 5(b) shows displacement–time graphs of particles at $x=0$ and $x=0.18\\ \\text{m}$. For the wave produced by P, the displacement at $x=0$ is zero at $t=0$ and increasing. Take upwards as positive.\nFind the wavelength, frequency and speed of the two waves. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "解釋在 $x=0$ 時兩波的相位關係及在 $x=0.18\\ \\text{m}$ 時相位關係有何不同。求 Q 所產生的波的振幅。（3 分）",
+          "questionTextEn": "Explain the phase relationship between the waves at $x=0$ and how it differs at $x=0.18\\ \\text{m}$. Find the amplitude of the wave produced by Q. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "在圖 5(c) 草繪位於 $x=0.09\\ \\text{m}$ 的質點於 $t=0$ 至 $0.12\\ \\text{s}$ 的位移–時間線圖。以計算或說明確定線圖的初始位移、初始運動方向和振幅。（4 分）",
+          "questionTextEn": "Sketch on Figure 5(c) the displacement–time graph of the particle at $x=0.09\\ \\text{m}$ for $t=0$ to $0.12\\ \\text{s}$. Establish its initial displacement, initial direction of motion and amplitude by calculation or explanation. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "d",
+          "questionTextZh": "現只調節 P 的振幅（不改變其相位），可選 $1.0,\\ 2.0,\\ 3.0,\\ 4.0\\ \\text{mm}$，其他設定不變。要求弦線上任何質點的振幅不超過 $5.2\\ \\text{mm}$；在 $x=0.18\\ \\text{m}$ 的質點振幅須至少為 $0.80\\ \\text{mm}$，且其振動相位與調節前相同。選出合適設定，以物理理由和計算支持。（4 分）",
+          "questionTextEn": "Only the amplitude of P is now adjustable (without changing its phase), with settings $1.0,\\ 2.0,\\ 3.0,\\ 4.0\\ \\text{mm}$; other settings remain unchanged. The amplitude anywhere on the string must not exceed $5.2\\ \\text{mm}$; the particle at $x=0.18\\ \\text{m}$ must have amplitude at least $0.80\\ \\text{mm}$ and retain its original phase. Select a suitable setting, supporting your choice with physical reasoning and calculation. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F5-P1BQ6",
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "閱讀以下短文，然後回答問題。\n【磁針式電流方向指示器】\n有一種示範用的電流指示器，使用兩個互相垂直的長線圈 P、Q 和一枚可在水平面自由轉動的小磁針。線圈 P 位於磁針南方，Q 位於磁針西方，如圖 6(a)。在磁針處，每個線圈的磁場沿其軸線，大小與流經線圈的電流成正比。磁針的北極指向兩磁場的合磁場方向。裝置外的磁場可略去。\nP、Q 產生的磁場強度與電流之比分別為 $0.50\\ \\text{mT A}^{-1}$ 和 $0.80\\ \\text{mT A}^{-1}$。兩線圈的電阻分別為 $16\\ \\Omega$ 和 $8.0\\ \\Omega$。它們各自經圖 6(b) 的支路接駁到同一理想 $9.6\\ \\text{V}$ 直流電源。起初 Q 與一個 $16\\ \\Omega$ 的電阻器串聯，P 支路則沒有額外電阻。\n指出起初 P、Q 分別在磁針處產生的磁場方向。（2 分）",
+          "questionTextEn": "Read the passage and then answer the questions.\n[Magnetic-needle current direction indicator]\nA demonstration current indicator uses two perpendicular long coils P and Q and a small magnetic needle free to turn in a horizontal plane. Coil P is south of the needle and coil Q is west of it, as shown in Figure 6(a). At the needle, the field of each coil is along its axis and its magnitude is proportional to the current in that coil. The north pole of the needle points along the resultant field of the two coils. External magnetic fields are negligible.\nThe ratios of magnetic field strength to current for P and Q are $0.50\\ \\text{mT A}^{-1}$ and $0.80\\ \\text{mT A}^{-1}$ respectively. Their resistances are $16\\ \\Omega$ and $8.0\\ \\Omega$. They are connected in separate branches to the same ideal $9.6\\ \\text{V}$ d.c. supply as shown in Figure 6(b). Initially Q is in series with a $16\\ \\Omega$ resistor and P has no additional resistance in its branch.\nState the directions of the fields initially produced at the needle by P and Q respectively. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "求起初合磁場的強度和方向，以與北方的夾角表示。（3 分）",
+          "questionTextEn": "Find the initial resultant magnetic field strength and its direction, expressed as an angle from north. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "現把 Q 的接線反接，P 的接線不變。選擇一個新的串聯電阻，使磁針指向北偏東 $31^\\circ$ 至 $36^\\circ$ 的方向，並使合磁場強度不少於 $0.36\\ \\text{mT}$。可用的電阻值為 $24,28,32,36\\ \\Omega$。以計算支持你的選擇。（3 分）",
+          "questionTextEn": "The connections to Q are now reversed, with those to P unchanged. Choose a new series resistor so that the needle points between $31^\\circ$ and $36^\\circ$ east of north and the resultant field strength is at least $0.36\\ \\text{mT}$. Available resistances are $24,28,32,36\\ \\Omega$. Support your choice with calculations. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "d",
+          "questionTextZh": "保持 (c) 的電阻和接線。求共同電源的最小電壓，使 (c) 的兩項要求仍得到滿足。（2 分）",
+          "questionTextEn": "Retain the resistance and connections in (c). Find the minimum common supply voltage for which both requirements in (c) are still satisfied. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F5-P1BQ7",
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "兩條相同的均勻電阻帶 AB 和 CD，各長 $0.84\\ \\text{m}$，每條的總電阻為 $21\\ \\Omega$。兩帶互相平行，原本互相絕緣，但在距左端 $x$ 的位置出現一個接觸點，兩帶之間的接觸電阻為 $r$，如圖 7。電阻帶各段的電阻與長度成正比。A、C 位於左端，B、D 位於右端。除這接觸點外，兩帶互不連通。\n用電阻計量度 A、C 間的電阻時，B、D 不接任何儀器，讀數為 $19\\ \\Omega$；量度 B、D 間的電阻時，A、C 不接任何儀器，讀數為 $33\\ \\Omega$。連接導線電阻可略去。\n求 $x$ 和 $r$。（3 分）",
+          "questionTextEn": "Two identical uniform resistive strips AB and CD each have length $0.84\\ \\text{m}$ and total resistance $21\\ \\Omega$. They are parallel and were originally insulated from each other, but a contact has developed at a distance $x$ from their left ends, with a contact resistance $r$ between the strips, as in Figure 7. The resistance of any segment of a strip is proportional to its length. A and C are the left terminals; B and D are the right terminals. The strips are electrically separate apart from this contact.\nAn ohmmeter measures $19\\ \\Omega$ between A and C while B and D are unconnected, and $33\\ \\Omega$ between B and D while A and C are unconnected. The resistance of connecting leads is negligible.\nFind $x$ and $r$. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "把一個理想 $13\\ \\text{V}$ 電源接駁於 A（正極）與 D（負極）之間，另用一條導線把 B、C 短接。求電源輸出的電流。（3 分）",
+          "questionTextEn": "An ideal $13\\ \\text{V}$ supply is connected between A (positive terminal) and D (negative terminal). A separate wire short-circuits B and C. Find the current delivered by the supply. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "求在 (b) 的接駁情況下流經接觸電阻 $r$ 的電流大小和方向。（2 分）",
+          "questionTextEn": "Find the magnitude and direction of the current through the contact resistance $r$ in the connection in (b). (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "d",
+          "questionTextZh": "現保持電源接駁於 A、D，拆去 B、C 間的導線。接觸電阻的耗散功率比 (b) 時增加還是減少？以計算支持答案。（2 分）",
+          "questionTextEn": "The supply remains connected to A and D, but the wire between B and C is removed. Does the power dissipated in the contact resistance increase or decrease compared with (b)? Support your answer with calculations. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F5-P1BQ8",
+      "totalMarks": 5,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "在一項假想的密封放射源屏蔽測試中，放射源的半衰期為 $18\\ \\text{min}$。探測器在固定位置記錄計數。圖 8 顯示兩個連續的計數時段：J 為 $t=0$ 至 $18\\ \\text{min}$，沒有屏蔽片；K 為 $t=18$ 至 $54\\ \\text{min}$，有一塊屏蔽片。在 K 開始時放入屏蔽片，探測器及放射源的位置不變。屏蔽片使放射源的輻射計數率乘上一個恆定因子，但不影響本底計數率。只考慮平均計數（假設已由足夠多次相同試驗求得），忽略統計不確定度。本底計數率恆為每分鐘 32 個。J 的總計數為 3864，K 的總計數為 3150。\n若 K 時段沒有屏蔽片，以 $t=36\\ \\text{min}$ 時的放射源淨計數率乘以 36 分鐘來估算 K 的淨計數，結果會偏高還是偏低？解釋。（1 分）",
+          "questionTextEn": "In a hypothetical shielding test of a sealed radioactive source, the half-life of the source is $18\\ \\text{min}$. A detector at a fixed position records counts. Figure 8 shows two consecutive counting intervals: J from $t=0$ to $18\\ \\text{min}$ without a shield, and K from $t=18$ to $54\\ \\text{min}$ with a shield. The shield is inserted at the start of K; the positions of source and detector are unchanged. The shield multiplies the source count rate by a constant factor without affecting the background rate. Consider mean counts (assume they have been obtained from sufficiently many identical trials), neglecting statistical uncertainty. The background rate is constant at 32 counts per minute. The total counts in J and K are 3864 and 3150 respectively.\nIf the shield were absent during K, the net source count in K is estimated by multiplying its net count rate at $t=36\\ \\text{min}$ by 36 minutes. Would this estimate be too high or too low? Explain. (1 marks)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b",
+          "questionTextZh": "求若 K 時段沒有屏蔽片時，預期的放射源淨計數。（2 分）",
+          "questionTextEn": "Find the expected net source count in K if the shield were absent. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "若合格的屏蔽片須令放射源的淨計數率至少減少 20%，這塊屏蔽片是否合格？以計算支持。（2 分）",
+          "questionTextEn": "An acceptable shield must reduce the net source count rate by at least 20%. Does this shield qualify? Support your answer with calculations. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "section": "B",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "難",
+      "figureSpecId": "F5-P1BQ9",
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一個質量為 $0.23\\ \\text{kg}$、熱容量為 $14\\ \\text{J K}^{-1}$ 的小試樣，由輸送裝置帶着沿水平圓形導軌以恆定角速度 $\\omega$ 運動。圓形導軌半徑為 $0.62\\ \\text{m}$。圖 9 中，試樣由 A 點開始，初溫為 $19.0\\ ^\\circ\\text{C}$，沿逆時針方向運動三整圈。每圈由 A 至 B 的圓弧上，試樣以恆定淨功率 $18\\ \\text{W}$ 吸熱；由 B 至 A 的其餘圓弧上，試樣以恆定淨功率 $4.0\\ \\text{W}$ 散熱。AOB 的圓心角沿運動方向為 $144^\\circ$。假設試樣溫度均勻，無物態改變，熱容量不變，輸送裝置不向試樣傳熱。\n以 $\\omega$ 表達三圈期間試樣的最高溫度和第三圈結束時的溫度。（3 分）",
+          "questionTextEn": "A small specimen of mass $0.23\\ \\text{kg}$ and heat capacity $14\\ \\text{J K}^{-1}$ is carried by a conveyor along a horizontal circular guide at constant angular speed $\\omega$. The radius of the guide is $0.62\\ \\text{m}$. In Figure 9 the specimen starts at A at a temperature of $19.0\\ ^\\circ\\text{C}$ and moves anticlockwise for three complete revolutions. On the arc from A to B in each revolution it absorbs heat at a constant net rate of $18\\ \\text{W}$; on the remaining arc from B to A it loses heat at a constant net rate of $4.0\\ \\text{W}$. The central angle AOB in the direction of motion is $144^\\circ$. Assume the specimen has uniform temperature, undergoes no change of state, has constant heat capacity, and exchanges no heat with the conveyor.\nExpress in terms of $\\omega$ the highest temperature of the specimen during the three revolutions and its temperature at the end of the third revolution. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "輸送裝置可提供給試樣的水平向心力的最大值為 $0.116\\ \\text{N}$。求試樣可保持圓周運動的最大角速度。（2 分）",
+          "questionTextEn": "The maximum horizontal centripetal force the conveyor can exert on the specimen is $0.116\\ \\text{N}$. Find the maximum angular speed at which circular motion of the specimen can be maintained. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "可選的角速度為 $0.79,0.89,0.91\\ \\text{rad s}^{-1}$。若整個過程的溫度不可超過 $28.3\\ ^\\circ\\text{C}$，末溫度須至少為 $26.0\\ ^\\circ\\text{C}$，並須符合 (b) 的限制，應選哪一個角速度？以計算支持答案。（3 分）",
+          "questionTextEn": "The available angular speeds are $0.79,0.89,0.91\\ \\text{rad s}^{-1}$. The temperature must not exceed $28.3\\ ^\\circ\\text{C}$ at any time, the final temperature must be at least $26.0\\ ^\\circ\\text{C}$, and the restriction in (b) must be met. Which angular speed should be selected? Support your answer with calculations. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    }
+  ]
+}

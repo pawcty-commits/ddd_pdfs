@@ -1,0 +1,327 @@
+{
+  "paperTitleZh": "生物 全新模擬卷 — 卷一乙部",
+  "paperTitle": "Biology Mock — Paper 1 Section B",
+  "durationMinutes": 150,
+  "totalMarks": 84,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "B",
+      "categoryZh": "健康與疾病",
+      "categoryEn": "Health and Diseases",
+      "difficultyGrade": "中難",
+      "figureSpecId": null,
+      "totalMarks": 5,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港一個假想學校的健康教育活動使用人造皮膚模型。模型上方放有相同數目的不會繁殖的微粒；微粒大小相若，代表病原體。下方收集液可檢出穿過模型的微粒。研究員以相同面積的模型比較完整表面與有微小裂口的表面，並在表面加上不同的保護膜。膜 J、K 均不會殺死微粒。\n\n| 表面及保護膜 | 穿過的微粒數目（粒） | 收集液中的游離微粒數目（粒） |\n| 完整，無膜 | $6$ | $5$ |\n| 裂口，無膜 | $84$ | $79$ |\n| 裂口，J | $25$ | $7$ |\n| 裂口，K | $18$ | $15$ |\n\n每粒微粒可單獨存在或與其他微粒聚集；聚集不影響總數的測定。另一個測試顯示，游離微粒比聚集的微粒更易接觸模型下方的細胞。\n解釋完整皮膚與保護膜 J 所模擬的兩種防禦作用有何不同。（2 分）",
+          "questionTextEn": "A hypothetical health education activity at a Hong Kong school uses an artificial skin model. Equal numbers of non-reproducing particles of similar size, representing pathogens, are placed above the model. Particles crossing it can be detected in the collecting liquid below. Researchers compare intact surfaces and surfaces with tiny cracks of equal area, with different protective films. Neither film J nor K kills the particles.\n\n| Surface and film | Particles crossing (particles) | Free particles in collecting liquid (particles) |\n| Intact, no film | $6$ | $5$ |\n| Cracked, no film | $84$ | $79$ |\n| Cracked, J | $25$ | $7$ |\n| Cracked, K | $18$ | $15$ |\n\nEach particle may be separate or clustered with others; clustering does not affect measurement of the total count. A separate test shows that free particles contact cells below the model more readily than clustered particles.\nExplain how the two protective actions modelled by intact skin and film J differ. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "另一次試驗中，微粒 R 只帶抗原 X，S 帶 X 和 Y，T 只帶 Y。加入兩類抗體，各只與 X 或 Y 結合；每個抗體分子能以兩個相同的結合部位連接兩粒帶相應抗原的微粒。寫出在 R 和 T 經抗體連接成同一聚集體時必須存在的第三種微粒。（1 分）",
+          "questionTextEn": "In another test, particle R bears antigen X, S bears X and Y, and T bears Y. Two antibody types are added, specific to X or Y respectively; each antibody molecule can link two particles bearing its corresponding antigen through two identical binding sites. State the third particle type that must be present if R and T are linked by antibodies into the same cluster. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "另有兩種假想病原體 U 和 V。兩者均可被 J 或 K 聚集，並須以單獨微粒的形式接觸活細胞才可引致感染。U 的聚集體在組織液中保持完整，而 V 的聚集體在接觸細胞前會完全分散。假設上表的穿越及游離微粒數適用於兩種病原體。推斷 J、K 中哪種膜對 U 較具保護作用，以及哪種膜對 V 較具保護作用。解釋你的答案。（2 分）",
+          "questionTextEn": "Two other hypothetical pathogens U and V can each be clustered by J or K and must contact living cells as separate particles to cause infection. Clusters of U remain intact in tissue fluid, whereas clusters of V disperse completely before contacting cells. Assume that the numbers of crossing and free particles in the table apply to both pathogens. Deduce which film, J or K, provides better protection against U and which provides better protection against V. Explain your answers. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "section": "B",
+      "categoryZh": "體內平衡",
+      "categoryEn": "Homeostasis",
+      "difficultyGrade": "中難",
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "研究員以離體組織模型研究人體的血糖調節。胰臟組織 P 和 Q 分別來自兩個假想個體。每次給予等質量組織相同的培養液流量，收集流出液，除去流出液原有的葡萄糖，再調至相同葡萄糖濃度。每份流出液分別加入等質量的正常骨骼肌組織。測得肌肉攝取葡萄糖的速率如下：\n\n| 胰臟供液葡萄糖濃度 (mmol/L) | P 流出液所引致的肌肉攝取速率 (µmol/min) | Q 流出液所引致的肌肉攝取速率 (µmol/min) |\n| $4.0$ | $3.1$ | $3.0$ |\n| $6.0$ | $5.4$ | $3.3$ |\n| $8.0$ | $7.2$ | $3.6$ |\n\n在此模型中，影響肌肉攝取葡萄糖的胰臟分泌物只有胰島素。另有來自個體 Q 的骨骼肌組織，可供試驗。\n描述供液葡萄糖濃度與兩種流出液所引致的肌肉攝取速率的關係。（2 分）",
+          "questionTextEn": "Researchers investigate human blood glucose regulation using isolated tissues. Pancreatic tissues P and Q come from two hypothetical individuals. Equal masses of tissue receive medium at the same flow rate. The outflow is collected, its original glucose is removed and its glucose concentration is adjusted to the same value. Each sample of outflow is then applied to an equal mass of normal skeletal muscle. Glucose uptake rates are shown below.\n\n| Glucose in pancreatic input (mmol/L) | Muscle uptake with P outflow (µmol/min) | Muscle uptake with Q outflow (µmol/min) |\n| $4.0$ | $3.1$ | $3.0$ |\n| $6.0$ | $5.4$ | $3.3$ |\n| $8.0$ | $7.2$ | $3.6$ |\n\nIn this model, insulin is the sole pancreatic secretion affecting muscle glucose uptake. Skeletal muscle from individual Q is also available for testing.\nDescribe the relationship between input glucose concentration and muscle uptake rates produced by the two outflows. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "解釋為什麼個體 Q 的血液葡萄糖水平在進食後可能較個體 P 難以回復正常。（2 分）",
+          "questionTextEn": "Explain why individual Q may have greater difficulty returning blood glucose to normal after a meal than individual P. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "試提出一項利用上述組織及流出液的探究，以判別個體 Q 的肌肉對胰島素的反應是否也較弱。（2 分）",
+          "questionTextEn": "Suggest an investigation using the above tissues and outflows to determine whether individual Q also has a weaker muscle response to insulin. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "section": "B",
+      "categoryZh": "生物多樣性和進化",
+      "categoryEn": "Biodiversity and Evolution",
+      "difficultyGrade": "中難",
+      "figureSpecId": null,
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一種假想一年生植物的成熟花粉可在乾燥或潮濕的空氣中釋出。植株有兩種可遺傳的花粉釋出特徵 R 和 S。研究員把同一環境長成、兩類數目相同的植株隨機分到多個乾燥或潮濕的隔室。各隔室內兩類植株數目相同，傳粉昆蟲數目相若。只有成功傳粉並受精的花才能結種子。表列每 $100$ 朵花的平均結果；種子在共同環境中萌發，萌發率相同。各類植株的花數亦相同。\n\n| 空氣 | 特徵 | 釋出花粉的花數（朵） | 結種子的花數（朵） | 每朵結種子花的平均種子數（粒） |\n| 乾燥 | R | $87$ | $61$ | $3.2$ |\n| 乾燥 | S | $64$ | $53$ | $4.1$ |\n| 潮濕 | R | $42$ | $31$ | $4.6$ |\n| 潮濕 | S | $71$ | $47$ | $2.8$ |\n\n假設在每一隔室，兩類植株的種子均有相同機會長成可繁殖的植株。\n解釋為什麼釋出花粉的花數較多未必表示該類植株在自然選擇中較有利。（2 分）",
+          "questionTextEn": "A hypothetical annual plant releases mature pollen in dry or humid air. Plants have two heritable pollen-release traits, R and S. Equal numbers of the two types raised in a common environment are randomly assigned to replicate dry or humid compartments. Each compartment contains equal numbers of each type and similar numbers of insect pollinators. A flower sets seed after successful pollination and fertilisation. Mean results per $100$ flowers are shown; seeds have equal germination rates in a common environment. Both types also have equal numbers of flowers per plant.\n\n| Air | Trait | Flowers releasing pollen (flowers) | Flowers setting seed (flowers) | Mean seeds per seed-setting flower (seeds) |\n| Dry | R | $87$ | $61$ | $3.2$ |\n| Dry | S | $64$ | $53$ | $4.1$ |\n| Humid | R | $42$ | $31$ | $4.6$ |\n| Humid | S | $71$ | $47$ | $2.8$ |\n\nWithin each compartment, assume seeds of both types have the same chance of becoming reproductively mature plants.\nExplain why a greater number of flowers releasing pollen does not necessarily mean that a plant type is favoured by natural selection. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "計算乾燥空氣下，S 類每 $100$ 朵花的平均種子產量比 R 類多的百分率。（2 分）",
+          "questionTextEn": "Calculate the percentage by which mean seed output per $100$ flowers of S exceeds that of R in dry air. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "寫出在潮濕空氣下，每 $100$ 朵花平均種子產量較高的特徵。（1 分）",
+          "questionTextEn": "State the trait with higher mean seed output per $100$ flowers in humid air. (1 mark)",
+          "totalMarks": 1
+        },
+        {
+          "label": "c",
+          "questionTextZh": "有人聲稱：「乾燥及潮濕空氣下，釋出花粉較多的特徵均會在下一代較常見。」利用 (b)，評價這說法。（假設兩類植株的種子由母本傳遞該特徵的機會相同。）（2 分）",
+          "questionTextEn": "A person claims, “In both dry and humid air, the trait releasing pollen from more flowers will become more common in the next generation.” With reference to (b), evaluate this claim. (Assume that both types have the same chance of transmitting their trait through the maternal parent.) (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "section": "B",
+      "categoryZh": "細胞",
+      "categoryEn": "Cells",
+      "difficultyGrade": "難",
+      "figureSpecId": null,
+      "totalMarks": 6,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "研究員把兩組起初具完整細胞膜的同類動物細胞，分別通過狹縫 X 或 Y，短暫擠壓細胞。擠壓時外液含染劑 P；擠壓後洗去 P，待一段時間後把染劑 Q 加入外液，再洗去 Q。P 和 Q 均不能穿越完整細胞膜，但可經膜的破口進入細胞。已進入細胞的染劑迅速與細胞內物質結合而留在細胞內。兩染劑互不影響，細胞沒有分裂或死亡。\n\n| 狹縫 | 細胞數目（個） | 含 P 的細胞數目（個） | 含 Q 的細胞數目（個） |\n| X | $30$ | $20$ | $18$ |\n| Y | $36$ | $21$ | $9$ |\n\n研究員沒有記錄同一細胞是否同時含有兩種染劑。\n比較 X、Y 兩組細胞在兩次染劑測試中的結果，並指出這些結果在比較細胞膜狀態時反映什麼。（3 分）",
+          "questionTextEn": "Researchers briefly compress two groups of the same animal cell type, initially with intact cell membranes, by passing them through narrow gaps X or Y. Dye P is present during compression. P is washed away, then after an interval dye Q is added and washed away. Neither P nor Q can cross intact cell membranes, but both enter through breaks. Dye entering a cell rapidly binds to intracellular material and is retained. The dyes do not interfere with each other, and no cells divide or die.\n\n| Gap | Number of cells (cells) | Cells containing P (cells) | Cells containing Q (cells) |\n| X | $30$ | $20$ | $18$ |\n| Y | $36$ | $21$ | $9$ |\n\nThe researchers did not record whether individual cells contained both dyes.\nCompare the two dye-test results for X and Y and indicate what they reveal about the cell membranes. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "研究員重複實驗，得到與上表相同的細胞數目及兩次測試結果，並額外記錄每個細胞的染劑組合。X 組有 $16$ 個細胞同時含 P 和 Q，Y 組有 $7$ 個。解釋如何由染劑組合辨認膜屏障已復原的細胞，並根據結果解釋哪組在擠壓時受損的細胞中，膜屏障復原的比例較高。（3 分）",
+          "questionTextEn": "The researchers repeat the experiment, obtaining the same cell counts and dye-test results as in the table. They additionally record the dye combination in each cell. In X, $16$ cells contain both P and Q; in Y, $7$ cells contain both. Explain how the dye combination identifies cells whose membrane barrier has recovered, and use the results to explain which group has a higher proportion of initially damaged cells whose membrane barrier has recovered. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "section": "B",
+      "categoryZh": "基礎遺傳學",
+      "categoryEn": "Basic Genetics",
+      "difficultyGrade": "中難",
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一種假想小型哺乳動物有正常及彎曲兩種外耳形狀，由一對位於體染色體上的等位基因 N、n 控制。已知基因指定蛋白質 W，W 可結合外耳發育所需的物質。研究員檢查三種基因型的幼獸，取得以下平均值。每個樣本取相同質量的外耳組織。\n\n| 基因型 | W 的質量 (µg) | 能結合該物質的 W 的質量 (µg) | 外耳形狀 |\n| NN | $8.4$ | $7.8$ | 正常 |\n| Nn | $9.0$ | $4.6$ | 正常 |\n| nn | $8.7$ | $0.3$ | 彎曲 |\n\n一種環境物質 E 在胚胎發育期間可干擾 W 的結合作用。另有一隻外耳彎曲的成年個體 U，曾在胚胎期接觸 E，其基因型未知。其性別與三種已知基因型的可交配成年個體相反。E 不會改變 DNA 鹼基序列或影響等位基因分離。\n描述基因型與兩種 W 質量讀數的關係。（2 分）",
+          "questionTextEn": "A hypothetical small mammal has normal or curved external ears, controlled by a pair of autosomal alleles N and n. The gene specifies protein W, which binds a substance needed for external-ear development. Researchers obtain the following means for young animals of three genotypes, using equal masses of ear tissue.\n\n| Genotype | Mass of W (µg) | Mass of W able to bind the substance (µg) | Ear shape |\n| NN | $8.4$ | $7.8$ | Normal |\n| Nn | $9.0$ | $4.6$ | Normal |\n| nn | $8.7$ | $0.3$ | Curved |\n\nAn environmental substance E can interfere with W binding during embryonic development. An adult U with curved ears was exposed to E as an embryo; its genotype is unknown. Adults of the opposite sex with each of the three known genotypes are available for mating. E does not alter DNA base sequences or allele segregation.\nDescribe the relationship between genotype and the two mass measurements of W. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "解釋為什麼 N 對 n 為完全顯性，但三種基因型的 W 總質量沒有相應的顯隱性分組。（3 分）",
+          "questionTextEn": "Explain why N is completely dominant over n even though total W mass does not show corresponding dominant and recessive groupings. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "利用 (b)，提出一次交配設計，使 U 的三種可能基因型各有不同的預期後代表現型比例。寫出預期結果及一項必要的飼養條件。（3 分）",
+          "questionTextEn": "With reference to (b), propose a single cross for which the three possible genotypes of U give different expected offspring phenotype ratios. State the expected outcomes and one necessary rearing condition. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "section": "B",
+      "categoryZh": "營養和消化",
+      "categoryEn": "Nutrition and Digestion",
+      "difficultyGrade": "中難",
+      "figureSpecId": null,
+      "totalMarks": 9,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港一間假想食堂試驗以同批海藻片製作湯。每份原料的蛋白質含量相同。設定 P 用較短時間加熱，Q 用較長時間加熱；用水量相同。研究員分開固體與湯液，量度每部分原有的游離氨基酸量，再以過量的消化酶在相同條件下模擬消化道的化學消化，量度試驗結束時的游離氨基酸總量。已校正酶液本身帶來的氨基酸，試驗期間氨基酸不會被消耗。\n\n| 設定及部分 | 消化前游離氨基酸 (mg) | 消化後游離氨基酸 (mg) |\n| P 固體 | $12.4$ | $86.1$ |\n| P 湯液 | $8.7$ | $21.5$ |\n| Q 固體 | $15.2$ | $65.7$ |\n| Q 湯液 | $30.6$ | $53.8$ |\n\n固體及湯液各自經充分混合後取代表樣本；表中已換算為全份固體或全份湯液的量。\n解釋為什麼消化後新增的游離氨基酸量，可用作評估這食物的蛋白質消化，而不宜直接視為人體吸收的氨基酸量。（3 分）",
+          "questionTextEn": "A hypothetical Hong Kong canteen tests two ways of making soup from the same batch of seaweed sheets. Each portion starts with the same protein content. P uses shorter heating and Q longer heating, with the same volume of water. Researchers separate solids from broth, measure free amino acids already present in each fraction, then simulate chemical digestion in the alimentary canal using excess digestive enzymes under matched conditions and measure total free amino acids at the end. Amino acids contributed by the enzyme solution have been corrected for; amino acids are not consumed during the test.\n\n| Treatment and fraction | Free amino acids before digestion (mg) | Free amino acids after digestion (mg) |\n| P solids | $12.4$ | $86.1$ |\n| P broth | $8.7$ | $21.5$ |\n| Q solids | $15.2$ | $65.7$ |\n| Q broth | $30.6$ | $53.8$ |\n\nRepresentative samples are taken after mixing each fraction thoroughly; the table values refer to the entire solid or broth fraction.\nExplain why the increase in free amino acids after digestion can be used to assess protein digestion in the food but should not be treated directly as the amount absorbed by the human body. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "若食客吃完整份固體及湯液，推斷哪種設定在試驗中供應較多可吸收的游離氨基酸，但經化學消化新釋出的氨基酸較少。以數據支持答案。（2 分）",
+          "questionTextEn": "If a diner consumes all the solids and broth, deduce which treatment supplies more potentially absorbable free amino acids in the test but releases fewer amino acids through chemical digestion. Support your answer with data. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "食堂建議只吃固體而不飲湯的食客亦改用 (b)(i) 所選設定。討論這建議是否得到數據支持。（2 分）",
+          "questionTextEn": "The canteen recommends the treatment selected in (b)(i) even to diners who eat the solids but leave the broth. Discuss whether the data support this recommendation. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "試提出一項後續探究，判別較長時間加熱是否改變了留在固體內的蛋白質的可消化程度，而非只改變固體內剩餘的蛋白質量或原有游離氨基酸量。（2 分）",
+          "questionTextEn": "Suggest a follow-up investigation to determine whether longer heating changes the digestibility of protein remaining in the solids rather than merely changing the amount of protein remaining or the amount of pre-existing free amino acids. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "section": "B",
+      "categoryZh": "協調和反應",
+      "categoryEn": "Coordination and Response",
+      "difficultyGrade": "中難",
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "研究員讓同一批健康成年志願者在安全支架內站立，量度身體偏離中央位置的次數。志願者分別在休息後及完成相同的短時間腿部運動後接受測試。每次測試開始前志願者均已在相同環境適應；有視覺參照時，屏幕顯示固定垂直線；無視覺參照時，屏幕顯示均勻光面（光度相同）。數值為多次測試的合計。測試次序隨機，兩次運動試驗間有充分休息。\n\n| 狀態 | 視覺參照 | 測試總時間 (s) | 偏離次數（次） |\n| 休息 | 有 | $180$ | $18$ |\n| 休息 | 無 | $120$ | $20$ |\n| 運動後 | 有 | $150$ | $24$ |\n| 運動後 | 無 | $180$ | $54$ |\n\n另有一項試驗：運動後血液乳酸水平較休息時高，而肌肉在同一神經刺激下所產生的最大拉力下降。\n解釋運動後血液乳酸水平升高，與肌肉細胞在運動時產生 ATP 的關係。（2 分）",
+          "questionTextEn": "Researchers ask the same group of healthy adult volunteers to stand in a safety support and record deviations from a central position. Volunteers are tested after rest and after the same brief leg exercise. They adapt to the same surroundings before each test. With a visual reference, a fixed vertical line is shown on a screen; without it, the screen is uniformly lit (same brightness). Values are totals over repeated trials. Test order is randomised, with sufficient rest between exercise trials.\n\n| State | Visual reference | Total test time (s) | Deviations (events) |\n| Rest | Present | $180$ | $18$ |\n| Rest | Absent | $120$ | $20$ |\n| After exercise | Present | $150$ | $24$ |\n| After exercise | Absent | $180$ | $54$ |\n\nA separate test finds higher blood lactate after exercise than at rest and lower maximum muscle force in response to the same neural stimulation.\nExplain how the higher blood lactate level after exercise is related to ATP production in muscle cells during exercise. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "計算運動後「移去視覺參照所增加的每分鐘偏離次數」比休息時同一增加量多多少。（3 分）",
+          "questionTextEn": "Calculate how much greater the increase in deviations per minute caused by removing the visual reference is after exercise than at rest. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b",
+          "questionTextZh": "研究員認為運動後肌肉功能改變，以及視覺參照所提供的協調資訊，均能影響站立表現。參考數據及試驗設計，證明這說法合理，但說明為什麼不能單憑乳酸讀數把所有運動後的偏離歸因於乳酸。（3 分）",
+          "questionTextEn": "The researchers argue that both altered muscle function after exercise and coordination information from the visual reference can affect standing performance. Justify the argument using the data and design, but explain why all post-exercise deviations cannot be attributed to lactate on the basis of the lactate reading alone. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "section": "B",
+      "categoryZh": "光合作用",
+      "categoryEn": "Photosynthesis",
+      "difficultyGrade": "難",
+      "figureSpecId": null,
+      "totalMarks": 9,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "研究員從同種植物的健康葉片及兩批受不同設定影響的葉片取得葉綠體，分別標示為 P、Q、R。每次取等量葉綠素及相同數目的完整葉綠體，於同一光強度、溫度及二氧化碳濃度下量度短時間的氧產量與新製造碳水化合物量。另從同批葉綠體分離出等量基質，在黑暗中供應充足二氧化碳，並在相同條件下補充 ATP 及 NADPH。結果如下。所有數值均已扣除背景量。\n\n表一：完整葉綠體（每次試驗的總量）\n\n| 樣本 | 氧產量 (µmol) | 新製造碳水化合物（以葡萄糖等效量計，µmol） |\n| P | $12.4$ | $1.82$ |\n| Q | $11.9$ | $0.71$ |\n| R | $5.8$ | $0.69$ |\n\n表二：分離基質（新製造碳水化合物，以葡萄糖等效量計，µmol）\n\n| 補充物 | P | Q | R |\n| ATP 及 NADPH | $1.74$ | $0.73$ | $1.69$ |\n| ATP | $0.09$ | $0.07$ | $0.08$ |\n| NADPH | $0.11$ | $0.08$ | $0.10$ |\n\n假設在測試時段內，基質中的原有 ATP 和 NADPH 很快用盡；測定的是整段時間的新製造量。\n解釋為什麼完整葉綠體產生的氧量與新製造碳水化合物量不一定呈固定比例。（3 分）",
+          "questionTextEn": "Researchers obtain chloroplasts from healthy leaves and two batches of leaves affected by different treatments of the same plant species, labelled P, Q and R. Equal amounts of chlorophyll and equal numbers of intact chloroplasts are used per test. Oxygen production and newly made carbohydrate are measured over a short interval at the same light intensity, temperature and carbon dioxide concentration. Equal amounts of stroma from the same batches are separately supplied with abundant carbon dioxide in darkness and supplemented with ATP and NADPH under matched conditions. Results are below; background amounts have been subtracted.\n\nTable $1$: Intact chloroplasts (totals per test)\n\n| Sample | Oxygen produced (µmol) | New carbohydrate (glucose equivalents, µmol) |\n| P | $12.4$ | $1.82$ |\n| Q | $11.9$ | $0.71$ |\n| R | $5.8$ | $0.69$ |\n\nTable $2$: Isolated stroma (new carbohydrate, glucose equivalents, µmol)\n\n| Supplement | P | Q | R |\n| ATP and NADPH | $1.74$ | $0.73$ | $1.69$ |\n| ATP | $0.09$ | $0.07$ | $0.08$ |\n| NADPH | $0.11$ | $0.08$ | $0.10$ |\n\nAssume that the pre-existing ATP and NADPH in the stroma are quickly exhausted during the test; the new carbohydrate made over the entire interval is measured.\nExplain why oxygen production and newly made carbohydrate in intact chloroplasts need not be in a fixed ratio. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "在 Q、R 中，推斷哪個樣本的碳水化合物製造能力下降，有較強證據顯示並非主要由光化反應所提供的 ATP 和 NADPH 不足所致。提供理據。（2 分）",
+          "questionTextEn": "For Q and R, deduce which sample provides stronger evidence that its reduced carbohydrate production is not mainly caused by insufficient ATP and NADPH supplied by photochemical reactions. Give reasons. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "利用 (b)(i) 的另一個樣本及表二，解釋為什麼在完整葉綠體內增加其中一種載體的供應，未必能恢復正常的碳水化合物產量。（2 分）",
+          "questionTextEn": "Using the other sample from (b)(i) and Table $2$, explain why increasing supply of one carrier in an intact chloroplast might not restore normal carbohydrate production. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "c",
+          "questionTextZh": "另一項完整葉片試驗在充足光照下進行。在相同時間內，等面積 P、R 葉片的碳水化合物總量均增加 $0.80$ mg；從葉片輸出的碳水化合物分別為 $2.1$ 和 $0.70$ mg。葉片沒有輸入碳水化合物；除呼吸作用外，沒有其他將碳水化合物轉為非碳水化合物的過程。有人以兩組累積量相同為由，認為光合作用所製造的碳水化合物量相同。評價這推論。（2 分）",
+          "questionTextEn": "A further intact-leaf test is performed under abundant light. Over the same interval, total carbohydrate in equal leaf areas of P and R each increases by $0.80$ mg; carbohydrate exported from the leaves is $2.1$ and $0.70$ mg respectively. No carbohydrate enters the leaves, and respiration is the sole process converting carbohydrate to non-carbohydrate compounds. Someone argues that equal accumulation means equal carbohydrate production by photosynthesis. Evaluate this inference. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "section": "B",
+      "categoryZh": "物質轉運",
+      "categoryEn": "Transport",
+      "difficultyGrade": "難",
+      "figureSpecId": "B6-P1BQ9",
+      "totalMarks": 7,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "香港一所假想學校製作循環系統模型，用水代替血液。泵把液體送往兩條平行支路 X、Y，分別代表供應兩個器官的血管。X 有一段狹窄的管，Y 沒有狹窄段。在 X 的狹窄段兩端可連接旁路。各支路流出的液體回到同一水槽。旁路入口在狹窄段之前，出口在狹窄段之後，兩路液體匯合後流向 X 所代表的器官。沒有液體外漏或積存。研究員測試以下設定，並在泵速恆定及流量穩定時讀數。\n\n| 設定 | 旁路 | 泵送總流量 (mL/min) | 經狹窄段的流量 (mL/min) | 經旁路的流量 (mL/min) |\n| P | 關閉 | $85.0$ | $24.7$ | $0$ |\n| Q | 窄管 | $91.6$ | $15.4$ | $22.7$ |\n| R | 寬管 | $98.8$ | $9.2$ | $45.4$ |\n\n在模型中，X 所代表的器官需要至少 $37.0$ mL/min 的供應；Y 的供應下降超過 P 的 $15$% 時會不足。\n\n圖示該模型。\n描述由 P 改至 Q，再改至 R 時，兩個器官的供應狀態如何改變。以數據支持答案。（2 分）",
+          "questionTextEn": "A hypothetical Hong Kong school makes a circulatory model using water instead of blood. A pump supplies two parallel branches X and Y, representing vessels supplying two organs. X has a narrowed segment and Y does not. A bypass can connect the ends of the narrowed segment in X. Liquid leaving both branches returns to the same reservoir. The bypass inlet is before the narrowing and its outlet after the narrowing; the two streams join before flowing to the organ represented by X. No liquid leaks or accumulates. Researchers test the following settings at constant pump speed and steady flow.\n\n| Setting | Bypass | Total pump flow (mL/min) | Flow through narrowed segment (mL/min) | Bypass flow (mL/min) |\n| P | Closed | $85.0$ | $24.7$ | $0$ |\n| Q | Narrow tube | $91.6$ | $15.4$ | $22.7$ |\n| R | Wide tube | $98.8$ | $9.2$ | $45.4$ |\n\nIn the model, the organ represented by X requires a supply of at least $37.0$ mL/min; supply to Y becomes inadequate if it drops by more than $15$% relative to P.\n\nThe diagram shows the model.\nDescribe how supply adequacy for both organs changes from P to Q and then R. Support the answer with data. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "有人因狹窄段流量下降而質疑旁路能否改善 X 的供應，另一人則因泵送總流量上升而認為兩個器官的氧供應均改善。討論兩項說法，並說明把模型結果直接應用於人體的一項不足之處。（3 分）",
+          "questionTextEn": "One person doubts that the bypass improves X supply because flow through the narrowed segment falls; another claims that oxygen supply to both organs improves because total pump flow increases. Discuss both claims and explain one limitation of applying the model directly to the human body. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "在一名假想病人身上，供應心肌的血管曾長時間阻塞，部分心肌細胞已死亡。其後以旁路手術恢復血流至正常水平。解釋為什麼上述模型不能證明這手術能使心臟回復正常的泵血功能。（2 分）",
+          "questionTextEn": "In a hypothetical patient, a blood vessel supplying the heart muscle was obstructed for a long period, and some heart muscle cells have died. A bypass operation subsequently restores normal blood flow. Explain why the above model cannot demonstrate that this operation will restore normal pumping function of the heart. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "section": "B",
+      "categoryZh": "生態系",
+      "categoryEn": "Ecosystems",
+      "difficultyGrade": "難",
+      "figureSpecId": null,
+      "totalMarks": 8,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "一種假想林地植物的種子由小型哺乳動物搬走。動物吃掉部分種子，也把部分完整種子埋入泥土；埋藏種子若未被再次取走，有機會萌發。研究員在相似林地隨機設立多個小區，將相同批次種子放於地面。P 讓動物進入，Q 以網阻隔動物（不改變光照及雨水）。每小區起始 $200$ 粒種子，表列平均數。種子不會被風吹離小區；種子位置量度在萌發前進行。\n\n| 設定 | 仍在原處的完整種子（粒） | 尋回的完整埋藏種子（粒） | 已尋回的種子殼（粒種子的等效數） |\n| P | $38$ | $72$ | $44$ |\n| Q | $184$ | $0$ | $0$ |\n\n獨立試驗顯示 P 中的埋藏種子只有 $80$% 能被搜尋法尋回；已被吃掉的種子可能留下種子殼，也可能完全不留可辨認殼。P 中種子在調查前沒有腐爛，留在原處的種子均為完整且已數算；除被吃掉或埋藏外，離開原處的種子沒有其他去向。另一項按埋藏深度分類的校準顯示，已尋回的 $72$ 粒埋藏種子中，$60$ 粒為淺埋，$12$ 粒為深埋；淺埋種子的尋回率為 $100$%，深埋的為 $40$%。另一批種子用於萌發試驗：原處完整種子、淺埋完整種子及深埋完整種子的萌發率分別為 $18$%、$50$% 及 $38$%，各組萌發後存活至幼苗調查時的機會相同。Q 中原處找不到的種子已腐爛，不能萌發。\n有人把 P 中離開原處且未以完整種子形式被尋回的種子數目，視為被動物吃掉的種子數。解釋這做法的問題，並推論 P 中實際被吃掉的平均種子數。（3 分）",
+          "questionTextEn": "A hypothetical woodland plant has seeds moved by small mammals. The animals eat some seeds and bury others intact; buried seeds may germinate if not retrieved. Researchers randomly establish replicate plots in similar woodland and place seeds from the same batch on the ground. P permits animal access; Q excludes animals with mesh (without altering light or rainfall). Each plot starts with $200$ seeds; means are shown. Seeds cannot blow out of plots; seed locations are measured before germination.\n\n| Setting | Intact seeds at original locations (seeds) | Intact buried seeds recovered (seeds) | Recovered seed coats (seed equivalents) |\n| P | $38$ | $72$ | $44$ |\n| Q | $184$ | $0$ | $0$ |\n\nAn independent test shows that the search method recovers $80$% of buried seeds in P. Eaten seeds may leave a seed coat or no recognisable coat. In P no seeds decay before the survey; all seeds remaining at original locations are intact and counted. Apart from being eaten or buried, seeds that leave their original locations have no other fate. A further depth-specific calibration shows that of the $72$ recovered buried seeds, $60$ were shallow and $12$ were deep; recovery rates were $100$% for shallow and $40$% for deep seeds. A separate germination test finds germination rates of $18$%, $50$% and $38$% for intact seeds at original locations, shallow-buried intact seeds and deep-buried intact seeds respectively. After germination the groups have equal chances of surviving to the seedling survey. The missing seeds at original locations in Q have decayed and cannot germinate.\nSomeone uses the number of seeds in P that left their original positions and were not recovered intact as the number eaten by animals. Explain the problem with this method and infer the mean number actually eaten in P. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "利用 (a)，計算 P 的預期平均萌發種子數比 Q 多多少（保留一個小數位）。（2 分）",
+          "questionTextEn": "With reference to (a), calculate how many more seeds are expected to germinate on average in P than in Q (give one decimal place). (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "動物被描述為以該植物種子為食的消費者。利用 (a) 及 (b)(i)，評價「阻隔這動物必然有助該植物種群長期延續」這說法。（3 分）",
+          "questionTextEn": "The animal is described as a consumer of the plant. With reference to (a) and (b)(i), evaluate the claim that excluding it must help the plant population persist in the long term. (3 marks)",
+          "totalMarks": 3
+        }
+      ]
+    },
+    {
+      "questionNumber": 11,
+      "section": "B",
+      "categoryZh": "呼吸作用",
+      "categoryEn": "Respiration",
+      "difficultyGrade": "中難",
+      "figureSpecId": null,
+      "totalMarks": 11,
+      "parts": [
+        {
+          "label": "",
+          "questionTextZh": "考生須以短文形式回答以下題目。評分準則包括內容切題，鋪排合乎邏輯，以及表達清晰。\n\n一個假想溫室以營養液栽培同種植物。兩組植物 P、Q 的根部均有遮光裝置；葉片則每天交替接受相同時數的光照和黑暗。根部供氧裝置故障時，營養液含氧量降至很低，修復後恢復原來水平。P 在光照期末段發生故障，於黑暗期開始時修復；Q 在黑暗期末段發生故障，於光照期開始時修復。兩組的故障時段長度相同，修復後觀察時段亦相同；根部起始乾重相若，溫度及營養液礦物質濃度相同。\n\n| 根部測量項目 | P 故障期 | Q 故障期 | P 修復後 | Q 修復後 |\n| 從枝條輸入根部的糖量 (mg/g 根乾重) | $9.2$ | $2.8$ | $1.9$ | $8.4$ |\n| 釋出的乙醇量 (mg/g 根乾重) | $2.4$ | $0.9$ | $0.2$ | $0.1$ |\n| 平均 ATP 含量（隨意單位） | $54$ | $28$ | $65$ | $87$ |\n| 逆濃度梯度吸收某礦物離子的量 (µmol/g 根乾重) | $3.6$ | $1.7$ | $4.9$ | $7.3$ |\n\n修復後兩組根部的溶氧水平相同。所有數據為假想研究的平均結果。\n討論兩組植物在供氧故障及修復後的根部表現，並評議只憑修復後的根部溶氧水平預測礦物質吸收的做法。（11 分）",
+          "questionTextEn": "You are required to present your answer to the following question in essay form. Criteria for marking will include relevant content, logical presentation and clarity of expression.\n\nA hypothetical greenhouse grows plants of the same species in nutrient solution. Roots of both groups P and Q are shielded from light; leaves receive alternating periods of light and darkness of the same durations each day. Failure of root aeration lowers dissolved oxygen to a very low level; repair restores its original level. P experiences failure near the end of the light period and repair at the beginning of darkness. Q experiences failure near the end of darkness and repair at the start of the light period. The failure intervals are equal in length, as are the observation intervals after repair. Initial root dry masses are similar, and temperature and mineral concentration in the nutrient solution are matched.\n\n| Root measurement | P during failure | Q during failure | P after repair | Q after repair |\n| Sugar delivered from shoot (mg/g root dry mass) | $9.2$ | $2.8$ | $1.9$ | $8.4$ |\n| Ethanol released (mg/g root dry mass) | $2.4$ | $0.9$ | $0.2$ | $0.1$ |\n| Mean ATP content (arbitrary units) | $54$ | $28$ | $65$ | $87$ |\n| Mineral ion uptake against its concentration gradient (µmol/g root dry mass) | $3.6$ | $1.7$ | $4.9$ | $7.3$ |\n\nAfter repair the two groups have the same dissolved oxygen level around their roots. All values are means from a hypothetical study.\nDiscuss the performance of the roots of both groups during aeration failure and after repair, and evaluate the use of dissolved oxygen around the roots after repair as the sole predictor of mineral uptake. (11 marks)",
+          "totalMarks": 11
+        }
+      ]
+    }
+  ]
+}

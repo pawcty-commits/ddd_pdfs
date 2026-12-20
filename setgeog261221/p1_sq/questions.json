@@ -1,0 +1,2162 @@
+{
+  "subjectCode": "geog",
+  "paperNo": 1,
+  "year": "GEOG-SET-5",
+  "format": "2025",
+  "paperTitleZh": "地理 全新模擬卷 — 卷一",
+  "paperTitle": "Geography Mock — Paper 1",
+  "durationMinutes": 165,
+  "totalMarks": 86,
+  "sectionMarks": {
+    "A": 20,
+    "B": 18,
+    "C": 36,
+    "D": 12
+  },
+  "noticeZh": "非官方模擬練習 · 只供溫習之用",
+  "noticeEn": "Unofficial mock paper · for revision only",
+  "instructionsZh": "參考題目所附資料及地圖摘錄作答。",
+  "instructionsEn": "Refer to the given information and map extract when answering.",
+  "answerRule": "甲部及乙部各題均須作答。丙部選答兩題，丁部選答一題。",
+  "answerRuleEn": "Answer ALL questions in Sections A and B, any TWO questions in Section C and any ONE question in Section D.",
+  "mapSpec": {
+    "nameZh": "苔鉤灣",
+    "nameEn": "Mossclasp Bay",
+    "scale": 20000,
+    "contourInterval": 20,
+    "fictional": true,
+    "figureSpecId": "G5-MAP",
+    "grid": {
+      "eastMin": 54,
+      "eastMax": 59,
+      "northMin": 36,
+      "northMax": 40
+    },
+    "points": {
+      "A": {
+        "ref": "550380",
+        "height": 40,
+        "labelZh": "A",
+        "labelEn": "A"
+      },
+      "W": {
+        "ref": "554383",
+        "height": 73,
+        "labelZh": "轉角",
+        "labelEn": "Bend"
+      },
+      "B": {
+        "ref": "558382",
+        "height": 100,
+        "labelZh": "B",
+        "labelEn": "B"
+      },
+      "C": {
+        "ref": "548371",
+        "height": 26,
+        "labelZh": "C",
+        "labelEn": "C"
+      },
+      "D": {
+        "ref": "557360",
+        "height": 12,
+        "labelZh": "D",
+        "labelEn": "D"
+      },
+      "P": {
+        "ref": "550382",
+        "height": 150,
+        "labelZh": "P 觀景台",
+        "labelEn": "P viewing deck",
+        "groundHeight": 40
+      },
+      "Q": {
+        "ref": "576382",
+        "height": 140,
+        "labelZh": "Q 觀景台",
+        "labelEn": "Q viewing deck",
+        "groundHeight": 40
+      },
+      "H": {
+        "ref": "563382",
+        "height": 140,
+        "labelZh": "高程點 140",
+        "labelEn": "Spot height 140"
+      },
+      "R": {
+        "ref": "563393",
+        "height": 28,
+        "labelZh": "R",
+        "labelEn": "R"
+      }
+    },
+    "routes": {
+      "AB": {
+        "via": [
+          "A",
+          "W",
+          "B"
+        ],
+        "descZh": "A 至 B 的小徑",
+        "descEn": "Footpath from A to B"
+      }
+    },
+    "areas": {
+      "N": {
+        "descZh": "育苗圃外界",
+        "descEn": "Nursery outer boundary",
+        "polygon": [
+          [
+            54.2,
+            36.2
+          ],
+          [
+            55.6,
+            36.2
+          ],
+          [
+            55.6,
+            36.8
+          ],
+          [
+            55.1,
+            36.8
+          ],
+          [
+            55.1,
+            37.0
+          ],
+          [
+            54.2,
+            37.0
+          ]
+        ],
+        "holes": [
+          "J"
+        ]
+      },
+      "J": {
+        "descZh": "水池",
+        "descEn": "Pond",
+        "polygon": [
+          [
+            54.5,
+            36.4
+          ],
+          [
+            54.9,
+            36.4
+          ],
+          [
+            54.9,
+            36.7
+          ],
+          [
+            54.5,
+            36.7
+          ]
+        ]
+      },
+      "K": {
+        "descZh": "野餐場",
+        "descEn": "Picnic site",
+        "polygon": [
+          [
+            55,
+            36.05
+          ],
+          [
+            55.15,
+            36.05
+          ],
+          [
+            55.15,
+            36.15
+          ],
+          [
+            55,
+            36.15
+          ]
+        ]
+      },
+      "L": {
+        "descZh": "林地",
+        "descEn": "Woodland",
+        "polygon": [
+          [
+            57.0,
+            37.45
+          ],
+          [
+            58.0,
+            37.45
+          ],
+          [
+            58.0,
+            38.0
+          ],
+          [
+            57.0,
+            38.0
+          ]
+        ]
+      },
+      "F": {
+        "descZh": "農地",
+        "descEn": "Farmland",
+        "polygon": [
+          [
+            57.15,
+            37.05
+          ],
+          [
+            57.95,
+            37.05
+          ],
+          [
+            57.95,
+            37.35
+          ],
+          [
+            57.15,
+            37.35
+          ]
+        ]
+      },
+      "G": {
+        "descZh": "綠化地帶",
+        "descEn": "Green belt",
+        "polygon": [
+          [
+            56.7,
+            39.2
+          ],
+          [
+            57.7,
+            39.2
+          ],
+          [
+            57.7,
+            39.7
+          ],
+          [
+            56.7,
+            39.7
+          ]
+        ]
+      },
+      "I": {
+        "descZh": "工業用地",
+        "descEn": "Industrial land use",
+        "polygon": [
+          [
+            55.2,
+            36.0
+          ],
+          [
+            56.2,
+            36.0
+          ],
+          [
+            56.2,
+            36.15
+          ],
+          [
+            55.2,
+            36.15
+          ]
+        ]
+      },
+      "U": {
+        "descZh": "住宅用地",
+        "descEn": "Residential land use",
+        "polygon": [
+          [
+            56.3,
+            36.2
+          ],
+          [
+            57.4,
+            36.2
+          ],
+          [
+            57.4,
+            36.75
+          ],
+          [
+            56.3,
+            36.75
+          ]
+        ]
+      }
+    },
+    "coastline": [
+      [
+        58.5,
+        36
+      ],
+      [
+        58.4,
+        37
+      ],
+      [
+        58.7,
+        38
+      ],
+      [
+        58.3,
+        39
+      ],
+      [
+        58.5,
+        40
+      ]
+    ],
+    "roads": [
+      {
+        "type": "main",
+        "path": [
+          [
+            54,
+            36
+          ],
+          [
+            56.1,
+            36
+          ],
+          [
+            56.3,
+            36.9
+          ],
+          [
+            57.6,
+            36.9
+          ],
+          [
+            58.4,
+            37
+          ]
+        ]
+      },
+      {
+        "type": "secondary",
+        "path": [
+          [
+            56.3,
+            36.9
+          ],
+          [
+            56.3,
+            37.0
+          ],
+          [
+            56.7,
+            37.15
+          ],
+          [
+            57.1,
+            37.2
+          ]
+        ]
+      }
+    ],
+    "buildings": [
+      {
+        "type": "residential",
+        "polygon": [
+          [
+            56.4,
+            36.25
+          ],
+          [
+            56.65,
+            36.25
+          ],
+          [
+            56.65,
+            36.45
+          ],
+          [
+            56.4,
+            36.45
+          ]
+        ]
+      },
+      {
+        "type": "residential",
+        "polygon": [
+          [
+            56.75,
+            36.3
+          ],
+          [
+            57.0,
+            36.3
+          ],
+          [
+            57.0,
+            36.55
+          ],
+          [
+            56.75,
+            36.55
+          ]
+        ]
+      },
+      {
+        "type": "industrial",
+        "polygon": [
+          [
+            55.4,
+            36.03
+          ],
+          [
+            55.8,
+            36.03
+          ],
+          [
+            55.8,
+            36.12
+          ],
+          [
+            55.4,
+            36.12
+          ]
+        ]
+      }
+    ],
+    "streams": [
+      {
+        "path": [
+          [
+            56.3,
+            39.3
+          ],
+          [
+            57.1,
+            39.45
+          ],
+          [
+            57.8,
+            39.3
+          ],
+          [
+            58.4,
+            39.1
+          ]
+        ]
+      }
+    ],
+    "legend": {
+      "contour": "20 m interval; 100 m bold",
+      "point": "spot height / viewing-deck elevation (distinct symbols)",
+      "nursery": "outer nursery boundary, pond excluded",
+      "woodland": "tree stipple",
+      "farmland": "parallel hatch",
+      "green belt": "diagonal hatch",
+      "public toilet": "small square, toilet label as external overlay",
+      "bus stop": "filled circle",
+      "picnic site": "dotted boundary",
+      "clinic": "cross",
+      "school": "open triangle",
+      "main road": "double solid line",
+      "secondary road": "single solid line",
+      "footpath": "dashed line",
+      "stream": "thin wavy line",
+      "sea": "horizontal stipple",
+      "industrial land use": "grey fill",
+      "residential land use": "light stipple"
+    },
+    "scaleBar": {
+      "km": 1,
+      "printedMm": 50
+    },
+    "contours": [
+      {
+        "height": 20,
+        "polygon": [
+          [
+            54.7,
+            37.0
+          ],
+          [
+            58.1,
+            37.0
+          ],
+          [
+            58.1,
+            39.4
+          ],
+          [
+            54.7,
+            39.4
+          ]
+        ]
+      },
+      {
+        "height": 40,
+        "polygon": [
+          [
+            55.0,
+            37.2
+          ],
+          [
+            57.6,
+            37.2
+          ],
+          [
+            57.6,
+            39.2
+          ],
+          [
+            55.0,
+            39.2
+          ]
+        ]
+      },
+      {
+        "height": 60,
+        "polygon": [
+          [
+            55.2,
+            37.4
+          ],
+          [
+            57.4,
+            37.4
+          ],
+          [
+            57.4,
+            39.0
+          ],
+          [
+            55.2,
+            39.0
+          ]
+        ]
+      },
+      {
+        "height": 80,
+        "polygon": [
+          [
+            55.5,
+            37.6
+          ],
+          [
+            57.1,
+            37.6
+          ],
+          [
+            57.1,
+            38.8
+          ],
+          [
+            55.5,
+            38.8
+          ]
+        ]
+      },
+      {
+        "height": 100,
+        "polygon": [
+          [
+            55.8,
+            37.8
+          ],
+          [
+            56.8,
+            37.8
+          ],
+          [
+            56.8,
+            38.6
+          ],
+          [
+            55.8,
+            38.6
+          ]
+        ]
+      },
+      {
+        "height": 120,
+        "polygon": [
+          [
+            56.0,
+            38.0
+          ],
+          [
+            56.6,
+            38.0
+          ],
+          [
+            56.6,
+            38.4
+          ],
+          [
+            56.0,
+            38.4
+          ]
+        ]
+      }
+    ],
+    "facilities": [
+      {
+        "type": "public toilet",
+        "labelZh": "公廁",
+        "xy": [
+          54.7,
+          37.0
+        ]
+      },
+      {
+        "type": "bus stop",
+        "labelZh": "巴士站",
+        "xy": [
+          54.4,
+          36.0
+        ]
+      },
+      {
+        "type": "clinic",
+        "labelZh": "診療所",
+        "xy": [
+          56.5,
+          36.6
+        ]
+      },
+      {
+        "type": "school",
+        "labelZh": "學校",
+        "xy": [
+          57.1,
+          36.5
+        ]
+      }
+    ],
+    "profiles": {
+      "PQ": {
+        "northing": 38.2,
+        "terrainByEasting": [
+          [
+            55,
+            40
+          ],
+          [
+            55.2,
+            60
+          ],
+          [
+            55.5,
+            80
+          ],
+          [
+            55.8,
+            100
+          ],
+          [
+            56,
+            120
+          ],
+          [
+            56.3,
+            140
+          ],
+          [
+            56.6,
+            120
+          ],
+          [
+            56.8,
+            100
+          ],
+          [
+            57.1,
+            80
+          ],
+          [
+            57.4,
+            60
+          ],
+          [
+            57.6,
+            40
+          ]
+        ],
+        "interpolation": "linear between listed vertices"
+      }
+    },
+    "imageDescription": "【構圖】A3 landscape; 5 × 4 km grid, 50 mm per grid square, 1:20 000. East is sea. Render exact polygons, route and point coordinates in mapSpec; all coordinate pairs are east/north in km. Rectangular contour polygons represent a schematic terraced hill with linear slopes between contour lines and a summit H at 140 m. Along P–Q the explicit terrain profile governs; deck elevations are above sea level, not ground heights. Plot ground-height contours independently from decks. No additional symbols, contours or facilities. Nursery is a single outer polygon with internal pond cutout; picnic site touches the 55 easting without entering square 5436. Use distinct monochrome patterns. 【數據】Use all mapSpec coordinates exactly. 【標示】Grid numerals, contour heights, point codes A/B/C/D/P/Q/H/R and conventional bilingual legend must be typeset as map overlays (not baked into image); scale bar exactly one square. Reserve space for map caption outside image. Map source note outside image: （資料來源：虛構數據，只供練習） / (Source: fictional data for practice)."
+  },
+  "figureSpecs": [
+    {
+      "figureSpecId": "G5-P1Q7-mc",
+      "kind": "cross-section",
+      "titleZh": "圖 7：某海域的橫切面",
+      "titleEn": "Figure 7: Cross-section of an oceanic region",
+      "imageDescription": "【構圖】West to east: deep ocean floor, curved narrow depression T at x=0, folded sediment wedge F at x=35 km, volcanic island V at x=120 km, shallow back-arc basin at x=200 km. Both outer sides have oceanic crust; no continental crust. Show sediment folds as curved layers, volcano silhouette, no arrows or plate slab drawn. 【數據】Horizontal distances above. 【標示】T,F,V, W/E and scale typeset outside or over image as separate overlays; no answer arrows."
+    },
+    {
+      "figureSpecId": "G5-P1Q8-mc",
+      "kind": "fieldsketch",
+      "titleZh": "圖 8：斷層露頭素描",
+      "titleEn": "Figure 8: Field sketch of a fault exposure",
+      "imageDescription": "【構圖】Oblique fault plane dips left at 55°. Three horizontal strata on either side: lowest stippled bed, middle striped marker bed, upper plain bed. Marker-bed contacts at left 9 m, right 13 m relative to common datum. Draw fault plane and displaced contacts but no movement arrows. Erosion surface intersects left plain upper stratum and right lowest stratum locally at fault. 【數據】Marker-bed elevations 9 and 13 m; dip left. 【標示】L/R and datum marks external overlay. No labels baked in."
+    },
+    {
+      "figureSpecId": "G5-P1Q9-mc",
+      "kind": "graph",
+      "titleZh": "圖 9：某三角洲岸線變化",
+      "titleEn": "Figure 9: Shoreline change at a delta",
+      "imageDescription": "【構圖】Line graph with two series: coastline position measured seaward from fixed baseline (m) and offshore sediment removal expressed as equivalent annual shoreline advance (m/year), displayed in separate aligned panels to avoid misleading units. Years 0,1,2,3,4. Shoreline positions 0,18,36,48,60 m. Removal in intervals 0–1,1–2,2–3,3–4: 4,4,11,11 m/year. 【數據】Exact plotted values as above. 【標示】Axis units and series labels via typeset overlay, monochrome distinct markers; no trend conclusion."
+    },
+    {
+      "figureSpecId": "G5-P1Q11-mc",
+      "kind": "table",
+      "titleZh": "表 11：香港某兩類製造業的假設數據",
+      "titleEn": "Table 11: Hypothetical data for two manufacturing groups in Hong Kong",
+      "imageDescription": "【構圖】Two-column period table (I, II) with four rows: total manufacturing employment (thousand) 96,60; total manufacturing output (million constant-price dollars) 8400,7000; precision-instrument share of employment (%) 25,35; precision-instrument share of output (%) 20,36; remaining industry shares are complements. 【數據】Exactly the four data rows listed. 【標示】Typeset row and column labels, units and fictional-data note as external overlays, monochrome rules."
+    },
+    {
+      "figureSpecId": "G5-P1Q13-mc",
+      "kind": "sketchmap",
+      "titleZh": "圖 13：某城市、遷居地及工作地點略圖",
+      "titleEn": "Figure 13: Sketch map of a city, residential destinations and workplaces",
+      "imageDescription": "【構圖】Black-and-white schematic plan, not to scale. Large contiguous built-up city footprint, dense small blocks in the centre, larger industrial blocks at its outer margin, both inside an irregular administrative boundary. A river follows one edge; a bridge crosses to a compact housing estate immediately opposite, outside the administrative boundary. Farther around a low ridge and across open cultivated fields, show a detached small settlement with homes and a small workshop cluster, also outside the boundary. Draw no commuting arrows, migration arrows or catchment boundaries. 【數據】P at the city centre; Q in the industrial blocks within the contiguous main urban footprint; R at the workshop beside the estate across the bridge; S in the workshop cluster of the detached settlement. Group A destination at the estate; group B destination at the detached settlement. Do not show workplace counts in the image. 【標示】Use separate typeset label overlays for A/B and P/Q/R/S and a separately typeset symbol key for administrative boundary, buildings, river, bridge, cultivated fields and ridge. No process labels, readable text or logos baked into image; caption external."
+    },
+    {
+      "figureSpecId": "G5-P1Q14-mc",
+      "kind": "table",
+      "titleZh": "表 14：某國家的人口變動",
+      "titleEn": "Table 14: Population changes in a country",
+      "imageDescription": "【構圖】Table with Urban and Rural columns. Initial population (thousand): 420,580. Natural increase over period (thousand): +28,+112. Net internal migration (thousand): +22,−22. No international migration or boundary changes. 【數據】Exact values above. 【標示】External row/column/units overlays and source note."
+    },
+    {
+      "figureSpecId": "G5-P1Q15-mc",
+      "kind": "diagram",
+      "titleZh": "圖 15：兩種耕作模式的季節種植情況",
+      "titleEn": "Figure 15: Seasonal cropping patterns of two farming systems",
+      "imageDescription": "【構圖】Black-and-white four-panel schematic, arranged as two rows (system A above system B) by two columns (wet season left, dry season right). Each panel shows exactly ten equal discrete rectangular field cells arranged as two rows of five. A planted field contains a simple cereal-stalk symbol; an unplanted field is empty. Use the same cell geometry and symbol throughout. 【數據】A wet: all ten planted. A dry: five cells in the top row and the leftmost cell of the bottom row planted; four unplanted. B wet: all ten planted. B dry: all ten unplanted. No totals, productivity, worker-days or results in the drawing. 【標示】External bilingual row labels A/B, column labels wet/dry season, and external legend identifying planted and unplanted field symbols; each field represents 1 ha as stated in stem. No readable text or logos baked into the image; caption external. No scale measurement required; discrete cells are the data."
+    },
+    {
+      "figureSpecId": "G5-P1Q17-mc",
+      "kind": "table",
+      "titleZh": "表 17：某熱帶雨林區的兩種土地利用制度",
+      "titleEn": "Table 17: Two land-use systems in a tropical rainforest region",
+      "imageDescription": "【構圖】Two-column table shifting cultivation S versus settled plantation T. S: cultivation 2 years then fallow 7 years; harvest 6 t per cultivated hectare per cultivation year; fallow vegetation recovers to original cover after 6 years. T: harvest 2.5 t per planted hectare every year; no fallow; vegetation cover stays at 65% of original. Land available 36 ha for either; harvest target 45 t/year. 【數據】As above. 【標示】All labels and numeric data via typeset overlay; no conclusions."
+    },
+    {
+      "figureSpecId": "G5-P1Q20-mc",
+      "kind": "graph",
+      "titleZh": "圖 20：假設的海冰及海平面變化",
+      "titleEn": "Figure 20: Hypothetical sea-ice and sea-level changes",
+      "imageDescription": "【構圖】Two aligned line panels with shared years 0,1,2,3,4,5,6. Upper: summer sea-ice extent (million km²) 5.4,5.0,4.6,4.6,4.9,5.1,5.1. Lower: mean sea level relative to initial value (mm) 0,0,1,4,8,9,9. Plot exact points, connect straight lines; monochrome circles/squares. 【數據】As listed. 【標示】Separate axes, external labels and legend, fictional-data note."
+    }
+  ],
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "B",
+      "topicCode": "FW",
+      "crossTopics": [
+        "CT"
+      ],
+      "marks": 18,
+      "stemZh": "某校學生在一條流經虛構村落的河流進行實地考察，探究村落排水口及支流匯入對水質的影響。他們於一個上午在圖 1a 所示八個地點各量度一次混濁度及溶解氧。甲隊負責 U、T 組，乙隊負責 M、D 組；各隊各使用一套儀器。表 1 及圖 1b 為初步考察結果。（資料來源：虛構數據，只供練習）",
+      "stemEn": "Students from a school conduct fieldwork on a stream passing through a fictional village to investigate the effects of a village outfall and a tributary inflow on water quality. They measure turbidity and dissolved oxygen once at each of the eight sites in Figure 1a in one morning. Team A measures groups U and T; Team B measures M and D. Each team uses its own set of instruments. Table 1 and Figure 1b show the preliminary results. (Source: fictional data for practice)",
+      "figures": [
+        {
+          "id": "F1a",
+          "kind": "sketchmap",
+          "titleZh": "圖 1a：某村附近河流的數據蒐集點（虛構）",
+          "titleEn": "Figure 1a: Data collection sites on a stream near a village (fictional)",
+          "figureSpecId": "G5-P1Q1-a",
+          "imageDescription": "【構圖】Schematic main stream from west to east. U1 and U2 upstream of a village outfall O; M1 and M2 downstream of O but upstream of a tributary junction; D1 and D2 downstream of junction. Tributary joins main stream from north; T1 and T2 on tributary upstream of junction, not receiving the village outfall. Village buildings drawn south of O, footbridge near junction, footpaths give access to all eight sites. Draw each site as identical open circle; outfall as square with pipe; no answer or sample routes. Flow arrow west to east and tributary southwards. Not to scale; use coordinate pairs U1(0,0),U2(1,0),O(2,0),M1(3,0),M2(4,0),J(5,0),D1(6,0),D2(7,0),T1(5,2),T2(5,1). 【數據】Travel time convention is in stem, not inferred from distance. 【標示】Site codes, outfall, village, footbridge and legend as separate typeset overlays; monochrome."
+        },
+        {
+          "id": "F1b",
+          "kind": "graph",
+          "titleZh": "圖 1b：初步考察的散佈圖",
+          "titleEn": "Figure 1b: Scatter diagram of the preliminary fieldwork",
+          "figureSpecId": "G5-P1Q1-b",
+          "imageDescription": "【構圖】Scatter diagram, x turbidity (NTU), 0–24 at intervals of 2; y dissolved oxygen (mg/L), 4–10 at intervals of 1 with 0.2 minor divisions. No best fit line. Use open circles U, filled circles M, open squares D, filled triangles T. 【數據】U1(4,8.0), U2(5,8.2), M1(18,5.8), M2(20,6.0), D1(9,7.0), D2(11,7.2), T1(2,8.6), T2(3,8.4). 【標示】Axis names, units, category legend and fictional-data note typeset outside/over image, not baked in. All black and white. Do not join points."
+        },
+        {
+          "id": "F1c",
+          "kind": "table",
+          "titleZh": "表 1：初步考察的數據及日程（虛構）",
+          "titleEn": "Table 1: Preliminary fieldwork data and schedule (fictional)",
+          "tableData": {
+            "columnsZh": [
+              "數據蒐集點",
+              "時間",
+              "混濁度 (NTU)",
+              "溶解氧 (mg/L)"
+            ],
+            "columnsEn": [
+              "Site",
+              "Time",
+              "Turbidity (NTU)",
+              "Dissolved oxygen (mg/L)"
+            ],
+            "rows": [
+              {
+                "cellsZh": [
+                  "U1",
+                  "08:00",
+                  "4",
+                  "8.0"
+                ],
+                "cellsEn": [
+                  "U1",
+                  "08:00",
+                  "4",
+                  "8.0"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "U2",
+                  "08:15",
+                  "5",
+                  "8.2"
+                ],
+                "cellsEn": [
+                  "U2",
+                  "08:15",
+                  "5",
+                  "8.2"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "T1",
+                  "08:30",
+                  "2",
+                  "8.6"
+                ],
+                "cellsEn": [
+                  "T1",
+                  "08:30",
+                  "2",
+                  "8.6"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "T2",
+                  "08:45",
+                  "3",
+                  "8.4"
+                ],
+                "cellsEn": [
+                  "T2",
+                  "08:45",
+                  "3",
+                  "8.4"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "M1",
+                  "09:00",
+                  "18",
+                  "5.8"
+                ],
+                "cellsEn": [
+                  "M1",
+                  "09:00",
+                  "18",
+                  "5.8"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "M2",
+                  "09:15",
+                  "20",
+                  "6.0"
+                ],
+                "cellsEn": [
+                  "M2",
+                  "09:15",
+                  "20",
+                  "6.0"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "D1",
+                  "09:30",
+                  "9",
+                  "7.0"
+                ],
+                "cellsEn": [
+                  "D1",
+                  "09:30",
+                  "9",
+                  "7.0"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "D2",
+                  "09:45",
+                  "11",
+                  "7.2"
+                ],
+                "cellsEn": [
+                  "D2",
+                  "09:45",
+                  "11",
+                  "7.2"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 4,
+          "questionTextZh": "評估表 1 所示考察日程在比較村落排水口上下游水質方面的一項優點及一項缺點。 (4 分)",
+          "questionTextEn": "Evaluate one merit and one drawback of the fieldwork schedule in Table 1 for comparing water quality upstream and downstream of the village outfall. (4 marks)",
+          "task": "evaluate",
+          "figureRefs": [
+            "G5-P1Q1-a"
+          ],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 4,
+          "questionTextZh": "第二次考察由 08:40 至 09:28 進行。甲、乙兩隊分別由 U1 及 T1 開始；每個蒐集點須連續量度 8 分鐘，轉往下一個蒐集點需 4 分鐘（已包括收拾及準備器材）。M1 及 M2 於 08:50 至 09:08 才可進入，量度過程須在該時段內完成。每隊須在 U、M、D、T 四組各量度一個不同的蒐集點。擬訂一個可行的分層抽樣日程，並解釋為何這日程有助公平比較排水口及支流對水質的影響。 (4 分)",
+          "questionTextEn": "A second survey runs from 08:40 to 09:28. Teams A and B start at U1 and T1 respectively. Measurements at each site require 8 uninterrupted minutes; transfer to the next site takes 4 minutes including packing and setup. M1 and M2 are accessible from 08:50 to 09:08, and measurements must be completed within that window. Each team must measure a different site in each of the four groups U, M, D and T. Devise a feasible stratified sampling schedule and explain why it helps provide a fair comparison of the effects of the outfall and tributary on water quality. (4 marks)",
+          "task": "suggest",
+          "figureRefs": [
+            "G5-P1Q1-a"
+          ],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "c",
+          "marks": 4,
+          "questionTextZh": "參考圖 1b 及表 1。 (4 分)",
+          "questionTextEn": "Refer to Figure 1b and Table 1. (4 marks)",
+          "task": "describe",
+          "figureRefs": [
+            "G5-P1Q1-b"
+          ],
+          "drawTask": null,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "questionTextZh": "就支流匯入前後主河道水質的變化作出結論。 (1 分)",
+              "questionTextEn": "Draw a conclusion about the change in water quality in the main stream before and after the tributary joins it. (1 mark)",
+              "task": "describe",
+              "figureRefs": [
+                "G5-P1Q1-b"
+              ],
+              "drawTask": null,
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 3,
+              "questionTextZh": "計算由 U 組至 M 組，以及由 M 組至 D 組的平均溶解氧變化（後者減前者）。建議另一種數據展示方法，使兩項變化的方向及大小易於比較。 (3 分)",
+              "questionTextEn": "Calculate the changes in mean dissolved oxygen from group U to M and from group M to D (later group minus earlier group). Suggest another data presentation method that makes the direction and size of both changes easy to compare. (3 marks)",
+              "task": "calc",
+              "figureRefs": [
+                "G5-P1Q1-b"
+              ],
+              "drawTask": null,
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "d",
+          "marks": 6,
+          "questionTextZh": "學生根據初步考察，認為村落排水令主河道水質轉差，而支流改善了水質。評估這結論的效度及數據蒐集的信度，並提出可行的改善建議。 (6 分)",
+          "questionTextEn": "From the preliminary fieldwork, the students conclude that village wastewater worsens water quality in the main stream and the tributary improves it. Evaluate the validity of this conclusion and the reliability of the data collection, and propose feasible improvements. (6 marks)",
+          "task": "evaluate",
+          "figureRefs": [
+            "G5-P1Q1-a",
+            "G5-P1Q1-b"
+          ],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": false,
+      "isFieldwork": true,
+      "usesMap": false,
+      "isLocalContext": true,
+      "difficultyGrade": 4.0,
+      "difficultyScore": 4.0,
+      "_verify": {
+        "reference": "2015 P1 B Q2",
+        "skeleton": "evaluate time/observer confounding → construct access-constrained four-stratum route in two teams → compare paired reach water quality and signed changes → separate validity of causal claim from measurement reliability and match remedies",
+        "reference-skeleton": "Locate sites on X River and tributaries → compare velocity/discharge/depth → investigate hydraulic relationships (reference summary; not full paper).",
+        "skeleton-differs": "New dependent variables and pollutant/tributary confounding; timed site access and cross-team allocation replace hydraulic discharge calculations.",
+        "motif": "discrete feasibility: access windows and stratum coverage; competing constraints: matched timing, number of sites, reliability",
+        "setting": "Fictional Hong Kong-like village stream with outfall, tributary and eight collection sites",
+        "difficultyRationale": "a: Time and reach are confounded; a merit must be connected to spatial comparison, but a straightforward schedule critique remains accessible.; b: Both constrained sites must be second in the respective schedules; a feasible sequence needs coverage across four groups, access and total elapsed time, plus a justified comparison.; ci: Both variables point consistently to improvement; group symbols and table aid a direct conclusion.; cii: Compute two signed changes and choose an appropriate contrasting presentation; means are easy to derive from two observations.; d: Distinguish correlation from causation, timing from mixing and instrument repeatability from validity; relate feasible remedies to distinct limitations using the pilot evidence.",
+        "predictedPctByLeaf": {
+          "a": {
+            "pct": 53,
+            "rationale": "Time and reach are confounded; a merit must be connected to spatial comparison, but a straightforward schedule critique remains accessible. Uncalibrated full-credit estimate."
+          },
+          "b": {
+            "pct": 34,
+            "rationale": "Both constrained sites must be second in the respective schedules; a feasible sequence needs coverage across four groups, access and total elapsed time, plus a justified comparison. Uncalibrated full-credit estimate."
+          },
+          "ci": {
+            "pct": 62,
+            "rationale": "Both variables point consistently to improvement; group symbols and table aid a direct conclusion. Uncalibrated full-credit estimate."
+          },
+          "cii": {
+            "pct": 49,
+            "rationale": "Compute two signed changes and choose an appropriate contrasting presentation; means are easy to derive from two observations. Uncalibrated full-credit estimate."
+          },
+          "d": {
+            "pct": 40,
+            "rationale": "Distinguish correlation from causation, timing from mixing and instrument repeatability from validity; relate feasible remedies to distinct limitations using the pilot evidence. Uncalibrated full-credit estimate."
+          }
+        }
+      }
+    },
+    {
+      "questionNumber": 2,
+      "section": "C",
+      "topicCode": "CT",
+      "crossTopics": [],
+      "marks": 18,
+      "stemZh": "苔鉤灣（虛構）擬增建住屋。發展須淨增至少 350 個住屋，不減少綠化地帶面積，並在現有學校及道路剩餘容量內運作。圖 2b 的車輛數字指每小時繁忙時間的新增架次，學童數字為淨增數目。 （資料來源：虛構數據，只供練習）",
+      "stemEn": "Mossclasp Bay (fictional) plans to add housing. Development must provide at least 350 net additional homes, retain the green-belt area, and operate within spare school and road capacity. Vehicle figures in Figure 2b are additional trips per peak hour; pupil figures are net additions. (Source: fictional data for practice)",
+      "figures": [
+        {
+          "id": "F2a",
+          "kind": "map",
+          "titleZh": "圖 2a：苔鉤灣地圖摘錄",
+          "titleEn": "Figure 2a: Mossclasp Bay map extract",
+          "figureSpecId": "G5-MAP",
+          "imageDescription": "Use frozen G5-MAP exactly; no edits."
+        },
+        {
+          "id": "F2b",
+          "kind": "sketchmap",
+          "titleZh": "圖 2b：兩個增建住屋方案（虛構）",
+          "titleEn": "Figure 2b: Two housing addition plans (fictional)",
+          "figureSpecId": "G5-P1Q2-b",
+          "imageDescription": "【構圖】 Two panels reproduce frozen map context. Plan X: two new blocks above existing industrial area I (55.2–56.2 E, 36.0–36.15 N), access from existing main road; no green belt change. Plan Y: new blocks within green belt G (56.7–57.7 E, 39.2–39.7 N), a new road from existing secondary-road end (57.1,37.2) north along easting 57.1 to northing 39.4 in G, crossing woodland L; no housing on I. 【數據】 X 420 homes, of which 60 replace existing homes elsewhere in the bay, net additional school-age children 90, peak added vehicles 112; Y 370 homes, no replacement, 105 children, peak added vehicles 76 on main road. Existing spare main-road peak capacity 95 vehicles/hour; school 100 places; required net additional homes 350. External data panel with bilingual values. 【標示】 X,Y,I,G, road and school symbols match map; no answers. Monochrome; captions and all readable labels typeset as external overlays, not embedded in artwork."
+        },
+        {
+          "id": "F2c",
+          "kind": "photo-desc",
+          "titleZh": "圖 2c：方案 X 工業樓宇的照片描述",
+          "titleEn": "Figure 2c: Photo description of industrial buildings in Plan X",
+          "figureSpecId": "G5-P1Q2-c",
+          "imageDescription": "【構圖】 Text-only photo-description box; no image. 【數據】 See desc fields. 【標示】 Caption outside. Monochrome; captions and all readable labels typeset as external overlays, not embedded in artwork.",
+          "descZh": "現有工業樓宇仍有貨車出入。擬建的高架住宅平台由獨立支柱承托，住宅行人入口設於主要道路另一側，現有貨車出入口保留。",
+          "descEn": "Lorries still enter and leave the existing industrial buildings. The proposed elevated residential deck is supported by separate columns. Its pedestrian entrance is on the opposite side of the main road, while the existing lorry entrance is retained."
+        }
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 7,
+          "questionTextZh": "回答以下各小題。 (7 分)",
+          "questionTextEn": "Answer the following subparts. (7 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 3,
+              "questionTextZh": "參考地圖摘錄，描述苔鉤灣住宅及工業用地與道路網絡的空間關係。 (3 分)",
+              "questionTextEn": "With reference to the map extract, describe the spatial relationship between residential and industrial land uses and the road network in Mossclasp Bay. (3 marks)",
+              "task": "describe",
+              "figureRefs": [
+                "G5-MAP"
+              ],
+              "drawTask": null,
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 4,
+              "questionTextZh": "參考地圖摘錄，解釋現有道路網絡及土地利用形態如何引致兩項居民生活問題。 (4 分)",
+              "questionTextEn": "With reference to the map extract, explain how the existing road network and land use pattern may cause two problems for residents. (4 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G5-MAP"
+              ],
+              "drawTask": null,
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 7,
+          "questionTextZh": "回答以下各小題。 (7 分)",
+          "questionTextEn": "Answer the following subparts. (7 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 4,
+              "questionTextZh": "參考圖 2b，解釋為何任何一個方案在未作修訂下均不能符合全部發展條件。 (4 分)",
+              "questionTextEn": "With reference to Figure 2b, explain why neither plan can meet the full set of development conditions without modification. (4 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G5-P1Q2-b"
+              ],
+              "drawTask": null,
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 3,
+              "questionTextZh": "參考圖 2c，解釋方案 X 增設跨路行人通道對居民生活的影響。 (3 分)",
+              "questionTextEn": "With reference to Figure 2c, explain the effects of adding a pedestrian crossing structure over the main road in Plan X on residents’ daily lives. (3 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G5-P1Q2-c"
+              ],
+              "drawTask": null,
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "marks": 4,
+          "questionTextZh": "試討論苔鉤灣應否採用經修訂的方案 X：將 20 架繁忙時間新增車輛的行程改由步行完成，但不增建學校。 (4 分)",
+          "questionTextEn": "Discuss whether Mossclasp Bay should adopt a modified Plan X in which 20 additional peak-hour vehicle trips are replaced by walking, without building another school. (4 marks)",
+          "task": "discuss",
+          "figureRefs": [
+            "G5-P1Q2-b",
+            "G5-P1Q2-c"
+          ],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": false,
+      "isFieldwork": false,
+      "usesMap": true,
+      "isLocalContext": true,
+      "difficultyGrade": 4.0,
+      "difficultyScore": 4.0,
+      "_verify": {
+        "reference": "2015 P1 B Q3",
+        "reference-skeleton": "Read extension/reclamation sites → interpret proposed land-use allocation → assess extension impacts.",
+        "skeleton-differs": "Vertical mixed-use addition, net dwelling count and capacity margin replace reclamation and land-use allocation.",
+        "skeleton": "Relate existing shared road access → net out displaced dwellings → identify independent school/traffic/green-belt constraints → test a narrow modal-shift margin against coexistence costs.",
+        "motif": "competing constraints: net housing, road/school capacity and green belt",
+        "setting": "Frozen Mossclasp Bay; deck X 420−60 homes, 90 pupils, 112 trips; Y 370/105/76; capacities 95/100; walk substitution 20.",
+        "difficultyRationale": "ai: Map geometry links two uses and road branches, but visible relationships are accessible.; aii: Requires two map-based causal chains without treating possible problems as observations.; bi: Gross versus net and three independent thresholds; a partial solution is easy but full comparison needs all constraints.; bii: Crossing effect and accessibility limitation are familiar.; c: Small residual margin plus industrial coexistence and judgement despite meeting nominal thresholds.",
+        "predictedPctByLeaf": {
+          "ai": {
+            "pct": 51,
+            "rationale": "Map geometry links two uses and road branches, but visible relationships are accessible. Uncalibrated full-credit estimate."
+          },
+          "aii": {
+            "pct": 46,
+            "rationale": "Requires two map-based causal chains without treating possible problems as observations. Uncalibrated full-credit estimate."
+          },
+          "bi": {
+            "pct": 40,
+            "rationale": "Gross versus net and three independent thresholds; a partial solution is easy but full comparison needs all constraints. Uncalibrated full-credit estimate."
+          },
+          "bii": {
+            "pct": 54,
+            "rationale": "Crossing effect and accessibility limitation are familiar. Uncalibrated full-credit estimate."
+          },
+          "c": {
+            "pct": 34,
+            "rationale": "Small residual margin plus industrial coexistence and judgement despite meeting nominal thresholds. Uncalibrated full-credit estimate."
+          }
+        },
+        "difficultyByLeaf": {
+          "ai": 3.5,
+          "aii": 3.75,
+          "bi": 4,
+          "bii": 3.5,
+          "c": 4.5
+        }
+      }
+    },
+    {
+      "questionNumber": 3,
+      "section": "C",
+      "topicCode": "OR",
+      "crossTopics": [],
+      "marks": 18,
+      "stemZh": "某大陸山地（虛構）的兩個板塊均含大陸地殼。圖 3a 顯示山脊及板塊移動方向；圖 3b 及表 3c 為其中一個河谷的資料。",
+      "stemEn": "In a fictional continental mountain region, both plates carry continental crust. Figure 3a shows ridges and plate movement; Figure 3b and Table 3c show data for one valley.",
+      "figures": [
+        {
+          "id": "F3a",
+          "kind": "sketchmap",
+          "titleZh": "圖 3a：兩個大陸板塊交界附近的地貌（虛構）",
+          "titleEn": "Figure 3a: Landforms near the junction of two continental plates (fictional)",
+          "figureSpecId": "G5-P1Q3-a",
+          "imageDescription": "【構圖】 North up; straight NW–SE plate boundary through centre; two parallel ridges on both sides with folded sedimentary strata exposed along ridge cuts. Label feature K at folded crest, not boundary. Plate A lies SW, plate B NE; arrows A east-north-east, B west-south-west, both oblique to boundary; no names of processes. 【數據】 Both plates carry continental crust. 【標示】 K,A,B,north and arrows, as overlays. Monochrome; captions and all readable labels typeset as external overlays, not embedded in artwork."
+        },
+        {
+          "id": "F3b",
+          "kind": "sketchmap",
+          "titleZh": "圖 3b：山地河谷的活動及設施（虛構）",
+          "titleEn": "Figure 3b: Activities and facilities in a mountain valley (fictional)",
+          "figureSpecId": "G5-P1Q3-b",
+          "imageDescription": "【構圖】 Valley runs west to east; steep folded ridges to north and south. Stream runs east through gorge at T; two settlements L (wide valley upstream) and M (narrow valley downstream); road follows southern valley wall and crosses one bridge at T; spring at north foot near L; farm terraces near L; no hazard zone shading. 【數據】 no scale required. 【標示】 T,L,M, stream, road, bridge, spring, terraces. Monochrome; captions and all readable labels typeset as external overlays, not embedded in artwork."
+        },
+        {
+          "id": "F3c",
+          "kind": "table",
+          "titleZh": "表 3c：河谷兩個地點的資料（資料來源：虛構數據，只供練習）",
+          "titleEn": "Table 3c: Data for two valley sites (Source: fictional data for practice)",
+          "figureSpecId": "G5-P1Q3-c",
+          "imageDescription": "Native bilingual table. No external image required. Monochrome; captions and all readable labels typeset as external overlays, not embedded in artwork.",
+          "tableData": {
+            "columnsZh": [
+              "項目",
+              "L",
+              "M"
+            ],
+            "columnsEn": [
+              "Item",
+              "L",
+              "M"
+            ],
+            "rows": [
+              {
+                "cellsZh": [
+                  "河床坡度（每公里下降米數）",
+                  "12",
+                  "48"
+                ],
+                "cellsEn": [
+                  "River gradient (m drop per km)",
+                  "12",
+                  "48"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "可耕作平地（公頃）",
+                  "85",
+                  "14"
+                ],
+                "cellsEn": [
+                  "Cultivable flat land (ha)",
+                  "85",
+                  "14"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "可用泉水（每日立方米）",
+                  "240",
+                  "35"
+                ],
+                "cellsEn": [
+                  "Available spring water (m³/day)",
+                  "240",
+                  "35"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "雨季道路中斷日數（去年）",
+                  "9",
+                  "27"
+                ],
+                "cellsEn": [
+                  "Rainy-season road closure days (previous year)",
+                  "9",
+                  "27"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "地震後供水管修理日數（一次事件）",
+                  "18",
+                  "6"
+                ],
+                "cellsEn": [
+                  "Water-pipe repair days after one earthquake",
+                  "18",
+                  "6"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "F3aii-blank",
+          "kind": "cross-section",
+          "titleZh": "圖 3aii-blank：沿西南至東北方向的空白剖面",
+          "titleEn": "Figure 3aii-blank: Blank section from south-west to north-east",
+          "figureSpecId": "G5-P1Q3-aii-blank",
+          "imageDescription": "【構圖】 blank frame, horizontal baseline and two endpoint markers only; no faults, folds, arrows, strata or mountain silhouette. 【標示】 SW, NE outside art as overlay. Monochrome; captions and all readable labels typeset as external overlays, not embedded in artwork."
+        }
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "questionTextZh": "回答以下各小題。 (6 分)",
+          "questionTextEn": "Answer the following subparts. (6 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 1,
+              "questionTextZh": "指出圖 3a 中 K 的構造地貌。 (1 分)",
+              "questionTextEn": "Identify the tectonic landform at K in Figure 3a. (1 mark)",
+              "task": "identify",
+              "figureRefs": [
+                "G5-P1Q3-a"
+              ],
+              "drawTask": null,
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 5,
+              "questionTextZh": "參考圖 3a，繪畫沿西南至東北方向的註釋圖，解釋 K 的形成。 (5 分)",
+              "questionTextEn": "With reference to Figure 3a, draw an annotated section from south-west to north-east to explain the formation of K. (5 marks)",
+              "task": "annotate",
+              "figureRefs": [
+                "G5-P1Q3-a"
+              ],
+              "drawTask": "annotate",
+              "subParts": [],
+              "blankFigureSpecId": "G5-P1Q3-aii-blank"
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 8,
+          "questionTextZh": "回答以下各小題。 (8 分)",
+          "questionTextEn": "Answer the following subparts. (8 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 4,
+              "questionTextZh": "參考圖 3b 及表 3c，解釋山地地形如何為 L、M 兩地分別提供不同的經濟發展機會。 (4 分)",
+              "questionTextEn": "With reference to Figure 3b and Table 3c, explain how the mountain relief offers different economic opportunities at L and M. (4 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G5-P1Q3-b",
+                "G5-P1Q3-c"
+              ],
+              "drawTask": null,
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 4,
+              "questionTextZh": "參考圖 3b 及表 3c，解釋為何 M 的道路中斷日數較多，但 L 的震後供水管修理日數較多並不矛盾。 (4 分)",
+              "questionTextEn": "With reference to Figure 3b and Table 3c, explain why the greater number of road closure days at M is not inconsistent with the longer post-earthquake water-pipe repair at L. (4 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G5-P1Q3-b",
+                "G5-P1Q3-c"
+              ],
+              "drawTask": null,
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "marks": 4,
+          "questionTextZh": "試討論在這個河谷，應否將新增的農產品加工設施集中在 L 而非 M。假設設施每天需用水 180 m³，並需經公路運送產品。 (4 分)",
+          "questionTextEn": "Discuss whether new farm-produce processing facilities in this valley should be concentrated at L rather than M. Assume they require 180 m³ of water per day and road transport for products. (4 marks)",
+          "task": "discuss",
+          "figureRefs": [
+            "G5-P1Q3-b",
+            "G5-P1Q3-c"
+          ],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": false,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": false,
+      "difficultyGrade": 4.0,
+      "difficultyScore": 4.0,
+      "_verify": {
+        "reference": "2015 P1 B Q1",
+        "reference-skeleton": "Compare earthquake and tsunami outcomes at two sites → explain contrasting losses → assess land-use zoning.",
+        "skeleton-differs": "No tsunami/death comparison or zoning; continental shortening and water-dependent processing.",
+        "skeleton": "Resolve oblique convergence into section direction → construct shortening and uplift diagram → distinguish hazard-specific infrastructure vulnerability → weigh gross resource against competing use and continuity.",
+        "motif": "sign/phase: component of oblique convergence; resource continuity versus hazard",
+        "setting": "Hypothetical continental fold range, L/M 12/48 gradient, 85/14 ha, 240/35 m³/day, 9/27 road days, 18/6 repair days.",
+        "difficultyRationale": "ai: Folded crest and strata are recognisable.; aii: Transfer oblique map arrows into correctly oriented section, show deformation and uplift; no ready-made answer section.; bi: Different resource advantages and conditional hydropower require contextual links.; bii: Discordant infrastructure outcomes require separate mechanisms and cautious inference.; c: Gross supply is not spare and interruption affects concentration; judgement needed.",
+        "predictedPctByLeaf": {
+          "ai": {
+            "pct": 60,
+            "rationale": "Folded crest and strata are recognisable. Uncalibrated full-credit estimate."
+          },
+          "aii": {
+            "pct": 37,
+            "rationale": "Transfer oblique map arrows into correctly oriented section, show deformation and uplift; no ready-made answer section. Uncalibrated full-credit estimate."
+          },
+          "bi": {
+            "pct": 47,
+            "rationale": "Different resource advantages and conditional hydropower require contextual links. Uncalibrated full-credit estimate."
+          },
+          "bii": {
+            "pct": 44,
+            "rationale": "Discordant infrastructure outcomes require separate mechanisms and cautious inference. Uncalibrated full-credit estimate."
+          },
+          "c": {
+            "pct": 39,
+            "rationale": "Gross supply is not spare and interruption affects concentration; judgement needed. Uncalibrated full-credit estimate."
+          }
+        },
+        "difficultyByLeaf": {
+          "ai": 3.25,
+          "aii": 4.5,
+          "bi": 3.75,
+          "bii": 4,
+          "c": 4.25
+        }
+      }
+    },
+    {
+      "questionNumber": 4,
+      "section": "C",
+      "topicCode": "IN",
+      "crossTopics": [],
+      "marks": 18,
+      "stemZh": "某地區（虛構）的半導體封裝及測試廠接收已製造的晶片，進行封裝及品質測試。A、B 可互相分配測試訂單，C 為另有客戶的舊廠，不參與表 4c 的訂單。兩類封裝的測試設備可共用，但每批須完整測試。",
+      "stemEn": "In a fictional region, semiconductor packaging and testing plants receive fabricated chips for packaging and quality testing. A and B may allocate testing orders between them; C serves separate customers and is not included in Table 4c. The two package types share testing equipment, but every batch must be tested in full.",
+      "figures": [
+        {
+          "id": "F4a",
+          "kind": "sketchmap",
+          "titleZh": "圖 4a：某地區的半導體封裝及測試廠（虛構）",
+          "titleEn": "Figure 4a: Semiconductor packaging and testing plants in a region (fictional)",
+          "figureSpecId": "G5-P1Q4-a",
+          "imageDescription": "【構圖】 coordinate diagram, km. Coast east at x=30; inland A at (6,8), coastal B at (24,8), inland C at (6,22). Chip fabrication plant at (4,8), technical training institute at (8,8), specialist equipment repair at (6,10), export terminal (28,8); main highway connects A-B-terminal; C connected to A by secondary road, no direct link to B. Identical symbols for plants; show old industrial building at C, no labels baked in. 【數據】 Road distances A to fabrication 2 km, A to institute 2 km, A to repair 2 km; B to export terminal 4 km, C to A 14 km; exact schematic distances. 【標示】 sites and facility key outside art. Monochrome; captions and all readable labels typeset as external overlays, not embedded in artwork."
+        },
+        {
+          "id": "F4b",
+          "kind": "table",
+          "titleZh": "表 4b：封裝及測試廠的投入與供應合約（資料來源：虛構數據，只供練習）",
+          "titleEn": "Table 4b: Inputs and supply contracts for packaging and testing plants (Source: fictional data for practice)",
+          "figureSpecId": "G5-P1Q4-b",
+          "imageDescription": "Native table; no image. Monochrome; captions and all readable labels typeset as external overlays, not embedded in artwork.",
+          "tableData": {
+            "columnsZh": [
+              "項目",
+              "舊封裝 M",
+              "新封裝 N"
+            ],
+            "columnsEn": [
+              "Item",
+              "Older package M",
+              "New package N"
+            ],
+            "rows": [
+              {
+                "cellsZh": [
+                  "每批所需測試時段（小時）",
+                  "2",
+                  "5"
+                ],
+                "cellsEn": [
+                  "Test time needed per batch (hours)",
+                  "2",
+                  "5"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "每批所需本地設備校準次數",
+                  "1",
+                  "1"
+                ],
+                "cellsEn": [
+                  "Local equipment calibrations per batch",
+                  "1",
+                  "1"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "每批所需進口封裝基板（箱）",
+                  "3",
+                  "1"
+                ],
+                "cellsEn": [
+                  "Imported packaging substrates per batch (boxes)",
+                  "3",
+                  "1"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "F4c",
+          "kind": "table",
+          "titleZh": "表 4c：兩個季度的訂單及供應紀錄（資料來源：虛構數據，只供練習）",
+          "titleEn": "Table 4c: Orders and supply records for two quarters (Source: fictional data for practice)",
+          "figureSpecId": "G5-P1Q4-c",
+          "imageDescription": "Native table; no image. Monochrome; captions and all readable labels typeset as external overlays, not embedded in artwork.",
+          "tableData": {
+            "columnsZh": [
+              "項目",
+              "季度 1",
+              "季度 2"
+            ],
+            "columnsEn": [
+              "Item",
+              "Quarter 1",
+              "Quarter 2"
+            ],
+            "rows": [
+              {
+                "cellsZh": [
+                  "全部完成批次",
+                  "120",
+                  "120"
+                ],
+                "cellsEn": [
+                  "Total batches completed",
+                  "120",
+                  "120"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "使用測試時段（小時）",
+                  "300",
+                  "450"
+                ],
+                "cellsEn": [
+                  "Test hours used",
+                  "300",
+                  "450"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "基板供應（箱）",
+                  "320",
+                  "220"
+                ],
+                "cellsEn": [
+                  "Substrate supply (boxes)",
+                  "320",
+                  "220"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "地點 A 可用測試時段（小時）",
+                  "360",
+                  "360"
+                ],
+                "cellsEn": [
+                  "Available test hours at A",
+                  "360",
+                  "360"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "地點 B 可用測試時段（小時）",
+                  "180",
+                  "180"
+                ],
+                "cellsEn": [
+                  "Available test hours at B",
+                  "180",
+                  "180"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "questionTextZh": "參考圖 4a，說明 A 與 B 的封裝及測試廠在區位上的不同優勢。 (6 分)",
+          "questionTextEn": "With reference to Figure 4a, account for the different locational advantages of packaging and testing plants at A and B. (6 marks)",
+          "task": "explain",
+          "figureRefs": [
+            "G5-P1Q4-a"
+          ],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 3,
+          "questionTextZh": "地點 C 的廠房已獲客戶認證，設備須在搬遷後重新認證。解釋為何該廠即使面對較長的運輸路程仍留在 C。 (3 分)",
+          "questionTextEn": "The plant at C has been certified by its customers, and its equipment would have to be recertified after relocation. Explain why it may remain at C despite longer transport journeys. (3 marks)",
+          "task": "explain",
+          "figureRefs": [
+            "G5-P1Q4-a"
+          ],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "c",
+          "marks": 9,
+          "questionTextZh": "回答以下各小題。 (9 分)",
+          "questionTextEn": "Answer the following subparts. (9 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 5,
+              "questionTextZh": "參考表 4b 及 4c，說明產品組合的轉變如何改變測試時段和進口基板的供應限制。假設沒有存貨變動，每批均完成所需測試；季度 1 及 2 的基板使用量等於供應量。 (5 分)",
+              "questionTextEn": "With reference to Tables 4b and 4c, account for how the change in product mix alters constraints on the supply of test hours and imported substrates. Assume no inventory change, all batches complete the required testing, and substrate use equals supply in both quarters. (5 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G5-P1Q4-b",
+                "G5-P1Q4-c"
+              ],
+              "drawTask": null,
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 4,
+              "questionTextZh": "試討論在季度 2 的訂單組合持續不變時，所有新封裝 N 的測試工序是否應集中於地點 B。假設每批的測試工序不能分拆。 (4 分)",
+              "questionTextEn": "Discuss whether all testing of new package N should be concentrated at B if the Quarter 2 order mix persists. Assume testing of each batch cannot be split. (4 marks)",
+              "task": "discuss",
+              "figureRefs": [
+                "G5-P1Q4-a",
+                "G5-P1Q4-b",
+                "G5-P1Q4-c"
+              ],
+              "drawTask": null,
+              "subParts": []
+            }
+          ]
+        }
+      ],
+      "hasEssay": false,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": false,
+      "difficultyGrade": 4.0,
+      "difficultyScore": 4.0,
+      "_verify": {
+        "reference": "2015 P1 C Q5",
+        "reference-skeleton": "Explain pre-1978 steel distribution → explain change after reform and opening.",
+        "skeleton-differs": "No steel distribution or reform chronology; latent composition, certification and indivisible tests.",
+        "skeleton": "Relate different supplier and export links → evaluate certification-specific inertia → reconstruct latent order mix from test time and validate with substrate totals → test concentration by product-specific integer capacity.",
+        "motif": "inverse: order mix from input totals; competing capacity and proximity",
+        "setting": "Semiconductor packaging M/N, 120 batches each quarter, test 300/450 hours, substrates 320/220, capacity A/B 360/180.",
+        "difficultyRationale": "a: Three location links require evidence, but facilities are conventional.; b: Certification creates specific sunk investment rather than generic inertia.; ci: Two input totals jointly identify latent mix; opposite resource trends affect capacity.; cii: Product-specific indivisibility and locational advantages constrain conditional judgement.",
+        "predictedPctByLeaf": {
+          "a": {
+            "pct": 47,
+            "rationale": "Three location links require evidence, but facilities are conventional. Uncalibrated full-credit estimate."
+          },
+          "b": {
+            "pct": 48,
+            "rationale": "Certification creates specific sunk investment rather than generic inertia. Uncalibrated full-credit estimate."
+          },
+          "ci": {
+            "pct": 37,
+            "rationale": "Two input totals jointly identify latent mix; opposite resource trends affect capacity. Uncalibrated full-credit estimate."
+          },
+          "cii": {
+            "pct": 39,
+            "rationale": "Product-specific indivisibility and locational advantages constrain conditional judgement. Uncalibrated full-credit estimate."
+          }
+        },
+        "difficultyByLeaf": {
+          "a": 3.75,
+          "b": 3.75,
+          "ci": 4.5,
+          "cii": 4.25
+        }
+      }
+    },
+    {
+      "questionNumber": 5,
+      "section": "C",
+      "topicCode": "FA",
+      "crossTopics": [],
+      "marks": 18,
+      "stemZh": "某半乾旱灌溉區（虛構）以渠水灌溉糧食作物。K、L、M 三地帶的氣候及灌溉水鹽度相若，田間土壤種類相近；地勢、與輸水渠距離及租用情況不同。區內排水渠在灌溉季節水位上升。",
+      "stemEn": "A fictional semi-arid irrigation district uses canal water for food crops. Belts K, L and M have similar climate, irrigation-water salinity and field soil type, but differ in relief, distance from the supply canal and tenancy. Drainage-canal levels rise during the irrigation season.",
+      "figures": [
+        {
+          "id": "F5a",
+          "kind": "climograph",
+          "titleZh": "圖 5a：某半乾旱灌溉區的氣候（虛構數據）",
+          "titleEn": "Figure 5a: Climate of a semi-arid irrigation district (fictional data)",
+          "figureSpecId": "G5-P1Q5-a",
+          "imageDescription": "【構圖】 Two aligned monochrome panels sharing month axis Jan–Dec. Rainfall bars and potential evaporation line in mm in upper panel, temperature line in lower. 【數據】 Rainfall 24,28,33,39,44,18,9,7,12,21,30,26 mm; potential evaporation 45,54,77,106,139,175,192,186,145,100,65,48 mm; mean temperature 10,12,16,20,24,28,31,30,26,21,15,11 °C. Use exact data; no smoothing. 【標示】 months, units, legend outside art. Source note external: （資料來源：虛構數據，只供練習） / (Source: fictional data for practice). Monochrome; captions and all readable labels typeset as external overlays, not embedded in artwork."
+        },
+        {
+          "id": "F5b",
+          "kind": "table",
+          "titleZh": "表 5b：區內三個耕作地帶的資料（資料來源：虛構數據，只供練習）",
+          "titleEn": "Table 5b: Data for three cultivation belts (Source: fictional data for practice)",
+          "figureSpecId": "G5-P1Q5-b",
+          "imageDescription": "Native bilingual table. Monochrome; captions and all readable labels typeset as external overlays, not embedded in artwork.",
+          "tableData": {
+            "columnsZh": [
+              "項目",
+              "K（近輸水渠）",
+              "L（遠離輸水渠）",
+              "M（遠離輸水渠）"
+            ],
+            "columnsEn": [
+              "Item",
+              "K (near supply canal)",
+              "L (far from canal)",
+              "M (far from canal)"
+            ],
+            "rows": [
+              {
+                "cellsZh": [
+                  "平均地面高於排水渠水面（米）",
+                  "0.7",
+                  "0.6",
+                  "2.4"
+                ],
+                "cellsEn": [
+                  "Mean ground height above drainage canal (m)",
+                  "0.7",
+                  "0.6",
+                  "2.4"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "有地下排水設備的耕地百分比",
+                  "22",
+                  "71",
+                  "35"
+                ],
+                "cellsEn": [
+                  "Farmland with subsurface drainage (%)",
+                  "22",
+                  "71",
+                  "35"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "短期租用耕地百分比",
+                  "82",
+                  "24",
+                  "66"
+                ],
+                "cellsEn": [
+                  "Farmland under short leases (%)",
+                  "82",
+                  "24",
+                  "66"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "土壤鹽化耕地百分比（六月）",
+                  "36",
+                  "18",
+                  "9"
+                ],
+                "cellsEn": [
+                  "Farmland affected by soil salinisation in June (%)",
+                  "36",
+                  "18",
+                  "9"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "土壤鹽化耕地百分比（九月）",
+                  "58",
+                  "26",
+                  "14"
+                ],
+                "cellsEn": [
+                  "Farmland affected by soil salinisation in September (%)",
+                  "58",
+                  "26",
+                  "14"
+                ]
+              },
+              {
+                "cellsZh": [
+                  "糧食作物單位面積產量（噸/公頃）",
+                  "2.6",
+                  "3.5",
+                  "4.2"
+                ],
+                "cellsEn": [
+                  "Food-crop yield (t/ha)",
+                  "2.6",
+                  "3.5",
+                  "4.2"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "F5c",
+          "kind": "photo-desc",
+          "titleZh": "圖 5c：K 地帶輸水渠及農地的照片描述",
+          "titleEn": "Figure 5c: Photo description of supply canal and farmland in belt K",
+          "figureSpecId": "G5-P1Q5-c",
+          "imageDescription": "Text-only description; no generated photo. Monochrome; captions and all readable labels typeset as external overlays, not embedded in artwork.",
+          "descZh": "輸水渠未有防滲鋪層，渠旁泥土潮濕。田間低窪位置有白色結晶，排水口低於排水渠在灌溉季節的最高水位。",
+          "descEn": "The supply canal is unlined and the soil beside it is damp. White crystals occur in field depressions. Drain outlets lie below the drainage canal’s highest water level during the irrigation season."
+        }
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 8,
+          "questionTextZh": "回答以下各小題。 (8 分)",
+          "questionTextEn": "Answer the following subparts. (8 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 3,
+              "questionTextZh": "參考表 5b，比較三個地帶土壤鹽化耕地百分比的空間及季節差異。 (3 分)",
+              "questionTextEn": "With reference to Table 5b, compare spatial and seasonal differences in the percentage of farmland affected by soil salinisation in the three belts. (3 marks)",
+              "task": "describe",
+              "figureRefs": [
+                "G5-P1Q5-b"
+              ],
+              "drawTask": null,
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 5,
+              "questionTextZh": "參考圖 5a、表 5b 及圖 5c，說明氣候及社經情況如何造成 K、L 兩地帶的鹽化程度差異，並解釋 M 為何不符合單憑租用年期推斷的結果。 (5 分)",
+              "questionTextEn": "With reference to Figure 5a, Table 5b and Figure 5c, account for the difference in salinisation between K and L in terms of climatic and socio-economic conditions, and explain why M does not fit a prediction based on lease duration alone. (5 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G5-P1Q5-a",
+                "G5-P1Q5-b",
+                "G5-P1Q5-c"
+              ],
+              "drawTask": null,
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "marks": 6,
+          "questionTextZh": "回答以下各小題。 (6 分)",
+          "questionTextEn": "Answer the following subparts. (6 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": [
+            {
+              "label": "i",
+              "marks": 3,
+              "questionTextZh": "解釋在 K 為輸水渠加設防滲鋪層如何影響糧食作物的單位面積產量。 (3 分)",
+              "questionTextEn": "Explain how lining the supply canal in K could affect food-crop yield per unit area. (3 marks)",
+              "task": "explain",
+              "figureRefs": [
+                "G5-P1Q5-c"
+              ],
+              "drawTask": null,
+              "subParts": []
+            },
+            {
+              "label": "ii",
+              "marks": 3,
+              "questionTextZh": "建議一項長遠措施，使 K 的農戶較願意投資田間排水設備，並解釋其效用。 (3 分)",
+              "questionTextEn": "Suggest one long-term measure to encourage farmers in K to invest in field drainage and explain its effectiveness. (3 marks)",
+              "task": "suggest",
+              "figureRefs": [
+                "G5-P1Q5-b"
+              ],
+              "drawTask": null,
+              "subParts": []
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "marks": 4,
+          "questionTextZh": "試討論在 K 地帶，灌溉季節將排水渠的水抽回輸水渠再用，是否能長遠提高本地糧食產量。假設區內沒有排出鹽分的其他新設施。 (4 分)",
+          "questionTextEn": "Discuss whether pumping drainage water back into the supply canal for reuse during the irrigation season in belt K can increase local food production in the long run. Assume no other new facility to export salts is provided. (4 marks)",
+          "task": "discuss",
+          "figureRefs": [
+            "G5-P1Q5-a",
+            "G5-P1Q5-b",
+            "G5-P1Q5-c"
+          ],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": false,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": false,
+      "difficultyGrade": 4.0,
+      "difficultyScore": 4.0,
+      "_verify": {
+        "reference": "2015 P1 C Q6",
+        "reference-skeleton": "Explain natural famine risk in Sahel → evaluate biotechnology for reducing famine risk.",
+        "skeleton-differs": "No Sahel or biotechnology; controlled spatial contrast and recirculation rather than drought-driven famine.",
+        "skeleton": "Compare seasonal spatial disparity → isolate matched topography and infer tenancy-mediated drainage contrast with discordant third belt → address source seepage and investment incentives → distinguish drainage relief from salt export under reuse.",
+        "motif": "inverse: recover interacting salinisation causes from matched and discordant belts",
+        "setting": "Fictional irrigated district K/L/M; 0.7/0.6/2.4 m, drainage 22/71/35%, lease 82/24/66%, salinity 36/18/9 to 58/26/14%.",
+        "difficultyRationale": "ai: Rank and compare widening spatial gaps; straightforward table reading.; aii: Matched climate and relief plus discordant M require mediating tenure and physical drainage mechanisms.; bi: Trace source intervention to root stress while recognising legacy salt.; bii: Tenure incentive rather than simply naming technology.; c: Water-level benefit and salt recirculation oppose; long-run conditional judgement.",
+        "predictedPctByLeaf": {
+          "ai": {
+            "pct": 53,
+            "rationale": "Rank and compare widening spatial gaps; straightforward table reading. Uncalibrated full-credit estimate."
+          },
+          "aii": {
+            "pct": 37,
+            "rationale": "Matched climate and relief plus discordant M require mediating tenure and physical drainage mechanisms. Uncalibrated full-credit estimate."
+          },
+          "bi": {
+            "pct": 49,
+            "rationale": "Trace source intervention to root stress while recognising legacy salt. Uncalibrated full-credit estimate."
+          },
+          "bii": {
+            "pct": 48,
+            "rationale": "Tenure incentive rather than simply naming technology. Uncalibrated full-credit estimate."
+          },
+          "c": {
+            "pct": 40,
+            "rationale": "Water-level benefit and salt recirculation oppose; long-run conditional judgement. Uncalibrated full-credit estimate."
+          }
+        },
+        "difficultyByLeaf": {
+          "ai": 3.5,
+          "aii": 4.5,
+          "bi": 3.75,
+          "bii": 3.75,
+          "c": 4.25
+        }
+      }
+    },
+    {
+      "questionNumber": 6,
+      "section": "D",
+      "topicCode": "RC",
+      "crossTopics": [],
+      "marks": 12,
+      "stemZh": "假設香港某河谷的兩條支流在一座低橋上游匯合，匯合處旁有可淹沒草地。兩場暴雨總降雨量相同，但降雨強度的時間分佈、前期土壤含水量及橋孔漂浮物阻塞情況各異。下游仍有住宅。",
+      "stemEn": "Assume that in a Hong Kong valley two tributaries join upstream of a low bridge, beside floodable grassland. Two rainstorms have the same total rainfall but differ in the timing of rainfall intensity, antecedent soil moisture and floating debris blocking the bridge opening. Homes remain downstream.",
+      "figures": [],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "questionTextZh": "參考上述情況，說明為何即使兩場暴雨的總降雨量相同，橋樑上游的泛濫程度仍可能有很大差異。 (6 分)",
+          "questionTextEn": "With reference to the situation above, account for why flood severity upstream of the bridge may differ greatly between two rainstorms with the same total rainfall. (6 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 6,
+          "questionTextZh": "試討論在這個香港河谷，保留支流匯合處附近的可淹沒草地並改建橋樑，是否較單獨擴闊橋孔更能長遠紓緩泛濫問題。 (6 分)",
+          "questionTextEn": "Discuss whether retaining floodable grassland near the tributary junction and modifying the bridge would alleviate flooding in this Hong Kong valley more effectively in the long run than widening the bridge opening alone. (6 marks)",
+          "task": "discuss",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": true,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": true,
+      "difficultyGrade": 4.25,
+      "difficultyScore": 4.25,
+      "_verify": {
+        "reference": "2015 P1 Q17",
+        "reference-skeleton": "Recognise examples of human use of floodplains.",
+        "skeleton-differs": "Floodplain functions are not classified; compare mechanisms and residual capacity under repeated storms.",
+        "skeleton": "Distinguish input timing, storage state and conveyance obstruction → separate local stage from peak discharge → evaluate combined storage/opening versus single opening with ecological and lifecycle costs.",
+        "motif": "competing constraints: peak coincidence, bridge backwater, storage recovery and downstream/ecology/cost",
+        "setting": "Hypothetical Hong Kong valley tributary junction, low bridge and floodable grassland; no actual named project.",
+        "difficultyRationale": "a: Same rainfall creates divergent stage via independent pathways; partial credit accessible.; b: Must compare storage timing, downstream transfer, habitat and recurring costs with conditional ranking.",
+        "predictedPctByLeaf": {
+          "a": {
+            "pct": 41,
+            "rationale": "Same rainfall creates divergent stage via independent pathways; partial credit accessible. Uncalibrated full-credit estimate."
+          },
+          "b": {
+            "pct": 35,
+            "rationale": "Must compare storage timing, downstream transfer, habitat and recurring costs with conditional ranking. Uncalibrated full-credit estimate."
+          }
+        },
+        "difficultyByLeaf": {
+          "a": 4.25,
+          "b": 4.5
+        }
+      }
+    },
+    {
+      "questionNumber": 7,
+      "section": "D",
+      "topicCode": "CC",
+      "crossTopics": [],
+      "marks": 12,
+      "stemZh": "假設甲、乙兩國的冷凍設備工業使用會吸收長波輻射的含氟冷媒，並使用化石燃料生產的電力。設備可在一國生產、在另一國使用及報廢；兩國均可能增加設備產量。",
+      "stemEn": "Assume that refrigeration-equipment industries in two countries A and B use fluorinated refrigerants that absorb longwave radiation, and electricity generated from fossil fuels. Equipment may be made in one country and used and discarded in the other; production may grow in both countries.",
+      "figures": [],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "questionTextZh": "解釋上述兩類人類活動如何增加大氣中溫室氣體的濃度，並解釋為何工廠排放量相同的兩年，大氣中有關氣體的濃度變化未必相同。 (6 分)",
+          "questionTextEn": "Explain how the two human activities above increase atmospheric greenhouse-gas concentrations, and why atmospheric concentration changes may differ between two years with equal factory emissions. (6 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 6,
+          "questionTextZh": "試討論在上述兩個國家之間，聯合訂立產品的排放標準及技術支援安排，是否較兩國各自訂立境內工廠排放上限更能長遠減少相關溫室氣體排放。 (6 分)",
+          "questionTextEn": "Discuss whether a joint product-emission standard and technical-assistance arrangement between the two countries would reduce the relevant greenhouse-gas emissions more effectively in the long run than separate national caps on factory emissions. (6 marks)",
+          "task": "discuss",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": true,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": false,
+      "difficultyGrade": 4.25,
+      "difficultyScore": 4.25,
+      "_verify": {
+        "reference": "2015 P1 B Q4",
+        "reference-skeleton": "Interpret Arctic sea-ice and CO₂ emission evidence → consider international climate agreements.",
+        "skeleton-differs": "No Arctic trends or named climate agreements; specific product lifecycle and jurisdictional coverage.",
+        "skeleton": "Separate production and use-stage gases → distinguish annual flow from atmospheric stock → test accounting boundary and product-standard enforcement against aggregate growth and leakage.",
+        "motif": "discrete feasibility: joint standard coverage and enforceability versus aggregate emissions",
+        "setting": "Fictional cross-border refrigeration equipment lifecycle, no actual treaty or numerical claims.",
+        "difficultyRationale": "a: Requires two gas pathways and stock-flow reasoning; stem supports basic mechanism.; b: Jurisdictional leakage, unit versus aggregate and monitoring conditions constrain comparative judgement.",
+        "predictedPctByLeaf": {
+          "a": {
+            "pct": 44,
+            "rationale": "Requires two gas pathways and stock-flow reasoning; stem supports basic mechanism. Uncalibrated full-credit estimate."
+          },
+          "b": {
+            "pct": 35,
+            "rationale": "Jurisdictional leakage, unit versus aggregate and monitoring conditions constrain comparative judgement. Uncalibrated full-credit estimate."
+          }
+        },
+        "difficultyByLeaf": {
+          "a": 4.0,
+          "b": 4.5
+        }
+      }
+    },
+    {
+      "questionNumber": 8,
+      "section": "D",
+      "topicCode": "RF",
+      "crossTopics": [],
+      "marks": 12,
+      "stemZh": "假設某熱帶雨林已停止木材採伐。村民仍沿林緣小徑採集林產品作收入；乾季火災多由小徑附近開始。部分林隙接近成熟林地，部分距離種子來源較遠。林隙草叢在乾季形成連續的易燃植被。",
+      "stemEn": "Assume logging has ceased in a tropical rainforest. Villagers still collect forest products for income along paths at the forest margin; dry-season fires commonly start near paths. Some gaps lie near mature forest, while others are far from seed sources. Grasses in gaps form continuous flammable vegetation in the dry season.",
+      "figures": [],
+      "parts": [
+        {
+          "label": "a",
+          "marks": 6,
+          "questionTextZh": "解釋上述森林邊緣由採伐後的林隙逐漸轉變為草叢及稀疏林地的過程，並解釋為何停止採伐未必能令這些地帶自然恢復為成熟熱帶雨林。 (6 分)",
+          "questionTextEn": "Explain how the forest margins described above may change from post-logging gaps to grass-dominated and sparse woodland, and why stopping logging may not restore mature tropical rainforest naturally in these areas. (6 marks)",
+          "task": "explain",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": []
+        },
+        {
+          "label": "b",
+          "marks": 6,
+          "questionTextZh": "試討論在上述雨林邊緣，暫時封閉採集小徑並維持防火帶，是否較讓村民繼續採集而在林隙密集種植幼樹更能長遠恢復天然植被。 (6 分)",
+          "questionTextEn": "Discuss whether temporarily closing collection paths and maintaining firebreaks at these rainforest margins would restore natural vegetation more effectively in the long run than allowing continued collection while densely planting seedlings in gaps. (6 marks)",
+          "task": "discuss",
+          "figureRefs": [],
+          "drawTask": null,
+          "subParts": []
+        }
+      ],
+      "hasEssay": true,
+      "isFieldwork": false,
+      "usesMap": false,
+      "isLocalContext": false,
+      "difficultyGrade": 4.25,
+      "difficultyScore": 4.25,
+      "_verify": {
+        "reference": "2015 P1 C Q7",
+        "reference-skeleton": "Explain adverse socio-economic consequences of large-scale deforestation → assess role of more developed countries.",
+        "skeleton-differs": "No Amazon/large-scale socio-economic essay or external countries; arrested regeneration and local fire control.",
+        "skeleton": "Trace disturbance–fuel feedback and interrupted succession → contrast short-run livelihood continuity with establishment survival under recurring ignition → condition intervention on seed source and fire pathways.",
+        "motif": "sign/phase: short-term collection income versus long-term regeneration under recurring fire",
+        "setting": "Fictional tropical forest edge, logging ceased, path-linked fires and varying seed-source distance.",
+        "difficultyRationale": "a: Feedback and regeneration barriers go beyond standard microclimate list.; b: Short-run income and long-run fire-free window differ; seed limitation changes ranking.",
+        "predictedPctByLeaf": {
+          "a": {
+            "pct": 40,
+            "rationale": "Feedback and regeneration barriers go beyond standard microclimate list. Uncalibrated full-credit estimate."
+          },
+          "b": {
+            "pct": 34,
+            "rationale": "Short-run income and long-run fire-free window differ; seed limitation changes ranking. Uncalibrated full-credit estimate."
+          }
+        },
+        "difficultyByLeaf": {
+          "a": 4.25,
+          "b": 4.5
+        }
+      }
+    }
+  ]
+}

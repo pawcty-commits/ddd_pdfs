@@ -1,0 +1,235 @@
+{
+ "paperTitleZh": "資訊及通訊科技 全新模擬卷 — 卷一",
+ "paperTitle": "",
+ "durationMinutes": 120,
+ "totalMarks": 60,
+ "questions": [
+  {
+   "questionNumber": 1,
+   "section": "B",
+   "categoryZh": "資訊處理",
+   "categoryEn": "Information Processing",
+   "difficultyGrade": 4.5,
+   "figureSpecId": null,
+   "totalMarks": 12,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "一個藤編修復工作室把工序說明及驗收表數碼化。每項工序有固定整數編號 1 至 46；紙本原本按完成日期存放。同一工序可在不同日期修訂，檔案須保留舊版本。交收清單應恰有四個不同工序編號，次序有意義。校驗值為各編號乘以其位置（首項位置為 1）之和除以 13 的餘數。\n若兩項工序在同日修訂，而同一工序跨日修訂，說明一種數碼搜尋方式如何可減少漏找，又如何可避免選錯版本。 (2 分)",
+     "questionTextEn": "A wicker restoration workshop digitises procedure notes and acceptance forms. Each procedure has a fixed integer ID from 1 to 46; paper copies were filed by completion date. A procedure may be revised on different dates and old versions must be retained. A handover list must contain exactly four distinct procedure IDs in meaningful order. Its check value is the remainder when the sum of each ID times its position (first position 1) is divided by 13.\nIf two procedures are revised on the same day and one procedure is revised on different days, explain how a digital search method reduces missed records and how it avoids selecting the wrong version. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "工序 19 在同日由兩位職員各修訂一次。工作室亦須按原編號找出同一工序後來更名的說明。設計不會覆寫舊檔的檔名規則及一個元數據欄位，並註明如何處理這兩種情況。 (3 分)",
+     "questionTextEn": "Procedure 19 is revised twice on the same day by two workers. The workshop must also find a subsequently renamed procedure by its original ID. Design a filename rule preventing overwrites and one metadata field; annotate how the two cases are handled. (3 marks)",
+     "totalMarks": 3
+    },
+    {
+     "label": "c",
+     "questionTextZh": "編寫子程式 valid(ids, check)，ids 為整數陣列（索引由 0 開始），check 為整數。若清單及校驗值均符合題設則傳回 TRUE，否則傳回 FALSE。可用 Python、C++ 或 Pascal 作答。 (4 分)",
+     "questionTextEn": "Write subprogram valid(ids, check), where ids is an integer array indexed from 0 and check is an integer. Return TRUE if both the list and check value satisfy the specification; otherwise FALSE. You may use Python, C++ or Pascal. (4 marks)",
+     "totalMarks": 4
+    },
+    {
+     "label": "d",
+     "questionTextZh": "工具 P 免費供個人使用，但不准以之處理商業工作，亦不准分發副本。工具 Q 的付費授權准許兩部指定電腦處理商業工作，但不准分發安裝檔。工作室有兩部指定電腦及一部家中電腦，需替客戶修訂檔案，再把輸出 PDF（兩授權均准許分發輸出檔）交給客戶。判斷三部電腦可如何安排，並說明交收時的限制。 (3 分)",
+     "questionTextEn": "Tool P is free for personal use, but commercial work and distributing copies are prohibited. Paid tool Q allows commercial work on two designated computers, but prohibits distributing installers. The workshop has two designated computers and a home computer. It must revise files for clients and deliver PDF output (both licences allow distribution of output files). Determine how to arrange the computers and explain the handover restriction. (3 marks)",
+     "totalMarks": 3
+    }
+   ],
+   "marks": 12,
+   "topicCode": "IP"
+  },
+  {
+   "questionNumber": 2,
+   "section": "B",
+   "categoryZh": "互聯網及其應用",
+   "categoryEn": "Internet and its Applications",
+   "difficultyGrade": 4.5,
+   "figureSpecId": null,
+   "totalMarks": 12,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "一個社區修補站以 repair.example 提供預約服務。虛構位址 X、Y 代表舊、新伺服器。DNS 在時刻 0 回覆 X，快取有效至時刻 18（不包括 18）。時刻 9 起，DNS 的正式記錄改為 Y。兩部電腦均在時刻 0 快取 X；P 的快取在時刻 13 被清除，Q 的快取不清除。瀏覽器在每次連接前查詢本機快取；若無有效記錄才向 DNS 查詢，回覆可用 18 個時間單位。\nP、Q 均在時刻 14 及 18 連接。寫出 P、Q 各時刻實際使用的位址，並簡略說明為何時刻 14 的結果可不同。 (3 分)",
+     "questionTextEn": "A community repair station provides booking through repair.example. Fictional addresses X and Y represent the old and new servers. At time 0 DNS returns X, cached until time 18 (excluding 18). From time 9, the authoritative DNS record is Y. Both computers cache X at time 0; P clears its cache at time 13, while Q does not. Before each connection the browser checks the local cache, querying DNS only if no valid entry remains; replies are valid for 18 time units.\nP and Q both connect at times 14 and 18. State the address each uses at each time and briefly explain why the results at time 14 can differ. (3 marks)",
+     "totalMarks": 3
+    },
+    {
+     "label": "b",
+     "questionTextZh": "另一封電郵顯示 repair.example，但其連結實際為 https://login.example/。該域名有有效證書，表單把輸入的密碼送回 login.example。職員點擊後先看到登入頁，其後輸入密碼及提交。假定 login.example 由冒認者控制。分別描述點擊時、提交時，以及 HTTPS 在這情況中的作用。 (3 分)",
+     "questionTextEn": "Another email displays repair.example, but its actual link is https://login.example/. That domain has a valid certificate, and the form sends the password to login.example. A worker follows the link, sees a login page, then enters and submits the password. Assume login.example is controlled by an impersonator. Describe the effect of following the link, submitting, and the role of HTTPS in this case. (3 marks)",
+     "totalMarks": 3
+    },
+    {
+     "label": "c",
+     "questionTextZh": "系統用下列程序搜尋 key，A=[J,K,J,M]、n=4，索引由 0 開始。對 key=M，寫出原程序最終 i 及 found；把循環邊界改成 i<n 後再寫出結果；最後對不存在的 key=T 寫出修改後的結果。 (3 分)\n\ni ← 0\nfound ← FALSE\n當 i < n−1 AND NOT found 執行\n  如果 A[i] = key 則\n    found ← TRUE\n  否則\n    i ← i + 1",
+     "questionTextEn": "The system searches for key with the program below. A=[J,K,J,M], n=4, indexed from 0. For key=M, state final i and found before and after changing the loop boundary to i<n. Then state the modified program’s result for absent key=T. (3 marks)\n\ni ← 0\nfound ← FALSE\nWHILE i < n−1 AND NOT found DO\n  IF A[i] = key THEN\n    found ← TRUE\n  ELSE\n    i ← i + 1",
+     "totalMarks": 3
+    },
+    {
+     "label": "d",
+     "questionTextZh": "每筆代號長度均為四個字符。搜尋六個代號時，目標與前五筆各在第 2 個字符首次不同，與第六筆相同。方法甲把每筆視為一個字串，每比較一個字串，費用為 3 個時間單位；方法乙逐字符比較，首次不同即檢查下一筆，每字符費用為 1 個時間單位。兩者均找到即停。計算兩方法費用，並指出若甲的每次費用最多可減至哪個整數，才會嚴格少於乙。 (3 分)",
+     "questionTextEn": "Every ID has four characters. In a search of six IDs, the target first differs from each of the first five at character 2, and equals the sixth. Method P treats each ID as a string, costing 3 time units per string comparison. Method Q compares characters and moves to the next ID at the first mismatch, at 1 unit per character. Both stop on a match. Calculate both costs and state the greatest integer cost per string comparison for P to be strictly cheaper than Q. (3 marks)",
+     "totalMarks": 3
+    }
+   ],
+   "marks": 12,
+   "topicCode": "IN",
+   "codeLang": "pseudo"
+  },
+  {
+   "questionNumber": 3,
+   "section": "B",
+   "categoryZh": "電腦系統基礎",
+   "categoryEn": "Computer System Fundamentals",
+   "difficultyGrade": 4.5,
+   "figureSpecId": null,
+   "totalMarks": 12,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "一個風箏骨架維修組用雲端服務共同編輯弧度級別（整數）。每項記錄有級別 v 及版本號 r。獨立電腦離線時，每次修改會記下三元組 (索引, 預期版本號, 新級別)，並把本機該項版本號加 1，即使新級別等於舊級別亦然。重新連線後，伺服器按收到的次序逐筆處理修改：若預期版本號與伺服器當前版本號相同，便寫入新級別並把版本號加 1；否則拒絕該筆，記錄衝突，繼續處理下一筆。兩機各自從斷線前的同一版本開始。\n索引由 0 開始。初始級別為 [12,25]，版本號為 [4,7]。甲依次修改第 0 項為 14、12，再修改第 1 項為 27；乙依次修改第 0 項為 15、第 1 項為 27。伺服器先收到甲的全部修改，再收到乙的全部修改。寫出乙的兩筆修改是否獲接納，及兩項記錄最終的 (級別, 版本號)。 (4 分)",
+     "questionTextEn": "A kite-frame repair group edits integer curvature levels collaboratively using a cloud service. Each record has a level v and revision number r. Offline, each edit on a standalone computer records a triple (index, expected revision, new level), then increments that local record’s revision by 1 even if the level is unchanged. On reconnection the server processes edits in arrival order: if the expected revision equals the current server revision, write the new level and increment the revision; otherwise reject that edit, log a conflict and continue. Both computers start from the same pre-disconnection version.\nIndices start at 0. Initial levels are [12,25] and revisions [4,7]. P changes entry 0 to 14 then 12, and entry 1 to 27; Q changes entry 0 to 15 and entry 1 to 27, in that order. The server receives all P’s edits before all Q’s edits. State whether each of Q’s two edits is accepted, and the final (level, revision) of each record. (4 marks)",
+     "totalMarks": 4
+    },
+    {
+     "label": "b",
+     "questionTextZh": "同一程式在兩部電腦執行 240 次讀取。每次快取記憶體命中需 2 ns；未命中另需 18 ns（包括匯流排傳送）。原設定的命中率為 75%。升級 P 令命中率增至 87.5%，其餘時間不變；升級 Q 把未命中的額外時間減至 9 ns，命中率不變。兩項升級只可選一項。計算原總讀取時間及兩個升級後時間，並說明本工作應選哪項。 (4 分)",
+     "questionTextEn": "The same program performs 240 reads. A cache hit takes 2 ns; a miss adds 18 ns, including bus transfer. Original hit rate is 75%. Upgrade P raises the hit rate to 87.5%, with timings unchanged. Upgrade Q reduces the extra miss time to 9 ns, leaving the hit rate unchanged. Only one upgrade can be chosen. Calculate the original total read time and both upgraded times, and explain which should be chosen for this workload. (4 marks)",
+     "totalMarks": 4
+    },
+    {
+     "label": "c",
+     "questionTextZh": "編寫子程式 replay(level,rev,edits)。level、rev 是等長整數陣列；edits 按收到次序儲存上述三元組，索引由 0 開始且均有效。傳回兩個新陣列（最終級別及版本號）以及被拒修改的數目。不可修改輸入。可用 Python、C++ 或 Pascal 作答。 (4 分)",
+     "questionTextEn": "Write subprogram replay(level,rev,edits). level and rev are equal-length integer arrays; edits stores the triples above in arrival order, with valid indices starting at 0. Return two new arrays (final levels and revisions) and the number of rejected edits. Do not modify the inputs. You may use Python, C++ or Pascal. (4 marks)",
+     "totalMarks": 4
+    }
+   ],
+   "marks": 12,
+   "topicCode": "CS"
+  },
+  {
+   "questionNumber": 4,
+   "section": "B",
+   "categoryZh": "資訊處理",
+   "categoryEn": "Information Processing",
+   "difficultyGrade": 4.5,
+   "figureSpecId": null,
+   "totalMarks": 12,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "一個花藝展場需打印整數張數 n 的標籤（n≥1）。打印機 P 固定成本 $284，每盒耗材 $36 可印 75 張；Q 固定成本 $196，每盒耗材 $57 可印 90 張。每機均須購買整盒耗材，不能共用，沒有其他費用。展場另用試算表及數據庫分析每日打印記錄。\n\n表 1：REJECTLOG（打印記錄（d））\nShift | Kind | Rejects\nP | H | 2\nP | H | 3\nP | V | 7\nQ | V | 4\n在 271 至 375 張（包括首尾）之間，列出 P 的總成本嚴格低於 Q 的所有整數張數範圍，並寫出計算依據。 (3 分)",
+     "questionTextEn": "A floral exhibition needs an integer number n≥1 of printed labels. Printer P has a fixed cost of $284 and a $36 cartridge prints 75 labels. Q has a fixed cost of $196 and a $57 cartridge prints 90 labels. Whole cartridges must be bought for each machine, cannot be shared, and there are no other costs. A spreadsheet and database are also used to analyse daily printing records.\n\nTable 1: REJECTLOG (Print records (d))\nShift | Kind | Rejects\nP | H | 2\nP | H | 3\nP | V | 7\nQ | V | 4\nFor 271 to 375 labels inclusive, give every integer range where P’s total cost is strictly lower than Q’s, showing the working. (3 marks)",
+     "totalMarks": 3
+    },
+    {
+     "label": "b",
+     "questionTextZh": "工作紙 A2:A4 為 17、23、31（已完成張數），B1=4（預計每張耗材單位）。B2 公式 =$B$1*A2，向下複製至 B4。之後把 B3 以數值 106 覆寫，再把 B1 改為 6。寫出 B2:B4 的最終值。 (3 分)",
+     "questionTextEn": "Worksheet A2:A4 contains 17, 23, 31 (labels completed), and B1=4 (estimated consumable units per label). The formula =$B$1*A2 in B2 is copied down to B4. B3 is then overwritten with the value 106, and B1 is changed to 6. Give the final B2:B4 values. (3 marks)",
+     "totalMarks": 3
+    },
+    {
+     "label": "c",
+     "questionTextZh": "甲班兩批分別打印 18、72 張，廢品分別 3、9 張；乙班兩批分別打印 24、36 張，廢品分別 5、4 張。主管要用每班一個數值比較全部打印標籤的廢品率。建議圖表類型，計算各班的正確數值（可用分數），並說明為何不應取兩批廢品率的簡單平均。 (3 分)",
+     "questionTextEn": "Shift P prints batches of 18 and 72 labels, with 3 and 9 rejected; shift Q prints batches of 24 and 36, with 5 and 4 rejected. The manager wants one value per shift to compare the rejection rate across all printed labels. Suggest a chart type, calculate each correct value (fractions acceptable), and explain why a simple average of batch rates is inappropriate. (3 marks)",
+     "totalMarks": 3
+    },
+    {
+     "label": "d",
+     "questionTextZh": "下表為數據庫匯出記錄。設置一個樞紐分析表，比較每個班別在每類標籤的合計廢品張數。假設試算表可指定班別及種類的完整成員名單。班別 P、Q、R 及種類 H、V 均須顯示，即使沒有記錄（以 0 顯示）；不須總計。寫出列、欄及值的設定，並寫出結果表。 (3 分)",
+     "questionTextEn": "The table contains exported database records. Configure a pivot table comparing total rejected labels for each shift and label type. Assume the spreadsheet supports specifying the complete member lists for shifts and types. All shifts P, Q, R and types H, V must appear, even when no record exists (display 0); grand totals are not needed. State row, column and value settings and write the result table. (3 marks)",
+     "totalMarks": 3
+    }
+   ],
+   "marks": 12,
+   "topicCode": "IP"
+  },
+  {
+   "questionNumber": 5,
+   "section": "B",
+   "categoryZh": "電腦系統基礎",
+   "categoryEn": "Computer System Fundamentals",
+   "difficultyGrade": 4.5,
+   "figureSpecId": null,
+   "totalMarks": 12,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "一個陶偶搬運測試小組使用便攜式儲存媒體記錄每次測試的數據。每次檔案大小 46 MB，每日 17 次，媒體須同時保留六天完整檔案。每次須在 4 秒內完成寫入。測試台每天震動，只有標示通過震動測試的媒體可使用。表列候選媒體。另一裝置以藍牙接收測試結果，將記錄寫入數據庫。\n\n表 1：T5A（候選媒體）\nMedium | Capacity (MB) | Write (MB/s) | Vibration test\nP | 4600 | 16 | Pass\nQ | 5200 | 11 | Pass\nR | 4800 | 12 | Pass\nS | 6200 | 18 | Fail\n\n表 2：VIBREAD（測試讀值（d））\nRecorder | TestDay | TestMinute | Seq | Level\nU | 2026-11-17 | 61 | 1 | 17\nU | 2026-11-17 | 61 | 2 | 23\nW | 2026-11-17 | 61 | 1 | \nW | 2026-11-17 | 61 | 2 | 19\nW | 2026-11-17 | 62 | 1 | \n按表選出符合全部要求的媒體，並列出容量及寫入率的最低要求。 (3 分)",
+     "questionTextEn": "A figurine transport test group records each test on portable storage. Each file is 46 MB, with 17 tests per day; the medium must retain six complete days simultaneously. Every write must finish within 4 seconds. The test bench vibrates daily, so only media that passed the vibration test may be used. The table shows candidates. Another device receives test results via Bluetooth and writes records to a database.\n\nTable 1: T5A (Candidate media)\nMedium | Capacity (MB) | Write (MB/s) | Vibration test\nP | 4600 | 16 | Pass\nQ | 5200 | 11 | Pass\nR | 4800 | 12 | Pass\nS | 6200 | 18 | Fail\n\nTable 2: VIBREAD (Test readings (d))\nRecorder | TestDay | TestMinute | Seq | Level\nU | 2026-11-17 | 61 | 1 | 17\nU | 2026-11-17 | 61 | 2 | 23\nW | 2026-11-17 | 61 | 1 | \nW | 2026-11-17 | 61 | 2 | 19\nW | 2026-11-17 | 62 | 1 | \nChoose the medium meeting every requirement in the table and give the minimum capacity and write rate required. (3 marks)",
+     "totalMarks": 3
+    },
+    {
+     "label": "b",
+     "questionTextZh": "接收器可記住兩個已配對裝置，但同時只可與一個連線。已配對而未連線者可在空閒時連接；新配對只在接收器未連線且尚有空位時成功。最初已配對 U、V 並連接 U。依次執行：U 中斷連線、W 嘗試配對、刪除 V 的配對、W 再配對、W 連線、U 嘗試連線。寫出兩次 W 配對的結果及最後可傳送測試結果的裝置。 (3 分)",
+     "questionTextEn": "The receiver remembers two paired devices but can connect to just one at a time. A paired, disconnected device can connect when idle; new pairing succeeds only when disconnected and there is a free slot. Initially U and V are paired and U is connected. In order: disconnect U, W attempts pairing, remove V’s pairing, W pairs again, W connects, U attempts to connect. State the outcomes of both W pairing attempts and the final device able to send test results. (3 marks)",
+     "totalMarks": 3
+    },
+    {
+     "label": "c",
+     "questionTextZh": "每部接收器在同一天同一分鐘最多可記錄兩次測試，序號為 1、2，同一接收器同日同分鐘內不可重複；不同接收器可同時測試，翌日可重用序號。記錄表已有 Recorder、TestDay、TestMinute、Seq 四欄，分別記錄接收器代號、公曆日期、日內分鐘（0 至 1439）及序號。建議最小的複合主鍵碼，並以一對可能記錄說明只用 TestDay、TestMinute、Seq 為何失敗，再寫出一項 Seq 的有效性檢查。 (3 分)",
+     "questionTextEn": "Each receiver may record up to two tests in the same minute of a day, with sequence numbers 1 and 2, not repeated within that minute for that receiver. Different receivers can test simultaneously, and sequence numbers may be reused on the next day. The table has Recorder, TestDay, TestMinute and Seq, respectively receiver ID, Gregorian date, minute of the day (0 to 1439) and sequence number. Suggest the minimal composite primary key, give a possible pair of records showing why TestDay, TestMinute and Seq alone fail, and state one validation check on Seq. (3 marks)",
+     "totalMarks": 3
+    },
+    {
+     "label": "d",
+     "questionTextZh": "以下 SQL 對表 VIBREAD 執行。寫出結果（不計列的次序），並解釋為何 W 的兩個計數可能不同。 (3 分)\n\nSELECT Recorder, COUNT(*), COUNT(Level)\nFROM VIBREAD GROUP BY Recorder;",
+     "questionTextEn": "The following SQL runs on table VIBREAD. Write the result (ignoring row order), and explain why W’s two counts may differ. (3 marks)\n\nSELECT Recorder, COUNT(*), COUNT(Level)\nFROM VIBREAD GROUP BY Recorder;",
+     "totalMarks": 3
+    }
+   ],
+   "marks": 12,
+   "topicCode": "CS",
+   "codeLang": "sql"
+  }
+ ],
+ "subjectCode": "ict",
+ "paperNo": 1,
+ "part": "B",
+ "sectionMarks": {
+  "B": 60
+ },
+ "chooseRule": {
+  "B": "all"
+ },
+ "answerRuleZh": "全部試題均須作答。",
+ "answerRuleEn": "Answer ALL questions.",
+ "referenceList": [
+  {
+   "titleZh": "SQL 指令",
+   "titleEn": "SQL commands",
+   "items": [
+    "SELECT",
+    "FROM",
+    "WHERE",
+    "GROUP BY",
+    "HAVING",
+    "ORDER BY",
+    "COUNT",
+    "SUM",
+    "AVG",
+    "MIN",
+    "MAX",
+    "IS NULL"
+   ]
+  },
+  {
+   "titleZh": "試算表函數",
+   "titleEn": "Spreadsheet functions",
+   "items": [
+    "SUM",
+    "AVERAGE",
+    "COUNT",
+    "COUNTIF",
+    "SUMIF",
+    "IF",
+    "VLOOKUP",
+    "MAX",
+    "MIN"
+   ]
+  }
+ ]
+}

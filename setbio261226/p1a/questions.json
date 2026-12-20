@@ -1,0 +1,506 @@
+[
+  {
+    "questionNumber": 1,
+    "section": "A",
+    "category": "營養和消化/Nutrition and Digestion",
+    "questionText": "某人腸壁可吸收小分子養料，但胃的蠕動及小腸的化學消化均顯著減弱。若四份食物的能量值相同，哪一份較能直接提供可吸收的碳水化合物和氮源？\nA person can absorb small nutrient molecules through the intestinal wall, but stomach churning and chemical digestion in the small intestine are greatly reduced. The four portions have equal energy values. Which can more directly supply absorbable carbohydrates and a nitrogen source?",
+    "imageUrl": "q1.png",
+    "options": {
+      "A": "葡萄糖溶液及氨基酸溶液\nGlucose solution and amino acid solution",
+      "B": "葡萄糖溶液及蛋白質溶液\nGlucose solution and protein solution",
+      "C": "澱粉懸液及蛋白質溶液\nStarch suspension and protein solution",
+      "D": "麥芽糖溶液及氨基酸溶液\nMaltose solution and amino acid solution"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 2,
+    "section": "A",
+    "category": "氣體交換/Gas Exchange",
+    "questionText": "第 2 至 3 題參考下圖。某健康人士以兩種呼吸模式 R 和 S 進行短時間測試。氣體體積均在相同溫度及氣壓下量度，吸入空氣的氧濃度相同。未到達氣囊的氣體留在不進行氣體交換的呼吸道內。\n\n以下哪些推論是正確的？\n(1) 兩種模式每次留在呼吸道內的氣體體積相同。\n(2) 模式 R 每分鐘送抵氣囊的新鮮空氣較多。\n(3) 模式 R 每分鐘吸入的總氣體體積較多。\nDirections: Questions 2 and 3 refer to the figure below. A healthy person is tested briefly with breathing patterns R and S. Gas volumes are measured at the same temperature and pressure and the inhaled air has the same oxygen concentration. Gas not reaching the alveoli remains in the respiratory passages where gas exchange does not occur.\n\nWhich of the following deductions are correct?\n(1) The volume remaining in the respiratory passages per breath is the same in both patterns.\n(2) Pattern R delivers more fresh air to the alveoli per minute.\n(3) Pattern R has a greater total volume of air inhaled per minute.",
+    "imageUrl": "q2.png",
+    "options": {
+      "A": "只有 (1) 和 (3)\n(1) and (3) only",
+      "B": "(1)、(2) 和 (3)\n(1), (2) and (3)",
+      "C": "只有 (1) 和 (2)\n(1) and (2) only",
+      "D": "只有 (2) 和 (3)\n(2) and (3) only"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 3,
+    "section": "A",
+    "category": "物質轉運/Transport",
+    "questionText": "第 2 至 3 題參考下圖。某健康人士以兩種呼吸模式 R 和 S 進行短時間測試。氣體體積均在相同溫度及氣壓下量度，吸入空氣的氧濃度相同。未到達氣囊的氣體留在不進行氣體交換的呼吸道內。\n\n假設兩種模式的肺部血流量及流入肺的血液含氧量相同。由 R 轉為 S 後，從肺流出的血液含氧量和每分鐘運離肺的氧總量有何初期變化？\nDirections: Questions 2 and 3 refer to the figure below. A healthy person is tested briefly with breathing patterns R and S. Gas volumes are measured at the same temperature and pressure and the inhaled air has the same oxygen concentration. Gas not reaching the alveoli remains in the respiratory passages where gas exchange does not occur.\n\nAssume pulmonary blood flow and the oxygen content of blood entering the lungs are the same in the two patterns. Immediately after changing from R to S, how do the oxygen content of blood leaving the lungs and the total oxygen carried away per minute change?",
+    "imageUrl": "q3.png",
+    "options": {
+      "A": "前者下降，後者上升\nThe former decreases, the latter increases",
+      "B": "兩者均上升\nBoth increase",
+      "C": "前者上升，後者下降\nThe former increases, the latter decreases",
+      "D": "兩者均下降\nBoth decrease"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 4,
+    "section": "A",
+    "category": "營養和消化/Nutrition and Digestion",
+    "questionText": "圖中的酶製劑可將相應養料完全消化至可吸收的小分子。\n\n根據圖中兩份食物及分開進行的消化試驗，以下哪個組合正確指出 P 和 Q 各自可產生的兩類檢測結果？\nThe enzyme preparations in the figure can completely digest the corresponding nutrients to absorbable small molecules.\n\nBased on the two foods and the separate digestion tests in the figure, which combination correctly identifies the two types of test results that P and Q can each produce?",
+    "imageUrl": "q4.png",
+    "options": {
+      "A": "P：X 和 Z；Q：X 和 Y\nP: X and Z; Q: X and Y",
+      "B": "P：Y 和 Z；Q：X 和 Z\nP: Y and Z; Q: X and Z",
+      "C": "P：X 和 Y；Q：X 和 Z\nP: X and Y; Q: X and Z",
+      "D": "P：X 和 Y；Q：Y 和 Z\nP: X and Y; Q: Y and Z"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 5,
+    "section": "A",
+    "category": "物質轉運/Transport",
+    "questionText": "第 5 至 7 題參考下圖。P、Q、R 是三種假想脊椎動物。圖 I 顯示 P 尾部的物質轉運實驗；圖 II 顯示三種動物的比較資料。示蹤物不會在測試期間被細胞攝取或分解。\n\n根據圖 I，以下哪些推論是正確的？\n(1) L 由血液進入組織液的能力較 S 高。\n(2) D 內的 S 來自血液，不曾進入組織液。\n(3) D 可把已離開血管的 S 送回血液。\nDirections: Questions 5 to 7 refer to the figures below. P, Q and R are three hypothetical vertebrates. Figure I shows a transport experiment in the tail of P; Figure II compares the three animals. Neither tracer is taken up or broken down by cells during the test.\n\nWith reference to Figure I, which of the following deductions are correct?\n(1) L passes from blood into tissue fluid more readily than S.\n(2) S in D originates from blood without entering tissue fluid.\n(3) D can return S that has left blood vessels to the blood.",
+    "imageUrl": "q5.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (2)\n(2) only",
+      "C": "只有 (3)\n(3) only",
+      "D": "只有 (1) 和 (3)\n(1) and (3) only"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 6,
+    "section": "A",
+    "category": "生物多樣性和進化/Biodiversity and Evolution",
+    "questionText": "第 5 至 7 題參考下圖。P、Q、R 是三種假想脊椎動物。圖 I 顯示 P 尾部的物質轉運實驗；圖 II 顯示三種動物的比較資料。示蹤物不會在測試期間被細胞攝取或分解。\n\n根據圖 II，若要推斷三種動物的親緣關係，以下哪項最合理？\nDirections: Questions 5 to 7 refer to the figures below. P, Q and R are three hypothetical vertebrates. Figure I shows a transport experiment in the tail of P; Figure II compares the three animals. Neither tracer is taken up or broken down by cells during the test.\n\nWith reference to Figure II, which inference about the relationships among the three animals is most reasonable?",
+    "imageUrl": "q6.png",
+    "options": {
+      "A": "P 和 R 較接近，因兩者的尾部外形相似\nP and R are closer because their tail outlines are similar",
+      "B": "P 和 Q 較接近，因兩項構造證據均相符\nP and Q are closer because two structural clues agree",
+      "C": "Q 和 R 較接近，因兩者的尾骨外形不同\nQ and R are closer because their tail shapes differ",
+      "D": "P 和 R 較接近，因兩者都有轉運管道 D\nP and R are closer because both have transport duct D"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 7,
+    "section": "A",
+    "category": "生物多樣性和進化/Biodiversity and Evolution",
+    "questionText": "第 5 至 7 題參考下圖。P、Q、R 是三種假想脊椎動物。圖 I 顯示 P 尾部的物質轉運實驗；圖 II 顯示三種動物的比較資料。示蹤物不會在測試期間被細胞攝取或分解。\n\n研究員提出兩個假說：甲認為 P、Q 的尾骨連接方式 A 在兩者分支前已出現；乙認為 A 在兩個分支各自出現。假設化石的支系位置可獨立確定，以下哪個新發現最能支持甲而非乙？\nDirections: Questions 5 to 7 refer to the figures below. P, Q and R are three hypothetical vertebrates. Figure I shows a transport experiment in the tail of P; Figure II compares the three animals. Neither tracer is taken up or broken down by cells during the test.\n\nTwo hypotheses are proposed: H1 states that connection A arose before P and Q diverged; H2 states that A arose independently in the two branches. Assuming fossil lineage positions can be established independently, which new discovery best supports H1 rather than H2?",
+    "imageUrl": "q7.png",
+    "options": {
+      "A": "在 P 分支的較近期化石找到 A\nA is found in a younger fossil on the P branch",
+      "B": "在 Q 分支的較近期化石找到 A\nA is found in a younger fossil on the Q branch",
+      "C": "在 P、Q 分支後的兩個支系找到 A\nA is found in both lineages after P and Q have diverged",
+      "D": "在 P、Q 分支前的祖先支系找到 A\nA is found on the ancestral lineage before divergence"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 8,
+    "section": "A",
+    "category": "生物多樣性和進化/Biodiversity and Evolution",
+    "questionText": "某海岸的藤壺在幼體時有兩種可遺傳的附著特徵。暴浪過後，留下的個體大多有較牢固的附著構造。但多年後，種群內這特徵的比例並未明顯增加。哪一項觀察最能補足對這結果的解釋？\nJuvenile barnacles on a shore have two heritable attachment traits. After storms, most remaining individuals have firmer attachment structures. Years later, the frequency of this trait has not increased appreciably. Which observation best completes the explanation?",
+    "imageUrl": "q8.png",
+    "options": {
+      "A": "留下的牢固附著個體在暴浪前已有較大附著力\nSurviving firmly attached individuals already had stronger attachment before storms",
+      "B": "暴浪期間牢固附著個體比其他個體較少被沖走\nFirmly attached individuals are washed away less often than others during storms",
+      "C": "留下的牢固附著個體產生的可繁殖後代較少\nThe firmly attached survivors produced fewer offspring that could later reproduce.",
+      "D": "牢固附著個體在暴浪後佔存活個體較大比例\nFirmly attached individuals form a larger fraction of survivors after storms"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 9,
+    "section": "A",
+    "category": "分子遺傳學/Molecular Genetics",
+    "questionText": "使用該限制酶完全切斷各 DNA 片段後，以下哪些推論是正確的？\n(1) P 與 Q 可產生相同的三個片段長度。\n(2) P 與 R 各產生一個長度為 $37$ bp 的片段。\n(3) P 與 S 產生相同的片段長度，卻未能證明兩者的鹼基序列相同。\nAfter complete cutting of each DNA fragment by the restriction enzyme, which deductions are correct?\n(1) P and Q can yield the same three fragment lengths.\n(2) P and R each yield a fragment $37$ bp long.\n(3) P and S yield the same fragment lengths, yet this does not establish identical base sequences.",
+    "imageUrl": "q9.png",
+    "options": {
+      "A": "只有 (1) 和 (3)\n(1) and (3) only",
+      "B": "只有 (2) 和 (3)\n(2) and (3) only",
+      "C": "只有 (1) 和 (2)\n(1) and (2) only",
+      "D": "(1)、(2) 和 (3)\n(1), (2) and (3)"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 10,
+    "section": "A",
+    "category": "分子遺傳學/Molecular Genetics",
+    "questionText": "某基因的這個位置在突變前指定半胱氨酸，突變後指定蘇氨酸。突變前轉錄所得的 mRNA 密碼子末端為 U，突變後模板末端為 T。以下哪一組模板片段變化符合資料？\nAt this position a gene specifies cysteine before a mutation and threonine afterwards. The original mRNA codon ends in U and the mutated template ends in T. Which change in the template fragment fits the information?",
+    "imageUrl": "q10.png",
+    "options": {
+      "A": "R 變為 P\nR to P",
+      "B": "R 變為 Q\nR to Q",
+      "C": "S 變為 P\nS to P",
+      "D": "P 變為 R\nP to R"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 11,
+    "section": "A",
+    "category": "細胞/Cells",
+    "questionText": "第 11 至 12 題參考下圖。一枚假想魚的胚胎在早期由有絲分裂增加細胞數，細胞數變化只由分裂引起。每一個時段內，每個在該時段開始時存在的細胞最多分裂一次；新形成的細胞在下一時段才可分裂。\n\n由 t0 至 t1，再由 t1 至 t2，在哪一個時段開始時已有的細胞中，進行分裂的比例較高？\nDirections: Questions 11 and 12 refer to the figure below. An early embryo of a hypothetical fish increases cell number by mitosis. Changes in cell number are caused by cell division. In each interval, a cell present at its start can divide at most once; newly formed cells cannot divide until the next interval.\n\nIn which interval, t0 to t1 or t1 to t2, is the fraction of cells present at its start that divide greater?",
+    "imageUrl": "q11.png",
+    "options": {
+      "A": "兩時段相同，因為細胞群的總體積不變\nThe two intervals are equal, because total cell volume stays constant",
+      "B": "t0 至 t1，因為 $3/9$ 小於 $5/14$\nt0 to t1, because $3/9$ is less than $5/14$",
+      "C": "t0 至 t1，因為 $6/9$ 大於 $9/14$\nt0 to t1, since $6/9$ exceeds $9/14$",
+      "D": "t1 至 t2，因為 $5/9$ 大於 $3/6$\nt1 to t2, because $5/9$ exceeds $3/6$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 12,
+    "section": "A",
+    "category": "生殖、生長和發育/Reproduction, Growth and Development",
+    "questionText": "第 11 至 12 題參考下圖。一枚假想魚的胚胎在早期由有絲分裂增加細胞數，細胞數變化只由分裂引起。每一個時段內，每個在該時段開始時存在的細胞最多分裂一次；新形成的細胞在下一時段才可分裂。\n\n胚胎在 t2 後的下一時段結束時須有至少 $20$ 個細胞才能進入下一發育階段。若下一時段總體積保持不變，且平均細胞體積須不少於 $0.040$ mm³，則 t2 時已有的細胞中，有多少個在下一時段分裂才能同時達到兩項條件？\nDirections: Questions 11 and 12 refer to the figure below. An early embryo of a hypothetical fish increases cell number by mitosis. Changes in cell number are caused by cell division. In each interval, a cell present at its start can divide at most once; newly formed cells cannot divide until the next interval.\n\nBy the end of the interval following t2 the embryo must have at least $20$ cells to enter the next developmental stage. If total volume remains constant during the next interval and mean cell volume must be at least $0.040$ mm³, how many cells present at t2 must divide in that interval to satisfy both conditions?",
+    "imageUrl": "q12.png",
+    "options": {
+      "A": "$4$ 或 $5$ 個\n$4$ or $5$ cells",
+      "B": "$6$ 或 $7$ 個\n$6$ or $7$ cells",
+      "C": "$8$ 或 $9$ 個\n$8$ or $9$ cells",
+      "D": "$10$ 或 $11$ 個\n$10$ or $11$ cells"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 13,
+    "section": "A",
+    "category": "植物/Plants",
+    "questionText": "以相同大小的外力測試葉柄，外力越易令葉柄彎曲，其抗彎能力越低。以下哪些推論是正確的？\n(1) P 比 Q 有較大的抗彎能力。\n(2) 結果支持細胞膨脹度有助葉柄抵抗彎曲。\n(3) Q 移去外力後的殘留彎曲量佔其受力時彎曲量的比例高於 P。\nPetioles are tested using equal forces. The more readily a petiole bends under the force, the lower its resistance to bending. Which deductions are correct?\n(1) P has greater resistance to bending than Q.\n(2) The results support a role of cell turgidity in resisting petiole bending.\n(3) Q retains a greater fraction of its deflection after unloading than P.",
+    "imageUrl": "q13.png",
+    "options": {
+      "A": "只有 (2) 和 (3)\n(2) and (3) only",
+      "B": "(1)、(2) 和 (3)\n(1), (2) and (3)",
+      "C": "只有 (1) 和 (3)\n(1) and (3) only",
+      "D": "只有 (1) 和 (2)\n(1) and (2) only"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 14,
+    "section": "A",
+    "category": "植物/Plants",
+    "questionText": "圖中 P 和 Q 為同一植物兩條枝條的新葉組。從兩組葉提取的葉綠素均含礦物質 X，X 為鎂或鈣。\n\n以下哪個組合正確指出 X 及含較多葉綠素總量的葉組？\nP and Q in the figure are groups of new leaves on two shoots of the same plant. Chlorophyll extracted from both groups contains mineral X, either magnesium or calcium.\n\nWhich combination correctly identifies X and the leaf group with the greater total amount of chlorophyll?",
+    "imageUrl": "q14.png",
+    "options": {
+      "A": "X：鎂；葉組：Q\nX: magnesium; leaf group: Q",
+      "B": "X：鈣；葉組：Q\nX: calcium; leaf group: Q",
+      "C": "X：鎂；葉組：P\nX: magnesium; leaf group: P",
+      "D": "X：鈣；葉組：P\nX: calcium; leaf group: P"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 15,
+    "section": "A",
+    "category": "植物/Plants",
+    "questionText": "研究員要從圖中選最少組別，分別探究開放導管內徑和壓力差對輸水速率的效應。每項比較須固定另一自變量及可通水的導管數目。應選以下哪組？\nA researcher must select the fewest groups to investigate separately the effects of patent vessel diameter and pressure difference on water flow rate. Each comparison must hold the other independent variable and the number of water-conducting vessels constant. Which groups should be selected?",
+    "imageUrl": "q15.png",
+    "options": {
+      "A": "P、R 和 S\nP, R and S",
+      "B": "P、Q 和 S\nP, Q and S",
+      "C": "Q、R 和 S\nQ, R and S",
+      "D": "P、Q 和 R\nP, Q and R"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 16,
+    "section": "A",
+    "category": "生殖、生長和發育/Reproduction, Growth and Development",
+    "questionText": "某假想兩棲動物把卵產在濕潤石縫。研究員將卵分為保留膠質外層及移除膠質外層兩組。經一段乾燥時期後，前者有較多胚胎繼續發育。研究員在乾燥時期開始及結束時取樣，分離胚胎細胞（不包括膠質及細胞外液），量度每個胚胎的細胞總鮮重、總乾重及指定可溶性物質的總量。以下為平均值，依次為鮮重 (mg)、乾重 (mg)、溶質量 (nmol)：\n開始時（兩組）：$1.20$、$0.30$、$36.0$\n結束時（保留膠質）：$1.03$、$0.22$、$31.4$\n結束時（移除膠質）：$0.79$、$0.28$、$22.0$\n以下哪項最符合兩組胚胎細胞的水分及上述溶質濃度的變化？\nA hypothetical amphibian lays eggs in damp crevices. Researchers divide the eggs into two groups, retaining the jelly coat in one group and removing it in the other. After a dry period, more embryos in the former group continue development. At the start and end of the dry period, researchers isolate embryonic cells from samples (excluding jelly and extracellular fluid) and measure total fresh mass, total dry mass and the total amount of specified soluble substances in the cells per embryo. The mean values are given in the order: fresh mass (mg), dry mass (mg), solute amount (nmol).\nStart (both groups): $1.20$, $0.30$, $36.0$\nEnd (jelly retained): $1.03$, $0.22$, $31.4$\nEnd (jelly removed): $0.79$, $0.28$, $22.0$\nWhich of the following best describes the changes in water and the concentration of these solutes in the embryonic cells of the two groups?",
+    "imageUrl": "q16.png",
+    "options": {
+      "A": "膠質減慢水分流失；有膠質組溶質濃度上升，無膠質組則下降\nJelly slows water loss; solute concentration rises with jelly and falls without jelly",
+      "B": "膠質減慢水分流失；有膠質組溶質濃度下降，無膠質組則上升\nJelly slows water loss; solute concentration falls with jelly and rises without jelly",
+      "C": "膠質減慢水分流失；兩組溶質濃度均下降，有膠質組降幅較小\nJelly slows water loss; solute concentration falls in both groups, less so with jelly",
+      "D": "膠質減慢水分流失；兩組溶質濃度均上升，有膠質組升幅較小\nJelly slows water loss; solute concentration rises in both groups, less so with jelly"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 17,
+    "section": "A",
+    "category": "植物/Plants",
+    "questionText": "第 17 至 19 題參考下圖。某苗圃以嫁接方式把枝條接到有根植株上，測試接合處的輸導功能（圖 I）。苗圃亦測試操作員辨認監測器燈號的能力（圖 II）。圖 II 的數值是同一操作員在相同適應狀態下得到的假想臨界光強度；達到或超過臨界值才有相應反應。\n\n根據圖 I，以下哪些推論是正確的？\n(1) P 的接合處已有木質部輸導功能的證據。\n(2) P 的根部水分供應能通過接合處，足以證明其韌皮部功能亦已恢復。\n(3) Q 的接合處已有韌皮部輸導功能的證據。\nDirections: Questions 17 to 19 refer to the figures below. A nursery grafts shoots onto rooted plants and tests transport across the junction (Figure I). It also tests an operator’s ability to recognise monitor lights (Figure II). Figure II gives hypothetical threshold light intensities for the same operator under the same adaptation state. A response occurs at or above its threshold.\n\nWith reference to Figure I, which deductions are correct?\n(1) There is evidence of xylem transport function across the junction in P.\n(2) Water transport across the junction from the roots of P sufficiently establishes recovery of phloem function.\n(3) There is evidence of phloem transport function across the junction in Q.",
+    "imageUrl": "q17.png",
+    "options": {
+      "A": "只有 (1) 和 (3)\n(1) and (3) only",
+      "B": "只有 (1)\n(1) only",
+      "C": "只有 (1) 和 (2)\n(1) and (2) only",
+      "D": "只有 (2) 和 (3)\n(2) and (3) only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 18,
+    "section": "A",
+    "category": "協調和反應/Coordination and Response",
+    "questionText": "第 17 至 19 題參考下圖。某苗圃以嫁接方式把枝條接到有根植株上，測試接合處的輸導功能（圖 I）。苗圃亦測試操作員辨認監測器燈號的能力（圖 II）。圖 II 的數值是同一操作員在相同適應狀態下得到的假想臨界光強度；達到或超過臨界值才有相應反應。\n\n操作員以相同但未記錄的光強度先後觀看紅燈和綠燈，兩個影像均落在同一視網膜位置。他能辨認紅色，並察覺綠燈，但不能辨認綠色。根據圖 II，以下哪項正確配對位置與辨認紅色所需的感光細胞？\nDirections: Questions 17 to 19 refer to the figures below. A nursery grafts shoots onto rooted plants and tests transport across the junction (Figure I). It also tests an operator’s ability to recognise monitor lights (Figure II). Figure II gives hypothetical threshold light intensities for the same operator under the same adaptation state. A response occurs at or above its threshold.\n\nThe operator views a red and a green light in succession at the same unrecorded intensity; both images fall on the same retinal location. He identifies red and detects the green light but cannot identify green. Which pairing correctly identifies the location and the photoreceptor type required to recognise red?",
+    "imageUrl": "q18.png",
+    "options": {
+      "A": "Y；視錐細胞\nY; cone cells",
+      "B": "X；視桿細胞\nX; rod cells",
+      "C": "Y；視桿細胞\nY; rod cells",
+      "D": "X；視錐細胞\nX; cone cells"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 19,
+    "section": "A",
+    "category": "協調和反應/Coordination and Response",
+    "questionText": "第 17 至 19 題參考下圖。某苗圃以嫁接方式把枝條接到有根植株上，測試接合處的輸導功能（圖 I）。苗圃亦測試操作員辨認監測器燈號的能力（圖 II）。圖 II 的數值是同一操作員在相同適應狀態下得到的假想臨界光強度；達到或超過臨界值才有相應反應。\n\n另一輪測試中，兩燈以相同光強度照射位置 Y，操作員能辨認綠色，能察覺但不能辨認紅色。保持適應狀態不變，把兩燈影像均移至 X；紅燈光強度變為原來的 $60\\%$，綠燈變為原來的 $65\\%$。以下哪項有關新測試及感光細胞的推論成立？\nDirections: Questions 17 to 19 refer to the figures below. A nursery grafts shoots onto rooted plants and tests transport across the junction (Figure I). It also tests an operator’s ability to recognise monitor lights (Figure II). Figure II gives hypothetical threshold light intensities for the same operator under the same adaptation state. A response occurs at or above its threshold.\n\nIn another trial, both lights illuminate Y at the same intensity. The operator recognises green and detects but cannot recognise red. With adaptation unchanged, both images move to X; red intensity becomes $60\\%$ and green intensity $65\\%$ of their original values. Which inference about the new trial and photoreceptors holds?",
+    "imageUrl": "q19.png",
+    "options": {
+      "A": "紅色能辨認；綠色能辨認，兩燈均需視錐細胞參與\nRed and green are recognised; both require cone cell activity",
+      "B": "紅色辨認未定；綠燈可察覺，單憑此不能確定視錐細胞參與\nRed recognition is uncertain; green detection alone cannot establish cone cell activity",
+      "C": "紅色必可辨認；綠燈可察覺，單憑此不能確定視錐細胞參與\nRed is certainly recognised; green detection alone does not establish cone cell activity",
+      "D": "紅色辨認未定；能察覺綠燈已足以證明視錐細胞參與\nRed recognition is uncertain; detecting green is sufficient evidence of cone cell activity"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 20,
+    "section": "A",
+    "category": "健康與疾病/Health and Diseases",
+    "questionText": "某傳染病可經直接接觸傳播。四名感染者在出現症狀前的一天已具傳染性，症狀出現當天及之後兩天仍具傳染性。四人症狀分別在星期二、三、五、六開始。若只能在相鄰兩天進行一次加強接觸防護措施，且每天每名具傳染性的人造成的接觸風險相同，哪兩天可涵蓋最多個具傳染性的「人日」（一人一天計一人日）？\nAn infectious disease spreads by direct contact. Each of four infected people is infectious on the day before symptoms begin and for the two days after onset, as well as the onset day. Symptoms start on Tuesday, Wednesday, Friday and Saturday respectively. Enhanced contact precautions can operate for just two consecutive days. Each infectious person contributes equal contact risk per day. Which pair covers the greatest number of infectious person-days?",
+    "imageUrl": "q20.png",
+    "options": {
+      "A": "星期六及星期日\nSaturday and Sunday",
+      "B": "星期二及星期三\nTuesday and Wednesday",
+      "C": "星期一及星期二\nMonday and Tuesday",
+      "D": "星期四及星期五\nThursday and Friday"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 21,
+    "section": "A",
+    "category": "健康與疾病/Health and Diseases",
+    "questionText": "圖中的試驗探究血清對兩種毒素的中和作用。各操作均不改變未被移走的血清成分。以下哪些有關抗體作用的推論是正確的？\n(1) 結果支持血清中有可分別中和 X 和 Y 的抗體成分。\n(2) 血清主要以與毒素種類無關的方式增強細胞抵抗力，足以解釋各組結果。\n(3) 能結合 X 的抗體成分也負責中和 Y，足以解釋兩毒素的結果。\nThe experiment investigates serum neutralisation of two toxins. Each procedure leaves the remaining serum components unchanged. Which deductions about antibody action are correct?\n(1) The results support the presence of antibody components in serum that neutralise X and Y separately.\n(2) A toxin-independent increase in cellular resistance sufficiently explains the results.\n(3) Antibody components that bind X also account for the neutralisation of Y.",
+    "imageUrl": "q21.png",
+    "options": {
+      "A": "只有 (2)\n(2) only",
+      "B": "只有 (3)\n(3) only",
+      "C": "只有 (2) 和 (3)\n(2) and (3) only",
+      "D": "只有 (1)\n(1) only"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 22,
+    "section": "A",
+    "category": "體內平衡/Homeostasis",
+    "questionText": "研究員把兩次測試 X 和 Y 的血液樣本分別供給配對的肝組織模型。每次測試內，肝組織及起始葡萄糖條件相同；兩次測試間肝組織的起始狀態可不同。操作 P 和 Q 各選擇性地移走胰島素或胰高血糖素其中一種，且不改變其他成分。兩種操作移走的是不同激素，每種操作在 X 和 Y 移走的激素相同。根據圖中結果，與 X 比較，Y 中兩種激素對肝組織淨葡萄糖釋出的作用有什麼變化？\nBlood samples from tests X and Y are supplied to matched liver-tissue models. Within each test, liver tissue and initial glucose conditions are the same; the starting tissue states may differ between tests. Procedures P and Q each selectively remove one of insulin and glucagon without changing other components. The two procedures remove different hormones, and each removes the same hormone in X and Y. According to the results shown, how do the effects of the two hormones on net glucose release by the liver tissue in Y differ from those in X?",
+    "imageUrl": "q22.png",
+    "options": {
+      "A": "胰島素作用增強；胰高血糖素作用增強\nInsulin effect increases; glucagon effect increases",
+      "B": "胰島素作用增強；胰高血糖素作用減弱\nInsulin effect increases; glucagon effect decreases",
+      "C": "胰島素作用減弱；胰高血糖素作用增強\nInsulin effect decreases; glucagon effect increases",
+      "D": "胰島素作用減弱；胰高血糖素作用減弱\nInsulin effect decreases; glucagon effect decreases"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 23,
+    "section": "A",
+    "category": "生態系/Ecosystems",
+    "questionText": "研究員想測試河床陶片表面粗糙度能否影響附著藻類的多度，但陶片也可能釋出可溶性物質。可製造粗糙或平滑、成分相同的陶片，並以不溶於水的同種薄膜封住陶片表面而保留原有粗糙程度。假設薄膜除阻隔可溶性物質外，不影響藻類附著或生長。各裝置水流、光強度及溫度相同。以下哪個設計最能分辨表面粗糙度與陶片可溶性物質的效應？\nResearchers wish to test whether the roughness of ceramic tiles on a stream bed affects the abundance of attached algae, but the tiles may also release soluble substances. Rough or smooth tiles of the same composition can be made. A thin insoluble coating of the same material can seal a tile while preserving its roughness. Assume the coating affects neither algal attachment nor growth except by blocking soluble substances. Water flow, light intensity and temperature are identical. Which design best separates the effects of roughness and soluble substances from the tiles?",
+    "imageUrl": "q23.png",
+    "options": {
+      "A": "粗糙陶片各設有薄膜及無薄膜兩組，不使用平滑陶片\nUse coated and uncoated groups of rough tiles, without using smooth tiles",
+      "B": "粗糙陶片用薄膜封住，平滑陶片不封，並作多次重複\nSeal rough tiles, leave smooth tiles unsealed and use many replicates",
+      "C": "粗糙及平滑陶片均不封，在不同時間分別放入水中\nLeave rough and smooth tiles unsealed, placing them in water at different times",
+      "D": "粗糙及平滑陶片各設封膜及不封膜組，並作多次重複\nUse rough and smooth tiles, each with and without the film, with repeats"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 24,
+    "section": "A",
+    "category": "基礎遺傳學/Basic Genetics",
+    "questionText": "第 24 至 25 題參考下圖。假想甲殼類的外殼條紋及觸角斑點各由一對體染色體上的等位基因控制，完全顯性，兩對基因獨立分配。圖中顯示兩個親代 P 和 Q 的基因型。所有基因型有相同存活機會。\n\n若 P 和 Q 的某隻後代有條紋、無斑，並經檢驗得知其細胞含一個 T 等位基因，以下哪個組合正確指出形成該後代的兩個親代配子的等位基因組合？\nDirections: Questions 24 to 25 refer to the figure below. Shell stripes and antenna spots in a hypothetical crustacean are each controlled by a pair of autosomal alleles with complete dominance, and the pairs assort independently. The genotypes of two parents P and Q are shown. All genotypes have equal survival chances.\n\nAn offspring of P and Q is striped and unspotted. Testing shows that its cells carry one copy of allele T. Which combination correctly identifies the allele combinations of the two parental gametes that formed this offspring?",
+    "imageUrl": "q24.png",
+    "options": {
+      "A": "P 的配子：Ts；Q 的配子：TS\nP gamete: Ts; Q gamete: TS",
+      "B": "P 的配子：ts；Q 的配子：TS\nP gamete: ts; Q gamete: TS",
+      "C": "P 的配子：ts；Q 的配子：Ts\nP gamete: ts; Q gamete: Ts",
+      "D": "P 的配子：Ts；Q 的配子：ts\nP gamete: Ts; Q gamete: ts"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 25,
+    "section": "A",
+    "category": "基礎遺傳學/Basic Genetics",
+    "questionText": "第 24 至 25 題參考下圖。假想甲殼類的外殼條紋及觸角斑點各由一對體染色體上的等位基因控制，完全顯性，兩對基因獨立分配。圖中顯示兩個親代 P 和 Q 的基因型。所有基因型有相同存活機會。\n\nP 和 Q 的後代中，以下哪些推論是正確的？\n(1) 在有斑後代中，純合有條紋個體與雜合有條紋個體的預期數目相等。\n(2) 從大量後代獨立隨機選取兩個個體（視為有放回抽樣），兩者均為 Tt 且恰有一個有斑的概率為 $1/8$。\n(3) 以 (2) 的抽樣方式選出的兩個個體，兩者基因型相同的概率高於兩者均有斑的概率。\nDirections: Questions 24 to 25 refer to the figure below. Shell stripes and antenna spots in a hypothetical crustacean are each controlled by a pair of autosomal alleles with complete dominance, and the pairs assort independently. The genotypes of two parents P and Q are shown. All genotypes have equal survival chances.\n\nWhich deductions about the offspring of P and Q are correct?\n(1) Among spotted offspring, homozygous striped and heterozygous striped individuals are expected in equal numbers.\n(2) If two offspring are selected independently at random (treated as sampling with replacement), the probability that both are Tt and exactly one is spotted is $1/8$.\n(3) Using the sampling method in (2), the probability of both individuals having the same genotype is greater than that of both being spotted.",
+    "imageUrl": "q25.png",
+    "options": {
+      "A": "(1)、(2) 和 (3)\n(1), (2) and (3)",
+      "B": "只有 (1) 和 (2)\n(1) and (2) only",
+      "C": "只有 (2) 和 (3)\n(2) and (3) only",
+      "D": "只有 (1) 和 (3)\n(1) and (3) only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 26,
+    "section": "A",
+    "category": "基礎遺傳學/Basic Genetics",
+    "questionText": "某假想昆蟲的觸鬚形狀由 D/d 控制，D 為顯性。圖中每袋後代來自一對親代。假設觀察的比例等於理論比例，且各基因型存活機會相同。哪一項可同時解釋 Z 袋的兩項結果？\nAntenna shape in a hypothetical insect is controlled by D/d, with D dominant. Each bag contains offspring from one pair of parents. Assume observed proportions equal theoretical proportions and genotypes have equal survival chances. Which can account for both findings in bag Z?",
+    "imageUrl": "q26.png",
+    "options": {
+      "A": "Dd 與 Dd 交配\nDd crossed with Dd",
+      "B": "DD 與 Dd 交配\nDD crossed with Dd",
+      "C": "DD 與 dd 交配\nDD crossed with dd",
+      "D": "DD 與 DD 交配\nDD crossed with DD"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 27,
+    "section": "A",
+    "category": "基礎遺傳學/Basic Genetics",
+    "questionText": "某假想動物的特徵由 A/a 控制，A 為完全顯性。兩群親代均為 Aa×Aa，但不同基因型的幼體存活率不同。甲群有 $72$ 隻顯性及 $18$ 隻隱性成獸；乙群有 $54$ 隻顯性及 $36$ 隻隱性成獸。從各群顯性成獸以相同概率選取個體與 aa 測交，每個親代貢獻相同數目的後代。測交的顯性後代理論比例：甲 $9/16$、乙 $2/3$。在原生境的繁殖期，每隻顯性成獸對配子庫的貢獻是每隻隱性成獸的兩倍；同一表現型內貢獻相同。比較成年個體顯性表現型比例及繁殖期配子庫內 A 的比例，哪項正確？\nA trait in a hypothetical animal is controlled by A/a, with complete dominance of A. Parents in both groups are Aa×Aa, but juvenile survival differs among genotypes. Group I has $72$ dominant and $18$ recessive adults; group II has $54$ dominant and $36$ recessive adults. Dominant adults from each group are sampled with equal probability and test-crossed with aa; each selected parent contributes the same number of offspring. The theoretical dominant offspring proportions in test-crosses are $9/16$ in I and $2/3$ in II. During breeding in the original habitat, each dominant adult contributes twice as many gametes as each recessive adult, with equal contributions within each phenotype. Which comparison of adult dominant phenotype proportions and A frequency in the breeding gamete pools is correct?",
+    "imageUrl": "q27.png",
+    "options": {
+      "A": "甲群顯性比例較高；兩群配子 A 比例相同\nI has more dominant phenotypes proportionally; both gamete A frequencies are equal",
+      "B": "甲群顯性比例較高；甲群配子 A 比例較高\nI has more dominant phenotypes proportionally; I also has a higher gamete A frequency",
+      "C": "乙群顯性比例較高；兩群配子 A 比例相同\nII has more dominant phenotypes proportionally; gamete A frequencies are equal",
+      "D": "甲群顯性比例較高；乙群配子 A 比例較高\nI has more dominant phenotypes proportionally; II has higher gamete A frequency"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 28,
+    "section": "A",
+    "category": "細胞/Cells",
+    "questionText": "某假想動物的體細胞有 $8$ 條染色體。四個培養皿各起初有 $4$ 個已完成 DNA 複製的二倍體前體細胞。每個前體恰好沿以下一條途徑分裂：完成有絲分裂；完成第一次減數細胞分裂後停止；或完成兩次減數細胞分裂。各皿保留每個前體的所有後代細胞，沒有細胞死亡、融合、額外 DNA 複製或額外分裂。圖中列出終點的細胞數及全部細胞的染色體總數。哪一皿的細胞必然來自三種途徑？\nA hypothetical animal has $8$ chromosomes in each somatic cell. Each of four dishes initially contains $4$ diploid precursor cells that have completed DNA replication. Each precursor follows exactly one route: completes mitosis; completes meiosis I and stops; or completes both meiotic divisions. Each dish retains all descendants of every precursor, with no cell death, fusion, further DNA replication or additional divisions. The figure gives final cell counts and total chromosome counts across all cells. Which dish must contain cells from all three routes?",
+    "imageUrl": "q28.png",
+    "options": {
+      "A": "P 培養皿\nDish P",
+      "B": "Q 培養皿\nDish Q",
+      "C": "R 培養皿\nDish R",
+      "D": "S 培養皿\nDish S"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 29,
+    "section": "A",
+    "category": "細胞/Cells",
+    "questionText": "外液 P 及 Q 分別含不同的標記溶質，其起始水勢相同。以下哪些推論是正確的？\n(1) 開始時兩組細胞均有水分淨流出。\n(2) 在 $6$ min 時，P 細胞內標記溶質的平均濃度比 Q 高。\n(3) Q 的標記溶質能進入細胞，這可能有助解釋後段體積回升。\nExternal solutions P and Q contain different labelled solutes but have the same initial water potential. Which deductions are correct?\n(1) Initially both groups show net water loss.\n(2) At $6$ min, mean labelled-solute concentration in P cells is higher than in Q cells.\n(3) Labelled solute in Q can enter cells, which may help explain the later volume recovery.",
+    "imageUrl": "q29.png",
+    "options": {
+      "A": "只有 (1) 和 (3)\n(1) and (3) only",
+      "B": "(1)、(2) 和 (3)\n(1), (2) and (3)",
+      "C": "只有 (1) 和 (2)\n(1) and (2) only",
+      "D": "只有 (2) 和 (3)\n(2) and (3) only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 30,
+    "section": "A",
+    "category": "細胞/Cells",
+    "questionText": "一種活細胞內的中性溶質 J 濃度高於外液，兩次等長的短時段測試開始時的濃度梯度相同。外液的 J 均帶標記，細胞起初的 J 均不帶標記。流出細胞的 J 被即時收集，不再進入細胞。正常 ATP 供應時，每細胞測試結束時留有 $12.4$ fmol 帶標記 J，收集到 $4.1$ fmol 帶標記 J 及 $8.1$ fmol 不帶標記 J。降低 ATP 供應後，相應數量為 $7.2$、$11.2$、$7.8$ fmol。測試期間 J 不被合成或分解。與正常 ATP 供應比較，降低 ATP 供應後 J 的運輸有什麼變化？\nA neutral solute J is more concentrated inside living cells than outside, with the same initial concentration gradient in two short tests of equal duration. External J is labelled; initial intracellular J is unlabelled. J leaving the cell is immediately collected and cannot re-enter. With normal ATP supply, each cell retains $12.4$ fmol labelled J at the end; $4.1$ fmol labelled and $8.1$ fmol unlabelled J are collected. With reduced ATP supply, the corresponding amounts are $7.2$, $11.2$ and $7.8$ fmol. J is neither synthesised nor broken down during the tests. Compared with normal ATP supply, how does transport of J change with reduced ATP supply?",
+    "imageUrl": "q30.png",
+    "options": {
+      "A": "總進入量增加；總流出量增加；淨流方向逆轉\nGross entry increases; gross exit increases; net direction reverses",
+      "B": "總進入量增加；總流出量減少；淨流方向不變\nGross entry increases; gross exit decreases; net direction persists",
+      "C": "總進入量減少；總流出量增加；淨流方向不變\nGross entry decreases; gross exit increases; net direction persists",
+      "D": "總進入量減少；總流出量減少；淨流方向逆轉\nGross entry decreases; gross exit decreases; net direction reverses"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 31,
+    "section": "A",
+    "category": "呼吸作用/Respiration",
+    "questionText": "第 31 至 33 題參考下圖。某假想真菌的活菌絲在低氧時仍可進行缺氧呼吸。研究員用五個熱量計探究菌絲的呼吸作用。除圖中因素外，各容器條件相同。沒有活菌絲的容器量度各氧水平下非生物背景熱量。各熱量計只能記錄實際熱量的一部分，圖中列出其校準回收比例。\n\n以下哪項比較及結果能在控制起始菌絲乾重的情況下，估算增加氧供應對每克菌絲在 $10$ min 內釋熱量的效應？\nDirections: Questions 31 to 33 refer to the figure below. Living hyphae of a hypothetical fungus can respire anaerobically under low oxygen. Five calorimeters are used to investigate respiration. Apart from the factors shown, vessel conditions are identical. Vessels without living hyphae measure non-biological background heat at each oxygen level. Each calorimeter records a fraction of the actual heat, given by its calibration recovery fraction.\n\nWhich comparison and result estimate the effect of increasing oxygen supply on heat released per gram of hyphae in $10$ min while controlling initial hyphal dry mass?",
+    "imageUrl": "q31.png",
+    "options": {
+      "A": "P 和 Q；增加 $16.0$ J/g\nP and Q; increase of $16.0$ J/g",
+      "B": "R 和 P；增加 $0.625$ J/g\nR and P; increase of $0.625$ J/g",
+      "C": "R 和 Q；增加 $17.4$ J/g\nR and Q; increase of $17.4$ J/g",
+      "D": "P 和 Q；增加 $18.0$ J/g\nP and Q; increase of $18.0$ J/g"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 32,
+    "section": "A",
+    "category": "呼吸作用/Respiration",
+    "questionText": "第 31 至 33 題參考下圖。某假想真菌的活菌絲在低氧時仍可進行缺氧呼吸。研究員用五個熱量計探究菌絲的呼吸作用。除圖中因素外，各容器條件相同。沒有活菌絲的容器量度各氧水平下非生物背景熱量。各熱量計只能記錄實際熱量的一部分，圖中列出其校準回收比例。\n\n研究員把 Q 組恢復至與 P 相同的氧供應，其他條件不變。以下哪些有關 ATP 及主動轉運的推論較合理？\n(1) P 比 Q 釋出較多熱量，因此可從釋熱量的比值求出兩組 ATP 產生速率的比值。\n(2) 若需氧呼吸增加，可提高可供主動轉運使用的 ATP。\n(3) 若 ATP 量回升，並不代表 Q 的細胞在低氧期完全停止了呼吸作用。\nDirections: Questions 31 to 33 refer to the figure below. Living hyphae of a hypothetical fungus can respire anaerobically under low oxygen. Five calorimeters are used to investigate respiration. Apart from the factors shown, vessel conditions are identical. Vessels without living hyphae measure non-biological background heat at each oxygen level. Each calorimeter records a fraction of the actual heat, given by its calibration recovery fraction.\n\nOxygen supply in Q is restored to the level in P with other conditions unchanged. Which deductions about ATP and active transport are reasonable?\n(1) P releases more heat than Q, so the ratio of heat release can be used to determine the ratio of ATP production rates.\n(2) Increased aerobic respiration can raise the ATP available for active transport.\n(3) Recovery of ATP content does not mean that respiration in Q stopped during the low-oxygen period.",
+    "imageUrl": "q32.png",
+    "options": {
+      "A": "只有 (2) 和 (3)\n(2) and (3) only",
+      "B": "只有 (1) 和 (2)\n(1) and (2) only",
+      "C": "(1)、(2) 和 (3)\n(1), (2) and (3)",
+      "D": "只有 (1) 和 (3)\n(1) and (3) only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 33,
+    "section": "A",
+    "category": "新陳代謝和酶/Metabolism and Enzymes",
+    "questionText": "第 31 至 33 題參考下圖。某假想真菌的活菌絲在低氧時仍可進行缺氧呼吸。研究員用五個熱量計探究菌絲的呼吸作用。除圖中因素外，各容器條件相同。沒有活菌絲的容器量度各氧水平下非生物背景熱量。各熱量計只能記錄實際熱量的一部分，圖中列出其校準回收比例。\n\n從圖中的真菌分離出一種酶。相同酶液分為 K、L、M、N 四份，各在不同溫度下進行首輪反應，受質過量。然後除去受質及產物而不損失酶，全部冷卻至同一溫度。第二輪測試時間相同，但各份的受質供應可限制產物量。若受質未耗盡，產物量反映剩餘催化能力；若受質耗盡，該量只代表能力下限。四份的首輪產物量、第二輪產物量、第二輪末受質是否耗盡依次為 K ($18.6$ mg, $12.3$ mg, 是)、L ($23.4$ mg, $5.1$ mg, 否)、M ($16.2$ mg, $14.2$ mg, 是)、N ($13.8$ mg, $17.1$ mg, 否)。新鮮酶液在相同第二輪時間及過量受質下產生 $17.1$ mg。若要求首輪至少 $15.0$ mg 且剩餘催化能力至少為新鮮酶液的 $80\\%$，哪項選擇由資料保證符合兩要求？\nDirections: Questions 31 to 33 refer to the figure below. Living hyphae of a hypothetical fungus can respire anaerobically under low oxygen. Five calorimeters are used to investigate respiration. Apart from the factors shown, vessel conditions are identical. Vessels without living hyphae measure non-biological background heat at each oxygen level. Each calorimeter records a fraction of the actual heat, given by its calibration recovery fraction.\n\nAn enzyme is isolated from the fungus shown. Equal enzyme samples K, L, M and N undergo first reactions at different temperatures with excess substrate. Substrate and product are then removed without losing enzyme, and all samples are cooled to the same temperature. Second tests have equal duration but available substrate can limit product. If substrate remains, product measures remaining catalytic capacity; if exhausted, product is only a lower bound. The first product, second product and whether substrate is exhausted at the end of the second test are K ($18.6$ mg, $12.3$ mg, yes), L ($23.4$ mg, $5.1$ mg, no), M ($16.2$ mg, $14.2$ mg, yes), N ($13.8$ mg, $17.1$ mg, no). Fresh enzyme with excess substrate produces $17.1$ mg in the same second-test duration. If the first yield must be at least $15.0$ mg and remaining capacity at least $80\\%$ of fresh enzyme, which choice is guaranteed by the evidence to meet both requirements?",
+    "imageUrl": "q33.png",
+    "options": {
+      "A": "K；首輪合格，剩餘能力下限亦合格\nK; its first yield and lower bound on remaining capacity both qualify",
+      "B": "M；首輪合格，剩餘能力下限亦合格\nM; its first yield and lower bound on remaining capacity both qualify",
+      "C": "L；首輪合格，剩餘能力可高於其實測值\nL; its first yield qualifies and remaining capacity may exceed its measured value",
+      "D": "N；剩餘能力合格，首輪產量亦合格\nN; its remaining capacity and first yield both meet the requirements"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 34,
+    "section": "A",
+    "category": "新陳代謝和酶/Metabolism and Enzymes",
+    "questionText": "圖示三種酶液 P、Q、R 在相同反應時間內的催化能力。U 將充足受質轉成中間物，V 將中間物轉成最終產物；兩步以相同質量單位記錄，沒有其他去路。混合後兩種酶的催化能力各自相加。在本模型中，V 可即時使用 U 產生的中間物；若中間物不足，V 的能力不會充分發揮。X、Y 各含兩種不同酶液，合共 $5.0$ mL。試驗 I 不加中間物；試驗 II 在開始時額外加入 $4.0$ mg 中間物，其他條件相同。以下哪個組合符合兩次試驗的資料？\nThe figure gives catalytic capacities of three enzyme solutions P, Q and R over the same reaction time. U converts ample substrate into intermediate; V converts intermediate into final product, measured in the same mass units, with no other fate. The capacities of each enzyme add upon mixing. In this model V can immediately use intermediate made by U; insufficient intermediate prevents full use of V capacity. X and Y each contain two different solutions totalling $5.0$ mL. Test I starts with no intermediate; test II adds $4.0$ mg intermediate at the start, with other conditions unchanged. Which combination fits the results of both tests?",
+    "imageUrl": "q34.png",
+    "options": {
+      "A": "X：P $3$ mL、Q $2$ mL；Y：P $2$ mL、R $3$ mL\nX: P $3$ mL, Q $2$ mL; Y: P $2$ mL, R $3$ mL",
+      "B": "X：P $2$ mL、Q $3$ mL；Y：P $2$ mL、R $3$ mL\nX: P $2$ mL, Q $3$ mL; Y: P $2$ mL, R $3$ mL",
+      "C": "X：P $3$ mL、Q $2$ mL；Y：P $3$ mL、R $2$ mL\nX: P $3$ mL, Q $2$ mL; Y: P $3$ mL, R $2$ mL",
+      "D": "X：P $2$ mL、Q $3$ mL；Y：P $3$ mL、R $2$ mL\nX: P $2$ mL, Q $3$ mL; Y: P $3$ mL, R $2$ mL"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 35,
+    "section": "A",
+    "category": "新陳代謝和酶/Metabolism and Enzymes",
+    "questionText": "以下哪些推論是正確的？\n(1) P 在後段的平均產物形成速率與新鮮酶液在 pH 8 的初期速率相同。\n(2) Q 改至 pH 6 後的平均速率較其首段高，但低於新鮮酶液在 pH 6 的初期速率。\n(3) Q 在後段的產物形成速率較 P 低，因 Q 在 8 min 時的產物總量較少。\nWhich deductions are correct?\n(1) The mean product formation rate of P in the second interval equals the initial rate of fresh enzyme at pH 8.\n(2) After switching to pH 6, Q has a higher mean rate than in its first interval but a lower rate than fresh enzyme initially at pH 6.\n(3) Q has a lower second-interval product formation rate than P because Q has less total product at 8 min.",
+    "imageUrl": "q35.png",
+    "options": {
+      "A": "(1)、(2) 和 (3)\n(1), (2) and (3)",
+      "B": "只有 (1) 和 (3)\n(1) and (3) only",
+      "C": "只有 (1) 和 (2)\n(1) and (2) only",
+      "D": "只有 (2) 和 (3)\n(2) and (3) only"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 36,
+    "section": "A",
+    "category": "細胞/Cells",
+    "questionText": "某組織含兩類起初各有一個細胞的細胞系 P、Q。兩系每個細胞每次有絲分裂產生兩個子細胞；P 每完成一次分裂需至少 $18$ h，Q 需至少 $26$ h，首輪計時從觀察開始時計算。沒有細胞死亡。觀察 $54$ h 後，以下哪項細胞數組合可出現？\nA tissue contains two cell lineages P and Q, each initially consisting of one cell. Each mitosis yields two daughter cells; P requires at least $18$ h per division and Q at least $26$ h, timed from the start of observation for the first division. No cells die. Which combination of cell counts can occur after $54$ h?",
+    "imageUrl": "q36.png",
+    "options": {
+      "A": "P：$7$ 個；Q：$3$ 個\nP: $7$ cells; Q: $3$ cells",
+      "B": "P：$9$ 個；Q：$5$ 個\nP: $9$ cells; Q: $5$ cells",
+      "C": "P：$7$ 個；Q：$5$ 個\nP: $7$ cells; Q: $5$ cells",
+      "D": "P：$9$ 個；Q：$3$ 個\nP: $9$ cells; Q: $3$ cells"
+    },
+    "correctAnswer": "A"
+  }
+]

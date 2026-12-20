@@ -1,0 +1,55 @@
+{
+  "paperTitleZh": "生物 全新模擬卷 — 卷二 乙部 應用生態學",
+  "paperTitle": "Biology Mock — Paper 2 Section B Applied Ecology",
+  "durationMinutes": 60,
+  "totalMarks": 20,
+  "questions": [
+    {
+      "questionNumber": 2,
+      "section": "B",
+      "categoryZh": "應用生態學",
+      "categoryEn": "Applied Ecology",
+      "difficultyGrade": "中難",
+      "figureSpecId": null,
+      "totalMarks": 20,
+      "parts": [
+        {
+          "label": "a(i)",
+          "questionTextZh": "(a)\n一場猛烈風暴令某林地不少樹木倒下。林地保留倒木，讓植被自然恢復。研究員估算風暴前（I）、風暴後不久（II）及兩年後（III）三個時刻，每公頃林地不同部分所儲存的碳量。假設 II 至 III 期間，其他碳庫的變化及林地與外界的有機物交換量均可忽略。\n\n| 時刻 | 活植物 (t C ha⁻¹) | 已死植物物質（含枯葉） (t C ha⁻¹) | 土壤（不含已另計的枯葉及枯木） (t C ha⁻¹) |\n| I | $83.2$ | $12.4$ | $98.6$ |\n| II | $61.5$ | $33.1$ | $98.5$ |\n| III | $69.8$ | $20.7$ | $100.2$ |\n\n(b)\n某自然護理區有三個面積相若的池塘。兩種本地兩棲動物 X 和 Y 在池中產卵；X 和 Y 的幼體由卵產下至能離水分別通常需至少 $45$ 天及 $75$ 天。池中一種外來魚會捕食兩種動物的幼體。下表為同一繁殖季的調查。卵數和離水幼體數均為在同一調查範圍內記錄的數目。\n\n| 池塘 | 產卵後保持有水（日） | 外來魚 | X 卵數 | Y 卵數 | X 離水幼體數 | Y 離水幼體數 |\n| P | $40$ | 無 | $110$ | $67$ | $4$ | $0$ |\n| Q | $85$ | 有 | $91$ | $79$ | $8$ | $5$ |\n| R | $92$ | 無 | $88$ | $68$ | $51$ | $39$ |\n\n管理員今年只可選用一項措施：延長 P 的積水期至約 $70$ 天，或移除 Q 的外來魚並維持現有積水期。\n描述三個碳庫由 I 至 II 及由 II 至 III 的變化。（3 分）",
+          "questionTextEn": "(a)\nA severe storm uproots many trees in a woodland. Fallen trees are left in place and vegetation is allowed to recover naturally. Researchers estimate carbon stored per hectare in different pools before the storm (I), shortly after it (II), and two years later (III). Assume that changes in other carbon pools and exchange of organic matter between the woodland and its surroundings during II to III are negligible.\n\n| Time | Living plants (t C ha⁻¹) | Dead plant matter including litter (t C ha⁻¹) | Soil excluding separately counted litter and dead wood (t C ha⁻¹) |\n| I | $83.2$ | $12.4$ | $98.6$ |\n| II | $61.5$ | $33.1$ | $98.5$ |\n| III | $69.8$ | $20.7$ | $100.2$ |\n\n(b)\nA nature reserve contains three ponds of similar area. Two native amphibians X and Y lay eggs in the ponds. Their young generally require at least $45$ and $75$ days respectively from egg laying to leaving the water. An introduced fish in the ponds preys on the young of both species. The table shows a survey during one breeding season. Eggs and young leaving the water were counted in the same survey areas.\n\n| Pond | Days with water after egg laying | Introduced fish | X eggs | Y eggs | X young leaving water | Y young leaving water |\n| P | $40$ | Absent | $110$ | $67$ | $4$ | $0$ |\n| Q | $85$ | Present | $91$ | $79$ | $8$ | $5$ |\n| R | $92$ | Absent | $88$ | $68$ | $51$ | $39$ |\n\nThe manager can undertake one measure this year: extend the water-retention period of P to about $70$ days, or remove introduced fish from Q while maintaining its existing water-retention period.\nDescribe the changes in the three carbon pools from I to II and from II to III. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(ii)",
+          "questionTextZh": "計算 II 至 III 期間每公頃林地的總碳儲量變化，並以每年平均的淨變化表示你的答案。（3 分）",
+          "questionTextEn": "Calculate the change in total carbon storage per hectare from II to III and express your answer also as the average annual net change. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "a(iii)",
+          "questionTextZh": "解釋為什麼 II 至 III 期間活植物的碳量增加，林地卻可能是大氣二氧化碳的淨來源。（4 分）",
+          "questionTextEn": "Explain why the woodland may be a net source of atmospheric carbon dioxide from II to III even though carbon in living plants increases. (4 marks)",
+          "totalMarks": 4
+        },
+        {
+          "label": "b(i)",
+          "questionTextZh": "解釋為什麼與 Q 比較，R 有較多兩種動物的幼體成功離水。（3 分）",
+          "questionTextEn": "Explain why more young of both species successfully leave the water at R than at Q. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(ii)",
+          "questionTextZh": "若管理員希望同時改善 X 和 Y 的繁殖成功率，推斷應選哪一項措施。解釋你的答案。（3 分）",
+          "questionTextEn": "If the manager aims to improve breeding success of both X and Y, deduce which measure should be chosen. Explain your answer. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "b(iii)",
+          "questionTextZh": "管理員擬在措施實施後以離水幼體的總數判斷保育是否成功。評價這個方法，並提出一項改善。（4 分）",
+          "questionTextEn": "After the measure is implemented, the manager proposes judging conservation success by the total number of young leaving the water. Evaluate this method and suggest one improvement. (4 marks)",
+          "totalMarks": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "questionNumber": 1,
+    "section": "D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "在一個人工耳的試驗中，兩個聲源依次運作，所量得的聲強級分別為 76 dB 及 82 dB，運作時間分別為 $9.0\\ \\text{min}$ 及 $3.0\\ \\text{min}$。兩聲源分別垂直照射同一接收面，且聲強均勻。\n(1) 第二段的入射聲能較第一段大。\n(2) 若接收面面積減半但聲強不變，所接收的總聲能減半。\n(3) 將兩段的聲強按時間加權平均，所得聲強相應的聲強級為 79 dB。\n哪些陳述正確？\nIn an artificial-ear test, two sound sources operate successively at measured levels of 76 dB and 82 dB for $9.0\\ \\text{min}$ and $3.0\\ \\text{min}$ respectively. Each is normally incident on the same receiving surface with uniform intensity.\n(1) The incident acoustic energy in the second interval is greater than in the first.\n(2) Halving the receiving area while keeping intensity unchanged halves the total received acoustic energy.\n(3) The time-weighted mean intensity corresponds to a sound intensity level of 79 dB.\nWhich statements are correct?",
+    "imageUrl": "q1.png",
+    "options": {
+      "A": "只有 (1) 及 (2)\n(1) and (2) only",
+      "B": "只有 (1)\n(1) only",
+      "C": "只有 (3)\n(3) only",
+      "D": "只有 (2) 及 (3)\n(2) and (3) only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 2,
+    "section": "D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "兩種用作超聲波試驗的物料 J、K 的聲阻抗分別為 $2.0Z$ 及 $8.0Z$。現將一層物料 L 置於兩者之間，以減低兩個界面的聲反射。超聲波垂直入射。只考慮每個界面本身的反射聲強佔射向該界面的聲強的比例，不考慮多重反射及吸收。若兩個界面的反射比例均不超過 0.14，L 的聲阻抗可為哪一數值？\nTwo ultrasound test materials J and K have acoustic impedances $2.0Z$ and $8.0Z$ respectively. A layer L is inserted between them to reduce reflection at both interfaces. Ultrasound is normally incident. Consider the reflected intensity fraction relative to the intensity incident on each interface itself, ignoring multiple reflections and absorption. If each interface must have a reflected fraction no greater than 0.14, which impedance could L have?",
+    "imageUrl": "q2.png",
+    "options": {
+      "A": "$2.8Z$",
+      "B": "$4.0Z$",
+      "C": "$5.0Z$",
+      "D": "$6.0Z$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 3,
+    "section": "D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "一個超聲波探頭須在均勻模擬組織內分辨沿聲束方向相距 $0.42\\ \\text{mm}$ 的兩個反射面。聲速為 $1560\\ \\text{m s}^{-1}$。每個脈衝含有三個完整週期；兩個回波要在時間上不重疊。組織對聲強的衰減遵從 $I/I_0=2^{-fx/k}$，其中 $f$ 以 MHz、單程距離 $x$ 以 cm 表示，$k=24\\ \\text{MHz cm}$。反射面深度為 $5.5\\ \\text{cm}$，往返衰減後的聲強至少須為無衰減時的 12%。可選頻率為 4、6、8、10 MHz，哪個符合兩個要求？\nAn ultrasound probe must distinguish two reflecting planes separated by $0.42\\ \\text{mm}$ along the beam in a uniform tissue phantom. Sound speed is $1560\\ \\text{m s}^{-1}$. Each pulse contains three complete cycles, and the two echoes must not overlap in time. Intensity attenuation obeys $I/I_0=2^{-fx/k}$, with $f$ in MHz, one-way distance $x$ in cm, and $k=24\\ \\text{MHz cm}$. At a reflector depth of $5.5\\ \\text{cm}$, round-trip intensity after attenuation must be at least 12% of its unattenuated value. Which of the available frequencies 4, 6, 8 and 10 MHz meets both requirements?",
+    "imageUrl": "q3.png",
+    "options": {
+      "A": "$4\\ \\text{MHz}$",
+      "B": "$6\\ \\text{MHz}$",
+      "C": "$8\\ \\text{MHz}$",
+      "D": "$10\\ \\text{MHz}$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 4,
+    "section": "D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "兩個 X 射線探測器 J 和 K 前各有同一種均勻物料，厚度相差 $3.6\\ \\text{cm}$，但不知道哪一個較厚。J 的入射強度為 K 的 2.4 倍。某能量的 X 射線穿過兩片物料後，在兩探測器的透射強度恰好相等。若另一能量的 X 射線在該物料中的線衰減係數為原來的一半，且入射強度比不變，新的透射強度比 $I_J/I_K$ 為何？\nTwo X-ray detectors J and K have slabs of the same homogeneous material in front of them, differing in thickness by $3.6\\ \\text{cm}$, with the thicker one initially unidentified. The incident intensity at J is 2.4 times that at K. For one X-ray energy the transmitted intensities at both detectors are equal. At another energy the material’s linear attenuation coefficient is half the original value, and the incident intensity ratio is unchanged. What is the new transmitted intensity ratio $I_J/I_K$?",
+    "imageUrl": "q4.png",
+    "options": {
+      "A": "0.65",
+      "B": "1.00",
+      "C": "1.55",
+      "D": "2.40"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 5,
+    "section": "D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "一個醫學成像中心用三種假想的掃描程序 J、K、L 觀察一個靜止的模擬器官。每種程序的總時間包括準備、掃描及影像處理；若重複同一程序，準備工作只進行一次，但每次均須掃描及處理。圖中列出各程序所需時間。某項試驗須取得兩幅獨立的影像，並能區分兩個沿深度方向重疊的結構。影像不須顯示器官的功能。哪種安排所需時間最短並符合要求？\nA medical imaging centre uses three hypothetical protocols J, K and L to examine a stationary organ phantom. Total time includes preparation, acquisition and image processing. For repeated use of one protocol, preparation is done once but acquisition and processing are required for each image. The figure lists their times. An experiment requires two independent images capable of distinguishing two structures that overlap along the depth direction. Functional information is not required. Which arrangement meets the requirement in the shortest time?",
+    "imageUrl": "q5.png",
+    "options": {
+      "A": "J 兩次\nJ twice",
+      "B": "K 兩次\nK twice",
+      "C": "L 兩次\nL twice",
+      "D": "K、L 各一次\nK and L once each"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 6,
+    "section": "D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "一個眼睛模型的無調節遠點距離為 $0.80\\ \\text{m}$。兩塊薄透鏡 J 及 K 緊貼眼睛及彼此放置時，無調節遠點距離增至 $4.0\\ \\text{m}$。J 的焦強為 $-0.50\\ \\text{D}$，K 的焦強未知。假設眼睛的調節範圍足以看清所述近物。\n(1) K 的焦強為 $-0.50\\ \\text{D}$。\n(2) 若移去 K，戴着 J 的遠點距離約為 $1.33\\ \\text{m}$。\n(3) 看清距眼 $0.40\\ \\text{m}$ 的物件時，移去 K 會使眼睛所需的調節量（相對於無調節焦強的增幅）增大。\n哪些陳述正確？\nAn eye model has an unaided far point of $0.80\\ \\text{m}$ with accommodation relaxed. When two thin lenses J and K are placed in contact with each other and the eye, the relaxed far point increases to $4.0\\ \\text{m}$. J has power $-0.50\\ \\text{D}$; K has unknown power. Assume sufficient accommodation to focus on the stated near object.\n(1) The power of K is $-0.50\\ \\text{D}$.\n(2) Removing K leaves a far point of about $1.33\\ \\text{m}$ with J in place.\n(3) To focus on an object $0.40\\ \\text{m}$ away, removing K increases the accommodation required (the increase in eye power above its relaxed value).\nWhich statements are correct?",
+    "imageUrl": "q6.png",
+    "options": {
+      "A": "只有 (1)\n(1) only",
+      "B": "只有 (2) 及 (3)\n(2) and (3) only",
+      "C": "只有 (3)\n(3) only",
+      "D": "只有 (1) 及 (2)\n(1) and (2) only"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 7,
+    "section": "D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "一條用於內窺鏡的光導纖維束由九條纖維組成。圖中 (a)、(b) 分別顯示兩端的纖維編號。一端的影像由三個發光點組成，位於該端的纖維 2、4、9。兩端的陣列均由相同間距的正方形網格構成。輸入和輸出影像各自有三對發光點；比較三個點對間距的平方（以網格間距平方為單位）。哪一項給出輸出影像的三個數值？假設各纖維只把光傳至同編號的另一端。\nA fibre bundle intended for an endoscope consists of nine optical fibres. Figures (a) and (b) show the fibre numbers at its ends. An input image has three luminous points at fibres 2, 4 and 9 of the first end. Both arrays form square grids with equal spacing. Each image has three pairs of luminous points. Compare the squared pair distances, in units of the grid spacing squared. Which gives the three values for the output image? Assume each fibre transmits light only to its corresponding number at the other end.",
+    "imageUrl": "q7.png",
+    "options": {
+      "A": "1，2，4\n1, 2, 4",
+      "B": "2，5，5\n2, 5, 5",
+      "C": "1，4，5\n1, 4, 5",
+      "D": "1，2，5\n1, 2, 5"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 8,
+    "section": "D",
+    "category": "醫學物理學/Medical Physics",
+    "questionText": "在聽覺試驗中，某人的三個頻率的聽覺閾聲強級為下表所示：\n頻率（Hz）：400，1600，6400\n聽覺閾聲強級（dB）：28，12，24\n一部測試裝置在這三個頻率依次發出聲強級為 30 dB、16 dB 及 33 dB 的純音。\n(1) 若裝置將每個純音的聲強減半，三個純音仍高於相應聽覺閾。\n(2) 在減半聲強前，400 Hz 的純音低於相應的聽覺閾聲強。\n(3) 此人在 1600 Hz 的聽覺靈敏度最高（只比較這三個頻率）。\n哪些陳述正確？\nIn a hearing test a person has the following sound intensity levels at the threshold of hearing:\nFrequency (Hz): 400, 1600, 6400\nThreshold level (dB): 28, 12, 24\nA device emits successive pure tones at these frequencies with intensity levels of 30 dB, 16 dB and 33 dB.\n(1) If the device halves the intensity of each tone, the three tones remain above their respective thresholds.\n(2) Before halving the intensities, the 400 Hz tone is below its hearing threshold.\n(3) The person is most sensitive at 1600 Hz among the three frequencies.\nWhich statements are correct?",
+    "imageUrl": "q8.png",
+    "options": {
+      "A": "只有 (3)\n(3) only",
+      "B": "只有 (1)\n(1) only",
+      "C": "只有 (1) 及 (3)\n(1) and (3) only",
+      "D": "只有 (2) 及 (3)\n(2) and (3) only"
+    },
+    "correctAnswer": "A"
+  }
+]

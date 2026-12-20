@@ -1,0 +1,632 @@
+[
+  {
+    "questionNumber": 1,
+    "section": "sectionA",
+    "category": "變換主項/Algebra",
+    "questionText": "設 $a$ 為實常數。公式 $(2a-7)u=a-2$ 中，$u$ 有唯一值且 $0\\lt u<2$。下列何者為 $a$ 的所有可能值？\nLet $a$ be a real constant. In the formula $(2a-7)u=a-2$, there is a unique value of $u$ and $0\\lt u<2$. Which gives all possible values of $a$?",
+    "imageUrl": "q1.png",
+    "options": {
+      "A": "$a<2$ 或 $a>4$\n$a<2$ or $a>4$",
+      "B": "$a<3$ 或 $a>5$\n$a<3$ or $a>5$",
+      "C": "$a<2$ 或 $a>5$\n$a<2$ or $a>5$",
+      "D": "$a<3$ 或 $a>4$\n$a<3$ or $a>4$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 2,
+    "section": "sectionA",
+    "category": "代數分式/Algebra",
+    "questionText": "設 $h$ 為不小於 $25$ 的整數。若存在正整數 $p$ 及 $q$，其中 $q\\le43$，使得對所有 $x\\ne4,-7$，均有 $\\frac{hx+17}{(x-4)(x+7)}=\\frac{p}{x-4}+\\frac{q}{x+7}$，則 $h$ 有多少個可能值？\nLet $h$ be an integer not less than $25$. If there exist positive integers $p$ and $q$, with $q\\le43$, such that $\\frac{hx+17}{(x-4)(x+7)}=\\frac{p}{x-4}+\\frac{q}{x+7}$ for all $x\\ne4,-7$, how many possible values of $h$ are there?",
+    "imageUrl": "q2.png",
+    "options": {
+      "A": "$4$",
+      "B": "$5$",
+      "C": "$6$",
+      "D": "$7$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 3,
+    "section": "sectionA",
+    "category": "指數定律/Laws of indices",
+    "questionText": "設 $k$ 為整數。對於每個滿足 $6\\le n\\le11$ 的整數 $n$，$\\frac{12^{n+1}18^k}{8^k6^{n-1}3^{n-6}}$ 均為整數。下列何者為 $k$ 的所有可能值？\nLet $k$ be an integer. For every integer $n$ satisfying $6\\le n\\le11$, $\\frac{12^{n+1}18^k}{8^k6^{n-1}3^{n-6}}$ is an integer. Which gives all possible values of $k$?",
+    "imageUrl": "q3.png",
+    "options": {
+      "A": "$1\\le k\\le4$",
+      "B": "$2\\le k\\le4$",
+      "C": "$2\\le k\\le5$",
+      "D": "$1\\le k\\le5$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 4,
+    "section": "sectionA",
+    "category": "因式分解/Algebra",
+    "questionText": "設 $r$ 為實數。多項式 $8x^2+(2r+2)x-3r^2+24r-45$ 可因式分解為兩個一次多項式的積，而每個因式的 $x$ 項係數均為正數，其常數項亦大於 $0$ 且小於其 $x$ 項係數的四分之三。下列何者為 $r$ 的所有可能值？\nLet $r$ be real. The polynomial $8x^2+(2r+2)x-3r^2+24r-45$ can be factorised into two linear polynomials, each with a positive coefficient of $x$ and a constant term greater than $0$ but less than three quarters of its coefficient of $x$. Which gives all possible values of $r$?",
+    "imageUrl": "q4.png",
+    "options": {
+      "A": "$\\frac72\\lt r<5$",
+      "B": "$3\\lt r<5$",
+      "C": "$\\frac72\\lt r<4$",
+      "D": "$3\\lt r<4$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 5,
+    "section": "sectionA",
+    "category": "多項式恆等式/Polynomials",
+    "questionText": "設 $a,b,c$ 為常數，且 $a\ne0$。若 $a(x-2)^2+b(x+3)\\equiv c(x^2+x+19)$，則 $b:c=$\nLet $a,b,c$ be constants with $a\ne0$. If $a(x-2)^2+b(x+3)\\equiv c(x^2+x+19)$, then $b:c=$",
+    "imageUrl": "q5.png",
+    "options": {
+      "A": "$-5:1$",
+      "B": "$1:5$",
+      "C": "$5:1$",
+      "D": "$-1:5$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 6,
+    "section": "sectionA",
+    "category": "複合不等式/Inequalities",
+    "questionText": "下列何者為不等式 $\\frac{5-2x}{3}\\le\\frac{x+1}{2}$ 與下列條件的共同解：$x+4\\le1$ 或 $\\frac{7-x}{2}>1$？\nWhich of the following is the solution of $\\frac{5-2x}{3}\\le\\frac{x+1}{2}$ and either $x+4\\le1$ or $\\frac{7-x}{2}>1$?",
+    "imageUrl": "q6.png",
+    "options": {
+      "A": "$1\\le x<5$",
+      "B": "$x\\le-3$ 或 $x\\ge1$\n$x\\le-3$ or $x\\ge1$",
+      "C": "$1\\lt x\\le5$",
+      "D": "$x\\ge1$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 7,
+    "section": "sectionA",
+    "category": "近似值範圍/Approximation",
+    "questionText": "某正數 $w$ 準確至最接近的 $0.2$ 為 $6.4$。設 $z=12.8-w$。下列何者為 $z$ 的取值範圍？\nA positive number $w$, correct to the nearest $0.2$, is $6.4$. Let $z=12.8-w$. Which is the range of values of $z$?",
+    "imageUrl": "q7.png",
+    "options": {
+      "A": "$6.3\\le z<6.5$",
+      "B": "$6.3\\lt z\\le6.5$",
+      "C": "$6.2\\lt z\\le6.6$",
+      "D": "$6.2\\le z<6.6$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 8,
+    "section": "sectionA",
+    "category": "函數值/Functions and graphs",
+    "questionText": "設 $f(x)=x^2-5x+7$。若 $f(h+1)>f(h-2)$ 及 $f(2h-5)\\lt f(2h-9)$，下列何者為 $h$ 的所有可能值？\nLet $f(x)=x^2-5x+7$. If $f(h+1)>f(h-2)$ and $f(2h-5)\\lt f(2h-9)$, which gives all possible values of $h$?",
+    "imageUrl": "q8.png",
+    "options": {
+      "A": "$\\frac52\\lt h<\\frac{19}{4}$",
+      "B": "$\\frac52\\lt h<\\frac92$",
+      "C": "$3\\lt h<\\frac92$",
+      "D": "$3\\lt h<\\frac{19}{4}$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 9,
+    "section": "sectionA",
+    "category": "餘式定理/Polynomials",
+    "questionText": "設 $P(x)$ 為多項式。當 $P(x)$ 分別除以 $x-4$ 及 $x+2$ 時，餘數為 $7$ 及 $-5$。若 $P(x)$ 除以 $(x-4)(x+2)$ 所得的餘式為 $R(x)$，則 $R(R(x))=$\nLet $P(x)$ be a polynomial. The remainders when $P(x)$ is divided by $x-4$ and $x+2$ are $7$ and $-5$ respectively. Let $R(x)$ be the remainder when $P(x)$ is divided by $(x-4)(x+2)$. Then $R(R(x))=$",
+    "imageUrl": "q9.png",
+    "options": {
+      "A": "$2x-2$",
+      "B": "$4x-1$",
+      "C": "$4x-3$",
+      "D": "$4x+3$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 10,
+    "section": "sectionA",
+    "category": "二次圖像/Functions and graphs",
+    "questionText": "設 $a>0$。二次函數 $y=a(x-2)^2+b$ 的圖像通過 $(0,3)$ 及 $(3,-3)$。其對稱軸與圖像的交點為\nLet $a>0$. The graph of $y=a(x-2)^2+b$ passes through $(0,3)$ and $(3,-3)$. The point of intersection of its axis of symmetry and the graph is",
+    "imageUrl": "q10.png",
+    "options": {
+      "A": "$(2,-5)$",
+      "B": "$(2,-3)$",
+      "C": "$(2,5)$",
+      "D": "$(-2,-5)$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 11,
+    "section": "sectionA",
+    "category": "百分率/Percentages",
+    "questionText": "某展覽首日的訪客中，$60\\%$ 為本地訪客，其餘為外地訪客。第二日外地訪客人數較首日增加 $25\\%$，而訪客總人數較首日增加 $5\\%$。第三日本地訪客人數較第二日增加 $p\\%$，外地訪客人數則較第二日減少 $p\\%$。第三日本地訪客佔總人數的 $60\\%$。求 $p$。\nOn the first day of an exhibition, $60\\%$ of the visitors are local and the rest are overseas visitors. On the second day the number of overseas visitors increases by $25\\%$ and the total increases by $5\\%$, both relative to the first day. On the third day local visitors increase by $p\\%$ and overseas visitors decrease by $p\\%$, both relative to the second day. Local visitors then account for $60\\%$ of the total. Find $p$.",
+    "imageUrl": "q11.png",
+    "options": {
+      "A": "$\\frac{160}{13}$",
+      "B": "$\\frac{200}{13}$",
+      "C": "$\\frac{240}{13}$",
+      "D": "$\\frac{280}{13}$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 12,
+    "section": "sectionA",
+    "category": "地圖比例面積/Ratio and scale",
+    "questionText": "一幅比例為 $1:n$ 的地圖上，某濕地的面積為 $A\\ \\mathrm{cm}^2$。將地圖複印，所有長度縮短 $25\\%$。在複印本上，該濕地的面積為 $B\\ \\mathrm{cm}^2$。以 $n$ 及 $B$ 表示該濕地的實際面積（以 $\\mathrm{m}^2$ 為單位）。\nOn a map of scale $1:n$, a wetland has area $A\\ \\mathrm{cm}^2$. The map is photocopied with every length reduced by $25\\%$. On the copy, the wetland has area $B\\ \\mathrm{cm}^2$. Express its actual area in $\\mathrm{m}^2$ in terms of $n$ and $B$.",
+    "imageUrl": "q12.png",
+    "options": {
+      "A": "$\\frac{3Bn^2}{40000}$",
+      "B": "$\\frac{Bn^2}{7500}$",
+      "C": "$\\frac{16Bn^2}{90000}$",
+      "D": "$\\frac{9Bn^2}{160000}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 13,
+    "section": "sectionA",
+    "category": "變分/Variation",
+    "questionText": "正數 $z$ 隨 $x$ 的平方正變且隨 $y$ 反變。當 $x$ 由 $u$ 變為 $u+v$ 時，$z$ 保持不變，而 $y$ 變為原來的 $k$ 倍，其中 $u,v>0$。則 $\\frac vu=$\nA positive number $z$ varies directly as the square of $x$ and inversely as $y$. When $x$ changes from $u$ to $u+v$, $z$ is unchanged and $y$ becomes $k$ times its original value, where $u,v>0$. Then $\\frac vu=$",
+    "imageUrl": "q13.png",
+    "options": {
+      "A": "$k-1$",
+      "B": "$\\sqrt{k-1}$",
+      "C": "$1-\\frac1{\\sqrt k}$",
+      "D": "$\\sqrt k-1$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 14,
+    "section": "sectionA",
+    "category": "遞推數列/Sequences",
+    "questionText": "某數列的首項為正數 $a$，第二項為正數 $b$。每個奇數序號的項（首項除外）等於其前兩項之和，而每個偶數序號的項（第二項除外）等於其前兩項之差（較後的一項減較前的一項）。若第四項及第七項分別為 $11$ 及 $41$，求第二項。\nThe first two terms of a sequence are positive numbers $a$ and $b$. Every odd-numbered term except the first is the sum of the preceding two terms; every even-numbered term except the second is their difference (later minus earlier). The fourth and seventh terms are $11$ and $41$ respectively. Find the second term.",
+    "imageUrl": "q14.png",
+    "options": {
+      "A": "$3$",
+      "B": "$4$",
+      "C": "$5$",
+      "D": "$8$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 15,
+    "section": "sectionA",
+    "category": "度量等體積/Mensuration",
+    "questionText": "兩個實心直立圓錐體 $U$ 及 $V$ 的體積相同。$U$ 的底半徑為 $r$，斜高為 $5r$；$V$ 的底半徑為 $2r$。求 $V$ 與 $U$ 的曲面面積之比。\nTwo solid right circular cones $U$ and $V$ have equal volumes. The base radius and slant height of $U$ are $r$ and $5r$ respectively; the base radius of $V$ is $2r$. Find the ratio of the curved surface area of $V$ to that of $U$.",
+    "imageUrl": "q15.png",
+    "options": {
+      "A": "$\\sqrt{22}:5$",
+      "B": "$\\sqrt{19}:5$",
+      "C": "$\\sqrt{70}:10$",
+      "D": "$\\sqrt{70}:5$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 16,
+    "section": "sectionA",
+    "category": "圓陰影面積/Circle geometry",
+    "questionText": "圖中兩扇形 $OKL$ 及 $OMN$ 有共同圓心 $O$，$M$、$N$ 分別在 $OK$、$OL$ 上。$OM=ON=r$，$OK=OL=3r$。陰影部分為大扇形內而小扇形外的部分。若陰影部分的周界等於小扇形所在圓的圓周，求陰影部分的面積。\nIn the figure, sectors $OKL$ and $OMN$ have a common centre $O$, with $M,N$ on $OK,OL$ respectively. $OM=ON=r$ and $OK=OL=3r$. The shaded region lies inside the larger sector and outside the smaller sector. If its perimeter equals the circumference of the circle containing the smaller sector, find its area.",
+    "imageUrl": "q16.png",
+    "options": {
+      "A": "$(2\\pi-4)r^2$",
+      "B": "$(\\pi-2)r^2$",
+      "C": "$(3\\pi-4)r^2$",
+      "D": "$(2\\pi-2)r^2$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 17,
+    "section": "sectionA",
+    "category": "平行四邊形面積/Plane geometry",
+    "questionText": "圖中 $KLMN$ 為一平行四邊形。$X$ 及 $Y$ 分別在 $KL$ 及 $MN$ 上，使得 $KX:XL=2:3$ 及 $MY:YN=1:4$。$KM$ 與 $XY$ 相交於 $T$。若 $\\triangle KXT$ 的面積比 $\\triangle MYT$ 的面積大 $d$，求平行四邊形內而梯形 $KXMY$ 外的部分的總面積。\nIn the figure, $KLMN$ is a parallelogram. Points $X,Y$ lie on $KL,MN$ respectively, with $KX:XL=2:3$ and $MY:YN=1:4$. $KM$ and $XY$ intersect at $T$. If the area of $\\triangle KXT$ exceeds that of $\\triangle MYT$ by $d$, find the total area inside the parallelogram but outside trapezium $KXMY$.",
+    "imageUrl": "q17.png",
+    "options": {
+      "A": "$3d$",
+      "B": "$5d$",
+      "C": "$6d$",
+      "D": "$7d$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 18,
+    "section": "sectionA",
+    "category": "角度陳述/Plane geometry",
+    "questionText": "圖中，$KT$ 及 $LT$ 分別平分 $\\angle LKM$ 及 $\\angle KLM$，並在 $\\triangle KLM$ 內相交於 $T$。設 $\\alpha=\\angle TKL$、$\\beta=\\angle KLT$、$\\gamma=\\angle KML$ 及 $\\delta=\\angle KTL$。已知 $\\alpha=2\\beta$ 及 $\\delta<4\\alpha$。下列何者必為正確？\nⅠ. $\\gamma>48^\\circ$。\nⅡ. $\\gamma<\\frac{900}{11}^\\circ$。\nⅢ. $\\beta>19^\\circ$。\nIn the figure, $KT$ and $LT$ bisect $\\angle LKM$ and $\\angle KLM$ respectively and meet at $T$ inside $\\triangle KLM$. Let $\\alpha=\\angle TKL$, $\\beta=\\angle KLT$, $\\gamma=\\angle KML$ and $\\delta=\\angle KTL$. Given that $\\alpha=2\\beta$ and $\\delta<4\\alpha$, which of the following must be true?\nⅠ. $\\gamma>48^\\circ$.\nⅡ. $\\gamma<\\frac{900}{11}^\\circ$.\nⅢ. $\\beta>19^\\circ$.",
+    "imageUrl": "q18.png",
+    "options": {
+      "A": "只有 Ⅱ\nⅡ only",
+      "B": "只有 Ⅰ 及 Ⅱ\nⅠ and Ⅱ only",
+      "C": "只有 Ⅰ\nⅠ only",
+      "D": "只有 Ⅱ 及 Ⅲ\nⅡ and Ⅲ only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 19,
+    "section": "sectionA",
+    "category": "菱形陳述/Plane geometry",
+    "questionText": "菱形 $KLMN$ 的邊長為 $s$，且 $KM>2LN$。下列何者必為正確？\nⅠ. $KM>3LN$。\nⅡ. 該菱形的面積小於 $\\frac45s^2$。\nⅢ. $KM-LN>\\frac{2s}{\\sqrt5}$。\nRhombus $KLMN$ has side length $s$ and $KM>2LN$. Which of the following must be true?\nⅠ. $KM>3LN$.\nⅡ. The area of the rhombus is less than $\\frac45s^2$.\nⅢ. $KM-LN>\\frac{2s}{\\sqrt5}$.",
+    "imageUrl": "q19.png",
+    "options": {
+      "A": "只有 Ⅰ\nⅠ only",
+      "B": "只有 Ⅰ 及 Ⅲ\nⅠ and Ⅲ only",
+      "C": "只有 Ⅱ\nⅡ only",
+      "D": "只有 Ⅱ 及 Ⅲ\nⅡ and Ⅲ only"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 20,
+    "section": "sectionA",
+    "category": "正多邊形/Plane geometry",
+    "questionText": "圖中正六邊形 $KLMNOP$ 及正十邊形 $KLQRSTUVWZ$ 位於共同邊 $KL$ 的兩側（各頂點按周界次序列出）。求 $\\angle NKS$。\nIn the figure, regular hexagon $KLMNOP$ and regular decagon $KLQRSTUVWZ$ lie on opposite sides of their common side $KL$ (vertices listed in perimeter order). Find $\\angle NKS$.",
+    "imageUrl": "q20.png",
+    "options": {
+      "A": "$78^\\circ$",
+      "B": "$96^\\circ$",
+      "C": "$114^\\circ$",
+      "D": "$132^\\circ$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 21,
+    "section": "sectionA",
+    "category": "長方形必須真/Plane geometry",
+    "questionText": "圖中 $KLMN$ 為一長方形。$X$ 及 $Y$ 分別在邊 $KL$ 及 $MN$ 的內部。$\\triangle KXN$ 與 $\\triangle MYL$ 的面積相等。設 $T$ 為 $KM$ 與 $LN$ 的交點。下列何者必為正確？\nIn the figure, $KLMN$ is a rectangle. $X$ and $Y$ lie in the interiors of sides $KL$ and $MN$ respectively. The areas of $\\triangle KXN$ and $\\triangle MYL$ are equal. Let $T$ be the intersection of $KM$ and $LN$. Which of the following must be true?",
+    "imageUrl": "q21.png",
+    "options": {
+      "A": "直線 $XY$ 通過 $N$。\nThe line $XY$ passes through $N$.",
+      "B": "直線 $XY$ 通過 $T$。\nThe line $XY$ passes through $T$.",
+      "C": "直線 $XY$ 垂直於 $KM$。\nThe line $XY$ is perpendicular to $KM$.",
+      "D": "直線 $XY$ 垂直於 $LN$。\nThe line $XY$ is perpendicular to $LN$."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 22,
+    "section": "sectionA",
+    "category": "圓四邊形/Circle geometry",
+    "questionText": "圖中 $K,L,M,N$ 依次在同一圓上。已知 $\\angle LKM=2\\angle KMN$、$\\angle KLM=3\\angle KMN$ 及 $\\angle LNK=\\alpha$，其中 $0^\\circ<\\alpha<90^\\circ$。求 $\\angle LMN$。\nIn the figure, $K,L,M,N$ lie on a circle in that order. Given that $\\angle LKM=2\\angle KMN$, $\\angle KLM=3\\angle KMN$ and $\\angle LNK=\\alpha$, where $0^\\circ<\\alpha<90^\\circ$, find $\\angle LMN$.",
+    "imageUrl": "q22.png",
+    "options": {
+      "A": "$36^\\circ+\\frac45\\alpha$",
+      "B": "$72^\\circ+\\frac25\\alpha$",
+      "C": "$36^\\circ+\\frac25\\alpha$",
+      "D": "$72^\\circ-\\frac45\\alpha$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 23,
+    "section": "sectionA",
+    "category": "梯形三角比/Trigonometry",
+    "questionText": "圖中，$KLMN$ 為梯形，$KL\\parallel NM$ 且 $KL>NM$。兩平行邊的垂直距離及 $NM$ 的長度均為 $h$。設 $\\alpha=\\angle LKN$、$\\beta=\\angle KLM$，兩角均為銳角，且 $\\tan\\alpha\\tan\\beta=1$ 及 $\\frac12\\le\\tan\\alpha\\le2$。$KM$ 與 $LN$ 相交於 $T$。設由 $T$ 至 $KL$ 的垂直距離與 $h$ 之比為 $w$。求 $w$ 的取值範圍。\nIn the figure, $KLMN$ is a trapezium with $KL\\parallel NM$ and $KL>NM$. The perpendicular distance between the parallel sides and the length of $NM$ are both $h$. Let $\\alpha=\\angle LKN$ and $\\beta=\\angle KLM$, both acute, with $\\tan\\alpha\\tan\\beta=1$ and $\\frac12\\le\\tan\\alpha\\le2$. $KM$ and $LN$ meet at $T$. Let $w$ be the ratio of the perpendicular distance from $T$ to $KL$ to $h$. Find the range of values of $w$.",
+    "imageUrl": "q23.png",
+    "options": {
+      "A": "$\\frac34\\le w\\le\\frac79$",
+      "B": "$\\frac34\\le w\\le\\frac45$",
+      "C": "$\\frac23\\le w\\le\\frac79$",
+      "D": "$\\frac23\\le w\\le\\frac45$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 24,
+    "section": "sectionA",
+    "category": "極坐標旋轉/Coordinate geometry",
+    "questionText": "在某極坐標系中，$O$ 為極點，$P$ 的極坐標為 $(r,20^\\circ)$，其中 $r>0$。將 $P$ 繞 $O$ 逆時針方向旋轉 $2\\theta$ 至負 $x$ 軸上的一點，其中 $0^\\circ<\\theta<180^\\circ$。若把極坐標為 $(2r,310^\\circ)$ 的點繞 $O$ 順時針方向旋轉 $\\theta$，所得的極坐標為\nIn a polar coordinate system, O is the pole and P has polar coordinates $(r,20^\\circ)$, where $r>0$. P is rotated anticlockwise about O through $2\\theta$ to a point on the negative x-axis, where $0^\\circ<\\theta<180^\\circ$. If a point with polar coordinates $(2r,310^\\circ)$ is rotated clockwise about O through $\\theta$, its polar coordinates become",
+    "imageUrl": "q24.png",
+    "options": {
+      "A": "$(2r,150^\\circ)$",
+      "B": "$(2r,230^\\circ)$",
+      "C": "$(2r,30^\\circ)$",
+      "D": "$(r,230^\\circ)$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 25,
+    "section": "sectionA",
+    "category": "直線垂直/Equations of straight lines",
+    "questionText": "設 $m>1$。直線 $L_1$ 的方程為 $(m+1)x+2my=7$。直線 $L_2$ 通過 $(2,-3)$ 且垂直於 $L_1$。求 $L_2$ 的 $y$ 截距。\nLet $m>1$. The equation of $L_1$ is $(m+1)x+2my=7$. The line $L_2$ passes through $(2,-3)$ and is perpendicular to $L_1$. Find the y-intercept of $L_2$.",
+    "imageUrl": "q25.png",
+    "options": {
+      "A": "$\\frac{m-3}{m+1}$",
+      "B": "$\\frac{m+3}{m+1}$",
+      "C": "$-\\frac{7m+3}{m+1}$",
+      "D": "$-\\frac{3m+7}{m+1}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 26,
+    "section": "sectionA",
+    "category": "軌跡陳述/Loci",
+    "questionText": "動點 $P=(x,y)$ 滿足 $0\\le x\\le8$、$0\\le y\\le6$ 及 $2\\le x+y\\le7$，並與直線 $x=3$ 及 $y=2$ 等距。下列有關 $P$ 的軌跡的敘述，何者正確？\nⅠ. 組成該軌跡的兩條線段的長度之和為 $\\frac{15\\sqrt2}{2}$。\nⅡ. 該軌跡的四個端點中，恰有兩個在坐標軸上。\nⅢ. 兩線段的交點為較長線段的中點。\nA moving point $P=(x,y)$ satisfies $0\\le x\\le8$, $0\\le y\\le6$ and $2\\le x+y\\le7$, and is equidistant from the lines $x=3$ and $y=2$. Which of the following statements about the locus of $P$ are true?\nⅠ. The sum of the lengths of the two segments forming the locus is $\\frac{15\\sqrt2}{2}$.\nⅡ. Exactly two of the four endpoints of the locus lie on the coordinate axes.\nⅢ. The intersection of the segments is the mid-point of the longer segment.",
+    "imageUrl": "q26.png",
+    "options": {
+      "A": "只有 Ⅲ\nⅢ only",
+      "B": "只有 Ⅱ\nⅡ only",
+      "C": "只有 Ⅱ 及 Ⅲ\nⅡ and Ⅲ only",
+      "D": "只有 Ⅰ 及 Ⅱ\nⅠ and Ⅱ only"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 27,
+    "section": "sectionA",
+    "category": "兩圓陳述/Equations of circles",
+    "questionText": "圓 $C_1$ 及 $C_2$ 的方程分別為 $(x-2)^2+(y+1)^2=25$ 及 $(x+4)^2+(y+1)^2=9$。下列何者正確？\nⅠ. 兩圓的公共弦的長度大於 $5$。\nⅡ. 兩圓的兩個交點均在 $x$ 軸上方。\nⅢ. 點 $(-2,1)$ 在兩圓內。\nThe equations of circles $C_1$ and $C_2$ are $(x-2)^2+(y+1)^2=25$ and $(x+4)^2+(y+1)^2=9$ respectively. Which of the following are true?\nⅠ. The length of their common chord exceeds $5$.\nⅡ. Both points of intersection of the circles lie above the $x$-axis.\nⅢ. The point $(-2,1)$ lies inside both circles.",
+    "imageUrl": "q27.png",
+    "options": {
+      "A": "只有 Ⅲ\nⅢ only",
+      "B": "只有 Ⅱ\nⅡ only",
+      "C": "只有 Ⅰ 及 Ⅱ\nⅠ and Ⅱ only",
+      "D": "只有 Ⅰ 及 Ⅲ\nⅠ and Ⅲ only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 28,
+    "section": "sectionA",
+    "category": "概率乘積/Probability",
+    "questionText": "兩個公平轉盤各有五個大小相同的區域。第一個轉盤的區域分別標上 $2,3,8,12,18$，第二個分別標上 $6,18,27,32,48$。獨立轉動兩轉盤各一次。求所得兩數之積為完全平方數的概率。\nTwo fair spinners each have five equal sectors. The first is labelled $2,3,8,12,18$ and the second $6,18,27,32,48$. Spin each independently once. Find the probability that the product of the two numbers is a perfect square.",
+    "imageUrl": "q28.png",
+    "options": {
+      "A": "$\\frac{7}{25}$",
+      "B": "$\\frac{8}{25}$",
+      "C": "$\\frac{2}{5}$",
+      "D": "$\\frac{3}{5}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 29,
+    "section": "sectionA",
+    "category": "盒鬚圖/Measures of dispersion",
+    "questionText": "下面的框線圖顯示一批金屬片的硬度讀數 $x$ 的分佈。某儀器將每個讀數轉為 $y=100-2x$。求 $y$ 的分佈的上四分位數。\nThe box-and-whisker diagram shows the distribution of hardness readings $x$ for a batch of metal sheets. An instrument converts each reading to $y=100-2x$. Find the upper quartile of the distribution of $y$.",
+    "imageUrl": "q29.png",
+    "options": {
+      "A": "$38$",
+      "B": "$52$",
+      "C": "$66$",
+      "D": "$76$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 30,
+    "section": "sectionA",
+    "category": "加權平均/Measures of dispersion",
+    "questionText": "兩組樣本的平均質量分別為 $18$ g 及 $33$ g，而合併後的平均質量為 $24$ g。現從平均質量較大的組別移出 $6$ 個平均質量為 $36$ g 的樣本，並將它們移入另一組。若此後兩組的平均質量相等，求原來兩組的樣本總數。\nTwo groups of samples have mean masses $18$ g and $33$ g respectively, and a combined mean of $24$ g. Six samples with mean mass $36$ g are transferred from the group with the greater mean to the other group. If the two group means are then equal, find the original total number of samples.",
+    "imageUrl": "q30.png",
+    "options": {
+      "A": "$20$",
+      "B": "$25$",
+      "C": "$30$",
+      "D": "$35$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 31,
+    "section": "sectionB",
+    "category": "數系/Number systems",
+    "questionText": "設 $N$ 為一正整數。已知 $N^2$ 的二進制表示有 $79$ 位數字（首位數字不為 $0$）。當 $N$ 以十六進制表示時，設 $P$ 為由其首兩位數字組成的十六進制數。下列何者為 $P$ 的取值範圍（包括兩端）？\nLet $N$ be a positive integer. It is given that the binary representation of $N^2$ has $79$ digits (with a non-zero first digit). When $N$ is expressed in hexadecimal, let $P$ be the two-digit hexadecimal number formed by its first two digits. Which of the following is the range of values of $P$ (both endpoints inclusive)?",
+    "imageUrl": "q31.png",
+    "options": {
+      "A": "$\\mathrm{7F}_{16}$ 至 $\\mathrm{B5}_{16}$\n$\\mathrm{7F}_{16}$ to $\\mathrm{B5}_{16}$",
+      "B": "$\\mathrm{80}_{16}$ 至 $\\mathrm{B5}_{16}$\n$\\mathrm{80}_{16}$ to $\\mathrm{B5}_{16}$",
+      "C": "$\\mathrm{80}_{16}$ 至 $\\mathrm{B6}_{16}$\n$\\mathrm{80}_{16}$ to $\\mathrm{B6}_{16}$",
+      "D": "$\\mathrm{80}_{16}$ 至 $\\mathrm{B4}_{16}$\n$\\mathrm{80}_{16}$ to $\\mathrm{B4}_{16}$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 32,
+    "section": "sectionB",
+    "category": "HCF/LCM/Algebra",
+    "questionText": "設 $k$ 為整數，$P=(x^2-4x+3)^2(x^2-9)(x+1)$ 及 $Q=(x-k)^2\\big((x-k)^2-4\\big)$。若 $P$ 與 $Q$ 的 L.C.M. 的次數不大於 $8$，下列何者為 $k$ 的所有可能值？\nLet $k$ be an integer, $P=(x^2-4x+3)^2(x^2-9)(x+1)$ and $Q=(x-k)^2\\big((x-k)^2-4\\big)$. If the degree of the L.C.M. of $P$ and $Q$ is not greater than $8$, which gives all possible values of $k$?",
+    "imageUrl": "q32.png",
+    "options": {
+      "A": "$-1,3,5$",
+      "B": "$-3,1,3$",
+      "C": "$-1,1,3$",
+      "D": "$-3,-1,1$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 33,
+    "section": "sectionB",
+    "category": "對數線性/Exponential and logarithmic functions",
+    "questionText": "設 $a>1$ 及 $p$ 為實常數。已知 $\\log_{a^3}y$ 為 $\\log_{a^2}x$ 的線性函數，且 $x,y>0$。該線性函數的圖像通過 $(p,2p)$ 及 $(p+3,2p-2)$。下列哪個式必為常數且等於所列數值？\nLet $a>1$ and p be a real constant. It is given that $\\log_{a^3}y$ is a linear function of $\\log_{a^2}x$, where $x,y>0$. Its graph passes through $(p,2p)$ and $(p+3,2p-2)$. Which of the following expressions is necessarily constant and equal to the stated value?",
+    "imageUrl": "q33.png",
+    "options": {
+      "A": "$x^2y^2=a^{16p}$",
+      "B": "$x^4y^2=a^{20p}$",
+      "C": "$x^2y^4=a^{28p}$",
+      "D": "$x^2/y^2=a^{-8p}$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 34,
+    "section": "sectionB",
+    "category": "複數實部/Complex numbers",
+    "questionText": "設 $b$ 為非零實數及 $t$ 為實數。已知 $z=\\frac{t+bi}{1-2i}$ 的實部及虛部互為相反數。求 $\\frac{z^2}{1+i}$ 的實部。\nLet b be a non-zero real number and t be real. The real and imaginary parts of $z=\\frac{t+bi}{1-2i}$ are negatives of each other. Find the real part of $\\frac{z^2}{1+i}$.",
+    "imageUrl": "q34.png",
+    "options": {
+      "A": "$-\\frac{2b^2}{9}$",
+      "B": "$\\frac{b^2}{9}$",
+      "C": "$-\\frac{b^2}{18}$",
+      "D": "$-\\frac{b^2}{9}$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 35,
+    "section": "sectionB",
+    "category": "二次圖像陳述/Functions and graphs",
+    "questionText": "設 $a>0$、$p>1$ 及 $q$ 為實常數。已知 $f(x)=a(x-p)^2-q$ 及 $g(x)=-f(2x+1)+f(1)$。下列何者必為正確？\nⅠ. 若 $y=f(x)$ 的圖像與 $x$ 軸相切，則切點在 $y=g(x)$ 的圖像的兩個 $x$ 截距的右方。\nⅡ. $g(p/2)>g(1/2)$。\nⅢ. 若兩圖像的頂點的 $y$ 坐標相等，則兩頂點間的距離為 $(p-1)/2$。\nLet $a>0$, $p>1$ and $q$ be real constants. It is given that $f(x)=a(x-p)^2-q$ and $g(x)=-f(2x+1)+f(1)$. Which of the following must be true?\nⅠ. If the graph of $y=f(x)$ touches the $x$-axis, its point of contact lies to the right of both $x$-intercepts of the graph of $y=g(x)$.\nⅡ. $g(p/2)>g(1/2)$.\nⅢ. If the vertices of the two graphs have the same $y$-coordinate, the distance between them is $(p-1)/2$.",
+    "imageUrl": "q35.png",
+    "options": {
+      "A": "只有 Ⅰ 及 Ⅲ\nⅠ and Ⅲ only",
+      "B": "只有 Ⅰ\nⅠ only",
+      "C": "只有 Ⅱ\nⅡ only",
+      "D": "只有 Ⅰ 及 Ⅱ\nⅠ and Ⅱ only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 36,
+    "section": "sectionB",
+    "category": "等差數列和/Sequences",
+    "questionText": "對於每個整數 $m\\ge3$，考慮一個首項為正數且公差不為零的等差數列。設 $S_n$ 為其首 $n$ 項之和，且 $S_m=S_{3m}$。設 $w=S_{2m-1}/S_{m+1}$。當 $m$ 取遍所有不小於 $3$ 的整數時，下列哪個區間最窄，且包含 $w$ 的所有可能值？\nFor each integer $m\\ge3$, consider an arithmetic sequence with positive first term and non-zero common difference. Let $S_n$ be the sum of its first $n$ terms, and suppose $S_m=S_{3m}$. Let $w=S_{2m-1}/S_{m+1}$. As $m$ varies over all integers not less than $3$, which of the following is the narrowest interval containing every possible value of $w$?",
+    "imageUrl": "q36.png",
+    "options": {
+      "A": "$\\frac{35}{32}\\le w<\\frac32$",
+      "B": "$1\\le w<\\frac43$",
+      "C": "$1\\le w<\\frac32$",
+      "D": "$\\frac{35}{32}\\le w<\\frac43$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 37,
+    "section": "sectionB",
+    "category": "線性規劃/Inequalities",
+    "questionText": "圖中陰影區域 $R$（包括邊界）為不等式組 $x\\ge0$、$y\\ge0$、$x+2y\\le a$ 及 $3x+y\\le b$ 的解之域，其中 $a,b>0$ 及 $a/2\\lt b<3a$。設 $k$ 為實常數。若 $(k-1)x+(k+2)y$ 在 $R$ 內的最大值只在兩個坐標均為正數的唯一一點取得，則 $k$ 的取值範圍為\nIn the figure the shaded region R, including its boundary, represents the solution of $x\\ge0$, $y\\ge0$, $x+2y\\le a$ and $3x+y\\le b$, where $a,b>0$ and $a/2\\lt b<3a$. Let k be real. If the maximum of $(k-1)x+(k+2)y$ on R is attained at a unique point with both coordinates positive, the range of k is",
+    "imageUrl": "q37.png",
+    "options": {
+      "A": "$k\\ge4$",
+      "B": "$k>1$",
+      "C": "$k<-\\frac72$ 或 $k>4$\n$k<-\\frac72$ or $k>4$",
+      "D": "$k>4$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 38,
+    "section": "sectionB",
+    "category": "圓切線角/Circle geometry",
+    "questionText": "圖中 $TU$ 及 $TV$ 分別為圓在 $U$ 及 $V$ 的切線。從 $T$ 出發的射線 $TPQ$ 先後交圓於 $P$ 及 $Q$，並位於 $\\angle UTV$ 內部。已知 $\\angle UQP=\\alpha$、$\\angle PQV=\\beta$ 及 $\\angle UTP=2\\angle PTV$。求 $\\angle PTV$。\nIn the figure TU and TV are tangents to a circle at U and V respectively. The ray TPQ meets the circle at P and then Q, and lies inside $\\angle UTV$. Given that $\\angle UQP=\\alpha$, $\\angle PQV=\\beta$ and $\\angle UTP=2\\angle PTV$, find $\\angle PTV$.",
+    "imageUrl": "q38.png",
+    "options": {
+      "A": "$30^\\circ-\\frac{\\alpha+\\beta}{3}$",
+      "B": "$60^\\circ-\\frac{2(\\alpha+\\beta)}{3}$",
+      "C": "$60^\\circ-\\frac{\\alpha+\\beta}{3}$",
+      "D": "$90^\\circ-\\frac{2(\\alpha+\\beta)}{3}$"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "questionNumber": 39,
+    "section": "sectionB",
+    "category": "圓弦中點/Equations of circles",
+    "questionText": "設 $a>0$。圓 $C$ 的方程為 $(x-3a)^2+(y-2a)^2=25a^2$。圓的一條弦長為 $6a$，其中點位於正 $y$ 軸上。求包含該弦的直線方程。\nLet $a>0$. The equation of circle C is $(x-3a)^2+(y-2a)^2=25a^2$. A chord has length $6a$ and its mid-point lies on the positive y-axis. Find the equation of the straight line containing the chord.",
+    "imageUrl": "q39.png",
+    "options": {
+      "A": "$y=\\frac{3}{\\sqrt7}x+(2+\\sqrt7)a$",
+      "B": "$y=-\\frac{3}{\\sqrt7}x+(2+\\sqrt7)a$",
+      "C": "$y=\\frac{\\sqrt7}{3}x+(2+\\sqrt7)a$",
+      "D": "$y=\\frac{3}{\\sqrt7}x+(2-\\sqrt7)a$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 40,
+    "section": "sectionB",
+    "category": "四角錐二面角/Trigonometry",
+    "questionText": "圖中四角錐 $VJKLM$ 的底為正方形 $JKLM$，且 $VJ$ 垂直於底面。設 $VL=qVJ$，其中 $q>1$。求平面 $VKL$ 與平面 $VLM$ 間的銳角的餘弦。\nIn the figure, the base of pyramid $VJKLM$ is square JKLM, and VJ is perpendicular to its base. Let $VL=qVJ$, where $q>1$. Find the cosine of the acute angle between planes VKL and VLM.",
+    "imageUrl": "q40.png",
+    "options": {
+      "A": "$\\frac{q^2-1}{q^2+1}$",
+      "B": "$\\frac{q^2-1}{q^2+2}$",
+      "C": "$\\frac{q^2+1}{2q^2}$",
+      "D": "$\\frac{q^2-1}{q^2}$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 41,
+    "section": "sectionB",
+    "category": "內心坐標/Coordinate geometry",
+    "questionText": "在直角坐標平面上，$J=(0,0)$、$K=(b,0)$，其中 $b>0$。點 $L$ 為直線 $3x-4y=0$ 及 $5x+12y=5b$ 的交點。已知 $\\triangle JKL$ 的內心位於直線 $x-2y=c$ 上，其中 $c>0$。求 $L$ 的 $x$ 坐標。\nIn a rectangular coordinate plane, $J=(0,0)$ and $K=(b,0)$, where $b>0$. Point L is the intersection of $3x-4y=0$ and $5x+12y=5b$. The in-centre of triangle JKL lies on $x-2y=c$, where $c>0$. Find the x-coordinate of L.",
+    "imageUrl": "q41.png",
+    "options": {
+      "A": "$\\frac{8c}{7}$",
+      "B": "$\\frac{15c}{7}$",
+      "C": "$\\frac{20c}{7}$",
+      "D": "$\\frac{28c}{5}$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 42,
+    "section": "sectionB",
+    "category": "組合委員會/Combinations",
+    "questionText": "某委員會須從 $6$ 名研究員及 $5$ 名設計員中選出恰好兩名研究員及兩名設計員。指定研究員 $A$ 與指定設計員 $B$ 不可同時獲選；指定研究員 $C$ 與指定設計員 $D$ 中至少一人須獲選。$A,C$ 互異，$B,D$ 互異。可組成多少個不同的委員會？\nA committee must contain exactly two of six researchers and two of five designers. Specified researcher A and specified designer B cannot both be selected; at least one of specified researcher C and specified designer D must be selected. A and C are distinct, as are B and D. How many different committees can be formed?",
+    "imageUrl": "q42.png",
+    "options": {
+      "A": "$58$",
+      "B": "$70$",
+      "C": "$78$",
+      "D": "$82$"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "questionNumber": 43,
+    "section": "sectionB",
+    "category": "概率至少/Probability",
+    "questionText": "某裝置接受三次測試。首次成功的概率為 $p$，其中 $0\\lt p<1/2$。在其後每次測試，若前一次成功，該次成功的概率為 $2p$；若前一次失敗，該次成功的概率為 $p$。這些概率只取決於緊接的前一次結果。求三次測試中至少兩次成功的概率。\nA device undergoes three tests. The probability of success in the first is p, where $0\\lt p<1/2$. For each later test the probability of success is 2p if the immediately preceding test succeeded, and p if it failed; it depends only on that preceding result. Find the probability of at least two successes in the three tests.",
+    "imageUrl": "q43.png",
+    "options": {
+      "A": "$3p^2-2p^3$",
+      "B": "$4p^2-2p^3$",
+      "C": "$5p^2-4p^3$",
+      "D": "$5p^2-2p^3$"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "questionNumber": 44,
+    "section": "sectionB",
+    "category": "標準分/Measures of dispersion",
+    "questionText": "一組 $n$ 個數據（$n\\ge14$）的標準差為 $\\sigma>0$，其中兩個數據的標準分分別為 $-2$ 及 $3$。將前者以後者的數值取代，其他數據保持不變。求取代後該新數據的標準分，以 $n$ 表示。\nA set of n observations ($n\\ge14$) has standard deviation $\\sigma>0$. Two of its observations have standard scores −2 and 3 respectively. The former is replaced by the value of the latter, with all other observations unchanged. Express the standard score of the replacement observation in terms of n.",
+    "imageUrl": "q44.png",
+    "options": {
+      "A": "$\\frac{3n-5}{\\sqrt{n^2+5n-25}}$",
+      "B": "$\\frac{3n-5}{\\sqrt{n^2+5n}}$",
+      "C": "$\\frac{3n}{\\sqrt{n^2+5n-25}}$",
+      "D": "$\\frac{3n+5}{\\sqrt{n^2+5n-25}}$"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "questionNumber": 45,
+    "section": "sectionB",
+    "category": "統計陳述/Measures of dispersion",
+    "questionText": "設 $t>12$。數據組 $X$ 由 $0,2,5,6,12,t$ 組成。將其最小值及最大值均以 $t/2$ 取代，得數據組 $Y$。下列何者正確？\nⅠ. $X$ 的方差比 $Y$ 的方差大 $t^2/12$。\nⅡ. 存在某個 $t$ 值使 $Y$ 的分佈域小於 $X$ 的分佈域的三分之一。\nⅢ. $Y$ 的中位數大於其平均值當且僅當 $14\\lt t<29$。\nLet $t>12$. Data set $X$ consists of $0,2,5,6,12,t$. Replace its least and greatest values by $t/2$ to form data set $Y$. Which of the following are true?\nⅠ. The variance of $X$ exceeds the variance of $Y$ by $t^2/12$.\nⅡ. There exists a value of $t$ for which the range of $Y$ is less than one third of the range of $X$.\nⅢ. The median of $Y$ exceeds its mean if and only if $14\\lt t<29$.",
+    "imageUrl": "q45.png",
+    "options": {
+      "A": "只有 Ⅰ\nⅠ only",
+      "B": "只有 Ⅰ 及 Ⅱ\nⅠ and Ⅱ only",
+      "C": "只有 Ⅰ 及 Ⅲ\nⅠ and Ⅲ only",
+      "D": "只有 Ⅲ\nⅢ only"
+    },
+    "correctAnswer": "C"
+  }
+]

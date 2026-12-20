@@ -1,0 +1,1574 @@
+{
+ "setId": "ENG1-005",
+ "answers": {
+  "1": {
+   "answer": "B",
+   "rate": 65
+  },
+  "2": {
+   "items": {
+    "i": {
+     "answer": "T",
+     "rate": 100
+    },
+    "ii": {
+     "answer": "F",
+     "rate": 85
+    },
+    "iii": {
+     "answer": "NG",
+     "rate": 57
+    },
+    "iv": {
+     "answer": "T",
+     "rate": 86
+    }
+   }
+  },
+  "3": {
+   "items": {
+    "i": {
+     "answer": "unrealistic",
+     "rate": 46
+    },
+    "ii": {
+     "answer": "scale",
+     "rate": 39
+    },
+    "iii": {
+     "answer": "independence",
+     "rate": 32
+    }
+   }
+  },
+  "4": {
+   "items": {
+    "i": {
+     "answer": "apparent",
+     "rate": 53,
+     "vocab": {
+      "word": "apparent",
+      "difficulty": "polysemy",
+      "clue": "Paragraph 3: the instruction looks simple, yet the pedestrian still has a decision to make."
+     }
+    },
+    "ii": {
+     "answer": "bearing",
+     "rate": 43,
+     "vocab": {
+      "word": "bearing",
+      "difficulty": "polysemy",
+      "clue": "Paragraph 6: a fixed direction is established regardless of the direction the listener faces."
+     }
+    }
+   }
+  },
+  "5": {
+   "items": {
+    "i": {
+     "answer": "C",
+     "rate": 100
+    },
+    "ii": {
+     "answer": "D",
+     "rate": 59
+    },
+    "iii": {
+     "answer": "A",
+     "rate": 55
+    }
+   }
+  },
+  "6": {
+   "answer": "D",
+   "rate": 73
+  },
+  "7": {
+   "answer": "Elvin Pak Dorr and the colleague to whom he showed the photograph",
+   "accept": [
+    "Dorr and his colleague",
+    "the sign designer and his colleague",
+    "Elvin Pak Dorr and his colleague",
+    "the speaker and the colleague who saw the photograph"
+   ],
+   "reject": [
+    "Dorr alone",
+    "the colleague alone",
+    "all the staff",
+    "the visitors"
+   ],
+   "notes": "Both people must be identified for the mark; accept clear role descriptions instead of names.",
+   "rate": 60
+  },
+  "8": {
+   "answer": "The roof can be seen from both sides of the junction.",
+   "accept": [
+    "The roof is visible both before and after turning at the junction.",
+    "The visitor can see the roof on either side of the junction.",
+    "It remains visible from both sides of the junction."
+   ],
+   "reject": [
+    "It is unusual.",
+    "It is taller than the gate.",
+    "It can be seen from only one side."
+   ],
+   "notes": "Accept equivalent descriptions of visibility on both sides; distinctiveness or height alone is insufficient.",
+   "rate": 68
+  },
+  "9": {
+   "items": {
+    "i": {
+     "answer": "recall the directions without looking at or hearing them again",
+     "rate": 51,
+     "accept": [
+      "remember the turns without help",
+      "retrieve the instructions from memory"
+     ],
+     "reject": [
+      "read the instructions again"
+     ]
+    },
+    "ii": {
+     "answer": "find a different way around an obstruction",
+     "rate": 48,
+     "accept": [
+      "work out another route if part of the original one is blocked",
+      "decide how to continue when a section is closed"
+     ],
+     "reject": [
+      "find the original sequence"
+     ]
+    }
+   }
+  },
+  "10": {
+   "answer": "investment",
+   "rate": 43,
+   "vocab": {
+    "word": "investment",
+    "difficulty": "figurative",
+    "clue": "Paragraph 5: shop signs are a poor investment; tenants may change."
+   }
+  },
+  "11": {
+   "items": {
+    "i": {
+     "answer": "✓",
+     "rate": 100
+    },
+    "ii": {
+     "answer": "approach → leave",
+     "rate": 43,
+     "accept": [
+      "approach → exit",
+      "corresponds → contradicts"
+     ]
+    },
+    "iii": {
+     "answer": "✓",
+     "rate": 48
+    },
+    "iv": {
+     "answer": "after → before",
+     "rate": 35,
+     "accept": [
+      "return → outward"
+     ]
+    },
+    "v": {
+     "answer": "confirm → contradict",
+     "rate": 31,
+     "accept": [
+      "confirm → defy",
+      "confirm → challenge",
+      "confirm → upset",
+      "confirm → disprove",
+      "confirm → confound",
+      "confirm → violate",
+      "confirm → thwart",
+      "confirm → frustrate",
+      "adds → omits"
+     ]
+    },
+    "vi": {
+     "answer": "greater → shorter",
+     "rate": 27,
+     "accept": [
+      "greater → smaller",
+      "greater → lesser",
+      "greater → reduced"
+     ]
+    }
+   }
+  },
+  "12": {
+   "items": {
+    "i": {
+     "answer": "T",
+     "rate": 71
+    },
+    "ii": {
+     "answer": "NG",
+     "rate": 46
+    },
+    "iii": {
+     "answer": "F",
+     "rate": 79
+    }
+   }
+  },
+  "13": {
+   "items": {
+    "i": {
+     "answer": "aloud",
+     "rate": 100
+    },
+    "ii": {
+     "answer": "climb",
+     "rate": 48
+    },
+    "iii": {
+     "answer": "proportions",
+     "rate": 40
+    },
+    "iv": {
+     "answer": "connection",
+     "rate": 29
+    },
+    "v": {
+     "answer": "prediction",
+     "rate": 44
+    }
+   }
+  },
+  "14": {
+   "points": [
+    {
+     "answer": "No. Successful arrival does not establish that the walker’s expectations about the area are accurate; testing them may expose mistaken assumptions before they become habits.",
+     "rate": 26,
+     "accept": [
+      "No; reaching the destination may conceal errors in the walker’s mental picture, and checking expectations against reality can reveal them before they become habitual."
+     ]
+    },
+    {
+     "answer": "No. Recognising individual landmarks does not establish knowledge of their relative positions; the exercise makes the walker attend to how they fit together.",
+     "rate": 27,
+     "accept": [
+      "No; familiarity with separate objects is not the same as knowing where they are in relation to one another, which the exercise develops."
+     ]
+    }
+   ],
+   "anyOrder": true,
+   "notes": "A negative stance (the writer would not accept the argument) is required once for either point to score; do not require it twice. Each reason must address the walker’s claim and explain the corresponding benefit. Mere listing of benefits without connecting them to the claim is insufficient. A qualified negative stance is acceptable. If more than TWO reasons are given, mark the first TWO only.",
+   "reject": [
+    "copying the whole paragraph without addressing the argument",
+    "The exercise is simple (without explaining a weakness in the claim)",
+    "Yes without a text-supported interpretation"
+   ]
+  },
+  "15": {
+   "answer": "people who are familiar with a route and are giving directions",
+   "rate": 37,
+   "accept": [
+    "experienced guides",
+    "people who know the route well and are describing it",
+    "people familiar with the route who explain it to others"
+   ],
+   "reject": [
+    "the visitor",
+    "the reader alone"
+   ]
+  },
+  "16": {
+   "answer": "A person familiar with a route may omit information that a newcomer needs.",
+   "rate": 57,
+   "accept": [
+    "Guides may take important details for granted when explaining a familiar route."
+   ],
+   "reject": [
+    "The newcomers went upstairs."
+   ]
+  },
+  "17": {
+   "points": [
+    {
+     "answer": "The extra fabric allows the garment to be altered when its original fit is no longer suitable.",
+     "rate": 39
+    },
+    {
+     "answer": "Extra understanding of an area beyond a fixed route allows a pedestrian to adjust the route when circumstances change.",
+     "rate": 28
+    }
+   ],
+   "anyOrder": true,
+   "notes": "Award one mark per mapped aspect; both the garment and the navigation analogy must be explained. If more than TWO points are given, mark the first TWO only.",
+   "reject": [
+    "a garment is easy to carry",
+    "a literal explanation of clothing only"
+   ]
+  },
+  "18": {
+   "answer": "A",
+   "rate": 53
+  },
+  "19": {
+   "answer": "Entry 8: it discourages attention beyond the next instruction, whereas the writer favours developing spatial knowledge that allows the walker to adapt.",
+   "rate": 43,
+   "accept": [
+    "8, because the writer advocates attending to relationships between landmarks rather than merely following instructions."
+   ],
+   "notes": "Both the entry and a relevant contrast with Text 2 are needed for the mark.",
+   "reject": [
+    "8 without explanation"
+   ]
+  },
+  "20": {
+   "answer": "The customer assumes that a more precise position on the map is sufficient to identify the correct level or entrance, even though different levels can occupy the same horizontal position.",
+   "accept": [
+    "The suggestion assumes that knowing the exact position on the map also tells Kelm which floor to go to.",
+    "It assumes that a more accurate horizontal position will resolve the uncertainty about the vertical level.",
+    "It assumes that a precise pin alone can identify the right access point in a building with entrances or walkways on different levels."
+   ],
+   "reject": [
+    "Phones are unreliable.",
+    "The customer sent the wrong pin.",
+    "Kelm went to the loading area.",
+    "A more precise map would be expensive."
+   ],
+   "notes": "The assumption must link map-position precision to certainty about the correct vertical level or access on that level. Accept an equivalent explanation without the words assumption or horizontal. Do not require a separate reason once that link is explicit.",
+   "rate": 28
+  },
+  "21": {
+   "answer": "To explain different forms of route knowledge and how developing a broader understanding of an area can help people navigate when conditions change.",
+   "rate": 54,
+   "accept": [
+    "To explain how people learn their way around places and why flexible spatial understanding matters."
+   ],
+   "reject": [
+    "To tell readers not to use phones."
+   ]
+  },
+  "22": {
+   "items": {
+    "i": {
+     "answer": "D",
+     "rate": 100
+    },
+    "ii": {
+     "answer": "B",
+     "rate": 40
+    },
+    "iii": {
+     "answer": "E",
+     "rate": 37
+    },
+    "iv": {
+     "answer": "A",
+     "rate": 35
+    }
+   }
+  },
+  "23": {
+   "items": {
+    "i": {
+     "answer": "forecasts",
+     "rate": 78
+    },
+    "ii": {
+     "answer": "subscription",
+     "rate": 60
+    }
+   }
+  },
+  "24": {
+   "answer": "C",
+   "rate": 77
+  },
+  "25": {
+   "items": {
+    "ii": {
+     "answer": "T",
+     "rate": 76
+    },
+    "iii": {
+     "answer": "F",
+     "rate": 82
+    },
+    "iv": {
+     "answer": "NG",
+     "rate": 71
+    }
+   }
+  },
+  "26": {
+   "items": {
+    "i": {
+     "answer": "duration",
+     "rate": 46
+    },
+    "ii": {
+     "answer": "restricted view",
+     "rate": 48
+    },
+    "iii": {
+     "answer": "unstable",
+     "rate": 56
+    },
+    "iv": {
+     "answer": "duplicate",
+     "rate": 38
+    },
+    "v": {
+     "answer": "changed site",
+     "rate": 42
+    }
+   }
+  },
+  "27": {
+   "answer": "flag",
+   "rate": 36,
+   "vocab": {
+    "word": "flag",
+    "difficulty": "polysemy",
+    "clue": "Flag a doubtful reading for review rather than replace it."
+   }
+  },
+  "28": {
+   "answer": "select the changed site box and enter the reason in the remarks column",
+   "rate": 40,
+   "accept": [
+    "marking that the site has changed and recording why it changed",
+    "select the changed site box and enter the reason in the remarks column",
+    "selecting the changed site box and entering the reason in the remarks column"
+   ]
+  },
+  "29": {
+   "points": [
+    {
+     "answer": "Stay behind the marked boundary.",
+     "rate": 83
+    },
+    {
+     "answer": "Leave immediately if the supervisor closes the site.",
+     "rate": 75
+    }
+   ],
+   "anyOrder": true,
+   "notes": "If more than TWO points are given, mark the first TWO only."
+  },
+  "30": {
+   "items": {
+    "i": {
+     "answer": "the observations cover different periods",
+     "rate": 37,
+     "accept": [
+      "the collection periods cannot be compared",
+      "the readings were made over incompatible periods"
+     ],
+     "reject": [
+      "the periods comparable"
+     ]
+    },
+    "ii": {
+     "answer": "whose measurements are the most accurate or exact",
+     "rate": 31,
+     "accept": [
+      "which member makes the most precise measurements",
+      "which member takes the most accurate readings"
+     ]
+    }
+   }
+  },
+  "31": {
+   "answer": "A",
+   "rate": 56
+  },
+  "32": {
+   "items": {
+    "ii": {
+     "answer": "B",
+     "rate": 74
+    },
+    "iii": {
+     "answer": "D",
+     "rate": 70
+    },
+    "iv": {
+     "answer": "A",
+     "rate": 63
+    }
+   }
+  },
+  "33": {
+   "items": {
+    "i": {
+     "answer": "NG",
+     "rate": 43
+    },
+    "ii": {
+     "answer": "T",
+     "rate": 67
+    },
+    "iii": {
+     "answer": "F",
+     "rate": 60
+    }
+   }
+  },
+  "34": {
+   "items": {
+    "i": {
+     "answer": "discount",
+     "rate": 26,
+     "vocab": {
+      "word": "discount",
+      "difficulty": "polysemy",
+      "clue": "I used to discount a narrow band of cloud as unimportant."
+     }
+    },
+    "ii": {
+     "answer": "thin",
+     "rate": 24,
+     "vocab": {
+      "word": "thin",
+      "difficulty": "figurative",
+      "clue": "My usual vocabulary of weather suddenly seemed rather thin."
+     }
+    }
+   }
+  },
+  "35": {
+   "answer": "a narrow band of cloud",
+   "rate": 48,
+   "accept": [
+    "the narrow band of cloud"
+   ]
+  },
+  "36": {
+   "points": [
+    {
+     "answer": "Recorded the time of arriving home instead of the observation time.",
+     "rate": 61
+    },
+    {
+     "answer": "Labelled Celsius readings as Fahrenheit.",
+     "rate": 53
+    }
+   ],
+   "anyOrder": true,
+   "notes": "If more than TWO points are given, mark the first TWO only."
+  },
+  "37": {
+   "points": [
+    {
+     "answer": "Reliability for readers.",
+     "rate": 49
+    },
+    {
+     "answer": "The columnist declined a dramatic comparison because the sites had not always been observed over corresponding periods, so it might mislead readers.",
+     "rate": 26
+    }
+   ],
+   "anyOrder": true,
+   "notes": "Award the reason mark only if the position is correct. If more than ONE reason is given, mark the first ONE only. Accept equivalent explanation; reject copying a whole sentence without explaining the connection.",
+   "reject": [
+    "It was less convenient to illustrate."
+   ]
+  },
+  "38": {
+   "items": {
+    "i": {
+     "answer": "illustrate",
+     "rate": 48
+    },
+    "ii": {
+     "answer": "archive",
+     "rate": 38
+    },
+    "iii": {
+     "answer": "apparent",
+     "rate": 34
+    }
+   }
+  },
+  "39": {
+   "answer": "D",
+   "rate": 43
+  },
+  "40": {
+   "answer": "Flag doubtful readings instead of replacing them with readings from another site; inclusion of the observation in the monthly chart was delayed.",
+   "rate": 28,
+   "accept": [
+    "The columnist should have flagged the unusual reading rather than substituting another site’s figure; the observation was added to the chart late."
+   ],
+   "notes": "Both elements required for ONE mark. Accept equivalent wording."
+  },
+  "41": {
+   "answer": "The columnist intends to continue making observations after the trial.",
+   "rate": 29,
+   "accept": [
+    "The columnist plans to keep recording the weather."
+   ],
+   "notes": "Accept reasonable equivalent inference; no credit for simply saying there is room to write."
+  },
+  "42": {
+   "answer": "an incomplete entry",
+   "rate": 54,
+   "accept": [
+    "an unfinished entry"
+   ]
+  },
+  "43": {
+   "answer": "From gathering figures to recording their limits",
+   "rate": 38,
+   "accept": [
+    "Learning to live with uncertain weather records",
+    "A month of learning what weather records can and cannot tell us"
+   ],
+   "notes": "Accept any concise title conveying a move from collecting figures to acknowledging their limits; reject a title stating only the topic."
+  },
+  "44": {
+   "items": {
+    "ii": {
+     "answer": "D",
+     "rate": 43
+    },
+    "iii": {
+     "answer": "A",
+     "rate": 56
+    },
+    "iv": {
+     "answer": "B",
+     "rate": 28
+    }
+   }
+  },
+  "45": {
+   "items": {
+    "i": {
+     "answer": "F",
+     "rate": 62
+    },
+    "ii": {
+     "answer": "NG",
+     "rate": 71
+    },
+    "iii": {
+     "answer": "T",
+     "rate": 78
+    },
+    "iv": {
+     "answer": "F",
+     "rate": 60
+    }
+   }
+  },
+  "46": {
+   "answer": "C",
+   "rate": 74
+  },
+  "47": {
+   "points": [
+    {
+     "answer": "Both groups watched talks that had been recorded in advance.",
+     "rate": 63,
+     "accept": [
+      "Participants in both groups watched recorded talks.",
+      "They received the material through previously recorded talks."
+     ],
+     "reject": [
+      "They watched talks.",
+      "They heard lectures."
+     ]
+    },
+    {
+     "answer": "Both groups answered assessment questions without access to their notes.",
+     "rate": 61,
+     "accept": [
+      "They were tested before being allowed to consult their notes.",
+      "They could not refer to their notes when answering the questions."
+     ],
+     "reject": [
+      "No notes.",
+      "They answered questions.",
+      "They did not take notes."
+     ]
+    }
+   ],
+   "anyOrder": true,
+   "notes": "Award ONE mark for each distinct procedural condition, in either order. If more than TWO points are given, mark the first TWO only. Do not credit findings, interpretations, question categories or the two different recording methods.",
+   "reject": [
+    "The handwritten group performed better.",
+    "The mechanism was not established.",
+    "Some questions concerned facts and some concepts.",
+    "One group used laptops and the other wrote by hand."
+   ]
+  },
+  "48": {
+   "answer": "wide acceptance / popularity",
+   "rate": 43,
+   "accept": [
+    "general acceptance",
+    "widespread use",
+    "acceptance",
+    "popularity",
+    "wide circulation"
+   ],
+   "vocab": {
+    "word": "currency",
+    "difficulty": "polysemy",
+    "clue": "That interpretation gained considerable currency outside the laboratory."
+   }
+  },
+  "49": {
+   "items": {
+    "i": {
+     "answer": "while the notes are being made",
+     "rate": 38,
+     "accept": [
+      "during note-making",
+      "during the lecture"
+     ]
+    },
+    "ii": {
+     "answer": "having to decide which ideas are essential",
+     "rate": 34,
+     "accept": [
+      "deciding which ideas are important",
+      "selecting essential ideas"
+     ]
+    },
+    "iii": {
+     "answer": "understanding the concepts without consulting the notes",
+     "rate": 38,
+     "accept": [
+      "conceptual understanding without access to notes"
+     ]
+    },
+    "iv": {
+     "answer": "details whose importance becomes clear during revision",
+     "rate": 39,
+     "accept": [
+      "evidence that may be useful later",
+      "material whose significance is recognised later"
+     ]
+    },
+    "v": {
+     "answer": "connected",
+     "rate": 73,
+     "accept": [
+      "linked",
+      "related",
+      "associated"
+     ]
+    },
+    "vi": {
+     "answer": "it may omit the evidence supporting a conclusion",
+     "rate": 28,
+     "accept": [
+      "missing evidence needed to understand or check a remembered conclusion"
+     ]
+    },
+    "vii": {
+     "answer": "the laptop notes reproduced the speaker’s actual words more closely than the handwritten notes did",
+     "rate": 59,
+     "accept": [
+      "The laptop notes were more faithful to the speaker’s original phrasing.",
+      "Laptop users copied more of what the speaker said word for word.",
+      "Laptop notes contained more of the exact words used by the speaker.",
+      "More of the speaker’s wording was reproduced in the laptop notes.",
+      "The laptop notes were more verbatim."
+     ],
+     "reject": [
+      "More material was recorded.",
+      "The laptop notes were longer.",
+      "There were more details.",
+      "The laptop users understood more.",
+      "wording"
+     ]
+    }
+   },
+   "notes": "Accept equivalent wording conveying each distinct relationship. Do not require original words."
+  },
+  "50": {
+   "points": [
+    {
+     "answer": "No; failure to reproduce the handwriting advantage does not establish that the two methods produce equal retention.",
+     "rate": 24,
+     "accept": [
+      "No; the replication did not prove equal learning outcomes."
+     ]
+    },
+    {
+     "answer": "The test was before revision with notes, so it cannot establish how useful either method is for learning over time.",
+     "rate": 22
+    }
+   ],
+   "anyOrder": true,
+   "notes": "Require a negative position for either mark. Award one mark per distinct reason; if more than TWO reasons are given, mark the first TWO only. Reject a whole copied sentence without explanation.",
+   "reject": [
+    "They recorded more words.",
+    "They are equal."
+   ]
+  },
+  "51": {
+   "answer": "deliberate selection and accidental omission",
+   "rate": 40,
+   "accept": [
+    "choosing to leave something out and missing it unintentionally"
+   ]
+  },
+  "52": {
+   "points": [
+    {
+     "answer": "Examining goods corresponds to thinking about information and deciding which ideas to record.",
+     "rate": 24
+    },
+    {
+     "answer": "Turning away goods corresponds to omitting information that could be important in subsequent study.",
+     "rate": 23
+    },
+    {
+     "answer": "The amount recorded does not tell us how well the student evaluated the ideas during note-making.",
+     "rate": 22
+    }
+   ],
+   "anyOrder": true,
+   "notes": "One mark per mapping; accept equivalent explanation. If more than THREE points are given, mark the first THREE only.",
+   "reject": [
+    "The notebook is like a customs desk."
+   ]
+  },
+  "53": {
+   "items": {
+    "i": {
+     "answer": "pace",
+     "rate": 49
+    },
+    "ii": {
+     "answer": "revision",
+     "rate": 46
+    },
+    "iii": {
+     "answer": "relationships",
+     "rate": 41
+    },
+    "iv": {
+     "answer": "application",
+     "rate": 36
+    }
+   }
+  },
+  "54": {
+   "items": {
+    "i": {
+     "answer": "flatten",
+     "rate": 27,
+     "vocab": {
+      "word": "flatten",
+      "difficulty": "figurative",
+      "clue": "A single test can flatten differences in performance into one result."
+     }
+    },
+    "ii": {
+     "answer": "provisional",
+     "rate": 24,
+     "vocab": {
+      "word": "provisional",
+      "difficulty": "collocation",
+      "clue": "Any inference about the mechanism responsible must be provisional."
+     }
+    }
+   }
+  },
+  "55": {
+   "answer": "B",
+   "rate": 49
+  },
+  "56": {
+   "items": {
+    "i": {
+     "answer": "some students have difficulty writing by hand for long periods",
+     "rate": 35,
+     "accept": [
+      "some learners cannot comfortably write for an extended period"
+     ]
+    },
+    "ii": {
+     "answer": "they can still ask for or recover information that they have missed",
+     "rate": 29,
+     "accept": [
+      "they still have access to the original material",
+      "they can obtain missing information before the source becomes unavailable"
+     ]
+    }
+   }
+  },
+  "57": {
+   "points": [
+    {
+     "answer": "Fenn prioritises considering and discussing difficult ideas during class over preserving every detail.",
+     "rate": 42
+    },
+    {
+     "answer": "Verick prioritises keeping precise information that can be used to work through problems later.",
+     "rate": 41
+    },
+    {
+     "answer": "Either: Fenn’s classroom experience suggests pausing can create space for productive discussion // Verick’s experience shows that without a precise record, students may be unable to reconstruct an explanation at home.",
+     "rate": 28,
+     "accept": [
+      "Either position with a reason tied to the comment and an explanation of its relevance."
+     ]
+    }
+   ],
+   "anyOrder": true,
+   "notes": "Accept either choice for the third point if justified from the comments. If more than ONE reason for the choice is given, mark the first ONE only.",
+   "reject": [
+    "I agree with both.",
+    "It is more convincing."
+   ]
+  },
+  "58": {
+   "items": {
+    "i": {
+     "answer": "impatient",
+     "rate": 38,
+     "accept": [
+      "frustrated",
+      "exasperated",
+      "critical and impatient"
+     ]
+    },
+    "ii": {
+     "answer": "concerned",
+     "rate": 43,
+     "accept": [
+      "uneasy",
+      "measured",
+      "cautious",
+      "respectfully critical"
+     ]
+    }
+   }
+  },
+  "59": {
+   "answer": "To examine how note-making methods may affect learning and memory and present differing views about what students should gain from notes.",
+   "rate": 58,
+   "accept": [
+    "To explore the effects of different ways of taking notes and the debate about understanding during lessons versus using notes afterwards."
+   ],
+   "notes": "Accept equivalent overall purpose; reject a claim that it promotes handwriting or computers alone."
+  },
+  "60": {
+   "items": {
+    "i": {
+     "answer": "E",
+     "rate": 38
+    },
+    "ii": {
+     "answer": "C",
+     "rate": 41
+    },
+    "iii": {
+     "answer": "G",
+     "rate": 27
+    },
+    "iv": {
+     "answer": "A",
+     "rate": 28
+    },
+    "v": {
+     "answer": "F",
+     "rate": 40
+    },
+    "vi": {
+     "answer": "B",
+     "rate": 33
+    }
+   }
+  },
+  "_verify": {
+   "1": {
+    "reference": "2016 A MC4 form; design row Q1 (not a claimed original item number)",
+    "skeleton": "distinguish a classification from audience adaptation, effectiveness evaluation and route selection → compare scope across the five categories → identify the common organising principle",
+    "skeletonDiff": "Requires distinguishing four plausible editorial purposes rather than matching the wording of the title.",
+    "difficultyRationale": "All four purposes are compatible with individual entries; candidates must establish that the article classifies guidance methods without systematically tailoring, ranking or recommending them.",
+    "referenceSkeleton": "Form-level comparison only: identify a described practice / interpret the feature on luck (as applicable); exact original item chain not supplied in the KB."
+   },
+   "2": {
+    "reference": "2016 A TFNG form; design row Q2 (not a claimed original item number)",
+    "skeleton": "separate the counter’s counting convention from an unreported check on the listener → judge the latter NG while retaining the other claims",
+    "skeletonDiff": "Uses the confirmation procedure from a nearby entry as a plausible but unreported action for another entry.",
+    "difficultyRationale": "The sequence of the examiner’s two actions is explicitly reversed. An adjacent entry describes a similar check, but the counter’s response procedure is unreported. Copying a movement is directly described by the imitator.",
+    "referenceSkeleton": "Form-level comparison only: identify a described practice / interpret the feature on luck (as applicable); exact original item chain not supplied in the KB."
+   },
+   "3": {
+    "reference": "2016 A GAP_TEXT form; design row Q3 (not a claimed original item number)",
+    "skeleton": "apply each of three methods to a novel failure or success scenario → infer the governing quantity, representation trade-off or skill → retrieve the exact word with the required syntax",
+    "skeletonDiff": "Requires a conditional application and a judgement about what a successful outcome does not demonstrate before locating a word.",
+    "difficultyRationale": "Infer why equal distances do not justify equal travel-time expectations when the effort differs, then identify the resulting defect in the promised time. Distinguish equal drawn lengths from equal physical lengths; recover the underlying representational principle. Infer that one successful trip under guidance cannot establish independent navigation, then retrieve the abstract noun.",
+    "referenceSkeleton": "Form-level comparison only: identify a described practice / interpret the feature on luck (as applicable); exact original item chain not supplied in the KB."
+   },
+   "4": {
+    "reference": "2016 A VOCAB_FIND form; design row Q4 (not a claimed original item number)",
+    "skeleton": "infer the contrast between seeming simplicity and an actual decision → retrieve the adjective; distinguish angular direction from the orientation process → retrieve the noun",
+    "skeletonDiff": "Distinguishes two context-dependent senses using contrast and a technical category, rather than identifying a named practice.",
+    "difficultyRationale": "The candidate must distinguish the seeming quality of an instruction from its actual simplicity and select the adjective rather than the verb describing concealment. The candidate must recognise a technical sense of an ordinary noun and distinguish the angular direction itself from orientation, the process of finding one’s direction.",
+    "referenceSkeleton": "Form-level comparison only: identify a described practice / interpret the feature on luck (as applicable); exact original item chain not supplied in the KB."
+   },
+   "5": {
+    "reference": "2016 A MATCH form; design row Q5 (not a claimed original item number)",
+    "skeleton": "identify the kind of response needed before guidance continues → contrast it with reproduction of a movement → test whether the same description survives reversal of facing direction → choose the fixed-frame method",
+    "skeletonDiff": "Places the imitator alongside two methods that share response checking or orientation; identification depends on the distinguishing criterion rather than an object keyword.",
+    "difficultyRationale": "Two options involve a response from the listener; the candidate must discriminate object identification from imitating motion. Two orientation-related methods differ in whether the frame rotates with the listener; infer the invariant frame.",
+    "referenceSkeleton": "Form-level comparison only: identify a described practice / interpret the feature on luck (as applicable); exact original item chain not supplied in the KB."
+   },
+   "6": {
+    "reference": "2016 A MC4 form; design row Q6 (not a claimed original item number)",
+    "skeleton": "trace successful instructions → obstruction → inability to adapt → identify function of opening",
+    "skeletonDiff": "Uses a failed route following episode to motivate a distinction, instead of introducing an experimental claim.",
+    "difficultyRationale": "Requires explaining the function of the incident rather than selecting its most visible detail.",
+    "referenceSkeleton": "Form-level comparison only: identify a described practice / interpret the feature on luck (as applicable); exact original item chain not supplied in the KB."
+   },
+   "7": {
+    "reference": "2016 A REF form; design row Q7 (not a claimed original item number)",
+    "skeleton": "locate the change from third-person account to first-person plural speech → resolve the speaker and the other participant from the preceding incident → supply both",
+    "skeletonDiff": "Requires reconstructing a plural speech-group from two separately introduced people rather than locating a single noun.",
+    "difficultyRationale": "A complete response requires both the speaker and the colleague; candidates may give only the designer or a vague group of employees, since there is no adjacent plural antecedent.",
+    "referenceSkeleton": "Form-level comparison only: identify a described practice / interpret the feature on luck (as applicable); exact original item chain not supplied in the KB."
+   },
+   "8": {
+    "reference": "2016 A SA form; design row Q8 (not a claimed original item number)",
+    "skeleton": "identify why a distinctive gate fails the proposed task → apply Dorr’s two-sided criterion to a different object → specify its visibility before and after turning",
+    "skeletonDiff": "Transfers a stated criterion to a new competing-landmark case rather than naming a recommended property directly.",
+    "difficultyRationale": "Candidates must realise that distinctiveness alone is insufficient, and transfer the two-sided visibility condition to the roof; the example provides some contextual support.",
+    "referenceSkeleton": "Form-level comparison only: identify a described practice / interpret the feature on luck (as applicable); exact original item chain not supplied in the KB."
+   },
+   "9": {
+    "reference": "2016 A GAP_OWN form; design row Q9 (not a claimed original item number)",
+    "skeleton": "convert rehearsal contrast into a purpose clause → infer missing recovery ability → produce two grammatical verb phrases",
+    "skeletonDiff": "Requires contrasting what rehearsal develops and what it fails to develop.",
+    "difficultyRationale": "Both gaps demand paraphrase and a grammatical fit rather than a copied noun.",
+    "referenceSkeleton": "Form-level comparison only: identify a described practice / interpret the feature on luck (as applicable); exact original item chain not supplied in the KB."
+   },
+   "10": {
+    "reference": "2016 A VOCAB_FIND form; design row Q10 (not a claimed original item number)",
+    "skeleton": "infer non-financial expenditure of effort → match figurative noun → verify against context",
+    "skeletonDiff": "Recovers an economic metaphor applied to route learning, rather than a literal term.",
+    "difficultyRationale": "The financial association of the target word may obscure its figurative use.",
+    "referenceSkeleton": "Form-level comparison only: identify a described practice / interpret the feature on luck (as applicable); exact original item chain not supplied in the KB."
+   },
+   "11": {
+    "reference": "2024 A Q11 PROOF form (supplementary analogue; Part A overall uses 2016 form)",
+    "skeleton": "reconstruct the order of departure, start point, evidence collection and recording → distinguish a valid paraphrase from inversions → infer the effect of selective repetition on rehearsal length → replace one word per faulty line",
+    "skeletonDiff": "The final line requires a consequence about relative rehearsal length absent from the literal source, and the other lines recast stages as timing or expectation relationships.",
+    "difficultyRationale": "Invert the orientation of departure rather than copy the original wording. Recognise that an entrance-based rehearsal excludes starting at the nearest turning point, without inventing a correction. Reconstruct evidence timing and recognise either permissible single-word repair. Infer which obstacles are selected, then supply a grammatical replacement verb. Translate selective repetition into a relative distance and supply the correct comparative rather than a source word.",
+    "referenceSkeleton": "Check each summary line against source → replace one erroneous word or mark a correct line; KB confirms type and five marks, not exact original content."
+   },
+   "12": {
+    "reference": "2016 A TFNG form; design row Q12 (not a claimed original item number)",
+    "skeleton": "infer detour affordance → distinguish an unreported relative floor of two entrances from the reported difference between pedestrian and customer → reject timing reversal",
+    "skeletonDiff": "The NG claim combines two reported themes into a relationship that is not actually established.",
+    "difficultyRationale": "Infer the detour implication directly from the contrast between spatial arrangement and learned turn order. Distinguish an unreported floor relationship between entrances from the floor mismatch in the anecdote. The timing of the second-entrance check is explicitly contradicted.",
+    "referenceSkeleton": "Form-level comparison only: identify a described practice / interpret the feature on luck (as applicable); exact original item chain not supplied in the KB."
+   },
+   "13": {
+    "reference": "2016 A TABLE form; design row Q13 (not a claimed original item number)",
+    "skeleton": "compare three methods through five application cases → infer the omitted vertical movement, tolerated distortion, connectivity relationship and validity of an expectation → locate the exact noun for each case",
+    "skeletonDiff": "The revised table interprets hypothetical performances rather than extracting nouns from a reproduction of the original sentences.",
+    "difficultyRationale": "Infer the omitted change in elevation from the two remembered turns and find the noun. Separate distortion of scale from preserved relationships and locate the precise plural noun. Infer a relationship rather than the physical structure that provides it; several nearby nouns are tempting. Distinguish an after-the-event report from a genuine prior expectation and select the precise noun.",
+    "referenceSkeleton": "Form-level comparison only: identify a described practice / interpret the feature on luck (as applicable); exact original item chain not supplied in the KB."
+   },
+   "14": {
+    "reference": "2016 A OPEN form; design row Q14 (not a claimed original item number)",
+    "skeleton": "evaluate a walker’s claim of prior success → separate successful arrival from tested expectations and recognition from relational knowledge → link each flaw to the exercise → state a supported negative stance",
+    "skeletonDiff": "The task refutes a counterargument with two applied reasons, rather than listing two benefits.",
+    "difficultyRationale": "Refute the success premise by identifying potentially unnoticed misconceptions and the value of testing before they harden. Refute the recognition premise by distinguishing individual object knowledge from relational spatial knowledge, and link it to the exercise.",
+    "referenceSkeleton": "Form-level comparison only: identify a described practice / interpret the feature on luck (as applicable); exact original item chain not supplied in the KB."
+   },
+   "15": {
+    "reference": "2016 A REF form; design row Q15 (not a claimed original item number)",
+    "skeleton": "resolve generic second person using the contrast between guide and newcomer",
+    "skeletonDiff": "Generic-role reference instead of pointing to an object or named person.",
+    "difficultyRationale": "The generic pronoun tempts candidates to answer the reader or Fane.",
+    "referenceSkeleton": "Form-level comparison only: identify a described practice / interpret the feature on luck (as applicable); exact original item chain not supplied in the KB."
+   },
+   "16": {
+    "reference": "2016 A SA form; design row Q16 (not a claimed original item number)",
+    "skeleton": "connect omitted staircase to wrong door → generalise from outcome to guide’s blind spot",
+    "skeletonDiff": "Interprets a concrete communication failure instead of identifying a stated fact.",
+    "difficultyRationale": "The example needs to be generalised to a communication problem.",
+    "referenceSkeleton": "Form-level comparison only: identify a described practice / interpret the feature on luck (as applicable); exact original item chain not supplied in the KB."
+   },
+   "17": {
+    "reference": "2016 A FIG form; design row Q17 (not a claimed original item number)",
+    "skeleton": "interpret garment construction → map spare material to surplus spatial understanding → map alterations to changed route",
+    "skeletonDiff": "Requires the source and target domains of an extended analogy rather than naming the metaphor.",
+    "difficultyRationale": "A literal reading or vague statement about flexibility is insufficient.",
+    "referenceSkeleton": "Form-level comparison only: identify a described practice / interpret the feature on luck (as applicable); exact original item chain not supplied in the KB."
+   },
+   "18": {
+    "reference": "2016 A MC4 form; design row Q18 (not a claimed original item number)",
+    "skeleton": "separate the club’s aim from its compulsory uniform method → apply the writer’s qualified endorsement to both → discriminate four responses",
+    "skeletonDiff": "Requires transferring the writer’s final qualification to an institutional proposal, rather than matching attitude adjectives.",
+    "difficultyRationale": "The candidate must distinguish endorsement of adaptable knowledge from endorsement of standardised teaching; each option contains a concession but locates it differently.",
+    "referenceSkeleton": "Form-level comparison only: identify a described practice / interpret the feature on luck (as applicable); exact original item chain not supplied in the KB."
+   },
+   "19": {
+    "reference": "2016 A CROSS form; design row Q19 (not a claimed original item number)",
+    "skeleton": "compare entry goals with feature’s qualified position → identify conflict with independence → cite supporting contrast",
+    "skeletonDiff": "Transfers the writer’s principle to a separate listicle and demands evidence rather than matching a picture.",
+    "difficultyRationale": "The candidate must distinguish limited usefulness from direct opposition to the author’s view.",
+    "referenceSkeleton": "Form-level comparison only: identify a described practice / interpret the feature on luck (as applicable); exact original item chain not supplied in the KB."
+   },
+   "20": {
+    "reference": "2016 A OPEN form; design row Q20 (not a claimed original item number)",
+    "skeleton": "reconstruct the implied premise of the customer’s proposed solution → distinguish precision within a plane from information about another dimension → express why the premise fails",
+    "skeletonDiff": "Requires identifying a hidden premise in a counterfactual technological improvement, rather than restating the reported error.",
+    "difficultyRationale": "Candidates must infer the unstated assumption that improving precision in one kind of location information is sufficient to establish access on the correct level; merely recounting the anecdote or saying that phones can be inaccurate does not identify that assumption.",
+    "referenceSkeleton": "Form-level comparison only: identify a described practice / interpret the feature on luck (as applicable); exact original item chain not supplied in the KB."
+   },
+   "21": {
+    "reference": "2016 A PURPOSE form; design row Q21 (not a claimed original item number)",
+    "skeleton": "integrate opening difficulty, methods, and concluding qualification → state explanatory aim",
+    "skeletonDiff": "Synthesises the progression from experience to practical implications, rather than identifying a listicle category.",
+    "difficultyRationale": "A narrow answer about a single technique or technology misses the central explanatory aim.",
+    "referenceSkeleton": "Form-level comparison only: identify a described practice / interpret the feature on luck (as applicable); exact original item chain not supplied in the KB."
+   },
+   "22": {
+    "reference": "2016 A MATCH form; design row Q22 (not a claimed original item number)",
+    "skeleton": "infer each speaker’s response to an unreported constraint → distinguish information selected by visit stage from fidelity to client wording → infer participation constraint from tour arrangements → eliminate unsupported statement",
+    "skeletonDiff": "Transfers subsidiary preferences into hypothetical situations rather than matching a near-verbatim quotation.",
+    "difficultyRationale": "Transfer a visit-dependent information preference into a limited-records scenario; distinguish it from preserving a customer’s wording. Infer fidelity to the customer’s original account rather than a preference for particular content. Infer why the number of people affects the participation of quieter individuals, rather than merely identify a group-size preference.",
+    "referenceSkeleton": "Form-level comparison only: identify a described practice / interpret the feature on luck (as applicable); exact original item chain not supplied in the KB."
+   },
+   "23": {
+    "reference": "2014 B1 GAP_TEXT form; design row Q23 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: identify initiative details or connect the columnist’s experience to the initiative. Exact original item chain is not supplied in the KB.",
+    "skeleton": "distinguish retrospective purpose from predictions → identify the cost category excluded for archive users",
+    "skeletonDiff": "Separates the function of the archive from a particular financial condition.",
+    "difficultyRationale": "The negative contrast identifies the activity the project does not undertake. Distinguish recurring archive access charges from the access card charge.",
+    "unitRationales": [
+     "The negative contrast identifies the activity the project does not undertake.",
+     "Distinguish recurring archive access charges from the access card charge."
+    ]
+   },
+   "24": {
+    "reference": "2014 B1 MC4 form; design row Q24 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: identify initiative details or connect the columnist’s experience to the initiative. Exact original item chain is not supplied in the KB.",
+    "skeleton": "apply roof-access and induction conditions to applicants → exclude candidates meeting only one",
+    "skeletonDiff": "Uses eligibility scenarios with two conditions rather than listing participants.",
+    "difficultyRationale": "Each option varies one condition; the role and the training requirement are explicit.",
+    "unitRationales": [
+     "Each option varies one condition; the role and the training requirement are explicit."
+    ]
+   },
+   "25": {
+    "reference": "2014 B1 TFNG form; design row Q25 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: identify initiative details or connect the columnist’s experience to the initiative. Exact original item chain is not supplied in the KB.",
+    "skeleton": "separate rounding convention, instrument handling and cloud estimate policy → decide entailment or absence of detail",
+    "skeletonDiff": "Requires applying procedures to a boundary reading and distinguishing a missing equipment specification.",
+    "difficultyRationale": "Apply explicit tie-breaking rule to a value halfway between marks. Instrument must remain in its shelter; the statement reverses the procedure. A gauge reading position is specified but the material is not.",
+    "unitRationales": [
+     "Apply explicit tie-breaking rule to a value halfway between marks.",
+     "Instrument must remain in its shelter; the statement reverses the procedure.",
+     "A gauge reading position is specified but the material is not."
+    ]
+   },
+   "26": {
+    "reference": "2014 B1 TABLE form; design row Q26 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: identify initiative details or connect the columnist’s experience to the initiative. Exact original item chain is not supplied in the KB.",
+    "skeleton": "translate five field incidents into the relevant column or prescribed label → distinguish duration, visibility, condition, retention and relocation",
+    "skeletonDiff": "Converts operational exceptions into log entries rather than copying a single activity list.",
+    "difficultyRationale": "Distinguish time of reading from length of collection. Apply the restricted-sky criterion to an obstruction. Convert physical movement of the gauge into its specified condition label. Identify the preserved object required for a future query; the submitted copy is not available. Differentiate temporary relocation from an instrument fault.",
+    "unitRationales": [
+     "Distinguish time of reading from length of collection.",
+     "Apply the restricted-sky criterion to an obstruction.",
+     "Convert physical movement of the gauge into its specified condition label.",
+     "Identify the preserved object required for a future query; the submitted copy is not available.",
+     "Differentiate temporary relocation from an instrument fault."
+    ]
+   },
+   "27": {
+    "reference": "2014 B1 VOCAB_FIND form; design row Q27 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: identify initiative details or connect the columnist’s experience to the initiative. Exact original item chain is not supplied in the KB.",
+    "skeleton": "identify the treatment of a questionable measurement → distinguish the act of drawing attention from replacement or judgement",
+    "skeletonDiff": "Tests ordinary noun used as a procedural verb.",
+    "difficultyRationale": "The target is an everyday noun used as a verb; the contrast with replacement limits the meaning.",
+    "unitRationales": [
+     "The target is an everyday noun used as a verb; the contrast with replacement limits the meaning."
+    ]
+   },
+   "28": {
+    "reference": "2014 B1 REF form; design row Q28 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: identify initiative details or connect the columnist’s experience to the initiative. Exact original item chain is not supplied in the KB.",
+    "skeleton": "identify the demonstrative after a coordinated instruction → reconstruct both components of the procedure",
+    "skeletonDiff": "Requires recovering a whole action rather than the nearest noun.",
+    "difficultyRationale": "The nearest noun is column, but the demonstrative covers the two actions required when a site moves.",
+    "unitRationales": [
+     "The nearest noun is column, but the demonstrative covers the two actions required when a site moves."
+    ]
+   },
+   "29": {
+    "reference": "2014 B1 SA form; design row Q29 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: identify initiative details or connect the columnist’s experience to the initiative. Exact original item chain is not supplied in the KB.",
+    "skeleton": "separate positional restriction from immediate exit trigger → select the corresponding safety rules",
+    "skeletonDiff": "Asks for two distinct functions of safety rules rather than a general list.",
+    "difficultyRationale": "The positional restriction is explicit. The closure trigger is explicit but must not be confused with the cancellation rule.",
+    "unitRationales": [
+     "The positional restriction is explicit.",
+     "The closure trigger is explicit but must not be confused with the cancellation rule."
+    ]
+   },
+   "30": {
+    "reference": "2014 B1 GAP_OWN form; design row Q30 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: identify initiative details or connect the columnist’s experience to the initiative. Exact original item chain is not supplied in the KB.",
+    "skeleton": "distinguish within-site from between-site charts → transform availability and non-purpose into grammatical completions",
+    "skeletonDiff": "Tests an inverse condition and interpretation of what the charts do not measure.",
+    "difficultyRationale": "Must infer the negative condition from the positive availability rule. Must express the purpose excluded by the guide without copying the phrase.",
+    "unitRationales": [
+     "Must infer the negative condition from the positive availability rule.",
+     "Must express the purpose excluded by the guide without copying the phrase."
+    ]
+   },
+   "31": {
+    "reference": "2014 B1 MC4 form; design row Q31 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: identify initiative details or connect the columnist’s experience to the initiative. Exact original item chain is not supplied in the KB.",
+    "skeleton": "infer motive from the editor’s request and limitation of interview material → separate reporting purpose from personal habits",
+    "skeletonDiff": "Requires connecting a missing kind of evidence to a reporting decision.",
+    "difficultyRationale": "All motives are compatible with the occupation, but only the lack of personally collected material explains the decision.",
+    "unitRationales": [
+     "All motives are compatible with the occupation, but only the lack of personally collected material explains the decision."
+    ]
+   },
+   "32": {
+    "reference": "2014 B1 MATCH form; design row Q32 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: identify initiative details or connect the columnist’s experience to the initiative. Exact original item chain is not supplied in the KB.",
+    "skeleton": "translate four incidents into their practical consequences → locate diary weeks → exclude invented incident option",
+    "skeletonDiff": "Uses consequences rather than repeating the diary’s wording; the fourth option is unused.",
+    "difficultyRationale": "The improvised recording material is identifiable without repeating the original noun. Identify the agreement for a replacement observer rather than an actual missed visit. Connect the request for recovery to substitution of the measurement.",
+    "unitRationales": [
+     "The improvised recording material is identifiable without repeating the original noun.",
+     "Identify the agreement for a replacement observer rather than an actual missed visit.",
+     "Connect the request for recovery to substitution of the measurement."
+    ]
+   },
+   "33": {
+    "reference": "2014 B1 TFNG form; design row Q33 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: identify initiative details or connect the columnist’s experience to the initiative. Exact original item chain is not supplied in the KB.",
+    "skeleton": "separate proposed arrangement from actual execution → infer limits of an aggregate → distinguish original record from substituted station value",
+    "skeletonDiff": "Tests status of plans, time aggregation and review outcome.",
+    "difficultyRationale": "The agreement does not establish whether another observer actually attended. A combined total cannot establish which evening contributed more; narrator explicitly could not tell. The original figure was preserved in the notebook, contradicting its loss; the reader must track the two different sources.",
+    "unitRationales": [
+     "The agreement does not establish whether another observer actually attended.",
+     "A combined total cannot establish which evening contributed more; narrator explicitly could not tell.",
+     "The original figure was preserved in the notebook, contradicting its loss; the reader must track the two different sources."
+    ]
+   },
+   "34": {
+    "reference": "2014 B1 VOCAB_FIND form; design row Q34 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: identify initiative details or connect the columnist’s experience to the initiative. Exact original item chain is not supplied in the KB.",
+    "skeleton": "interpret an evaluative verb and a metaphorical adjective → test substitution in each respective clause",
+    "skeletonDiff": "Tests two different parts of speech in context, not merely rare synonyms.",
+    "difficultyRationale": "Must distinguish dismissing something as unimportant from reducing a price. Must interpret limited expressive range rather than physical thickness.",
+    "unitRationales": [
+     "Must distinguish dismissing something as unimportant from reducing a price.",
+     "Must interpret limited expressive range rather than physical thickness."
+    ]
+   },
+   "35": {
+    "reference": "2014 B1 REF form; design row Q35 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: identify initiative details or connect the columnist’s experience to the initiative. Exact original item chain is not supplied in the KB.",
+    "skeleton": "trace a singular pronoun past the contrast with the rest of the sky → recover the object evaluated",
+    "skeletonDiff": "Requires excluding sky as an embedded noun.",
+    "difficultyRationale": "The closest noun is sky, but the subject of the concession is a cloud feature.",
+    "unitRationales": [
+     "The closest noun is sky, but the subject of the concession is a cloud feature."
+    ]
+   },
+   "36": {
+    "reference": "2014 B1 SA form; design row Q36 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: identify initiative details or connect the columnist’s experience to the initiative. Exact original item chain is not supplied in the KB.",
+    "skeleton": "distinguish metadata errors from incorrect numerical measurement → specify each mismatch",
+    "skeletonDiff": "Requires naming both incorrect labels and their intended meanings.",
+    "difficultyRationale": "Must specify home arrival time was used instead of observation time. Must distinguish a mistaken unit label from numerical conversion.",
+    "unitRationales": [
+     "Must specify home arrival time was used instead of observation time.",
+     "Must distinguish a mistaken unit label from numerical conversion."
+    ]
+   },
+   "37": {
+    "reference": "2014 B1 OPEN form; design row Q37 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: identify initiative details or connect the columnist’s experience to the initiative. Exact original item chain is not supplied in the KB.",
+    "skeleton": "infer priority from conflict between attractive presentation and comparable sample → justify with editorial choice",
+    "skeletonDiff": "Requires evaluation of a trade-off rather than selecting a positive or negative emotion.",
+    "difficultyRationale": "Position must distinguish editorial appeal from reliable evidence. Must explain why the alternative would mislead and link that to the chosen account, not just say data differed.",
+    "unitRationales": [
+     "Position must distinguish editorial appeal from reliable evidence.",
+     "Must explain why the alternative would mislead and link that to the chosen account, not just say data differed."
+    ]
+   },
+   "38": {
+    "reference": "2014 B1 GAP_TEXT form; design row Q38 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: identify initiative details or connect the columnist’s experience to the initiative. Exact original item chain is not supplied in the KB.",
+    "skeleton": "distinguish the editorial presentation consequence from the methodological concern → identify what the notebook became → infer the condition for retaining incomplete records",
+    "skeletonDiff": "Tests transformation of descriptions into an account of changed reporting priorities.",
+    "difficultyRationale": "The candidate can infer the production problem from the editor’s remark, with only a small grammatical transformation. Discriminate an accumulated history from the individual record or entry. Interpret the condition for retaining incomplete observations as visible limitations.",
+    "unitRationales": [
+     "The candidate can infer the production problem from the editor’s remark, with only a small grammatical transformation.",
+     "Discriminate an accumulated history from the individual record or entry.",
+     "Interpret the condition for retaining incomplete observations as visible limitations."
+    ]
+   },
+   "39": {
+    "reference": "2014 B1 MC4 form; design row Q39 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: identify initiative details or connect the columnist’s experience to the initiative. Exact original item chain is not supplied in the KB.",
+    "skeleton": "compare four interpretations of imperfect records → infer change in standard of value from last entry",
+    "skeletonDiff": "Evaluates an implied shift in the columnist’s attitude rather than describing the activity.",
+    "difficultyRationale": "Candidates must distinguish acceptance of documented uncertainty from improving measurement or repairing the archive.",
+    "unitRationales": [
+     "Candidates must distinguish acceptance of documented uncertainty from improving measurement or repairing the archive."
+    ]
+   },
+   "40": {
+    "reference": "2014 B1 CROSS form; design row Q40 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: identify initiative details or connect the columnist’s experience to the initiative. Exact original item chain is not supplied in the KB.",
+    "skeleton": "match the guide’s review procedure to the columnist’s substitution → identify its administrative effect",
+    "skeletonDiff": "Connects an exception protocol and the actual consequence rather than identifying a shared topic.",
+    "difficultyRationale": "Both the broken rule and specific consequence must be recovered from different genres.",
+    "unitRationales": [
+     "Both the broken rule and specific consequence must be recovered from different genres."
+    ]
+   },
+   "41": {
+    "reference": "2014 B1 OPEN form; design row Q41 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: identify initiative details or connect the columnist’s experience to the initiative. Exact original item chain is not supplied in the KB.",
+    "skeleton": "interpret an unused physical space as evidence of behaviour beyond the stated trial duration",
+    "skeletonDiff": "Asks for a future intention inferred from a small detail rather than the explicitly stated changed attitude.",
+    "difficultyRationale": "The candidate has to infer continued participation after the assigned month, not merely explain the question mark.",
+    "unitRationales": [
+     "The candidate has to infer continued participation after the assigned month, not merely explain the question mark."
+    ]
+   },
+   "42": {
+    "reference": "2014 B1 REF form; design row Q42 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: identify initiative details or connect the columnist’s experience to the initiative. Exact original item chain is not supplied in the KB.",
+    "skeleton": "identify object of retention from the preceding contrast → distinguish an incomplete entry from the entire notebook",
+    "skeletonDiff": "Requires resolving a generic singular object rather than finding a named person.",
+    "difficultyRationale": "The notebook and the entry are both present, but the qualification concerns the latter.",
+    "unitRationales": [
+     "The notebook and the entry are both present, but the qualification concerns the latter."
+    ]
+   },
+   "43": {
+    "reference": "2014 B1 GIST form; design row Q43 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: identify initiative details or connect the columnist’s experience to the initiative. Exact original item chain is not supplied in the KB.",
+    "skeleton": "integrate initial reporting motive, correction and final acceptance of limited evidence → formulate a title",
+    "skeletonDiff": "Requires creating a title that conveys the narrative development, not selecting a supplied summary.",
+    "difficultyRationale": "A title about recording weather is insufficient; must convey a shift towards responsible documentation of uncertainty.",
+    "unitRationales": [
+     "A title about recording weather is insufficient; must convey a shift towards responsible documentation of uncertainty."
+    ]
+   },
+   "44": {
+    "reference": "2014 B1 MATCH form; design row Q44 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: identify initiative details or connect the columnist’s experience to the initiative. Exact original item chain is not supplied in the KB.",
+    "skeleton": "infer each reader’s practical goal → identify which genre/section supplies the necessary evidence → eliminate a nearby but inadequate section",
+    "skeletonDiff": "Uses reader needs rather than retelling what the four paragraphs say.",
+    "difficultyRationale": "Distinguish a policy for anomalous data from the columnist’s example of metadata errors. Distinguish roof access advice from eligibility for a support role. Distinguish a first-hand example of a misleading inter-site comparison from chart access rules.",
+    "unitRationales": [
+     "Distinguish a policy for anomalous data from the columnist’s example of metadata errors.",
+     "Distinguish roof access advice from eligibility for a support role.",
+     "Distinguish a first-hand example of a misleading inter-site comparison from chart access rules."
+    ]
+   },
+   "45": {
+    "reference": "2015 B2 TFNG form; design row Q45 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: interpret the feature’s educational argument or compare reader viewpoints. Exact original item chain is not supplied in the KB.",
+    "skeleton": "classify the writer’s failed short record against two kinds of recall → judge a claimed priority by integrating the opening criticism with the declared enquiry → distinguish a missing follow-up detail and an explicit contrast",
+    "skeletonDiff": "Requires applying the distinction about retention to the anecdote and testing an alleged priority across paragraphs, rather than evaluating isolated statements.",
+    "difficultyRationale": "The candidate has to connect the short personal account with the next-morning failure and classify that experience using the later distinction between unaided retention and reconstruction. The opening anecdote is accessible, but brevity can be mistaken for evidence of understanding. The lengthy record includes irrelevant material, but whether its owner reviewed it later is unspecified. The contrast between unaided recall and reconstruction from a record is explicit. The statement reverses the hierarchy between judging a finished product and investigating its production and subsequent use. It requires integrating the objection in paragraph 1 and the declared scope in paragraph 2 rather than responding to an absolute adjective.",
+    "unitRationales": [
+     "The candidate has to connect the short personal account with the next-morning failure and classify that experience using the later distinction between unaided retention and reconstruction. The opening anecdote is accessible, but brevity can be mistaken for evidence of understanding.",
+     "The lengthy record includes irrelevant material, but whether its owner reviewed it later is unspecified.",
+     "The contrast between unaided recall and reconstruction from a record is explicit.",
+     "The statement reverses the hierarchy between judging a finished product and investigating its production and subsequent use. It requires integrating the objection in paragraph 1 and the declared scope in paragraph 2 rather than responding to an absolute adjective."
+    ]
+   },
+   "46": {
+    "reference": "2015 B2 MC4 form; design row Q46 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: interpret the feature’s educational argument or compare reader viewpoints. Exact original item chain is not supplied in the KB.",
+    "skeleton": "test each proposed explanation against the removal of competing activities → identify the one that leaves the central question unexplained",
+    "skeletonDiff": "Asks candidates to isolate a causal explanation using a counterfactual rather than choose a conclusion.",
+    "difficultyRationale": "The paragraph explicitly narrows the rejected explanation but candidates must distinguish distraction from transcription speed.",
+    "unitRationales": [
+     "The paragraph explicitly narrows the rejected explanation but candidates must distinguish distraction from transcription speed."
+    ]
+   },
+   "47": {
+    "reference": "2015 B2 SA form; design row Q47 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: interpret the feature’s educational argument or compare reader viewpoints. Exact original item chain is not supplied in the KB.",
+    "skeleton": "exclude shared baseline activities from a mixed account of design and findings → isolate two remaining common conditions → specify presentation medium and assessment-time restriction without category prompts",
+    "skeletonDiff": "Selects and specifies unlabelled shared conditions from competing methodological and outcome information, instead of following named categories.",
+    "difficultyRationale": "Without a presentation category prompt, candidates have to screen out the note-taking media, question categories and experimental outcome, then supply the recorded nature of the talks. The evidence is explicit once the relevant procedure is selected. The same screening is necessary for the test condition; a response stating merely that notes were absent or that participants took a test is insufficient because the timing of the restriction matters.",
+    "unitRationales": [
+     "Without a presentation category prompt, candidates have to screen out the note-taking media, question categories and experimental outcome, then supply the recorded nature of the talks. The evidence is explicit once the relevant procedure is selected.",
+     "The same screening is necessary for the test condition; a response stating merely that notes were absent or that participants took a test is insufficient because the timing of the restriction matters."
+    ]
+   },
+   "48": {
+    "reference": "2015 B2 VOCAB_MEAN form; design row Q48 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: interpret the feature’s educational argument or compare reader viewpoints. Exact original item chain is not supplied in the KB.",
+    "skeleton": "interpret a familiar financial noun in an abstract account of an explanation’s reception",
+    "skeletonDiff": "Requires a contextual meaning rather than recognition of a monetary use.",
+    "difficultyRationale": "The interpretation circulates beyond the laboratory; a financial definition cannot fit the subsequent example.",
+    "unitRationales": [
+     "The interpretation circulates beyond the laboratory; a financial definition cannot fit the subsequent example."
+    ]
+   },
+   "49": {
+    "reference": "2015 B2 TABLE form; design row Q49 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: interpret the feature’s educational argument or compare reader viewpoints. Exact original item chain is not supplied in the KB.",
+    "skeleton": "locate the time and basis of each proposed benefit → infer material retained and lost → separate a reported recording volume from fidelity to speech using a length-independent comparison",
+    "skeletonDiff": "Contrasts two observed characteristics of the same notes as well as comparing proposed functions; the final cell needs a comparative claim rather than a noun.",
+    "difficultyRationale": "Infer that encoding occurs while choosing what to write, not while revising. Infer why limited recording capacity prompts a decision about essential ideas, rather than treating speed as the benefit. The benefit is recall/understanding without the document, not later retrieval from it. The external record may contain material whose importance is only realised later; avoid claiming that more is always better. The scaffold supplies the cost of transcription and asks only for the explicit relationship between ideas, allowing direct recognition of connecting. An incomplete record can omit supporting evidence despite remembered conclusion. Students must separate coverage of lecture content from closeness to the speaker’s actual expression, interpret the length-ignored comparison and produce a comparative proposition. The evidence is in a single sentence, so the challenge remains bounded.",
+    "unitRationales": [
+     "Infer that encoding occurs while choosing what to write, not while revising.",
+     "Infer why limited recording capacity prompts a decision about essential ideas, rather than treating speed as the benefit.",
+     "The benefit is recall/understanding without the document, not later retrieval from it.",
+     "The external record may contain material whose importance is only realised later; avoid claiming that more is always better.",
+     "The scaffold supplies the cost of transcription and asks only for the explicit relationship between ideas, allowing direct recognition of connecting.",
+     "An incomplete record can omit supporting evidence despite remembered conclusion.",
+     "Students must separate coverage of lecture content from closeness to the speaker’s actual expression, interpret the length-ignored comparison and produce a comparative proposition. The evidence is in a single sentence, so the challenge remains bounded."
+    ]
+   },
+   "50": {
+    "reference": "2015 B2 OPEN form; design row Q50 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: interpret the feature’s educational argument or compare reader viewpoints. Exact original item chain is not supplied in the KB.",
+    "skeleton": "reject the proposed conclusion → separate what a failure to replicate establishes from the absent opportunity for later study",
+    "skeletonDiff": "Requires two independent limitations of inference, not just the reported result.",
+    "difficultyRationale": "Must distinguish absence of replicated advantage from proof of equal effectiveness. Must identify the untested later-use process and link it to the long-term claim.",
+    "unitRationales": [
+     "Must distinguish absence of replicated advantage from proof of equal effectiveness.",
+     "Must identify the untested later-use process and link it to the long-term claim."
+    ]
+   },
+   "51": {
+    "reference": "2015 B2 REF form; design row Q51 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: interpret the feature’s educational argument or compare reader viewpoints. Exact original item chain is not supplied in the KB.",
+    "skeleton": "recover the two contrasted processes from a pair of hypothetical cases rather than the two people",
+    "skeletonDiff": "Requires resolving a collective expression through the abstract distinction.",
+    "difficultyRationale": "The paragraph starts with two students; the phrase refers to the two processes distinguished immediately before it.",
+    "unitRationales": [
+     "The paragraph starts with two students; the phrase refers to the two processes distinguished immediately before it."
+    ]
+   },
+   "52": {
+    "reference": "2015 B2 FIG form; design row Q52 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: interpret the feature’s educational argument or compare reader viewpoints. Exact original item chain is not supplied in the KB.",
+    "skeleton": "map the officer’s examination to selection and processing → map rejected goods to needed information → infer why quantity cannot indicate quality",
+    "skeletonDiff": "Requires three independent mappings including a limitation of the metaphorical measure.",
+    "difficultyRationale": "Must explain the examination as active evaluation of lecture information rather than merely write that the officer is a student. Must connect rejected goods to information that may turn out to be needed later. Must infer why the quantity of notes is a poor measure of the quality of mental judgement.",
+    "unitRationales": [
+     "Must explain the examination as active evaluation of lecture information rather than merely write that the officer is a student.",
+     "Must connect rejected goods to information that may turn out to be needed later.",
+     "Must infer why the quantity of notes is a poor measure of the quality of mental judgement."
+    ]
+   },
+   "53": {
+    "reference": "2015 B2 GAP_TEXT form; design row Q53 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: interpret the feature’s educational argument or compare reader viewpoints. Exact original item chain is not supplied in the KB.",
+    "skeleton": "infer the independent instructional manipulation from a matched-method contrast → distinguish initial processing and later study → infer what gives isolated facts joint meaning → retrieve the scope word",
+    "skeletonDiff": "Uses a hypothetical comparison and the functional role of linked facts rather than copied collocations.",
+    "difficultyRationale": "The hypothetical matched recording-method comparison requires identifying a separate instructional variable. Method and content are grammatical alternatives but do not satisfy the proposed manipulation; the exact word must then be recovered. Infer the second process to isolate from initial information processing. The completion asks what makes separate facts intelligible together, so a learner must infer the concept-level requirement instead of completing a familiar phrase. Effects and differences fit the grammar but describe other distinctions in the paragraph. Recover the bounded nature of an advantage rather than the tentative conclusion.",
+    "unitRationales": [
+     "The hypothetical matched recording-method comparison requires identifying a separate instructional variable. Method and content are grammatical alternatives but do not satisfy the proposed manipulation; the exact word must then be recovered.",
+     "Infer the second process to isolate from initial information processing.",
+     "The completion asks what makes separate facts intelligible together, so a learner must infer the concept-level requirement instead of completing a familiar phrase. Effects and differences fit the grammar but describe other distinctions in the paragraph.",
+     "Recover the bounded nature of an advantage rather than the tentative conclusion."
+    ]
+   },
+   "54": {
+    "reference": "2015 B2 VOCAB_FIND form; design row Q54 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: interpret the feature’s educational argument or compare reader viewpoints. Exact original item chain is not supplied in the KB.",
+    "skeleton": "identify the figurative action of removing distinctions and the epistemic qualification of a conclusion → test contextual substitutions",
+    "skeletonDiff": "Uses a concrete verb in an abstract setting and a judgement adjective.",
+    "difficultyRationale": "Must map a physical change to loss of meaningful variation in test results. Must distinguish uncertainty pending evidence from a permanent limitation.",
+    "unitRationales": [
+     "Must map a physical change to loss of meaningful variation in test results.",
+     "Must distinguish uncertainty pending evidence from a permanent limitation."
+    ]
+   },
+   "55": {
+    "reference": "2015 B2 MC4 form; design row Q55 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: interpret the feature’s educational argument or compare reader viewpoints. Exact original item chain is not supplied in the KB.",
+    "skeleton": "compare the degree of permitted autonomy across four policies → distinguish purposes and modes of instruction → select the proposal preserving choice and development of judgement",
+    "skeletonDiff": "Competing choices all contain instruction; candidates must evaluate what that instruction is for and whether it restricts the chosen method.",
+    "difficultyRationale": "Every alternative includes instruction and some degree of choice. The candidate must decide whether choice is genuinely free and whether instruction develops judgement of usefulness rather than volume or a mandated technique.",
+    "unitRationales": [
+     "Every alternative includes instruction and some degree of choice. The candidate must decide whether choice is genuinely free and whether instruction develops judgement of usefulness rather than volume or a mandated technique."
+    ]
+   },
+   "56": {
+    "reference": "2015 B2 GAP_OWN form; design row Q56 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: interpret the feature’s educational argument or compare reader viewpoints. Exact original item chain is not supplied in the KB.",
+    "skeleton": "infer practical implications of disability and delayed discovery → express contrasting conditions grammatically",
+    "skeletonDiff": "Requires articulating concrete consequences of two educational constraints rather than substituting synonyms.",
+    "difficultyRationale": "Must specify the barrier for students, not just say they dislike a method. Must infer why checking the notes soon matters, not merely that notes can contain gaps.",
+    "unitRationales": [
+     "Must specify the barrier for students, not just say they dislike a method.",
+     "Must infer why checking the notes soon matters, not merely that notes can contain gaps."
+    ]
+   },
+   "57": {
+    "reference": "2015 B2 OPEN form; design row Q57 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: interpret the feature’s educational argument or compare reader viewpoints. Exact original item chain is not supplied in the KB.",
+    "skeleton": "identify each reader’s priority → compare immediate discussion with later reconstruction → justify a supported personal judgement",
+    "skeletonDiff": "Requires contrast and an evaluated choice, not attribution of a quotation.",
+    "difficultyRationale": "Fenn values thinking/discussion during the lesson above exhaustive recording. Verick values retaining precise instructions for understanding after class. Must name a reader and explain why the concrete experience supports the judgement.",
+    "unitRationales": [
+     "Fenn values thinking/discussion during the lesson above exhaustive recording.",
+     "Verick values retaining precise instructions for understanding after class.",
+     "Must name a reader and explain why the concrete experience supports the judgement."
+    ]
+   },
+   "58": {
+    "reference": "2015 B2 TONE form; design row Q58 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: interpret the feature’s educational argument or compare reader viewpoints. Exact original item chain is not supplied in the KB.",
+    "skeleton": "distinguish impatient rhetorical challenge from measured personal objection → label each voice separately",
+    "skeletonDiff": "Uses contrast between rhetorical forms and emotional intensity.",
+    "difficultyRationale": "The exclamation and rhetorical question indicate frustration or impatience, beyond mere disagreement. The second reader expresses concern through a polite appeal rather than ridicule.",
+    "unitRationales": [
+     "The exclamation and rhetorical question indicate frustration or impatience, beyond mere disagreement.",
+     "The second reader expresses concern through a polite appeal rather than ridicule."
+    ]
+   },
+   "59": {
+    "reference": "2015 B2 PURPOSE form; design row Q59 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: interpret the feature’s educational argument or compare reader viewpoints. Exact original item chain is not supplied in the KB.",
+    "skeleton": "integrate research distinction, classroom recommendations and disagreement → identify why the piece presents competing considerations",
+    "skeletonDiff": "Requires including the function of reader responses rather than describing the main article alone.",
+    "difficultyRationale": "A statement that it compares typing and writing misses the function of contrasting priorities; must articulate the issue.",
+    "unitRationales": [
+     "A statement that it compares typing and writing misses the function of contrasting priorities; must articulate the issue."
+    ]
+   },
+   "60": {
+    "reference": "2015 B2 MATCH form; design row Q60 (not a claimed original item number)",
+    "referenceSkeleton": "Form-level comparator only: interpret the feature’s educational argument or compare reader viewpoints. Exact original item chain is not supplied in the KB.",
+    "skeleton": "derive a two-paragraph argumentative trajectory for each section → distinguish partial matches across neighbouring arguments → reject a heading that converts an untested benefit into an established result",
+    "skeletonDiff": "Tests full section coverage and the status of the claims rather than lexical correspondence or a topical outlier.",
+    "difficultyRationale": "The opening examples must be linked to the two kinds of achievement, and distinguished from the similarly misleading outward evidence in paragraphs 9–10. Candidates must recognise the shift from a cause outside the act of note-making to one within it and connect this with the first experiment, rather than equate an experiment with proof. The heading must account for both the overextended public inference and the narrower proposed cognitive mechanism. The initial-experiment and external-store headings are plausible partial matches; this requires synthesis of the scope restriction and mechanism. The reader must integrate the value of a fuller external record with the fact that the replication cannot establish its later benefits; the unused heading deliberately turns the possible advantage into an established finding. Candidates distinguish outwardly similar omissions from their different mental causes, then connect the customs metaphor with the possible loss caused by exercising judgement. The opening-heading alternative is credible on the first paragraph alone. The final pair combines a design for stronger evidence with a classroom policy preserving autonomy and practice. Candidates must distinguish this forward-looking proposal from the earlier empirical account.",
+    "unitRationales": [
+     "The opening examples must be linked to the two kinds of achievement, and distinguished from the similarly misleading outward evidence in paragraphs 9–10.",
+     "Candidates must recognise the shift from a cause outside the act of note-making to one within it and connect this with the first experiment, rather than equate an experiment with proof.",
+     "The heading must account for both the overextended public inference and the narrower proposed cognitive mechanism. The initial-experiment and external-store headings are plausible partial matches; this requires synthesis of the scope restriction and mechanism.",
+     "The reader must integrate the value of a fuller external record with the fact that the replication cannot establish its later benefits; the unused heading deliberately turns the possible advantage into an established finding.",
+     "Candidates distinguish outwardly similar omissions from their different mental causes, then connect the customs metaphor with the possible loss caused by exercising judgement. The opening-heading alternative is credible on the first paragraph alone.",
+     "The final pair combines a design for stronger evidence with a classroom policy preserving autonomy and practice. Candidates must distinguish this forward-looking proposal from the earlier empirical account."
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,396 @@
+{
+ "paperTitleZh": "資訊及通訊科技 全新模擬卷 — 卷二",
+ "paperTitle": "",
+ "durationMinutes": 90,
+ "totalMarks": 60,
+ "questions": [
+  {
+   "questionNumber": 1,
+   "section": "A",
+   "categoryZh": "數據庫",
+   "categoryEn": "Databases",
+   "difficultyGrade": 4.5,
+   "figureSpecId": null,
+   "totalMarks": 15,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "一個手工皂熟成工場以 CURERACK 記錄每個熟成架，以 CURESCAN 記錄每次硬度檢查。兩表如下，已列出全部現有記錄。RackRef 和 SealRef 各自唯一、非空且固定；Bay 可重複。每個架的 RoundNo 由 1 開始獨立編配，不可重用。CURESCAN 的 RackRef 必須存在於 CURERACK。DayText 為固定長度 DD/MM/YYYY 字符串，按字符次序比較；日期有效。Hardness 為整數，未取得讀數時為 NULL。除 Hardness 外各欄均不可為 NULL。\n\n表 1：CURERACK（CURERACK）\nRackRef | SealRef | Bay\nR7 | S41 | K\nR9 | S63 | K\nR4 | S82 | M\nR6 | S95 | M\n\n表 2：CURESCAN（CURESCAN）\nRackRef | RoundNo | DayText | Hardness\nR7 | 1 | 07/09/2026 | 36\nR7 | 2 | 17/08/2026 | 48\nR7 | 3 | 18/09/2026 | \nR9 | 1 | 12/09/2026 | 42\nR9 | 2 | 17/09/2026 | 54\nR4 | 1 | 08/09/2026 | 30\nR4 | 2 | 17/09/2026 | 30\n職員建議以 SealRef 作 CURERACK 的主鍵碼，並以 RoundNo 作 CURESCAN 的主鍵碼。若須保留目前 CURESCAN 的欄位，寫出 CURERACK 的另一候選鍵碼、CURESCAN 的最小主鍵碼及使參照完整性成立的外鍵碼（包括被參照欄位）。 (3 分)",
+     "questionTextEn": "A handmade soap curing workshop records racks in CURERACK and hardness checks in CURESCAN. The tables show all current records. RackRef and SealRef are individually unique, non-null and fixed; Bay may repeat. RoundNo is assigned independently for each rack from 1 and cannot be reused. RackRef in CURESCAN must exist in CURERACK. DayText is a fixed-length DD/MM/YYYY string compared lexically; dates are valid. Hardness is an integer, or NULL if a reading has not been obtained. Other fields cannot be NULL.\n\nTable 1: CURERACK (CURERACK)\nRackRef | SealRef | Bay\nR7 | S41 | K\nR9 | S63 | K\nR4 | S82 | M\nR6 | S95 | M\n\nTable 2: CURESCAN (CURESCAN)\nRackRef | RoundNo | DayText | Hardness\nR7 | 1 | 07/09/2026 | 36\nR7 | 2 | 17/08/2026 | 48\nR7 | 3 | 18/09/2026 | \nR9 | 1 | 12/09/2026 | 42\nR9 | 2 | 17/09/2026 | 54\nR4 | 1 | 08/09/2026 | 30\nR4 | 2 | 17/09/2026 | 30\nA clerk proposes SealRef as the primary key of CURERACK and RoundNo as the primary key of CURESCAN. Keeping the current CURESCAN fields, give the other candidate key of CURERACK, the minimal primary key of CURESCAN and the foreign key (including the referenced field) ensuring referential integrity. (3 marks)",
+     "totalMarks": 3
+    },
+    {
+     "label": "b",
+     "questionTextZh": "寫出以下查詢的結果。職員想刪去引號，以 07/09/2026 表示日期；簡略說明為何這不等同原字串。另寫出可加入 WHERE 的一項條件，令結果恰為 2026 年 9 月 7 日至 17 日的檢查（包括首尾兩日），不更改欄位。 (3 分)\n\nSELECT RackRef, RoundNo\nFROM CURESCAN\nWHERE DayText >= '07/09/2026'\n  AND DayText < '18/09/2026'\nORDER BY RackRef, RoundNo",
+     "questionTextEn": "Give the result of the query below. The clerk wants to remove the quotes and represent the date as 07/09/2026; briefly explain why this is not the original string. Give one condition to add to WHERE so the result contains exactly the checks from 7 to 17 September 2026 inclusive, without changing the field. (3 marks)\n\nSELECT RackRef, RoundNo\nFROM CURESCAN\nWHERE DayText >= '07/09/2026'\n  AND DayText < '18/09/2026'\nORDER BY RackRef, RoundNo",
+     "totalMarks": 3
+    },
+    {
+     "label": "c",
+     "questionTextZh": "編寫一 SQL 語句，列出每個架的 RackRef 及硬度嚴格高於全工場所有非 NULL 讀數平均值的檢查次數 N。須列出 N=0 的架（包括曾有檢查但不符合門檻的架），按 RackRef 升序排列。 (4 分)",
+     "questionTextEn": "Write an SQL statement listing each RackRef and the number N of checks with hardness strictly above the mean of all non-NULL readings in the workshop. Include racks with N=0 (including racks that have checks but none meeting the threshold), ordered by RackRef ascending. (4 marks)",
+     "totalMarks": 4
+    },
+    {
+     "label": "d",
+     "questionTextZh": "寫出下列查詢的結果，並以 R7 的第 2 輪及 R4 的第 1 輪說明比較值。工場現容許把一次檢查轉至另一架，但原輪次編號及檢查身份須保持不變；同架同輪次的兩筆檢查亦可同時存在。建議如何修改 CURESCAN 的主鍵碼及外鍵碼約束，以容許轉移而不破壞檢查身份。現有查詢仍須排除正在比較的該筆檢查；寫出須更改的比較條件。 (5 分)\n\nSELECT a.RackRef, a.RoundNo\nFROM CURESCAN a\nWHERE a.Hardness >= (\n SELECT AVG(b.Hardness) FROM CURESCAN b\n WHERE b.RackRef = a.RackRef AND b.RoundNo <> a.RoundNo\n) ORDER BY a.RackRef, a.RoundNo",
+     "questionTextEn": "Give the result of the query below, and explain the comparison value for round 2 of R7 and round 1 of R4. The workshop now permits a check to be moved to another rack, retaining its original round number and check identity; two checks of the same round may coexist on one rack. Suggest changes to the primary and foreign key constraints in CURESCAN to permit transfers without changing check identity. The query must still exclude the very check being compared; give the changed comparison condition. (5 marks)\n\nSELECT a.RackRef, a.RoundNo\nFROM CURESCAN a\nWHERE a.Hardness >= (\n SELECT AVG(b.Hardness) FROM CURESCAN b\n WHERE b.RackRef = a.RackRef AND b.RoundNo <> a.RoundNo\n) ORDER BY a.RackRef, a.RoundNo",
+     "totalMarks": 5
+    }
+   ],
+   "marks": 15,
+   "topicCode": "DB",
+   "codeLang": "sql"
+  },
+  {
+   "questionNumber": 2,
+   "section": "A",
+   "categoryZh": "數據庫",
+   "categoryEn": "Databases",
+   "difficultyGrade": 4.5,
+   "figureSpecId": null,
+   "totalMarks": 15,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "咖啡豆烘焙工場使用 ROASTTRACE 記錄每次烘焙，表列全部現有記錄。LotRef 為豆批編號，PassRef 為該批的烘焙輪次；兩者的組合識別一次烘焙。RoasterRef 識別烘焙機，RoomRef 為機器目前所在的房間；每部機器可在不同房間搬遷，但同一時刻只屬一房間。各行 RoomRef 應反映目前位置，而非歷史位置。InG 和 OutG 為烘焙前後重量（克），LossG 應等於 InG 減 OutG。各欄均非空。除題述約束外，數據可自由變化。\n\n表 1：ROASTTRACE（ROASTTRACE）\nLotRef | PassRef | RoasterRef | RoomRef | InG | OutG | LossG\nL2 | 1 | V3 | E | 260 | 240 | 20\nL2 | 2 | V8 | F | 240 | 224 | 16\nL5 | 1 | V3 | E | 340 | 288 | 52\nL8 | 1 | V6 | E | 300 | 252 | 48\nL8 | 2 | V6 | E | 252 | 240 | 12\nL9 | 1 | V8 | F | 330 | 300 | 30\nL12 | 1 | V9 | G | 310 | 294 | 16\nL2 第 1 輪的 OutG 原先輸入錯誤，現應為 244；該批第 2 輪的 InG 必須等於第 1 輪的 OutG。只更正這兩個重量而不改其他欄位。寫出兩筆記錄各自的正確 LossG，並說明保留 LossG 所產生的一項具體問題。 (3 分)",
+     "questionTextEn": "A coffee roasting workshop records each roast in ROASTTRACE. The table shows all current records. LotRef identifies a bean lot, and PassRef is its roast round; their combination identifies a roast. RoasterRef identifies a roaster, and RoomRef is its current room. A roaster may move between rooms but belongs to one room at any given time. Each RoomRef should show the current location, not historical location. InG and OutG are the weights (grams) before and after roasting; LossG should equal InG minus OutG. All fields are non-null. Apart from the stated constraints, data may vary freely.\n\nTable 1: ROASTTRACE (ROASTTRACE)\nLotRef | PassRef | RoasterRef | RoomRef | InG | OutG | LossG\nL2 | 1 | V3 | E | 260 | 240 | 20\nL2 | 2 | V8 | F | 240 | 224 | 16\nL5 | 1 | V3 | E | 340 | 288 | 52\nL8 | 1 | V6 | E | 300 | 252 | 48\nL8 | 2 | V6 | E | 252 | 240 | 12\nL9 | 1 | V8 | F | 330 | 300 | 30\nL12 | 1 | V9 | G | 310 | 294 | 16\nOutG of round 1 of L2 was entered incorrectly and should be 244. InG of round 2 of that lot must equal OutG of round 1. Correct just those two weights, leaving the other fields unchanged. Give the correct LossG for both records and explain one specific problem caused by retaining LossG. (3 marks)",
+     "totalMarks": 3
+    },
+    {
+     "label": "b",
+     "questionTextZh": "以下各相關性，哪些在原樣本成立但並非題設規則所保證？哪些在原樣本已不成立？哪些由規則保證？按三類分類；對每項不成立的相關性，舉出兩筆原記錄作反例。① InG → RoasterRef；② RoasterRef → RoomRef；③ LotRef → RoasterRef；④ (RoasterRef, PassRef) → LotRef。 (4 分)",
+     "questionTextEn": "Which of the following functional dependencies hold in the original sample but are not guaranteed by the stated rules, which already fail in the original sample, and which are guaranteed? Classify them into the three groups. For each dependency that fails, give two original records as a counterexample. ① InG → RoasterRef; ② RoasterRef → RoomRef; ③ LotRef → RoasterRef; ④ (RoasterRef, PassRef) → LotRef. (4 marks)",
+     "totalMarks": 4
+    },
+    {
+     "label": "c",
+     "questionTextZh": "把原表重新設計至第三範式，不再儲存衍生的 LossG。寫出各新表的欄位、主鍵碼和外鍵碼。若 V3 由 E 房搬至 G 房而其他數據不變，寫出須修改的最少記錄數及被修改的欄位。 (4 分)",
+     "questionTextEn": "Redesign the original table in third normal form, without storing derived LossG. Give the fields, primary keys and foreign keys of the new tables. If V3 moves from room E to room G with no other data changes, give the minimum number of records that must be modified and the field modified. (4 marks)",
+     "totalMarks": 4
+    },
+    {
+     "label": "d",
+     "questionTextZh": "使用 (c) 所設計的數據庫（採用原樣本重量，未作 (a) 的更正及 (c) 的搬遷），編寫一 SQL 語句列出符合以下兩條件的房間及其每次烘焙平均損耗：該房間有至少兩部不同烘焙機曾烘焙；該房間每次烘焙的平均損耗嚴格高於全工場每次烘焙的平均損耗。按房間代號升序排列。 (4 分)",
+     "questionTextEn": "Using your database from (c), with the original sample weights before the correction in (a) and the move in (c), write an SQL statement listing rooms and their mean loss per roast satisfying both conditions: at least two distinct roasters in the room have recorded roasts; the mean loss per roast in the room is strictly greater than the workshop-wide mean loss per roast. Order by room reference ascending. (4 marks)",
+     "totalMarks": 4
+    }
+   ],
+   "marks": 15,
+   "topicCode": "DB"
+  },
+  {
+   "questionNumber": 3,
+   "section": "B",
+   "categoryZh": "網絡應用程式開發",
+   "categoryEn": "Web Application Development",
+   "difficultyGrade": 4.5,
+   "figureSpecId": null,
+   "totalMarks": 15,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "一個室內攀石訓練室使用手提終端，把 96 MB 的握力記錄上載至同一台外部伺服器。1 MB = 8 Mb。沿路有兩個連至同一交換器的無線網絡接達點 A、B。終端可使用兩者共同支援的 802.11n，或只在 A 支援的 802.11ac。題表為實測有效上載速率（不含下述切換停頓），交換器至互聯網的可用上載速率為 48 Mbps。所有數據可續傳；各段同時運作。採用 n 時，前 8 秒在 A，此後切換需 2 秒（其間無傳輸），再一直在 B。採用 ac 時，首 8 秒在 A，此後需 5 秒切換至 B 的 n。\n\n表 1：RATE3（上載速率）\nAP | n (Mbps) | ac (Mbps)\nA | 32 | 72\nB | 40 | N/A\n分別計算兩種起始標準下完成上載的時間，並寫出兩種方案在 A 內的樽頸。若終端在開始後 22.7 秒須完成上載，哪種方案符合？ (4 分)",
+     "questionTextEn": "An indoor climbing training room uses a portable terminal to upload 96 MB of grip-force records to the same external server. 1 MB = 8 Mb. Two wireless access points A and B on the route connect to the same switch. The terminal can use 802.11n supported by both, or 802.11ac supported by A only. The table gives measured effective upload rates (excluding the handover interruption below); the available upload rate from the switch to the Internet is 48 Mbps. Transfers can resume and links operate concurrently. With n, the terminal is at A for the first 8 seconds, then handover takes 2 seconds (no transmission), followed by B indefinitely. With ac, the first 8 seconds are at A, then switching to n at B takes 5 seconds.\n\nTable 1: RATE3 (Upload rates)\nAP | n (Mbps) | ac (Mbps)\nA | 32 | 72\nB | 40 | N/A\nCalculate the upload completion time for each initial standard and identify the bottleneck at A in each plan. Which plan meets a deadline of 22.7 seconds after starting? (4 marks)",
+     "totalMarks": 4
+    },
+    {
+     "label": "b",
+     "questionTextZh": "在另一項定點測試中，兩種已加密的連接均傳送 25 個記錄，每個原記錄大小為 x MB，x 為 0.1 至 3.0 的 0.1 倍數（包括首尾）。P 每個記錄另加 0.16 MB，收發雙方合計處理時間為每記錄 0.06 秒，傳輸速率 48 Mbps；Q 每個記錄另加 0.04 MB，處理時間每記錄 0.02 秒，速率 40 Mbps。處理與傳輸不能重疊，各記錄依次完成。求使 P 嚴格較 Q 先完成的最小 x，並計算該 x 時 Q 比 P 多用的時間。 (3 分)",
+     "questionTextEn": "In a separate stationary test, two encrypted connections send 25 records each of original size x MB, where x is a multiple of 0.1 from 0.1 to 3.0 inclusive. P adds 0.16 MB per record, total processing time at both ends is 0.06 s per record and rate is 48 Mbps; Q adds 0.04 MB, takes 0.02 s processing per record and transfers at 40 Mbps. Processing and transmission cannot overlap; records complete sequentially. Find the smallest x for which P finishes strictly before Q, and calculate the extra time Q takes at that x. (3 marks)",
+     "totalMarks": 3
+    },
+    {
+     "label": "c",
+     "questionTextZh": "檢查三段連接的記錄如下。甲：兩部終端連至同一個半雙工集線器，同時傳送時兩端均報告碰撞。乙：兩部終端各以全雙工電纜連至交換器，記錄顯示接收確認逾時。丙：兩部無線終端均可接達 A，但彼此無法偵測對方的訊號；兩者同時傳送後均未收到確認。對每段寫出能否直接從上述記錄確定發生碰撞，以及原因。 (3 分)",
+     "questionTextEn": "Logs for three links follow. I: two terminals connect to the same half-duplex hub and both report a collision when sending simultaneously. II: two terminals have separate full-duplex cables to a switch; the log shows a receive acknowledgement timeout. III: two wireless terminals can reach A but cannot sense each other’s signals; neither receives an acknowledgement after simultaneous transmission. For each, state whether a collision can be established directly from the evidence and why. (3 marks)",
+     "totalMarks": 3
+    },
+    {
+     "label": "d",
+     "questionTextZh": "訓練室改用小型網絡。路由器 R 的內部 IP 位址為 10.73.6.1，外部接口接達互聯網。給裝置使用的內部位址為 10.73.6.2 至 10.73.6.9；遮罩為 255.255.255.0。R 的 DHCP 動態編派範圍現為 .4 至 .8（尾數）；.4、.5 已租予兩部手提終端，不可中斷租約。A、B 使用固定 .2、.3。需加入有線檔案伺服器 F（固定 IP 位址）、無線終端 T（須經 DHCP 保留一固定 IP 位址）及另一訪客終端（動態位址）。設備只能用上述位址；DHCP 不可編派已固定或保留的位址給其他設備。畫出 R、交換器、A、B、F、T 及互聯網的網絡圖，寫出 F、T 的位址及 DHCP 的新動態範圍，並列出兩種保安設定：F 可主動接達互聯網但不接受互聯網主動建立的連接；T 的無線傳輸須加密。 (5 分)",
+     "questionTextEn": "The room switches to a small network. Router R has internal IP address 10.73.6.1 and an external interface to the Internet. Internal device addresses are 10.73.6.2 to 10.73.6.9; mask 255.255.255.0. R currently allocates DHCP addresses .4 to .8 (last octet); .4 and .5 are leased to two portable terminals and the leases must not be interrupted. A and B use fixed .2 and .3. Add wired file server F (static IP address), wireless terminal T (a fixed address reserved through DHCP) and another guest terminal (dynamic address). Devices may use only the given addresses; DHCP must not allocate static or reserved addresses to other devices. Draw a network diagram with R, switch, A, B, F, T and Internet, give addresses for F and T and the new dynamic DHCP range, and give two security settings: F may initiate Internet access but must not accept Internet-initiated connections; T’s wireless transmission must be encrypted. (5 marks)",
+     "totalMarks": 5
+    }
+   ],
+   "marks": 15,
+   "topicCode": "WA"
+  },
+  {
+   "questionNumber": 4,
+   "section": "B",
+   "categoryZh": "網絡應用程式開發",
+   "categoryEn": "Web Application Development",
+   "difficultyGrade": 4.5,
+   "figureSpecId": null,
+   "totalMarks": 15,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "一個單車保養工具工作室設置網上領用表。類別 mode 為 H（手工具）或 E（電動工具）；架位 slot 為恰好三個半形十進制數字的字串（前置零須保留），H 可用 006 至 019，E 可用 014 至 027，包括首尾。確認碼 proof 亦為三個半形數字，須等於 slot 的三字符倒序，例如 006 對應 600。每個已登入帳戶每天可為同一 slot 登記一次，不論 mode。伺服器已提供帳戶 acct 及日期 day，不接受客戶端指定這兩值。數據庫表 TOOLTAKE 的欄位為 AcctRef、DayRef、SlotRef、ModeRef；主鍵碼為 (AcctRef,DayRef,SlotRef)，SlotRef 為三字符文字。假設伺服器以參數化 SQL 執行，連線 db 已建立且 prepare 成功；發生重複主鍵碼時，execute 失敗並回報。\n\n表 1：TOOLTAKE（樣本記錄（非 (d) 的當日狀態））\nAcctRef | DayRef | SlotRef | ModeRef\nU73 | 2026-10-06 | 014 | H\n正常表單可選 H 或 E。現須另建一個重試表單：顯示 E 而不讓用戶以正常界面修改類別，但提交時 mode=E 必須恰好傳送一次；slot 及 proof 預填 014、410，可再編輯。編寫 HTML 表單片段，以 POST 提交至 take.php；提交時調用 check(this)，傳回 FALSE 則阻止提交。 (2 分)",
+     "questionTextEn": "A bicycle maintenance tool workshop provides an online collection form. Category mode is H (hand tool) or E (electric tool). Rack position slot is a string of exactly three ASCII decimal digits (leading zeroes must be retained): H accepts 006 to 019, E accepts 014 to 027, inclusive. Confirmation code proof is also three ASCII digits and must equal slot reversed, e.g. 006 corresponds to 600. Each logged-in account can register a given slot once per day, irrespective of mode. The server provides account acct and date day; these two values are not accepted from the client. Table TOOLTAKE contains AcctRef, DayRef, SlotRef and ModeRef; its primary key is (AcctRef,DayRef,SlotRef), and SlotRef is three-character text. Assume the server uses parameterised SQL, connection db is established, prepare succeeds, and execute fails and reports failure for a duplicate primary key.\n\nTable 1: TOOLTAKE (Sample record (not the current-day state in (d)))\nAcctRef | DayRef | SlotRef | ModeRef\nU73 | 2026-10-06 | 014 | H\nThe normal form allows H or E. Now construct a separate retry form: show E and prevent the user changing the category through the normal interface, but submit mode=E exactly once. Prefill slot and proof with 014 and 410, allowing edits. Write an HTML form fragment using POST to take.php; call check(this) on submission and prevent submission if it returns FALSE. (2 marks)",
+     "totalMarks": 2
+    },
+    {
+     "label": "b",
+     "questionTextZh": "完成以下 JavaScript 程式的四個空位。Number(s) 只可在確認 slot 字串格式後用於範圍比較；不得以轉換後的 n 驗證 proof。 (4 分)\n\nfunction check(f) {\n  const m = f.elements.mode.value;\n  const s = f.elements.slot.value;\n  const p = f.elements.proof.value;\n  if (______(i)______) return false;\n  if (______(ii)______) return false;\n  const n = Number(s);\n  if (______(iii)______) return false;\n  return ______(iv)______;\n}",
+     "questionTextEn": "Complete the four blanks in the JavaScript program below. Number(s) may be used for range comparison only after confirming the slot string format; do not use converted n to validate proof. (4 marks)\n\nfunction check(f) {\n  const m = f.elements.mode.value;\n  const s = f.elements.slot.value;\n  const p = f.elements.proof.value;\n  if (______(i)______) return false;\n  if (______(ii)______) return false;\n  const n = Number(s);\n  if (______(iii)______) return false;\n  return ______(iv)______;\n}",
+     "totalMarks": 4
+    },
+    {
+     "label": "c",
+     "questionTextZh": "完成以下 take.php 片段。valid() 是伺服器已提供的函數，接受三個字串並按題設驗證。請拒絕缺漏或陣列形式的 POST 值，正確儲存資料，並在 execute 失敗時不得回報成功。$acct、$day 為已核實的伺服器變量。 (4 分)\n\n$m = $_POST['mode'] ?? null;\n$s = $_POST['slot'] ?? null;\n$p = $_POST['proof'] ?? null;\nif (______(i)______) exit('INVALID');\n// valid() checks precisely the rules in the question.\nif (!valid($m, $s, $p)) exit('INVALID');\n$q = $db->prepare(______(ii)______);\ntry {\n    $ok = $q->execute(______(iii)______);\n} catch (PDOException $e) { $ok = false; }\nif (______(iv)______) exit('FAILED');\necho 'OK';",
+     "questionTextEn": "Complete the take.php fragment below. valid() is provided on the server; it accepts three strings and validates according to the stated rules. Reject missing or array-valued POST fields, store the data correctly and do not report success if execute fails. $acct and $day are verified server variables. (4 marks)\n\n$m = $_POST['mode'] ?? null;\n$s = $_POST['slot'] ?? null;\n$p = $_POST['proof'] ?? null;\nif (______(i)______) exit('INVALID');\n// valid() checks precisely the rules in the question.\nif (!valid($m, $s, $p)) exit('INVALID');\n$q = $db->prepare(______(ii)______);\ntry {\n    $ok = $q->execute(______(iii)______);\n} catch (PDOException $e) { $ok = false; }\nif (______(iv)______) exit('FAILED');\necho 'OK';",
+     "totalMarks": 4
+    },
+    {
+     "label": "d",
+     "questionTextZh": "同一已登入帳戶當日已成功登記 H、014。以下三個獨立請求均在停用 JavaScript 後直接送至伺服器。甲：E、014、410；乙：E、027、072；丙：H、019、910，但另附其他帳戶及日期的 POST 欄位。分別寫出最終結果 OK、INVALID 或 FAILED，並指出決定結果的檢查或資料來源。 (3 分)",
+     "questionTextEn": "The same logged-in account has successfully registered H, 014 today. Each of the following independent requests is sent directly to the server with JavaScript disabled. I: E, 014, 410; II: E, 027, 072; III: H, 019, 910, with additional POST fields for a different account and date. For each give the final result OK, INVALID or FAILED and identify the check or source of data that determines the result. (3 marks)",
+     "totalMarks": 3
+    },
+    {
+     "label": "e",
+     "questionTextZh": "正常流動表單每行只容許一個控件。用戶為 H 保留草稿 008、800，切換至 E 後輸入 027、072，提交不成功。現要求切換回 H 時自動還原 H 的草稿；其後再切換至 E 時亦要還原 E 的草稿（包括尚未修正的確認碼），而不把任何草稿當作已登記。畫一幅目前失敗狀態的界面草圖，並以注解說明兩次切換後的欄位狀態。 (2 分)",
+     "questionTextEn": "The normal mobile form can fit one control per row. A user keeps a draft for H with 008, 800, switches to E and enters 027, 072; submission fails. Switching back to H must restore the H draft automatically; switching again to E must restore the E draft (including the uncorrected confirmation code), without treating either draft as a registration. Draw a sketch of the current failed state and annotate the field states after both switches. (2 marks)",
+     "totalMarks": 2
+    }
+   ],
+   "marks": 15,
+   "topicCode": "WA"
+  },
+  {
+   "questionNumber": 5,
+   "section": "C",
+   "categoryZh": "算法與程式編寫",
+   "categoryEn": "Algorithm and Programming",
+   "difficultyGrade": 4.5,
+   "figureSpecId": null,
+   "totalMarks": 15,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "一台貨品排列測試器以大寫英文字母表示一列方塊。現要把原字串 S 變成目標字串 T。一次操作只可互換相鄰的兩個字符，而且左邊字符須嚴格大於右邊字符（按 A 至 Z 的次序）。不得更改、插入或刪除字符。字符可重複；兩字串可為空。陣列索引由 0 開始。算法由左至右固定目標位置 i：在尚未固定的部分找到與 T[i] 相等的第一個字符，將它逐次與左鄰互換，直至位於 i；如找不到或任何一次互換不合法，立即傳回 −1。長度不同亦傳回 −1；成功時傳回互換總次數。\n以 S=DCAA、T=ACAD 執行算法，依次寫出每次互換後的字串及傳回值。若只把目標改為 ACAE，寫出最後一次成功互換後的字串、失敗位置 i 及傳回值。 (4 分)",
+     "questionTextEn": "A goods arrangement tester represents a row of blocks by uppercase English letters. Transform source string S into target string T. An operation swaps adjacent characters only when the left character is strictly greater than the right character (alphabetical order A to Z). Characters cannot be changed, inserted or deleted. Characters may repeat; either string can be empty. Array indices start at 0. The algorithm fixes target positions i from left to right: locate the first occurrence of T[i] in the unfixed suffix, repeatedly swap it with its left neighbour until it reaches i, and return −1 immediately if it cannot be found or any swap is illegal. Different lengths also give −1. On success return the total number of swaps.\nRun the algorithm with S=DCAA and T=ACAD. Give the string after each swap in order and the return value. If just the target is changed to ACAE, give the string after the last successful swap, the failing position i and the return value. (4 marks)",
+     "totalMarks": 4
+    },
+    {
+     "label": "b",
+     "questionTextZh": "完成 locate 的三個空位。它接收字符陣列 a、目標字符 x 及尚未固定部分的首索引 i（0 ≤ i ≤ len(a)），傳回該部分第一個等於 x 的索引或 −1。AND 採用短路求值。 (3 分)\n\nlocate(a,x,i):\n    j ← i\n    當 ______(i)______ 執行\n        j ← ______(ii)______\n    如果 ______(iii)______ 則\n        傳回 -1\n    傳回 j",
+     "questionTextEn": "Complete the three blanks in locate. It receives character array a, target character x and start index i of the unfixed suffix (0 ≤ i ≤ len(a)); it returns the first index in that suffix equal to x, or −1. AND uses short-circuit evaluation. (3 marks)\n\nlocate(a,x,i):\n    j ← i\n    WHILE ______(i)______ DO\n        j ← ______(ii)______\n    IF ______(iii)______ THEN\n        RETURN -1\n    RETURN j",
+     "totalMarks": 3
+    },
+    {
+     "label": "c",
+     "questionTextZh": "編寫完整子程式 rearrange(S,T) 以實行題設算法；可調用 (b) 的 locate，並可用 Python、C++ 或 Pascal 作答。子程式須按次序檢查每次相鄰互換，不能以排序後是否相同取代驗證。 (5 分)",
+     "questionTextEn": "Write the complete subprogram rearrange(S,T) implementing the stated algorithm. You may call locate from (b) and answer in Python, C++ or Pascal. The subprogram must check each adjacent swap in order, not substitute an equality test on sorted strings. (5 marks)",
+     "totalMarks": 5
+    },
+    {
+     "label": "d",
+     "questionTextZh": "設 S、T 均由 n 個各異字符組成（1 ≤ n ≤ 26），且 rearrange 成功。只計在尋找 T[i] 時 a[j] 與 T[i] 的比較次數，不計互換檢查。算法 L 使用 locate；算法 W 即使已找到匹配，仍檢查該輪尚未固定部分的其餘字符，再採用第一個匹配。寫出 L 的最壞比較次數（以 n 表示）及一種達到此數的輸入排列；當 S=T 時，寫出 L 與 W 的比較次數之差（W−L）。 (3 分)",
+     "questionTextEn": "Suppose S and T each consist of n distinct characters (1 ≤ n ≤ 26) and rearrange succeeds. Count only comparisons of a[j] with T[i] during the search, not swap checks. Algorithm L uses locate; W continues checking the remaining characters in the unfixed suffix even after finding a match, then uses the first match. Give the worst-case number of comparisons for L in terms of n and an input arrangement attaining it. When S=T, give the difference in comparison counts (W−L). (3 marks)",
+     "totalMarks": 3
+    }
+   ],
+   "marks": 15,
+   "topicCode": "AP",
+   "codeLang": "pseudo"
+  },
+  {
+   "questionNumber": 6,
+   "section": "C",
+   "categoryZh": "算法與程式編寫",
+   "categoryEn": "Algorithm and Programming",
+   "difficultyGrade": 4.5,
+   "figureSpecId": null,
+   "totalMarks": 15,
+   "parts": [
+    {
+     "label": "a",
+     "questionTextZh": "一塊檢查板有兩行四欄的黑白像素，位置代號如下。讀取路徑依次為 K、S、H、W、F、R、N、D。初始時各像素為白色。方法 A 使用代碼 0 至 7 的序列（代碼各最多一次，按升序儲存）：0 反轉路徑第一個像素；代碼 j（1 ≤ j ≤ 7）反轉路徑中索引 j−1 及 j 的兩個像素（索引由 0 開始）。像素被反轉奇數次便為黑色，偶數次便為白色。方法 B 直接沿讀取路徑列出黑色像素的位置代號，各代號最多一次。兩種方法的長度均按序列內的項目數目計，不計其他開支。\n\n表 1：GRID6（像素位置（上行、下行））\n1 | 2 | 3 | 4\nK | S | H | W\nD | N | R | F\n方法 A 的序列為 [0,2,3,5,6,7]。按讀取路徑分別寫出前四個及後四個像素各被反轉的次數、最終方法 B 的序列，以及若在原序列移除代碼 3，方法 B 的新序列。 (4 分)",
+     "questionTextEn": "A check panel has two rows and four columns of black-and-white pixels, labelled as shown. Its reading path is K, S, H, W, F, R, N, D in order. All pixels start white. Method A stores a sequence of codes from 0 to 7 (each at most once, in ascending order): 0 toggles the first pixel on the path; code j (1 ≤ j ≤ 7) toggles the two path pixels at indices j−1 and j (indices start at 0). A pixel toggled an odd number of times becomes black, and one toggled an even number of times is white. Method B directly lists the labels of black pixels along the reading path, each at most once. Both lengths count sequence items, ignoring other overhead.\n\nTable 1: GRID6 (Pixel positions (top row, bottom row))\n1 | 2 | 3 | 4\nK | S | H | W\nD | N | R | F\nMethod A has sequence [0,2,3,5,6,7]. In reading-path order, give the toggle counts of the first four and last four pixels, the final Method B sequence, and the new Method B sequence if code 3 is removed from the original sequence. (4 marks)",
+     "totalMarks": 4
+    },
+    {
+     "label": "b",
+     "questionTextZh": "現要求方法 B 的序列恰為 [K,H,R,D]。反推方法 A 的序列。說明 D 如何唯一決定代碼 7，並展示如何逐步確定代碼 6 至 0。說明有沒有第二個符合要求的方法 A 序列。 (4 分)",
+     "questionTextEn": "The required Method B sequence is exactly [K,H,R,D]. Recover the Method A sequence. Explain how D uniquely determines code 7, show how codes 6 to 0 are successively determined, and explain whether a second Method A sequence can meet the requirement. (4 marks)",
+     "totalMarks": 4
+    },
+    {
+     "label": "c",
+     "questionTextZh": "編寫子程式 encode(bits)，輸入依路徑排列的 8 個 0 或 1（1 代表黑色），傳回方法 A 的升序代碼陣列。不可逐一試驗所有可能序列。可用 Python、C++ 或 Pascal 作答。 (4 分)",
+     "questionTextEn": "Write subprogram encode(bits) receiving eight 0/1 values in path order (1 means black) and returning the ascending array of Method A codes. Do not try every possible sequence. You may answer in Python, C++ or Pascal. (4 marks)",
+     "totalMarks": 4
+    },
+    {
+     "label": "d",
+     "questionTextZh": "構造一個兩種方法的長度均恰為 3 的像素圖案（寫出兩序列）。另構造使兩種方法長度的絕對差最大的一個圖案，寫出最大差值並說明為何不可能有更大的差。 (3 分)",
+     "questionTextEn": "Construct a pixel pattern for which both method lengths are exactly 3 (give both sequences). Also construct a pattern maximising the absolute difference between the lengths; give that maximum difference and explain why no larger difference is possible. (3 marks)",
+     "totalMarks": 3
+    }
+   ],
+   "marks": 15,
+   "topicCode": "AP"
+  }
+ ],
+ "subjectCode": "ict",
+ "paperNo": 2,
+ "sectionMarks": {
+  "A": 30,
+  "B": 30,
+  "C": 30
+ },
+ "chooseRule": {
+  "sections": 2
+ },
+ "answerRuleZh": "選答 A、B、C 其中兩部分，並須回答所選部分的全部試題。",
+ "answerRuleEn": "Attempt ALL questions in any TWO sections.",
+ "sectionNames": {
+  "A": [
+   "數據庫",
+   "Databases"
+  ],
+  "B": [
+   "網絡應用程式開發",
+   "Web Application Development"
+  ],
+  "C": [
+   "算法與程式編寫",
+   "Algorithm and Programming"
+  ]
+ },
+ "referenceList": [
+  {
+   "titleZh": "SQL 指令",
+   "titleEn": "SQL commands",
+   "items": [
+    {
+     "zh": "SELECT",
+     "en": "SELECT"
+    },
+    {
+     "zh": "FROM",
+     "en": "FROM"
+    },
+    {
+     "zh": "WHERE",
+     "en": "WHERE"
+    },
+    {
+     "zh": "GROUP BY",
+     "en": "GROUP BY"
+    },
+    {
+     "zh": "HAVING",
+     "en": "HAVING"
+    },
+    {
+     "zh": "ORDER BY",
+     "en": "ORDER BY"
+    },
+    {
+     "zh": "COUNT",
+     "en": "COUNT"
+    },
+    {
+     "zh": "SUM",
+     "en": "SUM"
+    },
+    {
+     "zh": "AVG",
+     "en": "AVG"
+    },
+    {
+     "zh": "MIN",
+     "en": "MIN"
+    },
+    {
+     "zh": "MAX",
+     "en": "MAX"
+    },
+    {
+     "zh": "IS NULL",
+     "en": "IS NULL"
+    }
+   ]
+  },
+  {
+   "titleZh": "試算表函數",
+   "titleEn": "Spreadsheet functions",
+   "items": [
+    {
+     "zh": "SUM",
+     "en": "SUM"
+    },
+    {
+     "zh": "AVERAGE",
+     "en": "AVERAGE"
+    },
+    {
+     "zh": "COUNT",
+     "en": "COUNT"
+    },
+    {
+     "zh": "COUNTIF",
+     "en": "COUNTIF"
+    },
+    {
+     "zh": "SUMIF",
+     "en": "SUMIF"
+    },
+    {
+     "zh": "IF",
+     "en": "IF"
+    },
+    {
+     "zh": "VLOOKUP",
+     "en": "VLOOKUP"
+    },
+    {
+     "zh": "MAX",
+     "en": "MAX"
+    },
+    {
+     "zh": "MIN",
+     "en": "MIN"
+    }
+   ]
+  },
+  {
+   "titleZh": "實體關係圖符號",
+   "titleEn": "Entity-relationship diagram symbols",
+   "items": [
+    {
+     "zh": "[Entity]",
+     "en": "[Entity]"
+    },
+    {
+     "zh": "1 — 1",
+     "en": "1 — 1"
+    },
+    {
+     "zh": "1 — N",
+     "en": "1 — N"
+    },
+    {
+     "zh": "M — N",
+     "en": "M — N"
+    },
+    {
+     "zh": "○ optional",
+     "en": "○ optional"
+    },
+    {
+     "zh": "| mandatory",
+     "en": "| mandatory"
+    },
+    {
+     "zh": "Underlined attribute: primary key",
+     "en": "Underlined attribute: primary key"
+    }
+   ]
+  }
+ ]
+}

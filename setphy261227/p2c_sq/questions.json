@@ -1,0 +1,43 @@
+{
+  "paperTitleZh": "物理 全新模擬卷 — 卷二 選修 C 能量和能源的使用（結構題）",
+  "paperTitle": "Physics Mock — Paper 2 Elective C (Structured)",
+  "durationMinutes": 60,
+  "totalMarks": 10,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "C",
+      "categoryZh": "",
+      "categoryEn": "",
+      "difficultyGrade": "中難",
+      "figureSpecId": "F5-P2CSQ",
+      "totalMarks": 10,
+      "parts": [
+        {
+          "label": "a",
+          "questionTextZh": "某獨立照明裝置使用兩塊相同的太陽能電池板。每塊面積為 $0.72\\ \\text{m}^2$。在某固定光照下，垂直入射的太陽輻射功率密度為 $650\\ \\text{W m}^{-2}$。每塊電池板的電流 $I$ 和端電壓 $V$ 的關係可用圖中直線近似（$0\\le V\\le32\\ \\text{V}$）。忽略電線電阻。負載為一個 $10.0\\ \\Omega$ 的電阻器。\n當一塊電池板的端電壓為 $16.0\\ \\text{V}$ 時，求其輸出功率及能量轉換效率。（2 分）",
+          "questionTextEn": "A stand-alone lighting installation uses two identical photovoltaic modules. Each has area $0.72\\ \\text{m}^2$. Under fixed illumination the normally incident solar irradiance is $650\\ \\text{W m}^{-2}$. The current $I$ and terminal voltage $V$ of each module may be approximated by the straight line in the figure ($0\\le V\\le32\\ \\text{V}$). Neglect wire resistance. The load is a $10.0\\ \\Omega$ resistor.\nWhen one module’s terminal voltage is $16.0\\ \\text{V}$, find its output power and energy conversion efficiency. (2 marks)",
+          "totalMarks": 2
+        },
+        {
+          "label": "b",
+          "questionTextZh": "將兩塊電池板同向串聯接駁負載。求負載電流及其消耗的功率。（3 分）",
+          "questionTextEn": "Connect both modules in series with aiding polarity to the load. Find the load current and its dissipated power. (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "c",
+          "questionTextZh": "若改為將兩塊電池板並聯接駁同一負載，求負載功率。哪種接駁方法能提供至少 $80.0\\ \\text{W}$ 的功率？（3 分）",
+          "questionTextEn": "If both modules are instead connected in parallel to the same load, find the load power. Which connection can provide at least $80.0\\ \\text{W}$? (3 marks)",
+          "totalMarks": 3
+        },
+        {
+          "label": "d",
+          "questionTextZh": "回復 (b) 的串聯接駁。一塊電池板被部分遮掩，其電流–電壓直線改為通過 $(0\\ \\text{V},3.60\\ \\text{A})$ 及 $(32.0\\ \\text{V},0)$，另一塊不變。求此時的負載功率。（2 分）",
+          "questionTextEn": "Restore the series connection in (b). One module is partially shaded, so its current–voltage line now passes through $(0\\ \\text{V},3.60\\ \\text{A})$ and $(32.0\\ \\text{V},0)$; the other is unchanged. Find the load power. (2 marks)",
+          "totalMarks": 2
+        }
+      ]
+    }
+  ]
+}
